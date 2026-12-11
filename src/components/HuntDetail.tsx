@@ -1,0 +1,121 @@
+import type { Business } from '../types';
+import type { ScoredHunt } from '../lib/scoring';
+import { accessZh, huntLabel, num, pct, scoreColor, weaponZh } from '../lib/format';
+import { plannerActions, usePlanner } from '../lib/planner';
+import { PointsChart } from './PointsChart';
+import { Nearby } from './Nearby';
+import { Sources } from './bits';
+
+interface Props {
+  s: ScoredHunt;
+  points?: number;
+  zoneCenter?: [number, number];
+  businesses: Business[];
+  siblings: ScoredHunt[]; // other hunts in the same zone
+  onSelect: (id: string) => void;
+}
+
+export function HuntDetail({ s, points, zoneCenter, businesses, siblings, onSelect }: Props) {
+  const planner = usePlanner();
+  const h = s.hunt;
+  const wished = planner.wishlist.includes(h.id);
+  const d = h.draw;
+
+  return (
+    <article className="detail" aria-labelledby="detail-title">
+      <div className="tag">
+        <div className="tag-stub">
+          <span className="grommet" aria-hidden="true" />
+          <span className="tag-code">{huntLabel(h)}</span>
+          <span className="tag-state">{h.state} · {d?.year ?? h.harvest?.year ?? ''}</span>
+        </div>
+        <div className="tag-body">
+          <h2 id="detail-title">{h.nameZh ?? h.name}</h2>
+          <p className="tag-en">{h.name}</p>
+          <dl className="tag-facts">
+            <div><dt>方式</dt><dd>{weaponZh[h.weapon]} · {accessZh[h.access]}</dd></div>
+            {h.sexZh && <div><dt>猎物</dt><dd>{h.sexZh}</dd></div>}
+            {h.seasonZh && <div><dt>季节</dt><dd>{h.seasonZh}</dd></div>}
+            {(h.quota ?? d?.tags) !== undefined && <div><dt>名额</dt><dd>{num(h.quota ?? d?.tags)}{h.nonresidentQuota !== undefined ? `（外州 ${h.nonresidentQuota}）` : ''}</dd></div>}
+          </dl>
+          <button type="button" className={wished ? 'btn on' : 'btn'} onClick={() => plannerActions.toggleWish(h.id)} aria-pressed={wished}>
+            {wished ? '已在我的规划里' : '加入我的规划'}
+          </button>
+        </div>
+        <div className="tag-score" style={{ background: scoreColor(s.score) }}>
+          <span>综合分</span>
+          <b>{s.score === undefined ? '—' : Math.round(s.score)}</b>
+          {s.missing.length > 0 && <small>缺 {s.missing.length} 项数据</small>}
+        </div>
+      </div>
+
+      <div className="metrics">
+        <div className="metric">
+          <span className="m-label">你的抽中概率</span>
+          <b className="m-val">{pct(s.raw.odds, s.raw.odds !== undefined && s.raw.odds < 0.1 ? 1 : 0)}</b>
+          <span className="m-note">
+            {h.access !== 'draw'
+              ? '不用抽签'
+              : d
+                ? `按你的 ${points ?? 0} 分 · ${d.year} 年数据${d.minPointsDrawn !== undefined ? ` · 最低中签 ${d.minPointsDrawn} 分` : ''}`
+                : '暂无抽签数据'}
+          </span>
+        </div>
+        <div className="metric">
+          <span className="m-label">猎获成功率</span>
+          <b className="m-val">{pct(s.raw.success)}</b>
+          <span className="m-note">
+            {h.harvest ? `${h.harvest.year} 年${h.harvest.hunters !== undefined ? ` · ${num(h.harvest.hunters)} 人` : ''}${h.harvest.harvest !== undefined ? ` · 打到 ${num(h.harvest.harvest)}` : ''}` : '暂无数据'}
+          </span>
+        </div>
+        <div className="metric">
+          <span className="m-label">猎物质量</span>
+          <b className="m-val">{h.quality ? `${h.quality.score}/5` : '—'}</b>
+          <span className="m-note">{h.quality?.basisZh ?? '暂无可靠依据'}</span>
+        </div>
+      </div>
+
+      {d?.byPoints && d.byPoints.length > 0 && <PointsChart draw={d} myPoints={points} />}
+      {d?.noteZh && <p className="note">{d.noteZh}</p>}
+      {h.harvest?.noteZh && <p className="note">{h.harvest.noteZh}</p>}
+      {h.publicLandZh && (
+        <p className="note">
+          <b>公共土地：</b>
+          {h.publicLandZh}
+        </p>
+      )}
+      {h.notesZh && <p className="note">{h.notesZh}</p>}
+
+      {siblings.length > 1 && (
+        <section className="siblings">
+          <h3>同一区的其他狩猎</h3>
+          <ul>
+            {siblings
+              .filter((x) => x.hunt.id !== h.id)
+              .map((x) => (
+                <li key={x.hunt.id}>
+                  <button type="button" className="link-btn" onClick={() => onSelect(x.hunt.id)}>
+                    {huntLabel(x.hunt)} {x.hunt.nameZh ?? ''} · {weaponZh[x.hunt.weapon]} · 综合分 {x.score === undefined ? '—' : Math.round(x.score)}
+                  </button>
+                </li>
+              ))}
+          </ul>
+        </section>
+      )}
+
+      {zoneCenter && <Nearby from={zoneCenter} pool={businesses} title="这个区附近" />}
+
+      <label className="note-input">
+        <span>我的笔记</span>
+        <textarea
+          rows={2}
+          value={planner.notes[h.id] ?? ''}
+          placeholder="比如：去年在这里看到大群，营地在…"
+          onChange={(e) => plannerActions.setNote(h.id, e.target.value)}
+        />
+      </label>
+
+      <Sources sources={h.sources} verifiedAt={h.verifiedAt} />
+    </article>
+  );
+}

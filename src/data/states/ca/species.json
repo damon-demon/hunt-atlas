@@ -1,0 +1,602 @@
+[
+  {
+    "speciesId": "mule-deer",
+    "status": "open",
+    "access": [
+      "otc-quota",
+      "draw",
+      "landowner",
+      "auction-raffle"
+    ],
+    "summaryZh": "加州的鹿只有骡鹿与黑尾鹿两个亚种，共用同一套鹿标签。骡鹿（含内陆亚种）大致以东部 X 区（东北高原、内华达山脉东侧）、内华达山脉部分 D 区及南加州 D 区为主，内华达山脉西坡两亚种有过渡（猎区内可能并存）。A、B、D 等普通区标签直接购买、先到先得直到配额用完；X 区、C 区等高级鹿区（premium，上一年 7 月 1 日后首个工作日前就售罄的猎区）须通过 6 月 2 日截止的大型猎物抽签获得（90% 按积分）。另有私人土地 PLM 标签和 Golden Opportunity / Open Zone 筹款标签。D7、X9a–X9c 等 CWD 管理区猎获须 10 天内送检。",
+    "seasonsZh": "2026 年主要猎区（弓猎季 / 一般猎季）：\n- **A 区**（中部海岸）：7/11–8/2；8/8–9/20，配额 65,000\n- **B 区**（西北海岸）：B1–B3、B5 为 8/15–9/6；9/19–10/25（B4 为 7/25–8/16；8/22–9/27，B6 一般季到 10/18），合计配额 35,000\n- **C 区**（北部内陆，高级鹿区）：一般季 9/19 起至 10/4–10/25 不等；弓猎用 A1 标签（8/15 起）\n- **D 区**（内华达山脉西坡与南加州）：弓猎 8/15–9/6 起不等；一般季 9/19–11/29 不等\n- **X 区**（东部，高级鹿区）：一般季多为 10/3–10/18（X8、X10 为 9/26–10/11；X9a、X9b、X12 为 9/19–10/12；X9c 为 10/17–11/8）；弓猎为对应的 A3–A20 标签，多为 8/15–9/6\n- 另有 G（晚季/一般方法）、M（前装枪）、J（学徒）及区域弓猎标签。2027 年日期待 2027 法规发布。",
+    "bagLimitZh": "多数猎区每张标签 1 头「二叉及以上」雄鹿（forked horn or better）；部分附加猎（如 G13、M6、A22 等）为任意性别或无角鹿。禁止猎取小叉角雄鹿（spike）和带斑点幼鹿。每人每年最多 2 张鹿标签。",
+    "tagFees": [
+      {
+        "nameZh": "第一张鹿标签 / 抽签申请",
+        "nameEn": "First-Deer Tag / Drawing Application",
+        "residentFee": 42.38,
+        "nonresidentFee": 377.35
+      },
+      {
+        "nameZh": "第二张鹿标签 / 抽签申请",
+        "nameEn": "Second-Deer Tag / Drawing Application",
+        "residentFee": 52.92,
+        "nonresidentFee": 377.35
+      }
+    ],
+    "zoneLayer": "deer",
+    "sources": [
+      {
+        "label": "CDFW Deer Hunting",
+        "url": "https://wildlife.ca.gov/Hunting/Deer",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "CDFW 2026-2027 Mammal Hunting Regulations（2026 Deer Hunts 表，第 66–71 页）",
+        "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=202568&inline",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "CDFW 2026 Big Game Hunting Digest",
+        "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=200602&inline",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "CDFW Big Game Hunting Tags（抽签、积分、FAQ）",
+        "url": "https://wildlife.ca.gov/Licensing/Hunting/Big-Game",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "CDFW CWD 页面（强制检测猎区）",
+        "url": "https://wildlife.ca.gov/Conservation/Laboratories/Wildlife-Health/Monitoring/CWD",
+        "accessed": "2026-12-10"
+      }
+    ],
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "speciesId": "blacktail-deer",
+    "status": "open",
+    "access": [
+      "otc-quota",
+      "draw",
+      "landowner",
+      "auction-raffle"
+    ],
+    "summaryZh": "哥伦比亚黑尾鹿是加州西部最常见的鹿，大致以 B 区（西北海岸及海岸山脉）、A 区（中部海岸）以及北部内陆部分地区为主，与骡鹿共用同一套鹿标签。A、B 区标签直接购买（有配额，先到先得），且 A 区开季最早（7 月弓猎、8 月一般季）；C 区等高级鹿区需抽签。北部海岸森林植被茂密，多在林缘、伐木道和橡树林寻找。",
+    "seasonsZh": "2026 年主要猎区（弓猎季 / 一般猎季）：\n- **A 区**（中部海岸）：7/11–8/2；8/8–9/20，配额 65,000\n- **B 区**（西北海岸）：B1–B3、B5 为 8/15–9/6；9/19–10/25（B4 为 7/25–8/16；8/22–9/27，B6 一般季到 10/18），合计配额 35,000\n- **C 区**（北部内陆，高级鹿区）：一般季 9/19 起至 10/4–10/25 不等；弓猎用 A1 标签（8/15 起）\n- **D 区**（内华达山脉西坡与南加州）：弓猎 8/15–9/6 起不等；一般季 9/19–11/29 不等\n- **X 区**（东部，高级鹿区）：一般季多为 10/3–10/18（X8、X10 为 9/26–10/11；X9a、X9b、X12 为 9/19–10/12；X9c 为 10/17–11/8）；弓猎为对应的 A3–A20 标签，多为 8/15–9/6\n- 另有 G（晚季/一般方法）、M（前装枪）、J（学徒）及区域弓猎标签。2027 年日期待 2027 法规发布。",
+    "bagLimitZh": "多数猎区每张标签 1 头「二叉及以上」雄鹿（forked horn or better）；部分附加猎（如 G13、M6、A22 等）为任意性别或无角鹿。禁止猎取小叉角雄鹿（spike）和带斑点幼鹿。每人每年最多 2 张鹿标签。",
+    "tagFees": [
+      {
+        "nameZh": "第一张鹿标签 / 抽签申请",
+        "nameEn": "First-Deer Tag / Drawing Application",
+        "residentFee": 42.38,
+        "nonresidentFee": 377.35
+      },
+      {
+        "nameZh": "第二张鹿标签 / 抽签申请",
+        "nameEn": "Second-Deer Tag / Drawing Application",
+        "residentFee": 52.92,
+        "nonresidentFee": 377.35
+      }
+    ],
+    "zoneLayer": "deer",
+    "sources": [
+      {
+        "label": "CDFW Deer Hunting",
+        "url": "https://wildlife.ca.gov/Hunting/Deer",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "CDFW 2026-2027 Mammal Hunting Regulations（2026 Deer Hunts 表，第 66–71 页）",
+        "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=202568&inline",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "CDFW 2026 Big Game Hunting Digest",
+        "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=200602&inline",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "CDFW Big Game Hunting Tags（抽签、积分、FAQ）",
+        "url": "https://wildlife.ca.gov/Licensing/Hunting/Big-Game",
+        "accessed": "2026-12-10"
+      }
+    ],
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "speciesId": "elk",
+    "status": "open",
+    "access": [
+      "draw",
+      "landowner",
+      "auction-raffle"
+    ],
+    "summaryZh": "加州有罗斯福马鹿（西北部）、落基山马鹿（东北部与 Tehachapi）和加州特有的图勒马鹿（中部海岸、Owens Valley、Grizzly Island 等）。公共标签只能通过大型猎物抽签获得，每人每年 1 份申请、只填 1 个志愿；全州每年只抽出 1 名非居民。另有私人土地 PLM 标签、SHARE 项目和最多 3 张筹款（拍卖/抽奖）标签。猎获须立即报告，未猎获者猎季结束后一周内报告；CDFW 为加州猎获的马鹿免费做 CWD 检测。",
+    "seasonsZh": "2026 年猎期按猎区与时段划分，最早 8 月（Grizzly Island 8/11 起），最晚到次年 1 月 3 日（Fort Hunter Liggett）：\n- **罗斯福马鹿**：Marble Mountains、Northwestern、Siskiyou 等，9 月为主（Siskiyou 公鹿 10/7–10/18）\n- **落基山马鹿**：Northeastern 公鹿 9/16–9/27、无角 11/11–11/22；Tehachapi 9/5–10/4\n- **图勒马鹿**：Owens Valley 各区（Bishop、Independence、Lone Pine、Tinemaha、Whitney 等）9–11 月分多个时段；Central Coast、La Panza、Gabilan 一般方法 10–12 月（Central Coast、La Panza 弓猎 9 月）；Grizzly Island 8–9 月分多个短时段\n- 另有弓猎、前装枪、学徒等专项猎。",
+    "bagLimitZh": "每张标签 1 头，按猎区规定为公鹿（bull）、小公鹿（spike bull）、无角（antlerless）或任意性别。每人每年 1 张（PLM 标签除外）。",
+    "tagFees": [
+      {
+        "nameZh": "抽签申请",
+        "nameEn": "Elk Tag Drawing Application",
+        "residentFee": 8.38,
+        "nonresidentFee": 8.38
+      },
+      {
+        "nameZh": "马鹿标签（中签后）",
+        "nameEn": "Elk Tag",
+        "residentFee": 610.2,
+        "nonresidentFee": 1871.8
+      }
+    ],
+    "zoneLayer": "elk",
+    "sources": [
+      {
+        "label": "CDFW Elk Hunting",
+        "url": "https://wildlife.ca.gov/Hunting/Elk",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "CDFW 2026-2027 Mammal Hunting Regulations（2026 Elk Hunts 表，第 85–88 页）",
+        "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=202568&inline",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "CDFW 2026 Big Game Hunting Digest",
+        "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=200602&inline",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "CDFW Big Game Hunting Tags（抽签、积分、FAQ）",
+        "url": "https://wildlife.ca.gov/Licensing/Hunting/Big-Game",
+        "accessed": "2026-12-10"
+      }
+    ],
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "speciesId": "pronghorn",
+    "status": "open",
+    "access": [
+      "draw",
+      "landowner",
+      "auction-raffle"
+    ],
+    "summaryZh": "加州叉角羚只在东北部（Siskiyou、Modoc、Lassen 等县）的 6 个猎区开放，公共标签全部通过大型猎物抽签，2026 年合计 116 张（一般方法 98、弓猎 8、学徒 10）。12 岁以上持执照即可申请，每人每年 1 份、只填 1 个志愿；全州每年只抽出 1 名非居民。另有 PLM 私人土地标签和至少 1 张筹款标签。",
+    "seasonsZh": "2026 年：\n- **弓猎**（Zone 2、4、5、6，公羚）：8/8–8/16\n- **一般方法**（Zone 1 Mount Dome、2 Clear Lake、3 Likely Tables、4 Lassen、5 Big Valley、6 Surprise Valley，公羚）：8/22–8/30；Zone 4 Lassen 第 2 时段 9/5–9/13\n- **学徒猎**（Zone 4、5、6，任意性别）：8/22–8/30",
+    "bagLimitZh": "每张标签 1 头；一般方法与弓猎为公羚（buck），学徒猎为任意性别。每人每年 1 张（PLM 标签除外）。",
+    "tagFees": [
+      {
+        "nameZh": "抽签申请",
+        "nameEn": "Pronghorn Tag Drawing Application",
+        "residentFee": 8.38,
+        "nonresidentFee": 8.38
+      },
+      {
+        "nameZh": "叉角羚标签（中签后）",
+        "nameEn": "Pronghorn Antelope Tag",
+        "residentFee": 205.77,
+        "nonresidentFee": 628.85
+      }
+    ],
+    "zoneLayer": "pronghorn",
+    "sources": [
+      {
+        "label": "CDFW Pronghorn Hunting",
+        "url": "https://wildlife.ca.gov/Hunting/Pronghorn",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "CDFW 2026-2027 Mammal Hunting Regulations（2026 Pronghorn Antelope Hunts，第 94 页）",
+        "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=202568&inline",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "CDFW 2026 Big Game Hunting Digest",
+        "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=200602&inline",
+        "accessed": "2026-12-10"
+      }
+    ],
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "speciesId": "desert-bighorn-sheep",
+    "status": "open",
+    "access": [
+      "draw",
+      "auction-raffle"
+    ],
+    "summaryZh": "加州只开放沙漠大角羊（Nelson bighorn），猎区集中在 San Bernardino、Riverside、Inyo 县的荒漠山脉以及 Mono 县的 White Mountains。2026 年新增 Zone 11–13（中部莫哈维沙漠），全州公共标签由 27 张增至 30 张。16 岁以上可申请，不能组队；通过抽签获得过加州大角羊标签者终身不得再申请；全州每年只抽出 1 名非居民。另有开放区/单区筹款标签。濒危的内华达山脉大角羊不可猎。",
+    "seasonsZh": "2026–27 年：\n- Zone 1–4、6、8、9、11–13：12/5–2/7\n- Zone 5 San Gorgonio：12/19–2/21\n- Zone 7 White Mountains：第 1 时段 8/15–9/27，第 2 时段 1/2–2/7\n- Zone 10 Newberry/Rodman/Ord：第 1 时段 12/5–1/2，第 2 时段 1/3–2/7",
+    "bagLimitZh": "每张标签 1 头成熟公羊：从侧面 90° 观察，至少一只角的角尖超过「角基前缘经眼睛后缘向下」的直线。猎获后 48 小时内须向 CDFW 出示并对羊角做永久标记。",
+    "tagFees": [
+      {
+        "nameZh": "抽签申请",
+        "nameEn": "Bighorn Sheep Tag Drawing Application",
+        "residentFee": 8.38,
+        "nonresidentFee": 8.38
+      },
+      {
+        "nameZh": "大角羊标签（中签后）",
+        "nameEn": "Bighorn Sheep Tag",
+        "residentFee": 558.5,
+        "nonresidentFee": 2072.75
+      }
+    ],
+    "zoneLayer": "bighorn-sheep",
+    "sources": [
+      {
+        "label": "CDFW Bighorn Sheep Hunting（2026 猎区与日期）",
+        "url": "https://wildlife.ca.gov/Hunting/Bighorn-Sheep",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "CDFW 2026-2027 Mammal Hunting Regulations（Bighorn Sheep，第 95–99 页及 What's New）",
+        "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=202568&inline",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "CDFW Big Game Hunting Tags（抽签、积分、FAQ）",
+        "url": "https://wildlife.ca.gov/Licensing/Hunting/Big-Game",
+        "accessed": "2026-12-10"
+      }
+    ],
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "speciesId": "black-bear",
+    "status": "open",
+    "access": [
+      "otc-quota"
+    ],
+    "summaryZh": "熊标签无需抽签，12 岁以上持执照者可直接购买；据 CDFW 熊狩猎页面，2026-27 年起每人每执照年可买 2 张（部分 CDFW 页面仍写 1 张），每天限猎 1 头。熊季在全州达到 1,700 头报告猎获量时提前关闭（截至 2026-12-07 已报告 1,142 头）。2026 年起东北部熊保护区（Northeastern BCR）首次开放。禁止用猎犬和饵料；猎获须由 CDFW 人员验证标签，并在 10 天内交头骨（拔取前臼齿）。",
+    "seasonsZh": "2026 年：\n- **弓猎**（所有熊猎区）：8/15–9/6\n- **一般季**：在 A、B、C、D、X8、X9A、X9B、X10、X12 鹿区随一般鹿季同时开放，至 12/27；其余 X 区 10/10–12/27\n- 报告猎获达 1,700 头时提前关闭；每日猎获情况可拨打 (888) 277-6398 查询。",
+    "bagLimitZh": "每天 1 头合法熊，持有上限为每日上限的 2 倍；禁止猎取幼熊（未满 1 岁或不足 50 磅）及带幼崽的母熊。",
+    "tagFees": [
+      {
+        "nameZh": "熊标签",
+        "nameEn": "Bear Tag",
+        "residentFee": 62.9,
+        "nonresidentFee": 397.6
+      }
+    ],
+    "zoneLayer": "bear",
+    "sources": [
+      {
+        "label": "CDFW Bear Hunting（2026 季节、标签与猎获统计）",
+        "url": "https://wildlife.ca.gov/Hunting/Bear",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "CDFW 2026-2027 Mammal Hunting Regulations（Bear Hunting，第 100–103 页及 What's New）",
+        "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=202568&inline",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "CDFW Hunting Tag Reporting（收获报告要求）",
+        "url": "https://wildlife.ca.gov/Licensing/Hunting/Tag-Reporting",
+        "accessed": "2026-12-10"
+      }
+    ],
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "speciesId": "wild-pig",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "野猪在加州属于外来狩猎哺乳动物（exotic game mammal），全年开放、不限数量，只需狩猎执照（年度或两日非居民执照均可）加野猪验证，猎获后无需挂标签，但须随身携带执照和验证。近三年（LY2022–LY2024）平均报告猎获最多的县依次为 Monterey、San Luis Obispo、Kern、Tehama、Mendocino。CDFW 另有 SHARE 私人土地开放项目和 Cañada de los Osos 生态保护区学徒猎等机会。",
+    "seasonsZh": "全年开放（执照年 7 月 1 日至次年 6 月 30 日）；狩猎时间为日出前半小时至日落后半小时。",
+    "bagLimitZh": "无每日及持有上限。执照年结束后 60 天内须按月份和县报告猎获数量。合法方法为弓箭、中心发火步枪/手枪、独头弹霰弹枪及 .40 口径以上前装枪等（须无铅弹）；刀和矛不合法。每人最多用 3 条猎犬（鹿季开放区域限 1 条）。",
+    "tagFees": [
+      {
+        "nameZh": "野猪验证",
+        "nameEn": "Wild Pig Validation",
+        "residentFee": 28.34,
+        "nonresidentFee": 101.26
+      }
+    ],
+    "sources": [
+      {
+        "label": "CDFW Wild Pig Hunting",
+        "url": "https://wildlife.ca.gov/Hunting/Wild-Pig",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "CDFW 2026-2027 Mammal Hunting Regulations（Wild Pig/Exotic Game Mammals，第 106–108 页）",
+        "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=202568&inline",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "CDFW 狩猎执照项目与费用（2026-27，有效期 2026-07-01 至 2027-06-30）",
+        "url": "https://wildlife.ca.gov/Licensing/Hunting/Items",
+        "accessed": "2026-12-10"
+      }
+    ],
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "speciesId": "cottontail-rabbit",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "棉尾兔属于加州的「常驻小型猎物」（resident small game），只需狩猎执照，无需标签或验证。全州开放，但 San Joaquin 县 Stockton 与 Tracy 之间的指定区域禁止猎棉尾兔和灌丛兔（保护濒危的河岸灌丛兔）。可用霰弹枪、弓箭、气枪、猎鹰，以及步枪/手枪（洛杉矶县除外），可用猎犬（含追逐犬）。",
+    "seasonsZh": "2026-27：一般季 7/1–1/31（法规为 7 月 1 日至 1 月最后一个星期日）；仅限猎鹰 2/1–3/21。狩猎时间为日出前半小时至日落后半小时。",
+    "bagLimitZh": "棉尾兔、灌丛兔、侏儒兔和白靴兔合计每天 5 只，持有 10 只。",
+    "sources": [
+      {
+        "label": "CDFW Small Game Mammal Hunting（2026-27 季节与上限）",
+        "url": "https://wildlife.ca.gov/Hunting/Small-Game",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "CDFW 2026-2027 Mammal Hunting Regulations（Resident Small Game，T14 §308–311，第 104–105 页）",
+        "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=202568&inline",
+        "accessed": "2026-12-10"
+      }
+    ],
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "speciesId": "brush-rabbit",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "灌丛兔与棉尾兔同属加州常驻小型猎物，规则相同，只需狩猎执照。它们几乎不离开茂密灌丛，常在晨昏于灌丛边缘出没。San Joaquin 县 Stockton–Tracy 之间的指定区域禁止猎取，以保护濒危的河岸灌丛兔亚种。",
+    "seasonsZh": "2026-27：一般季 7/1–1/31；仅限猎鹰 2/1–3/21。",
+    "bagLimitZh": "与棉尾兔、侏儒兔、白靴兔合计每天 5 只，持有 10 只。",
+    "sources": [
+      {
+        "label": "CDFW Small Game Mammal Hunting",
+        "url": "https://wildlife.ca.gov/Hunting/Small-Game",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "CDFW 2026-2027 Mammal Hunting Regulations（T14 §308）",
+        "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=202568&inline",
+        "accessed": "2026-12-10"
+      }
+    ],
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "speciesId": "snowshoe-hare",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "白靴兔（法规称 varying hare）在加州与棉尾兔适用同一猎季和合计上限，只需狩猎执照。它们仅分布于北部和内华达山脉的高海拔针叶林，数量有限。",
+    "seasonsZh": "2026-27：一般季 7/1–1/31；仅限猎鹰 2/1–3/21。",
+    "bagLimitZh": "与棉尾兔、灌丛兔、侏儒兔合计每天 5 只，持有 10 只。",
+    "sources": [
+      {
+        "label": "CDFW Small Game Mammal Hunting（Rabbits & Varying Hare）",
+        "url": "https://wildlife.ca.gov/Hunting/Small-Game",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "CDFW 2026-2027 Mammal Hunting Regulations（T14 §308）",
+        "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=202568&inline",
+        "accessed": "2026-12-10"
+      }
+    ],
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "speciesId": "jackrabbit",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "黑尾和白尾长耳大野兔在加州全年开放、不限数量，只需狩猎执照，是荒漠和农区常见的练枪对象。用枪时同样必须使用无铅弹。",
+    "seasonsZh": "全州全年开放；狩猎时间为日出前半小时至日落后半小时。",
+    "bagLimitZh": "无每日及持有上限。",
+    "sources": [
+      {
+        "label": "CDFW Small Game Mammal Hunting",
+        "url": "https://wildlife.ca.gov/Hunting/Small-Game",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "CDFW 2026-2027 Mammal Hunting Regulations（T14 §309）",
+        "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=202568&inline",
+        "accessed": "2026-12-10"
+      }
+    ],
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "speciesId": "tree-squirrel",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "树松鼠（西部灰松鼠、道格拉斯松鼠及外来的狐松鼠等）只在法规（T14 §307）列出的县开放，涵盖北加州、湾区、中部海岸、中央谷地和内华达山脉各县及 Kern 县 I-5 以东；洛杉矶、橙县、圣地亚哥、河滨、圣贝纳迪诺、文图拉、圣巴巴拉、Imperial、Inyo、Mono、旧金山等县没有猎季。只需狩猎执照。",
+    "seasonsZh": "2026-27：一般季 9/12–1/31（法规为 9 月第二个星期六至 1 月最后一个星期日）；部分县另有仅限弓箭/猎鹰季 8/1–9/11。",
+    "bagLimitZh": "每天 4 只，持有 4 只。",
+    "sources": [
+      {
+        "label": "CDFW Small Game Mammal Hunting（Tree Squirrel，含猎区图）",
+        "url": "https://wildlife.ca.gov/Hunting/Small-Game",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "CDFW 2026-2027 Mammal Hunting Regulations（T14 §307）",
+        "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=202568&inline",
+        "accessed": "2026-12-10"
+      }
+    ],
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "speciesId": "coyote",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "郊狼在加州属于非狩猎哺乳动物（nongame），全年可猎、不限数量，只需狩猎执照。允许使用电子诱叫器；夜猎须遵守 T14 §474 的区域限制（私人土地上夜猎须为土地所有人或持书面夜间许可）。法律禁止为猎取非狩猎哺乳动物举办设奖比赛（郊狼比赛）。必须使用无铅弹。",
+    "seasonsZh": "全年开放。",
+    "bagLimitZh": "不限数量。",
+    "sources": [
+      {
+        "label": "CDFW 2026-2027 Mammal Hunting Regulations（Nongame Animals，T14 §472–475，第 109–110 页）",
+        "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=202568&inline",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "CDFW Nongame and Furbearer Hunting",
+        "url": "https://wildlife.ca.gov/Hunting/Nongame-Furbearers",
+        "accessed": "2026-12-10"
+      }
+    ],
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "speciesId": "raccoon",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "浣熊属于毛皮动物，持狩猎执照即可在猎季内猎取，可用猎犬。夜间猎浣熊只能使用 .22 口径（含）以下边缘发火步枪/手枪或 BB 号及更小霰弹的霰弹枪。此处仅指持狩猎执照的狩猎；诱捕（trapping）另需诱捕执照并受其他法规约束。",
+    "seasonsZh": "2026-27：Imperial 县及 Riverside、San Bernardino 县东南部 7/1–3/31；全州其余地区 11/16–3/31。",
+    "bagLimitZh": "不限数量。",
+    "sources": [
+      {
+        "label": "CDFW Nongame and Furbearer Hunting（2026-27 季节）",
+        "url": "https://wildlife.ca.gov/Hunting/Nongame-Furbearers",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "T14 CCR §464 Raccoon（Cornell LII）",
+        "url": "https://www.law.cornell.edu/regulations/california/14-CCR-464",
+        "accessed": "2026-12-10"
+      }
+    ],
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "speciesId": "gray-fox",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "按现行法规 T14 §461(b)，灰狐可在冬季持狩猎执照猎取、不限数量。注意：CDFW 2026-27「Nongame and Furbearer」网页的季节表只列出浣熊、未列灰狐，两处信息不一致，出猎前请向 CDFW 确认。赤狐、沙漠敏狐任何时候都禁止猎取（T14 §460），务必准确辨认。",
+    "seasonsZh": "T14 §461(b)：11 月 24 日至 2 月最后一天，全州。",
+    "bagLimitZh": "不限数量（T14 §461(b)）。",
+    "sources": [
+      {
+        "label": "T14 CCR §461 Badger and Gray Fox（Cornell LII）",
+        "url": "https://www.law.cornell.edu/regulations/california/14-CCR-461",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "CDFW Nongame and Furbearer Hunting（2026-27 季节表未列灰狐）",
+        "url": "https://wildlife.ca.gov/Hunting/Nongame-Furbearers",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "CDFW 2026-2027 Mammal Hunting Regulations（Use of Dogs，T14 §265）",
+        "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=202568&inline",
+        "accessed": "2026-12-10"
+      }
+    ],
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "speciesId": "american-badger",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "按现行法规 T14 §461(a)，美洲獾可在冬季持狩猎执照猎取、不限数量。注意：CDFW 2026-27「Nongame and Furbearer」网页的季节表未列美洲獾，出猎前请向 CDFW 确认。",
+    "seasonsZh": "T14 §461(a)：11 月 16 日至 2 月最后一天，全州。",
+    "bagLimitZh": "不限数量（T14 §461(a)）。",
+    "sources": [
+      {
+        "label": "T14 CCR §461 Badger and Gray Fox（Cornell LII）",
+        "url": "https://www.law.cornell.edu/regulations/california/14-CCR-461",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "CDFW Nongame and Furbearer Hunting（2026-27 季节表未列美洲獾）",
+        "url": "https://wildlife.ca.gov/Hunting/Nongame-Furbearers",
+        "accessed": "2026-12-10"
+      }
+    ],
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "speciesId": "axis-deer",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "白斑鹿在加州法规中属于非狩猎哺乳动物（与黇鹿、水鹿、梅花鹿同列，T14 §472(b)），只需狩猎执照、无需任何标签，任意性别、不限数量。只能在一般鹿季期间、或在有授权鹿/马鹿/叉角羚猎季开放的土地上猎取，须白天狩猎并使用大型猎物合法武器（T14 §353）及无铅弹。加州野外是否有稳定的白斑鹿种群本数据未核实。",
+    "seasonsZh": "与一般鹿季同时，或在授权的鹿、马鹿、叉角羚猎季开放的土地上；日出前半小时至日落后半小时。",
+    "bagLimitZh": "不限数量；不得只取头、皮或角而浪费可食用的肉。",
+    "sources": [
+      {
+        "label": "CDFW 2026-2027 Mammal Hunting Regulations（Nongame Animals，T14 §472(b)、§474(c)，第 109–110 页）",
+        "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=202568&inline",
+        "accessed": "2026-12-10"
+      }
+    ],
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "speciesId": "aoudad",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "蛮羊在加州法规中属于非狩猎哺乳动物（与摩弗伦羊、塔尔羊、野化山羊同列，T14 §472(c)），全年可猎、只需狩猎执照。须白天狩猎，并使用大型猎物合法武器（T14 §353）及无铅弹。加州野外是否有稳定的蛮羊种群本数据未核实。",
+    "seasonsZh": "全年开放；日出前半小时至日落后半小时。",
+    "bagLimitZh": "法规未设上限。",
+    "sources": [
+      {
+        "label": "CDFW 2026-2027 Mammal Hunting Regulations（Nongame Animals，T14 §472(c)、§474(c)，第 109–110 页）",
+        "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=202568&inline",
+        "accessed": "2026-12-10"
+      }
+    ],
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "speciesId": "mountain-lion",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "1990 年第 117 号提案通过后，美洲狮在加州成为「特别保护哺乳动物」（FGC §4800），禁止狩猎；未经 CDFW 许可持有、运输、进口或出售其任何部位（包括皮张和标本）也属违法。只有在牲畜/宠物受害后申请的有害动物防治许可（FGC §4802）或危及公共安全时，才可依法处置。",
+    "sources": [
+      {
+        "label": "CDFW Mountain Lion（法律地位与 Proposition 117）",
+        "url": "https://wildlife.ca.gov/Conservation/Mammals/Mountain-Lion",
+        "accessed": "2026-12-10"
+      }
+    ],
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "speciesId": "bobcat",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "AB 1254（2019 年 10 月通过）规定猎捕短尾猫违法（FGC §4155 Bobcat Protection Act / §4156），自 2020 年 1 月 1 日起全面禁止狩猎和诱捕，仅可依 CDFW 签发的有害动物防治许可处理。CDFW 须先完成短尾猫保护与管理计划，才可能重新考虑开放狩猎。",
+    "sources": [
+      {
+        "label": "CDFW Bobcat（AB 1254 与相关法规）",
+        "url": "https://wildlife.ca.gov/Conservation/Mammals/Bobcat",
+        "accessed": "2026-12-10"
+      },
+      {
+        "label": "CDFW Nongame and Furbearer Hunting（自 2020 年起禁猎）",
+        "url": "https://wildlife.ca.gov/Hunting/Nongame-Furbearers",
+        "accessed": "2026-12-10"
+      }
+    ],
+    "verifiedAt": "2026-12-10"
+  }
+]

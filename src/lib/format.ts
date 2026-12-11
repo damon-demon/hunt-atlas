@@ -1,0 +1,64 @@
+import type { AccessType, BusinessType, Weapon } from '../types';
+
+export const weaponZh: Record<Weapon, string> = {
+  general: '通用',
+  archery: '弓',
+  muzzleloader: '前膛枪',
+  shotgun: '霰弹枪',
+  rifle: '步枪',
+  apprentice: '学徒',
+  'mobility-impaired': '行动不便',
+  other: '其他',
+};
+
+export const accessZh: Record<AccessType, string> = {
+  draw: '抽签',
+  otc: '直接购买',
+  'otc-quota': '限量直购',
+  landowner: '土地主',
+  'auction-raffle': '拍卖/抽奖',
+};
+
+export const businessZh: Record<BusinessType, string> = {
+  guide: 'Guide 向导',
+  taxidermist: '标本师',
+  butcher: '肉类加工',
+};
+
+/** Pin colors validated for CVD separation (dataviz validator). Letters are the secondary encoding. */
+export const businessColor: Record<BusinessType, string> = {
+  guide: '#0F8F6A',
+  taxidermist: '#4A55C9',
+  butcher: '#D0462B',
+};
+export const businessLetter: Record<BusinessType, string> = { guide: 'G', taxidermist: 'T', butcher: 'B' };
+
+export const metricZh = { odds: '抽中概率', success: '成功率', quality: '猎物质量' } as const;
+
+export const pct = (n: number | undefined, digits = 0) => (n === undefined ? '—' : `${(n * 100).toFixed(digits)}%`);
+export const num = (n: number | undefined) => (n === undefined ? '—' : n.toLocaleString('en-US'));
+export const usd = (n: number | undefined) =>
+  n === undefined ? '—' : `$${n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+
+export function daysUntil(date: string, today = new Date()): number {
+  const t = new Date(today.getFullYear(), today.getMonth(), today.getDate()).getTime();
+  const [y, m, d] = date.split('-').map(Number);
+  return Math.round((new Date(y, m - 1, d).getTime() - t) / 86_400_000);
+}
+
+/** Sequential single-hue ramp (ochre/contour brown), light -> dark, for scores 0..100. */
+export const SCORE_RAMP = ['#F4E9D8', '#E6CBA4', '#D3A46C', '#B3773E', '#7E4A1E'];
+export const NO_DATA_FILL = '#E3E6E1';
+export function scoreColor(score: number | undefined): string {
+  if (score === undefined) return NO_DATA_FILL;
+  const i = Math.min(SCORE_RAMP.length - 1, Math.floor(score / (100 / SCORE_RAMP.length)));
+  return SCORE_RAMP[i];
+}
+
+/** Short label for a hunt: official code, else zone (or "多区" when it spans many zones). */
+export function huntLabel(h: { huntCode?: string; zoneIds: string[]; state: string }): string {
+  if (h.huntCode) return h.huntCode;
+  if (h.zoneIds.length === 0) return '全州';
+  if (h.zoneIds.length > 2) return '多区';
+  return h.zoneIds.join(', ');
+}
