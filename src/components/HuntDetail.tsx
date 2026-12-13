@@ -21,6 +21,7 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, onSele
   const h = s.hunt;
   const wished = planner.wishlist.includes(h.id);
   const d = h.draw;
+  const usesPoints = !!d && ((d.byPoints?.length ?? 0) > 0 || d.minPointsDrawn !== undefined);
 
   return (
     <article className="detail" aria-labelledby="detail-title">
@@ -57,9 +58,11 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, onSele
           <span className="m-note">
             {h.access !== 'draw'
               ? '不用抽签'
-              : d
-                ? `按你的 ${points ?? 0} 分 · ${d.year} 年数据${d.minPointsDrawn !== undefined ? ` · 最低中签 ${d.minPointsDrawn} 分` : ''}`
-                : '暂无抽签数据'}
+              : d && !usesPoints
+                ? `随机抽签，不看积分 · 单次申请的中签率 · ${d.year} 年${d.applicants !== undefined ? ` ${num(d.applicants)} 份申请` : ''}${d.tags !== undefined ? `、${num(d.tags)} 个名额` : ''}`
+                : d
+                  ? `按你的 ${points ?? 0} 分 · ${d.year} 年数据${d.minPointsDrawn !== undefined ? ` · 最低中签 ${d.minPointsDrawn} 分` : ''}`
+                  : '暂无抽签数据'}
           </span>
         </div>
         {s.raw.perHunter !== undefined ? (
@@ -88,7 +91,7 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, onSele
       </div>
 
       {d?.byPoints && d.byPoints.length > 0 && <PointsChart draw={d} myPoints={points} />}
-      {d && h.access === 'draw' && <CreepPanel hunt={h} points={points ?? 0} />}
+      {d && h.access === 'draw' && usesPoints && <CreepPanel hunt={h} points={points ?? 0} />}
       {d?.noteZh && <p className="note">{d.noteZh}</p>}
       {h.harvest?.noteZh && <p className="note">{h.harvest.noteZh}</p>}
       {h.publicLandZh && (
