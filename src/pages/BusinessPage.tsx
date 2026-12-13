@@ -3,7 +3,7 @@ import { businessById, businesses, speciesById } from '../data';
 import { Empty, Sources } from '../components/bits';
 import { Nearby } from '../components/Nearby';
 import { ZoneMap } from '../components/ZoneMap';
-import { businessColor, businessLetter, businessZh } from '../lib/format';
+import { businessColor, businessLetter, businessZh, mapsSearchUrl } from '../lib/format';
 
 export function BusinessPage() {
   const { id = '' } = useParams();
@@ -33,7 +33,18 @@ export function BusinessPage() {
           {b.descriptionZh && <p className="lede-sm">{b.descriptionZh}</p>}
           <dl className="kv">
             {b.phone && (<><dt>电话</dt><dd><a href={`tel:${b.phone}`}>{b.phone}</a></dd></>)}
-            {b.website && (<><dt>网站</dt><dd><a href={b.website} target="_blank" rel="noreferrer">{b.website.replace(/^https?:\/\//, '')}</a></dd></>)}
+            <dt>网站</dt>
+            <dd>
+              {b.website ? (
+                <a href={b.website} target="_blank" rel="noreferrer">{b.website.replace(/^https?:\/\//, '')}</a>
+              ) : (
+                <span className="muted">还没找到官网</span>
+              )}
+            </dd>
+            <dt>查找</dt>
+            <dd>
+              <a href={mapsSearchUrl(b.name, b.city)} target="_blank" rel="noreferrer">在 Google 地图搜索（看评价、营业时间）→</a>
+            </dd>
             {b.licenseNo && (<><dt>执照号</dt><dd>{b.licenseNo}</dd></>)}
             {b.speciesIds && b.speciesIds.length > 0 && (
               <><dt>物种</dt><dd>{b.speciesIds.map((s) => <Link key={s} to={`/species/${s}/CA`} className="chip">{speciesById.get(s)?.nameZh ?? s}</Link>)}</dd></>

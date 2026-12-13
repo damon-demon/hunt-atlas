@@ -10,6 +10,7 @@ export interface PlannerState {
   wishlist: string[]; // hunt ids
   notes: Record<string, string>; // hunt id -> note
   weights: Weights;
+  myRatings: Record<string, number>; // species id -> my own eating rating 1–5
 }
 
 const KEY = 'hunt-atlas:planner:v1';
@@ -21,6 +22,7 @@ const initial: PlannerState = {
   wishlist: [],
   notes: {},
   weights: DEFAULT_WEIGHTS,
+  myRatings: {},
 };
 
 function load(): PlannerState {
@@ -65,6 +67,13 @@ export const plannerActions = {
     })),
   setNote: (huntId: string, note: string) => setPlanner((s) => ({ ...s, notes: { ...s.notes, [huntId]: note } })),
   setWeights: (weights: Weights) => setPlanner((s) => ({ ...s, weights })),
+  setMyRating: (speciesId: string, rating: number | undefined) =>
+    setPlanner((s) => {
+      const myRatings = { ...s.myRatings };
+      if (rating === undefined) delete myRatings[speciesId];
+      else myRatings[speciesId] = Math.max(1, Math.min(5, Math.round(rating)));
+      return { ...s, myRatings };
+    }),
   setResidency: (residency: PlannerState['residency']) => setPlanner((s) => ({ ...s, residency })),
   exportJson: () => JSON.stringify(state, null, 2),
   importJson: (text: string) => {

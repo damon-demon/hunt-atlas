@@ -1,0 +1,7 @@
+declare module 'virtual:eating-ratings' {
+  /** speciesId → eating rating 0–5 (built from src/data/eating/*.json by vite.config.ts). */
+  const ratings: Record<string, number>;
+  export default ratings;
+  /** Species whose rating is inferred from relatives / diet. */
+  export const inferred: string[];
+}

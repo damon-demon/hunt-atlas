@@ -43,6 +43,18 @@ export function Nearby({
                       <Link to={`/business/${item.id}`}>{item.name}</Link>
                       <small>
                         {item.city} · 约 {Math.round(miles)} 英里
+                        {item.website && (
+                          <>
+                            {' · '}
+                            <a href={item.website} target="_blank" rel="noreferrer">官网</a>
+                          </>
+                        )}
+                        {item.phone && (
+                          <>
+                            {' · '}
+                            <a href={`tel:${item.phone}`}>{item.phone}</a>
+                          </>
+                        )}
                       </small>
                     </li>
                   ))}

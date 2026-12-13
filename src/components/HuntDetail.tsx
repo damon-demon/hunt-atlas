@@ -3,6 +3,7 @@ import type { ScoredHunt } from '../lib/scoring';
 import { accessZh, huntLabel, num, pct, scoreColor, weaponZh } from '../lib/format';
 import { plannerActions, usePlanner } from '../lib/planner';
 import { PointsChart } from './PointsChart';
+import { CreepPanel } from './CreepPanel';
 import { Nearby } from './Nearby';
 import { Sources } from './bits';
 
@@ -76,6 +77,7 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, onSele
       </div>
 
       {d?.byPoints && d.byPoints.length > 0 && <PointsChart draw={d} myPoints={points} />}
+      {d && h.access === 'draw' && <CreepPanel hunt={h} points={points ?? 0} />}
       {d?.noteZh && <p className="note">{d.noteZh}</p>}
       {h.harvest?.noteZh && <p className="note">{h.harvest.noteZh}</p>}
       {h.publicLandZh && (

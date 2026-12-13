@@ -1,16 +1,38 @@
+import { useEffect, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router';
-import { categories, huntsFor, speciesById, stateByCode, stateSpecies } from '../data';
+import type { Eating } from '../types';
+import { categories, coveredStatesFor, eatingRating, huntsFor, loadEating, membersOf, speciesById, stateByCode, stateSpeciesFor } from '../data';
+import { SpeciesCard } from '../components/SpeciesCard';
+import { EatingSection } from '../components/Eating';
+import { StateNotes } from '../components/StateNotes';
 import { UsMap } from '../components/UsMap';
 import { Chip, Empty } from '../components/bits';
 import { accessZh } from '../lib/format';
 
+function useEating(id: string): Eating | undefined {
+  const [e, setE] = useState<Eating>();
+  useEffect(() => {
+    let live = true;
+    loadEating(id).then((x) => {
+      if (live) setE(x);
+    });
+    return () => {
+      live = false;
+    };
+  }, [id]);
+  return e?.speciesId === id ? e : undefined;
+}
+
 export function SpeciesPage() {
   const { id = '' } = useParams();
   const navigate = useNavigate();
+  const eating = useEating(id);
   const s = speciesById.get(id);
   if (!s) return <Empty title="没有这个物种">换一个试试：<Link to="/">返回物种列表</Link></Empty>;
   const cat = categories.find((c) => c.id === s.category);
-  const coveredEntries = [...stateSpecies.entries()].filter(([, m]) => m.has(s.id)).map(([code, m]) => ({ code, ss: m.get(s.id)! }));
+  const coveredEntries = coveredStatesFor(s.id).map((code) => ({ code, ...stateSpeciesFor(s.id, code)! }));
+  const members = membersOf.get(s.id) ?? [];
+  const hub = s.memberOf ? speciesById.get(s.memberOf) : undefined;
   const covered = new Set(coveredEntries.map((e) => e.code));
   const img = s.image && (s.image.url.startsWith('http') ? s.image.url : `${import.meta.env.BASE_URL}${s.image.url}`);
 
@@ -18,6 +40,12 @@ export function SpeciesPage() {
     <article className="species">
       <nav className="crumbs" aria-label="位置">
         <Link to="/">物种</Link> / <span>{cat?.nameZh}</span>
+        {hub && (
+          <>
+            {' / '}
+            <Link to={`/species/${hub.id}`}>{hub.nameZh}</Link>
+          </>
+        )}
       </nav>
       <header className="sp-head">
         <div className="sp-title">
@@ -27,7 +55,18 @@ export function SpeciesPage() {
             {s.nameEn}
             {s.scientificName && <i> · {s.scientificName}</i>}
           </p>
+          {(s.aliasesEn?.length || s.aliasesZh?.length) ? (
+            <p className="sp-aka">
+              也叫：{[...(s.aliasesZh ?? []), ...(s.aliasesEn ?? [])].join(' · ')}
+            </p>
+          ) : null}
           <p className="lede">{s.summaryZh}</p>
+          {s.settings && (
+            <p className={s.settings.includes('wild') ? 'setting-note' : 'setting-note fence'}>
+              <b>{s.settings.includes('wild') ? (s.settings.includes('high-fence') ? '野外种群 + 围栏牧场' : '野外种群') : '仅限围栏牧场'}：</b>
+              {s.settingsNoteZh}
+            </p>
+          )}
         </div>
         {img && (
           <figure className="sp-img">
@@ -42,6 +81,31 @@ export function SpeciesPage() {
         )}
       </header>
 
+      {members.length > 0 && (
+        <section className="panel">
+          <h2>这一组包括（{members.length} 种）</h2>
+          <div className="grid">
+            {members.map((m) => (
+              <SpeciesCard key={m.id} s={m} />
+            ))}
+          </div>
+        </section>
+      )}
+
+      {s.subspecies && s.subspecies.length > 0 && (
+        <section className="panel">
+          <h2>亚种 / 记录类别</h2>
+          <ul className="subsp">
+            {s.subspecies.map((x) => (
+              <li key={x.nameEn}>
+                <b>{x.nameZh}</b> <small>{x.nameEn}</small>
+                {x.rangeZh && <span>{x.rangeZh}</span>}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       <section className="panel">
         <h2>全美哪些州可以打</h2>
         <UsMap
@@ -54,13 +118,15 @@ export function SpeciesPage() {
         {s.usStatesNoteZh && <p className="note">{s.usStatesNoteZh}</p>}
       </section>
 
+      <StateNotes key={s.id} speciesId={s.id} />
+
       <section className="panel">
         <h2>已收录的州</h2>
         {coveredEntries.length === 0 ? (
           <Empty title="还没有收录州级数据">目前只做了加州；其他州会按同样结构陆续补上。</Empty>
         ) : (
           <div className="state-list">
-            {coveredEntries.map(({ code, ss }) => {
+            {coveredEntries.map(({ code, ss, viaGroup }) => {
               const st = stateByCode.get(code);
               const n = huntsFor(s.id, code).length;
               return (
@@ -68,7 +134,10 @@ export function SpeciesPage() {
                   <span className="state-code">{code}</span>
                   <span className="state-main">
                     <b>{st?.nameZh ?? code}</b>
-                    <span>{ss.summaryZh}</span>
+                    <span>
+                      {viaGroup && <small className="via">按{viaGroup.nameZh}统一管理 · </small>}
+                      {ss.summaryZh}
+                    </span>
                   </span>
                   <span className="state-chips">
                     {ss.status === 'prohibited' ? (
@@ -84,6 +153,12 @@ export function SpeciesPage() {
           </div>
         )}
       </section>
+
+      {eating ? (
+        <EatingSection e={eating} speciesId={s.id} />
+      ) : (
+        eatingRating.has(s.id) && <section className="panel eat-loading"><h2>怎么吃</h2><p className="note">正在载入…</p></section>
+      )}
     </article>
   );
 }

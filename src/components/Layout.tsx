@@ -8,7 +8,16 @@ export function Layout() {
   }, [pathname]);
   return (
     <div className="shell">
-      <a className="skip" href="#main">跳到正文</a>
+      <a
+        className="skip"
+        href="#main"
+        onClick={(e) => {
+          e.preventDefault();
+          document.getElementById('main')?.focus();
+        }}
+      >
+        跳到正文
+      </a>
       <header className="top">
         <NavLink to="/" className="brand" aria-label="猎图 首页">
           <span className="brand-zh">猎图</span>
@@ -20,7 +29,7 @@ export function Layout() {
           <NavLink to="/planner">我的规划</NavLink>
         </nav>
       </header>
-      <main id="main">
+      <main id="main" tabIndex={-1}>
         <Outlet />
       </main>
       <footer className="foot">

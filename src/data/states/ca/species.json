@@ -16,13 +16,18 @@
         "nameZh": "第一张鹿标签 / 抽签申请",
         "nameEn": "First-Deer Tag / Drawing Application",
         "residentFee": 42.38,
-        "nonresidentFee": 377.35
+        "nonresidentFee": 377.35,
+        "stage": "buy",
+        "group": "tag"
       },
       {
         "nameZh": "第二张鹿标签 / 抽签申请",
         "nameEn": "Second-Deer Tag / Drawing Application",
         "residentFee": 52.92,
-        "nonresidentFee": 377.35
+        "nonresidentFee": 377.35,
+        "stage": "buy",
+        "group": "tag",
+        "optional": true
       }
     ],
     "zoneLayer": "deer",
@@ -72,13 +77,18 @@
         "nameZh": "第一张鹿标签 / 抽签申请",
         "nameEn": "First-Deer Tag / Drawing Application",
         "residentFee": 42.38,
-        "nonresidentFee": 377.35
+        "nonresidentFee": 377.35,
+        "stage": "buy",
+        "group": "tag"
       },
       {
         "nameZh": "第二张鹿标签 / 抽签申请",
         "nameEn": "Second-Deer Tag / Drawing Application",
         "residentFee": 52.92,
-        "nonresidentFee": 377.35
+        "nonresidentFee": 377.35,
+        "stage": "buy",
+        "group": "tag",
+        "optional": true
       }
     ],
     "zoneLayer": "deer",
@@ -122,13 +132,17 @@
         "nameZh": "抽签申请",
         "nameEn": "Elk Tag Drawing Application",
         "residentFee": 8.38,
-        "nonresidentFee": 8.38
+        "nonresidentFee": 8.38,
+        "stage": "apply",
+        "group": "application"
       },
       {
         "nameZh": "马鹿标签（中签后）",
         "nameEn": "Elk Tag",
         "residentFee": 610.2,
-        "nonresidentFee": 1871.8
+        "nonresidentFee": 1871.8,
+        "stage": "if-drawn",
+        "group": "tag"
       }
     ],
     "zoneLayer": "elk",
@@ -172,13 +186,17 @@
         "nameZh": "抽签申请",
         "nameEn": "Pronghorn Tag Drawing Application",
         "residentFee": 8.38,
-        "nonresidentFee": 8.38
+        "nonresidentFee": 8.38,
+        "stage": "apply",
+        "group": "application"
       },
       {
         "nameZh": "叉角羚标签（中签后）",
         "nameEn": "Pronghorn Antelope Tag",
         "residentFee": 205.77,
-        "nonresidentFee": 628.85
+        "nonresidentFee": 628.85,
+        "stage": "if-drawn",
+        "group": "tag"
       }
     ],
     "zoneLayer": "pronghorn",
@@ -216,13 +234,17 @@
         "nameZh": "抽签申请",
         "nameEn": "Bighorn Sheep Tag Drawing Application",
         "residentFee": 8.38,
-        "nonresidentFee": 8.38
+        "nonresidentFee": 8.38,
+        "stage": "apply",
+        "group": "application"
       },
       {
         "nameZh": "大角羊标签（中签后）",
         "nameEn": "Bighorn Sheep Tag",
         "residentFee": 558.5,
-        "nonresidentFee": 2072.75
+        "nonresidentFee": 2072.75,
+        "stage": "if-drawn",
+        "group": "tag"
       }
     ],
     "zoneLayer": "bighorn-sheep",
@@ -259,7 +281,9 @@
         "nameZh": "熊标签",
         "nameEn": "Bear Tag",
         "residentFee": 62.9,
-        "nonresidentFee": 397.6
+        "nonresidentFee": 397.6,
+        "stage": "buy",
+        "group": "tag"
       }
     ],
     "zoneLayer": "bear",
@@ -296,7 +320,9 @@
         "nameZh": "野猪验证",
         "nameEn": "Wild Pig Validation",
         "residentFee": 28.34,
-        "nonresidentFee": 101.26
+        "nonresidentFee": 101.26,
+        "stage": "buy",
+        "group": "validation"
       }
     ],
     "sources": [
@@ -594,6 +620,96 @@
       {
         "label": "CDFW Nongame and Furbearer Hunting（自 2020 年起禁猎）",
         "url": "https://wildlife.ca.gov/Hunting/Nongame-Furbearers",
+        "accessed": "2026-12-10"
+      }
+    ],
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "speciesId": "sika-deer",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "梅花鹿在加州法规中属于非狩猎哺乳动物（与黇鹿、水鹿、梅花鹿、白斑鹿同列，T14 §472(b)），只需狩猎执照、无需任何标签，任意性别、不限数量。只能在一般鹿季期间、或在有授权鹿/马鹿/叉角羚猎季开放的土地上猎取，须白天狩猎并使用大型猎物合法武器（T14 §353）及无铅弹。加州野外是否有稳定的梅花鹿种群本数据未核实。",
+    "seasonsZh": "与一般鹿季同时，或在授权的鹿、马鹿、叉角羚猎季开放的土地上；日出前半小时至日落后半小时。",
+    "bagLimitZh": "不限数量；不得只取头、皮或角而浪费可食用的肉。",
+    "sources": [
+      {
+        "label": "CDFW 2026-2027 Mammal Hunting Regulations（Nongame Animals，T14 §472(b)、§474(c)、§475(c)，第 109–110 页）",
+        "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=202568&inline",
+        "accessed": "2026-12-10"
+      }
+    ],
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "speciesId": "fallow-deer",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "黇鹿在加州法规中属于非狩猎哺乳动物（与黇鹿、水鹿、梅花鹿、白斑鹿同列，T14 §472(b)），只需狩猎执照、无需任何标签，任意性别、不限数量。只能在一般鹿季期间、或在有授权鹿/马鹿/叉角羚猎季开放的土地上猎取，须白天狩猎并使用大型猎物合法武器（T14 §353）及无铅弹。加州野外是否有稳定的黇鹿种群本数据未核实。",
+    "seasonsZh": "与一般鹿季同时，或在授权的鹿、马鹿、叉角羚猎季开放的土地上；日出前半小时至日落后半小时。",
+    "bagLimitZh": "不限数量；不得只取头、皮或角而浪费可食用的肉。",
+    "sources": [
+      {
+        "label": "CDFW 2026-2027 Mammal Hunting Regulations（Nongame Animals，T14 §472(b)、§474(c)、§475(c)，第 109–110 页）",
+        "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=202568&inline",
+        "accessed": "2026-12-10"
+      }
+    ],
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "speciesId": "sambar-deer",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "水鹿在加州法规中属于非狩猎哺乳动物（与黇鹿、水鹿、梅花鹿、白斑鹿同列，T14 §472(b)），只需狩猎执照、无需任何标签，任意性别、不限数量。只能在一般鹿季期间、或在有授权鹿/马鹿/叉角羚猎季开放的土地上猎取，须白天狩猎并使用大型猎物合法武器（T14 §353）及无铅弹。加州野外是否有稳定的水鹿种群本数据未核实。",
+    "seasonsZh": "与一般鹿季同时，或在授权的鹿、马鹿、叉角羚猎季开放的土地上；日出前半小时至日落后半小时。",
+    "bagLimitZh": "不限数量；不得只取头、皮或角而浪费可食用的肉。",
+    "sources": [
+      {
+        "label": "CDFW 2026-2027 Mammal Hunting Regulations（Nongame Animals，T14 §472(b)、§474(c)、§475(c)，第 109–110 页）",
+        "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=202568&inline",
+        "accessed": "2026-12-10"
+      }
+    ],
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "speciesId": "mouflon-sheep",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "摩弗伦羊在加州法规中属于非狩猎哺乳动物（与蛮羊、摩弗伦羊、塔尔羊、野化山羊同列，T14 §472(c)），全年可猎、只需狩猎执照。须白天狩猎，并使用大型猎物合法武器（T14 §353）及无铅弹。加州野外是否有稳定的摩弗伦羊种群本数据未核实。",
+    "seasonsZh": "全年开放；日出前半小时至日落后半小时。",
+    "bagLimitZh": "法规未设上限。",
+    "sources": [
+      {
+        "label": "CDFW 2026-2027 Mammal Hunting Regulations（Nongame Animals，T14 §472(c)、§474(c)、§475(c)，第 109–110 页）",
+        "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=202568&inline",
+        "accessed": "2026-12-10"
+      }
+    ],
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "speciesId": "feral-goat",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "野化山羊在加州法规中属于非狩猎哺乳动物（与蛮羊、摩弗伦羊、塔尔羊、野化山羊同列，T14 §472(c)），全年可猎、只需狩猎执照。须白天狩猎，并使用大型猎物合法武器（T14 §353）及无铅弹。加州野外是否有稳定的野化山羊种群本数据未核实。",
+    "seasonsZh": "全年开放；日出前半小时至日落后半小时。",
+    "bagLimitZh": "法规未设上限。",
+    "sources": [
+      {
+        "label": "CDFW 2026-2027 Mammal Hunting Regulations（Nongame Animals，T14 §472(c)、§474(c)、§475(c)，第 109–110 页）",
+        "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=202568&inline",
         "accessed": "2026-12-10"
       }
     ],

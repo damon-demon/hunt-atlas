@@ -1,4 +1,5 @@
 import type { Hunt } from '../types';
+import { levelOdds } from './creep';
 
 export interface Weights {
   odds: number;
@@ -15,13 +16,6 @@ export function pointKey(hunt: Pick<Hunt, 'state' | 'zoneLayer' | 'speciesIds'>)
 }
 
 const clamp01 = (n: number) => Math.max(0, Math.min(1, n));
-
-/** Fraction of the level's applicants reached by `tags` points-round tags, given `above` applicants ahead. */
-function prefFraction(above: number, atLevel: number, tags: number): number {
-  if (above >= tags) return 0;
-  if (above + atLevel <= tags) return 1;
-  return (tags - above) / atLevel;
-}
 
 /**
  * Estimated chance of drawing this hunt with `points`, based on the last drawing's stats.
@@ -41,20 +35,16 @@ export function estimateDrawOdds(hunt: Hunt, points: number | undefined): number
   const total = d.applicants ?? rows.reduce((s, r) => s + r.applicants, 0);
 
   if (rows.length > 0 && d.tags !== undefined && total > 0) {
-    const pointsTags = d.tags * (d.preferenceShare ?? 1);
-    const randomTags = d.tags - pointsTags;
-    const above = rows.filter((r) => r.points > p).reduce((s, r) => s + r.applicants, 0);
     const level = rows.find((r) => r.points === p);
-    const atLevel = level?.applicants ?? 0;
-
-    if (d.order === 'random-first') {
-      const rr = Math.min(1, randomTags / total);
-      return clamp01(rr + (1 - rr) * prefFraction(above * (1 - rr), atLevel * (1 - rr), pointsTags));
+    if (d.order !== 'random-first' && level?.drawn !== undefined) {
+      // Simulated/official points-round count at this level, then the random round over everyone left.
+      const pointsTags = d.tags * (d.preferenceShare ?? 1);
+      const remaining = total - Math.min(pointsTags, total);
+      const rr = remaining > 0 ? Math.min(1, (d.tags - pointsTags) / remaining) : 0;
+      const pref = level.drawn / level.applicants;
+      return clamp01(pref + (1 - pref) * rr);
     }
-    const pref = level?.drawn !== undefined ? level.drawn / level.applicants : prefFraction(above, atLevel, pointsTags);
-    const remaining = total - Math.min(pointsTags, total);
-    const rr = remaining > 0 ? Math.min(1, randomTags / remaining) : 0;
-    return clamp01(pref + (1 - pref) * rr);
+    return levelOdds(d, p);
   }
 
   // Legacy: official drawn-per-level table without tag counts.

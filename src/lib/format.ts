@@ -62,3 +62,8 @@ export function huntLabel(h: { huntCode?: string; zoneIds: string[]; state: stri
   if (h.zoneIds.length > 2) return '多区';
   return h.zoneIds.join(', ');
 }
+
+/** Google Maps search link (documented Maps URLs API) for a business by name + city. */
+export function mapsSearchUrl(name: string, city: string, state = 'CA'): string {
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${name} ${city} ${state}`)}`;
+}

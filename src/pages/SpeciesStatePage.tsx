@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router';
-import { businesses, huntsFor, speciesById, stateByCode, stateSpecies } from '../data';
+import { businesses, huntsFor, speciesById, stateByCode, stateSpeciesFor } from '../data';
 import type { AccessType, BusinessType, Weapon } from '../types';
 import { ZoneMap } from '../components/ZoneMap';
 import { HuntTable } from '../components/HuntTable';
@@ -27,7 +27,7 @@ export function SpeciesStatePage() {
 
   const s = speciesById.get(id);
   const st = stateByCode.get(code);
-  const ss = stateSpecies.get(code)?.get(id);
+  const ss = stateSpeciesFor(id, code)?.ss;
   const all = useMemo(() => huntsFor(id, code), [id, code]);
   const layer = ss?.zoneLayer ?? all.find((h) => h.zoneLayer)?.zoneLayer;
   const { data: zones } = useGeo<ZoneProps>(layer ? `${code.toLowerCase()}/${layer}` : undefined);

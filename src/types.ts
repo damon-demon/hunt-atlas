@@ -32,7 +32,8 @@ export type CategoryId =
   | 'waterfowl'
   | 'small-game'
   | 'predators'
-  | 'exotics';
+  | 'exotics'
+  | 'reptiles';
 
 // ---------- src/data/species/<id>.json ----------
 export interface Species {
@@ -43,19 +44,40 @@ export interface Species {
   category: CategoryId;
   group?: string; // sub-group inside a category, e.g. "鹿 Deer", "鸭 Ducks"
   summaryZh: string; // 2-4 sentences: appearance, habits, why hunt it
+  aliasesEn?: string[]; // other common names hunters use, e.g. pronghorn -> ["Antelope", "Pronghorn antelope"]
+  aliasesZh?: string[]; // other Chinese names, e.g. ["美洲羚羊", "羚羊"]
+  // Recognized subspecies / record-book categories (e.g. Boone & Crockett), for display only.
+  subspecies?: { nameZh: string; nameEn: string; rangeZh?: string }[];
   image?: ImageRef;
   // Overview of US states (2-letter codes) where this species can be legally hunted.
   usStates: string[];
   usStatesNoteZh?: string;
+  // Group hub this species belongs to (e.g. mallard -> ducks). The hub's state rules/hunts apply when the species has none of its own.
+  memberOf?: string;
+  // How it can be hunted in the US: wild/free-ranging populations, and/or only inside high-fence (escape-proof) private ranches.
+  settings?: HuntSetting[];
+  settingsNoteZh?: string;
 }
 
 // ---------- src/data/states/<code>/state.json ----------
+export type FeeGroup = 'license' | 'validation' | 'tag' | 'application' | 'access' | 'other';
+
 export interface Fee {
+  id?: string;
   nameZh: string;
   nameEn: string;
   residentFee?: number; // USD
   nonresidentFee?: number;
   noteZh?: string;
+  group?: FeeGroup;
+  /** when you pay it: always (with license), apply (application), if-drawn (only when drawn), buy (over the counter) */
+  stage?: 'always' | 'apply' | 'if-drawn' | 'buy';
+  /** species this item is required for; omit for items that are not species-specific */
+  speciesIds?: string[];
+  /** required base license for every hunter (16+) */
+  required?: boolean;
+  /** not needed for every hunt of this species (special hunt applications, area passes, 2nd tag) */
+  optional?: boolean;
 }
 
 export interface Deadline {
@@ -70,8 +92,20 @@ export interface Deadline {
 export interface Rule {
   id: string;
   titleZh: string;
+  summaryZh?: string; // one-sentence takeaway shown before the details
+  essential?: boolean; // shown in the "before you go" quick facts
   bodyZh: string; // markdown allowed (simple: paragraphs, **bold**, lists)
   url?: string;
+}
+
+export interface PointRow {
+  speciesZh: string; // e.g. "高级鹿区"
+  speciesIds: string[];
+  choices: string; // e.g. "3 个志愿"
+  firstRoundZh: string; // "先积分轮" / "先随机轮"
+  splitZh: string; // "90% 积分 / 10% 随机"
+  nonresidentZh: string; // "不限" / "全州每年 1 名"
+  resetZh: string; // when points reset
 }
 
 export interface StateInfo {
@@ -86,7 +120,10 @@ export interface StateInfo {
   pointSystem: {
     type: 'preference' | 'bonus' | 'modified-preference' | 'random' | 'hybrid' | 'none';
     summaryZh: string; // one-liner
-    explainZh: string; // markdown
+    headlineZh?: string; // very short version for the quick-facts card
+    explainZh: string; // markdown (full rules)
+    rows?: PointRow[]; // per-species comparison table
+    keyPointsZh?: string[]; // the few things to remember
   };
   deadlines: Deadline[];
   rules: Rule[]; // nonlead ammo, hunter ed, carcass/CWD transport, etc.
@@ -121,6 +158,8 @@ export type Weapon =
   | 'apprentice'
   | 'mobility-impaired'
   | 'other';
+
+export type HuntSetting = 'wild' | 'high-fence';
 
 export interface DrawPointRow {
   points: number; // may be fractional (party average, e.g. 7.5)
@@ -200,3 +239,91 @@ export interface Business {
 
 // ---------- public/geo/<code>/<layer>.geojson ----------
 // FeatureCollection; each feature.properties = { zoneId: string, name: string }
+
+/** Prior years' draw statistics for one hunt (same shape as Hunt.draw), oldest first. Used for point-creep projection. */
+export interface DrawHistory {
+  huntId: string;
+  years: DrawStats[];
+  noteZh?: string;
+  sources: Source[];
+  verifiedAt: string;
+}
+
+// ---------- eating ----------
+/** 0 = usually not eaten; 1–5 = how good it is to eat (consensus of named sources). */
+export type EatingRating = 0 | 1 | 2 | 3 | 4 | 5;
+
+export interface Recipe {
+  id: string; // unique within the species, e.g. "hongshao-venison"
+  style: 'zh' | 'west';
+  nameZh: string;
+  nameEn?: string;
+  cutZh: string; // which cut / part
+  servings?: number;
+  timeZh?: string; // e.g. "腌 2 小时 + 烤 20 分钟"
+  ingredientsZh: string[];
+  stepsZh: string[];
+  tipsZh?: string; // game-specific: doneness, fat, de-gaming
+  adaptedFrom?: Source; // published recipe it was adapted from, if any
+}
+
+export interface RecipeLink {
+  title: string;
+  site: string;
+  url: string;
+  style: 'zh' | 'west' | 'other';
+  kind: 'game' | 'domestic'; // domestic = recipe for the farmed animal; adjust for wild meat
+  noteZh?: string;
+}
+
+export type SafetyTopic =
+  | 'trichinella'
+  | 'tularemia'
+  | 'cwd'
+  | 'brucellosis'
+  | 'toxoplasma'
+  | 'roundworm'
+  | 'salmonella'
+  | 'lead'
+  | 'mercury'
+  | 'selenium'
+  | 'other';
+
+export interface SafetyNote {
+  topic: SafetyTopic;
+  noteZh: string;
+  source: Source;
+}
+
+export interface Eating {
+  speciesId: string;
+  rating: EatingRating;
+  inferred?: boolean; // no source describes this species' taste; rated from relatives / diet (detailZh says how)
+  summaryZh: string; // card one-liner
+  detailZh: string; // taste/texture and what changes it (age, sex, season, diet, field care)
+  safety: SafetyNote[];
+  fieldCareZh?: string;
+  recipes: Recipe[]; // featured, written for this site
+  moreRecipes: RecipeLink[];
+  sources: Source[];
+  verifiedAt: string;
+}
+
+// ---------- per-state notes (from the 2026-12 state-by-state census) ----------
+export type LegalBasis = 'season' | 'draw' | 'otc-quota' | 'year-round' | 'invasive-removal' | 'trapping-only';
+
+export interface StateNote {
+  state: string;
+  basis: LegalBasis;
+  publicLand?: boolean;
+  closed?: boolean; // listed but closed this season (e.g. harlequin duck)
+  noteZh: string;
+  url: string;
+  verification: 'official' | 'secondary' | 'partial';
+}
+
+export interface SpeciesStateNotes {
+  speciesId: string;
+  verifiedAt: string;
+  notes: StateNote[];
+}
