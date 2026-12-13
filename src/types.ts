@@ -184,6 +184,9 @@ export interface HarvestStats {
   hunters?: number; // tags issued / hunters afield
   harvest?: number;
   successRate?: number; // 0..1
+  /** Bird hunts: average birds per hunter-visit (used instead of successRate; season or multi-season average — say which in noteZh). */
+  perHunter?: number;
+  hunterVisits?: number; // hunter-visits (hunter-days) behind perHunter
   noteZh?: string;
 }
 

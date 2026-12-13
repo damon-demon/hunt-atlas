@@ -169,6 +169,8 @@ export const huntSchema = z
         hunters: z.number().nonnegative().optional(),
         harvest: z.number().nonnegative().optional(),
         successRate: frac.optional(),
+        perHunter: z.number().nonnegative().optional(),
+        hunterVisits: z.number().nonnegative().optional(),
         noteZh: z.string().optional(),
       })
       .strict()

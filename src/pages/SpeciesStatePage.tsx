@@ -12,7 +12,7 @@ import { Chip, Empty, Sources } from '../components/bits';
 import { plannerActions, usePlanner } from '../lib/planner';
 import { pointKey, scoreHunts } from '../lib/scoring';
 import { accessZh, huntLabel, businessColor, businessLetter, businessZh, NO_DATA_FILL, SCORE_RAMP, usd, weaponZh } from '../lib/format';
-import { geometryCenter, useGeo, type ZoneProps } from '../lib/useGeo';
+import { geometryCenter, useGeoLayers, type ZoneProps } from '../lib/useGeo';
 
 const BTYPES: BusinessType[] = ['guide', 'taxidermist', 'butcher'];
 
@@ -29,8 +29,10 @@ export function SpeciesStatePage() {
   const st = stateByCode.get(code);
   const ss = stateSpeciesFor(id, code)?.ss;
   const all = useMemo(() => huntsFor(id, code), [id, code]);
-  const layer = ss?.zoneLayer ?? all.find((h) => h.zoneLayer)?.zoneLayer;
-  const { data: zones } = useGeo<ZoneProps>(layer ? `${code.toLowerCase()}/${layer}` : undefined);
+  // Zone layer first (big polygons), then any area layers (e.g. waterfowl areas) drawn on top.
+  const layers = [...new Set([ss?.zoneLayer, ...all.map((h) => h.zoneLayer)].filter((l): l is string => !!l))];
+  const layer = layers[0];
+  const { data: zones } = useGeoLayers<ZoneProps>(layers.map((l) => `${code.toLowerCase()}/${l}`));
 
   const filtered = all.filter((h) => (weapon === 'all' || h.weapon === weapon) && (access === 'all' || h.access === access));
   const scored = useMemo(
@@ -69,7 +71,8 @@ export function SpeciesStatePage() {
     if (best) select(best.hunt.id);
   };
 
-  const pointKeys = [...new Set(all.filter((h) => h.access === 'draw').map(pointKey))];
+  // Only draws where points matter (some drawings, e.g. reservations, are pure lotteries).
+  const pointKeys = [...new Set(all.filter((h) => h.access === 'draw' && (h.draw?.byPoints?.length || h.draw?.minPointsDrawn !== undefined)).map(pointKey))];
   const weapons = [...new Set(all.map((h) => h.weapon))];
   const accesses = [...new Set(all.map((h) => h.access))];
   const relevantBiz = businesses.filter(

@@ -36,6 +36,26 @@ export function useGeo<P>(path: string | undefined) {
   return state.path === path ? state : { data: null, loading: true };
 }
 
+/** Several layers merged into one collection, in the given order (later layers draw on top). */
+export function useGeoLayers<P>(paths: string[]) {
+  const key = paths.join('|');
+  const [state, setState] = useState<{ key: string; data: FeatureCollection<Geometry, P> | null }>({ key: '', data: null });
+  useEffect(() => {
+    if (!key) return;
+    let alive = true;
+    Promise.all(key.split('|').map((p) => loadGeo<P>(p))).then((cols) => {
+      if (!alive) return;
+      const features = cols.flatMap((c) => c?.features ?? []);
+      setState({ key, data: features.length ? { type: 'FeatureCollection', features } : null });
+    });
+    return () => {
+      alive = false;
+    };
+  }, [key]);
+  if (!key) return { data: null, loading: false };
+  return state.key === key ? { data: state.data, loading: false } : { data: null, loading: true };
+}
+
 /** Bounding-box center of a geometry, [lat, lng]. Good enough for "businesses near this zone". */
 export function geometryCenter(g: Geometry): [number, number] {
   let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;

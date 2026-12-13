@@ -62,13 +62,24 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, onSele
                 : '暂无抽签数据'}
           </span>
         </div>
-        <div className="metric">
-          <span className="m-label">猎获成功率</span>
-          <b className="m-val">{pct(s.raw.success)}</b>
-          <span className="m-note">
-            {h.harvest ? `${h.harvest.year} 年${h.harvest.hunters !== undefined ? ` · ${num(h.harvest.hunters)} 人` : ''}${h.harvest.harvest !== undefined ? ` · 打到 ${num(h.harvest.harvest)}` : ''}` : '暂无数据'}
-          </span>
-        </div>
+        {s.raw.perHunter !== undefined ? (
+          <div className="metric">
+            <span className="m-label">平均每人猎获</span>
+            <b className="m-val">{s.raw.perHunter.toFixed(1)} 只</b>
+            <span className="m-note">
+              {h.harvest!.year} 年起{h.harvest!.hunterVisits !== undefined ? ` · ${num(h.harvest!.hunterVisits)} 人次` : ''}
+              {h.harvest!.harvest !== undefined ? ` · 共 ${num(h.harvest!.harvest)} 只` : ''}
+            </span>
+          </div>
+        ) : (
+          <div className="metric">
+            <span className="m-label">猎获成功率</span>
+            <b className="m-val">{pct(s.raw.success)}</b>
+            <span className="m-note">
+              {h.harvest ? `${h.harvest.year} 年${h.harvest.hunters !== undefined ? ` · ${num(h.harvest.hunters)} 人` : ''}${h.harvest.harvest !== undefined ? ` · 打到 ${num(h.harvest.harvest)}` : ''}` : '暂无数据'}
+            </span>
+          </div>
+        )}
         <div className="metric">
           <span className="m-label">猎物质量</span>
           <b className="m-val">{h.quality ? `${h.quality.score}/5` : '—'}</b>

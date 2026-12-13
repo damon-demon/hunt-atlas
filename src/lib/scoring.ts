@@ -65,26 +65,35 @@ export function estimateDrawOdds(hunt: Hunt, points: number | undefined): number
 
 export interface ScoredHunt {
   hunt: Hunt;
-  raw: { odds?: number; success?: number; quality?: number };
+  raw: { odds?: number; success?: number; perHunter?: number; quality?: number };
   metrics: { odds?: number; success?: number; quality?: number }; // normalized 0..1
   score?: number; // 0..100
   missing: MetricKey[];
 }
 
 export function scoreHunts(hunts: Hunt[], pointsFor: (h: Hunt) => number | undefined, weights: Weights): ScoredHunt[] {
+  // Success is relative to the best hunt on the same list; bird areas report birds per hunter instead of a rate.
   const maxSuccess = Math.max(0, ...hunts.map((h) => h.harvest?.successRate ?? 0));
+  const maxPerHunter = Math.max(0, ...hunts.map((h) => h.harvest?.perHunter ?? 0));
   return hunts.map((hunt) => {
     const raw = {
       odds: estimateDrawOdds(hunt, pointsFor(hunt)),
       success: hunt.harvest?.successRate,
+      perHunter: hunt.harvest?.successRate === undefined ? hunt.harvest?.perHunter : undefined,
       quality: hunt.quality?.score,
     };
     const metrics = {
       odds: raw.odds,
-      success: raw.success !== undefined && maxSuccess > 0 ? raw.success / maxSuccess : undefined,
+      success:
+        raw.success !== undefined
+          ? maxSuccess > 0 ? raw.success / maxSuccess : undefined
+          : raw.perHunter !== undefined && maxPerHunter > 0 ? raw.perHunter / maxPerHunter : undefined,
       quality: raw.quality !== undefined ? raw.quality / 5 : undefined,
     };
     const missing = METRICS.filter((k) => metrics[k] === undefined);
+    // Over-the-counter "odds" are always 1 — on their own they say nothing about how good a hunt is.
+    if (hunt.access !== 'draw' && metrics.success === undefined && metrics.quality === undefined)
+      return { hunt, raw, metrics, missing, score: undefined };
     let sum = 0;
     let wsum = 0;
     for (const k of METRICS) {
