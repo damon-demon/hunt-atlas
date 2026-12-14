@@ -39,7 +39,7 @@ const drawStats = z
     preferenceShare: frac.optional(),
     order: z.enum(['points-first', 'random-first']).optional(),
     pool: z.enum(['all', 'resident', 'nonresident']).optional(),
-    weighting: z.literal('squared-points').optional(),
+    weighting: z.enum(['squared-points', 'points']).optional(),
     noteZh: z.string().optional(),
   })
   .strict();
@@ -78,7 +78,9 @@ export const stateInfoSchema = z
     licenseYear: z.string(),
     center: z.tuple([z.number(), z.number()]),
     zoom: z.number(),
+    mapNoteZh: z.string().optional(),
     licenses: z.array(fee),
+    feesNoteZh: z.string().optional(),
     pointSystem: z
       .object({
         type: z.enum(['preference', 'bonus', 'modified-preference', 'random', 'hybrid', 'none']),

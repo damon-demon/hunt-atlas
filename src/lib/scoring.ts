@@ -25,6 +25,14 @@ export function pointKey(hunt: Pick<Hunt, 'state' | 'zoneLayer' | 'speciesIds' |
 
 const clamp01 = (n: number) => Math.max(0, Math.min(1, n));
 
+/** Draws where the points you enter change the estimate (not pure lotteries, not points-weighted draws with no published formula). */
+export function pointsMatter(hunt: Hunt): boolean {
+  return (
+    hunt.access === 'draw' &&
+    [hunt.draw, hunt.drawNonresident].some((d) => d && d.weighting !== 'points' && (d.weighting || (d.byPoints?.length ?? 0) > 0 || d.minPointsDrawn !== undefined))
+  );
+}
+
 /**
  * Estimated chance of drawing this hunt with `points`, based on the last drawing's stats.
  * Assumes applicant pool and quota stay similar to the stats year (points creep is ignored).
@@ -42,6 +50,12 @@ export function estimateDrawOdds(hunt: Hunt, points: number | undefined, residen
   const rows = (d.byPoints ?? []).filter((r) => r.applicants > 0).sort((a, b) => a.points - b.points);
   const total = d.applicants ?? rows.reduce((s, r) => s + r.applicants, 0);
 
+  if (d.weighting === 'points') {
+    // Weighted by points, formula unknown: last year's official rate at your level when published, else the average.
+    const level = rows.find((r) => r.points === p);
+    if (level?.drawn !== undefined) return clamp01(level.drawn / level.applicants);
+    return d.tags !== undefined && total > 0 ? clamp01(d.tags / total) : undefined;
+  }
   if (d.weighting === 'squared-points') {
     // Weighted lottery: last year's official rate at your level when published, else the model; without levels, the average.
     const level = rows.find((r) => r.points === p);
@@ -90,6 +104,9 @@ export interface ScoredHunt {
   missing: MetricKey[];
 }
 
+/** Pseudo-hunters at the list's pooled success rate added to each hunt's sample when ranking success. */
+export const SHRINK_K = 10;
+
 export function scoreHunts(
   hunts: Hunt[],
   pointsFor: (h: Hunt) => number | undefined,
@@ -97,9 +114,19 @@ export function scoreHunts(
   residencyFor: (h: Hunt) => Residency = () => 'resident',
 ): ScoredHunt[] {
   // Success is relative to the best hunt on the same list; bird areas report birds per hunter instead of a rate.
-  const maxSuccess = Math.max(0, ...hunts.map((h) => h.harvest?.successRate ?? 0));
+  // Small samples (a 1-tag hunt at 100%) are shrunk toward the list's pooled rate before ranking: SHRINK_K pseudo-hunters.
+  const pooledN = hunts.reduce((s, h) => s + (h.harvest?.successRate !== undefined && h.harvest.hunters ? h.harvest.hunters : 0), 0);
+  const pooledRate =
+    pooledN > 0 ? hunts.reduce((s, h) => s + (h.harvest?.successRate !== undefined && h.harvest.hunters ? h.harvest.successRate * h.harvest.hunters : 0), 0) / pooledN : undefined;
+  const credible = (h: Hunt) => {
+    const r = h.harvest?.successRate;
+    const n = h.harvest?.hunters;
+    if (r === undefined || !n || pooledRate === undefined) return r;
+    return (r * n + pooledRate * SHRINK_K) / (n + SHRINK_K);
+  };
+  const maxSuccess = Math.max(0, ...hunts.map((h) => credible(h) ?? 0));
   const maxPerHunter = Math.max(0, ...hunts.map((h) => h.harvest?.perHunter ?? 0));
-  return hunts.map((hunt) => {
+  const rows = hunts.map((hunt) => {
     const residency = residencyFor(hunt);
     const draw = drawFor(hunt, residency);
     const raw = {
@@ -112,22 +139,36 @@ export function scoreHunts(
       odds: raw.odds,
       success:
         raw.success !== undefined
-          ? maxSuccess > 0 ? raw.success / maxSuccess : undefined
+          ? maxSuccess > 0 ? credible(hunt)! / maxSuccess : undefined
           : raw.perHunter !== undefined && maxPerHunter > 0 ? raw.perHunter / maxPerHunter : undefined,
       quality: raw.quality !== undefined ? raw.quality / 5 : undefined,
     };
     const missing = METRICS.filter((k) => metrics[k] === undefined);
-    // Over-the-counter "odds" are always 1 — on their own they say nothing about how good a hunt is.
-    if (hunt.access !== 'draw' && metrics.success === undefined && metrics.quality === undefined)
-      return { hunt, residency, draw, raw, metrics, missing, score: undefined };
+    return { hunt, residency, draw, raw, metrics, missing };
+  });
+  // A metric a hunt lacks counts as this list's median for ranking, so hunts with less data can't outrank complete ones.
+  const fill = Object.fromEntries(METRICS.map((k) => [k, median(rows.map((r) => r.metrics[k]).filter((v): v is number => v !== undefined))])) as Record<
+    MetricKey,
+    number | undefined
+  >;
+  return rows.map((r) => {
+    // Odds alone say nothing about how good a hunt is (OTC odds are always 1; a 100% draw can be an empty unit): no score.
+    if (r.metrics.success === undefined && r.metrics.quality === undefined) return { ...r, score: undefined };
     let sum = 0;
     let wsum = 0;
     for (const k of METRICS) {
-      const m = metrics[k];
+      const m = r.metrics[k] ?? fill[k];
       if (m === undefined || weights[k] <= 0) continue;
       sum += weights[k] * m;
       wsum += weights[k];
     }
-    return { hunt, residency, draw, raw, metrics, missing, score: wsum > 0 ? (100 * sum) / wsum : undefined };
+    return { ...r, score: wsum > 0 ? (100 * sum) / wsum : undefined };
   });
+}
+
+function median(xs: number[]): number | undefined {
+  if (xs.length === 0) return undefined;
+  const v = [...xs].sort((a, b) => a - b);
+  const m = v.length >> 1;
+  return v.length % 2 ? v[m] : (v[m - 1] + v[m]) / 2;
 }

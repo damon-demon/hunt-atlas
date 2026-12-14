@@ -1,6 +1,6 @@
 // Loads every JSON data file at build time. Adding a state = adding files under states/<code>/.
 import eatingRatingIndex, { inferred as eatingInferredIds } from 'virtual:eating-ratings';
-import huntIndex from 'virtual:hunt-index';
+import huntIndex, { files as huntFileSpecies } from 'virtual:hunt-index';
 import type { Business, Category, DrawHistory, Eating, Hunt, Species, SpeciesStateNotes, StateInfo, StateSpecies } from '../types';
 
 type Mod<T> = Record<string, { default: T }>;
@@ -41,17 +41,30 @@ for (const [path, mod] of Object.entries(stateSpeciesMods)) {
   stateSpecies.set(code, m);
 }
 
-const huntCache = new Map<string, Promise<Hunt[]>>();
+const huntFileCache = new Map<string, Promise<Hunt[]>>();
+function loadHuntFile(path: string): Promise<Hunt[]> {
+  let p = huntFileCache.get(path);
+  if (!p) {
+    p = huntLoaders[path]();
+    huntFileCache.set(path, p);
+  }
+  return p;
+}
+const loadHuntFiles = (paths: string[]) => Promise.all(paths.map(loadHuntFile)).then((x) => x.flat());
+
 /** Every hunt in a state (lazy, cached). */
 export function loadHunts(state: string): Promise<Hunt[]> {
   const code = state.toLowerCase();
-  let p = huntCache.get(code);
-  if (!p) {
-    const loaders = Object.entries(huntLoaders).filter(([path]) => path.split('/')[2] === code);
-    p = Promise.all(loaders.map(([, load]) => load())).then((files) => files.flat());
-    huntCache.set(code, p);
-  }
-  return p;
+  return loadHuntFiles(Object.keys(huntLoaders).filter((path) => path.split('/')[2] === code));
+}
+
+/** The hunt files huntsFor(speciesId, state) needs: those holding the species, or its group hub when it has none. */
+export function loadHuntsFor(speciesId: string, state: string): Promise<Hunt[]> {
+  const code = state.toLowerCase();
+  const target = (huntIndex[state]?.[speciesId] ?? 0) > 0 ? speciesId : hubIn(speciesId, state);
+  if (!target) return Promise.resolve([]);
+  const paths = Object.keys(huntLoaders).filter((path) => path.split('/')[2] === code && huntFileSpecies[path]?.includes(target));
+  return loadHuntFiles(paths);
 }
 /** States that have hunt files. */
 export const huntStates = [...new Set(Object.keys(huntLoaders).map(stateOfPath))].sort();

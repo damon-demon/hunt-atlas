@@ -67,3 +67,51 @@ export function huntLabel(h: { huntCode?: string; zoneIds: string[]; state: stri
 export function mapsSearchUrl(name: string, city: string, state = 'CA'): string {
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${name} ${city} ${state}`)}`;
 }
+
+// ---------- point pools ----------
+const POOL_ZH: Record<string, string> = {
+  // CA: pools are named by zone layer
+  'CA:deer': '鹿',
+  'CA:elk': '马鹿',
+  'CA:pronghorn': '叉角羚',
+  'CA:bighorn-sheep': '大角羊',
+  'CA:upland-areas': '高地鸟猎区',
+  'CA:waterfowl-areas': '水禽猎区',
+  // OR: points belong to a hunt series
+  'OR:deer': '雄鹿（100 系列）',
+  'OR:deer-antlerless': '无角鹿（600 系列）',
+  'OR:elk': '马鹿（200 系列）',
+  'OR:pronghorn': '叉角羚（400 系列）',
+  'OR:bear': '春季熊（700 系列）',
+  // WA: one pool per special-permit category
+  'WA:deer-quality': '优质鹿',
+  'WA:deer-buck': '雄鹿',
+  'WA:deer-antlerless': '无角鹿',
+  'WA:deer-second': '第二头鹿',
+  'WA:elk-quality': '优质马鹿',
+  'WA:elk-bull': '公马鹿',
+  'WA:elk-antlerless': '无角马鹿',
+  'WA:moose-antlered-bull': '公驼鹿',
+  'WA:moose-antlerless': '无角驼鹿',
+  'WA:sheep-any-ram': '大角羊 · 任意公羊',
+  'WA:sheep-ewe': '大角羊 · 母羊',
+  'WA:sheep-juvenile-ram': '大角羊 · 幼公羊',
+  'WA:sheep-disabled-ewe': '大角羊 · 残障猎人（母羊）',
+  'WA:sheep-disabled-juvenile-ram': '大角羊 · 残障猎人（幼公羊）',
+  'WA:mountain-goat': '雪羊',
+  'WA:turkey-fall': '秋季火鸡',
+  'WA:multi-season-deer': '多季鹿',
+  'WA:multi-season-elk': '多季马鹿',
+};
+const POOL_SPECIES_ZH: Record<string, string> = { deer: '鹿', elk: '马鹿', moose: '驼鹿', sheep: '大角羊' };
+const POOL_GROUP_ZH: Record<string, string> = { youth: '青少年', '65-plus': '65 岁以上', disabled: '残障猎人', 'master-hunter': 'Master Hunter' };
+
+/** "WA:deer-youth" -> "WA · 鹿 · 青少年"; unknown pools fall back to the raw id. */
+export function poolLabel(key: string): string {
+  const [state, pool = ''] = key.split(':');
+  const known = POOL_ZH[key];
+  if (known) return `${state} · ${known}`;
+  const m = pool.match(/^(deer|elk|moose|sheep)-(youth|65-plus|disabled|master-hunter)$/);
+  if (m) return `${state} · ${POOL_SPECIES_ZH[m[1]]} · ${POOL_GROUP_ZH[m[2]]}`;
+  return `${state} · ${pool}`;
+}

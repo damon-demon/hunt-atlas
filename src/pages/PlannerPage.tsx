@@ -3,8 +3,8 @@ import { Link } from 'react-router';
 import { speciesById, states } from '../data';
 import { plannerActions, residencyIn, usePlanner } from '../lib/planner';
 import { useAllHunts } from '../lib/useHunts';
-import { pointKey, scoreHunts } from '../lib/scoring';
-import { daysUntil, huntLabel, pct, weaponZh } from '../lib/format';
+import { pointKey, pointsMatter, scoreHunts } from '../lib/scoring';
+import { daysUntil, huntLabel, pct, poolLabel, weaponZh } from '../lib/format';
 import { Empty } from '../components/bits';
 
 export function PlannerPage() {
@@ -13,7 +13,7 @@ export function PlannerPage() {
   const [msg, setMsg] = useState<string | null>(null);
 
   const hunts = useAllHunts() ?? [];
-  const keys = [...new Set(hunts.filter((h) => h.access === 'draw').map(pointKey))].sort();
+  const keys = [...new Set(hunts.filter(pointsMatter).map(pointKey))].sort();
   const wish = hunts.filter((h) => planner.wishlist.includes(h.id));
   const scored = scoreHunts(wish, (h) => planner.points[pointKey(h)], planner.weights, (h) => residencyIn(planner, h.state));
   const deadlines = states
@@ -71,7 +71,7 @@ export function PlannerPage() {
             <div className="mypoints grid-points">
               {keys.map((k) => (
                 <label key={k}>
-                  <span>{k.replace(':', ' · ')}</span>
+                  <span title={k}>{poolLabel(k)}</span>
                   <input type="number" min={0} max={40} value={planner.points[k] ?? 0} onChange={(e) => plannerActions.setPoints(k, Number(e.target.value))} />
                   <small>分</small>
                 </label>

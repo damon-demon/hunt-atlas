@@ -61,6 +61,7 @@ function outcome(d: DrawStats, p: number): { pref: number; odds: number } | unde
   if (!usable(d)) return undefined;
   const rows = rowsOf(d);
   if (d.weighting === 'squared-points') return { pref: 0, odds: weightedOdds(rows, d.tags!, p) };
+  if (d.weighting === 'points') return undefined; // formula unknown: no per-level model
   const total = rows.reduce((s, r) => s + r.applicants, 0);
   const pointsTags = d.tags! * (d.preferenceShare ?? 1);
   const randomTags = d.tags! - pointsTags;

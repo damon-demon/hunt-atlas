@@ -12,6 +12,7 @@ const drawHistoryMods = import.meta.glob('./data/states/*/draw-history*.json', {
 const stateNoteMods = import.meta.glob('./data/state-notes/*.json', { eager: true }) as Record<string, { default: SpeciesStateNotes }>;
 const eatingMods = import.meta.glob('./data/eating/*.json', { eager: true }) as Record<string, { default: Eating }>;
 const drawHistory = new Map(Object.values(drawHistoryMods).flatMap((m) => m.default).map((h) => [h.huntId, h] as const));
+import { files as huntFileSpecies } from 'virtual:hunt-index';
 import { businessSchema, categorySchema, drawHistorySchema, eatingSchema, huntSchema, stateNotesSchema, speciesSchema, stateInfoSchema, stateSpeciesSchema } from './schema';
 
 function check(schema: ZodType, value: unknown, where: string): string[] {
@@ -60,6 +61,10 @@ describe('referential integrity', () => {
       if (huntCount(id, st) !== n) bad.push(`index ${k}: ${huntCount(id, st)} != ${n}`);
     }
     expect(huntStates).toEqual([...new Set(hunts.map((h) => h.state))].sort());
+    for (const [path, m] of Object.entries(huntMods)) {
+      const want = [...new Set(m.default.flatMap((h) => h.speciesIds))].sort().join();
+      if ((huntFileSpecies[path.replace('./data/', './')] ?? []).join() !== want) bad.push(`file index ${path} out of sync`);
+    }
     expect(bad).toEqual([]);
   });
 

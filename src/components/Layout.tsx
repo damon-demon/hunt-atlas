@@ -1,8 +1,10 @@
 import { NavLink, Outlet, useLocation } from 'react-router';
 import { useEffect } from 'react';
+import { usePlanner } from '../lib/planner';
 
 export function Layout() {
   const { pathname } = useLocation();
+  const { homeState } = usePlanner();
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [pathname]);
@@ -25,7 +27,7 @@ export function Layout() {
         </NavLink>
         <nav aria-label="主导航">
           <NavLink to="/" end>物种</NavLink>
-          <NavLink to="/state/CA">州</NavLink>
+          <NavLink to={`/state/${homeState}`} className={() => (pathname.startsWith('/state/') ? 'active' : undefined)}>州</NavLink>
           <NavLink to="/planner">我的规划</NavLink>
         </nav>
       </header>

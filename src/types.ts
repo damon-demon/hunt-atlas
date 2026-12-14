@@ -116,7 +116,9 @@ export interface StateInfo {
   licenseYear: string; // "2026-27"
   center: [number, number]; // [lat, lng] for map
   zoom: number;
+  mapNoteZh?: string; // shown under zone maps (boundary source, simplification, what governs)
   licenses: Fee[]; // base licenses, stamps, validations, tag fees
+  feesNoteZh?: string; // one line under the cost calculator (e.g. what the prices include)
   pointSystem: {
     type: 'preference' | 'bonus' | 'modified-preference' | 'random' | 'hybrid' | 'none';
     summaryZh: string; // one-liner
@@ -178,8 +180,12 @@ export interface DrawStats {
   order?: 'points-first' | 'random-first'; // which round is drawn first (default points-first)
   /** who these numbers cover (default 'all'): one shared pool, or residents / nonresidents drawn or reported separately */
   pool?: 'all' | 'resident' | 'nonresident';
-  /** 'squared-points' = no preference round; every applicant is in one random draw weighted by points squared (WA special permits — exact rule in the state's pointSystem) */
-  weighting?: 'squared-points';
+  /**
+   * No preference round; one random draw where more points = more weight.
+   * 'squared-points': weight = (points + 1)², modelled per point level. 'points': weighted, but the agency's formula isn't
+   * published in a source we can use (WA: WAC 220-412-080 only says "weighted point selection system") — average odds only.
+   */
+  weighting?: 'squared-points' | 'points';
   noteZh?: string;
 }
 

@@ -10,9 +10,9 @@ import { Markdown } from '../components/Markdown';
 import { Nearby } from '../components/Nearby';
 import { Chip, Empty, Sources } from '../components/bits';
 import { plannerActions, residencyIn, usePlanner } from '../lib/planner';
-import { pointKey, scoreHunts } from '../lib/scoring';
-import { useHunts } from '../lib/useHunts';
-import { accessZh, huntLabel, businessColor, businessLetter, businessZh, NO_DATA_FILL, SCORE_RAMP, usd, weaponZh } from '../lib/format';
+import { pointKey, pointsMatter, scoreHunts } from '../lib/scoring';
+import { useHuntsFor } from '../lib/useHunts';
+import { accessZh, huntLabel, poolLabel, businessColor, businessLetter, businessZh, NO_DATA_FILL, SCORE_RAMP, usd, weaponZh } from '../lib/format';
 import { geometryCenter, useGeoLayers, type ZoneProps } from '../lib/useGeo';
 
 const BTYPES: BusinessType[] = ['guide', 'taxidermist', 'butcher'];
@@ -29,7 +29,7 @@ export function SpeciesStatePage() {
   const s = speciesById.get(id);
   const st = stateByCode.get(code);
   const ss = stateSpeciesFor(id, code)?.ss;
-  const stateHunts = useHunts(code);
+  const stateHunts = useHuntsFor(id, code); // this species' hunt files (point-pool neighbours for the creep model are in them too)
   const all = useMemo(() => (stateHunts ? huntsFor(id, code, stateHunts) : []), [id, code, stateHunts]);
   const loadingHunts = !stateHunts && huntCount(id, code) > 0;
   // Zone layer first (big polygons), then any area layers (e.g. waterfowl areas) drawn on top.
@@ -75,13 +75,7 @@ export function SpeciesStatePage() {
   };
 
   // Only draws where points matter (some drawings, e.g. reservations, are pure lotteries).
-  const pointKeys = [
-    ...new Set(
-      all
-        .filter((h) => h.access === 'draw' && [h.draw, h.drawNonresident].some((d) => d && (d.weighting || d.byPoints?.length || d.minPointsDrawn !== undefined)))
-        .map(pointKey),
-    ),
-  ];
+  const pointKeys = [...new Set(all.filter(pointsMatter).map(pointKey))];
   const weapons = [...new Set(all.map((h) => h.weapon))];
   const accesses = [...new Set(all.map((h) => h.access))];
   const relevantBiz = businesses.filter(
@@ -123,7 +117,15 @@ export function SpeciesStatePage() {
           <div>
             <h2>怎么打</h2>
             <p>{ss.summaryZh}</p>
-            {ss.bagLimitZh && <p><b>限额：</b>{ss.bagLimitZh}</p>}
+            {ss.bagLimitZh &&
+              (ss.bagLimitZh.includes('\n') ? (
+                <div className="bag-md">
+                  <b>限额：</b>
+                  <Markdown text={ss.bagLimitZh} />
+                </div>
+              ) : (
+                <p><b>限额：</b>{ss.bagLimitZh}</p>
+              ))}
           </div>
           {ss.seasonsZh && (
             <div>
@@ -132,7 +134,7 @@ export function SpeciesStatePage() {
             </div>
           )}
           {ss.tagFees && ss.tagFees.length > 0 && (
-            <div>
+            <div className={ss.tagFees.length > 3 ? 'ss-fees wide' : 'ss-fees'}>
               <h2>标签与费用</h2>
               <table className="fees">
                 <thead><tr><th>项目</th><th className="n">居民</th><th className="n">外州</th></tr></thead>
@@ -188,6 +190,7 @@ export function SpeciesStatePage() {
                   ))}
                 </span>
               </div>
+              {layer && st.mapNoteZh && <p className="hint map-note">{st.mapNoteZh}</p>}
             </div>
             <aside className="bench-side">
               {pointKeys.length > 0 && (
@@ -195,7 +198,7 @@ export function SpeciesStatePage() {
                   <legend>我的积分</legend>
                   {pointKeys.map((k) => (
                     <label key={k}>
-                      <span>{k.replace(':', ' · ')}</span>
+                      <span title={k}>{poolLabel(k)}</span>
                       <input
                         type="number"
                         min={0}

@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import type { LegalBasis, StateNote } from '../types';
 import { loadStateNotes, speciesById, stateByCode } from '../data';
+import { usePlanner } from '../lib/planner';
 
 const basisZh: Record<LegalBasis, string> = {
   season: '猎季',
@@ -12,7 +13,6 @@ const basisZh: Record<LegalBasis, string> = {
 };
 const verZh = { official: '官方', secondary: '二手来源', partial: '部分核实' } as const;
 
-const HOME = 'CA';
 const PREVIEW = 10;
 
 /** "各州怎么打": one row per state from the state-by-state census, each with its source. */
@@ -20,6 +20,7 @@ export function StateNotes({ speciesId }: { speciesId: string }) {
   const [data, setData] = useState<{ id: string; notes: (StateNote & { viaGroup?: boolean })[] }>();
   const [q, setQ] = useState('');
   const [all, setAll] = useState(false);
+  const HOME = usePlanner().homeState; // your home state's row first
   const sp = speciesById.get(speciesId);
   const hub = sp?.memberOf;
   const range = sp?.usStates.join(',');

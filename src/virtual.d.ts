@@ -10,4 +10,6 @@ declare module 'virtual:hunt-index' {
   /** { [state]: { [speciesId]: number of hunts } } */
   const index: Record<string, Record<string, number>>;
   export default index;
+  /** { './states/wa/hunts-deer.json': species ids in that file } */
+  export const files: Record<string, string[]>;
 }

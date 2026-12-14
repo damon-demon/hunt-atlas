@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link, useParams } from 'react-router';
-import { businesses, categories, speciesById, stateByCode, stateSpecies } from '../data';
+import { usePlanner } from '../lib/planner';
+import { businesses, categories, speciesById, stateByCode, stateSpecies, states } from '../data';
 import type { BusinessType, Fee, FeeGroup } from '../types';
 import { Markdown } from '../components/Markdown';
 import { Chip, Empty, Sources } from '../components/bits';
@@ -43,7 +44,24 @@ export function StatePage() {
   const code = raw.toUpperCase();
   const st = stateByCode.get(code);
   const [btype, setBtype] = useState<BusinessType | 'all'>('all');
-  if (!st) return <Empty title={`还没有收录 ${code}`}>目前只有加州。<Link to="/state/CA">看加州 →</Link></Empty>;
+  const home = usePlanner().homeState;
+  // Home state first, then the rest by English name.
+  const statesInOrder = [...states].sort((a, b) => (a.code === home ? -1 : b.code === home ? 1 : a.nameEn.localeCompare(b.nameEn)));
+  const tabs = (
+    <nav className="seg state-tabs" aria-label="选择州">
+      {statesInOrder.map((x) => (
+        <Link key={x.code} to={`/state/${x.code}`} className={x.code === code ? 'on' : undefined} aria-current={x.code === code ? 'page' : undefined}>
+          {x.nameZh}
+        </Link>
+      ))}
+    </nav>
+  );
+  if (!st)
+    return (
+      <Empty title={`还没有收录 ${code}`}>
+        已收录：{tabs}
+      </Empty>
+    );
 
   const list = [...(stateSpecies.get(code)?.values() ?? [])];
   const biz = businesses.filter((b) => b.id.startsWith(`${code.toLowerCase()}-`) && (btype === 'all' || b.type === btype));
@@ -57,6 +75,7 @@ export function StatePage() {
 
   return (
     <article className="statep">
+      {tabs}
       <header className="ss-head">
         <div>
           <p className="eyebrow">

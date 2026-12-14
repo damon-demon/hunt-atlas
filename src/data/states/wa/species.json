@@ -1,0 +1,1214 @@
+[
+  {
+    "speciesId": "mule-deer",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw",
+      "auction-raffle"
+    ],
+    "summaryZh": "华州骡鹿分布在喀斯喀特山脉以东：手册以「从加拿大边境沿 Pacific Crest Trail 南下、沿 Yakima 县内 Yakama 保留地边界到 Klickitat River、再沿 Klickitat River 到哥伦比亚河」一线划分，线以东为骡鹿，线以西为黑尾鹿。东部华州的骡鹿普通季多为 3 pt. min.，东北和东南部与白尾鹿同域。怎么拿到标签：普通季标签不用抽签——买鹿执照（非居民 $599.07）时选一种方法的运输标签（现代枪械、前装枪或弓猎），即可在该方法所有开放 GMU 的普通季打猎，名额不限。特别许可（special permit）抽签在 4–5 月申请（2026 年为 4/20–5/20），按类别攒积分、加权随机抽，非居民没有名额上限，但每份申请 $152.30，且申请前必须已买鹿执照和标签。另有多季标签（Multi-Season，12/1–3/31 申请，抽中后弓猎、前装枪、现代枪械普通季都能用）、WDFW 抽奖和 1 月 10 日前提交报告的激励许可抽签。在 Region 1（所有 100 号段 GMU）猎获的鹿须在离开 Region 1 前、5 天内送 CWD 检测，整尸不得运出 Region 1。",
+    "seasonsZh": "2026 普通季（以 2026 Big Game Hunting Regulations 为准；2027 年日期待 2027 手册发布）：\n- **高山雄鹿（High Buck）**：9/15–25，Alpine Lakes、Mount Baker、Glacier Peak、Pasayten、Olympic Peninsula、Henry Jackson 等荒野区和 Lake Chelan 游憩区，3 pt. min.\n- **现代枪械**：10/17–27，GMU 101–145、149、154、162–186、203–272、278、284、328、330–368、372、373、379、381、382、388，**3 pt. min.**\n- **早期弓猎**：9/1–25 起（各区截止日不同，部分到 9/20 或 9/22）；**晚期弓猎**：11/20 或 11/25 起至 12/8–12/31 不等（部分区）\n- **早期前装枪**：9/26–10/4；**晚期前装枪**：11/20 或 11/25 起至 12/8 或 12/15（部分区）\n- 只能在 GMU 290 Desert、329 Quilomene、371 Alkali 用特别许可猎鹿；157、490、522 关闭\n- 2026-27 年度猎季数据仅到 2026 年；2027 年的普通季规定（WAC 220-415-020，2024–2026 三年期）尚未定稿。",
+    "bagLimitZh": "每执照年 1 头鹿（三种鹿合计；持 Second Deer 许可和第二张鹿标签者除外）。各 GMU 有角数规定：any buck、any deer、3 pt. min.（单侧至少 3 个角尖，眉叉不算）或无角鹿，以手册各表为准。骡鹿普通季多数 GMU 为 3 pt. min.（单侧 ≥3 个角尖）。",
+    "tagFees": [
+      {
+        "id": "deer-license",
+        "nameZh": "鹿执照（含 1 张鹿运输标签）",
+        "nameEn": "Deer License",
+        "residentFee": 61.7,
+        "nonresidentFee": 599.07,
+        "noteZh": "华州没有单独的「基础狩猎执照」：大型猎物执照按物种组合购买，执照里已含该物种的运输标签（transport tag）。买鹿执照时要选一种方法的标签：现代枪械、前装枪或弓箭。申请鹿特别许可前必须已持有本执照和对应标签。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "id": "special-app",
+        "nameZh": "特别许可抽签申请（每类别每份）",
+        "nameEn": "Special Hunt Permit Application",
+        "residentFee": 9.61,
+        "nonresidentFee": 152.3,
+        "noteZh": "Buck / Antlerless / Second Deer / Youth / 65+ / Disabled / Master Hunter 等鹿类别，每类别每年 1 份 = +1 分；须先持有鹿执照和对应方法的标签。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "id": "special-app-quality",
+        "nameZh": "特别许可抽签申请 —— Quality 类（每份）",
+        "nameEn": "Special Hunt Permit Application - Quality",
+        "residentFee": 18.72,
+        "nonresidentFee": 152.3,
+        "noteZh": "Quality Deer 类别（只能填 2 个志愿）。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "id": "multi-app",
+        "nameZh": "多季鹿 / 马鹿标签抽签申请（每份）",
+        "nameEn": "Multi-Season Deer or Elk Tag Application",
+        "residentFee": 9.61,
+        "nonresidentFee": 152.3,
+        "noteZh": "2027 年申请期 2026-12-01 至 2027-03-31；不需要先买鹿或马鹿执照。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "id": "multi-deer-tag",
+        "nameZh": "多季鹿标签（中签后）",
+        "nameEn": "Multi-Season Deer Tag",
+        "residentFee": 191.77,
+        "nonresidentFee": 191.77,
+        "noteZh": "居民、非居民同价；抽中多季申请后，在原有鹿执照之外加购（已买的普通鹿标签须先交回）。可在所有开放 GMU 的弓猎、前装枪、现代枪械普通季使用，仍只能猎 1 头。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "id": "second-deer-tag",
+        "nameZh": "第二张鹿标签（中签后）",
+        "nameEn": "Second Deer Tag",
+        "residentFee": 68.48,
+        "nonresidentFee": 356.9,
+        "noteZh": "只在抽中 Second Deer 类特别许可时购买。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "id": "raffle-single",
+        "nameZh": "抽奖券：鹿、马鹿、驼鹿、山羊（每张）",
+        "nameEn": "Raffle Ticket - Deer, Elk, Moose & Mountain Goat",
+        "residentFee": 8.09,
+        "nonresidentFee": 8.09,
+        "noteZh": "WDFW 鹿抽奖（Black-tailed / Mule / White-tailed Deer 单物种抽奖，或 Three-deer、各区多物种抽奖券 $23.27–$30.86）；张数不限，居民非居民都可买，只能在实体代理点买，2026 年截止 7 月 15 日。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "gmus",
+    "sources": [
+      {
+        "label": "WDFW 2026 Washington Big Game Hunting Regulations（2026-04-01 至 2027-03-31 有效；WDFW 与 eRegulations 合作发布的官方手册 PDF）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26WAHD_LR2.pdf",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW 2026 Big Game Hunting Regulations 更正（2026-05-21 更新）",
+        "url": "https://www.eregulations.com/assets/docs/resources/WA/2026-Big-Game-Errata_5.21.26.pdf",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW License, Tags & Permit Fees（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/license-tags-permit-fees",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW Special Permit Application Instructions（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/special-permit-application-instructions",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW 2027 Multi-Season Tags 说明（申请期 2026-12-01 至 2027-03-31）",
+        "url": "https://www.eregulations.com/assets/docs/resources/WA/Washington-2026-2027-Multi-Season-Permits.pdf",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW Mandatory Hunter Reporting（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/mandatory-hunter-reporting",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW Chronic Wasting Disease (CWD)（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/chronic-wasting-disease-cwd",
+        "accessed": "2026-12-13"
+      }
+    ],
+    "verifiedAt": "2026-12-13"
+  },
+  {
+    "speciesId": "blacktail-deer",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw",
+      "auction-raffle"
+    ],
+    "summaryZh": "黑尾鹿分布在西部华州（Pacific Crest Trail – Yakama 保留地边界 – Klickitat River 一线以西），即 400、500、600 号段 GMU 和 Olympic 半岛、西南华州林区。西南华州 GMU 564 一带有受州和联邦保护的哥伦比亚白尾鹿（Columbian white-tailed deer，不得猎取），Clark、Cowlitz、Pacific、Wahkiakum 县部分区域另有保护性关闭，打猎前务必分清。怎么拿到标签：普通季标签不用抽签——买鹿执照（非居民 $599.07）时选一种方法的运输标签（现代枪械、前装枪或弓猎），即可在该方法所有开放 GMU 的普通季打猎，名额不限。特别许可（special permit）抽签在 4–5 月申请（2026 年为 4/20–5/20），按类别攒积分、加权随机抽，非居民没有名额上限，但每份申请 $152.30，且申请前必须已买鹿执照和标签。另有多季标签（Multi-Season，12/1–3/31 申请，抽中后弓猎、前装枪、现代枪械普通季都能用）、WDFW 抽奖和 1 月 10 日前提交报告的激励许可抽签。手册提醒：部分私人林地所有者限制进入或收取进入费，没法事先取得进入权就不要申请这些猎区的特别许可。",
+    "seasonsZh": "2026 普通季（以 2026 Big Game Hunting Regulations 为准；2027 年日期待 2027 手册发布）：\n- **现代枪械**：10/17–11/1，407、418、426、437、448、450、454、460、466、501–505、506、510–520、524、530、550–560、568、572、574、601–621、624、627–654、658–699 为 **any buck**；410–417、419–424、564、655 和 Deer Area 6020 为 **any deer**；578 为 3 pt. min.\n- **晚期现代枪械**：11/19–22（部分 GMU，any buck；410–424 等为 any deer）\n- **高山雄鹿**：9/15–25（Olympic 半岛等荒野区，3 pt. min.）\n- **早期弓猎**：9/1–25 起；**晚期弓猎**：11/20 或 11/25 起至 12/8–12/31（部分区）\n- **早期前装枪**：9/26–10/4；**晚期前装枪**：11/20 或 11/25 起（部分区）\n- GMU 485 Green River 只能用特别许可；490 Cedar River、522 Loo-wit 关闭\n- 2026-27 年度猎季数据仅到 2026 年；2027 年的普通季规定（WAC 220-415-020，2024–2026 三年期）尚未定稿。",
+    "bagLimitZh": "每执照年 1 头鹿（三种鹿合计；持 Second Deer 许可和第二张鹿标签者除外）。各 GMU 有角数规定：any buck、any deer、3 pt. min.（单侧至少 3 个角尖，眉叉不算）或无角鹿，以手册各表为准。黑尾鹿普通季多数 GMU 为 any buck（任意雄鹿）。",
+    "tagFees": [
+      {
+        "id": "deer-license",
+        "nameZh": "鹿执照（含 1 张鹿运输标签）",
+        "nameEn": "Deer License",
+        "residentFee": 61.7,
+        "nonresidentFee": 599.07,
+        "noteZh": "华州没有单独的「基础狩猎执照」：大型猎物执照按物种组合购买，执照里已含该物种的运输标签（transport tag）。买鹿执照时要选一种方法的标签：现代枪械、前装枪或弓箭。申请鹿特别许可前必须已持有本执照和对应标签。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "id": "special-app",
+        "nameZh": "特别许可抽签申请（每类别每份）",
+        "nameEn": "Special Hunt Permit Application",
+        "residentFee": 9.61,
+        "nonresidentFee": 152.3,
+        "noteZh": "Buck / Antlerless / Second Deer / Youth / 65+ / Disabled / Master Hunter 等鹿类别，每类别每年 1 份 = +1 分；须先持有鹿执照和对应方法的标签。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "id": "special-app-quality",
+        "nameZh": "特别许可抽签申请 —— Quality 类（每份）",
+        "nameEn": "Special Hunt Permit Application - Quality",
+        "residentFee": 18.72,
+        "nonresidentFee": 152.3,
+        "noteZh": "Quality Deer 类别（只能填 2 个志愿）。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "id": "multi-app",
+        "nameZh": "多季鹿 / 马鹿标签抽签申请（每份）",
+        "nameEn": "Multi-Season Deer or Elk Tag Application",
+        "residentFee": 9.61,
+        "nonresidentFee": 152.3,
+        "noteZh": "2027 年申请期 2026-12-01 至 2027-03-31；不需要先买鹿或马鹿执照。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "id": "multi-deer-tag",
+        "nameZh": "多季鹿标签（中签后）",
+        "nameEn": "Multi-Season Deer Tag",
+        "residentFee": 191.77,
+        "nonresidentFee": 191.77,
+        "noteZh": "居民、非居民同价；抽中多季申请后，在原有鹿执照之外加购（已买的普通鹿标签须先交回）。可在所有开放 GMU 的弓猎、前装枪、现代枪械普通季使用，仍只能猎 1 头。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "id": "second-deer-tag",
+        "nameZh": "第二张鹿标签（中签后）",
+        "nameEn": "Second Deer Tag",
+        "residentFee": 68.48,
+        "nonresidentFee": 356.9,
+        "noteZh": "只在抽中 Second Deer 类特别许可时购买。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "id": "raffle-single",
+        "nameZh": "抽奖券：鹿、马鹿、驼鹿、山羊（每张）",
+        "nameEn": "Raffle Ticket - Deer, Elk, Moose & Mountain Goat",
+        "residentFee": 8.09,
+        "nonresidentFee": 8.09,
+        "noteZh": "WDFW 鹿抽奖（Black-tailed / Mule / White-tailed Deer 单物种抽奖，或 Three-deer、各区多物种抽奖券 $23.27–$30.86）；张数不限，居民非居民都可买，只能在实体代理点买，2026 年截止 7 月 15 日。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "gmus",
+    "sources": [
+      {
+        "label": "WDFW 2026 Washington Big Game Hunting Regulations（2026-04-01 至 2027-03-31 有效；WDFW 与 eRegulations 合作发布的官方手册 PDF）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26WAHD_LR2.pdf",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW 2026 Big Game Hunting Regulations 更正（2026-05-21 更新）",
+        "url": "https://www.eregulations.com/assets/docs/resources/WA/2026-Big-Game-Errata_5.21.26.pdf",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW License, Tags & Permit Fees（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/license-tags-permit-fees",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW Special Permit Application Instructions（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/special-permit-application-instructions",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW 2027 Multi-Season Tags 说明（申请期 2026-12-01 至 2027-03-31）",
+        "url": "https://www.eregulations.com/assets/docs/resources/WA/Washington-2026-2027-Multi-Season-Permits.pdf",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW Mandatory Hunter Reporting（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/mandatory-hunter-reporting",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW Chronic Wasting Disease (CWD)（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/chronic-wasting-disease-cwd",
+        "accessed": "2026-12-13"
+      }
+    ],
+    "verifiedAt": "2026-12-13"
+  },
+  {
+    "speciesId": "whitetail-deer",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw",
+      "auction-raffle"
+    ],
+    "summaryZh": "可猎的白尾鹿分布在喀斯喀特山脉以东的 Region 1–3，以东北部 100 号段 GMU（Stevens、Pend Oreille、Spokane 等县）最多，东南部和 Okanogan 也有。（西南华州的哥伦比亚白尾鹿是受保护亚种，不能猎。）怎么拿到标签：普通季标签不用抽签——买鹿执照（非居民 $599.07）时选一种方法的运输标签（现代枪械、前装枪或弓猎），即可在该方法所有开放 GMU 的普通季打猎，名额不限。特别许可（special permit）抽签在 4–5 月申请（2026 年为 4/20–5/20），按类别攒积分、加权随机抽，非居民没有名额上限，但每份申请 $152.30，且申请前必须已买鹿执照和标签。另有多季标签（Multi-Season，12/1–3/31 申请，抽中后弓猎、前装枪、现代枪械普通季都能用）、WDFW 抽奖和 1 月 10 日前提交报告的激励许可抽签。东北部全部在 Region 1：猎获的鹿、马鹿、驼鹿须在离开 Region 1 前、猎获后 5 天内送 CWD 检测（淋巴结或带 3 英寸颈部的头），整尸不得运出 100 号段 GMU。",
+    "seasonsZh": "2026 普通季（以 2026 Big Game Hunting Regulations 为准；2027 年日期待 2027 手册发布）：\n- **现代枪械**：10/17–30（GMU 101–124，any buck）；10/17–27（203–284 any buck；127–145、149、154、162–186 为 3 pt. min.；373、379、381 any deer）\n- **晚期白尾鹿现代枪械**：11/7–19（GMU 105、108、111、113、117、121、124，any buck）\n- **青少年**：10/24–30（GMU 124 any deer）、10/24–27（127–142，3 pt. min. 或无角鹿）\n- **晚期弓猎**：GMU 101 为 11/10–12/15，105–124 为 11/25–12/15（any buck），其他区 11/20 或 11/25 起\n- 早期弓猎 9/1 起、早期前装枪 9/26–10/4，晚期前装枪各区不同\n- 2026-27 年度猎季数据仅到 2026 年；2027 年的普通季规定（WAC 220-415-020，2024–2026 三年期）尚未定稿。",
+    "bagLimitZh": "每执照年 1 头鹿（三种鹿合计；持 Second Deer 许可和第二张鹿标签者除外）。各 GMU 有角数规定：any buck、any deer、3 pt. min.（单侧至少 3 个角尖，眉叉不算）或无角鹿，以手册各表为准。东北部（101–124）多为 any buck，东南部和哥伦比亚盆地多为 3 pt. min.。",
+    "tagFees": [
+      {
+        "id": "deer-license",
+        "nameZh": "鹿执照（含 1 张鹿运输标签）",
+        "nameEn": "Deer License",
+        "residentFee": 61.7,
+        "nonresidentFee": 599.07,
+        "noteZh": "华州没有单独的「基础狩猎执照」：大型猎物执照按物种组合购买，执照里已含该物种的运输标签（transport tag）。买鹿执照时要选一种方法的标签：现代枪械、前装枪或弓箭。申请鹿特别许可前必须已持有本执照和对应标签。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "id": "special-app",
+        "nameZh": "特别许可抽签申请（每类别每份）",
+        "nameEn": "Special Hunt Permit Application",
+        "residentFee": 9.61,
+        "nonresidentFee": 152.3,
+        "noteZh": "Buck / Antlerless / Second Deer / Youth / 65+ / Disabled / Master Hunter 等鹿类别，每类别每年 1 份 = +1 分；须先持有鹿执照和对应方法的标签。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "id": "special-app-quality",
+        "nameZh": "特别许可抽签申请 —— Quality 类（每份）",
+        "nameEn": "Special Hunt Permit Application - Quality",
+        "residentFee": 18.72,
+        "nonresidentFee": 152.3,
+        "noteZh": "Quality Deer 类别（只能填 2 个志愿）。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "id": "multi-app",
+        "nameZh": "多季鹿 / 马鹿标签抽签申请（每份）",
+        "nameEn": "Multi-Season Deer or Elk Tag Application",
+        "residentFee": 9.61,
+        "nonresidentFee": 152.3,
+        "noteZh": "2027 年申请期 2026-12-01 至 2027-03-31；不需要先买鹿或马鹿执照。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "id": "multi-deer-tag",
+        "nameZh": "多季鹿标签（中签后）",
+        "nameEn": "Multi-Season Deer Tag",
+        "residentFee": 191.77,
+        "nonresidentFee": 191.77,
+        "noteZh": "居民、非居民同价；抽中多季申请后，在原有鹿执照之外加购（已买的普通鹿标签须先交回）。可在所有开放 GMU 的弓猎、前装枪、现代枪械普通季使用，仍只能猎 1 头。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "id": "second-deer-tag",
+        "nameZh": "第二张鹿标签（中签后）",
+        "nameEn": "Second Deer Tag",
+        "residentFee": 68.48,
+        "nonresidentFee": 356.9,
+        "noteZh": "只在抽中 Second Deer 类特别许可时购买。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "id": "raffle-single",
+        "nameZh": "抽奖券：鹿、马鹿、驼鹿、山羊（每张）",
+        "nameEn": "Raffle Ticket - Deer, Elk, Moose & Mountain Goat",
+        "residentFee": 8.09,
+        "nonresidentFee": 8.09,
+        "noteZh": "WDFW 鹿抽奖（Black-tailed / Mule / White-tailed Deer 单物种抽奖，或 Three-deer、各区多物种抽奖券 $23.27–$30.86）；张数不限，居民非居民都可买，只能在实体代理点买，2026 年截止 7 月 15 日。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "gmus",
+    "sources": [
+      {
+        "label": "WDFW 2026 Washington Big Game Hunting Regulations（2026-04-01 至 2027-03-31 有效；WDFW 与 eRegulations 合作发布的官方手册 PDF）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26WAHD_LR2.pdf",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW 2026 Big Game Hunting Regulations 更正（2026-05-21 更新）",
+        "url": "https://www.eregulations.com/assets/docs/resources/WA/2026-Big-Game-Errata_5.21.26.pdf",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW License, Tags & Permit Fees（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/license-tags-permit-fees",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW Special Permit Application Instructions（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/special-permit-application-instructions",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW 2027 Multi-Season Tags 说明（申请期 2026-12-01 至 2027-03-31）",
+        "url": "https://www.eregulations.com/assets/docs/resources/WA/Washington-2026-2027-Multi-Season-Permits.pdf",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW Mandatory Hunter Reporting（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/mandatory-hunter-reporting",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW Chronic Wasting Disease (CWD)（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/chronic-wasting-disease-cwd",
+        "accessed": "2026-12-13"
+      }
+    ],
+    "verifiedAt": "2026-12-13"
+  },
+  {
+    "speciesId": "elk",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw",
+      "auction-raffle"
+    ],
+    "summaryZh": "华州有罗斯福马鹿（Olympic 半岛、西南华州）和落基山马鹿（喀斯喀特东坡 Yakima/Kittitas、东南部 Blue Mountains、东北部）。普通季标签直接买：买马鹿执照（非居民 $685.60）时必须选东部或西部华州 + 一种方法（EA/EF/EM 或 WA/WF/WM：A = 弓猎、F = 前装枪、M = 现代枪械），只能在对应区域和季节使用；也可抽多季标签（东西部、各方法通用）。特别许可按 Quality Elk、Bull Elk、Antlerless Elk 等类别抽签（非居民无上限，申请费 $152.30/份，须先买马鹿执照和猎区要求的标签），另有 Westside / Eastside Elk 等 WDFW 抽奖。西部华州有马鹿蹄病（TAHD）：每位猎获马鹿者都要检查四只蹄子并在年度报告中回答；东部（100–300 号段）猎到蹄子异常的马鹿须保留蹄子并立即上报。Region 1（100 号段 GMU）猎获须送 CWD 检测。",
+    "seasonsZh": "2026 普通季（以 2026 手册为准）：\n- **东部现代枪械**：10/31–11/8（GMU 101–121、204 any bull；145–186、249、336–368 spike bull；251、328、329、334、335 true spike；124–142、372、382、388 any elk）；10/31–11/15（203、209–248、250、254–272、278、284、290、373、379、381 any elk）\n- **西部现代枪械**：11/7–18，多数 GMU 为 **3 pt. min.**（454 any bull；564、666 any elk；501、504、663 等为 3 pt. min. 或无角）\n- **早期弓猎**：9/12–24；**早期前装枪**：10/3–9；晚期弓猎 / 前装枪 11 月下旬–12 月（部分区）\n- **Master Hunter 季**：8 月、12–1 月的若干无角马鹿冲突区（须是 WDFW Master Hunter 并穿荧光橙）\n- 只能用特别许可的 GMU：418、437、485、522、556、621、636、653\n- 2026 手册更正表（5/21）修改了部分 Quality Elk 特别许可日期，以更正表为准",
+    "bagLimitZh": "每个猎季 1 头马鹿、每执照年最多 2 头（第二头须持允许猎第二头的许可和第二张马鹿标签）。角的规定按 GMU：any bull、spike bull（至少一侧无分叉）、true spike（两侧均无分叉）、3 pt. min.、any elk 或无角马鹿。",
+    "tagFees": [
+      {
+        "id": "elk-license",
+        "nameZh": "马鹿执照（含 1 张马鹿运输标签）",
+        "nameEn": "Elk License",
+        "residentFee": 69.29,
+        "nonresidentFee": 685.6,
+        "noteZh": "购买时要选东部或西部华州 + 狩猎方法（EA/EF/EM 或 WA/WF/WM 标签）；申请马鹿特别许可前必须已持有本执照和猎区要求的标签。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "id": "special-app",
+        "nameZh": "特别许可抽签申请（每类别每份）",
+        "nameEn": "Special Hunt Permit Application",
+        "residentFee": 9.61,
+        "nonresidentFee": 152.3,
+        "noteZh": "Bull / Antlerless / Youth / 65+ / Disabled / Master Hunter 等马鹿类别；每类别每年 1 份 = +1 分。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "id": "special-app-quality",
+        "nameZh": "特别许可抽签申请 —— Quality 类（每份）",
+        "nameEn": "Special Hunt Permit Application - Quality",
+        "residentFee": 18.72,
+        "nonresidentFee": 152.3,
+        "noteZh": "Quality Elk 类别（只能填 2 个志愿）。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "id": "multi-app",
+        "nameZh": "多季鹿 / 马鹿标签抽签申请（每份）",
+        "nameEn": "Multi-Season Deer or Elk Tag Application",
+        "residentFee": 9.61,
+        "nonresidentFee": 152.3,
+        "noteZh": "2027 年申请期 2026-12-01 至 2027-03-31；不需要先买鹿或马鹿执照。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "id": "multi-elk-tag",
+        "nameZh": "多季马鹿标签（中签后）",
+        "nameEn": "Multi-Season Elk Tag",
+        "residentFee": 250.97,
+        "nonresidentFee": 250.97,
+        "noteZh": "居民、非居民同价；东、西部华州都可用，所有方法的普通季通用。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "id": "second-elk-tag",
+        "nameZh": "第二张马鹿标签（中签后）",
+        "nameEn": "Second Elk Tag",
+        "residentFee": 47.58,
+        "nonresidentFee": 487.8,
+        "noteZh": "只在获得允许猎第二头马鹿的特别许可时购买；每执照年最多 2 头马鹿。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "id": "incentive-elk-tag",
+        "nameZh": "激励许可马鹿标签",
+        "nameEn": "Incentive Elk Tag",
+        "residentFee": 93.08,
+        "nonresidentFee": 533.3,
+        "noteZh": "提前提交狩猎报告抽中激励许可（见强制报告规则）后购买。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "id": "raffle-single",
+        "nameZh": "抽奖券：鹿、马鹿、驼鹿、山羊（每张）",
+        "nameEn": "Raffle Ticket - Deer, Elk, Moose & Mountain Goat",
+        "residentFee": 8.09,
+        "nonresidentFee": 8.09,
+        "noteZh": "Westside / Eastside Elk 抽奖或各区多物种抽奖；张数不限，只能在实体代理点买，2026 年截止 7 月 15 日。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "gmus",
+    "sources": [
+      {
+        "label": "WDFW 2026 Washington Big Game Hunting Regulations（2026-04-01 至 2027-03-31 有效；WDFW 与 eRegulations 合作发布的官方手册 PDF）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26WAHD_LR2.pdf",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW 2026 Big Game Hunting Regulations 更正（2026-05-21 更新）",
+        "url": "https://www.eregulations.com/assets/docs/resources/WA/2026-Big-Game-Errata_5.21.26.pdf",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW License, Tags & Permit Fees（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/license-tags-permit-fees",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW Special Permit Application Instructions（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/special-permit-application-instructions",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW 2027 Multi-Season Tags 说明（申请期 2026-12-01 至 2027-03-31）",
+        "url": "https://www.eregulations.com/assets/docs/resources/WA/Washington-2026-2027-Multi-Season-Permits.pdf",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW Mandatory Hunter Reporting（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/mandatory-hunter-reporting",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW Chronic Wasting Disease (CWD)（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/chronic-wasting-disease-cwd",
+        "accessed": "2026-12-13"
+      }
+    ],
+    "verifiedAt": "2026-12-13"
+  },
+  {
+    "speciesId": "moose",
+    "status": "open",
+    "access": [
+      "draw",
+      "auction-raffle"
+    ],
+    "summaryZh": "华州的驼鹿集中在东北部（GMU 101–130 一带，Selkirk、49 Degrees North、Huckleberry、Mt. Spokane 等）。只能通过特别许可抽签、WDFW 驼鹿抽奖（GMU 101–130、204）或拍卖获得。2026 年共 135 张许可：Antlered Bull Moose Only 105 张（14 个猎）、Antlerless 24 张、Youth 1 张、65+ 3 张、Disabled 2 张。各猎区 2025 年申请人数 / 平均积分如 49 Degrees North A Early 9,872 / 18、Selkirk 113 5,931 / 22（手册表格）。用 Antlered Bull（或旧 Any Moose）许可猎获过驼鹿者终身不能再申请 Antlered Bull 类别；申请前须完成猎人教育（或生于 1972 年前），中签后才买执照（非居民 $2,279），抽奖和拍卖许可不受终身一次限制。所有猎区都在 Region 1，猎获须送 CWD 检测，60 天内寄回门齿。",
+    "seasonsZh": "2026 特别许可猎季：10/1–11/30（部分猎分早段 10/1–31 和晚段 11/1–30）。申请期 2026 年为 4/20–5/20；抽奖猎 9/1–12/31。",
+    "bagLimitZh": "每张许可 1 头：Antlered Bull 类别为有角公驼鹿，Antlerless / Youth / 65+ / Disabled 类别为无角驼鹿。",
+    "tagFees": [
+      {
+        "id": "special-app-quality",
+        "nameZh": "特别许可抽签申请 —— Quality 类（每份）",
+        "nameEn": "Special Hunt Permit Application - Quality",
+        "residentFee": 18.72,
+        "nonresidentFee": 152.3,
+        "noteZh": "Antlered Bull Moose Only 类别（每个类别最多 4 个志愿）。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "id": "special-app",
+        "nameZh": "特别许可抽签申请（每类别每份）",
+        "nameEn": "Special Hunt Permit Application",
+        "residentFee": 9.61,
+        "nonresidentFee": 152.3,
+        "noteZh": "Antlerless Moose、Moose - Youth / 65+ / Disabled 类别；每人最多可买 5 个驼鹿类别的申请。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "id": "special-mgs",
+        "nameZh": "驼鹿 / 山羊 / 大角羊特别狩猎执照与标签（中签后）",
+        "nameEn": "Special Hunt Moose, Goat, or Sheep License and Tag",
+        "residentFee": 457.4,
+        "nonresidentFee": 2279.0,
+        "noteZh": "三者同价，只能通过特别许可抽签获得；中签后才买，须在 WDFW 规定期限内付款（手册写每年 7 月 31 日；WAC 规定至少 15 天），否则名额转给候补。买后不退不换。2026 年较 2025 年（$332 / $1,652）上调。",
+        "group": "tag",
+        "stage": "if-drawn"
+      },
+      {
+        "id": "raffle-single",
+        "nameZh": "抽奖券：鹿、马鹿、驼鹿、山羊（每张）",
+        "nameEn": "Raffle Ticket - Deer, Elk, Moose & Mountain Goat",
+        "residentFee": 8.09,
+        "nonresidentFee": 8.09,
+        "noteZh": "WDFW 驼鹿抽奖（GMU 101–130、204，1 头公驼鹿）或东北华州多物种抽奖券 $23.27；居民非居民都可买，张数不限，2026 年截止 7 月 15 日。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "gmus",
+    "sources": [
+      {
+        "label": "WDFW 2026 Washington Big Game Hunting Regulations（2026-04-01 至 2027-03-31 有效；WDFW 与 eRegulations 合作发布的官方手册 PDF）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26WAHD_LR2.pdf",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW License, Tags & Permit Fees（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/license-tags-permit-fees",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW Special Permit Application Instructions（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/special-permit-application-instructions",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW Mandatory Hunter Reporting（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/mandatory-hunter-reporting",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW Chronic Wasting Disease (CWD)（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/chronic-wasting-disease-cwd",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WAC 220-412-080 Special hunting season permits（华盛顿州法规官方文本，Code Reviser）",
+        "url": "https://lawfilesext.leg.wa.gov/law/WAC/WAC%20220%20%20TITLE/WAC%20220%20-412%20%20CHAPTER/WAC%20220%20-412%20-080.htm",
+        "accessed": "2026-12-13"
+      }
+    ],
+    "verifiedAt": "2026-12-13"
+  },
+  {
+    "speciesId": "mountain-goat",
+    "status": "open",
+    "access": [
+      "draw",
+      "auction-raffle"
+    ],
+    "summaryZh": "华州山羊分布在喀斯喀特山脉和 Olympic 山区的高山地带，猎取名额极少：2026 年只有 5 个猎、7 张特别许可（Naches Pass 1、Goat Rocks West 1、Goat Rocks East 1、Mt. Margaret Backcountry 2、Mt. St. Helens South 2），2025 年每个猎有 4,500–7,600 人申请。另有 Mt. St. Helens South 山羊抽奖和拍卖许可。1998 年以后在华州猎获过山羊者终身不能再申请（抽奖、拍卖、冲突削减许可除外）；申请前须完成猎人教育。中签后先通过 WDFW 网上山羊性别识别培训才能买执照（非居民 $2,279），猎获后 10 天内把带角的头交 WDFW 检查。WDFW 强烈要求猎公羊（nanny 对种群影响大）。",
+    "seasonsZh": "2026 特别许可猎季：Naches Pass 9/1–11/30；其余 10/1–11/30；均为任意合法武器。抽奖猎 9/1–12/31（Mt. St. Helens South）。",
+    "bagLimitZh": "1 只成年山羊（雌雄不限），角长 ≥4 英寸；终身 1 只（抽奖 / 拍卖许可除外）。",
+    "tagFees": [
+      {
+        "id": "special-app-quality",
+        "nameZh": "特别许可抽签申请 —— Quality 类（每份）",
+        "nameEn": "Special Hunt Permit Application - Quality",
+        "residentFee": 18.72,
+        "nonresidentFee": 152.3,
+        "noteZh": "Goat 类别（只有 1 个类别，最多 4 个志愿）。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "id": "special-mgs",
+        "nameZh": "驼鹿 / 山羊 / 大角羊特别狩猎执照与标签（中签后）",
+        "nameEn": "Special Hunt Moose, Goat, or Sheep License and Tag",
+        "residentFee": 457.4,
+        "nonresidentFee": 2279.0,
+        "noteZh": "三者同价，只能通过特别许可抽签获得；中签后才买，须在 WDFW 规定期限内付款（手册写每年 7 月 31 日；WAC 规定至少 15 天），否则名额转给候补。买后不退不换。2026 年较 2025 年（$332 / $1,652）上调。",
+        "group": "tag",
+        "stage": "if-drawn"
+      },
+      {
+        "id": "raffle-single",
+        "nameZh": "抽奖券：鹿、马鹿、驼鹿、山羊（每张）",
+        "nameEn": "Raffle Ticket - Deer, Elk, Moose & Mountain Goat",
+        "residentFee": 8.09,
+        "nonresidentFee": 8.09,
+        "noteZh": "Mt. St. Helens South 山羊抽奖；居民非居民都可买，张数不限，2026 年截止 7 月 15 日。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "gmus",
+    "sources": [
+      {
+        "label": "WDFW 2026 Washington Big Game Hunting Regulations（2026-04-01 至 2027-03-31 有效；WDFW 与 eRegulations 合作发布的官方手册 PDF）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26WAHD_LR2.pdf",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW License, Tags & Permit Fees（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/license-tags-permit-fees",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW Special Permit Application Instructions（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/special-permit-application-instructions",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW Mandatory Hunter Reporting（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/mandatory-hunter-reporting",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WAC 220-412-080 Special hunting season permits（华盛顿州法规官方文本，Code Reviser）",
+        "url": "https://lawfilesext.leg.wa.gov/law/WAC/WAC%20220%20%20TITLE/WAC%20220%20-412%20%20CHAPTER/WAC%20220%20-412%20-080.htm",
+        "accessed": "2026-12-13"
+      }
+    ],
+    "verifiedAt": "2026-12-13"
+  },
+  {
+    "speciesId": "rocky-mountain-bighorn-sheep",
+    "status": "open",
+    "access": [
+      "draw",
+      "auction-raffle"
+    ],
+    "summaryZh": "WAC 220-400-020 把加州大角羊和落基山大角羊同列为狩猎动物。华州特别许可抽签的大角羊猎区都在中部的加州大角羊种群（Selah Butte、Cleman Mountain、Lincoln Cliffs、Quilomene、Swakane、Chelan Butte 等 Sheep Unit）：2026 年 Any Ram 共 21 张（7 个猎，如 Cleman Mountain 8 张、2025 年 7,283 人申请 / 平均 20 分），全部类别 34 张。东南部 Hells Canyon 一带的落基山大角羊只有 Washington Wild Sheep Foundation 的抽奖许可（GMU 113、172、186、181 部分）和拍卖许可。另有 WDFW California Bighorn Sheep 抽奖（Manson、Chelan Butte、Quilomene、Cleman Mtn.）和中南 / 中北华州多物种抽奖。用 Any Ram 许可猎获过公羊者终身不能再申请 Any Ram 类别；Ewe、Juvenile Ram、Youth、Disabled 类别每年都可申请。申请前须完成猎人教育，中签后才买执照（非居民 $2,279）；公羊须在 10 天内交 WDFW 检查并在角上永久打标。",
+    "seasonsZh": "2026 特别许可猎季：Any Ram 多为 10/1–31（Lincoln Cliffs、Swakane、Chelan Butte A 为 9/15–10/10，Chelan Butte B 为 10/11–11/15）；Ewe / Juvenile Ram / Youth / Disabled 猎在 9/15–10/31 之间。抽奖猎 9/1–12/31。",
+    "bagLimitZh": "每人每年 1 只大角羊（即使抽中多个类别）；Any Ram 终身 1 只（抽奖 / 拍卖除外）。",
+    "tagFees": [
+      {
+        "id": "special-app-quality",
+        "nameZh": "特别许可抽签申请 —— Quality 类（每份）",
+        "nameEn": "Special Hunt Permit Application - Quality",
+        "residentFee": 18.72,
+        "nonresidentFee": 152.3,
+        "noteZh": "Sheep Any Ram 类别（最多 4 个志愿）。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "id": "special-app",
+        "nameZh": "特别许可抽签申请（每类别每份）",
+        "nameEn": "Special Hunt Permit Application",
+        "residentFee": 9.61,
+        "nonresidentFee": 152.3,
+        "noteZh": "Sheep Ewe、Juvenile Ram、Youth、Disabled 类别。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "id": "special-mgs",
+        "nameZh": "驼鹿 / 山羊 / 大角羊特别狩猎执照与标签（中签后）",
+        "nameEn": "Special Hunt Moose, Goat, or Sheep License and Tag",
+        "residentFee": 457.4,
+        "nonresidentFee": 2279.0,
+        "noteZh": "三者同价，只能通过特别许可抽签获得；中签后才买，须在 WDFW 规定期限内付款（手册写每年 7 月 31 日；WAC 规定至少 15 天），否则名额转给候补。买后不退不换。2026 年较 2025 年（$332 / $1,652）上调。",
+        "group": "tag",
+        "stage": "if-drawn"
+      },
+      {
+        "id": "raffle-sheep",
+        "nameZh": "抽奖券：大角羊（每张）",
+        "nameEn": "Raffle Ticket - Bighorn Sheep",
+        "residentFee": 15.68,
+        "nonresidentFee": 15.68,
+        "group": "application",
+        "stage": "apply",
+        "optional": true,
+        "noteZh": "WDFW California Bighorn Sheep 抽奖（每张 $15.68）；落基山大角羊抽奖由 Washington Wild Sheep Foundation 另行出售（2026 年 7 月 8 日前邮戳）。"
+      }
+    ],
+    "zoneLayer": "gmus",
+    "sources": [
+      {
+        "label": "WDFW 2026 Washington Big Game Hunting Regulations（2026-04-01 至 2027-03-31 有效；WDFW 与 eRegulations 合作发布的官方手册 PDF）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26WAHD_LR2.pdf",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW License, Tags & Permit Fees（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/license-tags-permit-fees",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW Special Permit Application Instructions（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/special-permit-application-instructions",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW Mandatory Hunter Reporting（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/mandatory-hunter-reporting",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WAC 220-412-080 Special hunting season permits（华盛顿州法规官方文本，Code Reviser）",
+        "url": "https://lawfilesext.leg.wa.gov/law/WAC/WAC%20220%20%20TITLE/WAC%20220%20-412%20%20CHAPTER/WAC%20220%20-412%20-080.htm",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WAC 220-400-020 Classification of wild animals（华盛顿州法规官方文本，Code Reviser）",
+        "url": "https://lawfilesext.leg.wa.gov/law/WAC/WAC%20220%20%20TITLE/WAC%20220%20-400%20%20CHAPTER/WAC%20220%20-400%20-020.htm",
+        "accessed": "2026-12-13"
+      }
+    ],
+    "verifiedAt": "2026-12-13"
+  },
+  {
+    "speciesId": "black-bear",
+    "status": "open",
+    "access": [
+      "otc",
+      "auction-raffle"
+    ],
+    "summaryZh": "华州黑熊遍布西部林区、喀斯喀特山脉和东北部。秋季普通季直接买熊执照（非居民 $306.10）即可，不用抽签；猎第二头须另买第二张熊执照（每人最多 2 张）。2026 年手册只有秋季普通季，没有春季熊特别许可。全州禁止用狗和诱饵猎熊（RCW 77.15.245）。东北部和北喀斯喀特有灰熊（受州和联邦保护）：GMU 101、105、108、111、113、117、121、203、204、209、215、218、224、231、242–244、418、426、437、450 猎熊前必须通过 WDFW 网上熊识别测试（80 分以上）。幼熊和带幼熊的母熊不能猎。猎获者必须提交第一前臼齿（含完整牙根）用于年龄鉴定，2026 年截止 12 月 1 日。另有东北、东南、中北华州多物种抽奖含 1 头额外黑熊。",
+    "seasonsZh": "2026 秋季普通季：**8/1–11/15**；熊管理单元 5 Okanogan（GMU 203、209、215、218、224、231、233、239、242、243）为 8/15–11/15。关闭：GMU 157、410–417、419–424、490、522、655；GMU 485 须持该区鹿或马鹿特别许可。",
+    "bagLimitZh": "大多数熊管理单元每季 2 头（第二头须买第二张熊执照）；BBMU 5 Okanogan 和 BBMU 14 Willapa Hills（GMU 501、506、530、658、660、663、672、673、681、699）为 1 头。",
+    "tagFees": [
+      {
+        "id": "bear-license",
+        "nameZh": "熊执照（含 1 张熊运输标签）",
+        "nameEn": "Bear License",
+        "residentFee": 32.86,
+        "nonresidentFee": 306.1,
+        "noteZh": "部分 GMU 须先通过 WDFW 网上熊识别测试（80 分以上）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "id": "second-bear",
+        "nameZh": "第二张熊执照与标签",
+        "nameEn": "Second Black Bear License and Tag",
+        "residentFee": 32.86,
+        "nonresidentFee": 306.1,
+        "noteZh": "猎第二头熊必须另买；每人最多 2 张熊标签，且只能在限额为 2 的熊管理单元使用。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "gmus",
+    "sources": [
+      {
+        "label": "WDFW 2026 Washington Big Game Hunting Regulations（2026-04-01 至 2027-03-31 有效；WDFW 与 eRegulations 合作发布的官方手册 PDF）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26WAHD_LR2.pdf",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW License, Tags & Permit Fees（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/license-tags-permit-fees",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW Mandatory Hunter Reporting（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/mandatory-hunter-reporting",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW Black Bear（eRegulations 官方电子版，2026-05-01 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/black-bear",
+        "accessed": "2026-12-13"
+      }
+    ],
+    "verifiedAt": "2026-12-13"
+  },
+  {
+    "speciesId": "mountain-lion",
+    "status": "open",
+    "access": [
+      "otc-quota",
+      "auction-raffle"
+    ],
+    "summaryZh": "华州的美洲狮（cougar）普通季直接买美洲狮执照（非居民 $306.10），不用抽签；全州按美洲狮狩猎区设猎获上限，某区达到上限即提前关闭（每周四更新，出猎前查热线 1-866-364-4868 或 WDFW 网站）。禁止用狗猎美洲狮（RCW 77.15.245，只有渔猎委员会批准的管理清除除外）。带斑点的幼崽和带幼崽的成兽不能猎。猎获后 3 个工作日内带未冷冻的皮和头骨（保留性别证据）到 WDFW 封印采样；所有买了美洲狮标签的人须在 3 月 31 日前报告。另有东北、东南、中北华州多物种抽奖含 1 头额外美洲狮。",
+    "seasonsZh": "2026-27 普通季：**2026-09-01 至 2027-03-31**（或该狩猎区达到上限时提前关闭）。现代枪械、前装枪、弓箭均可（.22 中心发火以上）。",
+    "bagLimitZh": "每执照年 1 头（任意性别，但不得猎带斑点幼崽或带幼崽的成兽）。",
+    "tagFees": [
+      {
+        "id": "cougar-license",
+        "nameZh": "美洲狮执照（含 1 张运输标签）",
+        "nameEn": "Cougar License",
+        "residentFee": 32.86,
+        "nonresidentFee": 306.1,
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "gmus",
+    "sources": [
+      {
+        "label": "WDFW 2026 Washington Big Game Hunting Regulations（2026-04-01 至 2027-03-31 有效；WDFW 与 eRegulations 合作发布的官方手册 PDF）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26WAHD_LR2.pdf",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW License, Tags & Permit Fees（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/license-tags-permit-fees",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW Cougar General Seasons（eRegulations 官方电子版）",
+        "url": "https://www.eregulations.com/washington/hunting/cougar-general-seasons",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW Mandatory Hunter Reporting（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/mandatory-hunter-reporting",
+        "accessed": "2026-12-13"
+      }
+    ],
+    "verifiedAt": "2026-12-13"
+  },
+  {
+    "speciesId": "wild-turkey",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw",
+      "auction-raffle"
+    ],
+    "summaryZh": "华州火鸡主要在东部华州（东北部、东南部）和 Klickitat 一带，西部华州春季只能猎 1 只。普通季须小型猎物执照（非居民 $252.47）+ 火鸡运输标签（第 1 张非居民 $61.22、之后每张 $91.58），直接购买、不用抽签。另有秋季火鸡特别许可（2026 年只有 Teanaway GMU 335 一个猎，50 张，11/15–12/15，2025 年 1,060 人申请 / 平均 4 分）和东北华州多物种抽奖。只能用霰弹枪 / 手枪配 #4 或更小的霰弹（弹仓 + 膛内不超过 3 发）、弓或弩；禁止用狗、电子叫声器和诱饵。每张标签都要提交春季和 / 或秋季狩猎报告。",
+    "seasonsZh": "- **春季青少年**：2027-04-01–07（全州）\n- **春季普通季**：2027-04-15–05-31，只能猎雄火鸡或有可见胡须的火鸡\n- **秋季普通季**：2026-09-01–12-31：GMU 101–154、162–186；382、388、568–578；203–290\n- 秋季关闭：GMU 157、328–381、全部 400 号段、501–564、全部 600 号段\n- **秋季特别许可**：GMU 335 Teanaway，11/15–12/15（50 张）",
+    "bagLimitZh": "春季全州合计 3 只（含青少年季）：Klickitat 县 2 只、Spokane 县 3 只、东部其余地区 2 只（Kittitas 县、Yakima 县各最多 1 只）、西部华州 1 只。秋季全州合计 4 只：GMU 101–154、162–186 为 2 只无胡须 + 2 只任意性别；382、388、568–578 为 2 只任意性别；203–290 为 1 只任意性别。每只都要一张火鸡标签。",
+    "tagFees": [
+      {
+        "id": "small-game",
+        "nameZh": "小型猎物执照",
+        "nameEn": "Small Game License",
+        "residentFee": 55.13,
+        "nonresidentFee": 252.47,
+        "noteZh": "猎除大型猎物和西部华州放养雉鸡以外的所有鸟兽（高地鸟、水禽、兔、火鸡、短尾猫、狐、浣熊等）都需要；火鸡另需火鸡标签，候鸟另需候鸟许可。森林松鸡、郊狼、乌鸦和未分类野生动物用大型或小型猎物执照均可。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "id": "turkey-tag",
+        "nameZh": "火鸡标签（第 1 张）",
+        "nameEn": "Turkey Tag",
+        "residentFee": 21.75,
+        "nonresidentFee": 61.22,
+        "noteZh": "须同时持小型猎物执照。",
+        "group": "tag",
+        "stage": "buy"
+      },
+      {
+        "id": "turkey-tag-extra",
+        "nameZh": "额外火鸡标签（每张）",
+        "nameEn": "Additional Turkey Tags",
+        "residentFee": 21.75,
+        "nonresidentFee": 91.58,
+        "noteZh": "春季全州最多 3 只、秋季最多 4 只（各区另有限制）。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "id": "special-app",
+        "nameZh": "特别许可抽签申请（每类别每份）",
+        "nameEn": "Special Hunt Permit Application",
+        "residentFee": 9.61,
+        "nonresidentFee": 152.3,
+        "noteZh": "秋季火鸡（Fall Turkey）特别许可申请；须先持小型猎物执照，组队最多 4 人。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "gmus",
+    "sources": [
+      {
+        "label": "WDFW 2026-2027 Washington Game Bird and Small Game Hunting Regulations（2026-07-01 至 2027-06-30 有效，官方手册 PDF）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26WAGB-LR2.pdf",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW 2026 Washington Big Game Hunting Regulations（2026-04-01 至 2027-03-31 有效；WDFW 与 eRegulations 合作发布的官方手册 PDF）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26WAHD_LR2.pdf",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW License, Tags & Permit Fees（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/license-tags-permit-fees",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW Special Permit Application Instructions（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/special-permit-application-instructions",
+        "accessed": "2026-12-13"
+      }
+    ],
+    "verifiedAt": "2026-12-13"
+  },
+  {
+    "speciesId": "coyote",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "郊狼在华州属未分类野生动物（不是狩猎动物、也不受保护），持小型或大型猎物执照均可全年猎取，无限额。禁止用狗猎郊狼（RCW 77.15.245）。全年可在夜间用灯猎，但 10–11 月现代枪械鹿 / 马鹿普通季期间禁止夜猎。灰狼在华州是濒危物种，猎郊狼务必辨认清楚。",
+    "seasonsZh": "全年开放。",
+    "bagLimitZh": "无限额。",
+    "tagFees": [
+      {
+        "id": "small-game",
+        "nameZh": "小型猎物执照",
+        "nameEn": "Small Game License",
+        "residentFee": 55.13,
+        "nonresidentFee": 252.47,
+        "noteZh": "小型猎物执照或任何大型猎物执照均可猎郊狼（已有鹿 / 马鹿执照就不用再买）。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "WDFW 2026-2027 Washington Game Bird and Small Game Hunting Regulations（2026-07-01 至 2027-06-30 有效，官方手册 PDF）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26WAGB-LR2.pdf",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW 2026 Washington Big Game Hunting Regulations（2026-04-01 至 2027-03-31 有效；WDFW 与 eRegulations 合作发布的官方手册 PDF）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26WAHD_LR2.pdf",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WAC 220-416-010 2024-2027 Small game and other wildlife seasons（华盛顿州法规官方文本，Code Reviser）",
+        "url": "https://lawfilesext.leg.wa.gov/law/WAC/WAC%20220%20%20TITLE/WAC%20220%20-416%20%20CHAPTER/WAC%20220%20-416%20-010.htm",
+        "accessed": "2026-12-13"
+      }
+    ],
+    "verifiedAt": "2026-12-13"
+  },
+  {
+    "speciesId": "bobcat",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "短尾猫是华州的狩猎动物兼毛皮动物，持小型猎物执照可猎，无限额。禁止用狗；GMU 101、105、108、111、113、117、203、204、215、218、224、231、233、242–247、250、426、450 全年禁止夜猎短尾猫，其他地方 10–11 月现代枪械鹿 / 马鹿季期间也禁止夜猎。猎获后须带未冷冻的整张毛皮和风干的完整下颌骨到 WDFW 封印并提交收获报告，截止 2027-04-20。加拿大猞猁是濒危物种，全州禁猎，务必分清。",
+    "seasonsZh": "2026-27：**9/1–3/15**（全州）。",
+    "bagLimitZh": "无限额。",
+    "tagFees": [
+      {
+        "id": "small-game",
+        "nameZh": "小型猎物执照",
+        "nameEn": "Small Game License",
+        "residentFee": 55.13,
+        "nonresidentFee": 252.47,
+        "noteZh": "猎除大型猎物和西部华州放养雉鸡以外的所有鸟兽（高地鸟、水禽、兔、火鸡、短尾猫、狐、浣熊等）都需要；火鸡另需火鸡标签，候鸟另需候鸟许可。森林松鸡、郊狼、乌鸦和未分类野生动物用大型或小型猎物执照均可。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "WDFW 2026-2027 Washington Game Bird and Small Game Hunting Regulations（2026-07-01 至 2027-06-30 有效，官方手册 PDF）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26WAGB-LR2.pdf",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WAC 220-416-010 2024-2027 Small game and other wildlife seasons（华盛顿州法规官方文本，Code Reviser）",
+        "url": "https://lawfilesext.leg.wa.gov/law/WAC/WAC%20220%20%20TITLE/WAC%20220%20-416%20%20CHAPTER/WAC%20220%20-416%20-010.htm",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW 2026 Washington Big Game Hunting Regulations（2026-04-01 至 2027-03-31 有效；WDFW 与 eRegulations 合作发布的官方手册 PDF）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26WAHD_LR2.pdf",
+        "accessed": "2026-12-13"
+      }
+    ],
+    "verifiedAt": "2026-12-13"
+  },
+  {
+    "speciesId": "red-fox",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "赤狐在华州是狩猎动物兼毛皮动物，持小型猎物执照可猎，无限额。但 Mt. Baker-Snoqualmie、Okanogan、Wenatchee、Gifford Pinchot 国家森林范围内全部关闭——那里有州濒危的喀斯喀特赤狐（Cascade red fox）。也可持诱捕执照诱捕。",
+    "seasonsZh": "2026-27：**9/1–3/15**（上述国家森林范围内关闭）。",
+    "bagLimitZh": "无限额。",
+    "tagFees": [
+      {
+        "id": "small-game",
+        "nameZh": "小型猎物执照",
+        "nameEn": "Small Game License",
+        "residentFee": 55.13,
+        "nonresidentFee": 252.47,
+        "noteZh": "猎除大型猎物和西部华州放养雉鸡以外的所有鸟兽（高地鸟、水禽、兔、火鸡、短尾猫、狐、浣熊等）都需要；火鸡另需火鸡标签，候鸟另需候鸟许可。森林松鸡、郊狼、乌鸦和未分类野生动物用大型或小型猎物执照均可。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "WDFW 2026-2027 Washington Game Bird and Small Game Hunting Regulations（2026-07-01 至 2027-06-30 有效，官方手册 PDF）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26WAGB-LR2.pdf",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WAC 220-416-010 2024-2027 Small game and other wildlife seasons（华盛顿州法规官方文本，Code Reviser）",
+        "url": "https://lawfilesext.leg.wa.gov/law/WAC/WAC%20220%20%20TITLE/WAC%20220%20-416%20%20CHAPTER/WAC%20220%20-416%20-010.htm",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW 2026 Washington Big Game Hunting Regulations（2026-04-01 至 2027-03-31 有效；WDFW 与 eRegulations 合作发布的官方手册 PDF）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26WAHD_LR2.pdf",
+        "accessed": "2026-12-13"
+      }
+    ],
+    "verifiedAt": "2026-12-13"
+  },
+  {
+    "speciesId": "raccoon",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "浣熊在华州是狩猎动物兼毛皮动物，持小型猎物执照可猎，无限额。可以用狗猎浣熊，但 10–11 月现代枪械鹿 / 马鹿普通季期间禁止带狗猎、也禁止夜猎。",
+    "seasonsZh": "2026-27：**9/1–3/15**（全州）。",
+    "bagLimitZh": "无限额。",
+    "tagFees": [
+      {
+        "id": "small-game",
+        "nameZh": "小型猎物执照",
+        "nameEn": "Small Game License",
+        "residentFee": 55.13,
+        "nonresidentFee": 252.47,
+        "noteZh": "猎除大型猎物和西部华州放养雉鸡以外的所有鸟兽（高地鸟、水禽、兔、火鸡、短尾猫、狐、浣熊等）都需要；火鸡另需火鸡标签，候鸟另需候鸟许可。森林松鸡、郊狼、乌鸦和未分类野生动物用大型或小型猎物执照均可。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "WDFW 2026-2027 Washington Game Bird and Small Game Hunting Regulations（2026-07-01 至 2027-06-30 有效，官方手册 PDF）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26WAGB-LR2.pdf",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WAC 220-416-010 2024-2027 Small game and other wildlife seasons（华盛顿州法规官方文本，Code Reviser）",
+        "url": "https://lawfilesext.leg.wa.gov/law/WAC/WAC%20220%20%20TITLE/WAC%20220%20-416%20%20CHAPTER/WAC%20220%20-416%20-010.htm",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW 2026 Washington Big Game Hunting Regulations（2026-04-01 至 2027-03-31 有效；WDFW 与 eRegulations 合作发布的官方手册 PDF）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26WAHD_LR2.pdf",
+        "accessed": "2026-12-13"
+      }
+    ],
+    "verifiedAt": "2026-12-13"
+  },
+  {
+    "speciesId": "pronghorn",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "叉角羚在华州法规上属狩猎动物，但已被重新引入到 Yakama 和 Colville 保留地（由部落政府管理），渔猎委员会目前没有批准任何猎季。保留地内外都可能遇到小群叉角羚，与骡鹿分布重叠，猎鹿时注意分辨。",
+    "sources": [
+      {
+        "label": "WDFW 2026 Washington Big Game Hunting Regulations（2026-04-01 至 2027-03-31 有效；WDFW 与 eRegulations 合作发布的官方手册 PDF）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26WAHD_LR2.pdf",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WAC 220-400-020 Classification of wild animals（华盛顿州法规官方文本，Code Reviser）",
+        "url": "https://lawfilesext.leg.wa.gov/law/WAC/WAC%20220%20%20TITLE/WAC%20220%20-400%20%20CHAPTER/WAC%20220%20-400%20-020.htm",
+        "accessed": "2026-12-13"
+      }
+    ],
+    "verifiedAt": "2026-12-13"
+  },
+  {
+    "speciesId": "gray-wolf",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "灰狼是华州州濒危物种，受州和联邦法律保护，全州禁止猎杀（手册：\"protected by state and federal laws so they cannot be shot or killed\"）。猎郊狼时务必辨认清楚。",
+    "sources": [
+      {
+        "label": "WDFW 2026 Washington Big Game Hunting Regulations（2026-04-01 至 2027-03-31 有效；WDFW 与 eRegulations 合作发布的官方手册 PDF）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26WAHD_LR2.pdf",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW 2026-2027 Washington Game Bird and Small Game Hunting Regulations（2026-07-01 至 2027-06-30 有效，官方手册 PDF）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26WAGB-LR2.pdf",
+        "accessed": "2026-12-13"
+      }
+    ],
+    "verifiedAt": "2026-12-13"
+  },
+  {
+    "speciesId": "brown-bear",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "灰熊在华州是州濒危物种、也受联邦保护，禁止猎杀；东北部和北喀斯喀特的部分 GMU 猎黑熊前必须通过熊识别测试。非法猎杀灰熊的刑事罚金为 $12,000。",
+    "sources": [
+      {
+        "label": "WDFW 2026 Washington Big Game Hunting Regulations（2026-04-01 至 2027-03-31 有效；WDFW 与 eRegulations 合作发布的官方手册 PDF）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26WAHD_LR2.pdf",
+        "accessed": "2026-12-13"
+      }
+    ],
+    "verifiedAt": "2026-12-13"
+  },
+  {
+    "speciesId": "canada-lynx",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "加拿大猞猁是华州州濒危物种，全州禁止猎取和诱捕（手册把猞猁和狼一起列为 \"cannot be shot or killed\"）；猎短尾猫时务必分清。",
+    "sources": [
+      {
+        "label": "WDFW 2026 Washington Big Game Hunting Regulations（2026-04-01 至 2027-03-31 有效；WDFW 与 eRegulations 合作发布的官方手册 PDF）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26WAHD_LR2.pdf",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW 2026-2027 Washington Game Bird and Small Game Hunting Regulations（2026-07-01 至 2027-06-30 有效，官方手册 PDF）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26WAGB-LR2.pdf",
+        "accessed": "2026-12-13"
+      }
+    ],
+    "verifiedAt": "2026-12-13"
+  },
+  {
+    "speciesId": "caribou",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "林地驯鹿（woodland caribou）是华州州濒危物种，禁止猎取；非法猎杀的刑事罚金为 $12,000。外州猎获的驯鹿带入华州须遵守 CWD 尸体运输规定（只能带去骨肉、清洁头骨 / 角等）。",
+    "sources": [
+      {
+        "label": "WDFW 2026 Washington Big Game Hunting Regulations（2026-04-01 至 2027-03-31 有效；WDFW 与 eRegulations 合作发布的官方手册 PDF）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26WAHD_LR2.pdf",
+        "accessed": "2026-12-13"
+      },
+      {
+        "label": "WDFW Chronic Wasting Disease (CWD)（eRegulations 官方电子版，2026-09-28 更新）",
+        "url": "https://www.eregulations.com/washington/hunting/chronic-wasting-disease-cwd",
+        "accessed": "2026-12-13"
+      }
+    ],
+    "verifiedAt": "2026-12-13"
+  }
+]

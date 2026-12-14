@@ -1,20 +1,21 @@
 import { useEffect, useState } from 'react';
-import { loadAllHunts, loadHunts } from '../data';
+import { loadAllHunts, loadHuntsFor } from '../data';
 import type { Hunt } from '../types';
 
-/** A state's hunts (undefined while loading). */
-export function useHunts(state: string): Hunt[] | undefined {
-  const [got, setGot] = useState<{ state: string; hunts: Hunt[] }>();
+/** The hunt files a species page in `state` needs (undefined while loading). Includes other species in the same files. */
+export function useHuntsFor(speciesId: string, state: string): Hunt[] | undefined {
+  const key = `${state}:${speciesId}`;
+  const [got, setGot] = useState<{ key: string; hunts: Hunt[] }>();
   useEffect(() => {
     let live = true;
-    loadHunts(state).then((hunts) => {
-      if (live) setGot({ state, hunts });
+    loadHuntsFor(speciesId, state).then((hunts) => {
+      if (live) setGot({ key, hunts });
     });
     return () => {
       live = false;
     };
-  }, [state]);
-  return got?.state === state ? got.hunts : undefined;
+  }, [key, speciesId, state]);
+  return got?.key === key ? got.hunts : undefined;
 }
 
 /** Every state's hunts (undefined while loading). */

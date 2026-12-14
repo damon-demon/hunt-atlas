@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { Hunt } from '../types';
-import { drawFor, estimateDrawOdds, scoreHunts, pointKey } from './scoring';
+import { DEFAULT_WEIGHTS, drawFor, estimateDrawOdds, scoreHunts, pointKey } from './scoring';
 import { levelOdds } from './creep';
 
 const base: Hunt = {
@@ -186,5 +186,37 @@ describe('squared-points lottery', () => {
   });
   it('everyone draws when tags cover the applicants', () => {
     expect(estimateDrawOdds({ ...h, draw: { ...h.draw!, tags: 5000 } }, 0)).toBe(1);
+  });
+});
+
+describe('small-sample success', () => {
+  const mk = (id: string, hunters: number, harvest: number): Hunt => ({
+    ...base,
+    id,
+    access: 'otc',
+    harvest: { year: 2025, hunters, harvest, successRate: harvest / hunters },
+  });
+  it('a 1-of-1 hunt no longer sets the bar for everyone else', () => {
+    const [tiny, big] = scoreHunts([mk('tiny', 1, 1), mk('big', 200, 120)], () => 0, { odds: 0, success: 100, quality: 0 });
+    expect(tiny.raw.success).toBe(1); // shown as-is
+    expect(big.metrics.success!).toBeGreaterThan(0.9); // was 0.6 when normalized against the 100% hunt
+    expect(tiny.metrics.success!).toBeLessThanOrEqual(1);
+  });
+});
+
+describe('missing metrics', () => {
+  it('count as the list median, so a quality-only hunt does not outrank complete ones', () => {
+    const full = (id: string, rate: number, q: 1 | 2 | 3 | 4 | 5): Hunt => ({
+      ...base,
+      id,
+      draw: { year: 2026, tags: 50, applicants: 100 },
+      harvest: { year: 2025, hunters: 100, harvest: rate * 100, successRate: rate },
+      quality: { score: q, basisZh: '' },
+    });
+    const sparse: Hunt = { ...base, id: 'sparse', quality: { score: 5, basisZh: '' } };
+    const s = scoreHunts([full('a', 0.8, 4), full('b', 0.6, 4), full('c', 0.4, 3), sparse], () => 0, DEFAULT_WEIGHTS);
+    const by = Object.fromEntries(s.map((x) => [x.hunt.id, x.score!]));
+    expect(by.sparse).toBeLessThan(by.a);
+    expect(s.find((x) => x.hunt.id === 'sparse')!.missing).toEqual(['odds', 'success']);
   });
 });

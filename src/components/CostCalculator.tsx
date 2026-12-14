@@ -1,7 +1,8 @@
 import { useState } from 'react';
 import type { Fee, StateInfo, StateSpecies } from '../types';
 import { categories, speciesById } from '../data';
-import { plannerActions, usePlanner } from '../lib/planner';
+import { residencyIn, usePlanner } from '../lib/planner';
+import type { Residency } from '../lib/scoring';
 import { usd } from '../lib/format';
 
 const stageZh: Record<NonNullable<Fee['stage']>, string> = {
@@ -18,7 +19,10 @@ function price(f: Fee, resident: boolean) {
 /** "我要打 X，需要买什么" — base license + required items for the species, split into pay-now / pay-if-drawn. */
 export function CostCalculator({ st, list }: { st: StateInfo; list: StateSpecies[] }) {
   const planner = usePlanner();
-  const resident = planner.residency === 'resident';
+  // Defaults to how you'd apply here (resident only in your home state); the toggle is a what-if for this calculator only.
+  const [pick, setPick] = useState<{ code: string; r: Residency }>();
+  const residency = pick?.code === st.code ? pick.r : residencyIn(planner, st.code);
+  const resident = residency === 'resident';
   const open = list.filter((x) => x.status !== 'prohibited');
   const [sid, setSid] = useState(open.find((x) => x.speciesId === 'mule-deer')?.speciesId ?? open[0]?.speciesId);
   const ss = open.find((x) => x.speciesId === sid);
@@ -58,9 +62,9 @@ export function CostCalculator({ st, list }: { st: StateInfo; list: StateSpecies
               key={r}
               type="button"
               role="radio"
-              aria-checked={planner.residency === r}
-              className={planner.residency === r ? 'on' : undefined}
-              onClick={() => plannerActions.setResidency(r)}
+              aria-checked={residency === r}
+              className={residency === r ? 'on' : undefined}
+              onClick={() => setPick({ code: st.code, r })}
             >
               {r === 'resident' ? `${st.code} 居民` : '外州'}
             </button>
@@ -105,7 +109,7 @@ export function CostCalculator({ st, list }: { st: StateInfo; list: StateSpecies
         </p>
       )}
       {ss?.residentOnly && <p className="hint">这个物种只对居民开放。</p>}
-      <p className="hint">16 岁以下可以用青少年执照代替年度执照。价格已含 3% 申请费；在代理点购买另加 5% 手续费。</p>
+      {st.feesNoteZh && <p className="hint">{st.feesNoteZh}</p>}
     </div>
   );
 }

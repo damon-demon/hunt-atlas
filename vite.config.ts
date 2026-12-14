@@ -43,8 +43,8 @@ function eatingRatings(): Plugin {
 }
 
 /**
- * `virtual:hunt-index` → { [state]: { [speciesId]: number of hunts } }. Hunt files are lazy-loaded per state
- * (several MB once more states are in); species pages only need the counts.
+ * `virtual:hunt-index` → default { [state]: { [speciesId]: number of hunts } }, plus `files` { [hunt file]: species ids in it }.
+ * Hunt files are lazy-loaded (several MB per state); species pages load only the files that hold their species.
  */
 function huntIndex(): Plugin {
   const id = 'virtual:hunt-index';
@@ -57,6 +57,7 @@ function huntIndex(): Plugin {
     load(x) {
       if (x !== resolved) return;
       const out: Record<string, Record<string, number>> = {};
+      const files: Record<string, string[]> = {}; // './states/wa/hunts-deer.json' -> species in it
       for (const st of readdirSync(dir).sort()) {
         const sdir = join(dir, st);
         if (!existsSync(sdir) || !/^[a-z]{2}$/.test(st)) continue;
@@ -66,9 +67,10 @@ function huntIndex(): Plugin {
           const hunts = JSON.parse(readFileSync(path, 'utf8')) as { speciesIds: string[] }[];
           const counts = (out[st.toUpperCase()] ??= {});
           for (const h of hunts) for (const sid of h.speciesIds) counts[sid] = (counts[sid] ?? 0) + 1;
+          files[`./states/${st}/${f}`] = [...new Set(hunts.flatMap((h) => h.speciesIds))].sort();
         }
       }
-      return `export default ${JSON.stringify(out)};`;
+      return `export default ${JSON.stringify(out)};\nexport const files = ${JSON.stringify(files)};`;
     },
     configureServer(server) {
       const onChange = (file: string) => {

@@ -1,5 +1,5 @@
 import type { Business, Hunt } from '../types';
-import type { ScoredHunt } from '../lib/scoring';
+import { SHRINK_K, type ScoredHunt } from '../lib/scoring';
 import { accessZh, huntLabel, num, pct, scoreColor, weaponZh } from '../lib/format';
 import { plannerActions, usePlanner } from '../lib/planner';
 import { PointsChart } from './PointsChart';
@@ -24,8 +24,10 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, pool, 
   const d = s.draw; // numbers for your residency
   const split = !!h.drawNonresident || h.draw?.pool === 'resident';
   const who = s.residency === 'nonresident' ? '外州' : '居民';
-  const weighted = d?.weighting === 'squared-points';
-  const usesPoints = !!d && (weighted || (d.byPoints?.length ?? 0) > 0 || d.minPointsDrawn !== undefined);
+  const weighted = !!d?.weighting;
+  // Points matter if either residency's table is by points (a nonresident table may be empty when nobody applied).
+  const pointsDraw = [h.draw, h.drawNonresident].some((x) => x && (x.weighting === 'squared-points' || (x.byPoints?.length ?? 0) > 0 || x.minPointsDrawn !== undefined));
+  const usesPoints = !!d && (weighted || pointsDraw);
   const counts = d ? `${d.year} 年${d.applicants !== undefined ? ` ${num(d.applicants)} 份申请` : ''}${d.tags !== undefined ? `、${num(d.tags)} 个名额` : ''}` : '';
 
   return (
@@ -64,11 +66,15 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, pool, 
             {h.access !== 'draw'
               ? '不用抽签'
               : !d
-                ? split ? `没有公布${who}的抽签数据` : '暂无抽签数据'
+                ? split ? `没有${who}的抽签数据` : '暂无抽签数据'
+                : s.raw.odds === undefined
+                  ? `${d.year} 年${d.applicants === 0 ? `没有${who}首选申请人` : '数据不全'}，无法估算`
+                  : d.tags === 0
+                    ? `${d.year} 年${who} ${num(d.applicants)} 人首选申请，没有人中签`
                 : weighted
-                  ? (d.byPoints?.length ?? 0) > 0
+                  ? (d.byPoints?.length ?? 0) > 0 && d.weighting === 'squared-points'
                     ? `积分平方加权抽签 · 按你的 ${points ?? 0} 分 · ${d.year} 年数据`
-                    : `积分平方加权抽签 · 没公布各积分档人数，这是平均中签率 · ${counts}`
+                    : `按积分加权的随机抽签 · 没公布各积分档数据，这是所有申请人的平均中签率（积分少的人更低）· ${counts}`
                   : !usesPoints
                     ? `随机抽签，不看积分 · 单次申请的中签率 · ${counts}`
                     : `按你的 ${points ?? 0} 分 · ${d.year} 年数据${d.minPointsDrawn !== undefined ? ` · 最低中签 ${d.minPointsDrawn} 分` : ''}`}
@@ -89,6 +95,7 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, pool, 
             <b className="m-val">{pct(s.raw.success)}</b>
             <span className="m-note">
               {h.harvest ? `${h.harvest.year} 年${h.harvest.hunters !== undefined ? ` · ${num(h.harvest.hunters)} 人` : ''}${h.harvest.harvest !== undefined ? ` · 打到 ${num(h.harvest.harvest)}` : ''}` : '暂无数据'}
+              {h.harvest?.successRate !== undefined && h.harvest.hunters !== undefined && h.harvest.hunters < SHRINK_K && ' · 样本很小，综合分里已向平均值拉近'}
             </span>
           </div>
         )}
@@ -100,7 +107,7 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, pool, 
       </div>
 
       {d?.byPoints && d.byPoints.length > 0 && <PointsChart draw={d} myPoints={points} />}
-      {d && h.access === 'draw' && usesPoints && <CreepPanel hunt={h} points={points ?? 0} residency={s.residency} pool={pool} />}
+      {d && h.access === 'draw' && usesPoints && d.weighting !== 'points' && <CreepPanel hunt={h} points={points ?? 0} residency={s.residency} pool={pool} />}
       {d?.noteZh && <p className="note">{d.noteZh}</p>}
       {h.harvest?.noteZh && <p className="note">{h.harvest.noteZh}</p>}
       {h.publicLandZh && (
