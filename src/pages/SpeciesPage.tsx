@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router';
 import type { Eating } from '../types';
-import { categories, coveredStatesFor, eatingRating, huntsFor, loadEating, membersOf, speciesById, stateByCode, stateSpeciesFor } from '../data';
+import { categories, coveredStatesFor, eatingRating, huntCount, loadEating, membersOf, speciesById, stateByCode, stateSpeciesFor } from '../data';
 import { SpeciesCard } from '../components/SpeciesCard';
 import { EatingSection } from '../components/Eating';
 import { StateNotes } from '../components/StateNotes';
@@ -123,12 +123,12 @@ export function SpeciesPage() {
       <section className="panel">
         <h2>已收录的州</h2>
         {coveredEntries.length === 0 ? (
-          <Empty title="还没有收录州级数据">目前只做了加州；其他州会按同样结构陆续补上。</Empty>
+          <Empty title="还没有收录州级数据">其他州会按同样结构陆续补上。</Empty>
         ) : (
           <div className="state-list">
             {coveredEntries.map(({ code, ss, viaGroup }) => {
               const st = stateByCode.get(code);
-              const n = huntsFor(s.id, code).length;
+              const n = huntCount(s.id, code);
               return (
                 <Link key={code} to={`/species/${s.id}/${code}`} className="state-row">
                   <span className="state-code">{code}</span>

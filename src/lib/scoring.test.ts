@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { Hunt } from '../types';
-import { estimateDrawOdds, scoreHunts, pointKey } from './scoring';
+import { drawFor, estimateDrawOdds, scoreHunts, pointKey } from './scoring';
+import { levelOdds } from './creep';
 
 const base: Hunt = {
   id: 'h',
@@ -129,5 +130,61 @@ describe('estimateDrawOdds from applicant distribution', () => {
     expect(estimateDrawOdds(h, 3)).toBeCloseTo(rr + (1 - rr) * ((8 - remAbove) / remEq));
     expect(estimateDrawOdds(h, 0)).toBeCloseTo(rr);
     expect(estimateDrawOdds(h, 9)).toBe(1);
+  });
+});
+
+describe('residency', () => {
+  const split: Hunt = {
+    ...base,
+    state: 'OR',
+    pointPool: 'deer',
+    draw: { year: 2026, pool: 'resident', tags: 95, applicants: 950 },
+    drawNonresident: { year: 2026, pool: 'nonresident', tags: 5, applicants: 500 },
+  };
+  it('picks the numbers for the applicant’s residency', () => {
+    expect(drawFor(split, 'resident')?.tags).toBe(95);
+    expect(drawFor(split, 'nonresident')?.tags).toBe(5);
+    expect(estimateDrawOdds(split, 0, 'resident')).toBeCloseTo(0.1);
+    expect(estimateDrawOdds(split, 0, 'nonresident')).toBeCloseTo(0.01);
+  });
+  it('shared pool applies to both; resident-only numbers don’t apply to nonresidents', () => {
+    const shared: Hunt = { ...base, draw: { year: 2026, tags: 10, applicants: 100 } };
+    expect(drawFor(shared, 'nonresident')).toBe(shared.draw);
+    const residentOnly: Hunt = { ...base, draw: { year: 2026, pool: 'resident', tags: 10, applicants: 100 } };
+    expect(drawFor(residentOnly, 'nonresident')).toBeUndefined();
+    expect(estimateDrawOdds(residentOnly, 0, 'nonresident')).toBeUndefined();
+  });
+  it('point pools separate species that share a zone layer', () => {
+    expect(pointKey({ ...split, zoneLayer: 'units' })).toBe('OR:deer');
+    expect(pointKey({ ...split, zoneLayer: 'units', pointPool: 'elk' })).toBe('OR:elk');
+  });
+});
+
+describe('squared-points lottery', () => {
+  const rows = [
+    { points: 0, applicants: 1000 },
+    { points: 3, applicants: 100 },
+    { points: 9, applicants: 10 },
+  ];
+  const h: Hunt = { ...base, state: 'WA', pointPool: 'deer-quality', draw: { year: 2026, tags: 50, weighting: 'squared-points', byPoints: rows } };
+  it('more points → better odds, and the expected winners match the tags', () => {
+    const o = (p: number) => estimateDrawOdds(h, p)!;
+    expect(o(0)).toBeLessThan(o(3));
+    expect(o(3)).toBeLessThan(o(9));
+    const expected = rows.reduce((s, r) => s + r.applicants * levelOdds(h.draw!, r.points)!, 0);
+    expect(expected).toBeCloseTo(50, 3);
+  });
+  it('weights are (points + 1)²: a 3-point applicant has ~16× the small-odds chance of a 0-point one', () => {
+    const thin: Hunt = { ...h, draw: { ...h.draw!, tags: 1, byPoints: [{ points: 0, applicants: 100000 }, { points: 3, applicants: 1 }] } };
+    expect(estimateDrawOdds(thin, 3)! / estimateDrawOdds(thin, 0)!).toBeCloseTo(16, 1);
+  });
+  it('uses the official per-level rate when published, else the average without levels', () => {
+    const official: Hunt = { ...h, draw: { ...h.draw!, byPoints: [{ points: 0, applicants: 1000, drawn: 20 }] } };
+    expect(estimateDrawOdds(official, 0)).toBeCloseTo(0.02);
+    const avg: Hunt = { ...h, draw: { year: 2026, tags: 5, applicants: 100, weighting: 'squared-points' } };
+    expect(estimateDrawOdds(avg, 4)).toBeCloseTo(0.05);
+  });
+  it('everyone draws when tags cover the applicants', () => {
+    expect(estimateDrawOdds({ ...h, draw: { ...h.draw!, tags: 5000 } }, 0)).toBe(1);
   });
 });

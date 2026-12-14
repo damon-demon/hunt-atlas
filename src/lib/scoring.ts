@@ -1,5 +1,13 @@
-import type { Hunt } from '../types';
+import type { DrawStats, Hunt } from '../types';
 import { levelOdds } from './creep';
+
+export type Residency = 'resident' | 'nonresident';
+
+/** The drawing numbers that apply to an applicant of this residency (undefined: none published for them). */
+export function drawFor(hunt: Pick<Hunt, 'draw' | 'drawNonresident'>, residency: Residency): DrawStats | undefined {
+  if (residency === 'nonresident') return hunt.drawNonresident ?? (hunt.draw?.pool === 'resident' ? undefined : hunt.draw);
+  return hunt.draw?.pool === 'nonresident' ? undefined : hunt.draw;
+}
 
 export interface Weights {
   odds: number;
@@ -10,9 +18,9 @@ export type MetricKey = keyof Weights;
 export const METRICS: MetricKey[] = ['odds', 'success', 'quality'];
 export const DEFAULT_WEIGHTS: Weights = { odds: 40, success: 35, quality: 25 };
 
-/** Points are shared per state + species group (CA deer points cover all deer hunts). */
-export function pointKey(hunt: Pick<Hunt, 'state' | 'zoneLayer' | 'speciesIds'>): string {
-  return `${hunt.state}:${hunt.zoneLayer ?? hunt.speciesIds[0]}`;
+/** Points are shared per state + point pool (CA deer points cover all deer hunts). Pool = explicit pointPool, else the zone layer, else the species. */
+export function pointKey(hunt: Pick<Hunt, 'state' | 'zoneLayer' | 'speciesIds' | 'pointPool'>): string {
+  return `${hunt.state}:${hunt.pointPool ?? hunt.zoneLayer ?? hunt.speciesIds[0]}`;
 }
 
 const clamp01 = (n: number) => Math.max(0, Math.min(1, n));
@@ -25,14 +33,23 @@ const clamp01 = (n: number) => Math.max(0, Math.min(1, n));
  * - points-first (e.g. CA deer): points round to the highest levels, then the random round over everyone left.
  * - random-first (e.g. CA elk/pronghorn/sheep): random round over all applicants, then points round.
  */
-export function estimateDrawOdds(hunt: Hunt, points: number | undefined): number | undefined {
+export function estimateDrawOdds(hunt: Hunt, points: number | undefined, residency: Residency = 'resident'): number | undefined {
   if (hunt.access === 'otc' || hunt.access === 'otc-quota') return 1;
   if (hunt.access !== 'draw') return undefined; // auction/raffle, landowner: not something odds describe
-  const d = hunt.draw;
+  const d = drawFor(hunt, residency);
   if (!d) return undefined;
   const p = points ?? 0;
   const rows = (d.byPoints ?? []).filter((r) => r.applicants > 0).sort((a, b) => a.points - b.points);
   const total = d.applicants ?? rows.reduce((s, r) => s + r.applicants, 0);
+
+  if (d.weighting === 'squared-points') {
+    // Weighted lottery: last year's official rate at your level when published, else the model; without levels, the average.
+    const level = rows.find((r) => r.points === p);
+    if (level?.drawn !== undefined) return clamp01(level.drawn / level.applicants);
+    if (rows.length > 0 && d.tags !== undefined) return levelOdds(d, p);
+    if (d.tags !== undefined && total > 0) return clamp01(d.tags / total);
+    return undefined;
+  }
 
   if (rows.length > 0 && d.tags !== undefined && total > 0) {
     const level = rows.find((r) => r.points === p);
@@ -65,19 +82,28 @@ export function estimateDrawOdds(hunt: Hunt, points: number | undefined): number
 
 export interface ScoredHunt {
   hunt: Hunt;
+  residency: Residency;
+  draw?: DrawStats; // the drawing numbers for this residency (see drawFor)
   raw: { odds?: number; success?: number; perHunter?: number; quality?: number };
   metrics: { odds?: number; success?: number; quality?: number }; // normalized 0..1
   score?: number; // 0..100
   missing: MetricKey[];
 }
 
-export function scoreHunts(hunts: Hunt[], pointsFor: (h: Hunt) => number | undefined, weights: Weights): ScoredHunt[] {
+export function scoreHunts(
+  hunts: Hunt[],
+  pointsFor: (h: Hunt) => number | undefined,
+  weights: Weights,
+  residencyFor: (h: Hunt) => Residency = () => 'resident',
+): ScoredHunt[] {
   // Success is relative to the best hunt on the same list; bird areas report birds per hunter instead of a rate.
   const maxSuccess = Math.max(0, ...hunts.map((h) => h.harvest?.successRate ?? 0));
   const maxPerHunter = Math.max(0, ...hunts.map((h) => h.harvest?.perHunter ?? 0));
   return hunts.map((hunt) => {
+    const residency = residencyFor(hunt);
+    const draw = drawFor(hunt, residency);
     const raw = {
-      odds: estimateDrawOdds(hunt, pointsFor(hunt)),
+      odds: estimateDrawOdds(hunt, pointsFor(hunt), residency),
       success: hunt.harvest?.successRate,
       perHunter: hunt.harvest?.successRate === undefined ? hunt.harvest?.perHunter : undefined,
       quality: hunt.quality?.score,
@@ -93,7 +119,7 @@ export function scoreHunts(hunts: Hunt[], pointsFor: (h: Hunt) => number | undef
     const missing = METRICS.filter((k) => metrics[k] === undefined);
     // Over-the-counter "odds" are always 1 — on their own they say nothing about how good a hunt is.
     if (hunt.access !== 'draw' && metrics.success === undefined && metrics.quality === undefined)
-      return { hunt, raw, metrics, missing, score: undefined };
+      return { hunt, residency, draw, raw, metrics, missing, score: undefined };
     let sum = 0;
     let wsum = 0;
     for (const k of METRICS) {
@@ -102,6 +128,6 @@ export function scoreHunts(hunts: Hunt[], pointsFor: (h: Hunt) => number | undef
       sum += weights[k] * m;
       wsum += weights[k];
     }
-    return { hunt, raw, metrics, missing, score: wsum > 0 ? (100 * sum) / wsum : undefined };
+    return { hunt, residency, draw, raw, metrics, missing, score: wsum > 0 ? (100 * sum) / wsum : undefined };
   });
 }

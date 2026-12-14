@@ -176,6 +176,10 @@ export interface DrawStats {
   byPoints?: DrawPointRow[];
   preferenceShare?: number; // fraction of tags allocated by points (e.g. 0.9)
   order?: 'points-first' | 'random-first'; // which round is drawn first (default points-first)
+  /** who these numbers cover (default 'all'): one shared pool, or residents / nonresidents drawn or reported separately */
+  pool?: 'all' | 'resident' | 'nonresident';
+  /** 'squared-points' = no preference round; every applicant is in one random draw weighted by points squared (WA special permits — exact rule in the state's pointSystem) */
+  weighting?: 'squared-points';
   noteZh?: string;
 }
 
@@ -202,6 +206,8 @@ export interface Hunt {
   zoneLayer?: string;
   zoneIds: string[]; // matches feature `zoneId` in the GeoJSON layer
   huntCode?: string; // official hunt code
+  /** which preference/bonus point pool this draw uses, when the zone layer doesn't say it (e.g. OR "deer", WA "deer-quality"); see pointKey */
+  pointPool?: string;
   name: string; // official hunt name in English
   nameZh?: string;
   weapon: Weapon;
@@ -210,7 +216,8 @@ export interface Hunt {
   seasonZh?: string; // human readable season dates
   quota?: number;
   nonresidentQuota?: number;
-  draw?: DrawStats;
+  draw?: DrawStats; // all applicants, or residents when draw.pool === 'resident'
+  drawNonresident?: DrawStats; // separate nonresident numbers (pool 'nonresident'), when the state draws or reports them apart
   harvest?: HarvestStats;
   quality?: Quality;
   publicLandZh?: string;
@@ -246,7 +253,8 @@ export interface Business {
 /** Prior years' draw statistics for one hunt (same shape as Hunt.draw), oldest first. Used for point-creep projection. */
 export interface DrawHistory {
   huntId: string;
-  years: DrawStats[];
+  years: DrawStats[]; // same pool as Hunt.draw
+  yearsNonresident?: DrawStats[]; // same pool as Hunt.drawNonresident
   noteZh?: string;
   sources: Source[];
   verifiedAt: string;

@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import type { DrawHistory, DrawStats, Hunt } from '../types';
-import { hunts, loadDrawHistory } from '../data';
-import { pointKey } from '../lib/scoring';
+import { loadDrawHistory } from '../data';
+import { drawFor, pointKey, type Residency } from '../lib/scoring';
 import { cutoffPoints, fitCreep, pooledModel, projectYears, type CreepModel } from '../lib/creep';
 import { pct } from '../lib/format';
 
@@ -11,16 +11,23 @@ const YEARS = 10;
 
 type History = Map<string, DrawHistory>;
 
-function seriesFor(h: Hunt, hist: History): DrawStats[] {
-  return [...(hist.get(h.id)?.years ?? []), ...(h.draw ? [h.draw] : [])];
+/** Past years + current drawing for the applicant's residency (nonresident history only where it's kept apart). */
+function seriesFor(h: Hunt, hist: History, residency: Residency): DrawStats[] {
+  const cur = drawFor(h, residency);
+  const past = hist.get(h.id);
+  const years = cur && cur === h.drawNonresident ? (past?.yearsNonresident ?? []) : (past?.years ?? []);
+  return [...years, ...(cur ? [cur] : [])];
 }
 
-function modelFor(h: Hunt, hist: History): CreepModel | undefined {
-  const own = fitCreep(seriesFor(h, hist));
-  if (own || !h.draw) return own;
+function modelFor(h: Hunt, hist: History, residency: Residency, pool: Hunt[]): CreepModel | undefined {
+  const own = fitCreep(seriesFor(h, hist, residency));
+  const cur = drawFor(h, residency);
+  if (own || !cur) return own;
   const key = pointKey(h);
-  const others = hunts.filter((x) => x.id !== h.id && x.access === 'draw' && pointKey(x) === key && hist.has(x.id)).map((x) => seriesFor(x, hist));
-  return pooledModel(h.draw, others);
+  const others = pool
+    .filter((x) => x.id !== h.id && x.access === 'draw' && pointKey(x) === key && hist.has(x.id))
+    .map((x) => seriesFor(x, hist, residency));
+  return pooledModel(cur, others);
 }
 
 function useHistory(state: string): History | undefined {
@@ -43,13 +50,21 @@ const histCutoff = (d: DrawStats) => d.minPointsDrawn ?? cutoffPoints(d);
 const DEER_MAE = [0.4, 0.66, 0.89, 1.1];
 const deerError = (k: number) => DEER_MAE[k - 1] ?? DEER_MAE[DEER_MAE.length - 1] + 0.22 * (k - DEER_MAE.length);
 
+interface Props {
+  hunt: Hunt;
+  points: number;
+  residency: Residency;
+  pool: Hunt[]; // the state's hunts (to borrow a model from the same point pool)
+}
+
 /** Point-creep forecast: past and projected points cutoff vs. your points, plus cumulative draw odds. */
-export function CreepPanel({ hunt, points }: { hunt: Hunt; points: number }) {
+export function CreepPanel({ hunt, points, residency, pool }: Props) {
   const [hover, setHover] = useState<number | null>(null);
   const hist = useHistory(hunt.state);
-  const model = useMemo(() => (hist ? modelFor(hunt, hist) : undefined), [hunt, hist]);
-  const d = hunt.draw;
+  const model = useMemo(() => (hist ? modelFor(hunt, hist, residency, pool) : undefined), [hunt, hist, residency, pool]);
+  const d = drawFor(hunt, residency);
   if (!d || hunt.access !== 'draw') return null;
+  const weighted = d.weighting === 'squared-points';
   if (!hist) {
     return (
       <section className="creep">
@@ -67,7 +82,7 @@ export function CreepPanel({ hunt, points }: { hunt: Hunt; points: number }) {
     );
   }
 
-  const past = seriesFor(hunt, hist)
+  const past = seriesFor(hunt, hist, residency)
     .map((x) => ({ year: x.year, cutoff: histCutoff(x) }))
     .filter((x): x is { year: number; cutoff: number } => x.cutoff !== undefined);
   const proj = projectYears(d, model, points, YEARS);
@@ -112,6 +127,7 @@ export function CreepPanel({ hunt, points }: { hunt: Hunt; points: number }) {
     <section className="creep" aria-labelledby="creep-h">
       <h3 id="creep-h">积分膨胀预测</h3>
       <p className="creep-lede">
+        {weighted && <>积分平方加权抽签，没有分数线。</>}
         {next.cutoff !== undefined && (
           <>
             {next.year} 年预计分数线 <b>{next.cutoff} 分</b>
@@ -128,6 +144,8 @@ export function CreepPanel({ hunt, points }: { hunt: Hunt; points: number }) {
         </p>
       )}
 
+      {!weighted && (
+      <>
       <div className="creep-legend" aria-hidden="true">
         <span><i style={{ background: CUT }} />分数线（实线历年，虚线预测{backtested ? '，浅色带为回测平均误差' : ''}）</span>
         <span><i style={{ background: ME }} />你的积分</span>
@@ -174,9 +192,11 @@ export function CreepPanel({ hunt, points }: { hunt: Hunt; points: number }) {
           </div>
         )}
       </div>
+      </>
+      )}
 
       <p className="chart-sub">
-        模型：没抽中的人每年 +1 分；
+        模型：没抽中的人每年 +1 分{weighted ? '，抽签权重 =（积分 + 1）²' : ''}；
         {model.basis === 'fitted'
           ? `按这个狩猎 ${model.pairs} 组相邻年份拟合`
           : `这个狩猎历史数据不足，借用同类狩猎 ${model.pairs} 组相邻年份拟合`}

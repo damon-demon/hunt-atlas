@@ -2,10 +2,12 @@ import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import type { ZodType } from 'zod';
-import type { DrawHistory, Eating, SpeciesStateNotes } from './types';
-import { businesses, eatingInferred, eatingRating, hunts, rawModules, species, speciesById, stateSpecies } from './data';
+import type { DrawHistory, Eating, Hunt, SpeciesStateNotes } from './types';
+import { businesses, eatingInferred, eatingRating, huntCount, huntStates, rawModules, species, speciesById, stateSpecies } from './data';
 
-// Draw history is lazy-loaded in the app; load it eagerly here.
+// Hunts and draw history are lazy-loaded in the app; load them eagerly here.
+const huntMods = import.meta.glob('./data/states/*/hunts-*.json', { eager: true }) as Record<string, { default: Hunt[] }>;
+const hunts = Object.values(huntMods).flatMap((m) => m.default);
 const drawHistoryMods = import.meta.glob('./data/states/*/draw-history*.json', { eager: true }) as Record<string, { default: DrawHistory[] }>;
 const stateNoteMods = import.meta.glob('./data/state-notes/*.json', { eager: true }) as Record<string, { default: SpeciesStateNotes }>;
 const eatingMods = import.meta.glob('./data/eating/*.json', { eager: true }) as Record<string, { default: Eating }>;
@@ -28,7 +30,7 @@ describe('data files match schema', () => {
   it('species', () => expect(checkFiles(rawModules.speciesMods, speciesSchema, false)).toEqual([]));
   it('state info', () => expect(checkFiles(rawModules.stateMods, stateInfoSchema, false)).toEqual([]));
   it('state species', () => expect(checkFiles(rawModules.stateSpeciesMods, stateSpeciesSchema, true)).toEqual([]));
-  it('hunts', () => expect(checkFiles(rawModules.huntMods, huntSchema, true)).toEqual([]));
+  it('hunts', () => expect(checkFiles(huntMods, huntSchema, true)).toEqual([]));
   it('businesses', () => expect(checkFiles(rawModules.businessMods, businessSchema, true)).toEqual([]));
   it('state notes', () => expect(checkFiles(stateNoteMods, stateNotesSchema, false)).toEqual([]));
   it('eating', () => expect(checkFiles(eatingMods, eatingSchema, false)).toEqual([]));
@@ -45,6 +47,34 @@ describe('referential integrity', () => {
     const dup = (ids: string[]) => ids.filter((id, i) => ids.indexOf(id) !== i);
     expect(dup(hunts.map((h) => h.id))).toEqual([]);
     expect(dup(businesses.map((b) => b.id))).toEqual([]);
+  });
+
+  it('hunt files sit in their own state folder, and the hunt-count index matches them', () => {
+    const bad: string[] = [];
+    for (const [path, m] of Object.entries(huntMods))
+      for (const h of m.default) if (h.state.toLowerCase() !== path.split('/')[3]) bad.push(`${h.id}: state ${h.state} in ${path}`);
+    const counts = new Map<string, number>();
+    for (const h of hunts) for (const id of h.speciesIds) counts.set(`${h.state}:${id}`, (counts.get(`${h.state}:${id}`) ?? 0) + 1);
+    for (const [k, n] of counts) {
+      const [st, id] = k.split(':');
+      if (huntCount(id, st) !== n) bad.push(`index ${k}: ${huntCount(id, st)} != ${n}`);
+    }
+    expect(huntStates).toEqual([...new Set(hunts.map((h) => h.state))].sort());
+    expect(bad).toEqual([]);
+  });
+
+  it('draw stats are consistent about residency, points pool and weighting', () => {
+    const bad: string[] = [];
+    for (const h of hunts) {
+      if (h.drawNonresident && h.drawNonresident.pool !== 'nonresident') bad.push(`${h.id}: drawNonresident.pool must be 'nonresident'`);
+      if (h.drawNonresident && h.draw?.pool !== 'resident') bad.push(`${h.id}: draw.pool must be 'resident' when drawNonresident is set`);
+      if (h.draw?.pool === 'nonresident') bad.push(`${h.id}: nonresident numbers belong in drawNonresident`);
+      for (const d of [h.draw, h.drawNonresident])
+        if (d?.weighting && (d.preferenceShare !== undefined || d.order !== undefined)) bad.push(`${h.id}: weighted draw with preference settings`);
+      // Outside CA every species shares one unit map, so draws must name their point pool.
+      if (h.state !== 'CA' && h.access === 'draw' && !h.pointPool) bad.push(`${h.id}: draw hunt without pointPool`);
+    }
+    expect(bad).toEqual([]);
   });
 
   it('a species appears at most once per state across species*.json files', () => {

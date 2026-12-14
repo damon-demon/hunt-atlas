@@ -5,3 +5,9 @@ declare module 'virtual:eating-ratings' {
   /** Species whose rating is inferred from relatives / diet. */
   export const inferred: string[];
 }
+
+declare module 'virtual:hunt-index' {
+  /** { [state]: { [speciesId]: number of hunts } } */
+  const index: Record<string, Record<string, number>>;
+  export default index;
+}

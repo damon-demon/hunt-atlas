@@ -29,10 +29,38 @@ function prefFraction(above: number, atLevel: number, tags: number): number {
   return (tags - above) / atLevel;
 }
 
+/**
+ * Squared-points lottery (WA special permits): an applicant's weight is (points held + SQUARED_OFFSET)².
+ * SQUARED_OFFSET = 1 assumes the current year's application counts as a point — to be confirmed against WDFW's rules.
+ */
+export const SQUARED_OFFSET = 1;
+const sqWeight = (p: number) => (p + SQUARED_OFFSET) ** 2;
+
+/**
+ * Chance of being drawn in a weighted draw without replacement, via the standard approximation
+ * P(drawn | weight w) = 1 − e^(−λw), with λ chosen so the expected number drawn equals the tags.
+ */
+function weightedOdds(rows: { points: number; applicants: number }[], tags: number, p: number): number {
+  const total = rows.reduce((s, r) => s + r.applicants, 0);
+  if (tags >= total) return 1;
+  if (tags <= 0) return 0;
+  const expected = (lam: number) => rows.reduce((s, r) => s + r.applicants * (1 - Math.exp(-lam * sqWeight(r.points))), 0);
+  let lo = 0;
+  let hi = 1;
+  for (let i = 0; i < 200 && expected(hi) < tags; i++) hi *= 2;
+  for (let i = 0; i < 80; i++) {
+    const mid = (lo + hi) / 2;
+    if (expected(mid) < tags) lo = mid;
+    else hi = mid;
+  }
+  return clamp01(1 - Math.exp(-((lo + hi) / 2) * sqWeight(p)));
+}
+
 /** Per-level outcome of one drawing: points-round fraction and overall odds. Same rules as estimateDrawOdds. */
 function outcome(d: DrawStats, p: number): { pref: number; odds: number } | undefined {
   if (!usable(d)) return undefined;
   const rows = rowsOf(d);
+  if (d.weighting === 'squared-points') return { pref: 0, odds: weightedOdds(rows, d.tags!, p) };
   const total = rows.reduce((s, r) => s + r.applicants, 0);
   const pointsTags = d.tags! * (d.preferenceShare ?? 1);
   const randomTags = d.tags! - pointsTags;
@@ -124,6 +152,8 @@ export function projectNext(d: DrawStats, m: CreepModel): DrawStats {
     tags: d.tags,
     preferenceShare: d.preferenceShare,
     order: d.order,
+    pool: d.pool,
+    weighting: d.weighting,
     byPoints,
     applicants: byPoints.reduce((s, r) => s + r.applicants, 0),
   };

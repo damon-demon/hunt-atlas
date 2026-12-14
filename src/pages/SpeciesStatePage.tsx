@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router';
-import { businesses, huntsFor, speciesById, stateByCode, stateSpeciesFor } from '../data';
+import { businesses, huntCount, huntsFor, speciesById, stateByCode, stateSpeciesFor } from '../data';
 import type { AccessType, BusinessType, Weapon } from '../types';
 import { ZoneMap } from '../components/ZoneMap';
 import { HuntTable } from '../components/HuntTable';
@@ -9,8 +9,9 @@ import { WeightPanel } from '../components/WeightPanel';
 import { Markdown } from '../components/Markdown';
 import { Nearby } from '../components/Nearby';
 import { Chip, Empty, Sources } from '../components/bits';
-import { plannerActions, usePlanner } from '../lib/planner';
+import { plannerActions, residencyIn, usePlanner } from '../lib/planner';
 import { pointKey, scoreHunts } from '../lib/scoring';
+import { useHunts } from '../lib/useHunts';
 import { accessZh, huntLabel, businessColor, businessLetter, businessZh, NO_DATA_FILL, SCORE_RAMP, usd, weaponZh } from '../lib/format';
 import { geometryCenter, useGeoLayers, type ZoneProps } from '../lib/useGeo';
 
@@ -28,7 +29,9 @@ export function SpeciesStatePage() {
   const s = speciesById.get(id);
   const st = stateByCode.get(code);
   const ss = stateSpeciesFor(id, code)?.ss;
-  const all = useMemo(() => huntsFor(id, code), [id, code]);
+  const stateHunts = useHunts(code);
+  const all = useMemo(() => (stateHunts ? huntsFor(id, code, stateHunts) : []), [id, code, stateHunts]);
+  const loadingHunts = !stateHunts && huntCount(id, code) > 0;
   // Zone layer first (big polygons), then any area layers (e.g. waterfowl areas) drawn on top.
   const layers = [...new Set([ss?.zoneLayer, ...all.map((h) => h.zoneLayer)].filter((l): l is string => !!l))];
   const layer = layers[0];
@@ -36,9 +39,9 @@ export function SpeciesStatePage() {
 
   const filtered = all.filter((h) => (weapon === 'all' || h.weapon === weapon) && (access === 'all' || h.access === access));
   const scored = useMemo(
-    () => scoreHunts(filtered, (h) => planner.points[pointKey(h)], planner.weights),
+    () => scoreHunts(filtered, (h) => planner.points[pointKey(h)], planner.weights, (h) => residencyIn(planner, h.state)),
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [filtered.map((h) => h.id).join(), planner.points, planner.weights],
+    [filtered.map((h) => h.id).join(), planner.points, planner.weights, planner.residency, planner.homeState],
   );
 
   const scoreByZone = new Map<string, number | undefined>();
@@ -72,7 +75,13 @@ export function SpeciesStatePage() {
   };
 
   // Only draws where points matter (some drawings, e.g. reservations, are pure lotteries).
-  const pointKeys = [...new Set(all.filter((h) => h.access === 'draw' && (h.draw?.byPoints?.length || h.draw?.minPointsDrawn !== undefined)).map(pointKey))];
+  const pointKeys = [
+    ...new Set(
+      all
+        .filter((h) => h.access === 'draw' && [h.draw, h.drawNonresident].some((d) => d && (d.weighting || d.byPoints?.length || d.minPointsDrawn !== undefined)))
+        .map(pointKey),
+    ),
+  ];
   const weapons = [...new Set(all.map((h) => h.weapon))];
   const accesses = [...new Set(all.map((h) => h.access))];
   const relevantBiz = businesses.filter(
@@ -251,6 +260,7 @@ export function SpeciesStatePage() {
                 zoneCenter={zoneCenter}
                 businesses={relevantBiz}
                 siblings={siblings}
+                pool={stateHunts ?? []}
                 onSelect={select}
               />
             ) : (
@@ -265,7 +275,9 @@ export function SpeciesStatePage() {
         </>
       )}
 
-      {all.length === 0 && ss?.status !== 'prohibited' && relevantBiz.length > 0 && (
+      {loadingHunts && <p className="pick-hint">正在载入狩猎数据…</p>}
+
+      {!loadingHunts && all.length === 0 && ss?.status !== 'prohibited' && relevantBiz.length > 0 && (
         <Nearby from={st.center} pool={relevantBiz} radiusMiles={2000} limit={6} title={`${st.nameZh}的相关商家`} />
       )}
     </article>

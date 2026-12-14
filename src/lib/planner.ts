@@ -1,6 +1,6 @@
 // Personal planning data, kept in localStorage (no accounts, no server).
 import { useSyncExternalStore } from 'react';
-import { DEFAULT_WEIGHTS, type Weights } from './scoring';
+import { DEFAULT_WEIGHTS, type Residency, type Weights } from './scoring';
 
 export interface PlannerState {
   version: 1;
@@ -82,3 +82,8 @@ export const plannerActions = {
     setPlanner(() => ({ ...initial, ...parsed }) as PlannerState);
   },
 };
+
+/** How the planner applies in `state`: as a resident only of their home state. */
+export function residencyIn(p: Pick<PlannerState, 'residency' | 'homeState'>, state: string): Residency {
+  return p.residency === 'resident' && p.homeState === state ? 'resident' : 'nonresident';
+}

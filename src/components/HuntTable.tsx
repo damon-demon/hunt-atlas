@@ -18,9 +18,9 @@ function val(s: ScoredHunt, k: SortKey): number | string | undefined {
     case 'code':
       return s.hunt.huntCode ?? s.hunt.name;
     case 'quota':
-      return s.hunt.quota ?? s.hunt.draw?.tags;
+      return s.hunt.quota ?? s.draw?.tags;
     case 'applicants':
-      return s.hunt.draw?.applicants;
+      return s.draw?.applicants;
     case 'odds':
       return s.raw.odds;
     case 'success':
@@ -77,8 +77,8 @@ export function HuntTable({ rows, selectedId, onSelect }: { rows: ScoredHunt[]; 
                   </span>
                 </button>
               </td>
-              <td className="n">{num(s.hunt.quota ?? s.hunt.draw?.tags)}</td>
-              <td className="n">{num(s.hunt.draw?.applicants)}</td>
+              <td className="n">{num(s.hunt.quota ?? s.draw?.tags)}</td>
+              <td className="n">{num(s.draw?.applicants)}</td>
               <td className="n">{pct(s.raw.odds, s.raw.odds !== undefined && s.raw.odds < 0.1 ? 1 : 0)}</td>
               <td className="n">{s.raw.perHunter !== undefined ? `${s.raw.perHunter.toFixed(1)} 只/人` : pct(s.raw.success)}</td>
               <td className="n">{s.raw.quality ?? '—'}</td>

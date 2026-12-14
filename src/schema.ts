@@ -38,6 +38,8 @@ const drawStats = z
       .optional(),
     preferenceShare: frac.optional(),
     order: z.enum(['points-first', 'random-first']).optional(),
+    pool: z.enum(['all', 'resident', 'nonresident']).optional(),
+    weighting: z.literal('squared-points').optional(),
     noteZh: z.string().optional(),
   })
   .strict();
@@ -154,6 +156,7 @@ export const huntSchema = z
     zoneLayer: z.string().optional(),
     zoneIds: z.array(z.string()),
     huntCode: z.string().optional(),
+    pointPool: z.string().regex(/^[a-z0-9-]+$/).optional(),
     name: z.string(),
     nameZh: z.string().optional(),
     weapon: z.enum(['general', 'archery', 'muzzleloader', 'shotgun', 'rifle', 'apprentice', 'mobility-impaired', 'other']),
@@ -163,6 +166,7 @@ export const huntSchema = z
     quota: z.number().nonnegative().optional(),
     nonresidentQuota: z.number().nonnegative().optional(),
     draw: drawStats.optional(),
+    drawNonresident: drawStats.optional(),
     harvest: z
       .object({
         year: z.number().int(),
@@ -207,6 +211,7 @@ export const drawHistorySchema = z
   .object({
     huntId: z.string(),
     years: z.array(drawStats).min(1),
+    yearsNonresident: z.array(drawStats).min(1).optional(),
     noteZh: z.string().optional(),
     sources,
     verifiedAt: isoDate,

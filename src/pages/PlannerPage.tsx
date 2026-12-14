@@ -1,7 +1,8 @@
 import { useRef, useState } from 'react';
 import { Link } from 'react-router';
-import { hunts, speciesById, states } from '../data';
-import { plannerActions, usePlanner } from '../lib/planner';
+import { speciesById, states } from '../data';
+import { plannerActions, residencyIn, usePlanner } from '../lib/planner';
+import { useAllHunts } from '../lib/useHunts';
 import { pointKey, scoreHunts } from '../lib/scoring';
 import { daysUntil, huntLabel, pct, weaponZh } from '../lib/format';
 import { Empty } from '../components/bits';
@@ -11,9 +12,10 @@ export function PlannerPage() {
   const fileRef = useRef<HTMLInputElement>(null);
   const [msg, setMsg] = useState<string | null>(null);
 
+  const hunts = useAllHunts() ?? [];
   const keys = [...new Set(hunts.filter((h) => h.access === 'draw').map(pointKey))].sort();
   const wish = hunts.filter((h) => planner.wishlist.includes(h.id));
-  const scored = scoreHunts(wish, (h) => planner.points[pointKey(h)], planner.weights);
+  const scored = scoreHunts(wish, (h) => planner.points[pointKey(h)], planner.weights, (h) => residencyIn(planner, h.state));
   const deadlines = states
     .flatMap((st) => st.deadlines.map((d) => ({ ...d, state: st.code, days: daysUntil(d.date) })))
     .filter((d) => d.days >= 0)

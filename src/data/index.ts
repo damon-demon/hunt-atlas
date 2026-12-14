@@ -1,5 +1,6 @@
 // Loads every JSON data file at build time. Adding a state = adding files under states/<code>/.
 import eatingRatingIndex, { inferred as eatingInferredIds } from 'virtual:eating-ratings';
+import huntIndex from 'virtual:hunt-index';
 import type { Business, Category, DrawHistory, Eating, Hunt, Species, SpeciesStateNotes, StateInfo, StateSpecies } from '../types';
 
 type Mod<T> = Record<string, { default: T }>;
@@ -8,7 +9,8 @@ const categoryMods = import.meta.glob('./categories.json', { eager: true }) as M
 const speciesMods = import.meta.glob('./species/*.json', { eager: true }) as Mod<Species>;
 const stateMods = import.meta.glob('./states/*/state.json', { eager: true }) as Mod<StateInfo>;
 const stateSpeciesMods = import.meta.glob('./states/*/species*.json', { eager: true }) as Mod<StateSpecies[]>;
-const huntMods = import.meta.glob('./states/*/hunts-*.json', { eager: true }) as Mod<Hunt[]>;
+// Hunts: lazy per state (MBs per state); counts come from a build-time index (vite.config.ts).
+const huntLoaders = import.meta.glob('./states/*/hunts-*.json', { import: 'default' }) as Record<string, () => Promise<Hunt[]>>;
 const businessMods = import.meta.glob('./states/*/businesses.json', { eager: true }) as Mod<Business[]>;
 // Cards only need the rating (a small index built by vite.config.ts); full eating files load with the species page.
 const eatingLoaders = import.meta.glob('./eating/*.json', { import: 'default' }) as Record<string, () => Promise<Eating>>;
@@ -39,7 +41,24 @@ for (const [path, mod] of Object.entries(stateSpeciesMods)) {
   stateSpecies.set(code, m);
 }
 
-export const hunts: Hunt[] = Object.values(huntMods).flatMap((m) => m.default);
+const huntCache = new Map<string, Promise<Hunt[]>>();
+/** Every hunt in a state (lazy, cached). */
+export function loadHunts(state: string): Promise<Hunt[]> {
+  const code = state.toLowerCase();
+  let p = huntCache.get(code);
+  if (!p) {
+    const loaders = Object.entries(huntLoaders).filter(([path]) => path.split('/')[2] === code);
+    p = Promise.all(loaders.map(([, load]) => load())).then((files) => files.flat());
+    huntCache.set(code, p);
+  }
+  return p;
+}
+/** States that have hunt files. */
+export const huntStates = [...new Set(Object.keys(huntLoaders).map(stateOfPath))].sort();
+/** Every hunt in every state (planner page). */
+export function loadAllHunts(): Promise<Hunt[]> {
+  return Promise.all(huntStates.map(loadHunts)).then((x) => x.flat());
+}
 export const businesses: Business[] = Object.values(businessMods).flatMap((m) => m.default);
 export const businessById = new Map(businesses.map((b) => [b.id, b]));
 
@@ -90,12 +109,27 @@ export function stateSpeciesFor(speciesId: string, state: string): { ss: StateSp
   return viaHub ? { ss: viaHub, viaGroup: speciesById.get(hub!) } : undefined;
 }
 
-export function huntsFor(speciesId: string, state: string): Hunt[] {
-  const own = hunts.filter((h) => h.state === state && h.speciesIds.includes(speciesId));
-  if (own.length > 0) return own;
+/** The group hub whose hunts/rules apply to this species in `state`, if any (only where the species itself is huntable). */
+function hubIn(speciesId: string, state: string): string | undefined {
   const sp = speciesById.get(speciesId);
-  const hub = sp?.memberOf && sp.usStates.includes(state) ? sp.memberOf : undefined;
-  return hub ? hunts.filter((h) => h.state === state && h.speciesIds.includes(hub)) : [];
+  return sp?.memberOf && sp.usStates.includes(state) ? sp.memberOf : undefined;
+}
+
+/** Hunts for a species in a state, from that state's loaded hunts; falls back to its group hub's hunts. */
+export function huntsFor(speciesId: string, state: string, stateHunts: Hunt[]): Hunt[] {
+  const own = stateHunts.filter((h) => h.state === state && h.speciesIds.includes(speciesId));
+  if (own.length > 0) return own;
+  const hub = hubIn(speciesId, state);
+  return hub ? stateHunts.filter((h) => h.state === state && h.speciesIds.includes(hub)) : [];
+}
+
+/** Number of hunts huntsFor would return (no loading needed). */
+export function huntCount(speciesId: string, state: string): number {
+  const counts = huntIndex[state] ?? {};
+  const own = counts[speciesId] ?? 0;
+  if (own > 0) return own;
+  const hub = hubIn(speciesId, state);
+  return hub ? (counts[hub] ?? 0) : 0;
 }
 
 /** States where we have detailed data for this species (own or via its group). */
@@ -103,4 +137,4 @@ export function coveredStatesFor(speciesId: string): string[] {
   return [...stateSpecies.keys()].filter((code) => stateSpeciesFor(speciesId, code));
 }
 
-export const rawModules = { categoryMods, speciesMods, stateMods, stateSpeciesMods, huntMods, businessMods };
+export const rawModules = { categoryMods, speciesMods, stateMods, stateSpeciesMods, businessMods };
