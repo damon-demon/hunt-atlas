@@ -112,6 +112,24 @@ describe('referential integrity', () => {
       const ys = d.years.map((y) => y.year);
       if (new Set(ys).size !== ys.length) bad.push(`${id}: duplicate years`);
       if (h?.draw && ys.some((y) => y >= h.draw!.year)) bad.push(`${id}: history year >= current draw year ${h.draw.year}`);
+      if (h?.draw && d.years.some((y) => (y.pool ?? 'all') !== (h.draw!.pool ?? 'all'))) bad.push(`${id}: history pool != draw pool`);
+      if (d.yearsNonresident?.length) {
+        if (!h?.drawNonresident) bad.push(`${id}: nonresident history but no drawNonresident`);
+        else if (d.yearsNonresident.some((y) => y.year >= h.drawNonresident!.year || y.pool !== 'nonresident'))
+          bad.push(`${id}: nonresident history year/pool wrong`);
+      }
+    }
+    expect(bad).toEqual([]);
+  });
+
+  it('per-file draw history sits beside the hunts file holding its hunts (loader picks files by species)', () => {
+    const fileOf = new Map(Object.entries(huntMods).flatMap(([path, m]) => m.default.map((h) => [h.id, path] as const)));
+    const bad: string[] = [];
+    for (const [path, m] of Object.entries(drawHistoryMods)) {
+      if (path.endsWith('/draw-history.json')) continue;
+      const huntsPath = path.replace('/draw-history-', '/hunts-');
+      if (!(huntsPath in huntMods)) bad.push(`${path}: no matching ${huntsPath}`);
+      for (const d of m.default) if (fileOf.get(d.huntId) !== huntsPath) bad.push(`${path}: ${d.huntId} lives in ${fileOf.get(d.huntId)}`);
     }
     expect(bad).toEqual([]);
   });

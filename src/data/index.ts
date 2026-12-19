@@ -92,19 +92,30 @@ export function loadStateNotes(speciesId: string): Promise<SpeciesStateNotes | u
   return load ? load() : Promise.resolve(undefined);
 }
 
-const historyCache = new Map<string, Promise<Map<string, DrawHistory>>>();
-/** Prior years' draw stats for a state, keyed by hunt id (years oldest first). Cached. */
-export function loadDrawHistory(state: string): Promise<Map<string, DrawHistory>> {
-  const code = state.toLowerCase();
-  let p = historyCache.get(code);
+const historyFileCache = new Map<string, Promise<DrawHistory[]>>();
+function loadHistoryFile(path: string): Promise<DrawHistory[]> {
+  let p = historyFileCache.get(path);
   if (!p) {
-    const loaders = Object.entries(drawHistoryLoaders).filter(([path]) => path.split('/')[2] === code);
-    p = Promise.all(loaders.map(([, load]) => load())).then(
-      (files) => new Map(files.flat().map((h) => [h.huntId, { ...h, years: [...h.years].sort((a, b) => a.year - b.year) }] as const)),
-    );
-    historyCache.set(code, p);
+    p = drawHistoryLoaders[path]();
+    historyFileCache.set(path, p);
   }
   return p;
+}
+/**
+ * Prior years' draw stats keyed by hunt id (years oldest first). Cached per file.
+ * Loads the state-wide draw-history.json plus, when a species is given, only the
+ * draw-history-<x>.json files whose hunts-<x>.json holds that species (OR splits history by file).
+ */
+export function loadDrawHistory(state: string, speciesId?: string): Promise<Map<string, DrawHistory>> {
+  const code = state.toLowerCase();
+  const paths = Object.keys(drawHistoryLoaders).filter((path) => {
+    if (path.split('/')[2] !== code) return false;
+    if (path.endsWith('/draw-history.json') || !speciesId) return true;
+    return huntFileSpecies[path.replace('/draw-history-', '/hunts-')]?.includes(speciesId) ?? false;
+  });
+  return Promise.all(paths.map(loadHistoryFile)).then(
+    (files) => new Map(files.flat().map((h) => [h.huntId, { ...h, years: [...h.years].sort((a, b) => a.year - b.year) }] as const)),
+  );
 }
 
 /** Members of a group hub (e.g. ducks -> mallard, teal…). */

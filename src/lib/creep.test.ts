@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { DrawStats } from '../types';
-import { cutoffPoints, fitCreep, levelOdds, projectNext, projectYears } from './creep';
+import { cutoffPoints, fitCreep, fitDrift, levelOdds, projectNext, projectYears, projectYearsDrift, rateAt } from './creep';
 
 const stats = (year: number, rows: [number, number][], tags: number, extra: Partial<DrawStats> = {}): DrawStats => ({
   year,
@@ -82,5 +82,76 @@ describe('projectYears', () => {
     const tight = stats(2024, [[10, 50], [9, 50], [8, 50], [7, 50], [6, 50], [5, 50], [4, 50], [3, 50], [2, 50], [1, 50], [0, 50]], 10);
     const rows = projectYears(tight, { retention: 1, newEntrants: 50, basis: 'fitted', pairs: 1 }, 0, 8);
     expect(rows.every((r) => r.cutoff !== undefined && r.points < r.cutoff)).toBe(true);
+  });
+});
+
+describe('drift projection (Oregon)', () => {
+  // Points-first, official drawn per level: 4+ pts all drawn, 3 pts half, below none; 10 tags, 75% points round.
+  const cur: DrawStats = {
+    year: 2026,
+    tags: 10,
+    preferenceShare: 0.75,
+    order: 'points-first',
+    minPointsDrawn: 3,
+    byPoints: [
+      { points: 4, applicants: 5, drawn: 5 },
+      { points: 3, applicants: 6, drawn: 3 },
+      { points: 1, applicants: 20, drawn: 0 },
+      { points: 0, applicants: 40, drawn: 0 },
+    ],
+  };
+  const yr = (year: number, cutoff: number): DrawStats => ({ year, minPointsDrawn: cutoff });
+
+  it('pool drift: mean yearly change over consecutive years only, and needs ≥10 pairs', () => {
+    const a = [yr(2020, 1), yr(2021, 2), yr(2022, 3), yr(2024, 9)]; // 2022→2024 skipped
+    const b = [yr(2021, 4), yr(2022, 4)];
+    expect(fitDrift(a, [a, b], 'pool')).toBeUndefined();
+    const many = Array.from({ length: 10 }, () => [yr(2024, 2), yr(2025, 3)]);
+    expect(fitDrift(a, many, 'pool')).toMatchObject({ perYear: 1, poolPairs: 10, hunts: 10 });
+  });
+
+  it('own+level drift shrinks the hunt\'s own change toward the pool at similar cutoffs', () => {
+    // Pool: 10 flat hunts near cutoff 1, 6 creeping hunts near cutoff 10 (+1/yr).
+    const flat = Array.from({ length: 10 }, () => [yr(2024, 1), yr(2025, 1)]);
+    const hot = Array.from({ length: 6 }, () => [yr(2024, 9), yr(2025, 10)]);
+    const own = [yr(2023, 9), yr(2024, 9), yr(2025, 9), yr(2026, 9)]; // flat itself, at cutoff 9
+    const m = fitDrift(own, [...flat, ...hot, own], 'own+level')!;
+    // near cutoff 9: 6 hot steps (+1) + 3 own steps (0) = 9 pairs, mean 6/9; own: 3 pairs of 0 → (0 + 4·6/9)/(3+4)
+    expect(m.perYear).toBeCloseTo((4 * 6) / 9 / 7, 6);
+    expect(m.ownPairs).toBe(3);
+  });
+
+  it('uses the official points-round rate, then the random round', () => {
+    // random round: 2.5 tags over 71 − 7.5 = 63.5 left
+    const rr = 2.5 / 63.5;
+    expect(rateAt(cur, 3)).toBeCloseTo(0.5 + 0.5 * rr, 6);
+    expect(rateAt(cur, 0)).toBeCloseTo(rr, 6);
+  });
+
+  it('with zero drift repeats this year; with drift the curve moves up each year', () => {
+    const flat = projectYearsDrift(cur, { perYear: 0, method: 'pool', ownPairs: 0, poolPairs: 10, hunts: 1 }, 3, 2);
+    expect(flat[0]).toMatchObject({ year: 2027, points: 3, cutoff: 3 });
+    expect(flat[0].odds).toBeCloseTo(rateAt(cur, 3)!, 6);
+    expect(flat[1].odds).toBeCloseTo(rateAt(cur, 4)!, 6); // one more point next year
+
+    const up = projectYearsDrift(cur, { perYear: 1, method: 'pool', ownPairs: 0, poolPairs: 10, hunts: 1 }, 3, 3);
+    expect(up.map((r) => r.cutoff)).toEqual([4, 5, 6]);
+    for (const r of up) expect(r.odds).toBeCloseTo(rateAt(cur, 2)!, 6); // gains a point, cutoff gains a point
+    const half = projectYearsDrift(cur, { perYear: 0.5, method: 'pool', ownPairs: 0, poolPairs: 10, hunts: 1 }, 3, 1);
+    expect(half[0].odds).toBeCloseTo((rateAt(cur, 2)! + rateAt(cur, 3)!) / 2, 6);
+    expect(up[2].cumulative).toBeCloseTo(1 - (1 - up[0].odds) ** 3, 6);
+  });
+
+  it('averages odds over the backtest error: a sure thing gets less sure, a miss near the cutoff gets a chance', () => {
+    const m = { perYear: 0, method: 'pool' as const, ownPairs: 0, poolPairs: 10, hunts: 1 };
+    const sure = projectYearsDrift(cur, m, 5, 1); // 5 pts > cutoff 3: points round certain
+    const fuzzy = projectYearsDrift(cur, m, 5, 1, () => 1.5);
+    expect(sure[0].odds).toBe(1);
+    expect(fuzzy[0].odds).toBeLessThan(1);
+    expect(fuzzy[0].odds).toBeGreaterThan(0.8);
+    const near = projectYearsDrift(cur, m, 2, 1, () => 1.5); // 2 pts: random round only without error
+    expect(near[0].odds).toBeGreaterThan(rateAt(cur, 2)!);
+    const path = projectYearsDrift(cur, m, 2, 4, () => 1.5);
+    for (let i = 1; i < path.length; i++) expect(path[i].cumulative).toBeGreaterThanOrEqual(path[i - 1].cumulative);
   });
 });

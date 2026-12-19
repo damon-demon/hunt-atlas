@@ -83,6 +83,25 @@ export function levelOdds(d: DrawStats, p: number): number | undefined {
   return outcome(d, p)?.odds;
 }
 
+/**
+ * Odds at point level `p` in one drawing: the official points-round rate at that level when published
+ * (points-first draws), then the random round over everyone left; otherwise modeled from the applicant distribution.
+ */
+export function rateAt(d: DrawStats, p: number): number | undefined {
+  const rows = rowsOf(d);
+  const total = d.applicants ?? rows.reduce((s, r) => s + r.applicants, 0);
+  if (!usable(d) || total <= 0) return undefined;
+  const level = rows.find((r) => r.points === p);
+  if (d.order !== 'random-first' && !d.weighting && level?.drawn !== undefined) {
+    const pointsTags = d.tags! * (d.preferenceShare ?? 1);
+    const remaining = total - Math.min(pointsTags, total);
+    const rr = remaining > 0 ? Math.min(1, (d.tags! - pointsTags) / remaining) : 0;
+    const pref = level.drawn / level.applicants;
+    return clamp01(pref + (1 - pref) * rr);
+  }
+  return levelOdds(d, p);
+}
+
 /** Lowest point level that receives any points-round tag (CDFW-style "minimum points drawn"). */
 export function cutoffPoints(d: DrawStats): number | undefined {
   if (!usable(d)) return undefined;
@@ -179,6 +198,107 @@ export function projectYears(current: DrawStats, m: CreepModel, points: number, 
     const odds = levelOdds(d, p) ?? 0;
     miss *= 1 - odds;
     out.push({ year: d.year, points: p, odds, cumulative: 1 - miss, cutoff: cutoffPoints(d) });
+  }
+  return out;
+}
+
+/** Cutoff as drawn in the history line: the agency's minimum points drawn, else computed from the distribution. */
+export const observedCutoff = (d: DrawStats) => d.minPointsDrawn ?? cutoffPoints(d);
+
+/**
+ * Drift projection (used where the applicant-flow model backtests badly, e.g. Oregon): the whole
+ * points → odds curve moves up each year by a projected yearly change of the points cutoff.
+ * - `pool`: the point pool's mean yearly cutoff change (every hunt, same residency).
+ * - `own+level`: the hunt's own mean change, shrunk toward the pool's change at similar cutoffs
+ *   (previous-year cutoff within ±LEVEL_BAND; whole pool if too few). Competitive hunts creep, most don't.
+ */
+export interface DriftModel {
+  perYear: number;
+  method: 'pool' | 'own+level';
+  ownPairs: number; // the hunt's own consecutive-year pairs used
+  poolPairs: number; // pool pairs behind the prior
+  hunts: number; // pool hunts with at least one pair
+}
+
+const SHRINK_PAIRS = 4;
+const LEVEL_BAND = 2;
+const MIN_LEVEL_PAIRS = 5;
+const MIN_POOL_PAIRS = 10;
+
+/** (previous cutoff, change) for consecutive years of one series. */
+function cutoffSteps(series: DrawStats[]): [number, number][] {
+  const ys = [...series].sort((a, b) => a.year - b.year);
+  const out: [number, number][] = [];
+  for (let i = 1; i < ys.length; i++) {
+    if (ys[i].year !== ys[i - 1].year + 1) continue;
+    const a = observedCutoff(ys[i - 1]);
+    const b = observedCutoff(ys[i]);
+    if (a !== undefined && b !== undefined) out.push([a, b - a]);
+  }
+  return out;
+}
+const mean = (xs: number[]) => xs.reduce((s, x) => s + x, 0) / xs.length;
+
+/** Fit drift for `own` (oldest → newest, ending with the current drawing) from its pool's series (which may include it). */
+export function fitDrift(own: DrawStats[], pool: DrawStats[][], method: DriftModel['method']): DriftModel | undefined {
+  const steps = pool.map(cutoffSteps);
+  const all = steps.flat();
+  if (all.length < MIN_POOL_PAIRS) return undefined;
+  const hunts = steps.filter((x) => x.length > 0).length;
+  const poolMean = mean(all.map(([, d]) => d));
+  if (method === 'pool') return { perYear: poolMean, method, ownPairs: 0, poolPairs: all.length, hunts };
+  const last = [...own].sort((a, b) => a.year - b.year).at(-1);
+  const c = last && observedCutoff(last);
+  if (c === undefined) return undefined;
+  const near = all.filter(([p]) => Math.abs(p - c) <= LEVEL_BAND).map(([, d]) => d);
+  const prior = near.length >= MIN_LEVEL_PAIRS ? mean(near) : poolMean;
+  const mine = cutoffSteps(own).map(([, d]) => d);
+  const perYear = (mine.reduce((s, d) => s + d, 0) + SHRINK_PAIRS * prior) / (mine.length + SHRINK_PAIRS);
+  return { perYear, method, ownPairs: mine.length, poolPairs: near.length >= MIN_LEVEL_PAIRS ? near.length : all.length, hunts };
+}
+
+/** Odds at a fractional level: linear between the neighbouring whole levels (below 0 = the 0-point odds). */
+function rateBetween(d: DrawStats, q: number): number {
+  const x = Math.max(0, q);
+  const lo = Math.floor(x);
+  const t = x - lo;
+  const a = rateAt(d, lo) ?? 0;
+  return t === 0 ? a : a * (1 - t) + (rateAt(d, lo + 1) ?? a) * t;
+}
+
+// 5-point Gauss–Hermite rule for a standard normal (nodes, weights).
+const GH5: [number, number][] = [
+  [-2.856970013872806, 0.011257411327720691],
+  [-1.355626179974266, 0.2220759220056126],
+  [0, 0.5333333333333333],
+  [1.355626179974266, 0.2220759220056126],
+  [2.856970013872806, 0.011257411327720691],
+];
+
+/**
+ * Years ahead under drift for someone holding `points` now who applies every year until drawn.
+ * With `err(k)` (backtest mean absolute error of the cutoff k years ahead), odds are averaged over that uncertainty:
+ * the projection error is one normal shift per scenario (σ = MAE·√(π/2)), so a scenario where the cutoff runs
+ * high stays high in every year and cumulative odds stay consistent.
+ */
+export function projectYearsDrift(current: DrawStats, m: DriftModel, points: number, years = 10, err?: (k: number) => number): YearProjection[] {
+  const c0 = observedCutoff(current);
+  const scenarios = err ? GH5 : ([[0, 1]] as [number, number][]);
+  const out: YearProjection[] = [];
+  const miss = scenarios.map(() => 1);
+  for (let k = 1; k <= years; k++) {
+    const p = points + k - 1;
+    const shift = k * m.perYear;
+    const sigma = err ? err(k) * Math.sqrt(Math.PI / 2) : 0;
+    let odds = 0;
+    let cumulative = 0;
+    scenarios.forEach(([z, w], i) => {
+      const o = rateBetween(current, p - shift - z * sigma);
+      miss[i] *= 1 - o;
+      odds += w * o;
+      cumulative += w * (1 - miss[i]);
+    });
+    out.push({ year: current.year + k, points: p, odds, cumulative, cutoff: c0 === undefined ? undefined : Math.max(0, c0 + shift) });
   }
   return out;
 }

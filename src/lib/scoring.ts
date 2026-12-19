@@ -1,5 +1,5 @@
 import type { DrawStats, Hunt } from '../types';
-import { levelOdds } from './creep';
+import { levelOdds, rateAt } from './creep';
 
 export type Residency = 'resident' | 'nonresident';
 
@@ -65,18 +65,7 @@ export function estimateDrawOdds(hunt: Hunt, points: number | undefined, residen
     return undefined;
   }
 
-  if (rows.length > 0 && d.tags !== undefined && total > 0) {
-    const level = rows.find((r) => r.points === p);
-    if (d.order !== 'random-first' && level?.drawn !== undefined) {
-      // Simulated/official points-round count at this level, then the random round over everyone left.
-      const pointsTags = d.tags * (d.preferenceShare ?? 1);
-      const remaining = total - Math.min(pointsTags, total);
-      const rr = remaining > 0 ? Math.min(1, (d.tags - pointsTags) / remaining) : 0;
-      const pref = level.drawn / level.applicants;
-      return clamp01(pref + (1 - pref) * rr);
-    }
-    return levelOdds(d, p);
-  }
+  if (rows.length > 0 && d.tags !== undefined && total > 0) return rateAt(d, p);
 
   // Legacy: official drawn-per-level table without tag counts.
   if (rows.length > 0 && rows.every((r) => r.drawn !== undefined)) {
