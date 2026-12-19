@@ -12,7 +12,7 @@ import { Chip, Empty, Sources } from '../components/bits';
 import { plannerActions, residencyIn, usePlanner } from '../lib/planner';
 import { pointKey, pointsMatter, scoreHunts } from '../lib/scoring';
 import { useHuntsFor } from '../lib/useHunts';
-import { accessZh, huntLabel, poolLabel, businessColor, businessLetter, businessZh, NO_DATA_FILL, SCORE_RAMP, usd, weaponZh } from '../lib/format';
+import { accessZh, huntLabel, isLongLabel, poolLabel, businessColor, businessLetter, businessZh, NO_DATA_FILL, SCORE_RAMP, usd, weaponZh } from '../lib/format';
 import { geometryCenter, useGeoLayers, type ZoneProps } from '../lib/useGeo';
 
 const BTYPES: BusinessType[] = ['guide', 'taxidermist', 'butcher'];
@@ -245,7 +245,7 @@ export function SpeciesStatePage() {
                   .map((x) => (
                     <li key={x.hunt.id}>
                       <button type="button" onClick={() => select(x.hunt.id)} className={x.hunt.id === selectedId ? 'on' : undefined}>
-                        <b>{huntLabel(x.hunt)}</b>
+                        <b className={isLongLabel(huntLabel(x.hunt)) ? 'long' : undefined}>{huntLabel(x.hunt)}</b>
                         <span>{x.hunt.nameZh ?? x.hunt.name}</span>
                         <em>{Math.round(x.score!)}</em>
                       </button>

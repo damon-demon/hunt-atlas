@@ -222,6 +222,10 @@ export interface Hunt {
   seasonZh?: string; // human readable season dates
   quota?: number;
   nonresidentQuota?: number;
+  /** closed to nonresidents (e.g. AK Tier II, many AK general moose seasons) */
+  residentOnly?: boolean;
+  /** nonresidents must hunt with a licensed guide (or a qualifying resident relative), e.g. AK brown bear, Dall sheep, goat */
+  nonresidentGuideRequired?: boolean;
   draw?: DrawStats; // all applicants, or residents when draw.pool === 'resident'
   drawNonresident?: DrawStats; // separate nonresident numbers (pool 'nonresident'), when the state draws or reports them apart
   harvest?: HarvestStats;

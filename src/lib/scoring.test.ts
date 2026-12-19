@@ -220,3 +220,11 @@ describe('missing metrics', () => {
     expect(s.find((x) => x.hunt.id === 'sparse')!.missing).toEqual(['odds', 'success']);
   });
 });
+
+describe('resident-only hunts', () => {
+  it('give nonresidents zero odds, residents normal odds', () => {
+    const h = { id: 'ak-x', state: 'AK', speciesIds: ['moose'], zoneIds: ['13A'], name: 'x', weapon: 'general', access: 'otc', residentOnly: true, sources: [], verifiedAt: '2026-12-19' } as Hunt;
+    expect(estimateDrawOdds(h, 0, 'nonresident')).toBe(0);
+    expect(estimateDrawOdds(h, 0, 'resident')).toBe(1);
+  });
+});

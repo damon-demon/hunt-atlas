@@ -1,0 +1,626 @@
+{
+  "code": "AK",
+  "nameZh": "阿拉斯加州",
+  "nameEn": "Alaska",
+  "agency": { "name": "Alaska Department of Fish and Game (ADF&G)", "url": "https://www.adfg.alaska.gov" },
+  "licenseYear": "2026-27",
+  "center": [63, -152],
+  "zoom": 4,
+  "mapNoteZh": "猎区是 ADF&G 的狩猎管理单元（Game Management Unit，GMU）及其分区，例如 13A、20D；没有分区的单元直接用编号，例如 18、23。边界来自 ADF&G GIS，为了加载快做了简化（只删减了多余的点，没有挪动边界）；默认视野以本土为主，阿留申群岛西段可能在画面外。抽签猎、登记猎的具体猎区，以及受控使用区（Controlled Use Area）、管理区、封闭区，往往比分区小得多，一律以法规和 hunt.alaska.gov 上的文字描述与猎区地图为准。",
+  "licenses": [
+    {
+      "id": "hunting-license",
+      "nameZh": "年度狩猎执照（2026 年价格）",
+      "nameEn": "Annual Hunting License",
+      "residentFee": 45,
+      "nonresidentFee": 160,
+      "noteZh": "按日历年发放，只在执照上印的年份有效（到 12 月 31 日）；每年 1 月开售新一年的执照和锁定标签。居民 17 岁及以下不用执照，18–59 岁要买，60 岁以上可申请免费永久 ID；非居民不论年龄都要执照。非居民只猎松鸡、雷鸟、兔（Belgian hare 除外）、水禽、鹤、沙锥的，可以改买 $60 的小型猎物执照（见下一项）。申请大型猎物抽签前须已持有或已申请大型猎物狩猎执照（当年或以后年份的执照都可以）。居民另有 $5 低收入执照。价格取自 2026-2027 年版法规 p.9–10，ADF&G 价格页（2026 年 12 月查看）数字相同。",
+      "group": "license",
+      "required": true
+    },
+    {
+      "id": "nr-small-game-license",
+      "nameZh": "非居民小型猎物执照（2026 年价格）",
+      "nameEn": "Nonresident Annual Hunting – Small Game only",
+      "nonresidentFee": 60,
+      "noteZh": "只能猎 grouse（松鸡）、hare（兔，Belgian hare 除外）、ptarmigan（雷鸟）、水禽、鹤和沙锥；不能猎任何大型猎物，也不能猎毛皮动物（fur animals：河狸、郊狼、狐、猞猁、松鼠等）。只打鸟的非居民买这张即可，代替 $160 的年度狩猎执照；猎水禽另需州鸭票和联邦鸭票。",
+      "group": "license",
+      "speciesIds": ["ruffed-grouse", "spruce-grouse", "sharp-tailed-grouse", "sooty-grouse", "willow-ptarmigan", "rock-ptarmigan", "white-tailed-ptarmigan", "snowshoe-hare", "alaska-hare", "ducks", "sea-ducks", "geese", "brant", "tundra-swan", "sandhill-crane", "wilsons-snipe"]
+    },
+    {
+      "id": "hunting-trapping-license",
+      "nameZh": "狩猎 + 设陷阱执照（2026 年价格）",
+      "nameEn": "Annual Hunting and Trapping License",
+      "residentFee": 65,
+      "nonresidentFee": 405,
+      "noteZh": "美洲貂、水貂、鼬、麝鼠、水獭、渔貂、旱獭只算 furbearer（毛皮兽），只能按设陷阱法规、凭设陷阱执照获取（可以用枪打，但要遵守设陷阱季节）。非居民没有单独的设陷阱执照，只能买这张 $405 的组合执照（代替 $160 狩猎执照），有效期到 12 月 31 日。狼和狼獾既是大型猎物也是毛皮兽，持本执照还可以在设陷阱季按设陷阱限额另外获取。",
+      "group": "license",
+      "speciesIds": ["american-marten", "mink", "weasel", "muskrat", "river-otter", "fisher", "alaska-marmot", "hoary-marmot", "groundhog", "beaver", "canada-lynx", "gray-wolf", "wolverine"]
+    },
+    {
+      "id": "resident-trapping-license",
+      "nameZh": "设陷阱执照（仅居民，2026 年价格）",
+      "nameEn": "Resident Annual Trapping License",
+      "residentFee": 25,
+      "noteZh": "只限居民；居民同时打猎和设陷阱可以直接买 $65 的狩猎 + 设陷阱组合。",
+      "group": "license"
+    },
+    {
+      "id": "hunting-fishing-license",
+      "nameZh": "狩猎 + 钓鱼组合执照（2026 年价格）",
+      "nameEn": "Annual Hunting and Sport Fishing License",
+      "residentFee": 60,
+      "nonresidentFee": 260,
+      "noteZh": "代替年度狩猎执照。非居民另有「年度狩猎 + 短期钓鱼」组合：1 天 $175、3 天 $190、7 天 $205、14 天 $235；居民狩猎 + 设陷阱 + 钓鱼 $85。",
+      "group": "license",
+      "optional": true
+    },
+    {
+      "id": "nr-alien-hunting-license",
+      "nameZh": "外籍非居民狩猎执照（非美国公民，2026 年价格）",
+      "nameEn": "Nonresident Alien Annual Hunting License",
+      "nonresidentFee": 630,
+      "noteZh": "只适用于不是美国公民、也不在美国有永久住所的人；美国公民非居民（如加州居民）买 $160 的普通非居民执照。外籍非居民猎任何大型猎物都必须有阿拉斯加持照向导陪同，锁定标签价格也更高（见各标签说明）。",
+      "group": "license",
+      "optional": true
+    },
+    {
+      "id": "state-waterfowl-stamp",
+      "nameZh": "阿拉斯加州鸭票（Waterfowl Conservation Stamp）",
+      "nameEn": "Alaska Waterfowl Conservation Stamp",
+      "residentFee": 10,
+      "nonresidentFee": 10,
+      "noteZh": "猎鸭、雁、天鹅时需要；猎沙锥和鹤不需要。居民 17 岁及以下、60 岁以上、符合条件的残障退伍军人和低收入执照持有人免。网上买的州鸭票号码直接打印在执照上；州鸭票上的序号就是 HIP 登记号，买邮票时在售点填 HIP 问卷即完成登记。从售点买的纸质邮票须在票面签名并随身携带。",
+      "group": "validation",
+      "speciesIds": ["ducks", "sea-ducks", "geese", "brant", "tundra-swan"]
+    },
+    {
+      "id": "federal-duck-stamp",
+      "nameZh": "联邦鸭票",
+      "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+      "noteZh": "16 岁及以上猎水禽须持有当季联邦鸭票（纸质须签名，或电子鸭票 E-Stamp，外州购买的也有效）；有资格参加春夏季自给性水禽猎的人和合格的农村常住居民可免。价格以 USFWS 为准，网上可在 duckstamp.com 购买。",
+      "group": "validation",
+      "speciesIds": ["ducks", "sea-ducks", "geese", "brant", "tundra-swan"]
+    },
+    {
+      "id": "harvest-ticket",
+      "nameZh": "收获票（Harvest Ticket，普通季用）",
+      "nameEn": "General Season Harvest Ticket",
+      "residentFee": 0,
+      "nonresidentFee": 0,
+      "noteZh": "免费，可在网上（hunt.alaska.gov）、执照售点和 ADF&G 办事处领取。普通季（猎号 HT）猎驼鹿、驯鹿、Sitka 黑尾鹿、大角羊在全州都要，猎黑熊在 1–7、11–16、20 单元要；用抽签或登记许可的猎不需要也不能用收获票。有效期到 6 月 30 日（狩猎年结束）或猎季结束；票号须写在狩猎执照上。猎到后立即剪下月、日验证；鹿票须按顺序使用。即使没去打，也必须在打满限额后或猎季结束后 15 天内交报告。",
+      "group": "validation",
+      "speciesIds": ["moose", "caribou", "blacktail-deer", "dall-sheep", "black-bear"]
+    },
+    {
+      "id": "registration-permit",
+      "nameZh": "登记许可（Registration Permit）",
+      "nameEn": "Registration Permit",
+      "noteZh": "先到先得，不抽签；每个登记猎在法规里写明开始发放的日期和地点（网上或指定办事处，很多要本人到场）。ADF&G 登记许可页面只要求有效狩猎执照和猎号，没有列出许可费。大多数登记猎不限张数，收获达到配额后以紧急命令（emergency order）提前关闭；少数限量。在 1、7、15、17、19A、19E、20E、22、23 单元，同一时间可能只能持有一张大型猎物登记许可。",
+      "group": "validation"
+    },
+    {
+      "id": "draw-application",
+      "nameZh": "抽签申请费（每份）",
+      "nameEn": "Drawing Permit Application Fee",
+      "residentFee": 5,
+      "nonresidentFee": 5,
+      "noteZh": "黑熊、棕熊、驯鹿、马鹿、驼鹿、雪羊、大角羊每份申请（每个猎号每次）$5，居民非居民同价；每个物种最多 6 份（个人和组队合计）。只能网上申请、只收信用卡，不退款（包括没被咨询委员会批准举行的无角驼鹿猎）。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": ["black-bear", "brown-bear", "caribou", "elk", "moose", "mountain-goat", "dall-sheep"]
+    },
+    {
+      "id": "draw-application-bison-muskox",
+      "nameZh": "抽签申请费（野牛、麝牛，每份）",
+      "nameEn": "Drawing Permit Application Fee - Bison and Muskox",
+      "residentFee": 10,
+      "nonresidentFee": 10,
+      "noteZh": "野牛、麝牛每份 $10，两人组队的申请 $20；不退款。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": ["bison", "muskox"]
+    },
+    {
+      "id": "brown-bear-tag",
+      "nameZh": "棕熊 / 灰熊锁定标签",
+      "nameEn": "Brown/Grizzly Bear Locking-Tag",
+      "residentFee": 25,
+      "nonresidentFee": 1000,
+      "noteZh": "非居民 $1,000（外籍非居民 $1,300），必须有向导或二等亲以内的居民亲属陪同。居民只在 1–10、14、15 单元需要 $25 标签（Unit 9、10 的 RB525 和 Unit 9 的 RB502 不需要）。锁定标签从购买日到当年 12 月 31 日有效，出猎前必须买好。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": ["brown-bear"]
+    },
+    {
+      "id": "black-bear-tag",
+      "nameZh": "黑熊锁定标签（非居民）",
+      "nameEn": "Nonresident Black Bear Locking-Tag",
+      "residentFee": 0,
+      "nonresidentFee": 450,
+      "noteZh": "非居民 $450（外籍非居民 $600，须有向导）；居民猎黑熊不需要锁定标签。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": ["black-bear"]
+    },
+    {
+      "id": "moose-tag",
+      "nameZh": "驼鹿锁定标签（非居民）",
+      "nameEn": "Nonresident Moose Locking-Tag",
+      "residentFee": 0,
+      "nonresidentFee": 800,
+      "noteZh": "非居民 $800（外籍非居民 $1,000，须有向导）；居民不需要。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": ["moose"]
+    },
+    {
+      "id": "caribou-tag",
+      "nameZh": "驯鹿锁定标签（非居民）",
+      "nameEn": "Nonresident Caribou Locking-Tag",
+      "residentFee": 0,
+      "nonresidentFee": 650,
+      "noteZh": "非居民 $650（外籍非居民 $850，须有向导）；居民不需要。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": ["caribou"]
+    },
+    {
+      "id": "dall-sheep-tag",
+      "nameZh": "大角羊锁定标签（非居民）",
+      "nameEn": "Nonresident Dall Sheep Locking-Tag",
+      "residentFee": 0,
+      "nonresidentFee": 850,
+      "noteZh": "非居民 $850（外籍非居民 $1,100），必须有向导或二等亲以内的居民亲属陪同；居民不需要。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": ["dall-sheep"]
+    },
+    {
+      "id": "mountain-goat-tag",
+      "nameZh": "雪羊锁定标签（非居民）",
+      "nameEn": "Nonresident Mountain Goat Locking-Tag",
+      "residentFee": 0,
+      "nonresidentFee": 600,
+      "noteZh": "非居民 $600（外籍非居民 $800），必须有向导或二等亲以内的居民亲属陪同；居民不需要。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": ["mountain-goat"]
+    },
+    {
+      "id": "deer-tag",
+      "nameZh": "鹿锁定标签（非居民）",
+      "nameEn": "Nonresident Deer Locking-Tag",
+      "residentFee": 0,
+      "nonresidentFee": 300,
+      "noteZh": "非居民 $300（外籍非居民 $400，须有向导）；居民不需要。法规的价格表只写「Deer」，没有区分 Sitka 黑尾鹿与骡鹿、白尾鹿。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": ["blacktail-deer", "mule-deer", "whitetail-deer"]
+    },
+    {
+      "id": "elk-tag",
+      "nameZh": "马鹿锁定标签（非居民）",
+      "nameEn": "Nonresident Elk Locking-Tag",
+      "residentFee": 0,
+      "nonresidentFee": 600,
+      "noteZh": "非居民 $600（外籍非居民 $800，须有向导）；居民不需要。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": ["elk"]
+    },
+    {
+      "id": "bison-tag",
+      "nameZh": "野牛锁定标签（非居民，中签后购买）",
+      "nameEn": "Nonresident Bison Locking-Tag",
+      "residentFee": 0,
+      "nonresidentFee": 900,
+      "noteZh": "非居民 $900（外籍非居民 $1,300，须有向导）；居民不需要。野牛只能通过抽签猎。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": ["bison"]
+    },
+    {
+      "id": "muskox-tag",
+      "nameZh": "麝牛锁定标签",
+      "nameEn": "Muskox Locking-Tag",
+      "residentFee": 500,
+      "nonresidentFee": 2200,
+      "noteZh": "非居民 $2,200（外籍非居民 $3,000，须有向导）。居民在非自给性麝牛猎中也要标签：18 单元抽签（公牛）$500、登记 $25；21D、24D、26B 单元抽签 $500；22、23、26 单元的自给性猎不需要。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": ["muskox"]
+    },
+    {
+      "id": "wolf-tag",
+      "nameZh": "狼锁定标签（非居民）",
+      "nameEn": "Nonresident Wolf Locking-Tag",
+      "residentFee": 0,
+      "nonresidentFee": 60,
+      "noteZh": "非居民 $60（外籍非居民 $100）；居民不需要。在 1、3、9–10、12–13、15–21、24–25 单元非居民猎狼不需要锁定标签（外籍非居民仍须有向导）。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": ["gray-wolf"]
+    },
+    {
+      "id": "wolverine-tag",
+      "nameZh": "狼獾锁定标签（非居民）",
+      "nameEn": "Nonresident Wolverine Locking-Tag",
+      "residentFee": 0,
+      "nonresidentFee": 350,
+      "noteZh": "非居民 $350（外籍非居民 $500，须有向导）；居民不需要。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": ["wolverine"]
+    },
+    {
+      "id": "jber-access-fee",
+      "nameZh": "JBER 军事基地抽签猎进入费",
+      "nameEn": "Joint Base Elmendorf-Richardson Access Fee",
+      "residentFee": 125,
+      "nonresidentFee": 125,
+      "noteZh": "2027-2028 抽签补充手册：抽中 JBER（14C 单元，安克雷奇）部分抽签猎的人须向基地付 $125 进入费（残障退伍军人 / 现役军人专项猎 $175）；其他基地要求以 JBER 为准。",
+      "group": "access",
+      "stage": "if-drawn",
+      "speciesIds": ["moose"],
+      "optional": true
+    }
+  ],
+  "feesNoteZh": "执照和锁定标签价格来自 2026-2027 年版阿拉斯加狩猎法规（p.9–11）和 ADF&G 价格页（2026 年 12 月查看，与法规相同）；执照、标签按日历年有效，2027 年的新执照和标签 1 月开售，届时价格可能调整。居民大多数物种不需要锁定标签（只在部分单元的棕熊和麝牛需要）；非居民每种大型猎物都要先买锁定标签再出猎（部分单元的狼除外），标签可以「降级」用在价格相同或更低的物种上。只打鸟和兔的非居民可以用 $60 小型猎物执照代替 $160 狩猎执照；要设陷阱或获取美洲貂、水貂、水獭等毛皮兽，非居民须改买 $405 狩猎 + 设陷阱执照。收获票免费；抽签申请费不退。",
+  "pointSystem": {
+    "type": "random",
+    "summaryZh": "阿拉斯加的抽签（Drawing permit）完全随机，没有积分：每份有效申请在每个所报猎号上分到一个随机抽签号，号码最小的中签，往年没中也不加分。每个物种最多交 6 份申请（每份 $5，野牛、麝牛 $10），可以重复报同一个猎号来增加机会。居民和非居民通常用不同的猎号，或在同一猎区按比例分名额。除抽签外，多数大型猎物还有不用抽签的普通季（领免费收获票）和先到先得的登记许可；Tier I / Tier II 自给性猎只限居民。",
+    "headlineZh": "纯随机、无积分；每物种最多 6 份申请，可重复报同一猎号；11 月 1 日–12 月 15 日网上申请，2 月第三个星期五出结果。",
+    "explainZh": "**狩猎年与几种许可**\n- 阿拉斯加的狩猎年（regulatory year）是 7 月 1 日到次年 6 月 30 日，限额按狩猎年计；执照和锁定标签则按日历年有效。猎号字母：D = 抽签（Drawing），HT = 普通季收获票（Harvest ticket），R = 登记（Registration），T = Tier II，C = 社区自给性猎，Y 开头 / 标 Y = 青少年猎。\n- **普通季（HT）**：不用抽签，买执照（非居民加锁定标签）、免费领收获票即可按法规日期和限额猎。驼鹿、驯鹿、Sitka 黑尾鹿、大角羊全州都要收获票，黑熊在 1–7、11–16、20 单元要。很多单元的普通季只对居民开放，或对非居民更严。\n- **登记许可（R）**：先到先得、不抽签，在法规写明的日期和地点（网上或指定办事处，很多须本人到场）领取；多数不限张数，达到收获配额后以紧急命令关闭，少数限量。多数登记猎居民非居民都能参加，但不少只限居民。\n- **Targeted 猎**：类似登记猎，但只在规定的短时间内接受申请，再随机抽签发放（如 AC999 驯鹿猎）。\n- **Tier I / Tier II / 社区自给性猎（CSH）**：只限阿拉斯加居民。Tier I 发给所有申请的居民（如 13 单元 Nelchina 驯鹿每户一张）；Tier II 用于资源不够人人分的情况，按问卷（对该资源的依赖程度、其他食物来源等）打分，分高者得；Tier II 先分配，然后才是社区自给性猎。申请期与抽签相同（11 月–12 月 15 日）。\n\n**抽签申请（2027-2028 抽签补充手册）**\n- **申请期**：2026 年 11 月 1 日至 **12 月 15 日下午 5 点（阿拉斯加标准时间）**，只能在 hunt.alaska.gov 网上申请，只收 VISA、MasterCard、Discover、American Express；需要其他方式的须在 11 月 20 日下午 5 点前联系 ADF&G。补充手册里的猎在 2027 年进行，标 2028 的除外；跨两个日历年的猎，每个日历年都要买当年的执照和锁定标签。\n- **资格**：申请前须已持有或已申请阿拉斯加大型猎物狩猎执照（阿拉斯加 17 岁及以下居民除外），当年或以后年份的执照都可以；猎开始时须满 10 岁。到猎期开始时会成为居民的非居民可以报居民猎，但要用非居民大型猎物执照申请。\n- **费用**：黑熊、棕熊、驯鹿、马鹿、驼鹿、雪羊、大角羊每份 $5；野牛、麝牛每份 $10（组队 $20）。所有申请提交即为最终，费用不退。\n- **6 份上限**：每个物种最多 6 份申请（个人和组队合计，不管分几次下单）；可以重复报同一个猎号，也可以报不同猎号；超过 6 份则该物种所有申请作废。例外：Koyukuk 受控使用区（KCUA）驼鹿，向导陪同的非居民最多 1 份，去年拿到任何 KCUA 抽签许可的人今年不能再中；21E 驼鹿只能报 DM837 或 DM839 之一、19C Farewell 驼鹿只能报 DM681 或 DM682 之一（各自可报 6 次）；向导陪同的非居民 Kodiak 棕熊春季 2027、秋季 2027 各最多 1 份，8 单元雪羊最多 1 份。\n- **组队**：最多 2 人一起申请，同一份申请、中签两人都得许可；双方都须符合资格（任何一人不合格整份作废），居民与非居民组队要确认该猎号对两种身份都开放、非居民的向导要求也满足。组队共用一个抽签号，**不会提高中签率**，而且占用每个成员的 6 份额度。在名额 10 个以上的猎号里，若最后一个名额落在组队申请上，两人都发，实际多发 1 张。\n\n**怎么抽**\n- 电脑先检查申请（猎号、出生日期、执照等），再给每份有效申请的每个猎号随机分配一个抽签号；每个猎号按名额发给抽签号最小的申请人。\n- 每人每个物种每个狩猎年只能拿 1 张抽签许可：若同一物种中了两个猎号，按申请时排的志愿顺序给一个，另一个顺延给下一个号码最小的人。志愿顺序只决定「同时中两个时给哪个」，**不影响中签率**。\n- 部分猎号会生成候补名单（alternate list），中签人未按时确认时依次递补。\n- **结果**：2 月第三个星期五公布（2027 年为 2 月 19 日）；未报满的猎号（undersubscribed）在 3 月第一个星期五公布后先到先得；纸质许可 7 月初寄出。\n- 补充手册最后一页列出 2026 年抽签结果（每个猎号的申请数、名额、中签率）；上一轮共收到约 36.5 万份申请，1.6% 因各种问题被拒。\n\n**限制与处罚**\n- 不能连续两年中同一个抽签猎号（如 DS102）；通过未报满猎号拿到的除外。\n- 抽签、登记（含 Tier I、Nelchina 驯鹿）、Targeted、Tier II 许可任何一张没按时交报告（即使说邮局弄丢了），下一个狩猎年**所有许可都不能拿**，包括补充手册里的全部抽签猎。中签者报告：猎到后 5 天内（以许可条件为准），没猎到或没去猎在猎季结束后 15 天内。\n- 许可不能转让（居民许可持有人在完成狩猎前去世的情况除外）。\n- 许可数量可能根据最新种群调查或行政原因上下调整，很多调查在补充手册出版后才完成。\n\n**非居民名额**\n- 阿拉斯加没有统一的非居民比例上限，而是逐个猎区由 Board of Game 设定：很多猎区把居民、非居民（向导陪同）、非居民（居民亲属陪同）分成不同猎号，例如 Kodiak 棕熊 DB100 系列给向导陪同的非居民和外籍非居民，DB200 系列给居民和由二等亲居民亲属陪同的非居民。\n- 例：Tok 管理区（TMA）大角羊 DS102 规定 10% 名额给非居民，其中最多一半给居民亲属陪同的非居民；2027 年秋季 10 个名额里只有 1 个给向导陪同的非居民，亲属陪同 0 个。\n- 野牛：居民中签后 10 个狩猎年内不能再中，非居民一生只能中一次（2008 狩猎年以来中过的非居民不再有资格）。\n- 必须有向导的物种（棕熊、大角羊、雪羊），非居民须在申请时或之前与阿拉斯加持照向导签好向导–客户合同（Guide-Client Contract，补充手册里有「握手」标记的猎），由向导用其唯一验证码（UVC）提交；由居民亲属陪同的选亲属选项即可。中签不保证有向导可用；向导提交的申请数不能多于该猎号的许可数。\n- 青少年抽签猎（Y）：10–17 岁可报，须完成 Basic Hunter Education；非居民青少年的陪同成人须是其父母、继父母或法定监护人且为 21 岁以上持照居民；部分只限居民。",
+    "rows": [
+      {
+        "speciesZh": "棕熊 / 灰熊",
+        "speciesIds": ["brown-bear"],
+        "choices": "每物种最多 6 份申请（可重复报同一猎号）；向导陪同的非居民 Kodiak 春、秋季各限 1 份",
+        "firstRoundZh": "纯随机抽签号，最小号中签",
+        "splitZh": "无积分",
+        "nonresidentZh": "须有向导或二等亲居民亲属；Kodiak 向导非居民报 DB100 系列，亲属陪同报 DB200 系列",
+        "resetZh": "无积分；同一猎号不能连续两年中；Kodiak 秋季中签者不能再中次年春季；Kodiak 棕熊每 4 个狩猎年限 1 头"
+      },
+      {
+        "speciesZh": "大角羊",
+        "speciesIds": ["dall-sheep"],
+        "choices": "每物种最多 6 份申请（可重复报同一猎号）",
+        "firstRoundZh": "纯随机抽签号，最小号中签",
+        "splitZh": "无积分",
+        "nonresidentZh": "须有向导或二等亲居民亲属；非居民用单独猎号或固定比例（如 TMA DS102 为 10%）",
+        "resetZh": "无积分；同一猎号不能连续两年中；非居民全卷公羊每 4 个狩猎年限 1 只"
+      },
+      {
+        "speciesZh": "雪羊",
+        "speciesIds": ["mountain-goat"],
+        "choices": "每物种最多 6 份申请；向导陪同的非居民 8 单元限 1 份",
+        "firstRoundZh": "纯随机抽签号，最小号中签",
+        "splitZh": "无积分",
+        "nonresidentZh": "须有向导或二等亲居民亲属；东南部多为登记猎，非居民常限公羊",
+        "resetZh": "无积分；同一猎号不能连续两年中；6、7、15 单元打到母羊 5 个狩猎年不能在该区猎雪羊"
+      },
+      {
+        "speciesZh": "驼鹿",
+        "speciesIds": ["moose"],
+        "choices": "每物种最多 6 份申请；KCUA 向导非居民限 1 份；21E 只能报 DM837 或 DM839，19C 只能报 DM681 或 DM682",
+        "firstRoundZh": "纯随机抽签号，最小号中签",
+        "splitZh": "无积分",
+        "nonresidentZh": "非居民常用单独猎号，多限 50 英寸或 4 眉叉；不强制向导",
+        "resetZh": "无积分；同一猎号不能连续两年中；去年中过 KCUA 的人今年不能再中 KCUA"
+      },
+      {
+        "speciesZh": "驯鹿、马鹿、黑熊",
+        "speciesIds": ["caribou", "elk", "black-bear"],
+        "choices": "每物种最多 6 份申请（可重复报同一猎号）",
+        "firstRoundZh": "纯随机抽签号，最小号中签",
+        "splitZh": "无积分",
+        "nonresidentZh": "按猎号区分居民 / 非居民 / 向导非居民（如 20A 驯鹿 DC827 居民、DC826 非居民自助、DC828 向导非居民）",
+        "resetZh": "无积分；同一猎号不能连续两年中"
+      },
+      {
+        "speciesZh": "野牛、麝牛",
+        "speciesIds": ["bison", "muskox"],
+        "choices": "每物种最多 6 份申请；每份 $10（组队 $20）",
+        "firstRoundZh": "纯随机抽签号，最小号中签",
+        "splitZh": "无积分",
+        "nonresidentZh": "野牛非居民一生限中一次；麝牛多数抽签和自给性猎只限居民",
+        "resetZh": "野牛居民中签后 10 个狩猎年内不能再中"
+      }
+    ],
+    "keyPointsZh": [
+      "**纯随机、没有积分**：往年没中不加分，今年也不用「攒分」；每个物种最多 6 份申请，可以把 6 份都报同一个猎号来提高中签率（每份 $5，野牛、麝牛 $10，不退）。组队不会提高中签率。",
+      "**向导要求**：非居民（美国公民）猎**棕熊 / 灰熊、大角羊、雪羊**，必须由阿拉斯加持照向导，或 19 岁以上、持当年阿拉斯加狩猎执照、在**二等亲**以内的阿拉斯加居民亲属陪同（父母、兄弟姐妹、子女、配偶、祖父母、孙辈、兄弟姐妹的配偶或配偶的兄弟姐妹、儿媳 / 女婿、岳父母 / 公婆、继父母、继兄弟姐妹、继子女），出手时须在 **100 码**以内；抽签猎须在申请时就签好向导–客户合同。外籍非居民猎任何大型猎物都要向导。运输商（transporter）只能提供交通和固定建筑里的食宿，不能陪猎、找猎物、处理猎物。",
+      "**锁定标签先买后猎**：非居民每种大型猎物都要在出猎**前**买好金属锁定标签（驼鹿 $800、棕熊 $1,000、大角羊 $850、雪羊 $600、驯鹿 $650、黑熊 $450、鹿 $300……），离开猎杀地点前锁在必须回收的部位上；标签可以用在价格相同或更低的其他物种（须有该物种的收获票或许可），不能重复用，也不能几张合并。",
+      "**只限居民的猎很多**：法规每行都标 R（只限居民）、N（只限非居民）、B（都可以）。很多驼鹿、驯鹿、麝牛猎和所有 Tier I / II 自给性猎只给居民；例如 2026-27 年 13 单元驯鹿普通季不开放、17 单元驯鹿登记猎只限居民、3 单元棕熊不对非居民开放、Zarembo 岛马鹿只限居民。非居民的限额也常更严（大角羊每 4 个狩猎年 1 只、驼鹿多限 50 英寸或 4 眉叉、驯鹿多为公鹿）。",
+      "**当天飞行不能猎大型猎物（same-day-airborne）**：坐小飞机飞过的当天不能猎或帮别人猎大型猎物，要等到**第二天凌晨 3 点**以后（乘定期商业航班不算）。例外：鹿（离飞机 300 英尺以上）、列明单元的熊诱饵站。8 月 1 日–9 月 20 日飞机只能用来接送大角羊猎人和营地、运出猎到的羊，不能用来找羊或指引猎人。",
+      "**肉必须带出来（wanton waste 最高罚 $10,000、监禁 1 年）**：野牛、驯鹿、大角羊、鹿、马鹿、驼鹿、雪羊、麝牛和春季黑熊须回收全部可食用肉（颈、胸、肋、前腿到膝、后腿到踝、背脊和里脊）；肉要先运出，角最后一趟或之后才能带走。10 月 1 日前在 9B、17、18 单元猎驼鹿、驯鹿，前后腿须**带骨**运出；13、19、21、23–25 单元（驯鹿为 13、19、21A、21E、23、24、25A、25B、25D）前后腿和肋骨都要带骨。",
+      "**封签与性别证据**：所有棕熊、以及 1–7、14A、14C、15–17、20B 单元的黑熊，须在 30 天内把未冷冻的头骨和熊皮（带爪和性别证据）交给封签员，非居民和向导 / 亲属都要在封签证上签名；Unit 8 的棕熊离开 8 单元前就要封签。狼、狼獾、猞猁 30 天、美洲狮 10 天内封签；7、9、11–16、19–20、24 单元的大角羊角须在 30 天内连同收获报告封签。只限一种性别的猎，性别证据须自然连在肉上（鹿可以把带角的整个胴体带出）。",
+      "**驼鹿角规**：很多单元只准猎 spike-fork（至少一侧只有 1 或 2 个叉）、**50 英寸**（左右角展 ≥50 英寸）或一侧有 **3 个（部分地区 4 个）以上眉叉**的公驼鹿；非居民通常只能猎 50 英寸或 3 / 4 眉叉，不含 spike-fork。眉叉不够时角必须连在完整的头骨板上带出，回收完成前不能改动。看不准角展就数眉叉，数不准就别开枪。非居民猎驼鹿前须在网上完成 Nonresident Moose Hunter Orientation。",
+      "**大角羊和雪羊**：公羊须全卷（侧看角尖转满 360°）、两角尖都断，或至少 8 个年轮；2026 年 7 月起参加普通季全卷大角羊猎须先完成 ADF&G 的大角羊猎人课程。所有雪羊猎人须先通过网上 Mountain Goat Identification 测验，打到带仔母羊违法，6、7、15 单元打到母羊会被禁猎雪羊 5 个狩猎年。",
+      "**报告不能拖**：收获票即使没用也要在打满限额后或猎季结束后 15 天内报告；任何许可没交报告，下一个狩猎年所有许可（包括抽签）都不能拿。"
+    ]
+  },
+  "deadlines": [
+    {
+      "id": "ak-2026-draw-close",
+      "titleZh": "2027-28 抽签、Tier I / II、社区自给性猎申请截止（已过）",
+      "date": "2026-12-15",
+      "speciesIds": ["black-bear", "brown-bear", "caribou", "elk", "moose", "mountain-goat", "dall-sheep", "bison", "muskox"],
+      "noteZh": "申请期 2026 年 11 月 1 日至 12 月 15 日下午 5 点（阿拉斯加标准时间），只能网上申请。本站更新时（2026-12-19）已截止。",
+      "url": "https://www.adfg.alaska.gov/index.cfm?adfg=huntlicense.draw"
+    },
+    {
+      "id": "ak-2027-license-year",
+      "titleZh": "2027 年执照和锁定标签开售",
+      "date": "2027-01-01",
+      "speciesIds": [],
+      "noteZh": "法规日历写明新一年的狩猎执照和大型猎物锁定标签在 1 月开售；2026 年的执照和锁定标签 12 月 31 日到期。2027 年抽到的猎，要用 2027 年的执照和锁定标签。",
+      "url": "https://www.adfg.alaska.gov/index.cfm?adfg=huntlicense.prices"
+    },
+    {
+      "id": "ak-2027-bog-western-arctic",
+      "titleZh": "Board of Game 西部北极地区会议（Kotzebue）",
+      "date": "2027-01-22",
+      "speciesIds": [],
+      "noteZh": "1 月 22–26 日在 Kotzebue 召开（1 月 22 日另有工作会议），审议西部北极地区的季节和限额提案，通过的改动一般从下一个狩猎年起生效。",
+      "url": "https://www.adfg.alaska.gov/static/regulations/wildliferegulations/pdfs/regulations_complete.pdf"
+    },
+    {
+      "id": "ak-2027-draw-results",
+      "titleZh": "2027-28 抽签结果公布",
+      "date": "2027-02-19",
+      "speciesIds": ["black-bear", "brown-bear", "caribou", "elk", "moose", "mountain-goat", "dall-sheep", "bison", "muskox"],
+      "noteZh": "补充手册写明结果在 2 月第三个星期五公布，ADF&G 抽签页给出的预计日期是 2027 年 2 月 19 日（星期五）。",
+      "url": "https://www.adfg.alaska.gov/index.cfm?adfg=huntlicense.draw"
+    },
+    {
+      "id": "ak-2027-kodiak-spring-undersubscribed",
+      "titleZh": "Kodiak 棕熊春季未报满许可先到先得",
+      "date": "2027-02-26",
+      "speciesIds": ["brown-bear"],
+      "noteZh": "春季 2027 猎的未报满抽签许可从这天起在 Kodiak ADF&G 先到先得，须由猎人、向导或代理人在开猎前本人到 Kodiak 办事处提交向导唯一验证码和猎人信息。",
+      "url": "https://www.adfg.alaska.gov/index.cfm?adfg=huntlicense.drawsupplements"
+    },
+    {
+      "id": "ak-2027-kodiak-spring-pickup",
+      "titleZh": "Kodiak 棕熊春季许可开始领取",
+      "date": "2027-03-03",
+      "speciesIds": ["brown-bear"],
+      "noteZh": "中签者须本人到 Kodiak 的 ADF&G 办事处领许可（周一至周五 8:00–16:30），出示当年大型猎物狩猎执照、Big Game Tag Record 和棕熊锁定标签，并选定连续 15 天的狩猎期。",
+      "url": "https://www.adfg.alaska.gov/index.cfm?adfg=huntlicense.drawsupplements"
+    },
+    {
+      "id": "ak-2027-undersubscribed",
+      "titleZh": "未报满抽签许可公布",
+      "date": "2027-03-05",
+      "speciesIds": ["black-bear", "brown-bear", "caribou", "elk", "moose", "mountain-goat", "dall-sheep", "bison", "muskox"],
+      "noteZh": "ADF&G 在 3 月第一个星期五公布未报满的抽签猎，之后先到先得；通过这一途径拿到的许可不受「同一猎号不能连续两年中」的限制。",
+      "url": "https://www.adfg.alaska.gov/index.cfm?adfg=huntlicense.draw"
+    },
+    {
+      "id": "ak-2027-kodiak-spring-cancel",
+      "titleZh": "Kodiak 棕熊春季许可取消截止",
+      "date": "2027-03-10",
+      "speciesIds": ["brown-bear"],
+      "noteZh": "中签者须在 3 月 10 日下班前以书面方式（电邮 Kodiak ADF&G）取消，否则本狩猎年剩余时间不能再中 Kodiak 棕熊抽签许可；取消的许可 3 月 17 日起先发给候补名单，没有候补再先到先得。",
+      "url": "https://www.adfg.alaska.gov/index.cfm?adfg=huntlicense.drawsupplements"
+    },
+    {
+      "id": "ak-2027-bog-interior",
+      "titleZh": "Board of Game 内陆及东部北极地区会议（Fairbanks）",
+      "date": "2027-03-19",
+      "speciesIds": [],
+      "noteZh": "3 月 19–26 日在 Fairbanks 召开，审议内陆和东部北极地区的季节和限额提案。",
+      "url": "https://www.adfg.alaska.gov/static/regulations/wildliferegulations/pdfs/regulations_complete.pdf"
+    },
+    {
+      "id": "ak-2027-kodiak-spring-season",
+      "titleZh": "Kodiak 棕熊春季抽签猎开始",
+      "date": "2027-04-01",
+      "speciesIds": ["brown-bear"],
+      "noteZh": "春季猎期 4 月 1 日–5 月 15 日（向导陪同非居民的 DB100 系列春季 2027 猎在此期间进行），每人只能在领许可时选定的连续 15 天内狩猎。",
+      "url": "https://www.adfg.alaska.gov/index.cfm?adfg=huntlicense.drawsupplements"
+    },
+    {
+      "id": "ak-2027-bog-proposals",
+      "titleZh": "2027-28 冬季 Board of Game 会议提案截止",
+      "date": "2027-04-30",
+      "speciesIds": [],
+      "noteZh": "法规日历：中南部 / 西南部地区和全州性会议的提案须在 4 月底前提交。",
+      "url": "https://www.adfg.alaska.gov/static/regulations/wildliferegulations/pdfs/regulations_complete.pdf"
+    },
+    {
+      "id": "ak-2027-regulatory-year",
+      "titleZh": "2027-28 狩猎年开始",
+      "date": "2027-07-01",
+      "speciesIds": [],
+      "noteZh": "新的狩猎年（2027 年 7 月 1 日–2028 年 6 月 30 日）开始：新版法规和收获票在 7 月发布，2026-27 年的收获票 6 月 30 日到期，限额重新计算；抽签纸质许可 7 月初寄出。本站的季节资料仍是 2026-27 年版，新法规出来后需要更新。",
+      "url": "https://www.adfg.alaska.gov/index.cfm?adfg=huntlicense.draw"
+    },
+    {
+      "id": "ak-2027-kodiak-fall-undersubscribed",
+      "titleZh": "Kodiak 棕熊秋季未报满许可先到先得",
+      "date": "2027-08-10",
+      "speciesIds": ["brown-bear"],
+      "noteZh": "秋季 2027 猎的未报满抽签许可从这天起在 Kodiak ADF&G 先到先得（须本人提交向导唯一验证码）。",
+      "url": "https://www.adfg.alaska.gov/index.cfm?adfg=huntlicense.drawsupplements"
+    },
+    {
+      "id": "ak-2027-kodiak-fall-pickup",
+      "titleZh": "Kodiak 棕熊秋季许可开始领取",
+      "date": "2027-09-29",
+      "speciesIds": ["brown-bear"],
+      "noteZh": "须本人到 Kodiak ADF&G 领取，出示执照、Big Game Tag Record 和棕熊锁定标签。",
+      "url": "https://www.adfg.alaska.gov/index.cfm?adfg=huntlicense.drawsupplements"
+    },
+    {
+      "id": "ak-2027-kodiak-fall-cancel",
+      "titleZh": "Kodiak 棕熊秋季许可取消截止",
+      "date": "2027-10-06",
+      "speciesIds": ["brown-bear"],
+      "noteZh": "过期不取消，本狩猎年剩余时间不能再中 Kodiak 棕熊抽签许可；取消的许可 10 月 13 日起先发候补。",
+      "url": "https://www.adfg.alaska.gov/index.cfm?adfg=huntlicense.drawsupplements"
+    },
+    {
+      "id": "ak-2027-kodiak-fall-season",
+      "titleZh": "Kodiak 棕熊秋季抽签猎开始",
+      "date": "2027-10-25",
+      "speciesIds": ["brown-bear"],
+      "noteZh": "秋季猎期 10 月 25 日–11 月 30 日；秋季中签者不能再中次年春季的 Kodiak 棕熊许可。",
+      "url": "https://www.adfg.alaska.gov/index.cfm?adfg=huntlicense.drawsupplements"
+    },
+    {
+      "id": "ak-2027-draw-open",
+      "titleZh": "2028-29 抽签申请期开始（预计）",
+      "date": "2027-11-01",
+      "speciesIds": ["black-bear", "brown-bear", "caribou", "elk", "moose", "mountain-goat", "dall-sheep", "bison", "muskox"],
+      "noteZh": "法规写明每年只有一个抽签申请期，在 11 月和 12 月，12 月中截止（本轮为 11 月 1 日–12 月 15 日）。下一轮的确切日期以 2028-2029 补充手册为准。",
+      "url": "https://www.adfg.alaska.gov/index.cfm?adfg=huntlicense.draw"
+    }
+  ],
+  "rules": [
+    {
+      "id": "nonresident-guide",
+      "titleZh": "非居民向导要求",
+      "summaryZh": "非居民猎棕熊 / 灰熊、大角羊、雪羊必须有阿拉斯加持照向导或二等亲居民亲属在 100 码内陪同；外籍非居民猎任何大型猎物都要向导。",
+      "essential": true,
+      "bodyZh": "- **居民**：申请执照前已在阿拉斯加实际居住并以此为唯一住所连续 12 个月，且没有在别州申请居民身份或福利；驻阿拉斯加满 12 个月的军人及其家属也算。拥有阿拉斯加企业不能算居民。\n- **非居民（美国公民）**：猎**棕熊 / 灰熊、大角羊、雪羊**须由阿拉斯加持照向导，或 19 岁以上、持当年阿拉斯加狩猎执照的二等亲以内居民亲属亲自陪同，出手时须在 100 码以内。二等亲：父、母、兄弟、姐妹、子、女、配偶、祖父母、孙子女、兄弟姐妹的配偶或配偶的兄弟姐妹、儿媳 / 女婿、岳父母 / 公婆、继父、继母、继兄弟姐妹、继子女。\n- **外籍非居民**（非美国公民）：猎任何大型猎物都须有阿拉斯加持照向导在 100 码内陪同。\n- 抽签猎中须有向导的猎号（补充手册里有握手标记），须在申请时或之前签好向导–客户合同，由向导用唯一验证码提交；中签不保证有向导可用，Kodiak 国家野生动物保护区和部分私人土地只允许指定向导带非居民猎熊（exclusive guide use areas）。向导名单可向 Big Game Commercial Services Board 查询。\n- **运输商（transporter）≠ 向导**：除持照向导外，任何人都不能因在野外为大型猎物猎人提供装备、营地、诱饵、找猎物、背运、处理猎物等服务而收费；持照运输商只能提供交通，以及在自有永久建筑或海上船只上的食宿，不能在临时营地陪同客户。\n- 驼鹿、驯鹿、黑熊、鹿、马鹿、野牛、麝牛、狼、狼獾，美国公民非居民不强制要向导（但很多猎区只开放给居民，或给非居民另设限制）。",
+      "url": "https://www.adfg.alaska.gov/index.cfm?adfg=huntlicense.guiding"
+    },
+    {
+      "id": "locking-tags",
+      "titleZh": "锁定标签（Locking-tag）",
+      "summaryZh": "非居民每种大型猎物都要在出猎前买金属锁定标签，离开猎杀地点前锁在须回收的部位；居民只在部分单元的棕熊和麝牛需要。",
+      "essential": true,
+      "bodyZh": "- 锁定标签是编号的金属锁扣，和收获票不同，须在**出猎前**购买，并与 Big Game Tag Record 一起随身携带；从购买日到当年 12 月 31 日有效。\n- 离开猎杀地点前，必须把标签锁在需要回收的部位（头骨、皮或肉）上，并保留到猎物被加工储存、食用或运出阿拉斯加为止。\n- 一张锁定标签可以用在价格**相同或更低**的物种上（须事先领了那个物种的收获票或许可）：例如买了 $1,000 的棕熊标签没打到熊，打到驼鹿可以用它锁驼鹿。标签只能用一次，几张标签的价值不能合并；熊标签不能转让给别人。\n- 2027 年要用的执照和标签须买 2027 年的；跨日历年的抽签猎（如秋季 2027 到春季 2028），春季要重新买执照和标签。\n- 狼：在 1、3、9–10、12–13、15–21、24–25 单元非居民不需要锁定标签。\n- 居民：只在 1–10、14、15 单元猎棕熊（$25，RB525、RB502 除外）和非自给性麝牛猎（18 单元抽签 $500、登记 $25；21D、24D、26B 抽签 $500）时需要。",
+      "url": "https://www.adfg.alaska.gov/static/regulations/wildliferegulations/pdfs/regulations_complete.pdf"
+    },
+    {
+      "id": "hunter-education",
+      "titleZh": "猎人教育（Hunter Education）",
+      "summaryZh": "1986-01-01 以后出生的 18 岁以上猎人在 7、13、14、15、20 单元打猎须完成 Basic Hunter Education；部分区域和所有青少年猎都要求，限定武器的猎须有对应武器证书。",
+      "essential": true,
+      "bodyZh": "- **7、13、14、15、20 单元**（基奈半岛、Copper Basin、安克雷奇 / Mat-Su、Fairbanks 一带）：1986 年 1 月 1 日以后出生且 18 岁以上的人，须完成 Basic Hunter Education 才能在这些单元打猎；18 岁以下须完成课程，或在 18 岁以上已完成课程（或 1986-01-01 前出生）的持照猎人直接监督下打猎。\n- **所有人**都须完成 Basic Hunter Education 才能在以下区域打猎：Eagle River 管理区、Eklutna Lake 管理区、Anchorage Coastal Wildlife Refuge、JBER 管理区（14C）、Mendenhall Wetlands 州立猎物保护区（1C）、Palmer / Wasilla 管理区（14A 霰弹枪猎大型猎物）。\n- **限定武器的猎**（Certified bowhunters only、bow and arrow only、crossbow only、muzzleloader only 等）须完成对应武器的课程（Bowhunter / Crossbow / Muzzleloader Education）；武器课程和 Basic Hunter Education 互不替代。ADF&G 承认其他州认可的猎人教育和弓猎课程，加州的证书可以带去用，但须随身携带证明。\n- 所有青少年猎（youth hunt，含青少年抽签猎）都要求 Basic Hunter Education。10 岁以下不能有自己的大型猎物限额，也不能领收获票或许可。\n- 物种课程：非居民驼鹿猎人须完成 Nonresident Moose Hunter Orientation；7、15 单元所有驼鹿猎人须完成 Moose Hunter Orientation；所有雪羊猎人须通过 Mountain Goat Identification 测验；2026 年 7 月起普通季全卷大角羊猎须完成大角羊猎人课程；熊诱饵须参加诱饵课程。证明都要随身带。",
+      "url": "http://huntereducation.alaska.gov"
+    },
+    {
+      "id": "harvest-reporting",
+      "titleZh": "收获票、许可报告与限额",
+      "summaryZh": "收获票免费，即使没打也要在 15 天内报告；许可没交报告，下一狩猎年所有许可都不能拿。限额按 7 月 1 日–6 月 30 日的狩猎年计算，全州合计。",
+      "essential": true,
+      "bodyZh": "- **收获票**：普通季猎驼鹿、驯鹿、Sitka 黑尾鹿、大角羊全州都要，黑熊在 1–7、11–16、20 单元要；免费，网上、售点和办事处可领，有效到 6 月 30 日或猎季结束。票号写在执照上；上一日历年领的、仍有效的票号要抄到新执照上。猎到后立即剪下月、日验证，并保留到猎物运到加工地点。\n- **收获票报告**：每一张收获票都要交报告，即使没去猎、没打到；在打满限额后或猎季结束后 15 天内交，可网上提交。大角羊的收获报告须在封签时连同羊角一起出示。\n- **许可报告**：猎到后 5 天内、没猎到或没去猎的在猎季结束后 15 天内（以许可条件为准）。抽签、登记、Targeted、Tier I / II 许可没按时报告，下一狩猎年所有许可（含抽签）都不能拿；不报告或谎报是轻罪。\n- **限额**：按狩猎年（7 月 1 日–6 月 30 日）计，包括为任何目的猎到的动物；你只能在某猎区继续猎，前提是该猎区的限额大于你当年已在全州打到的该物种数量。例如先在限额 3 头的 9 单元打了 1 头黑熊，同一狩猎年就不能再去限额 1 头的 6 单元打黑熊。狩猎限额和设陷阱限额分开计算。\n- **打伤算数**：1–5 单元的黑熊和棕熊、6–8、14C、15 单元的棕熊、8 单元的马鹿、1、4、5 单元的雪羊，打伤就计入当年限额。\n- 棕熊限额常按「每 4 个狩猎年 1 头」计（以猎杀所在狩猎年起算），也有每年 1 头或 2 头的单元。",
+      "url": "https://www.adfg.alaska.gov/static/regulations/wildliferegulations/pdfs/regulations_complete.pdf"
+    },
+    {
+      "id": "sealing-evidence",
+      "titleZh": "封签（Sealing）与性别证据",
+      "summaryZh": "所有棕熊、部分单元的黑熊和大角羊，以及狼、狼獾、猞猁、美洲狮须在规定天数内交 ADF&G 封签；单性别猎须保留自然连着的性别证据。",
+      "essential": true,
+      "bodyZh": "- **熊**：所有棕熊 / 灰熊，以及 1–7、14A、14C、15–17、20B 单元的黑熊，须在 30 天内（许可条件可能更短）把未冷冻、已剥离的头骨和熊皮（带爪和性别证据）亲自交给 ADF&G 封签员；6 月 1 日–12 月 31 日若熊皮不要求回收，只封头骨。非居民在向导或亲属陪同下打到的熊，本人和向导 / 亲属都要在封签证上签名。**8 单元（Kodiak）的棕熊离开 8 单元前就必须封签。**未鞣制的熊皮和头骨出境前须先封签。\n- **狼、狼獾、猞猁**：30 天内封签（只交皮）；**美洲狮**：10 天内交头骨和皮（带性别证据）。\n- **大角羊**：7、9、11–16、19–20、24 单元，以及 23、25–26 单元有角规的公羊（RS595 除外），须在 30 天内带着连在头骨板上的羊角和收获报告封签。\n- 设陷阱获取的美洲貂、渔貂、水獭、河狸等另有封签规定，见设陷阱法规。\n- **性别证据**：棕熊全州须把性别证据自然连在熊皮上；1–7、14A、14C、15–17、20B 单元的黑熊也要。只限一种性别的猎，性别证据须自然连在肉上（鹿可以把角连在整个胴体上代替）；大角羊的角本身就是性别证据。",
+      "url": "https://www.adfg.alaska.gov/static/regulations/wildliferegulations/pdfs/regulations_complete.pdf"
+    },
+    {
+      "id": "meat-salvage",
+      "titleZh": "肉类回收与浪费（Wanton Waste）",
+      "summaryZh": "大型有蹄类和春季黑熊须回收全部可食用肉，最高罚 $10,000 加 1 年监禁；部分单元 10 月 1 日前须带骨运出，肉先于角运出。",
+      "essential": true,
+      "bodyZh": "- **必须回收全部可食用肉**：野牛、驯鹿、大角羊、鹿、马鹿、驼鹿、雪羊、麝牛和春季黑熊。可食用肉包括全部颈肉、胸肉、肋骨肉、前腿到膝关节、后腿到踝关节、前后腿之间沿脊椎的肉（背脊、里脊）。头、内脏、骨头、筋膜、修净后残留在骨上的碎肉和被子弹或箭打坏的肉可以留在野外。\n- **熊肉**（要求回收时）：前后腿和背脊；按自给性许可猎的棕熊还要颈、胸、肋。熊皮、头骨要求回收时，可以和最后一趟肉一起运出。\n- **带骨规定（10 月 1 日前猎到）**：9B、17、18 单元的驼鹿和驯鹿，前后腿须连在骨头上直到运出野外或加工；13、19、21、23–25 单元的驼鹿，以及 13、19、21A、21E、23、24、25A、25B、25D 单元的驯鹿，前后腿和肋骨都须带骨。19C / 19D 野牛也有带骨要求。Copper Basin 社区猎另有规定。\n- **肉先运出**：有角规的猎，角只能在全部可食用肉运出后（或随最后一趟）离开猎杀地点，回收完成前不能改动角。\n- 其他：狼、狼獾、郊狼、狐、猞猁须回收皮；阿拉斯加兔（18、22、23 单元）、白靴兔、河狸、鼠兔、地松鼠回收皮或肉；小型猎物鸟回收胸肉，雁、鹤、天鹅回收胸、腿和上翅的肉。\n- 浪费大型猎物的肉最高罚款 $10,000 加 1 年监禁。肉被盗、被野兽吃掉、因无法预料的天气损失，或转交给愿意负责回收的人的情况除外。",
+      "url": "https://www.adfg.alaska.gov/static/regulations/wildliferegulations/pdfs/regulations_complete.pdf"
+    },
+    {
+      "id": "same-day-airborne",
+      "titleZh": "当天飞行规定（Same Day Airborne）与飞机使用",
+      "summaryZh": "坐小飞机飞过的当天不能猎大型猎物，须等到第二天凌晨 3 点；鹿和列明单元诱饵站的熊例外。",
+      "essential": true,
+      "bodyZh": "- 乘坐飞机（定期商业或通勤航班除外）飞行的当天，不能猎或帮别人猎大型猎物，要等到**次日凌晨 3:00** 以后。\n- 例外：鹿可以当天猎（离飞机至少 300 英尺）；7、9、11–13、14A、14B、14C 其余部分、15–21、23–25、26B、26C 单元在许可诱饵站猎黑熊，以及 7、11–13、14A、14B、14C 其余部分、15–16、18、19、20A–C、20D 塔纳纳河以北、20E、20F、21、23、24B–D、25D 单元在许可诱饵站猎棕熊，可当天猎（离飞机 300 英尺以上，国家公园管理局土地上不行）；16 单元黑熊 10 月 1 日–8 月 9 日可当天猎。\n- 8 月 1 日–9 月 20 日，飞机只能用来接送大角羊猎人和营地、维护营地、运出猎到的羊；大角羊季节期间不能用飞机找羊或指引猎人。\n- 毛皮动物：飞行当天须离飞机 300 英尺以上才能猎。\n- 无线通讯不能用来指引猎取特定动物（用后要等到次日 3 点后），安全通讯除外。不能用直升机打猎或运送猎人、装备、猎物肉和战利品（危及生命时经批准的救援除外）。\n- 23 单元：飞行员须持有 ADF&G 批准的大型猎物与运肉课程证书才能用飞机运输大型猎物部位（州营机场之间除外）。",
+      "url": "https://www.adfg.alaska.gov/static/regulations/wildliferegulations/pdfs/regulations_complete.pdf"
+    },
+    {
+      "id": "moose-sheep-goat-rules",
+      "titleZh": "驼鹿角规、大角羊全卷、雪羊识别",
+      "summaryZh": "驼鹿常限 spike-fork / 50 英寸 / 3 或 4 眉叉，非居民多只能猎 50 英寸或眉叉公鹿；大角羊须全卷；雪羊须先过识别测验，避免打母羊。",
+      "essential": true,
+      "bodyZh": "- **驼鹿 50 英寸 / 眉叉**：角展 ≥50 英寸（垂直于头骨中线直线测量）的公驼鹿合法，不论眉叉数；或至少一侧有 3 个（有些地区要求 4 个）以上眉叉也合法，不论角展。眉叉是从主梁第一分枝（眉掌）上长出的叉；叉要至少 1 英寸长且长大于宽，离基部 2 英寸内、短于 3 英寸的不算。\n- **spike-fork**：至少一侧只有 1 个叉（spike）或 2 个叉（fork）的公驼鹿；公幼崽不算 spike。7、15 单元只限「spike」（至少一侧 1 个叉）。1B、1C 南部和 3 单元，损坏、折断或改动过的角不算 spike-fork。\n- 有角规时，角必须回收；眉叉数不够的，角须连在完整未切开的头骨板上，回收完成前不能改动。不能用电子诱叫器猎驼鹿。\n- **非居民**：多数单元只能猎 50 英寸或 3 / 4 眉叉公鹿，不能猎 spike-fork；出猎前须在 hunt.alaska.gov 完成 Nonresident Moose Hunter Orientation 并携带证明。\n- **大角羊**：合法公羊须全卷（侧看角从基部转满 360°）、两侧角尖都断，或至少 8 岁（数年轮）；部分猎只限 3/4 卷以下或允许母羊，以猎号为准。猎到后羊角须随肉一起带出。\n- **雪羊**：所有雪羊猎人须先通过网上 Mountain Goat Identification 测验并携带证明；不能猎带仔的母羊，鼓励猎公羊。在 6 单元或 7、15 单元打到母羊，5 个狩猎年内不能在该区猎雪羊；居民在 1D 打到母羊，下一狩猎年不能在 1D 猎雪羊。不能用家养山羊或绵羊驮运来猎大角羊、雪羊、麝牛。",
+      "url": "https://www.adfg.alaska.gov/static/regulations/wildliferegulations/pdfs/regulations_complete.pdf"
+    },
+    {
+      "id": "weapons-methods",
+      "titleZh": "武器与方法",
+      "summaryZh": "弓猎大型猎物有拉力和箭重下限，弩至少 100 磅；不能用狗（黑熊许可除外）、不能猎幼熊和带幼熊的母熊、不能持有鹿科尿液。",
+      "bodyZh": "- **弓**：猎驯鹿、狼、狼獾、黑熊、大角羊、鹿至少 40 磅峰值拉力；猎雪羊、驼鹿、马鹿、棕熊、麝牛、野牛至少 50 磅。箭全长至少 20 英寸、总重至少 300 格令，装固定、可换或机械式宽头且无倒刺。\n- **弩**：至少 100 磅拉力，箭至少 16 英寸、300 格令，肩托式，除不向外投射光线的瞄具外不能装电子设备。\n- **气枪**：只能猎鹿和驯鹿，须 .35 口径以上预充气式（含达到 250 英尺 / 秒、宽头 7/8 英寸以上的射箭气枪）。不能用 slingbow、airbow 猎大型猎物。\n- 不能猎幼熊或带幼熊的母熊（部分单元居民传统活动例外）；1–5 单元从船上射击大型猎物须有专项许可；除 23、26 单元的驯鹿外不能射击游泳中的大型猎物。\n- 不能用狗猎大型猎物（凭许可用狗猎黑熊、牵一条狗追踪受伤猎物除外）；毛皮动物不能用狗猎（20D 单元登记后猎郊狼除外）。\n- 电子诱叫器除驼鹿外都可以用；不能使用或持有任何鹿科动物的尿液（包括诱饵香料）；除熊诱饵和特定条件下的狼、狼獾外不能用诱饵。\n- 水禽、鹤、沙锥须用无毒霰弹，不能用步枪、手枪或大于 10 号的霰弹枪；18 单元任何霰弹都须是 T 号以下的无毒弹，26 单元所有鸟类狩猎禁用铅弹。",
+      "url": "https://www.adfg.alaska.gov/static/regulations/wildliferegulations/pdfs/regulations_complete.pdf"
+    },
+    {
+      "id": "bears",
+      "titleZh": "熊：限额、诱饵与其他规定",
+      "summaryZh": "棕熊多为每 4 个狩猎年 1 头或每年 1–2 头；春季可用诱饵猎黑熊（须诱饵站登记）；熊的诱饵站和当天飞行例外只在列明单元。",
+      "bodyZh": "- 棕熊限额分三类：每 4 个狩猎年 1 头（Kodiak、阿拉斯加半岛、东南部大部分）、每年 1 头、每年 2 头；按上次猎到的狩猎年推算下次可猎的时间。8 单元 Kodiak 每打一头母熊，两年后对应猎区、身份和季节的许可数减 1 张。\n- 9 单元（阿拉斯加半岛）棕熊登记猎只在奇数年秋季和偶数年春季开放，2026-27 狩猎年没有一般季节（居民 RB525、自给性 RB502 除外）。\n- 熊诱饵：诱饵站须向 ADF&G 登记（本人或电话），登记人须年满 18 岁并完成 ADF&G 认可的熊诱饵课程（可网上上）；最早在季节开始前 15 天登记，季节开始后才能放诱饵，每人同时最多 2 个诱饵站，离住宅、学校、营地等 1 英里以上。棕熊只能在 7、11–13、14A、14B、14C 其余部分、15–16、18–21、23、24B–D、25C、25D 单元凭诱饵许可在诱饵上猎。诱饵季节见法规 p.26–27 和单元页。狼季开放时可在诱饵站猎狼。\n- 10 岁以下的人不能猎熊，除非在 18 岁以上持照猎人直接监督下，熊计入该成人的限额。\n- 黑熊皮、头骨和肉的回收要求因单元和季节不同（春季黑熊须回收肉），见法规 p.26。",
+      "url": "https://www.adfg.alaska.gov/static/regulations/wildliferegulations/pdfs/regulations_complete.pdf"
+    },
+    {
+      "id": "land-status",
+      "titleZh": "土地归属与联邦土地",
+      "summaryZh": "大部分联邦公共土地按州法规开放打猎，但国家公园和国家纪念地对运动狩猎关闭；原住民公司土地等私人土地须获许可。",
+      "bodyZh": "- 出猎前要搞清楚土地归属：州土地多数开放；州立猎物保护区可能有进入或登记要求；原住民公司土地和其他私人土地须获土地所有者许可，常收进入费（如 Afognak、Kodiak 北部大片土地）。\n- 联邦公共土地：在联邦限制和关闭的前提下，大多数按州法规开放狩猎；但**国家公园（National Park）和国家公园纪念地（Monument）不对运动狩猎开放**，只有符合 NPS 规定的人（联邦自给性猎）可以猎；国家保护区（National Preserve）和国家野生动物保护区一般可按州法规打猎。法规单元页带联邦标记的地方另有联邦规定，联邦土地上的季节可能随时临时关闭，建议出发前致电相关机构。\n- 许多管理区、受控使用区（CUA）限制交通工具或只准弓猎，例如 Dalton Highway Corridor Management Area（20、24–26 单元 Dalton 公路两侧各 5 英里）只准用弓箭猎大型猎物、小型猎物和毛皮动物（小型猎物也可用猎鹰），法律禁止用枪，并有机动车辆限制，Prudhoe Bay 封闭区禁猎大型猎物；经过公路的猎人须在 ADF&G 检查站停车。",
+      "url": "https://www.adfg.alaska.gov/static/regulations/wildliferegulations/pdfs/regulations_complete.pdf"
+    },
+    {
+      "id": "disease-transport-export",
+      "titleZh": "疾病、运输与出境",
+      "summaryZh": "阿拉斯加野生动物至今未检出 CWD；跨州寄送须在包裹上标明内容，熊、狼、猞猁、水獭部位出美国需 CITES 许可，经加拿大带枪须申报。",
+      "bodyZh": "- **CWD**：法规写明截至目前阿拉斯加野生动物中**没有检出**慢性消耗病（CWD）；骡鹿、白尾鹿携带的脑线虫也尚未在阿拉斯加发现。ADF&G 请猎人报告异常（消瘦、流涎、步态不稳），并提交冬季猎到的大型猎物身上的冬蜱。不要食用行为异常或捡到的死亡动物（高致病性禽流感）。\n- **州际寄送**：包裹外面须写明寄件人和收件人的姓名地址，以及按物种列明的内容和数量。\n- **出美国**：须填 USFWS Form 3-177；寄送棕熊、黑熊、狼、猞猁、水獭的皮、头骨、肉或制品出美国还须先办联邦 CITES 许可。经加拿大陆路回加州时，带 CITES 物种部位要符合加拿大规定。\n- **枪支经加拿大**：须填枪支申报表并付 25 加元；手枪还需 Authorization to Transport。外籍非居民携枪入美须提前办 ATF Form 6（6–12 周）。\n- **转交猎物**：把猎物或部位交给别人（送人或代运）须填写 Transfer of Possession 表（5 AAC 92.135）；要求封签的部位，封签前不能运出阿拉斯加。",
+      "url": "https://www.adfg.alaska.gov/static/regulations/wildliferegulations/pdfs/regulations_complete.pdf"
+    },
+    {
+      "id": "closed-species",
+      "titleZh": "关闭或只限居民的物种",
+      "summaryZh": "2026-27 年帝雁、Steller's 和 spectacled 绒鸭、黑嘴天鹅全州关闭；鸬鹚和雪鸮只限居民；法规没有列出的物种不能猎。",
+      "bodyZh": "- 法规写明：**没有列出季节的物种一律不能猎**。季节可能因紧急命令临时改变，出发前查 hunt.alaska.gov。\n- 2026-27 年关闭：帝雁（不发许可，2027-28 抽签补充手册也没有帝雁猎）、Steller's 绒鸭、spectacled 绒鸭（全州关闭）、黑嘴天鹅（trumpeter swan）。小天鹅只在 17、18、22、23 单元凭登记许可开放。\n- 只限居民：双冠鸬鹚和海鸬鹚（6、8–10、17–18、22、23 单元，只能用于食物或衣物）、雪鸮（17、18、22、23、26 单元）；所有 Tier I / II 和社区自给性猎。\n- 非居民没有开放季的例子（2026-27）：3 单元棕熊、13 单元驯鹿普通季、17 单元驯鹿、Zarembo 岛马鹿等，详见各物种说明。\n- 不需要季节的「有害外来动物」（家麻雀、灰斑鸠、浣熊、紫翅椋鸟、野化雪貂、野化猪、未圈养的 Belgian hare、鼠科啮齿动物、Umnak 岛驯鹿、原鸽）全年不限量；野化的外来猎鸟（石鸡、山鹑、雉鸡、鹌鹑、火鸡）也不限量。",
+      "url": "https://www.adfg.alaska.gov/static/regulations/wildliferegulations/pdfs/regulations_complete.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "label": "ADF&G 2026-2027 Alaska Hunting Regulations No. 67（有效期 2026-07-01 至 2027-06-30；日历 p.4、主要改动 p.5、土地 p.8、执照与锁定标签 p.9–11、猎人教育 p.13、收获票与许可 p.14–15、限额与封签 p.16、限制与当天飞行 p.18–19、武器 p.20、出境 p.21、回收 p.22、疾病 p.23、熊 p.24–27、驼鹿角规 p.30–31、单元页 p.39–139、小型猎物与毛皮动物 p.140–142）",
+      "url": "https://www.adfg.alaska.gov/static/regulations/wildliferegulations/pdfs/regulations_complete.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "ADF&G 2027-2028 Alaska Drawing Permit Hunt Supplement（申请规则、向导合同 PDF p.1–2，抽签方法与青少年猎 p.3，Kodiak 棕熊 p.5–6，TMA 大角羊 p.18，2026 年抽签结果 p.20）",
+      "url": "https://www.adfg.alaska.gov/static/applications/web/nocache/license/huntlicense/pdfs/2027-2028-draw-supplement.pdf2B77AE029F471AAA8BB41E964A1B3D995389E8DFC6187EC9849A3451D29A5527/2027-2028-draw-supplement.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "ADF&G Drawing Permit Hunts（申请期、结果公布日期、未报满许可）",
+      "url": "https://www.adfg.alaska.gov/index.cfm?adfg=huntlicense.draw",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "ADF&G Hunting & Trapping License Prices（执照、州鸭票、锁定标签价格）",
+      "url": "https://www.adfg.alaska.gov/index.cfm?adfg=huntlicense.prices",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "ADF&G Guide Requirements（非居民、外籍非居民向导要求）",
+      "url": "https://www.adfg.alaska.gov/index.cfm?adfg=huntlicense.guiding",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "ADF&G Registration Hunts / General Season Harvest Tickets / Tier I-II（登记许可、收获票、自给性猎说明）",
+      "url": "https://www.adfg.alaska.gov/index.cfm?adfg=huntlicense.tier",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "ADF&G 2026-2027 Alaska Migratory Game Bird Hunting Regulations（执照与鸭票 p.3–4、HIP 与猎人教育 p.4、定义 p.10、许可猎 p.11、各区季节 p.11 起）",
+      "url": "https://www.adfg.alaska.gov/static/regulations/wildliferegulations/pdfs/waterfowl.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "ADF&G 2026-2027 Alaska Trapping Regulations（毛皮兽分类、封签、各区设陷阱季节）",
+      "url": "https://www.adfg.alaska.gov/static/regulations/wildliferegulations/pdfs/trapping.pdf",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "verifiedAt": "2026-12-19"
+}

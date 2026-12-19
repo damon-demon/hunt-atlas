@@ -55,12 +55,29 @@ export function scoreColor(score: number | undefined): string {
   return SCORE_RAMP[i];
 }
 
-/** Short label for a hunt: official code, else zone (or "多区" when it spans many zones). */
-export function huntLabel(h: { huntCode?: string; zoneIds: string[]; state: string }): string {
+const SLUG = /^[a-z][a-z0-9-]*$/;
+const LAYER_LABEL: Record<string, string> = {
+  'waterfowl-areas': '水禽区',
+  'upland-areas': '高地鸟区',
+  'management-areas': '管理区',
+  'elk-damage-areas': '损害区',
+};
+
+/** Short label for a hunt: official code, else zone (or "多区" when it spans many zones).
+ *  Map-only slug ids ("fern-ridge") are not shown; the label names the kind of area instead. */
+export function huntLabel(h: { huntCode?: string; zoneIds: string[]; state: string; zoneLayer?: string }): string {
   if (h.huntCode) return h.huntCode;
   if (h.zoneIds.length === 0) return '全州';
+  if (h.zoneIds.every((z) => SLUG.test(z))) return LAYER_LABEL[h.zoneLayer ?? ''] ?? '猎区';
   if (h.zoneIds.length > 2) return '多区';
   return h.zoneIds.join(', ');
+}
+
+/** True when a label is too wide for the 18px code slot (CJK counts as a full em, Latin as ~0.55). */
+export function isLongLabel(label: string): boolean {
+  let w = 0;
+  for (const ch of label) w += /[\u3000-\u9fff]/.test(ch) ? 1 : 0.55;
+  return w > 3.2;
 }
 
 /** Google Maps search link (documented Maps URLs API) for a business by name + city. */

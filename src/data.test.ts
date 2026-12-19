@@ -13,6 +13,7 @@ const stateNoteMods = import.meta.glob('./data/state-notes/*.json', { eager: tru
 const eatingMods = import.meta.glob('./data/eating/*.json', { eager: true }) as Record<string, { default: Eating }>;
 const drawHistory = new Map(Object.values(drawHistoryMods).flatMap((m) => m.default).map((h) => [h.huntId, h] as const));
 import { files as huntFileSpecies } from 'virtual:hunt-index';
+import { pointsMatter } from './lib/scoring';
 import { businessSchema, categorySchema, drawHistorySchema, eatingSchema, huntSchema, stateNotesSchema, speciesSchema, stateInfoSchema, stateSpeciesSchema } from './schema';
 
 function check(schema: ZodType, value: unknown, where: string): string[] {
@@ -74,10 +75,12 @@ describe('referential integrity', () => {
       if (h.drawNonresident && h.drawNonresident.pool !== 'nonresident') bad.push(`${h.id}: drawNonresident.pool must be 'nonresident'`);
       if (h.drawNonresident && h.draw?.pool !== 'resident') bad.push(`${h.id}: draw.pool must be 'resident' when drawNonresident is set`);
       if (h.draw?.pool === 'nonresident') bad.push(`${h.id}: nonresident numbers belong in drawNonresident`);
+      if (h.residentOnly && (h.drawNonresident || h.nonresidentQuota || h.nonresidentGuideRequired)) bad.push(`${h.id}: residentOnly hunt has nonresident fields`);
       for (const d of [h.draw, h.drawNonresident])
         if (d?.weighting && (d.preferenceShare !== undefined || d.order !== undefined)) bad.push(`${h.id}: weighted draw with preference settings`);
       // Outside CA every species shares one unit map, so draws must name their point pool.
-      if (h.state !== 'CA' && h.access === 'draw' && !h.pointPool) bad.push(`${h.id}: draw hunt without pointPool`);
+      // Points shared across hunts need an explicit pool outside CA (AK-style pure lotteries have no points).
+      if (h.state !== 'CA' && h.access === 'draw' && !h.pointPool && pointsMatter(h)) bad.push(`${h.id}: point draw without pointPool`);
     }
     expect(bad).toEqual([]);
   });

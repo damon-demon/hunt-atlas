@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import type { ScoredHunt } from '../lib/scoring';
-import { accessZh, huntLabel, num, pct, scoreColor, weaponZh } from '../lib/format';
+import { accessZh, huntLabel, isLongLabel, num, pct, scoreColor, weaponZh } from '../lib/format';
 
 type SortKey = 'score' | 'odds' | 'success' | 'quality' | 'quota' | 'applicants' | 'code';
 const cols: { key: SortKey; label: string; num?: boolean }[] = [
@@ -67,12 +67,14 @@ export function HuntTable({ rows, selectedId, onSelect }: { rows: ScoredHunt[]; 
             <tr key={s.hunt.id} className={s.hunt.id === selectedId ? 'sel' : undefined} onClick={() => onSelect(s.hunt.id)}>
               <td>
                 <button type="button" className="row-btn" onClick={() => onSelect(s.hunt.id)}>
-                  <b className="code">{huntLabel(s.hunt)}</b>
+                  <b className={isLongLabel(huntLabel(s.hunt)) ? 'code long' : 'code'}>{huntLabel(s.hunt)}</b>
                   <span>
                     {s.hunt.nameZh ?? s.hunt.name}
                     <small>
                       {weaponZh[s.hunt.weapon]} · {accessZh[s.hunt.access]}
                       {s.hunt.sexZh ? ` · ${s.hunt.sexZh}` : ''}
+                      {s.hunt.residentOnly ? ' · 仅限居民' : ''}
+                      {s.hunt.nonresidentGuideRequired ? ' · 外州须雇向导' : ''}
                     </small>
                   </span>
                 </button>

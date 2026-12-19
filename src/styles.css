@@ -228,6 +228,12 @@ main {
   border-color: var(--stop);
   color: #fff;
 }
+.tag-flags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 6px 0 0;
+}
 .chip.link:hover {
   border-color: var(--spruce);
   color: var(--spruce);
@@ -574,13 +580,25 @@ main {
   overflow: hidden;
   background: #d5dbd0;
 }
-.scard-img img {
+.scard-img {
+  contain: paint;
+}
+/* FitImage: whole picture on top, blurred copy of it filling the rest of the box */
+.fit-bg,
+.fit-fg {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover;
   display: block;
+}
+.fit-bg {
+  object-fit: cover;
+  filter: blur(14px) saturate(1.1);
+  transform: scale(1.15);
+}
+.fit-fg {
+  object-fit: contain;
 }
 .noimg {
   height: 100%;
@@ -650,12 +668,13 @@ main {
 .sp-img {
   margin: 0;
 }
-.sp-img img {
-  width: 100%;
-  border-radius: var(--r);
-  display: block;
+.sp-img-box {
+  position: relative;
   aspect-ratio: 4/3;
-  object-fit: cover;
+  border-radius: var(--r);
+  overflow: hidden;
+  contain: paint;
+  background: #d5dbd0;
 }
 .sp-img figcaption {
   font-size: 11px;
@@ -990,6 +1009,12 @@ legend {
 }
 .top-list b {
   font: 700 18px/1 var(--f-display);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.top-list b.long {
+  font-size: 12px;
+  line-height: 1.15;
 }
 .top-list span {
   overflow: hidden;
@@ -1340,6 +1365,12 @@ legend {
 .code {
   font: 700 18px/1 var(--f-display);
   min-width: 46px;
+}
+.code.long {
+  font-size: 12px;
+  line-height: 1.15;
+  max-width: 96px;
+  overflow-wrap: anywhere;
 }
 .score-cell {
   display: inline-flex;

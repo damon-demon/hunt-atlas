@@ -3,6 +3,7 @@ import type { Species } from '../types';
 import { coveredStatesFor, eatingInferred, eatingRating, membersOf } from '../data';
 import { usePlanner } from '../lib/planner';
 import { EatPips, EatRange } from './Eating';
+import { FitImage } from './FitImage';
 
 export function SpeciesCard({ s }: { s: Species }) {
   const covered = coveredStatesFor(s.id);
@@ -15,7 +16,7 @@ export function SpeciesCard({ s }: { s: Species }) {
   return (
     <Link to={`/species/${s.id}`} className="scard">
       <div className="scard-img">
-        {s.image ? <img src={s.image.url.startsWith('http') ? s.image.url : `${import.meta.env.BASE_URL}${s.image.url}`} alt={s.nameZh} loading="lazy" /> : <div className="noimg">{s.nameEn}</div>}
+        {s.image ? <FitImage src={s.image.url.startsWith('http') ? s.image.url : `${import.meta.env.BASE_URL}${s.image.url}`} alt={s.nameZh} lazy /> : <div className="noimg">{s.nameEn}</div>}
       </div>
       <div className="scard-body">
         <span className="scard-zh">

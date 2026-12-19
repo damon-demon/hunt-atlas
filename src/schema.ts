@@ -167,6 +167,8 @@ export const huntSchema = z
     seasonZh: z.string().optional(),
     quota: z.number().nonnegative().optional(),
     nonresidentQuota: z.number().nonnegative().optional(),
+    residentOnly: z.boolean().optional(),
+    nonresidentGuideRequired: z.boolean().optional(),
     draw: drawStats.optional(),
     drawNonresident: drawStats.optional(),
     harvest: z

@@ -41,6 +41,12 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, pool, 
         <div className="tag-body">
           <h2 id="detail-title">{h.nameZh ?? h.name}</h2>
           <p className="tag-en">{h.name}</p>
+          {(h.residentOnly || h.nonresidentGuideRequired) && (
+            <p className="tag-flags">
+              {h.residentOnly && <span className="chip stop">仅限本州居民</span>}
+              {h.nonresidentGuideRequired && <span className="chip blaze">外州须雇向导</span>}
+            </p>
+          )}
           <dl className="tag-facts">
             <div><dt>方式</dt><dd>{weaponZh[h.weapon]} · {accessZh[h.access]}</dd></div>
             {h.sexZh && <div><dt>猎物</dt><dd>{h.sexZh}</dd></div>}

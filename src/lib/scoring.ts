@@ -42,6 +42,7 @@ export function pointsMatter(hunt: Hunt): boolean {
  * - random-first (e.g. CA elk/pronghorn/sheep): random round over all applicants, then points round.
  */
 export function estimateDrawOdds(hunt: Hunt, points: number | undefined, residency: Residency = 'resident'): number | undefined {
+  if (hunt.residentOnly && residency === 'nonresident') return 0; // closed to nonresidents
   if (hunt.access === 'otc' || hunt.access === 'otc-quota') return 1;
   if (hunt.access !== 'draw') return undefined; // auction/raffle, landowner: not something odds describe
   const d = drawFor(hunt, residency);

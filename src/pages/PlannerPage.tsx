@@ -4,7 +4,7 @@ import { speciesById, states } from '../data';
 import { plannerActions, residencyIn, usePlanner } from '../lib/planner';
 import { useAllHunts } from '../lib/useHunts';
 import { pointKey, pointsMatter, scoreHunts } from '../lib/scoring';
-import { daysUntil, huntLabel, pct, poolLabel, weaponZh } from '../lib/format';
+import { daysUntil, huntLabel, isLongLabel, pct, poolLabel, weaponZh } from '../lib/format';
 import { Empty } from '../components/bits';
 
 export function PlannerPage() {
@@ -109,7 +109,7 @@ export function PlannerPage() {
               return (
                 <li key={h.id}>
                   <Link to={`/species/${h.speciesIds[0]}/${h.state}?hunt=${encodeURIComponent(h.id)}`} className="wish-main">
-                    <b className="code">{huntLabel(h)}</b>
+                    <b className={isLongLabel(huntLabel(h)) ? 'code long' : 'code'}>{huntLabel(h)}</b>
                     <span>
                       {sp?.nameZh} · {h.nameZh ?? h.name}
                       <small>{weaponZh[h.weapon]} · 抽中率 {pct(s.raw.odds)} · 成功率 {pct(s.raw.success)} · 综合分 {s.score === undefined ? '—' : Math.round(s.score)}</small>

@@ -8,6 +8,7 @@ import { StateNotes } from '../components/StateNotes';
 import { UsMap } from '../components/UsMap';
 import { Chip, Empty } from '../components/bits';
 import { accessZh } from '../lib/format';
+import { FitImage } from '../components/FitImage';
 
 function useEating(id: string): Eating | undefined {
   const [e, setE] = useState<Eating>();
@@ -70,7 +71,9 @@ export function SpeciesPage() {
         </div>
         {img && (
           <figure className="sp-img">
-            <img src={img} alt={s.nameZh} />
+            <div className="sp-img-box">
+              <FitImage src={img} alt={s.nameZh} />
+            </div>
             <figcaption>
               <a href={s.image!.sourceUrl} target="_blank" rel="noreferrer">
                 {s.image!.credit}
