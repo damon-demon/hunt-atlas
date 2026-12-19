@@ -21,6 +21,11 @@ function inline(text: string): ReactNode[] {
   return out;
 }
 
+/** **bold** and [links](url) inside one line of text. */
+export function Inline({ text }: { text: string }) {
+  return <>{inline(text)}</>;
+}
+
 type Block = { kind: 'ul' | 'ol' | 'p'; lines: string[] } | { kind: 'h'; text: string };
 
 function parse(text: string): Block[] {

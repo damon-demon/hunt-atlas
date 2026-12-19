@@ -1,0 +1,646 @@
+{
+  "mapNoteZh": "猎区是 NMDOW（新墨西哥州野生动物局，原 NMDGF）的狩猎管理单元（Game Management Unit，GMU），所有物种共用，用手册上印的编号表示，例如 34、6A、16B。手册写成不分区的单元（如 Unit 2、16、21、51、55）时，地图标出它的各个分区（2A–2C、16A–16E、21A–21B、51A–51B、55A–55B）；6B 是 Valles Caldera 国家保护区，28 是 Fort Bliss 的 McGregor Range。黑熊的直购猎季和限额按 13 个黑熊管理区（Bear Management Zone，1–14 区，2026–27 年起 7 区已撤销：57 单元并入 5 区，56、58 单元并入 6 区），美洲狮按 18 个美洲狮管理区（Cougar Management Zone，A–S 区，没有 F 区），每个管理区由整个单元组成。只在单元一部分有效的抽签（Valle Vidal、各野生动物管理区 WMA、Burro Mountain、Fort Bayard、Roswell 和 Fort Sumner 猎区、Florida Mountains 北山羊猎区、White Sands 导弹靶场 WSMR）画在单元上层的特别猎区里；WSMR 用国防部的靶场边界并裁到 19 单元以内，靶场里的 Stallion Range、Rhodes Canyon 等分区没有公开边界，以 WSMR 报到时发的猎区图为准。「某公路以东 / 以北」「不含某区」「只限私人土地」这类限制地图只能画出整个单元，Sugarite Canyon 州立公园也没有官方边界，画的是 57 单元。1、3、11、35 单元是 Navajo、Jicarilla Apache、Zuni 和 Mescalero Apache 部落土地，不归 NMDOW 管，须经部落许可才能打猎。边界来自 NMDOW 官方 GIS，为了加载快做了简化（只删减了多余的点，没有挪动边界）；NMDOW 声明 GIS 仅供参考，以手册和 NMAC 19.30.4 的文字边界描述为准。",
+  "layers": [
+    {
+      "layer": "units",
+      "nameZh": "狩猎管理单元（Game Management Unit，GMU，所有物种共用）",
+      "file": "units.geojson",
+      "source": {
+        "label": "NMDOW (New Mexico Department of Wildlife, formerly NMDGF) ArcGIS Online: \"NM Game Management Units\" (item 192f3a7b478f4cee83741d7f5b5c7379), the GMU layer of the \"NMDOW Game Management Units\" web map linked from wildlife.dgf.nm.gov/hunting/maps/big-game-unit-maps-pdfs/",
+        "url": "https://services2.arcgis.com/CjbW1bVhK4dB3WOa/arcgis/rest/services/NMDGF_Game_Management_Units_I_E__v2_WFL1/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Unit 1 (Navajo Nation)"
+        },
+        {
+          "zoneId": "2A",
+          "name": "Unit 2A"
+        },
+        {
+          "zoneId": "2B",
+          "name": "Unit 2B"
+        },
+        {
+          "zoneId": "2C",
+          "name": "Unit 2C"
+        },
+        {
+          "zoneId": "3",
+          "name": "Unit 3 (Jicarilla Apache Nation)"
+        },
+        {
+          "zoneId": "4",
+          "name": "Unit 4"
+        },
+        {
+          "zoneId": "5A",
+          "name": "Unit 5A"
+        },
+        {
+          "zoneId": "5B",
+          "name": "Unit 5B"
+        },
+        {
+          "zoneId": "6A",
+          "name": "Unit 6A"
+        },
+        {
+          "zoneId": "6B",
+          "name": "Unit 6B"
+        },
+        {
+          "zoneId": "6C",
+          "name": "Unit 6C"
+        },
+        {
+          "zoneId": "7",
+          "name": "Unit 7"
+        },
+        {
+          "zoneId": "8",
+          "name": "Unit 8"
+        },
+        {
+          "zoneId": "9",
+          "name": "Unit 9"
+        },
+        {
+          "zoneId": "10",
+          "name": "Unit 10"
+        },
+        {
+          "zoneId": "11",
+          "name": "Unit 11 (Pueblo of Zuni)"
+        },
+        {
+          "zoneId": "12",
+          "name": "Unit 12"
+        },
+        {
+          "zoneId": "13",
+          "name": "Unit 13"
+        },
+        {
+          "zoneId": "14",
+          "name": "Unit 14"
+        },
+        {
+          "zoneId": "15",
+          "name": "Unit 15"
+        },
+        {
+          "zoneId": "16A",
+          "name": "Unit 16A"
+        },
+        {
+          "zoneId": "16B",
+          "name": "Unit 16B"
+        },
+        {
+          "zoneId": "16C",
+          "name": "Unit 16C"
+        },
+        {
+          "zoneId": "16D",
+          "name": "Unit 16D"
+        },
+        {
+          "zoneId": "16E",
+          "name": "Unit 16E"
+        },
+        {
+          "zoneId": "17",
+          "name": "Unit 17"
+        },
+        {
+          "zoneId": "18",
+          "name": "Unit 18"
+        },
+        {
+          "zoneId": "19",
+          "name": "Unit 19"
+        },
+        {
+          "zoneId": "20",
+          "name": "Unit 20"
+        },
+        {
+          "zoneId": "21A",
+          "name": "Unit 21A"
+        },
+        {
+          "zoneId": "21B",
+          "name": "Unit 21B"
+        },
+        {
+          "zoneId": "22",
+          "name": "Unit 22"
+        },
+        {
+          "zoneId": "23",
+          "name": "Unit 23"
+        },
+        {
+          "zoneId": "24",
+          "name": "Unit 24"
+        },
+        {
+          "zoneId": "25",
+          "name": "Unit 25"
+        },
+        {
+          "zoneId": "26",
+          "name": "Unit 26"
+        },
+        {
+          "zoneId": "27",
+          "name": "Unit 27"
+        },
+        {
+          "zoneId": "28",
+          "name": "Unit 28"
+        },
+        {
+          "zoneId": "29",
+          "name": "Unit 29"
+        },
+        {
+          "zoneId": "30",
+          "name": "Unit 30"
+        },
+        {
+          "zoneId": "31",
+          "name": "Unit 31"
+        },
+        {
+          "zoneId": "32",
+          "name": "Unit 32"
+        },
+        {
+          "zoneId": "33",
+          "name": "Unit 33"
+        },
+        {
+          "zoneId": "34",
+          "name": "Unit 34"
+        },
+        {
+          "zoneId": "35",
+          "name": "Unit 35 (Mescalero Apache Tribe)"
+        },
+        {
+          "zoneId": "36",
+          "name": "Unit 36"
+        },
+        {
+          "zoneId": "37",
+          "name": "Unit 37"
+        },
+        {
+          "zoneId": "38",
+          "name": "Unit 38"
+        },
+        {
+          "zoneId": "39",
+          "name": "Unit 39"
+        },
+        {
+          "zoneId": "40",
+          "name": "Unit 40"
+        },
+        {
+          "zoneId": "41",
+          "name": "Unit 41"
+        },
+        {
+          "zoneId": "42",
+          "name": "Unit 42"
+        },
+        {
+          "zoneId": "43",
+          "name": "Unit 43"
+        },
+        {
+          "zoneId": "45",
+          "name": "Unit 45"
+        },
+        {
+          "zoneId": "46",
+          "name": "Unit 46"
+        },
+        {
+          "zoneId": "47",
+          "name": "Unit 47"
+        },
+        {
+          "zoneId": "48",
+          "name": "Unit 48"
+        },
+        {
+          "zoneId": "49",
+          "name": "Unit 49"
+        },
+        {
+          "zoneId": "50",
+          "name": "Unit 50"
+        },
+        {
+          "zoneId": "51A",
+          "name": "Unit 51A"
+        },
+        {
+          "zoneId": "51B",
+          "name": "Unit 51B"
+        },
+        {
+          "zoneId": "52",
+          "name": "Unit 52"
+        },
+        {
+          "zoneId": "53",
+          "name": "Unit 53"
+        },
+        {
+          "zoneId": "54",
+          "name": "Unit 54"
+        },
+        {
+          "zoneId": "55A",
+          "name": "Unit 55A"
+        },
+        {
+          "zoneId": "55B",
+          "name": "Unit 55B"
+        },
+        {
+          "zoneId": "56",
+          "name": "Unit 56"
+        },
+        {
+          "zoneId": "57",
+          "name": "Unit 57"
+        },
+        {
+          "zoneId": "58",
+          "name": "Unit 58"
+        },
+        {
+          "zoneId": "59",
+          "name": "Unit 59"
+        }
+      ]
+    },
+    {
+      "layer": "bear-zones",
+      "nameZh": "黑熊管理区（Bear Management Zone，由整个单元组成）",
+      "file": "bear-zones.geojson",
+      "source": {
+        "label": "Bear Management Zones of the 2026-2027 New Mexico Hunting Rules and Info booklet (pp. 7, 125-126), drawn as the union of their NMDOW Game Management Units (item 192f3a7b478f4cee83741d7f5b5c7379)",
+        "url": "https://wildlife.dgf.nm.gov/download/2026-2027-new-mexico-hunting-rules-and-info/?wpdmdl=52826",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "NMDOW: 2026-2027 New Mexico Hunting Rules and Info (zone tables)",
+          "url": "https://wildlife.dgf.nm.gov/download/2026-2027-new-mexico-hunting-rules-and-info/?wpdmdl=52826",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "NMDOW (New Mexico Department of Wildlife, formerly NMDGF) ArcGIS Online: \"NM Game Management Units\" (item 192f3a7b478f4cee83741d7f5b5c7379), the GMU layer of the \"NMDOW Game Management Units\" web map linked from wildlife.dgf.nm.gov/hunting/maps/big-game-unit-maps-pdfs/",
+          "url": "https://services2.arcgis.com/CjbW1bVhK4dB3WOa/arcgis/rest/services/NMDGF_Game_Management_Units_I_E__v2_WFL1/FeatureServer/0",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "BMZ-1",
+          "name": "Bear Management Zone 1 (Units 4–7, 51, 52)"
+        },
+        {
+          "zoneId": "BMZ-2",
+          "name": "Bear Management Zone 2 (Unit 2)"
+        },
+        {
+          "zoneId": "BMZ-3",
+          "name": "Bear Management Zone 3 (Units 49, 50, 53)"
+        },
+        {
+          "zoneId": "BMZ-4",
+          "name": "Bear Management Zone 4 (Units 45, 46, 48)"
+        },
+        {
+          "zoneId": "BMZ-5",
+          "name": "Bear Management Zone 5 (Units 54, 55, 57)"
+        },
+        {
+          "zoneId": "BMZ-6",
+          "name": "Bear Management Zone 6 (Units 39–43, 47, 56, 58, 59)"
+        },
+        {
+          "zoneId": "BMZ-8",
+          "name": "Bear Management Zone 8 (Unit 8)"
+        },
+        {
+          "zoneId": "BMZ-9",
+          "name": "Bear Management Zone 9 (Units 9, 10)"
+        },
+        {
+          "zoneId": "BMZ-10",
+          "name": "Bear Management Zone 10 (Units 12, 13, 15–18, 20–24, 26, 27)"
+        },
+        {
+          "zoneId": "BMZ-11",
+          "name": "Bear Management Zone 11 (Units 37, 38)"
+        },
+        {
+          "zoneId": "BMZ-12",
+          "name": "Bear Management Zone 12 (Unit 34)"
+        },
+        {
+          "zoneId": "BMZ-13",
+          "name": "Bear Management Zone 13 (Unit 36)"
+        },
+        {
+          "zoneId": "BMZ-14",
+          "name": "Bear Management Zone 14 (Unit 14)"
+        }
+      ]
+    },
+    {
+      "layer": "cougar-zones",
+      "nameZh": "美洲狮管理区（Cougar Management Zone，由整个单元组成）",
+      "file": "cougar-zones.geojson",
+      "source": {
+        "label": "Cougar Management Zones of the 2026-2027 New Mexico Hunting Rules and Info booklet (p. 130), drawn as the union of their NMDOW Game Management Units (item 192f3a7b478f4cee83741d7f5b5c7379)",
+        "url": "https://wildlife.dgf.nm.gov/download/2026-2027-new-mexico-hunting-rules-and-info/?wpdmdl=52826",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "NMDOW: 2026-2027 New Mexico Hunting Rules and Info (zone tables)",
+          "url": "https://wildlife.dgf.nm.gov/download/2026-2027-new-mexico-hunting-rules-and-info/?wpdmdl=52826",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "NMDOW (New Mexico Department of Wildlife, formerly NMDGF) ArcGIS Online: \"NM Game Management Units\" (item 192f3a7b478f4cee83741d7f5b5c7379), the GMU layer of the \"NMDOW Game Management Units\" web map linked from wildlife.dgf.nm.gov/hunting/maps/big-game-unit-maps-pdfs/",
+          "url": "https://services2.arcgis.com/CjbW1bVhK4dB3WOa/arcgis/rest/services/NMDGF_Game_Management_Units_I_E__v2_WFL1/FeatureServer/0",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "CMZ-A",
+          "name": "Cougar Management Zone A (Units 2, 7)"
+        },
+        {
+          "zoneId": "CMZ-B",
+          "name": "Cougar Management Zone B (Units 5, 6, 50, 51)"
+        },
+        {
+          "zoneId": "CMZ-C",
+          "name": "Cougar Management Zone C (Units 43, 45, 46, 48, 49, 53)"
+        },
+        {
+          "zoneId": "CMZ-D",
+          "name": "Cougar Management Zone D (Units 41, 42, 47, 59)"
+        },
+        {
+          "zoneId": "CMZ-E",
+          "name": "Cougar Management Zone E (Units 9, 10)"
+        },
+        {
+          "zoneId": "CMZ-G",
+          "name": "Cougar Management Zone G (Units 13, 17)"
+        },
+        {
+          "zoneId": "CMZ-H",
+          "name": "Cougar Management Zone H (Units 18, 19, 20)"
+        },
+        {
+          "zoneId": "CMZ-I",
+          "name": "Cougar Management Zone I (Units 36, 37, 38)"
+        },
+        {
+          "zoneId": "CMZ-J",
+          "name": "Cougar Management Zone J (Units 15, 16, 21)"
+        },
+        {
+          "zoneId": "CMZ-K",
+          "name": "Cougar Management Zone K (Units 22, 23, 24)"
+        },
+        {
+          "zoneId": "CMZ-L",
+          "name": "Cougar Management Zone L (Units 25, 26, 27)"
+        },
+        {
+          "zoneId": "CMZ-M",
+          "name": "Cougar Management Zone M (Units 31, 32, 33, 39, 40)"
+        },
+        {
+          "zoneId": "CMZ-N",
+          "name": "Cougar Management Zone N (Units 4, 52)"
+        },
+        {
+          "zoneId": "CMZ-O",
+          "name": "Cougar Management Zone O (Unit 12)"
+        },
+        {
+          "zoneId": "CMZ-P",
+          "name": "Cougar Management Zone P (Units 56, 57, 58)"
+        },
+        {
+          "zoneId": "CMZ-Q",
+          "name": "Cougar Management Zone Q (Units 28–30, 34)"
+        },
+        {
+          "zoneId": "CMZ-R",
+          "name": "Cougar Management Zone R (Units 54, 55)"
+        },
+        {
+          "zoneId": "CMZ-S",
+          "name": "Cougar Management Zone S (Units 8, 14)"
+        }
+      ]
+    },
+    {
+      "layer": "special-areas",
+      "nameZh": "特别猎区（单元内的限定猎区：WMA、Valle Vidal、WSMR 等）",
+      "file": "special-areas.geojson",
+      "source": {
+        "label": "NMDOW Designated Areas (item 23046fc3269646e2aa87133e76c0dbe3) + NMDOW State Game Commission Lands (WMAs named in the 2026-2027 booklet, item 51a9dea081b644619d862eef3219d860) + DoD MIRTA White Sands Missile Range clipped to Unit 19",
+        "url": "https://services2.arcgis.com/CjbW1bVhK4dB3WOa/arcgis/rest/services/NMDGF_Designated_Areas/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "NMDOW ArcGIS Online: \"NMDOW Designated Areas\" (item 23046fc3269646e2aa87133e76c0dbe3; hunt areas and special management areas of NMAC 19.30.4.10 and the booklet)",
+          "url": "https://services2.arcgis.com/CjbW1bVhK4dB3WOa/arcgis/rest/services/NMDGF_Designated_Areas/FeatureServer/0",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "NMDOW ArcGIS Online: \"State Game Commission Lands\" (item 51a9dea081b644619d862eef3219d860; wildlife management areas)",
+          "url": "https://services2.arcgis.com/CjbW1bVhK4dB3WOa/arcgis/rest/services/State_Game_Commission_Lands_view/FeatureServer/6",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "U.S. Department of Defense MIRTA (Military Installations, Ranges and Training Areas) boundary of White Sands Missile Range, the \"Military Facilities\" layer of the NMDOW GMU web map (Esri U.S. Federal Datasets copy), clipped to NMDOW Unit 19",
+          "url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/MIRTA_Polygons_A_view/FeatureServer/0",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "valle-vidal",
+          "name": "Valle Vidal (Unit 55A)"
+        },
+        {
+          "zoneId": "florida-mountains",
+          "name": "Florida Mountains Hunt Area (Unit 25)"
+        },
+        {
+          "zoneId": "burro-mountain",
+          "name": "Burro Mountain Area (Unit 23)"
+        },
+        {
+          "zoneId": "fort-bayard",
+          "name": "Fort Bayard Management Area (Unit 24)"
+        },
+        {
+          "zoneId": "roswell",
+          "name": "Roswell Hunt Area (Unit 32)"
+        },
+        {
+          "zoneId": "fort-sumner",
+          "name": "Fort Sumner Hunt Area (Unit 32)"
+        },
+        {
+          "zoneId": "wsmr",
+          "name": "White Sands Missile Range (Unit 19)"
+        },
+        {
+          "zoneId": "humphries-wma",
+          "name": "William A. Humphries WMA (Unit 4)"
+        },
+        {
+          "zoneId": "rio-chama-wma",
+          "name": "Rio Chama WMA (Unit 4)"
+        },
+        {
+          "zoneId": "sargent-wma",
+          "name": "Edward Sargent WMA (Unit 4)"
+        },
+        {
+          "zoneId": "colin-neblett-wma",
+          "name": "Colin Neblett WMA (Units 54, 55A)"
+        },
+        {
+          "zoneId": "es-barker-wma",
+          "name": "Elliott S. Barker WMA (Unit 55A)"
+        },
+        {
+          "zoneId": "urraca-wma",
+          "name": "Urraca WMA (Unit 55A)"
+        },
+        {
+          "zoneId": "marquez-lbar-wma",
+          "name": "Marquez/LBar WMA (Unit 9)"
+        },
+        {
+          "zoneId": "water-canyon-wma",
+          "name": "Water Canyon WMA (Unit 9)"
+        },
+        {
+          "zoneId": "pine-river-wma",
+          "name": "Pine River WMA (Unit 2A)"
+        },
+        {
+          "zoneId": "navajo-wma",
+          "name": "Navajo WMA (Unit 2B)"
+        },
+        {
+          "zoneId": "prairie-chicken-wmas",
+          "name": "Prairie Chicken WMAs (Units 31, 32, 33)"
+        },
+        {
+          "zoneId": "bernardo-wma",
+          "name": "Bernardo WMA (Units 14, 18)"
+        },
+        {
+          "zoneId": "la-joya-wma",
+          "name": "La Joya WMA (Unit 18)"
+        },
+        {
+          "zoneId": "casa-colorada-wma",
+          "name": "Casa Colorada WMA (Unit 14)"
+        },
+        {
+          "zoneId": "ws-huey-wma",
+          "name": "W.S. Huey WMA (Unit 33)"
+        },
+        {
+          "zoneId": "jackson-lake-wma",
+          "name": "Jackson Lake WMA (Unit 2A)"
+        },
+        {
+          "zoneId": "red-rock-wma",
+          "name": "Red Rock WMA (Unit 23)"
+        },
+        {
+          "zoneId": "double-e-wma",
+          "name": "Double E WMA (Unit 24)"
+        },
+        {
+          "zoneId": "river-ranch-wma",
+          "name": "River Ranch WMA (Unit 24)"
+        },
+        {
+          "zoneId": "heart-bar-wma",
+          "name": "Heart Bar WMA (Unit 16B)"
+        },
+        {
+          "zoneId": "bill-evans-wma",
+          "name": "Bill Evans WMA (Unit 23)"
+        },
+        {
+          "zoneId": "lake-roberts-wma",
+          "name": "Lake Roberts WMA (Unit 24)"
+        },
+        {
+          "zoneId": "bluebird-mesa-wma",
+          "name": "Bluebird Mesa WMA (Unit 6A)"
+        },
+        {
+          "zoneId": "charette-lakes-wma",
+          "name": "Charette Lakes WMA (Unit 48)"
+        },
+        {
+          "zoneId": "mcallister-lake-wma",
+          "name": "McAllister Lake WMA (Unit 42)"
+        },
+        {
+          "zoneId": "wagon-mound-wma",
+          "name": "Wagon Mound WMA (Unit 48)"
+        },
+        {
+          "zoneId": "tucumcari-wma",
+          "name": "Tucumcari WMA (Unit 42)"
+        },
+        {
+          "zoneId": "hammond-tract-wma",
+          "name": "Hammond Tract WMA (Units 2A, 2B)"
+        },
+        {
+          "zoneId": "retherford-wma",
+          "name": "Retherford WMA (Units 2A, 2C)"
+        },
+        {
+          "zoneId": "socorro-escondida-wma",
+          "name": "Socorro-Escondida WMA (Unit 18)"
+        }
+      ]
+    }
+  ]
+}

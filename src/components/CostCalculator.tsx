@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Inline } from './Markdown';
 import type { Fee, StateInfo, StateSpecies } from '../types';
 import { categories, speciesById } from '../data';
 import { residencyIn, usePlanner } from '../lib/planner';
@@ -109,7 +110,7 @@ export function CostCalculator({ st, list }: { st: StateInfo; list: StateSpecies
         </p>
       )}
       {ss?.residentOnly && <p className="hint">这个物种只对居民开放。</p>}
-      {st.feesNoteZh && <p className="hint">{st.feesNoteZh}</p>}
+      {st.feesNoteZh && <p className="hint"><Inline text={st.feesNoteZh} /></p>}
     </div>
   );
 }

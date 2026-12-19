@@ -4,7 +4,7 @@ import { usePlanner } from '../lib/planner';
 import { businesses, categories, speciesById, stateByCode, states } from '../data';
 import { useStateFull } from '../lib/useStateFull';
 import type { BusinessType, Fee, FeeGroup } from '../types';
-import { Markdown } from '../components/Markdown';
+import { Inline, Markdown } from '../components/Markdown';
 import { Chip, Empty, Sources } from '../components/bits';
 import { ZoneMap } from '../components/ZoneMap';
 import { CostCalculator } from '../components/CostCalculator';
@@ -30,7 +30,7 @@ function FeeRow({ f }: { f: Fee }) {
         {f.noteZh && (
           <details className="fee-note">
             <summary>说明</summary>
-            {f.noteZh}
+            <Inline text={f.noteZh} />
           </details>
         )}
       </td>
@@ -124,7 +124,7 @@ export function StatePage() {
         )}
         <div className="fact">
           <span className="fact-k">积分制度</span>
-          <span className="fact-v small">{ps.headlineZh ?? ps.summaryZh}</span>
+          <span className="fact-v small"><Inline text={ps.headlineZh ?? ps.summaryZh} /></span>
         </div>
         {essentials.length > 0 && (
           <div className="fact">
@@ -152,7 +152,7 @@ export function StatePage() {
 
       <section className="panel">
         <h2>积分制度</h2>
-        <p className="lede-sm">{ps.summaryZh}</p>
+        <p className="lede-sm"><Inline text={ps.summaryZh} /></p>
         {ps.rows && (
           <div className="table-wrap">
             <table className="points-table">
@@ -247,7 +247,7 @@ export function StatePage() {
                   {d.noteZh && (
                     <details className="fee-note">
                       <summary>说明</summary>
-                      {d.noteZh}
+                      <Inline text={d.noteZh} />
                     </details>
                   )}
                 </span>
@@ -268,7 +268,7 @@ export function StatePage() {
           {st.rules.map((r) => (
             <div key={r.id} id={`rule-${r.id}`} className={r.essential ? 'rule essential' : 'rule'}>
               <h3>{r.titleZh}</h3>
-              {r.summaryZh && <p className="rule-sum">{r.summaryZh}</p>}
+              {r.summaryZh && <p className="rule-sum"><Inline text={r.summaryZh} /></p>}
               <details>
                 <summary>细节</summary>
                 <Markdown text={r.bodyZh} />

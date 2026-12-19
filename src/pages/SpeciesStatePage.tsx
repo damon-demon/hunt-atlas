@@ -7,7 +7,7 @@ import { ZoneMap } from '../components/ZoneMap';
 import { HuntTable } from '../components/HuntTable';
 import { HuntDetail } from '../components/HuntDetail';
 import { WeightPanel } from '../components/WeightPanel';
-import { Markdown } from '../components/Markdown';
+import { Inline, Markdown } from '../components/Markdown';
 import { Nearby } from '../components/Nearby';
 import { Chip, Empty, Sources } from '../components/bits';
 import { plannerActions, residencyIn, usePlanner } from '../lib/planner';
@@ -113,7 +113,7 @@ export function SpeciesStatePage() {
 
       {ss?.status === 'prohibited' && (
         <div className="stop-banner" role="note">
-          <b>{st.nameZh}禁止狩猎{s.nameZh}。</b> {ss.summaryZh}
+          <b>{st.nameZh}禁止狩猎{s.nameZh}。</b> {ss.summaryZh && <Inline text={ss.summaryZh} />}
         </div>
       )}
 
@@ -121,7 +121,7 @@ export function SpeciesStatePage() {
         <section className="panel ss-summary">
           <div>
             <h2>怎么打</h2>
-            <p>{ss.summaryZh}</p>
+            <p><Inline text={ss.summaryZh} /></p>
             {ss.bagLimitZh &&
               (ss.bagLimitZh.includes('\n') ? (
                 <div className="bag-md">
@@ -129,7 +129,7 @@ export function SpeciesStatePage() {
                   <Markdown text={ss.bagLimitZh} />
                 </div>
               ) : (
-                <p><b>限额：</b>{ss.bagLimitZh}</p>
+                <p><b>限额：</b><Inline text={ss.bagLimitZh} /></p>
               ))}
           </div>
           {ss.seasonsZh && (

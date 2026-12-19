@@ -228,6 +228,8 @@ export interface Hunt {
   zoneLayer?: string;
   zoneIds: string[]; // matches feature `zoneId` in the GeoJSON layer
   huntCode?: string; // official hunt code
+  /** the same hunt's code in the next season's booklet when the agency renames codes (New Mexico 2027-28); only for 1:1 matches */
+  huntCodeNext?: { code: string; season: string };
   /** which preference/bonus point pool this draw uses, when the zone layer doesn't say it (e.g. OR "deer", WA "deer-quality"); see pointKey */
   pointPool?: string;
   name: string; // official hunt name in English

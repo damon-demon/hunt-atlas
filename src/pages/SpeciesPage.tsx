@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { Inline } from '../components/Markdown';
 import { Link, useNavigate, useParams } from 'react-router';
 import type { Eating } from '../types';
 import { categories, coveredStatesFor, eatingRating, huntCount, loadEating, membersOf, speciesById, stateByCode, stateSpeciesFor } from '../data';
@@ -139,7 +140,7 @@ export function SpeciesPage() {
                     <b>{st?.nameZh ?? code}</b>
                     <span>
                       {viaGroup && <small className="via">按{viaGroup.nameZh}统一管理 · </small>}
-                      {ss.summaryZh}
+                      <Inline text={ss.summaryZh} />
                     </span>
                   </span>
                   <span className="state-chips">

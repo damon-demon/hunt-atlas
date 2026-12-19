@@ -1,0 +1,1086 @@
+{
+  "code": "NM",
+  "nameZh": "新墨西哥州",
+  "nameEn": "New Mexico",
+  "agency": {
+    "name": "New Mexico Department of Wildlife (NMDOW，原 NMDGF)",
+    "url": "https://wildlife.dgf.nm.gov"
+  },
+  "licenseYear": "2026-27",
+  "center": [
+    34.4,
+    -106.1
+  ],
+  "zoom": 6,
+  "mapNoteZh": "猎区是 NMDOW（新墨西哥州野生动物局，原 NMDGF）的狩猎管理单元（Game Management Unit，GMU），所有物种共用，用手册上印的编号表示，例如 34、6A、16B。手册写成不分区的单元（如 Unit 2、16、21、51、55）时，地图标出它的各个分区（2A–2C、16A–16E、21A–21B、51A–51B、55A–55B）；6B 是 Valles Caldera 国家保护区，28 是 Fort Bliss 的 McGregor Range。黑熊的直购猎季和限额按 13 个黑熊管理区（Bear Management Zone，1–14 区，2026–27 年起 7 区已撤销：57 单元并入 5 区，56、58 单元并入 6 区），美洲狮按 18 个美洲狮管理区（Cougar Management Zone，A–S 区，没有 F 区），每个管理区由整个单元组成。只在单元一部分有效的抽签（Valle Vidal、各野生动物管理区 WMA、Burro Mountain、Fort Bayard、Roswell 和 Fort Sumner 猎区、Florida Mountains 北山羊猎区、White Sands 导弹靶场 WSMR）画在单元上层的特别猎区里；WSMR 用国防部的靶场边界并裁到 19 单元以内，靶场里的 Stallion Range、Rhodes Canyon 等分区没有公开边界，以 WSMR 报到时发的猎区图为准。「某公路以东 / 以北」「不含某区」「只限私人土地」这类限制地图只能画出整个单元，Sugarite Canyon 州立公园也没有官方边界，画的是 57 单元。1、3、11、35 单元是 Navajo、Jicarilla Apache、Zuni 和 Mescalero Apache 部落土地，不归 NMDOW 管，须经部落许可才能打猎。边界来自 NMDOW 官方 GIS，为了加载快做了简化（只删减了多余的点，没有挪动边界）；NMDOW 声明 GIS 仅供参考，以手册和 NMAC 19.30.4 的文字边界描述为准。",
+  "licenses": [
+    {
+      "id": "game-hunting-license",
+      "nameZh": "游猎执照（Game-Hunting License）",
+      "nameEn": "Game-Hunting License",
+      "residentFee": 25,
+      "nonresidentFee": 90,
+      "noteZh": "**非居民申请大型猎物抽签的前提**：申请 Barbary sheep（蛮羊）、大角羊、鹿、马鹿、野山羊、西貒、剑羚、叉角羚抽签时，必须在申请里一并买当年（2027–28）的游猎执照，买了不退，没中也不退。买熊、美洲狮、火鸡 OTC 许可前也必须先有它。执照本身就能猎小型猎物（高地鸟、松鼠；候鸟另须 HIP 和鸭票）。2027 年 3 月 24 日前，2027–28 年的执照只能在抽签申请里买。执照年为 4 月 1 日到次年 3 月 31 日。17 岁及以下青少年 $10 / $20；居民另有游猎和钓鱼合一执照 $42、老人 / 残障 $15。",
+      "group": "license",
+      "stage": "always",
+      "required": true
+    },
+    {
+      "id": "hmav",
+      "nameZh": "栖息地管理与准入验证（HMAV）",
+      "nameEn": "Habitat Management & Access Validation (HMAV)",
+      "residentFee": 4,
+      "nonresidentFee": 4,
+      "noteZh": "18 岁及以上在新墨西哥打猎、钓鱼、设陷阱都必须有（公共土地和私人土地都要），不能代替栖息地印花。申请抽签时系统会一并收取。",
+      "group": "validation",
+      "stage": "always",
+      "required": true
+    },
+    {
+      "id": "habitat-stamp",
+      "nameZh": "栖息地印花（Habitat Stamp）",
+      "nameEn": "Habitat Stamp",
+      "residentFee": 10,
+      "nonresidentFee": 10,
+      "noteZh": "在美国林务局（USFS）或 BLM 土地上打猎、钓鱼必须有；NMDOW 手册原文「Mandatory for hunting and fishing on federal U.S. Forest Service or BLM lands」。想印在抽签的执照 / 标签合一凭证上，须在 2027 年 5 月 15 日前买。新墨西哥的公共土地猎区基本都是林务局或 BLM 土地，非居民实际上都要买。",
+      "group": "validation",
+      "stage": "buy"
+    },
+    {
+      "id": "application-fee",
+      "nameZh": "抽签申请费",
+      "nameEn": "Draw Application Fee",
+      "residentFee": 7,
+      "nonresidentFee": 13,
+      "noteZh": "每份抽签申请每人一次，**不退**；已包含在每种抽签许可的价格里。熊、火鸡、雉鸡、沙丘鹤的抽签许可只收申请费，抽中后再买许可。",
+      "group": "application",
+      "stage": "apply"
+    },
+    {
+      "id": "elk-draw",
+      "nameZh": "马鹿抽签许可（标准）",
+      "nameEn": "Elk Draw License – Standard (MB / ES)",
+      "residentFee": 100,
+      "nonresidentFee": 773,
+      "noteZh": "成年公马鹿（MB）或任意性别（ES）；居民母马鹿（A）$70，**非居民不能申请母马鹿**。居民青少年 / 老人 $70。申请时付全额，没中退许可费（申请费除外）。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "elk"
+      ]
+    },
+    {
+      "id": "elk-draw-quality",
+      "nameZh": "马鹿抽签许可（Quality / High-Demand）",
+      "nameEn": "Elk Draw License – Quality or High-Demand",
+      "residentFee": 100,
+      "nonresidentFee": 998,
+      "noteZh": "猎号标 Q 或 HD 时非居民付这个价（居民不变）。按州法，前两年非居民申请人都超过总申请人 22% 且申请人多于名额的猎号算高需求（HD）。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "elk"
+      ],
+      "optional": true
+    },
+    {
+      "id": "deer-draw",
+      "nameZh": "鹿抽签许可（标准）",
+      "nameEn": "Deer Draw License – Standard",
+      "residentFee": 60,
+      "nonresidentFee": 398,
+      "noteZh": "居民青少年 / 老人 $35；非居民没有减价。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "mule-deer",
+        "coues-deer",
+        "whitetail-deer"
+      ]
+    },
+    {
+      "id": "deer-draw-quality",
+      "nameZh": "鹿抽签许可（Quality / High-Demand）",
+      "nameEn": "Deer Draw License – Quality or High-Demand",
+      "residentFee": 60,
+      "nonresidentFee": 623,
+      "noteZh": "猎号标 Q、HD 或 Q/HD 时非居民付这个价。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "mule-deer",
+        "coues-deer",
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "pronghorn-draw",
+      "nameZh": "叉角羚抽签许可",
+      "nameEn": "Pronghorn Draw License",
+      "residentFee": 70,
+      "nonresidentFee": 423,
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "pronghorn"
+      ]
+    },
+    {
+      "id": "bighorn-draw",
+      "nameZh": "大角羊抽签许可（公羊）",
+      "nameEn": "Bighorn Sheep Draw License – Ram",
+      "residentFee": 160,
+      "nonresidentFee": 3523,
+      "noteZh": "母羊许可居民 $85、非居民同样 $3,523。公羊许可落基山和沙漠各终生只能中一次。WSMR（White Sands Missile Range）上的 San Andres 猎区另收 $160 准入费。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "desert-bighorn-sheep",
+        "rocky-mountain-bighorn-sheep"
+      ]
+    },
+    {
+      "id": "oryx-draw",
+      "nameZh": "剑羚抽签许可",
+      "nameEn": "Oryx Draw License",
+      "residentFee": 185,
+      "nonresidentFee": 1623,
+      "noteZh": "WSMR 上的猎另交 $185 准入费，Fort Bliss（McGregor Range）$100；种群管理猎在 Jornada 试验场 $150。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "oryx"
+      ]
+    },
+    {
+      "id": "ibex-draw",
+      "nameZh": "野山羊抽签许可",
+      "nameEn": "Ibex Draw License",
+      "residentFee": 120,
+      "nonresidentFee": 1623,
+      "noteZh": "Florida Mountains（25 单元）的抽签猎；抽中后也可在全州 OTC 野山羊猎区用。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "persian-ibex"
+      ]
+    },
+    {
+      "id": "barbary-draw",
+      "nameZh": "蛮羊抽签许可（Barbary sheep）",
+      "nameEn": "Barbary Sheep Draw License",
+      "residentFee": 130,
+      "nonresidentFee": 373,
+      "noteZh": "抽中的许可同时可在 OTC 蛮羊猎区用。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "aoudad"
+      ]
+    },
+    {
+      "id": "javelina-draw",
+      "nameZh": "西貒抽签许可",
+      "nameEn": "Javelina Draw License",
+      "residentFee": 65,
+      "nonresidentFee": 178,
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "javelina"
+      ]
+    },
+    {
+      "id": "bear-license",
+      "nameZh": "熊许可（OTC）",
+      "nameEn": "Bear License",
+      "residentFee": 58,
+      "nonresidentFee": 360,
+      "noteZh": "直接买，熊抽签许可中签者也要买它来生效；须先有游猎执照。2027–28 年起须至少提前 1 个日历日买（2026–27 年是 2 天）。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "black-bear"
+      ]
+    },
+    {
+      "id": "cougar-license",
+      "nameZh": "美洲狮许可（OTC）",
+      "nameEn": "Cougar License",
+      "residentFee": 58,
+      "nonresidentFee": 360,
+      "noteZh": "直接买；须先有游猎执照并完成美洲狮识别课程（cougar ID course）。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "mountain-lion"
+      ]
+    },
+    {
+      "id": "turkey-license",
+      "nameZh": "火鸡许可（春季和 / 或秋季）",
+      "nameEn": "Turkey License (Spring and/or Fall)",
+      "residentFee": 35,
+      "nonresidentFee": 125,
+      "noteZh": "直接买；火鸡抽签许可中签者也要买它。秋季许可 7 月 1 日开卖。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "wild-turkey"
+      ]
+    },
+    {
+      "id": "javelina-otc",
+      "nameZh": "西貒许可（OTC）",
+      "nameEn": "Javelina License (OTC)",
+      "residentFee": 58,
+      "nonresidentFee": 165,
+      "noteZh": "只限 OTC 猎号（19、23–28 单元以外），名额有限，7 月 1 日开卖。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "javelina"
+      ],
+      "optional": true
+    },
+    {
+      "id": "barbary-otc",
+      "nameZh": "蛮羊许可（OTC，公共或私人土地）",
+      "nameEn": "Barbary Sheep License (OTC)",
+      "residentFee": 123,
+      "nonresidentFee": 360,
+      "noteZh": "全州 OTC 猎号全年开放（抽签猎区和 WSMR / Fort Bliss 除外）；7 月 1 日开卖；报了蛮羊抽签的人出结果前不能买。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "aoudad"
+      ],
+      "optional": true
+    },
+    {
+      "id": "ibex-otc",
+      "nameZh": "野山羊许可（OTC）",
+      "nameEn": "Ibex License (OTC)",
+      "residentFee": 113,
+      "nonresidentFee": 1610,
+      "noteZh": "2027–28 手册写明是 Florida Mountains 以外全州全年、不限量，目的是不让野山羊在 Florida Mountains 以外扩散（2026–27 手册没写区域）；报了野山羊抽签的人出结果前不能买。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "persian-ibex"
+      ],
+      "optional": true
+    },
+    {
+      "id": "private-deer",
+      "nameZh": "私人土地鹿许可（标准）",
+      "nameEn": "Private-Land Only Deer License – Standard",
+      "residentFee": 53,
+      "nonresidentFee": 385,
+      "noteZh": "只在有地主书面许可的私人土地上有效，须选与公共抽签猎号对应的猎号；非居民选 Q / HD 猎号时付 $610。居民青少年 / 老人 $28。2027–28 年起须向在 NMDOW 登记的地主拿到 ranch code 才能买，而且每个单元限量。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "mule-deer",
+        "coues-deer",
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "private-pronghorn",
+      "nameZh": "私人土地叉角羚许可",
+      "nameEn": "Private-Land Only Pronghorn License",
+      "residentFee": 63,
+      "nonresidentFee": 410,
+      "noteZh": "只在地主的私人契约土地上有效（须书面许可），不能用于公共土地；同一执照年不能同时持有抽签和私人土地叉角羚许可。2027–28 年起须有 ranch code，且全部限量。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "pronghorn"
+      ],
+      "optional": true
+    },
+    {
+      "id": "private-oryx",
+      "nameZh": "私人土地剑羚许可",
+      "nameEn": "Private-Land Only Oryx License",
+      "residentFee": 178,
+      "nonresidentFee": 1610,
+      "noteZh": "须选与 off-range 猎号对应的月份；2027–28 年起须有 ranch code。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "oryx"
+      ],
+      "optional": true
+    },
+    {
+      "id": "private-elk",
+      "nameZh": "私人土地马鹿许可（EPLUS，公马鹿 / 任意性别）",
+      "nameEn": "Private-Land Elk License (MB / ES)",
+      "residentFee": 100,
+      "nonresidentFee": 773,
+      "noteZh": "须持地主的马鹿授权（authorization）才能买；母马鹿 $70 / $573，Quality 猎区非居民 $998。主区和特别区另收 $9 地主管理费。次区（secondary zone）的许可 7 月 1 日起凭 SMZ ranch code 不限量买。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "elk"
+      ],
+      "optional": true
+    },
+    {
+      "id": "nongame-license",
+      "nameZh": "非居民非狩猎物种执照",
+      "nameEn": "Nongame Hunting License",
+      "nonresidentFee": 65,
+      "noteZh": "非居民猎郊狼、臭鼬、兔、草原犬鼠、地松鼠、豪猪、塔尔羊等非狩猎物种用（也可用非居民游猎执照代替）；居民不需要执照。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "coyote",
+        "skunk",
+        "cottontail-rabbit",
+        "jackrabbit",
+        "prairie-dog",
+        "ground-squirrel",
+        "rock-squirrel",
+        "porcupine",
+        "himalayan-tahr"
+      ],
+      "optional": true
+    },
+    {
+      "id": "temp-game-hunting",
+      "nameZh": "非居民 4 天临时游猎执照",
+      "nameEn": "Temporary Game-Hunting License (4-Day)",
+      "nonresidentFee": 40,
+      "noteZh": "只能猎小型猎物，手册原文「Does not enable purchase of big-game or turkey licenses」，也不能用来申请抽签。",
+      "group": "license",
+      "stage": "buy",
+      "optional": true
+    },
+    {
+      "id": "trapper-license",
+      "nameZh": "设陷阱执照（Trapper License）",
+      "nameEn": "Trapper License",
+      "residentFee": 50,
+      "nonresidentFee": 500,
+      "noteZh": "猎或诱捕毛皮动物（獾、短尾猫、狐、环尾猫、鼬、河狸、麝鼠、浣熊、河狸鼠）都须有，并须完成 NMDOW 认可的毛皮动物课程（只打猎不设陷阱可上 Hunt-Only 课程）；居民 12–17 岁青少年 $20。非居民 12 岁以上猎毛皮动物或诱捕非狩猎物种也须有非居民设陷阱执照。公共土地禁止设陷阱。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "american-badger",
+        "bobcat",
+        "gray-fox",
+        "red-fox",
+        "kit-fox",
+        "swift-fox",
+        "ringtail",
+        "weasel",
+        "beaver",
+        "muskrat",
+        "nutria",
+        "raccoon"
+      ],
+      "optional": true
+    },
+    {
+      "id": "shed-license",
+      "nameZh": "非居民鹿角捡拾执照",
+      "nameEn": "Shed Hunting License",
+      "nonresidentFee": 200,
+      "noteZh": "非居民持有 2 支以上脱落的鹿角 / 马鹿角须有。",
+      "group": "other",
+      "stage": "buy",
+      "optional": true
+    },
+    {
+      "id": "hip",
+      "nameZh": "候鸟 HIP 登记号（免费）",
+      "nameEn": "Harvest Information Program (HIP) Number",
+      "residentFee": 0,
+      "nonresidentFee": 0,
+      "noteZh": "猎所有候鸟（鸽鸠、斑尾鸽、沙丘鹤、鸭、雁、骨顶、秧鸡、沙锥）须有。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "mourning-dove",
+        "white-winged-dove",
+        "band-tailed-pigeon",
+        "sandhill-crane",
+        "ducks",
+        "geese",
+        "snow-goose",
+        "rosss-goose",
+        "brant",
+        "american-coot",
+        "gallinules",
+        "rails",
+        "wilsons-snipe"
+      ],
+      "optional": true
+    },
+    {
+      "id": "duck-stamp",
+      "nameZh": "联邦鸭票",
+      "nameEn": "Federal Duck Stamp",
+      "residentFee": 29,
+      "nonresidentFee": 29,
+      "noteZh": "16 岁及以上猎鸭、雁须持有；7 月 1 日开卖。猎沙丘鹤不需要。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "snow-goose",
+        "rosss-goose",
+        "brant",
+        "american-coot",
+        "gallinules",
+        "rails",
+        "wilsons-snipe"
+      ],
+      "optional": true
+    },
+    {
+      "id": "free-bird-permits",
+      "nameZh": "免费候鸟许可（斑尾鸽 / 东部沙丘鹤 / 浅色雁保护令）",
+      "nameEn": "Band-tailed Pigeon / Eastern Sandhill Crane / Light Goose Conservation Order Permits",
+      "residentFee": 0,
+      "nonresidentFee": 0,
+      "noteZh": "三种各自单独申领，网上和代售点免费办理。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "band-tailed-pigeon",
+        "sandhill-crane",
+        "snow-goose",
+        "rosss-goose"
+      ],
+      "optional": true
+    },
+    {
+      "id": "wsmr-access",
+      "nameZh": "WSMR 准入费（鹿 / 叉角羚 / 剑羚 / 大角羊）",
+      "nameEn": "White Sands Missile Range Hunter Access Fee",
+      "noteZh": "WSMR 按猎人收：鹿和叉角羚 $60、剑羚 $185、大角羊 $160（军人半价）；中签后 WSMR 发邮件通知付款，逾期不能打。须过安全审查，必须有猎人教育证明。",
+      "group": "access",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "mule-deer",
+        "pronghorn",
+        "oryx",
+        "desert-bighorn-sheep"
+      ],
+      "optional": true
+    },
+    {
+      "id": "fort-bliss-access",
+      "nameZh": "Fort Bliss / McGregor Range 准入费",
+      "nameEn": "Fort Bliss Access Fee",
+      "residentFee": 100,
+      "nonresidentFee": 100,
+      "noteZh": "McGregor Range（28 单元）的猎，猎人和同行者每人 $100（军人半价）。",
+      "group": "access",
+      "stage": "if-drawn",
+      "optional": true
+    },
+    {
+      "id": "vcnp-permit",
+      "nameZh": "Valles Caldera 特别使用许可",
+      "nameEn": "Valles Caldera Special-Use Permit",
+      "residentFee": 35,
+      "nonresidentFee": 35,
+      "noteZh": "6B 单元（Valles Caldera 国家保护区）只开马鹿和火鸡抽签猎；另交 $25 的 7 天门票（NPS 年票可免），须参加行前说明会。",
+      "group": "access",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "elk",
+        "wild-turkey"
+      ],
+      "optional": true
+    },
+    {
+      "id": "duplicate",
+      "nameZh": "补办执照 / 标签",
+      "nameEn": "Duplicate License Fee",
+      "residentFee": 6,
+      "nonresidentFee": 6,
+      "group": "other",
+      "stage": "buy",
+      "optional": true
+    },
+    {
+      "id": "late-report",
+      "nameZh": "收获报告逾期费",
+      "nameEn": "Late Harvest Report Fee",
+      "residentFee": 8,
+      "nonresidentFee": 8,
+      "noteZh": "鹿、马鹿、叉角羚、火鸡 2 月 15 日后、蛮羊 / 野山羊 / 西貒 / 剑羚 / 设陷阱执照 4 月 7 日后补报收 $8；不报则当年所有抽签申请作废。",
+      "group": "other",
+      "stage": "buy",
+      "optional": true
+    }
+  ],
+  "feesNoteZh": "价格来自 NMDOW 的 2027–2028 抽签费用表和 OTC 费用表（2026 年 12 月发布），与 2026–2027 年的费用表完全相同（2026–27 年刚涨过价）。抽签许可的价格都已包含不退的申请费（居民 $7、非居民 $13）。**申请时就要付全额**：申请费 + 许可费 + 游猎执照 + HMAV（及想印在凭证上的栖息地印花）；没中只退许可费，申请费、执照和印花都不退。手册原文：「The highest fee for any hunt choice must be paid at the time of application. If a lower fee hunt is drawn, the difference will be refunded.」——三个志愿里有 Q / HD 猎号时按最贵的付。信用卡付款的退款在 4 月出结果后约 10 个工作日内退回原卡。OTC 交易另收代售点手续费；每张大型猎物许可含居民 $3 / 非居民 $10 的损害补偿费。执照年为 4 月 1 日到次年 3 月 31 日，本站更新时（2026-12-19）是 2026–27 执照年，2027–28 年的抽签将在 2027 年 3 月 17 日截止。",
+  "pointSystem": {
+    "type": "random",
+    "summaryZh": "新墨西哥是纯随机抽签，没有优先积分也没有奖励积分。每份申请拿一个随机序号，系统按序号逐份处理第一、第二、第三志愿。州法把每个猎号的名额分成三池：至少 84% 给居民，10% 给与新墨西哥注册向导签了合同的居民或非居民，6% 给没签向导的非居民；母马鹿和只在 WMA 的猎 100% 给居民。非居民申请大型猎物抽签须在申请时一并买 $90 游猎执照和 $4 HMAV 并付全额许可费。鹿和马鹿可加第四志愿，第五志愿是种群管理猎候补。2027–28 年大型猎物抽签 2027 年 3 月 17 日截止、4 月 21 日出结果，熊和火鸡 2 月 10 日截止。",
+    "headlineZh": "纯随机、无积分；每个猎号 84% 居民 / 10% 向导池 / 6% 非居民；2027 年大型猎物 3/17 截止、4/21 出结果。",
+    "explainZh": "**纯随机抽签，没有积分**\n- NMDOW 原文：「New Mexico does NOT grant preference to applicants who were unsuccessful in previous drawings.」每年重新开始，往年没中不加分，第一次申请和申请了 20 年的人机会一样。\n- 每份申请（个人或组队）拿一个随机序号。系统按序号**逐份**处理：先看这份申请的第一志愿还有没有名额（按申请人所在的池），没有就看第二、第三志愿，然后才轮到下一份。所以「别人的第二、第三志愿可能比你的第一志愿先被处理」，热门猎号经常被排在前面的人用第二志愿拿走。\n- 所有物种都是最多 3 个志愿（鹿、马鹿另有第四志愿）。\n\n**名额三池（州法 NMSA §17-3-16）**\n- 每个猎号的名额：**至少 84% 给新墨西哥居民**；**10% 给与新墨西哥注册向导（outfitter）签了合同的申请人**（居民或非居民都行）；**6% 给没签向导的非居民**。\n- 法条原文：「(a) ten percent of the licenses to be drawn by nonresidents and residents who will be contracted with a New Mexico outfitter prior to application; and (b) six percent of the licenses to be drawn by nonresidents who are not required to be contracted with an outfitter; and (2) a minimum of eighty-four percent of the licenses shall be issued to residents.」\n- 州法写明比例算出的小数 0.5 及以上进位、以下舍去，但居民的 84% 是**下限**，实际分配时居民先保证至少 84%（向上取整），非居民和向导池分剩下的。NMDOW 原话：「It is extremely unlikely for an outfitted applicant to draw a hunt code with six or fewer licenses, or for a non-resident to draw a hunt code with 12 or fewer licenses.」\n- **2026 年中签报告里三个池都报满的猎号实际怎么分**（居民 / 非居民 / 向导池）：5 张 → 5 / 0 / 0；7 张 → 6 / 0 / 1；10 张 → 9 / 0 / 1（18 个猎号全是这样）；13 张 → 11 / 1 / 1；15 张 → 13 / 1 / 1；20 张 → 17 / 1 / 2；25 张 → 21 / 2 / 2（少数 21 / 1 / 3）；30 张 → 26 / 1 / 3。也就是说，**非居民在 12 张以下的猎号基本拿不到名额，20 张的猎号也只有 1 张**。\n- 某个池没人报满时，剩余名额可以转给其他池，州法要求「The director shall offer first choice of undersubscribed hunts to residents, whenever practicable.」\n- **例外**：母马鹿（antlerless elk）猎和只在 WMA（州野生动物管理区）的猎 **100% 给居民**，非居民不能申请；种群管理猎不受名额限制。\n- NMDOW 给的估算方法：猎号总名额 × 0.84（居民）、× 0.06（非居民）、× 0.10（向导池），再除以该池第一志愿申请人数。\n\n**向导池（10%）怎么用**\n- 申请前必须与一家 NMDOW 注册、在名单上「10% pool」一栏为 Yes 的新墨西哥向导签好书面合同，各方签字并注明日期；申请时填向导编号。19.30.8.12 NMAC：「The contract must be signed and dated by all parties prior to application for any special drawing pool license.」没有合同就用向导编号申请是违法的。\n- 抽中后，向导或其注册的向导员（guide）必须在合同日期内、许可有效的猎区里亲自陪你**至少头两天**，否则许可无效。\n- 向导池的竞争对象包括签了向导的居民；6% 池的非居民抽中后也可以再请向导，不受影响。\n\n**第四志愿（只有鹿和马鹿）**\n- 所有鹿、马鹿申请处理完后，系统再抽一轮，把还剩名额的猎号发给填了第四志愿的人：武器类型与第一志愿相同，地区按你选的象限（西北 / 东北 / 西南 / 东南）。马鹿第四志愿可能拿到母马鹿许可（非居民不会）。\n- 第四志愿中签不退款，也不能因为不满意改买私人土地许可。\n\n**第五志愿（种群管理猎候补名单）**\n- 蛮羊、大角羊、鹿、马鹿、野山羊、西貒、剑羚、叉角羚都能勾选；必须同时报至少一个普通猎号。前四个志愿都没中时，NMDOW 有种群管理猎（多为母兽）才会按顺序打电话问你要不要；不保证会被叫到。没中时许可费照退。WSMR 的种群管理猎须有 WSMR 安全担保人的授权码。\n\n**组队（party）**\n- 鹿、马鹿、叉角羚、蛮羊、西貒：最多 4 人；野山羊、剑羚、火鸡：最多 2 人；大角羊和熊：只能 1 人。雉鸡、沙丘鹤最多 4 人（青少年猎 2 人）。\n- 第一个人建申请后拿到申请号和 attach code，其他人用它加入；每个人都必须符合所选全部猎号的资格。组队按一份申请抽，全队一起中或一起不中。\n- **居民带非居民组队：只有居民池和非居民池都还有名额时才会中**——所以居民和非居民一起报，等于拿 6% 池的低概率。\n- 已付款的申请不能修改，只能删掉重报，并重新付申请费（许可费刷卡的会退回）。\n\n**一年一张、终生一次**\n- 每执照年每个物种只能有一张许可（马鹿、叉角羚、蛮羊、大角羊、野山羊、西貒、剑羚、熊、鹿）。\n- 终生一次（once-in-a-lifetime）：落基山大角羊公羊、沙漠大角羊公羊各一次；野山羊 IBX-1-101（任意武器）；WSMR 上所有任意性别剑羚抽签猎；Valle Vidal 公马鹿 / 任意性别马鹿；Gould 火鸡 TUR-1-106。拍卖 / 抽奖的增强许可不算终生一次。\n\n**2027–28 年时间（2026 年 12 月发布的手册）**\n- 熊、火鸡抽签：**2027 年 2 月 10 日下午 5 点（MT）截止**，2 月 17 日出结果。\n- 蛮羊、大角羊、鹿、马鹿、野山羊、西貒、叉角羚、剑羚：**2027 年 3 月 17 日下午 5 点（MDT）截止**，**4 月 21 日**出结果。开放申请的日期 NMDOW 还没公布（2027–28 年手册和网站都只给了截止日）。\n- 雉鸡、沙丘鹤：2027 年 8 月 11 日截止，8 月 18 日出结果。\n- 只有中签者会收到邮件；没中的人自己登录 NMDOW 账户查。中签后执照 / 标签合一凭证 6 月左右寄出，或选电子标签（E-Tag）。\n- 2027–28 年猎号改成新格式（如 DER-C6-M1-FAD-PVT），申请时注意别和 2026–27 年手册里的旧猎号（如 DER-1-101）混淆。\n\n**往年中签报告怎么看**\n- NMDOW 每年发 Drawing Odds Report（xlsx）。左半表是**申请人**：每个猎号的名额，以及第一、第二、第三志愿和合计申请人数，按总数、居民、非居民、向导池（Outfitter，居民和非居民都有）分列。右半表是**中签人**：每个池按第一到第四志愿分列的中签人数，以及居民 / 非居民 / 向导池各占的百分比。\n- 例：2026 年野山羊 IBX-1-101（5 张）第一志愿申请人居民 4,259、非居民 1,525、向导池 775，5 张全给了居民；落基山大角羊公羊 BHS-1-201（24 张）中签居民 21、非居民 1、向导池 2；剑羚 ORX-1-100（70 张）居民 59、非居民 4、向导池 7。",
+    "rows": [
+      {
+        "speciesZh": "鹿（骡鹿 / 白尾鹿）",
+        "speciesIds": [
+          "mule-deer",
+          "coues-deer",
+          "whitetail-deer"
+        ],
+        "choices": "3 个志愿 + 第 4 志愿（同武器、按象限的剩余名额）+ 第 5 志愿（种群管理猎候补）；最多 4 人组队",
+        "firstRoundZh": "随机排号，逐份处理第 1、2、3 志愿；全部处理完再把剩余名额抽给第 4 志愿",
+        "splitZh": "无积分，100% 随机；每个猎号 84% 居民 / 10% 向导池 / 6% 非居民",
+        "nonresidentZh": "非居民 6%（无向导）或 10% 向导池；Q / HD 猎号非居民 $623，标准 $398；12 张及以下的猎号非居民几乎不可能中；只在 WMA 的猎只限居民",
+        "resetZh": "无积分；每执照年 1 张鹿许可"
+      },
+      {
+        "speciesZh": "马鹿",
+        "speciesIds": [
+          "elk"
+        ],
+        "choices": "3 个志愿 + 第 4、第 5 志愿；最多 4 人组队",
+        "firstRoundZh": "同鹿；第 4 志愿可能拿到母马鹿（只限有资格的居民）",
+        "splitZh": "无积分，100% 随机；84 / 10 / 6",
+        "nonresidentZh": "非居民不能报母马鹿（A）和只在 WMA 的猎；公马鹿 / 任意性别 $773，Q / HD $998",
+        "resetZh": "无积分；Valle Vidal 公马鹿 / 任意性别终生一次"
+      },
+      {
+        "speciesZh": "叉角羚",
+        "speciesIds": [
+          "pronghorn"
+        ],
+        "choices": "3 个志愿 + 第 5 志愿；最多 4 人组队（无第 4 志愿）",
+        "firstRoundZh": "随机排号，逐份处理第 1、2、3 志愿",
+        "splitZh": "无积分，100% 随机；84 / 10 / 6",
+        "nonresidentZh": "非居民 $423；抽签许可和私人土地许可同一年只能有一种",
+        "resetZh": "无积分；每执照年 1 张"
+      },
+      {
+        "speciesZh": "大角羊（落基山 / 沙漠）",
+        "speciesIds": [
+          "rocky-mountain-bighorn-sheep",
+          "desert-bighorn-sheep"
+        ],
+        "choices": "最多 3 个大角羊猎号，每个猎号可再选最多 3 个猎区 / 日期；落基山和沙漠须填在同一份申请；只能 1 人",
+        "firstRoundZh": "随机排号，逐份处理",
+        "splitZh": "无积分，100% 随机；84 / 10 / 6",
+        "nonresidentZh": "非居民公羊和母羊都是 $3,523（申请时付全额，没中退）；2026 年落基山公羊 24 张中非居民 1 张、向导池 2 张",
+        "resetZh": "落基山公羊、沙漠公羊终生各 1 张（另可各中一次青少年公羊）"
+      },
+      {
+        "speciesZh": "剑羚",
+        "speciesIds": [
+          "oryx"
+        ],
+        "choices": "3 个志愿 + 第 5 志愿；最多 2 人组队",
+        "firstRoundZh": "随机排号，逐份处理",
+        "splitZh": "无积分，100% 随机；84 / 10 / 6",
+        "nonresidentZh": "非居民 $1,623 + WSMR 准入费 $185；外国公民可报终生一次猎（须有人陪同）",
+        "resetZh": "WSMR 任意性别抽签猎终生一次；断角猎和 off-range 猎不算"
+      },
+      {
+        "speciesZh": "野山羊",
+        "speciesIds": [
+          "persian-ibex"
+        ],
+        "choices": "3 个志愿 + 第 5 志愿；最多 2 人组队",
+        "firstRoundZh": "随机排号，逐份处理",
+        "splitZh": "无积分，100% 随机；84 / 10 / 6",
+        "nonresidentZh": "非居民 $1,623；任意武器猎只有 5 张，2026 年全给了居民；射箭猎各 20 张",
+        "resetZh": "IBX-1-101 终生一次、青少年 IBX-1-103 青少年期一次；射箭猎不限"
+      },
+      {
+        "speciesZh": "蛮羊（Barbary sheep）",
+        "speciesIds": [
+          "aoudad"
+        ],
+        "choices": "3 个志愿 + 第 5 志愿；最多 4 人组队",
+        "firstRoundZh": "随机排号，逐份处理",
+        "splitZh": "无积分，100% 随机；84 / 10 / 6",
+        "nonresidentZh": "非居民抽签 $373；不想抽签可直接买全州 OTC 许可（$360）",
+        "resetZh": "无积分；每执照年 1 张"
+      },
+      {
+        "speciesZh": "西貒",
+        "speciesIds": [
+          "javelina"
+        ],
+        "choices": "3 个志愿 + 第 5 志愿；最多 4 人组队",
+        "firstRoundZh": "随机排号，逐份处理",
+        "splitZh": "无积分，100% 随机；84 / 10 / 6",
+        "nonresidentZh": "非居民抽签 $178；19、23–28 单元以外另有限量 OTC 许可（$165）",
+        "resetZh": "无积分；每执照年 1 张"
+      },
+      {
+        "speciesZh": "熊抽签许可",
+        "speciesIds": [
+          "black-bear"
+        ],
+        "choices": "按猎号申请；只能 1 人；2 月截止",
+        "firstRoundZh": "随机排号",
+        "splitZh": "无积分，100% 随机；名额同样分居民 / 非居民 / 向导池",
+        "nonresidentZh": "只付 $13 申请费，中签后买 $360 熊许可；WMA 熊许可只限居民；Valle Vidal 的两个猎号非居民可报",
+        "resetZh": "无积分；没在抽签猎打到熊的人还可以在 OTC 季打"
+      },
+      {
+        "speciesZh": "火鸡抽签许可",
+        "speciesIds": [
+          "wild-turkey"
+        ],
+        "choices": "按猎号申请；最多 2 人组队；2 月截止",
+        "firstRoundZh": "随机排号",
+        "splitZh": "无积分，100% 随机；名额同样分居民 / 非居民 / 向导池",
+        "nonresidentZh": "只付 $13 申请费，中签后买 $125 火鸡许可；Marquez/LBar WMA 等猎号只限居民",
+        "resetZh": "Gould 火鸡 TUR-1-106 终生一次"
+      },
+      {
+        "speciesZh": "雉鸡抽签许可",
+        "speciesIds": [
+          "ring-necked-pheasant"
+        ],
+        "choices": "按猎号申请；最多 4 人（青少年猎 2 人）；8 月截止",
+        "firstRoundZh": "随机排号",
+        "splitZh": "无积分，100% 随机",
+        "nonresidentZh": "只限居民（都在 WMA 上）",
+        "resetZh": "无积分"
+      },
+      {
+        "speciesZh": "沙丘鹤抽签许可",
+        "speciesIds": [
+          "sandhill-crane"
+        ],
+        "choices": "按猎号申请；最多 4 人（青少年猎 2 人）；8 月截止",
+        "firstRoundZh": "随机排号",
+        "splitZh": "无积分，100% 随机；名额分居民 / 非居民 / 向导池",
+        "nonresidentZh": "非居民可报（青少年猎只限居民）；2025 年各猎号非居民中签约 5–7%；东部 7 县的鹤季不用抽签，只要免费许可",
+        "resetZh": "无积分"
+      }
+    ],
+    "keyPointsZh": [
+      "纯随机、没有积分：每年重新抽，往年没中不加分，非居民第一年申请和老申请人机会一样。",
+      "每个猎号 84% 给居民，10% 给签了新墨西哥注册向导合同的人，6% 给没签向导的非居民；母马鹿和只在 WMA 的猎 100% 给居民。",
+      "非居民申请大型猎物抽签要在申请时一并买 $90 游猎执照和 $4 HMAV，并付全额许可费；没中退许可费，执照和 $13 申请费不退。",
+      "名额少的猎号非居民基本没机会：居民先保证至少 84%，2026 年 10 张的猎号全是居民 9 / 向导池 1 / 非居民 0，20 张的猎号非居民只有 1 张；NMDOW 说 12 张及以下的猎号非居民「extremely unlikely」中签。",
+      "走向导池须在申请前签好书面合同，抽中后向导必须陪你至少头两天，否则许可无效。",
+      "居民和非居民一起组队，只有两个池都有名额时才会中。",
+      "鹿和马鹿可以加第四志愿（同武器的剩余名额），第五志愿是种群管理猎候补名单。",
+      "2027 年熊 / 火鸡抽签 2 月 10 日截止；大型猎物 3 月 17 日截止、4 月 21 日出结果；雉鸡 / 沙丘鹤 8 月 11 日截止。",
+      "不想抽签：可以直接买蛮羊、Florida Mountains 以外的野山羊、熊、美洲狮、火鸡许可，以及（凭地主许可的）私人土地鹿、叉角羚、剑羚许可。"
+    ]
+  },
+  "deadlines": [
+    {
+      "id": "nm-2026-27-javelina",
+      "titleZh": "西貒 2026–27 年冬季猎开始（射箭 1 月、任意武器 2–3 月）",
+      "date": "2027-01-01",
+      "speciesIds": [
+        "javelina"
+      ],
+      "noteZh": "射箭 1 月 1–31 日，任意武器 2 月 1 日–3 月 31 日；限量 OTC 许可（19、23–28 单元以外）7 月 1 日起已在卖，是否还有剩须自己查。",
+      "url": "https://wildlife.dgf.nm.gov/download/2026-2027-new-mexico-hunting-rules-and-info/?wpdmdl=52826"
+    },
+    {
+      "id": "nm-2027-lgco",
+      "titleZh": "浅色雁保护令季开始（到 3 月 10 日）",
+      "date": "2027-02-01",
+      "speciesIds": [
+        "snow-goose",
+        "rosss-goose"
+      ],
+      "noteZh": "中部候鸟线（大陆分水岭以东），不限量，须免费许可；可用电子哨和不加塞的霰弹枪。",
+      "url": "https://wildlife.dgf.nm.gov/download/2026-2027-new-mexico-migratory-game-bird-hunting-rules-and-info/?wpdmdl=55779"
+    },
+    {
+      "id": "nm-2027-bear-turkey-close",
+      "titleZh": "2027 年熊、火鸡抽签截止",
+      "date": "2027-02-10",
+      "speciesIds": [
+        "black-bear",
+        "wild-turkey"
+      ],
+      "noteZh": "下午 5 点（MT）前在网上或电话完成；只交申请费（居民 $7、非居民 $13），不用先买执照；熊只能 1 人申请，火鸡最多 2 人。2 月 17 日出结果，中签后买 OTC 熊 / 火鸡许可和游猎执照。",
+      "url": "https://wildlife.dgf.nm.gov/download/2027-2028-new-mexico-hunting-rules-and-info/?wpdmdl=57416"
+    },
+    {
+      "id": "nm-2027-harvest-report",
+      "titleZh": "2026–27 年鹿、马鹿、叉角羚、火鸡收获报告截止",
+      "date": "2027-02-15",
+      "speciesIds": [
+        "mule-deer",
+        "coues-deer",
+        "whitetail-deer",
+        "elk",
+        "pronghorn",
+        "wild-turkey"
+      ],
+      "noteZh": "不管去没去打都要报；2 月 15 日后到 3 月 17 日补报收 $8，3 月 17 日前还没报的，2027–28 年所有抽签申请作废。",
+      "url": "https://wildlife.dgf.nm.gov/download/2027-2028-new-mexico-hunting-rules-and-info/?wpdmdl=57416"
+    },
+    {
+      "id": "nm-2027-bear-turkey-results",
+      "titleZh": "熊、火鸡抽签结果",
+      "date": "2027-02-17",
+      "speciesIds": [
+        "black-bear",
+        "wild-turkey"
+      ],
+      "url": "https://wildlife.dgf.nm.gov/download/2027-2028-new-mexico-hunting-rules-and-info/?wpdmdl=57416"
+    },
+    {
+      "id": "nm-2027-big-game-close",
+      "titleZh": "2027 年大型猎物抽签截止",
+      "date": "2027-03-17",
+      "speciesIds": [
+        "mule-deer",
+        "coues-deer",
+        "whitetail-deer",
+        "elk",
+        "pronghorn",
+        "desert-bighorn-sheep",
+        "rocky-mountain-bighorn-sheep",
+        "oryx",
+        "persian-ibex",
+        "aoudad",
+        "javelina"
+      ],
+      "noteZh": "蛮羊、大角羊、鹿、马鹿、野山羊、西貒、叉角羚、剑羚，以及 2A、2B、2C、4、5A 单元的私人土地鹿；下午 5 点（MDT）前完成。须同时买 2027–28 年游猎执照和 HMAV，付全额许可费。开放申请日期 NMDOW 尚未公布。3 月 8–12、15–16 日客服延长时间，3 月 17 日下午 4:30 关。",
+      "url": "https://wildlife.dgf.nm.gov/download/2027-2028-new-mexico-hunting-rules-and-info/?wpdmdl=57416"
+    },
+    {
+      "id": "nm-2027-furbearer-close",
+      "titleZh": "獾、短尾猫、狐、环尾猫、鼬季结束",
+      "date": "2027-03-15",
+      "speciesIds": [
+        "american-badger",
+        "bobcat",
+        "gray-fox",
+        "red-fox",
+        "kit-fox",
+        "swift-fox",
+        "ringtail",
+        "weasel"
+      ],
+      "noteZh": "短尾猫毛皮须在 4 月 14 日前挂牌。",
+      "url": "https://wildlife.dgf.nm.gov/download/2026-2027-new-mexico-hunting-rules-and-info/?wpdmdl=52826"
+    },
+    {
+      "id": "nm-2027-otc-sale",
+      "titleZh": "2027–28 年 OTC 执照和许可开卖",
+      "date": "2027-03-24",
+      "speciesIds": [],
+      "noteZh": "游猎执照、熊、美洲狮、火鸡等 OTC 许可开始在网上、电话、NMDOW 办事处和代售点出售。",
+      "url": "https://wildlife.dgf.nm.gov/download/2027-2028-new-mexico-hunting-rules-and-info/?wpdmdl=57416"
+    },
+    {
+      "id": "nm-2027-license-year",
+      "titleZh": "2027–28 执照年开始",
+      "date": "2027-04-01",
+      "speciesIds": [],
+      "noteZh": "2026–27 年的执照全部失效；跨年的美洲狮、蛮羊、野山羊 OTC 季须换新一年的执照。",
+      "url": "https://wildlife.dgf.nm.gov/download/2027-2028-new-mexico-hunting-rules-and-info/?wpdmdl=57416"
+    },
+    {
+      "id": "nm-2027-april-report",
+      "titleZh": "蛮羊、野山羊、西貒、剑羚、设陷阱执照收获报告截止",
+      "date": "2027-04-07",
+      "speciesIds": [
+        "aoudad",
+        "persian-ibex",
+        "javelina",
+        "oryx"
+      ],
+      "noteZh": "不报则 2027–28 年所有抽签申请作废；逾期补报收 $8。",
+      "url": "https://wildlife.dgf.nm.gov/download/2027-2028-new-mexico-hunting-rules-and-info/?wpdmdl=57416"
+    },
+    {
+      "id": "nm-2027-results",
+      "titleZh": "2027 年大型猎物抽签结果",
+      "date": "2027-04-21",
+      "speciesIds": [
+        "mule-deer",
+        "coues-deer",
+        "whitetail-deer",
+        "elk",
+        "pronghorn",
+        "desert-bighorn-sheep",
+        "rocky-mountain-bighorn-sheep",
+        "oryx",
+        "persian-ibex",
+        "aoudad",
+        "javelina"
+      ],
+      "noteZh": "只有中签者收到邮件，没中的登录 NMDOW 账户查；没中的许可费刷卡约 10 个工作日内退回。",
+      "url": "https://wildlife.dgf.nm.gov/download/2027-2028-new-mexico-hunting-rules-and-info/?wpdmdl=57416"
+    },
+    {
+      "id": "nm-2027-habitat-stamp",
+      "titleZh": "栖息地印花想印在抽签凭证上的截止",
+      "date": "2027-05-15",
+      "speciesIds": [],
+      "noteZh": "5 月 15 日前买栖息地印花，才会印在寄出的执照 / 标签合一凭证上；之后买须另外随身带印花。",
+      "url": "https://wildlife.dgf.nm.gov/download/2027-2028-new-mexico-hunting-rules-and-info/?wpdmdl=57416"
+    },
+    {
+      "id": "nm-2027-july-otc",
+      "titleZh": "西貒、秋季火鸡、私人土地鹿 / 叉角羚 / 蛮羊、次区私人马鹿许可开卖",
+      "date": "2027-07-01",
+      "speciesIds": [
+        "javelina",
+        "wild-turkey",
+        "mule-deer",
+        "pronghorn",
+        "aoudad",
+        "elk"
+      ],
+      "noteZh": "联邦鸭票同日开卖。2027–28 年起私人土地鹿、叉角羚、剑羚、蛮羊须先向登记地主拿 ranch code。",
+      "url": "https://wildlife.dgf.nm.gov/download/2027-2028-new-mexico-hunting-rules-and-info/?wpdmdl=57416"
+    },
+    {
+      "id": "nm-2027-pheasant-crane-close",
+      "titleZh": "2027 年雉鸡、沙丘鹤抽签截止",
+      "date": "2027-08-11",
+      "speciesIds": [
+        "ring-necked-pheasant",
+        "sandhill-crane"
+      ],
+      "noteZh": "下午 5 点（MDT）前；雉鸡只限居民，沙丘鹤非居民可报。8 月 18 日出结果，中签后须有游猎执照。",
+      "url": "https://wildlife.dgf.nm.gov/download/2027-2028-new-mexico-hunting-rules-and-info/?wpdmdl=57416"
+    },
+    {
+      "id": "nm-2027-pheasant-crane-results",
+      "titleZh": "雉鸡、沙丘鹤抽签结果",
+      "date": "2027-08-18",
+      "speciesIds": [
+        "ring-necked-pheasant",
+        "sandhill-crane"
+      ],
+      "url": "https://wildlife.dgf.nm.gov/download/2027-2028-new-mexico-hunting-rules-and-info/?wpdmdl=57416"
+    }
+  ],
+  "rules": [
+    {
+      "id": "nonresident-draw",
+      "titleZh": "非居民申请抽签：先买执照、付全额、只争 6% 或 10%",
+      "summaryZh": "非居民申请大型猎物抽签须在申请时买 $90 游猎执照和 $4 HMAV，并付全额许可费（申请费 $13 不退）；每个猎号只有 6%（无向导）或 10%（签向导）名额。",
+      "essential": true,
+      "bodyZh": "- **申请条件**：手册原文「When applying for draw licenses for Barbary sheep, bighorn sheep, deer, elk, ibex, javelina, oryx and pronghorn, hunters must purchase a nonrefundable 2027–2028 Game-Hunting License or Game-Hunting & Fishing License and HMAV if applicable.」非居民只能买 $90 的游猎执照（游猎和钓鱼合一执照不发给非居民）。须先在 NMDOW 网上系统建账户拿客户号（CIN）。\n- **付款**：申请时刷卡付申请费 + 全额许可费 + 执照 + HMAV。「Unsuccessful draw applicants will be refunded the draw license fee, but not the application or any other license fee.」三个志愿里价格不同时按最贵的付，抽中便宜的退差价。\n- **2027 年截止**：熊、火鸡 2 月 10 日；大型猎物 3 月 17 日（下午 5 点 MDT）；雉鸡、沙丘鹤 8 月 11 日。熊、火鸡、沙丘鹤抽签不用先买执照，只交申请费。\n- **名额**：每个猎号 84% 居民 / 10% 向导池 / 6% 非居民（州法 NMSA §17-3-16），四舍五入；非居民不能报母马鹿。\n- **WMA 猎只限居民**（2026–27 手册 p.49）：「Only New Mexico residents may apply for big-game, upland-game or turkey draw hunts held exclusively on WMAs. Non-residents may apply only for draw hunts open concurrently on both a WMA and other public lands.」熊的 WMA 抽签许可、雉鸡抽签（都在 WMA）和沙丘鹤青少年猎同样只限居民。\n- **非居民价格**：马鹿 $773（Q / HD $998）、鹿 $398（Q / HD $623）、叉角羚 $423、大角羊 $3,523、剑羚 $1,623、野山羊 $1,623、蛮羊 $373、西貒 $178。\n- **中签后**：执照 / 标签合一凭证 6 月左右邮寄，或选电子标签（E-Tag），用手机出示许可。2027–28 年起所有大型猎物和火鸡许可须至少提前一个日历日买，6 天以内的猎须在开猎前一天晚上 11:59 前买。\n- **申请前确认**：上一年的收获报告必须交（鹿 / 马鹿 / 叉角羚 / 火鸡 3 月 17 日前、其他 4 月 7 日前），否则当年所有抽签申请作废。",
+      "url": "https://wildlife.dgf.nm.gov/download/2027-2028-new-mexico-hunting-rules-and-info/?wpdmdl=57416"
+    },
+    {
+      "id": "outfitter-pool",
+      "titleZh": "向导池（10%）：申请前签合同、向导陪两天",
+      "summaryZh": "想走 10% 向导池，须在申请前与 NMDOW 名单上「10% pool」为 Yes 的新墨西哥注册向导签书面合同；抽中后向导或其向导员须陪你至少头两天，否则许可无效。",
+      "essential": true,
+      "bodyZh": "- **合同**：19.30.8.12 NMAC：「A New Mexico outfitter shall execute a written contract with each special drawing pool applicant. The contract must be signed and dated by all parties prior to application for any special drawing pool license.」多年合同每 3 年要重签。没有有效合同就用向导编号申请属违法。\n- **陪同**：手册原文「If you draw a 10% pool license, it is not valid unless your outfitter or their guide is physically with you in the field for at least the first two days during the contracted dates.」陪同须在许可有效的猎区内。\n- **谁算新墨西哥向导（州法定义）**：在新墨西哥注册经营、连续 3 年在州内纳税、多数股权由新墨西哥居民持有、至少 80% 员工是新墨西哥居民，并有 10 年以上的土地租约或 5 万美元以上的不动产等。\n- **怎么找**：NMDOW 网站的注册向导名单（Active Outfitters List）里「10% pool」一栏为 Yes 的才能用。向导员（guide）不能自己接单。向导须在每年 2 月 15 日前取得资格才能参与当年的向导池。\n- **概率**：向导池里也有居民竞争；NMDOW 说 6 张及以下的猎号向导池申请人「extremely unlikely」中签。2026 年野山羊 IBX-1-101 向导池第一志愿 775 人，0 张。\n- 替客户买地主授权或私人土地许可的人也算向导，须注册。",
+      "url": "https://wildlife.dgf.nm.gov/hunting/guide-outfitter-information/"
+    },
+    {
+      "id": "once-in-a-lifetime",
+      "titleZh": "终生一次和一年一张",
+      "summaryZh": "落基山大角羊公羊、沙漠大角羊公羊各终生一次；WSMR 任意性别剑羚、野山羊 IBX-1-101、Valle Vidal 公马鹿、Gould 火鸡 TUR-1-106 终生一次。每执照年每物种只能有一张许可。",
+      "essential": true,
+      "bodyZh": "- **大角羊**：「Hunters are eligible to draw one Rocky Mountain bighorn sheep ram license and one desert bighorn sheep ram license in a lifetime.」青少年另可各中一次青少年公羊猎。母羊猎不算。\n- **剑羚**：「All WSMR draw oryx hunts with an either-sex bag limit are once-in-a-lifetime hunts」；已经中过终生一次的人可以报断角剑羚猎（broken-horn）、McGregor 和 off-range 猎。居民退伍军人另有一个只限居民的终生一次猎。\n- **野山羊**：IBX-1-101（任意武器，Florida Mountains）终生一次，IBX-1-103 青少年期一次；射箭猎不限。\n- **马鹿**：Valle Vidal（55A 单元）公马鹿 / 任意性别终生一次；母马鹿终生一次只限居民；另有青少年期一次的公马鹿或母马鹿猎。\n- **火鸡**：Gould 火鸡（26、27 单元）TUR-1-106 终生一次，2026 年只有 4 张。\n- **增强许可**（拍卖 / 抽奖）和 DER-1-700 / ELK-1-700 全州 premium 猎不算终生一次。\n- **一年一张**：每执照年不能打超过一头马鹿、叉角羚、蛮羊、大角羊、野山羊、西貒、剑羚、熊或鹿（法规另有允许的除外）。私人土地马鹿和抽签马鹿、私人土地叉角羚和抽签叉角羚同一年只能二选一。",
+      "url": "https://wildlife.dgf.nm.gov/download/2026-2027-new-mexico-hunting-rules-and-info/?wpdmdl=52826"
+    },
+    {
+      "id": "private-land-landowner",
+      "titleZh": "私人土地许可和地主授权（EPLUS 等）",
+      "summaryZh": "马鹿私人土地许可要先拿地主的 EPLUS 授权；鹿、叉角羚、剑羚、蛮羊的私人土地许可是 OTC 买，2027–28 年起须向登记地主拿 ranch code。旧的叉角羚 A-PLUS 制度 2018 年已取消。",
+      "bodyZh": "- **马鹿 EPLUS**（Elk Private Land Use System）：全州分三区。\n  - **主区（primary zone）**：NMDOW 按地主名下马鹿栖息地面积分配授权，分全单元（公共 + 私人土地都可猎）和只限本农场（ranch-only）两种。\n  - **特别区（special zone）**：逐个农场定授权数。\n  - **次区（secondary zone）**：7 月 1 日起凭 SMZ ranch code 不限量买，加地主书面许可。\n  - 授权可以由地主出售、交换或赠送，一般 6 月发放；拿到授权后按许可价买许可（非居民公马鹿 / 任意性别 $773，主区和特别区另加 $9 地主管理费）。同一年不能既有私人土地马鹿许可又有抽签马鹿许可。\n- **私人土地鹿**：OTC 买，须选与公共抽签猎号对应的猎号，只在有书面许可的私人土地有效；2A、2B、2C、4、5A 单元须通过抽签申请（地主授权码）。非居民标准 $385、Q / HD 猎号 $610。\n- **私人土地叉角羚**：NMDOW 原文「At its May 22, 2018 meeting the New Mexico State Game Commission voted to eliminate the A-PLUS rule」；2019–20 年起改为 OTC 卖私人土地许可（非居民 $410），只在地主的私人契约土地上有效。另有 Ranch-wide Agreement 农场（私人 + 租用公地合为一块，地主拿固定数量授权）。2026–27 年 41、42、47、56–59 单元已限量。\n- **2027–28 年新规**：「All landowners for private-land deer, pronghorn, oryx and Barbary sheep must register their property in person at a Department office to obtain a ranch code. Hunters must now obtain a valid ranch code from a registered landowner to purchase a private-land license for these species.」并且所有私人土地鹿和叉角羚猎号都改为按单元限量。\n- 在私人土地上打猎、设陷阱，任何物种都必须随身带地主书面许可。",
+      "url": "https://wildlife.dgf.nm.gov/hunting/maps/eplus/"
+    },
+    {
+      "id": "hunter-education",
+      "titleZh": "猎人教育：成年人不强制",
+      "summaryZh": "17 岁及以下须有猎人教育号或导师青少年号；成年非居民在新墨西哥大部分地方不需要猎人教育证明，但 WSMR 和 Fort Bliss 的猎不论年龄都要。",
+      "bodyZh": "- 「Before purchasing a Game-Hunting License, all hunters 17 years of age and younger must obtain a Hunter Education number issued by New Mexico or another state or possess a New Mexico mentor-youth number.」外州证书只对 9 岁及以上有效。\n- 导师青少年号（mentor-youth）只能猎鹿、叉角羚、火鸡、西貒和小型猎物，导师须 18 岁以上且有猎人教育证书。\n- **WSMR 和 Fort Bliss（19、28 单元）**：「All hunters, regardless of age, on White Sands Missile Range (WSMR) and Fort Bliss in GMUs 19 and 28 are required to have proof of passing a state-certified Hunter Education course.」导师青少年号不行。报 WSMR 剑羚、大角羊、鹿、叉角羚或 McGregor 猎的成年人也要带证书。\n- 射箭教育不强制。猎毛皮动物须完成 NMDOW 认可的毛皮动物课程；猎美洲狮须完成美洲狮识别课程。",
+      "url": "https://wildlife.dgf.nm.gov/download/2026-2027-new-mexico-hunting-rules-and-info/?wpdmdl=52826"
+    },
+    {
+      "id": "refunds-transfers",
+      "titleZh": "退款、转让、捐赠",
+      "summaryZh": "抽中的许可一般不能退：只有本人去世、重伤或重病、被军队派遣、猎季因自然灾害取消时才可能退款或转让，须在开猎前书面申请。执照和印花一律不退。",
+      "bodyZh": "- **没中**：许可费自动退（刷卡约 10 个工作日，现金 5 月底前寄支票）；申请费、游猎执照和印花不退。\n- **中签后退款**：「The director of NMDOW may grant a refund if the licensee: 1) is deceased; 2) has sustained a severe injury or suffered a life-threatening illness which prevents participation; 3) is deployed by the U.S. military prior to the start of the hunt which prohibits participation; or 4) a hunt is cancelled due to a natural disaster.」须在开猎前书面寄到 Santa Fe 办事处或 special.hunts@dgf.nm.gov，交了不能撤回。\n- **转让**：只限去世、军队派遣或住院 / 刚出院；开猎前 3 天内提出的可能来不及处理。\n- **捐赠**：不能退款的许可可以捐给 NMDOW，由委员会批准的非营利组织转给青少年、居民退伍军人或居民急救人员，捐了不退款。\n- **第四志愿中签不退**，也不能因为不满意改买私人土地许可。\n- 已付款的申请不能修改，只能删除重报；刷卡的许可费马上退，但要重新付申请费。",
+      "url": "https://wildlife.dgf.nm.gov/download/2026-2027-new-mexico-hunting-rules-and-info/?wpdmdl=52826"
+    },
+    {
+      "id": "leftover-otc",
+      "titleZh": "剩余名额和不用抽签的许可",
+      "summaryZh": "新墨西哥没有公开的剩余许可先到先得销售：抽签后剩下的鹿、马鹿名额发给填了第四志愿的人。不想抽签可直接买蛮羊、野山羊（Florida Mountains 以外）、熊、美洲狮、火鸡和私人土地许可。",
+      "bodyZh": "- **剩余名额**：鹿、马鹿的剩余名额在第二轮抽给第四志愿；其他物种没有公开的剩余许可销售。没中的人只能等种群管理猎（第五志愿）的电话。\n- **全州 OTC（非居民也能直接买，须先有游猎执照）**：\n  - 蛮羊 BBY-1-300：全州全年（抽签猎区、WSMR / Fort Bliss 部分、WMA 关闭期除外），$360。\n  - 野山羊：Florida Mountains 以外全州全年（2027–28 手册），不限量，$1,610，但野山羊很少。\n  - 熊：按熊区，8–12 月，$360，达到区内上限的 90% 就关。\n  - 美洲狮：全年，按区限额，$360。\n  - 火鸡：春季 4 月 15 日–5 月 15 日、秋季 9 月和 11 月，$125。\n  - 西貒：19、23–28 单元以外的限量 OTC 猎号，$165（7 月 1 日开卖）。\n- **私人土地（须地主书面许可，2027–28 年起须 ranch code）**：鹿 $385 / $610、叉角羚 $410、剑羚 $1,610、蛮羊 $360，以及凭地主授权的马鹿。\n- **小型猎物**：游猎执照（$90）或 4 天临时执照（$40）即可猎高地鸟和候鸟（另须 HIP、鸭票）。",
+      "url": "https://wildlife.dgf.nm.gov/download/2027-2028-new-mexico-hunting-rules-and-info/?wpdmdl=57416"
+    },
+    {
+      "id": "military-wsmr",
+      "titleZh": "军事区：WSMR、Fort Bliss、McGregor Range",
+      "summaryZh": "剑羚、沙漠大角羊和部分鹿、叉角羚、蛮羊、西貒猎在白沙导弹靶场（WSMR）或 Fort Bliss 上，须付准入费、过安全审查、带猎人教育证明，军方可能临时推迟或取消。",
+      "bodyZh": "- **WSMR（19 单元的一部分）**：按猎人收准入费（剑羚 $185、大角羊 $160、鹿和叉角羚 $60，军人半价），中签后 WSMR 发邮件通知付款，逾期不能打；须过安全背景审查，所有人不论年龄须有猎人教育证明；同行者最多 3 人且须为美国公民，禁止带酒。剑羚终生一次、断角、青少年猎都是 3 天（周五多为报到日）。外国公民可报剑羚终生一次猎，抽中后须有人全程陪同。\n- **Fort Bliss / McGregor Range（28 单元）**：只有抽签猎，猎人和同行者每人 $100 准入费，须登记武器，须穿橙色背心；部分猎号只限军人。\n- **导弹试射**：10、13、18、19、20、28、34 单元的猎可能因试射临时关闭。\n- WSMR 种群管理猎须有 WSMR 安全担保人的授权码，并须是美国公民。\n- 军事区猎人至少穿 144 平方英寸橙色衣物。",
+      "url": "https://wildlife.dgf.nm.gov/download/2026-2027-new-mexico-hunting-rules-and-info/?wpdmdl=52826"
+    },
+    {
+      "id": "public-lands",
+      "titleZh": "公共土地、州信托土地、国家公园",
+      "summaryZh": "林务局和 BLM 土地开放打猎（须栖息地印花）；州信托土地持许可在对应猎季可进；国家公园和国家纪念地关闭（BLM 的 Rio Grande del Norte、Organ Mountains 等除外）；Valles Caldera 只开马鹿和火鸡抽签；只在 WMA 的抽签猎只限居民；部落土地不归州管，须另取部落许可。",
+      "bodyZh": "- **林务局 / BLM**：须有栖息地印花（$10）和 HMAV（$4）。\n- **州信托土地（State Trust Land）**：持有效许可的猎人在对应猎季可进入，最多带 3 名同行者；禁止设陷阱。\n- **国家公园和纪念地**：关闭，例外是 BLM 管理的 Rio Grande del Norte、Prehistoric Trackways、Organ Mountains–Desert Peaks 国家纪念地。\n- **Valles Caldera 国家保护区（6B 单元）**：「All of unit 6B is closed to hunting and trapping, except elk and turkey draw hunts.」须交 $35 特别使用许可费和 $25 门票、参加行前说明会，火器猎须穿 244 平方英寸橙色衣物。\n- **Valle Vidal（55A 单元的一部分）**：鹿、马鹿、熊、火鸡只开抽签，小型猎物关闭。\n- **WMA**：只在 WMA 上的大型猎物、高地鸟和火鸡抽签猎只限居民；非居民只能报 WMA 和其他公共土地同时开放的猎号（手册 p.49）。持许可的猎人在许可猎期内（含大型猎物和火鸡的侦察期）可带最多 3 名同行者进入；车辆只能走开放道路；非狩猎物种在 WMA 上基本禁猎。\n- **印第安部落土地**：1（Navajo Nation）、3（Jicarilla Apache）、11（Zuni Pueblo）、35（Mescalero Apache）单元及其他 pueblo 土地不归 NMDOW 管，州执照在那里无效。手册 p.50：「Hunting on Native American lands is outside the jurisdiction of the NMDOW. Permission must be obtained from the pueblo, tribe or nation that owns the land.」部落自己的狩猎许可另行申请；从部落土地带出的猎物须有部落开的许可或收据证明合法持有。\n- **国家野生动物保护区**：除非联邦规定开放，否则关闭。\n- 进入私人土地须有书面许可；禁止在有人住的房屋 150 码内开枪，水源 300 码内未经同意不能扎营或停车。",
+      "url": "https://wildlife.dgf.nm.gov/download/2026-2027-new-mexico-hunting-rules-and-info/?wpdmdl=52826"
+    },
+    {
+      "id": "methods-technology",
+      "titleZh": "武器、方法与科技限制",
+      "summaryZh": "前装枪猎只能用机械瞄具；大型猎物用 .22 以上中心发火步枪等，禁止全金属被甲弹；禁止用联网相机侦察大型猎物、无人机、诱饵和（多数物种的）电子哨。",
+      "bodyZh": "- **大型猎物合法武器**：.22 口径以上中心发火枪、.45 口径以上前装枪、.410 以上霰弹枪独头弹、弓或十字弓；禁止全金属被甲弹。具体看猎号：XXX-1 任意合法武器、XXX-2 只限弓、XXX-3 前装枪 / 弓 / 十字弓。\n- **前装枪猎只能用机械或觇孔瞄具**：「Scopes, red dots and all other optical sights are prohibited.」\n- **科技**：禁止用手机网络、Wi-Fi 或卫星传输的相机侦察大型猎物；禁止无人机；不能在乘飞机当天打猎。\n- **诱饵**：禁止；撤走诱饵后该地点 10 天内仍算诱饵区。\n- **电子哨**：只允许用于美洲狮、熊、西貒、毛皮动物、非狩猎物种和浅色雁保护令季。\n- **猎犬**：只可用于高地鸟、水禽、毛皮动物、熊和美洲狮（WMA 和 9 月射箭季不行）；追踪受伤的大型猎物可用最多 2 条拴绳的追踪犬。\n- 大型猎物、毛皮动物、高地鸟和火鸡的合法时间为日出前半小时到日落后半小时。",
+      "url": "https://wildlife.dgf.nm.gov/download/2026-2027-new-mexico-hunting-rules-and-info/?wpdmdl=52826"
+    },
+    {
+      "id": "cwd-carcass",
+      "titleZh": "CWD 胴体运输、性别证明和标签",
+      "summaryZh": "在 19、28、29、34 单元打到的鹿科动物，只有去骨肉、清理干净的头骨片等部位可以带出该单元。大型猎物须挂胴体标签或用电子标签。",
+      "bodyZh": "- **CWD（慢性消耗病）**：19、28、29、34 单元（2026–27 年新增 29）是 CWD 控制区，在那里打到的鹿、马鹿只有这些部分可以带出单元：切好包装的肉、不带头和脊柱的四分体、去骨肉、不带头的皮、用漂白水泡过并清理干净的带角头骨片、干净的角、上犬齿、做好的标本。整只或带头的只能送到本单元内的屠宰场或标本师；这几个单元的鹿、马鹿头须在单元内送检。\n- **带回加州**：加州对所有外州鹿科猎物另有进口限制（只允许去骨肉、不带头的皮、干净头骨片和角等，入境后 24 小时内申报），见本站加州页的 CWD 规则。\n- **标签**：打到后马上在胴体标签上打孔并挂好；选了电子标签的须在手机上完成。熊和美洲狮须在 5 天内带头骨（未冷冻、嘴撑开）和皮去挂毛皮标签，交出前臼齿。大角羊公羊角须在 10 天内或离开新墨西哥前封签。\n- **证明性别**：除西貒外，所有猎物在运到食用或冷藏地点之前都要保留性别证明：雄性蛮羊、大角羊、鹿、马鹿、野山羊、剑羚、叉角羚的角须连在头骨或头骨片上；母兽须带头皮和双耳，或有外生殖器自然连在一条腿上；熊和美洲狮的外生殖器须连在皮上。\n- **新世界螺旋蝇（New World Screwworm）**：2027–28 年手册提醒新墨西哥已发现，处理胴体时注意。",
+      "url": "https://wildlife.dgf.nm.gov/download/2026-2027-new-mexico-hunting-rules-and-info/?wpdmdl=52826"
+    },
+    {
+      "id": "harvest-reporting",
+      "titleZh": "收获报告（不报就不能抽签）",
+      "summaryZh": "蛮羊、鹿、马鹿、野山羊、西貒、剑羚、叉角羚、火鸡和设陷阱执照都须报，不管去没去打。",
+      "bodyZh": "- 鹿、马鹿、叉角羚、火鸡：2027 年 2 月 15 日前免费报（网上或电话 1-888-248-6866），之后到 3 月 17 日补报收 $8。\n- 蛮羊、野山羊、西貒、剑羚、设陷阱执照：4 月 7 日前。\n- 种群管理猎在 1 月 31 日后结束的：4 月 7 日前。\n- 「Failure to report by the deadline(s) will result in rejection of all draw applications.」保存好确认号。\n- 沙丘鹤抽签许可须在猎期结束后 5 天内交收获问卷（MRGV 还要到检查站）。",
+      "url": "https://wildlife.dgf.nm.gov/download/2027-2028-new-mexico-hunting-rules-and-info/?wpdmdl=57416"
+    },
+    {
+      "id": "small-game-migratory",
+      "titleZh": "小型猎物和候鸟",
+      "summaryZh": "高地鸟、松鼠只要游猎执照；候鸟另须 HIP（免费），水禽 16 岁以上须联邦鸭票；斑尾鸽、东部沙丘鹤、浅色雁保护令须各自的免费许可。",
+      "bodyZh": "- **执照**：非居民 $90 游猎执照或 $40 的 4 天临时执照，加 $4 HMAV，林务局 / BLM 土地加 $10 栖息地印花。\n- **高地鸟（2026–27）**：鹌鹑（鳞斑鹑、黑腹翎鹑、山齿鹑、蒙特祖玛鹑）11 月 15 日–2 月 15 日，合计每日 15 只；蓝镰翅鸡 9 月 1 日–12 月 31 日；雉鸡全州 12 月 10–13 日；松鼠 9 月 1 日–12 月 31 日；灰斑鸠全年不限量。\n- **候鸟**：新墨西哥分中部候鸟线（大陆分水岭以东）和太平洋候鸟线（以西），各再以 I-40 分南北区。鸽鸠以 I-40 / US 54 分南北区。具体见各物种页。\n- **沙丘鹤**：东部 7 县（Chaves、Curry、De Baca、Eddy、Lea、Quay、Roosevelt）免费许可即可；Estancia Valley、Middle Rio Grande Valley、西南部须抽签（8 月截止）。不需要鸭票。\n- **无毒弹**：用霰弹枪猎鸭雁、骨顶、水鸡、沙锥、索拉秧鸡、弗吉尼亚秧鸡和沙丘鹤抽签猎时必须只带无毒弹；在 Bernardo、La Joya、W.S. Huey WMA 猎高地鸟和所有候鸟也须用；国家野生动物保护区一律无毒弹。鸽鸠、斑尾鸽、东部沙丘鹤和其他地方的高地鸟不强制。霰弹枪最多装 3 发。\n- 新墨西哥禁止猎天鹅。",
+      "url": "https://wildlife.dgf.nm.gov/download/2026-2027-new-mexico-migratory-game-bird-hunting-rules-and-info/?wpdmdl=55779"
+    },
+    {
+      "id": "predators-nongame",
+      "titleZh": "郊狼、臭鼬等非狩猎物种和毛皮动物",
+      "summaryZh": "郊狼、臭鼬、兔、草原犬鼠、地松鼠、豪猪、喜马拉雅塔尔羊是非狩猎物种，全年不限量；非居民须有 $65 非狩猎物种执照或游猎执照。毛皮动物须设陷阱执照和课程，公共土地禁止设陷阱。",
+      "bodyZh": "- **非狩猎物种**：「Nongame species include prairie dogs, ground squirrels, Himalayan tahr, porcupine, rabbits, coyotes and skunks.」没有关闭季和限额；居民不需要执照，非居民须有非居民非狩猎物种执照（$65）或非居民游猎执照。WMA 上基本禁止（Water Canyon WMA 1–3 月、草原松鸡 WMA 11 月 1 日–3 月 15 日除外）。不经许可不能用灯光夜猎。Hidalgo 县一带的白腹长耳大野兔（white-sided jackrabbit）受保护。\n- **野猪**：「anyone may hunt feral hogs year-round without a license.」须遵守私人土地许可、禁止用灯光、房屋 150 码等一般规定；别和受保护的西貒混淆。\n- **毛皮动物**：獾、短尾猫、狐、环尾猫、鼬 11 月 1 日–3 月 15 日；河狸、麝鼠 4 月和 11 月 1 日–3 月 31 日；浣熊 4 月 1 日–5 月 15 日和 9 月 1 日–3 月 31 日；河狸鼠全年。没有限额。须设陷阱执照（非居民 $500）和毛皮动物课程。「It is illegal to set a trap or snare on public lands.」\n- **两爬**：按 NMDOW 局长两爬名单的每执照年限额，非居民须持非居民狩猎执照。",
+      "url": "https://wildlife.dgf.nm.gov/download/2026-2027-new-mexico-hunting-rules-and-info/?wpdmdl=52826"
+    },
+    {
+      "id": "prohibited-species",
+      "titleZh": "不能猎的物种",
+      "summaryZh": "水貂、河獭、黑足鼬、貂、墨西哥狼、加拿大猞猁、长鼻浣熊没有开放季；乌鸦、渡鸦、猛禽、鸣禽受保护；天鹅不能猎；部分两爬（如莫哈维响尾蛇）限额为零。",
+      "bodyZh": "- 「There is no open season to hunt or trap mink, river otter, black-footed ferret, marten, Mexican wolf, lynx or coatimundi.」误捕须立即放生。\n- **墨西哥灰狼**：联邦和州保护物种，西南部（Gila 一带）有分布；手册 p.141 有和郊狼的区分方法。\n- **受保护鸟类**：「Game-Hunting licenses do not allow hunting for protected birds for which there is no season, including eagles, hawks, falcons, owls, vultures, crows, ravens and all songbirds.」不受保护的鸟只有紫翅椋鸟、原鸽、家麻雀（非居民须有新墨西哥狩猎执照）。\n- **天鹅**：「Hunting swans in New Mexico is not allowed.」\n- **两爬**：NMDOW 局长名单上标「Zero」的物种（州 / 联邦受威胁或濒危物种和 SGCN）不能捕取，如莫哈维响尾蛇、西部侏儒响尾蛇（western massasauga）、新墨西哥岭鼻响尾蛇、锦龟、光滑鳖、Rio Grande 豹蛙等。\n- 打到带项圈或耳标的动物是合法的。",
+      "url": "https://wildlife.dgf.nm.gov/download/2026-2027-new-mexico-hunting-rules-and-info/?wpdmdl=52826"
+    },
+    {
+      "id": "nonresident-tips",
+      "titleZh": "给非居民的建议",
+      "summaryZh": "热门猎号对非居民几乎是零机会，选名额多（20 张以上）的猎号、填满三个志愿并加第四志愿；或者直接买蛮羊、熊、美洲狮、火鸡和私人土地许可。",
+      "bodyZh": "- **先看名额**：居民先保证至少 84%，2026 年实际：10 张的猎号非居民 0 张、15 张 1 张、20 张 1 张、25 张 1–2 张、30 张 1 张；向导池 5 张以下 0 张、7–15 张 1 张。再看往年中签报告里非居民第一志愿申请人数，算 1–2 张名额对几百个申请人的概率。\n- **三个志愿都填**，第二、第三志愿选冷门猎号（序号排在前面的人会用第二志愿拿走名额）；鹿和马鹿加第四志愿。\n- **花费**：非居民马鹿申请时要先垫 $773–$998 许可费 + $90 执照 + $4 HMAV + $13 申请费（实际包含在许可费里）；没中退许可费，执照和 HMAV 一年内还能用来猎小型猎物。\n- **向导池**值不值：10% 池的竞争者包括签了向导的居民，热门猎号同样很难；签合同前问清楚没中怎么办、合同是否跨年。\n- **不抽签的选择**：蛮羊（全州 OTC、全年）、Florida Mountains 以外的野山羊、熊、美洲狮、春季火鸡、限量 OTC 西貒、私人土地鹿 / 叉角羚 / 剑羚 / 马鹿（须找地主）。\n- **白沙导弹靶场剑羚**：非居民 $1,623 + $185 准入费，终生一次，2026 年 ORX-1-100 的 70 张里非居民 4 张、向导池 7 张。\n- 新墨西哥执照年从 4 月 1 日开始，与抽签年对应：2027 年 3 月抽签的猎季是 2027 年 4 月到 2028 年 3 月。",
+      "url": "https://wildlife.dgf.nm.gov/hunting/applications-and-draw-information/how-new-mexico-draw-works/"
+    }
+  ],
+  "sources": [
+    {
+      "label": "NMDOW 2027–2028 New Mexico Hunting Rules and Information（v12.11.26，2026 年 12 月发布；新变化 p.6、7 月 1 日开卖 p.7、重要日期 p.10、费用 p.16–17、抽签规则与名额 p.18、种群管理猎 p.42–43）",
+      "url": "https://wildlife.dgf.nm.gov/download/2027-2028-new-mexico-hunting-rules-and-info/?wpdmdl=57416",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "NMDOW 2026–2027 New Mexico Hunting Rules and Information（v08.11.26；新变化 p.6–7、执照要求 p.12–14、居民资格 p.15、非狩猎物种与受保护鸟类 p.15、费用 p.16–17、抽签规则与名额 p.18、猎人教育 p.23–24、退款 / 转让 / 捐赠 p.27、武器与方法 p.28–37、公共土地 / 军事区 p.44–50、各物种章节 p.53–131、毛皮动物 p.132–140）",
+      "url": "https://wildlife.dgf.nm.gov/download/2026-2027-new-mexico-hunting-rules-and-info/?wpdmdl=52826",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "NMDOW 2027–2028 Draw Licenses and Fees（抽签许可费、申请费）",
+      "url": "https://wildlife.dgf.nm.gov/download/2027-2028-draw-licenses-and-fees/?wpdmdl=57207",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "NMDOW 2027–2028 Over-the-Counter (OTC) License Fees",
+      "url": "https://wildlife.dgf.nm.gov/download/2027-2028-over-the-counter-otc-license-fees/?wpdmdl=57206",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "NMDOW 2026–2027 Draw Licenses and Fees",
+      "url": "https://wildlife.dgf.nm.gov/download/draw-licenses-and-fees/?wpdmdl=53903",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "NMDOW 2026–2027 Over-the-Counter (OTC) License Fees",
+      "url": "https://wildlife.dgf.nm.gov/download/04-over-the-counter-otc-license-fees/?wpdmdl=52835",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "NMDOW 2026–2027 New Mexico Migratory Game Bird Rules and Information（鸽鸠 p.4、WMA 开放日 p.5、沙丘鹤 p.6–7、中部候鸟线 p.7–8、太平洋候鸟线 p.8–9、免费许可 p.17）",
+      "url": "https://wildlife.dgf.nm.gov/download/2026-2027-new-mexico-migratory-game-bird-hunting-rules-and-info/?wpdmdl=55779",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "NMDOW：How the New Mexico Draw Works（84 / 10 / 6 名额、随机排号、第四志愿、估算中签率）",
+      "url": "https://wildlife.dgf.nm.gov/hunting/applications-and-draw-information/how-new-mexico-draw-works/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "NMDOW：Big-Game and Draw Hunts（申请方法、组队 attach code、删除重报、2026 年重要日期）",
+      "url": "https://wildlife.dgf.nm.gov/hunting/applications-and-draw-information/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "NMDOW：Guide & Outfitter Information（注册向导名单、10% 池合同要求）",
+      "url": "https://wildlife.dgf.nm.gov/hunting/guide-outfitter-information/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "NMSA 1978 §17-3-16 Special hunt licenses; drawing; allocation（NMDOW 网站上的条文 PDF：84 / 10 / 6、四舍五入、高需求猎、母马鹿和 WMA 只限居民、New Mexico outfitter 定义）",
+      "url": "https://wildlife.dgf.nm.gov/download/nm-state-statute-17_3_16-nmsa/?wpdmdl=44348",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "19.30.8 NMAC Guides and Outfitters（NMDOW 网站上的条文 PDF；19.30.8.12 特别抽签池合同、陪同 2 天）",
+      "url": "https://wildlife.dgf.nm.gov/download/guide-outfitter-regulation-19_30_8-nmac/?wpdmdl=44344",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "NMDOW：Elk Private Land Use System (EPLUS)（主区 / 特别区 / 次区、授权、费用）",
+      "url": "https://wildlife.dgf.nm.gov/hunting/maps/eplus/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "NMDOW：Pronghorn Private Lands（2018 年取消 A-PLUS、私人土地 OTC 许可、Ranch-wide Agreement）",
+      "url": "https://wildlife.dgf.nm.gov/hunting/maps/pronghorn-private-lands/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "NMDOW 2026 Big Game Drawing Odds Complete Report（xlsx；按猎号列申请人和中签人：居民 / 非居民 / 向导池）",
+      "url": "https://wildlife.dgf.nm.gov/download/2026-big-game-drawing-odds-complete-report/?wpdmdl=56113",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "NMDOW 2026 Bear and Turkey Draw Odds Report（xlsx）",
+      "url": "https://wildlife.dgf.nm.gov/download/2026-bear-and-turkey-draw-odds-report/?wpdmdl=55353",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "NMDOW 2025–26 Pheasant and Sandhill Crane Drawing Odds Report（xlsx）",
+      "url": "https://wildlife.dgf.nm.gov/download/2025-26-pheasant-and-sandhill-crane-drawing-odds-report/?wpdmdl=55365",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "NMDOW：Enhancement Hunts（拍卖 / 抽奖许可）",
+      "url": "https://wildlife.dgf.nm.gov/hunting/applications-and-draw-information/enhancement-hunts/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "NMDOW Director’s Amphibian & Reptile List（2026 年 6 月修订；各两爬物种每执照年限额、合法捕取方法、非居民执照要求）",
+      "url": "https://wildlife.dgf.nm.gov/download/amphibian-reptile-collection-information-limits/?wpdmdl=44383",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "verifiedAt": "2026-12-19"
+}

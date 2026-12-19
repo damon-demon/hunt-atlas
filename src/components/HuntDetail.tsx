@@ -33,11 +33,12 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, pool, 
     !!x && (x.weighting === 'squared-points' || (x.byPoints?.length ?? 0) > 0 || x.minPointsDrawn !== undefined || x.preferenceShare !== undefined);
   const pointsDraw = !!d && (byPointsDraw(d) || (!d.applicants && [h.draw, h.drawNonresident].some(byPointsDraw)));
   const usesPoints = !!d && (weighted || pointsDraw);
-  // Shared drawing with a nonresident cap (e.g. Idaho): tags are the hunt's total, the pool's own number is drawn.
+  // Shared drawing with a nonresident cap (Idaho): both pools carry the hunt's total; elsewhere tags are the pool's own licenses.
+  const sharedTags = h.draw?.tags !== undefined && h.draw.tags === h.drawNonresident?.tags;
   const counts = !d
     ? ''
     : split && d.drawn !== undefined && d.preferenceShare === undefined
-      ? `${d.year} 年${who} ${num(d.applicants)} 份申请、抽中 ${num(d.drawn)} 人${d.tags !== undefined ? `（全狩猎 ${num(d.tags)} 个名额）` : ''}`
+      ? `${d.year} 年${who} ${num(d.applicants)} 份申请、抽中 ${num(d.drawn)} 人${d.tags !== undefined ? (sharedTags ? `（全狩猎 ${num(d.tags)} 个名额）` : `（本池 ${num(d.tags)} 张）`) : ''}`
       : `${d.year} 年${d.applicants !== undefined ? ` ${num(d.applicants)} 份申请` : ''}${d.tags !== undefined ? `、${num(d.tags)} 个名额` : ''}`;
 
   return (
@@ -51,6 +52,7 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, pool, 
         <div className="tag-body">
           <h2 id="detail-title">{h.nameZh ?? h.name}</h2>
           <p className="tag-en">{h.name}</p>
+          {h.huntCodeNext && <p className="tag-en">{h.huntCodeNext.season} 季起代码改为 <b>{h.huntCodeNext.code}</b>，申请时用新代码</p>}
           {(h.residentOnly || h.nonresidentOnly || h.nonresidentGuideRequired || h.privateLandOnly) && (
             <p className="tag-flags">
               {h.residentOnly && <span className="chip stop">仅限本州居民</span>}

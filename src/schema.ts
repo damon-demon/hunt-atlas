@@ -159,6 +159,7 @@ export const huntSchema = z
     zoneLayer: z.string().optional(),
     zoneIds: z.array(z.string()),
     huntCode: z.string().optional(),
+    huntCodeNext: z.object({ code: z.string(), season: z.string() }).optional(),
     pointPool: z.string().regex(/^[a-z0-9-]+$/).optional(),
     name: z.string(),
     nameZh: z.string().optional(),
