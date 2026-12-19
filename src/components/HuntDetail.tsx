@@ -1,9 +1,10 @@
 import type { Business, Hunt } from '../types';
-import { SHRINK_K, type ScoredHunt } from '../lib/scoring';
+import { accessFor, SHRINK_K, type ScoredHunt } from '../lib/scoring';
 import { accessZh, huntLabel, num, pct, scoreColor, weaponZh } from '../lib/format';
 import { plannerActions, usePlanner } from '../lib/planner';
 import { PointsChart } from './PointsChart';
 import { CreepPanel } from './CreepPanel';
+import { LotteryPanel } from './LotteryPanel';
 import { Nearby } from './Nearby';
 import { Sources } from './bits';
 
@@ -22,13 +23,19 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, pool, 
   const h = s.hunt;
   const wished = planner.wishlist.includes(h.id);
   const d = s.draw; // numbers for your residency
+  const access = accessFor(h, s.residency); // how you (this residency) get the tag
   const split = !!h.drawNonresident || h.draw?.pool === 'resident';
   const who = s.residency === 'nonresident' ? '外州' : '居民';
   const weighted = !!d?.weighting;
   // Points matter if either residency's table is by points (a nonresident table may be empty when nobody applied).
   const pointsDraw = [h.draw, h.drawNonresident].some((x) => x && (x.weighting === 'squared-points' || (x.byPoints?.length ?? 0) > 0 || x.minPointsDrawn !== undefined));
   const usesPoints = !!d && (weighted || pointsDraw);
-  const counts = d ? `${d.year} 年${d.applicants !== undefined ? ` ${num(d.applicants)} 份申请` : ''}${d.tags !== undefined ? `、${num(d.tags)} 个名额` : ''}` : '';
+  // Shared drawing with a nonresident cap (e.g. Idaho): tags are the hunt's total, the pool's own number is drawn.
+  const counts = !d
+    ? ''
+    : split && d.drawn !== undefined && d.preferenceShare === undefined
+      ? `${d.year} 年${who} ${num(d.applicants)} 份申请、抽中 ${num(d.drawn)} 人${d.tags !== undefined ? `（全狩猎 ${num(d.tags)} 个名额）` : ''}`
+      : `${d.year} 年${d.applicants !== undefined ? ` ${num(d.applicants)} 份申请` : ''}${d.tags !== undefined ? `、${num(d.tags)} 个名额` : ''}`;
 
   return (
     <article className="detail" aria-labelledby="detail-title">
@@ -48,7 +55,7 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, pool, 
             </p>
           )}
           <dl className="tag-facts">
-            <div><dt>方式</dt><dd>{weaponZh[h.weapon]} · {accessZh[h.access]}</dd></div>
+            <div><dt>方式</dt><dd>{weaponZh[h.weapon]} · {accessZh[access]}</dd></div>
             {h.sexZh && <div><dt>猎物</dt><dd>{h.sexZh}</dd></div>}
             {h.seasonZh && <div><dt>季节</dt><dd>{h.seasonZh}</dd></div>}
             {(h.quota ?? d?.tags) !== undefined && <div><dt>名额</dt><dd>{num(h.quota ?? d?.tags)}{h.nonresidentQuota !== undefined ? `（外州 ${h.nonresidentQuota}）` : ''}</dd></div>}
@@ -66,10 +73,10 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, pool, 
 
       <div className="metrics">
         <div className="metric">
-          <span className="m-label">你的抽中概率{split && h.access === 'draw' ? `（${who}）` : ''}</span>
+          <span className="m-label">你的抽中概率{split && access === 'draw' ? `（${who}）` : ''}</span>
           <b className="m-val">{pct(s.raw.odds, s.raw.odds !== undefined && s.raw.odds < 0.1 ? 1 : 0)}</b>
           <span className="m-note">
-            {h.access !== 'draw'
+            {access !== 'draw'
               ? '不用抽签'
               : !d
                 ? split ? `没有${who}的抽签数据` : '暂无抽签数据'
@@ -113,7 +120,8 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, pool, 
       </div>
 
       {d?.byPoints && d.byPoints.length > 0 && <PointsChart draw={d} myPoints={points} />}
-      {d && h.access === 'draw' && usesPoints && d.weighting !== 'points' && <CreepPanel hunt={h} points={points ?? 0} residency={s.residency} pool={pool} />}
+      {d && access === 'draw' && usesPoints && d.weighting !== 'points' && <CreepPanel hunt={h} points={points ?? 0} residency={s.residency} pool={pool} />}
+      {d && access === 'draw' && !usesPoints && d.preferenceShare === undefined && <LotteryPanel hunt={h} residency={s.residency} />}
       {d?.noteZh && <p className="note">{d.noteZh}</p>}
       {h.harvest?.noteZh && <p className="note">{h.harvest.noteZh}</p>}
       {h.publicLandZh && (

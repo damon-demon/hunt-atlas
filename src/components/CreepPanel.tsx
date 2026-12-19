@@ -1,23 +1,13 @@
-import { useEffect, useMemo, useState } from 'react';
-import type { DrawHistory, DrawStats, Hunt } from '../types';
-import { loadDrawHistory } from '../data';
-import { drawFor, pointKey, type Residency } from '../lib/scoring';
+import { useMemo, useState } from 'react';
+import type { Hunt } from '../types';
+import { seriesFor, useHistory, type History } from '../lib/history';
+import { accessFor, drawFor, pointKey, type Residency } from '../lib/scoring';
 import { fitCreep, fitDrift, observedCutoff, pooledModel, projectYears, projectYearsDrift, type CreepModel, type DriftModel } from '../lib/creep';
 import { pct } from '../lib/format';
 
 const CUT = '#2A6FB0';
 const ME = '#E8590C';
 const YEARS = 10;
-
-type History = Map<string, DrawHistory>;
-
-/** Past years + current drawing for the applicant's residency (nonresident history only where it's kept apart). */
-function seriesFor(h: Hunt, hist: History, residency: Residency): DrawStats[] {
-  const cur = drawFor(h, residency);
-  const past = hist.get(h.id);
-  const years = cur && cur === h.drawNonresident ? (past?.yearsNonresident ?? []) : (past?.years ?? []);
-  return [...years, ...(cur ? [cur] : [])];
-}
 
 type Forecast = { kind: 'fit'; m: CreepModel } | { kind: 'drift'; m: DriftModel; trend: Residency };
 
@@ -42,21 +32,6 @@ function modelFor(h: Hunt, hist: History, residency: Residency, pool: Hunt[]): F
   const others = same.filter((x) => x.id !== h.id && hist.has(x.id)).map((x) => seriesFor(x, hist, residency));
   const m = pooledModel(cur, others);
   return m && { kind: 'fit', m };
-}
-
-function useHistory(state: string, speciesId: string): History | undefined {
-  const key = `${state}:${speciesId}`;
-  const [hist, setHist] = useState<{ key: string; map: History }>();
-  useEffect(() => {
-    let live = true;
-    loadDrawHistory(state, speciesId).then((map) => {
-      if (live) setHist({ key, map });
-    });
-    return () => {
-      live = false;
-    };
-  }, [state, speciesId, key]);
-  return hist?.key === key ? hist.map : undefined;
 }
 
 const histCutoff = observedCutoff;
@@ -123,7 +98,7 @@ export function CreepPanel({ hunt, points, residency, pool }: Props) {
   const hist = useHistory(hunt.state, hunt.speciesIds[0]);
   const model = useMemo(() => (hist ? modelFor(hunt, hist, residency, pool) : undefined), [hunt, hist, residency, pool]);
   const d = drawFor(hunt, residency);
-  if (!d || hunt.access !== 'draw') return null;
+  if (!d || accessFor(hunt, residency) !== 'draw') return null;
   const weighted = d.weighting === 'squared-points';
   if (!hist) {
     return (

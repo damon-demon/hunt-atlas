@@ -85,10 +85,56 @@ function huntIndex(): Plugin {
   };
 }
 
+/**
+ * `virtual:state-index` → default StateSummary[]: what pages need before a state's files load (names, map view, deadlines,
+ * one-line species summaries). Full state.json / species*.json files are lazy-loaded per state.
+ */
+function stateIndex(): Plugin {
+  const id = 'virtual:state-index';
+  const resolved = '\0' + id;
+  const dir = resolve(import.meta.dirname, 'src/data/states');
+  const isStateFile = (f: string) => /\/states\/[a-z]{2}\/(state|species[^/]*)\.json$/.test(f);
+  return {
+    name: 'state-index',
+    resolveId: (x) => (x === id ? resolved : undefined),
+    load(x) {
+      if (x !== resolved) return;
+      const out: unknown[] = [];
+      for (const st of readdirSync(dir).sort()) {
+        const sdir = join(dir, st);
+        const info = join(sdir, 'state.json');
+        if (!/^[a-z]{2}$/.test(st) || !existsSync(info)) continue;
+        this.addWatchFile(info);
+        const s = JSON.parse(readFileSync(info, 'utf8'));
+        const species: unknown[] = [];
+        for (const f of readdirSync(sdir).filter((f) => /^species.*\.json$/.test(f)).sort()) {
+          const path = join(sdir, f);
+          this.addWatchFile(path);
+          for (const x of JSON.parse(readFileSync(path, 'utf8')))
+            species.push({ speciesId: x.speciesId, status: x.status, access: x.access, summaryZh: x.summaryZh, zoneLayer: x.zoneLayer, residentOnly: x.residentOnly });
+        }
+        const { code, nameZh, nameEn, agency, licenseYear, center, zoom, mapNoteZh, deadlines } = s;
+        out.push({ code, nameZh, nameEn, agency, licenseYear, center, zoom, mapNoteZh, deadlines, species });
+      }
+      return `export default ${JSON.stringify(out)};`;
+    },
+    configureServer(server) {
+      const onChange = (file: string) => {
+        if (!isStateFile(file)) return;
+        const mod = server.moduleGraph.getModuleById(resolved);
+        if (mod) server.moduleGraph.invalidateModule(mod);
+        server.ws.send({ type: 'full-reload' });
+      };
+      server.watcher.on('add', onChange);
+      server.watcher.on('unlink', onChange);
+    },
+  };
+}
+
 // base './' so the build works under any GitHub Pages sub-path (HashRouter handles routing).
 export default defineConfig({
   base: './',
-  plugins: [react(), eatingRatings(), huntIndex()],
+  plugins: [react(), eatingRatings(), huntIndex(), stateIndex()],
   test: {
     environment: 'node',
   },

@@ -13,3 +13,9 @@ declare module 'virtual:hunt-index' {
   /** { './states/wa/hunts-deer.json': species ids in that file } */
   export const files: Record<string, string[]>;
 }
+
+declare module 'virtual:state-index' {
+  /** Per state: names, map view, deadlines and one-line species summaries (built from src/data/states/<code>/ by vite.config.ts). */
+  const index: import('./types').StateSummary[];
+  export default index;
+}

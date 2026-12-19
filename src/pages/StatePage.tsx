@@ -1,7 +1,8 @@
 import { useState } from 'react';
 import { Link, useParams } from 'react-router';
 import { usePlanner } from '../lib/planner';
-import { businesses, categories, speciesById, stateByCode, stateSpecies, states } from '../data';
+import { businesses, categories, speciesById, stateByCode, states } from '../data';
+import { useStateFull } from '../lib/useStateFull';
 import type { BusinessType, Fee, FeeGroup } from '../types';
 import { Markdown } from '../components/Markdown';
 import { Chip, Empty, Sources } from '../components/bits';
@@ -42,7 +43,8 @@ function FeeRow({ f }: { f: Fee }) {
 export function StatePage() {
   const { code: raw = '' } = useParams();
   const code = raw.toUpperCase();
-  const st = stateByCode.get(code);
+  const known = stateByCode.has(code);
+  const full = useStateFull(code);
   const [btype, setBtype] = useState<BusinessType | 'all'>('all');
   const home = usePlanner().homeState;
   // Home state first, then the rest by English name.
@@ -56,14 +58,22 @@ export function StatePage() {
       ))}
     </nav>
   );
-  if (!st)
+  if (!known)
     return (
       <Empty title={`还没有收录 ${code}`}>
         已收录：{tabs}
       </Empty>
     );
+  if (!full)
+    return (
+      <article className="statep">
+        {tabs}
+        <p className="note">正在载入州规则…</p>
+      </article>
+    );
 
-  const list = [...(stateSpecies.get(code)?.values() ?? [])];
+  const st = full.info;
+  const list = [...full.species.values()];
   const biz = businesses.filter((b) => b.id.startsWith(`${code.toLowerCase()}-`) && (btype === 'all' || b.type === btype));
   const deadlines = [...st.deadlines].sort((a, b) => a.date.localeCompare(b.date));
   const base = st.licenses.find((f) => f.required);

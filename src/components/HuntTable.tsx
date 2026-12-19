@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import type { ScoredHunt } from '../lib/scoring';
+import { accessFor, type ScoredHunt } from '../lib/scoring';
 import { accessZh, huntLabel, isLongLabel, num, pct, scoreColor, weaponZh } from '../lib/format';
 
 type SortKey = 'score' | 'odds' | 'success' | 'quality' | 'quota' | 'applicants' | 'code';
@@ -71,7 +71,7 @@ export function HuntTable({ rows, selectedId, onSelect }: { rows: ScoredHunt[]; 
                   <span>
                     {s.hunt.nameZh ?? s.hunt.name}
                     <small>
-                      {weaponZh[s.hunt.weapon]} · {accessZh[s.hunt.access]}
+                      {weaponZh[s.hunt.weapon]} · {accessZh[accessFor(s.hunt, s.residency)]}
                       {s.hunt.sexZh ? ` · ${s.hunt.sexZh}` : ''}
                       {s.hunt.residentOnly ? ' · 仅限居民' : ''}
                       {s.hunt.nonresidentGuideRequired ? ' · 外州须雇向导' : ''}

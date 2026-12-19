@@ -4,6 +4,11 @@ import { levelOdds, rateAt } from './creep';
 export type Residency = 'resident' | 'nonresident';
 
 /** The drawing numbers that apply to an applicant of this residency (undefined: none published for them). */
+/** How someone of this residency gets the tag (residents: `access`; nonresidents: `accessNonresident` when set). */
+export function accessFor(hunt: Pick<Hunt, 'access' | 'accessNonresident'>, residency: Residency): Hunt['access'] {
+  return residency === 'nonresident' ? (hunt.accessNonresident ?? hunt.access) : hunt.access;
+}
+
 export function drawFor(hunt: Pick<Hunt, 'draw' | 'drawNonresident'>, residency: Residency): DrawStats | undefined {
   if (residency === 'nonresident') return hunt.drawNonresident ?? (hunt.draw?.pool === 'resident' ? undefined : hunt.draw);
   return hunt.draw?.pool === 'nonresident' ? undefined : hunt.draw;
@@ -28,7 +33,7 @@ const clamp01 = (n: number) => Math.max(0, Math.min(1, n));
 /** Draws where the points you enter change the estimate (not pure lotteries, not points-weighted draws with no published formula). */
 export function pointsMatter(hunt: Hunt): boolean {
   return (
-    hunt.access === 'draw' &&
+    (hunt.access === 'draw' || hunt.accessNonresident === 'draw') &&
     [hunt.draw, hunt.drawNonresident].some((d) => d && d.weighting !== 'points' && (d.weighting || (d.byPoints?.length ?? 0) > 0 || d.minPointsDrawn !== undefined))
   );
 }
@@ -43,8 +48,9 @@ export function pointsMatter(hunt: Hunt): boolean {
  */
 export function estimateDrawOdds(hunt: Hunt, points: number | undefined, residency: Residency = 'resident'): number | undefined {
   if (hunt.residentOnly && residency === 'nonresident') return 0; // closed to nonresidents
-  if (hunt.access === 'otc' || hunt.access === 'otc-quota') return 1;
-  if (hunt.access !== 'draw') return undefined; // auction/raffle, landowner: not something odds describe
+  const access = accessFor(hunt, residency);
+  if (access === 'otc' || access === 'otc-quota') return 1;
+  if (access !== 'draw') return undefined; // auction/raffle, landowner: not something odds describe
   const d = drawFor(hunt, residency);
   if (!d) return undefined;
   const p = points ?? 0;
@@ -77,6 +83,9 @@ export function estimateDrawOdds(hunt: Hunt, points: number | undefined, residen
   }
 
   if (d.minPointsDrawn !== undefined && p > d.minPointsDrawn) return 1;
+  // Pure lottery with an official drawn count: that pool's realized rate. Where residents and nonresidents share one
+  // drawing (only a cap on nonresidents, e.g. Idaho), `tags` is the hunt's total and would overstate a pool's odds.
+  if (d.preferenceShare === undefined && d.drawn !== undefined && d.applicants) return clamp01(d.drawn / d.applicants);
   if (d.tags !== undefined && d.applicants) {
     const randomTags = d.preferenceShare !== undefined ? d.tags * (1 - d.preferenceShare) : d.tags;
     return clamp01(randomTags / d.applicants);

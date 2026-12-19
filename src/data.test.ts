@@ -11,6 +11,9 @@ const hunts = Object.values(huntMods).flatMap((m) => m.default);
 const drawHistoryMods = import.meta.glob('./data/states/*/draw-history*.json', { eager: true }) as Record<string, { default: DrawHistory[] }>;
 const stateNoteMods = import.meta.glob('./data/state-notes/*.json', { eager: true }) as Record<string, { default: SpeciesStateNotes }>;
 const eatingMods = import.meta.glob('./data/eating/*.json', { eager: true }) as Record<string, { default: Eating }>;
+// State files are lazy in the app (a build-time index covers what pages need first).
+const stateMods = import.meta.glob('./data/states/*/state.json', { eager: true }) as Record<string, { default: unknown }>;
+const stateSpeciesMods = import.meta.glob('./data/states/*/species*.json', { eager: true }) as Record<string, { default: { speciesId: string }[] }>;
 const drawHistory = new Map(Object.values(drawHistoryMods).flatMap((m) => m.default).map((h) => [h.huntId, h] as const));
 import { files as huntFileSpecies } from 'virtual:hunt-index';
 import { pointsMatter } from './lib/scoring';
@@ -30,8 +33,8 @@ function checkFiles<T>(mods: Record<string, { default: T }>, schema: ZodType, is
 describe('data files match schema', () => {
   it('categories', () => expect(checkFiles(rawModules.categoryMods, categorySchema, true)).toEqual([]));
   it('species', () => expect(checkFiles(rawModules.speciesMods, speciesSchema, false)).toEqual([]));
-  it('state info', () => expect(checkFiles(rawModules.stateMods, stateInfoSchema, false)).toEqual([]));
-  it('state species', () => expect(checkFiles(rawModules.stateSpeciesMods, stateSpeciesSchema, true)).toEqual([]));
+  it('state info', () => expect(checkFiles(stateMods, stateInfoSchema, false)).toEqual([]));
+  it('state species', () => expect(checkFiles(stateSpeciesMods, stateSpeciesSchema, true)).toEqual([]));
   it('hunts', () => expect(checkFiles(huntMods, huntSchema, true)).toEqual([]));
   it('businesses', () => expect(checkFiles(rawModules.businessMods, businessSchema, true)).toEqual([]));
   it('state notes', () => expect(checkFiles(stateNoteMods, stateNotesSchema, false)).toEqual([]));
@@ -73,9 +76,12 @@ describe('referential integrity', () => {
     const bad: string[] = [];
     for (const h of hunts) {
       if (h.drawNonresident && h.drawNonresident.pool !== 'nonresident') bad.push(`${h.id}: drawNonresident.pool must be 'nonresident'`);
-      if (h.drawNonresident && h.draw?.pool !== 'resident') bad.push(`${h.id}: draw.pool must be 'resident' when drawNonresident is set`);
+      if (h.drawNonresident && h.draw && h.draw.pool !== 'resident') bad.push(`${h.id}: draw.pool must be 'resident' when drawNonresident is set`);
+      if (h.drawNonresident && !h.draw && h.access === 'draw') bad.push(`${h.id}: resident draw missing (use draw with pool 'resident', or accessNonresident when residents buy over the counter)`);
+      if (h.accessNonresident !== undefined && h.accessNonresident === h.access) bad.push(`${h.id}: accessNonresident equals access`);
+      if (h.accessNonresident === 'draw' && !h.drawNonresident) bad.push(`${h.id}: nonresident draw without drawNonresident`);
       if (h.draw?.pool === 'nonresident') bad.push(`${h.id}: nonresident numbers belong in drawNonresident`);
-      if (h.residentOnly && (h.drawNonresident || h.nonresidentQuota || h.nonresidentGuideRequired)) bad.push(`${h.id}: residentOnly hunt has nonresident fields`);
+      if (h.residentOnly && (h.drawNonresident || h.nonresidentQuota || h.nonresidentGuideRequired || h.accessNonresident)) bad.push(`${h.id}: residentOnly hunt has nonresident fields`);
       for (const d of [h.draw, h.drawNonresident])
         if (d?.weighting && (d.preferenceShare !== undefined || d.order !== undefined)) bad.push(`${h.id}: weighted draw with preference settings`);
       // Outside CA every species shares one unit map, so draws must name their point pool.
@@ -88,8 +94,8 @@ describe('referential integrity', () => {
   it('a species appears at most once per state across species*.json files', () => {
     const dups: string[] = [];
     const seen = new Map<string, string>();
-    for (const [path, m] of Object.entries(rawModules.stateSpeciesMods)) {
-      const code = path.split('/')[2];
+    for (const [path, m] of Object.entries(stateSpeciesMods)) {
+      const code = path.split('/')[3];
       for (const s of m.default) {
         const key = `${code}:${s.speciesId}`;
         if (seen.has(key)) dups.push(`${key} in ${seen.get(key)} and ${path}`);

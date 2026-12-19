@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router';
-import { businesses, huntCount, huntsFor, speciesById, stateByCode, stateSpeciesFor } from '../data';
+import { businesses, fullStateSpeciesFor, huntCount, huntsFor, speciesById, stateByCode, stateSpeciesFor } from '../data';
+import { useStateFull } from '../lib/useStateFull';
 import type { AccessType, BusinessType, Weapon } from '../types';
 import { ZoneMap } from '../components/ZoneMap';
 import { HuntTable } from '../components/HuntTable';
@@ -10,7 +11,7 @@ import { Markdown } from '../components/Markdown';
 import { Nearby } from '../components/Nearby';
 import { Chip, Empty, Sources } from '../components/bits';
 import { plannerActions, residencyIn, usePlanner } from '../lib/planner';
-import { pointKey, pointsMatter, scoreHunts } from '../lib/scoring';
+import { accessFor, pointKey, pointsMatter, scoreHunts } from '../lib/scoring';
 import { useHuntsFor } from '../lib/useHunts';
 import { accessZh, huntLabel, isLongLabel, poolLabel, businessColor, businessLetter, businessZh, NO_DATA_FILL, SCORE_RAMP, usd, weaponZh } from '../lib/format';
 import { geometryCenter, useGeoLayers, type ZoneProps } from '../lib/useGeo';
@@ -28,7 +29,10 @@ export function SpeciesStatePage() {
 
   const s = speciesById.get(id);
   const st = stateByCode.get(code);
-  const ss = stateSpeciesFor(id, code)?.ss;
+  const brief = stateSpeciesFor(id, code)?.ss; // status, access, summary, zone layer: no loading needed
+  const stateFull = useStateFull(code);
+  const ssFull = stateFull ? fullStateSpeciesFor(stateFull, id, code)?.ss : undefined;
+  const ss: (typeof brief & Partial<NonNullable<typeof ssFull>>) | undefined = ssFull ?? brief;
   const stateHunts = useHuntsFor(id, code); // this species' hunt files (point-pool neighbours for the creep model are in them too)
   const all = useMemo(() => (stateHunts ? huntsFor(id, code, stateHunts) : []), [id, code, stateHunts]);
   const loadingHunts = !stateHunts && huntCount(id, code) > 0;
@@ -37,7 +41,8 @@ export function SpeciesStatePage() {
   const layer = layers[0];
   const { data: zones } = useGeoLayers<ZoneProps>(layers.map((l) => `${code.toLowerCase()}/${l}`));
 
-  const filtered = all.filter((h) => (weapon === 'all' || h.weapon === weapon) && (access === 'all' || h.access === access));
+  const residency = residencyIn(planner, code);
+  const filtered = all.filter((h) => (weapon === 'all' || h.weapon === weapon) && (access === 'all' || accessFor(h, residency) === access));
   const scored = useMemo(
     () => scoreHunts(filtered, (h) => planner.points[pointKey(h)], planner.weights, (h) => residencyIn(planner, h.state)),
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -77,7 +82,7 @@ export function SpeciesStatePage() {
   // Only draws where points matter (some drawings, e.g. reservations, are pure lotteries).
   const pointKeys = [...new Set(all.filter(pointsMatter).map(pointKey))];
   const weapons = [...new Set(all.map((h) => h.weapon))];
-  const accesses = [...new Set(all.map((h) => h.access))];
+  const accesses = [...new Set(all.map((h) => accessFor(h, residency)))];
   const relevantBiz = businesses.filter(
     (b) => b.lat && (b.type !== 'guide' || !b.speciesIds || b.speciesIds.length === 0 || b.speciesIds.includes(id)),
   );
@@ -150,7 +155,7 @@ export function SpeciesStatePage() {
               </table>
             </div>
           )}
-          <Sources sources={ss.sources} verifiedAt={ss.verifiedAt} />
+          {ss.sources && ss.verifiedAt ? <Sources sources={ss.sources} verifiedAt={ss.verifiedAt} /> : <p className="note">正在载入季节、限额和费用…</p>}
         </section>
       )}
 

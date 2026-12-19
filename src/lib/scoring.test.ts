@@ -228,3 +228,28 @@ describe('resident-only hunts', () => {
     expect(estimateDrawOdds(h, 0, 'resident')).toBe(1);
   });
 });
+
+describe('shared lottery with a nonresident cap', () => {
+  it("uses each pool's drawn ÷ applicants, not the hunt's total tags", () => {
+    const h = {
+      id: 'id-x', state: 'ID', speciesIds: ['elk'], zoneIds: ['39'], name: 'x', weapon: 'general', access: 'draw',
+      draw: { year: 2026, applicants: 900, tags: 100, drawn: 90, pool: 'resident' },
+      drawNonresident: { year: 2026, applicants: 500, tags: 100, drawn: 10, pool: 'nonresident' },
+      sources: [], verifiedAt: '2026-12-19',
+    } as Hunt;
+    expect(estimateDrawOdds(h, 0, 'nonresident')).toBeCloseTo(0.02);
+    expect(estimateDrawOdds(h, 0, 'resident')).toBeCloseTo(0.1);
+  });
+});
+
+describe('residents over the counter, nonresidents by draw', () => {
+  it('gives residents 1 and nonresidents their draw odds', () => {
+    const h = {
+      id: 'id-elk-x', state: 'ID', speciesIds: ['elk'], zoneIds: ['39'], name: 'x', weapon: 'general', access: 'otc', accessNonresident: 'draw',
+      drawNonresident: { year: 2026, applicants: 400, tags: 100, drawn: 100, pool: 'nonresident' },
+      sources: [], verifiedAt: '2026-12-19',
+    } as Hunt;
+    expect(estimateDrawOdds(h, 0, 'resident')).toBe(1);
+    expect(estimateDrawOdds(h, 0, 'nonresident')).toBeCloseTo(0.25);
+  });
+});

@@ -133,6 +133,12 @@ export interface StateInfo {
   verifiedAt: ISODate;
 }
 
+/** What pages need before a state's full files load (built at compile time by vite.config.ts `virtual:state-index`). */
+export type StateSpeciesBrief = Pick<StateSpecies, 'speciesId' | 'status' | 'access' | 'summaryZh' | 'zoneLayer' | 'residentOnly'>;
+export type StateSummary = Pick<StateInfo, 'code' | 'nameZh' | 'nameEn' | 'agency' | 'licenseYear' | 'center' | 'zoom' | 'mapNoteZh' | 'deadlines'> & {
+  species: StateSpeciesBrief[];
+};
+
 // ---------- src/data/states/<code>/species.json ----------
 export type AccessType = 'draw' | 'otc' | 'otc-quota' | 'landowner' | 'auction-raffle';
 
@@ -217,7 +223,9 @@ export interface Hunt {
   name: string; // official hunt name in English
   nameZh?: string;
   weapon: Weapon;
-  access: AccessType;
+  access: AccessType; // how residents get the tag (and nonresidents too, unless accessNonresident says otherwise)
+  /** how nonresidents get the tag when it differs from residents, e.g. Idaho nonresident general deer/elk tags by draw */
+  accessNonresident?: AccessType;
   sexZh?: string; // "雄性", "任意性别", "2叉以上雄鹿" ...
   seasonZh?: string; // human readable season dates
   quota?: number;

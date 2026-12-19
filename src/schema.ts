@@ -163,6 +163,7 @@ export const huntSchema = z
     nameZh: z.string().optional(),
     weapon: z.enum(['general', 'archery', 'muzzleloader', 'shotgun', 'rifle', 'apprentice', 'mobility-impaired', 'other']),
     access,
+    accessNonresident: access.optional(),
     sexZh: z.string().optional(),
     seasonZh: z.string().optional(),
     quota: z.number().nonnegative().optional(),

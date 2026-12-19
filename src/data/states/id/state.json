@@ -1,0 +1,1022 @@
+{
+  "code": "ID",
+  "nameZh": "爱达荷州",
+  "nameEn": "Idaho",
+  "agency": {
+    "name": "Idaho Department of Fish and Game (IDFG)",
+    "url": "https://idfg.idaho.gov"
+  },
+  "licenseYear": "2026-27",
+  "center": [
+    45.4,
+    -114.6
+  ],
+  "zoom": 6,
+  "mapNoteZh": "猎区是 IDFG 的大型猎物狩猎单元（Game Management Unit），用官方编号表示，例如 39、10A、16A；马鹿一般季另按 28 个马鹿管理区（elk zone，如 Sawtooth、Lolo）发 A / B 标签，每个区由一个或几个单元组成。边界来自 IDFG 的 GIS 数据，为了加载快做了简化（只删减了多余的点，没有挪动边界）。受控猎的抽签猎区（Controlled Hunt Area）各物种不同，编号（如 39、41-1、1-1X）是猎区编号，不一定等于同号的整个单元，常常只是单元的一部分或跨几个单元。IDFG 声明 GIS 只是最佳近似，以法规里的文字描述为准。",
+  "licenses": [
+    {
+      "id": "hunting-license",
+      "nameZh": "年度狩猎执照",
+      "nameEn": "Hunting License - Adult",
+      "residentFee": 15.75,
+      "nonresidentFee": 185,
+      "noteZh": "按日历年有效（到 12 月 31 日）；2027 年的执照已于 2026 年 12 月 1 日开售。猎任何动物（包括掠食动物和不受保护动物）都要狩猎执照，猎大型猎物还要对应标签。非居民执照含 3 天钓鱼执照，但开季头 5 天不能猎雉鸡（居民 10/15 开季，非居民 10/20 起）。申请受控猎和非居民鹿 / 马鹿抽签前必须先买当年执照，执照费不退。另有 3 年执照（居民 $43.75，非居民 $551.50）。居民价是不参加 Price Lock 的价格（参加 Price Lock 为 $12.75）。",
+      "group": "license",
+      "required": true
+    },
+    {
+      "id": "access-depredation-fee",
+      "nameZh": "Access / Depredation 附加费",
+      "nameEn": "Access / Depredation Fee",
+      "residentFee": 5,
+      "nonresidentFee": 10,
+      "noteZh": "每年买第一张年度执照（狩猎、钓鱼或设陷阱）时一并收取；居民青少年、老人、DAV 为 $2，非居民青少年和 DAV 为 $4。用于私人土地开放计划和农作物损害补偿。",
+      "group": "other",
+      "required": true
+    },
+    {
+      "id": "nr-small-game-license",
+      "nameZh": "非居民小型猎物执照",
+      "nameEn": "Nonresident Hunting - Small Game",
+      "nonresidentFee": 141.75,
+      "noteZh": "可代替 $185 狩猎执照，只能猎高地鸟、候鸟、火鸡、棉尾兔、白靴兔、可猎的毛皮动物以及掠食动物和不受保护动物，不能猎鹿、马鹿等大型猎物，开季头 5 天不能猎雉鸡。另有 3 天版 $71.75（可选起始日，能买多张），但持 3 天小型猎物执照的人不能申请任何受控猎。",
+      "group": "license",
+      "speciesIds": [
+        "ring-necked-pheasant",
+        "california-quail",
+        "bobwhite-quail",
+        "chukar",
+        "gray-partridge",
+        "dusky-grouse",
+        "ruffed-grouse",
+        "spruce-grouse",
+        "sharp-tailed-grouse",
+        "greater-sage-grouse",
+        "ducks",
+        "geese",
+        "american-coot",
+        "wilsons-snipe",
+        "wild-turkey",
+        "mourning-dove",
+        "white-winged-dove",
+        "american-crow",
+        "sandhill-crane",
+        "tundra-swan",
+        "cottontail-rabbit",
+        "snowshoe-hare",
+        "red-squirrel",
+        "coyote",
+        "raccoon",
+        "american-badger",
+        "bobcat",
+        "red-fox"
+      ],
+      "optional": true
+    },
+    {
+      "id": "combination-license",
+      "nameZh": "狩猎 + 钓鱼组合执照",
+      "nameEn": "Combination - Hunting and Fishing - Adult",
+      "residentFee": 38.75,
+      "nonresidentFee": 264,
+      "noteZh": "狩猎执照加全年钓鱼执照，代替单独的狩猎执照；非居民 3 年版 $788.50，居民 3 年版 $112.75（Price Lock $97）。居民另有 Sportsman's Package（$144.60，含组合执照和多数标签、许可）。",
+      "group": "license",
+      "optional": true
+    },
+    {
+      "id": "junior-license",
+      "nameZh": "青少年狩猎执照 / 非居民青少年陪同执照",
+      "nameEn": "Junior Hunting (Resident) / Junior Mentored Hunting (Nonresident)",
+      "residentFee": 8.25,
+      "nonresidentFee": 91.75,
+      "noteZh": "居民 10–17 岁；非居民 Junior Mentored 10–17 岁（9 岁可先买来申请受控猎），猎时须由 18 岁以上、持当年同物种标签的成人在正常说话距离内陪同，一名成人最多带两人。非居民青少年的一般季鹿和非限额区马鹿标签不限量、不用抽签（3 月下旬开售），只有限额马鹿区要参加非居民抽签。",
+      "group": "license",
+      "optional": true
+    },
+    {
+      "id": "trapping-license",
+      "nameZh": "设陷阱执照",
+      "nameEn": "Trapping License",
+      "residentFee": 29.75,
+      "nonresidentFee": 331.75,
+      "noteZh": "7 月 1 日至次年 6 月 30 日有效。河狸、美洲貂、水貂、麝鼠、水獭只能设陷阱获取；设陷阱猎狼也须持本执照并完成狼设陷阱教育课程。2011 年 7 月 1 日以后第一次买爱达荷设陷阱执照的人须先完成设陷阱教育课程（有外州同等证书的可免）。每年 7 月 31 日前须交 Mandatory Furtaker Report，否则下一年不能买执照。",
+      "group": "license",
+      "speciesIds": [
+        "american-badger",
+        "bobcat",
+        "red-fox",
+        "american-marten",
+        "mink",
+        "muskrat",
+        "beaver",
+        "river-otter",
+        "gray-wolf"
+      ],
+      "optional": true
+    },
+    {
+      "id": "archery-permit",
+      "nameZh": "射箭许可（Archery Permit）",
+      "nameEn": "Archery Permit",
+      "residentFee": 19.5,
+      "nonresidentFee": 81.75,
+      "noteZh": "在任何「archery only」季节（包括受控猎）打猎都须有此许可；须出示弓猎教育（bowhunter education）证书，或曾在爱达荷或外州买过只限射箭的标签。",
+      "group": "validation",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer",
+        "elk",
+        "pronghorn",
+        "moose",
+        "rocky-mountain-bighorn-sheep",
+        "mountain-goat",
+        "black-bear",
+        "mountain-lion",
+        "wild-turkey"
+      ],
+      "optional": true
+    },
+    {
+      "id": "muzzleloader-permit",
+      "nameZh": "前装枪许可（Muzzleloader Permit）",
+      "nameEn": "Muzzleloader Permit",
+      "residentFee": 19.5,
+      "nonresidentFee": 81.75,
+      "noteZh": "在任何「muzzleloader only」季节（包括受控猎）打猎都须有此许可。",
+      "group": "validation",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer",
+        "elk",
+        "pronghorn",
+        "moose",
+        "black-bear"
+      ],
+      "optional": true
+    },
+    {
+      "id": "hip",
+      "nameZh": "候鸟许可（Migratory Bird / HIP Permit）",
+      "nameEn": "Migratory Bird Permit (HIP)",
+      "residentFee": 2.75,
+      "nonresidentFee": 5,
+      "noteZh": "1 月 1 日至 12 月 31 日有效；猎水禽、沙锥、骨顶鸡、鸽（哀鸽、白翅哀鸽）、沙丘鹤、天鹅都要，猎乌鸦不要。居民 Price Lock 价 $1.75。",
+      "group": "validation",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "american-coot",
+        "wilsons-snipe",
+        "mourning-dove",
+        "white-winged-dove",
+        "sandhill-crane",
+        "tundra-swan"
+      ]
+    },
+    {
+      "id": "federal-duck-stamp",
+      "nameZh": "联邦鸭票（Federal Duck Stamp）",
+      "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+      "residentFee": 25,
+      "nonresidentFee": 25,
+      "noteZh": "16 岁及以上猎鸭、雁、骨顶鸡、天鹅都要；纸质鸭票须用墨水在票面签名，电子鸭票（GoOutdoorsIdaho.com 或 Duckstamp.com）有效到次年 6 月 30 日。猎鸽、沙锥、沙丘鹤不要。",
+      "group": "validation",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "american-coot",
+        "tundra-swan"
+      ]
+    },
+    {
+      "id": "upland-game-bird-permit",
+      "nameZh": "高地鸟许可（Upland Game Bird Permit，雉鸡放养区）",
+      "nameEn": "Upland Game Bird Permit",
+      "residentFee": 28.75,
+      "nonresidentFee": 56.75,
+      "noteZh": "18 岁以上在 IDFG 放养雉鸡的 WMA 和其他放养区猎雉鸡时才需要；每张许可持有量 6 只，可买多张；18 岁以下不需要。在其他地方猎雉鸡不需要。",
+      "group": "access",
+      "speciesIds": [
+        "ring-necked-pheasant"
+      ],
+      "optional": true
+    },
+    {
+      "id": "sharp-tailed-grouse-permit",
+      "nameZh": "尖尾松鸡许可（Sharp-tailed Grouse Permit）",
+      "nameEn": "Sharp-tailed Grouse Permit Validation",
+      "residentFee": 5.75,
+      "nonresidentFee": 17.75,
+      "noteZh": "猎尖尾松鸡必须在执照上加此验证；只有东南部 Area 1 开放。",
+      "group": "validation",
+      "speciesIds": [
+        "sharp-tailed-grouse"
+      ]
+    },
+    {
+      "id": "bear-bait-permit",
+      "nameZh": "熊饵许可（Bear Baiting Permit）",
+      "nameEn": "Bear Bait Permit",
+      "residentFee": 15,
+      "nonresidentFee": 34.75,
+      "noteZh": "用饵猎黑熊须有，每年 3 月 1 日起在 IDFG 办事处或邮寄办理（代售点不卖）；每人每年 1 张、最多 3 个饵站，饵站须挂 IDFG 的标牌并遵守离水源、道路、营地的距离要求，部分单元（如 1 单元）禁止用饵。",
+      "group": "validation",
+      "speciesIds": [
+        "black-bear"
+      ],
+      "optional": true
+    },
+    {
+      "id": "hound-hunter-permit",
+      "nameZh": "猎犬许可（Hound Hunter Permit）",
+      "nameEn": "Hound Hunter Permit",
+      "residentFee": 15,
+      "nonresidentFee": 301.75,
+      "noteZh": "用狗猎（含训练、追踪）黑熊、美洲狮、短尾猫、狐时，狗主人、控狗人和在狗前收获的人都要有（持照向导的客户可用向导的许可）。非居民须在 11 月 15 日–12 月 1 日申请（次年用，12 月发放）；不是持照向导的非居民每年最多 70 张，只在 Lolo、Middle Fork、Owyhee（41、42 单元）或 Selway 区用狗的不计入 70 张，其中 Selway 区（16A、17、19、20 单元）共发 46 张。用狗追猎还须持对应的熊或狮标签。",
+      "group": "validation",
+      "speciesIds": [
+        "black-bear",
+        "mountain-lion",
+        "bobcat",
+        "red-fox"
+      ],
+      "optional": true
+    },
+    {
+      "id": "deer-tag",
+      "nameZh": "鹿标签（regular 或白尾鹿）",
+      "nameEn": "Deer Tag - Adult",
+      "residentFee": 24.75,
+      "nonresidentFee": 351.75,
+      "noteZh": "选 regular deer tag（骡鹿或白尾鹿）或 white-tailed deer tag（只限白尾鹿）。居民一般季标签不限量，在 7 月初受控猎结果公布后开售；非居民须先在非居民抽签中签（或参加退回标签销售）。未用的非居民鹿标签可在同单元同时开放时改打黑熊、美洲狮或灰狼。非居民青少年 $176.75、DAV $23.75。居民 Price Lock 价 $19.75。",
+      "group": "tag",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer"
+      ]
+    },
+    {
+      "id": "elk-tag",
+      "nameZh": "马鹿标签（选一个马鹿区的 A 或 B 标签）",
+      "nameEn": "Elk Tag - Adult",
+      "residentFee": 36.75,
+      "nonresidentFee": 651.75,
+      "noteZh": "一般季标签限定一个马鹿区（elk zone）和 A 或 B 标签；居民非限额区不限量，限额区 7 月 8 日起先到先得（Sawtooth 7 月 10 日）；非居民须先在非居民抽签中签。未用的非居民马鹿标签可在同区同时开放时改打黑熊、美洲狮或灰狼。非居民青少年 $299.75、DAV $39.75。居民 Price Lock 价 $30.75。",
+      "group": "tag",
+      "speciesIds": [
+        "elk"
+      ]
+    },
+    {
+      "id": "pronghorn-tag",
+      "nameZh": "叉角羚标签（中签后）",
+      "nameEn": "Pronghorn Tag",
+      "residentFee": 36.5,
+      "nonresidentFee": 342.75,
+      "noteZh": "爱达荷的叉角羚全部是受控猎，只有中签才买标签。居民 Price Lock 价 $31.25。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "pronghorn"
+      ]
+    },
+    {
+      "id": "black-bear-tag",
+      "nameZh": "黑熊标签",
+      "nameEn": "Black Bear Tag",
+      "residentFee": 13.75,
+      "nonresidentFee": 231.75,
+      "noteZh": "一般季直接买；非居民在北部和中部荒野单元（4、4A、6、7、9、10、12、14–17、19、20、20A、26、27、33–36 及 21、28 单元荒野部分）可买 $41.75 的减价标签，每年最多 2 张一般季熊标签（组合方式见法规）。非居民青少年 $116.75。",
+      "group": "tag",
+      "speciesIds": [
+        "black-bear"
+      ]
+    },
+    {
+      "id": "nr-reduced-tag",
+      "nameZh": "非居民减价 / 第二张熊或美洲狮标签",
+      "nameEn": "Reduced Bear and Second Bear / Reduced Mountain Lion and Second Mountain Lion",
+      "nonresidentFee": 41.75,
+      "noteZh": "只能在法规指定的单元使用，不能全州通用；居民第二张熊、美洲狮标签与第一张同价。",
+      "group": "tag",
+      "speciesIds": [
+        "black-bear",
+        "mountain-lion"
+      ],
+      "optional": true
+    },
+    {
+      "id": "mountain-lion-tag",
+      "nameZh": "美洲狮标签",
+      "nameEn": "Mountain Lion Tag - Adult",
+      "residentFee": 13.75,
+      "nonresidentFee": 204.5,
+      "noteZh": "一般季直接买，2026-27 年各单元 7 月 1 日至次年 6 月 30 日都可猎；非居民在指定单元有 $41.75 减价标签，每年最多 2 张一般季美洲狮标签。",
+      "group": "tag",
+      "speciesIds": [
+        "mountain-lion"
+      ]
+    },
+    {
+      "id": "wolf-tag",
+      "nameZh": "灰狼标签",
+      "nameEn": "Wolf Tag",
+      "residentFee": 13.5,
+      "nonresidentFee": 31.75,
+      "noteZh": "一张一只，不限购买张数（Idaho Code 36-408）；配狩猎执照买的在日历年内有效，配设陷阱执照买的 7 月 1 日至次年 6 月 30 日有效，狩猎、设陷阱、下套都能用。居民 Price Lock 价 $11.50。",
+      "group": "tag",
+      "speciesIds": [
+        "gray-wolf"
+      ]
+    },
+    {
+      "id": "turkey-tag",
+      "nameZh": "火鸡标签（一般季或受控猎）",
+      "nameEn": "Turkey and Extra Turkey Tag",
+      "residentFee": 22.75,
+      "nonresidentFee": 88,
+      "noteZh": "一般季标签春秋两季通用（春季没用可留到秋季）；受控猎标签在所中猎号或同年任何一般季都能用。每人每年最多 3 张一般季标签；居民第二张起 $12.25，非居民额外标签同价 $88。另有 $5 Special Unit 标签（见下）。",
+      "group": "tag",
+      "speciesIds": [
+        "wild-turkey"
+      ]
+    },
+    {
+      "id": "special-unit-turkey-tag",
+      "nameZh": "Special Unit 火鸡标签",
+      "nameEn": "Turkey - Special Unit",
+      "residentFee": 5,
+      "nonresidentFee": 5,
+      "noteZh": "只能在 1、2、3、4、4A、5、6、7、9 单元的秋季一般季和指定损害猎中使用，每年最多 3 张（损害猎另计），随时可买。",
+      "group": "tag",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "optional": true
+    },
+    {
+      "id": "msg-tag",
+      "nameZh": "驼鹿 / 大角羊 / 雪羊标签（申请时连同申请费一起付）",
+      "nameEn": "Moose, Bighorn Sheep, Mountain Goat Tag",
+      "residentFee": 199.75,
+      "nonresidentFee": 2626.75,
+      "noteZh": "申请时须一次付清标签费加申请费：非居民共 $2,672.50，居民共 $216.50（Price Lock $183.50）；没中签退还标签费，只扣申请费。",
+      "group": "tag",
+      "stage": "apply",
+      "speciesIds": [
+        "moose",
+        "rocky-mountain-bighorn-sheep",
+        "mountain-goat"
+      ]
+    },
+    {
+      "id": "sage-grouse-tag",
+      "nameZh": "艾草松鸡标签",
+      "nameEn": "Sage-grouse Tag",
+      "residentFee": 22.75,
+      "nonresidentFee": 74.25,
+      "noteZh": "每张 1 只，限定猎区；2026 年 8 月 3 日上午 10 点（MDT）起先到先得，12 个猎区共 4,280 张，每人最多 2 张。2027 年 8 月 2 日开售。",
+      "group": "tag",
+      "speciesIds": [
+        "greater-sage-grouse"
+      ]
+    },
+    {
+      "id": "sandhill-crane-tag",
+      "nameZh": "沙丘鹤标签",
+      "nameEn": "Sandhill Crane Tag",
+      "residentFee": 22.75,
+      "nonresidentFee": 74.25,
+      "noteZh": "东部 6 个猎区按季段分配，2026 年 8 月 3 日上午 10 点（MT）起先到先得；2027 年 8 月 2 日开售。须同时持 HIP 许可。居民 Price Lock 价 $18。",
+      "group": "tag",
+      "speciesIds": [
+        "sandhill-crane"
+      ]
+    },
+    {
+      "id": "swan-tag",
+      "nameZh": "天鹅受控猎标签（中签后）",
+      "nameEn": "Swan Tag",
+      "residentFee": 22.75,
+      "nonresidentFee": 74.25,
+      "noteZh": "IDFG 非居民费用页和候鸟手册正文都是 $74.25；手册末尾费用表印的是 $67.50，以费用页为准。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "tundra-swan"
+      ]
+    },
+    {
+      "id": "controlled-hunt-application",
+      "nameZh": "受控猎 / 非居民抽签申请费（每人每物种）",
+      "nameEn": "Controlled Hunt Application Fee (deer, elk, pronghorn, bear, turkey)",
+      "residentFee": 6.25,
+      "nonresidentFee": 18,
+      "noteZh": "鹿、马鹿、叉角羚、黑熊、火鸡、天鹅受控猎，以及非居民一般季鹿 / 马鹿抽签（2027 年起收 $18）都按每人每物种收取，不退；申请时可指定其中 $1 捐给 Citizens Against Poaching。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer",
+        "elk",
+        "pronghorn",
+        "black-bear",
+        "wild-turkey",
+        "tundra-swan"
+      ],
+      "optional": true
+    },
+    {
+      "id": "msg-application",
+      "nameZh": "驼鹿 / 大角羊 / 雪羊申请费",
+      "nameEn": "Controlled Hunt Application Fee (moose, bighorn sheep, mountain goat)",
+      "residentFee": 16.75,
+      "nonresidentFee": 45.75,
+      "noteZh": "不退；和标签费一起在申请时支付。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "moose",
+        "rocky-mountain-bighorn-sheep",
+        "mountain-goat"
+      ]
+    },
+    {
+      "id": "super-hunt-entry",
+      "nameZh": "Super Hunt 抽奖（每份）",
+      "nameEn": "Super Hunt Entry",
+      "residentFee": 6,
+      "nonresidentFee": 6,
+      "noteZh": "鹿、马鹿、叉角羚、驼鹿每份 $6，四物种组合 $20；不需要执照，份数不限，居民非居民都可参加。中奖标签可在全州任何开放的一般季或受控猎使用，且不影响其他标签和申请。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer",
+        "elk",
+        "pronghorn",
+        "moose"
+      ],
+      "optional": true
+    },
+    {
+      "id": "tag-exchange-fee",
+      "nameZh": "换签费",
+      "nameEn": "Tag Exchange Fee",
+      "residentFee": 3.75,
+      "nonresidentFee": 3.75,
+      "noteZh": "一般季鹿标签可在 regular 和白尾鹿之间互换、马鹿标签可换区，须在 7 月 31 日前办理（限额区须在额满前）；受控猎标签也可在规定情况下换。",
+      "group": "other",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer",
+        "elk"
+      ],
+      "optional": true
+    }
+  ],
+  "feesNoteZh": "价格来自 IDFG 居民和非居民费用页面（2026 年 12 月查看），与 2026 年大型猎物手册 p.120–123 的费用表（标明「as of December 1, 2024」）一致；居民价按不参加 Price Lock 计（参加 Price Lock 的居民更便宜）。网上购买加收 3% + $4 手续费，2026 年 12 月 1 日起不再接受电话购买。执照和多数标签按日历年有效，2027 年的执照已于 2026 年 12 月 1 日开售。非居民的一般季鹿、马鹿标签须先抽签；驼鹿、大角羊、雪羊须在申请时付全额标签费。执照费和申请费不退；非居民鹿、马鹿标签自愿退签按日期退部分标签费（5 月 1 日前 75%、5–6 月 50%、7 月 25%、8 月起不退）。",
+  "pointSystem": {
+    "type": "random",
+    "summaryZh": "爱达荷的受控猎是纯随机抽签，没有优先积分或奖励积分：每份申请（个人或组队）拿一个随机号，先按号发完所有第一志愿，再抽第二志愿。非居民在每个受控猎号最多拿 10% 名额（19 张及以下的猎号最多 1 张），第二轮和剩余标签不限。从 2026 年猎季起，非居民的一般季鹿、马鹿标签也改为每年 12 月 5–15 日抽签（最多 5 个志愿、4 人组队、无积分），不再先到先得。驼鹿、大角羊、雪羊每年只能报一种，报了就不能报其他大型猎物受控猎，且有终生收获限制。",
+    "headlineZh": "纯随机、无积分；非居民鹿 / 马鹿一般季标签 12/5–15 抽签（2027 年的已截止）；受控猎每号非居民 ≤10%；驼鹿 / 大角羊 / 雪羊只能报一种。",
+    "explainZh": "**两套抽签：受控猎和非居民一般季鹿 / 马鹿抽签**\n- **受控猎（controlled hunt）**：名额有限的猎号，随机抽签发放，没有优先积分也没有奖励积分，往年没中不加分。鹿、马鹿、叉角羚、黑熊、火鸡、天鹅、驼鹿、大角羊、雪羊都有受控猎；叉角羚、驼鹿、大角羊、雪羊**只有**受控猎。\n- **非居民一般季鹿 / 马鹿抽签（Nonresident Draw）**：**从 2026 年猎季起，非居民的一般季鹿标签和马鹿区标签不再先到先得，一律抽签**，同样没有积分（IDFG 原话：「IDFG does not use any point system in our draw process.」）。居民的一般季鹿和非限额马鹿区标签仍不限量直接买，限额马鹿区居民标签 7 月 8 日起先到先得（Sawtooth 7 月 10 日）。\n\n**受控猎申请期（IDFG 常年日程，每年相同）**\n- 春季黑熊：1 月 15 日–2 月 15 日；剩余标签 4 月 1 日起先到先得。\n- 春季火鸡：2 月 1 日–3 月 1 日；3 月 20 日前出结果，剩余标签 3 月 25 日上午 10 点（MDT）开卖。\n- 驼鹿、大角羊、雪羊：4 月 1 日–4 月 30 日；2026 年 6 月 10 日前通知结果，第二轮 6 月 15–25 日申请（7 月初抽），剩余标签 7 月 10 日起。\n- 鹿、马鹿、叉角羚、秋季黑熊、秋季火鸡、天鹅：5 月 1 日–6 月 5 日；7 月初出结果。鹿、马鹿、叉角羚、秋季熊中签者须在 **8 月 1 日**前买标签，否则作废；第二轮 8 月 5–15 日申请（第一轮已中签的人不能参加，申请额外猎除外），8 月 25 日公布，8 月 25 日（或下一个工作日）上午 10 点（MT）起剩余标签先到先得。秋季火鸡剩余标签 7 月 15 日开卖。\n- Super Hunt：第一轮 5 月 31 日截止（6 月抽），第二轮 8 月 10 日截止（8 月抽）。\n- 非居民一般季鹿 / 马鹿：12 月 5–15 日申请次年的标签，第二申请期 2 月 5–15 日。\n\n**受控猎怎么抽**\n- 每份申请（个人或组队）拿一个随机号；先按随机号依次处理所有人的**第一志愿**，名额用完为止，再回到最小号处理第二志愿。受控猎只有**第一、第二两个志愿**，第一志愿没中自动进入第二志愿抽签（第二志愿猎号还有名额时）。部分猎号注明「first choice only」，只能报第一志愿；不限量受控猎只在第一申请期接受申请。\n- **每人每物种只能交 1 份申请**（另可再交 1 份「额外猎」X 系列申请，每物种每年最多 1 张额外标签，含土地主许可猎）；同一人在同一物种重复申请（包括被别人放进组队），所有相关申请全部作废。\n- **组队**：鹿、马鹿、叉角羚 2–4 人；黑熊、火鸡、驼鹿、大角羊、雪羊、天鹅 2 人。组队成员必须填相同的第一、第二志愿，结果相同；任何一人不合格整份作废；组队人数多于名额不能中；**含非居民的组队，只有在不超过非居民上限时才能中**。组队按一份申请算，不会增加中签机会。\n- **资格**：须持有效的爱达荷狩猎执照（Nongame 执照、Hunting Passport、非居民 3 天小型猎物执照不能申请）。不接受邮寄申请，可在 GoOutdoorsIdaho.com、IDFG 办事处或代售点申请；网上加收 3% + $4。\n- **费用**：居民 $6.25、非居民 $18（每人每物种，不退）；驼鹿 / 大角羊 / 雪羊申请费居民 $16.75、非居民 $45.75，并须同时交全额标签费（非居民共 $2,672.50，没中退标签费）。\n- **结果**：账户里有邮箱的会收到邮件，也可登录 GoOutdoorsIdaho.com 查；查结果是申请人自己的责任。中签后须收到邮寄的实体标签才能出猎。往年中签率见 IDFG Hunt Planner（idfg.idaho.gov/huntplanner）。\n\n**非居民名额上限（原文）**\n- 大型猎物手册 p.109：「In controlled hunts with 19 or fewer tags, no more than one nonresident tag may be issued. In controlled hunts with more than 19 tags, except unlimited controlled hunts, no more than 10 percent of the tags may be issued to nonresidents.」另注明委员会对部分**不限量**受控猎也限制了非居民标签数，见各猎号备注。\n- IDAPA 13.01.04.315.01.a：「In controlled hunts with nineteen (19) or fewer tags, not more than one (1) nonresident tag will be issued. In controlled hunts, EXCEPT unlimited controlled hunts, with more than twenty (20) tags, not more than ten percent (10%) of the tags will be issued to nonresidents. This rule will apply to each uniquely numbered controlled hunt and to the controlled hunts for each species.」向导分配猎、非居民抽签、LAP、土地主许可猎、紧急损害猎不受此限。\n- 驼鹿 / 大角羊 / 雪羊手册的写法不同：「Nonresident hunters are limited to no more than 10 percent of the total number of controlled hunt tags for each species. (Special bighorn sheep tags available by auction and lottery are not included in the 10 percent limitation.) In controlled hunts with 10 or fewer tags, not more than one nonresident tag may be issued.」\n- 实际含义：5 张的猎号最多 1 张给非居民，30 张最多 3 张；**第二轮抽签和剩余标签不受 10% 上限和等待期限制**，这是非居民补漏的主要机会。火鸡、天鹅受控猎同样是「不超过 10%」。\n\n**等待期、终生限额和「只能报一种」**\n- 抽中限量的只限公鹿（antlered-only）鹿猎或只限公马鹿猎（第一申请期）：**次年**不能再报同物种的限量只限公受控猎；抽中任何限量叉角羚猎（公羚、任意性别、母羚 / 幼羚）：次年不能报限量叉角羚猎。第二申请期、不限量猎、非居民抽签、向导分配猎、LAP 和剩余标签不受影响。\n- 抽中鹿或马鹿受控猎的人，不能再用其他同物种标签打猎，额外猎、损害猎和非居民一般季第二张标签除外。\n- **驼鹿**：中签后 2 年不能再申请驼鹿；一生最多 1 头有角 + 1 头无角驼鹿（Super Hunt 和剩余标签例外）。\n- **大角羊**：中签后 2 年不能再申请；一生最多 1 只 Rocky Mountain 公羊 + 1 只 California 公羊（拍卖和抽奖标签例外）；打过母羊 5 年内不能再报母羊。\n- **雪羊**：中签后 2 年不能再申请；1977 年以来在爱达荷打到过雪羊的人终生不能再申请。\n- **只能报一种**：申请驼鹿、大角羊、雪羊受控猎的人，同年只能报其中一个物种，并且第一申请期不能再报其他受控猎；例外是不限量受控猎、鹿 / 马鹿 / 叉角羚的额外猎、黑熊受控猎、火鸡受控猎和指定的损害猎（大型猎物手册 p.108；IDAPA 另列灰狼受控猎）。他们仍可参加鹿、马鹿、叉角羚的第二轮和剩余标签。驼鹿、大角羊、雪羊自己的第二轮和剩余标签对所有人开放，往年打过的人也能买。\n\n**非居民一般季鹿 / 马鹿抽签（2027 年标签）**\n- 申请期：**2026 年 12 月 5–15 日**（本站更新时 2026-12-19 已截止）；2027 年 1 月初出结果，**1 月 20 日前**须买标签，否则作废并转入第二申请期。第二申请期 **2027 年 2 月 5–15 日**（只有非居民抽签），3 月初出结果，**3 月 20 日**前须买；再没人买的进入第一次「退回标签销售」（Returned Tag Sale，先到先得）。第一申请期中签的人（即使没买）不能参加第二申请期。\n- 先买 2027 年爱达荷狩猎执照（可猎大型猎物的那种，2026 年 12 月 1 日开售）才能申请；每物种 $18 申请费，执照费和申请费都不退。2026 年第一次抽签不收申请费。\n- 每人最多 2 份申请：鹿 1 份（regular 和白尾鹿单元可填在同一份里）、马鹿 1 份；DAV 可交 4 份（DAV 鹿、DAV 马鹿各加 1 份）。每份**最多 5 个志愿**；最多 **4 人组队**，全队须事先都有执照。\n- 抽法与受控猎相同：每份申请一个随机号，先处理全部第一志愿，再依次处理第二到第五志愿；组队只有在剩余名额够全队时才中。\n- 名额（IDAPA 13.01.04.550）：全州非居民一般季**鹿 15,500 张**（regular + 白尾合计）、**马鹿 12,815 张**（含限额区），都包括向导分配名额（2027 年向导保留鹿 1,906 张、马鹿 3,044 张；2026 年为 1,846 和 2,975）。一般季鹿单元和非限额马鹿区的非居民另限为该单元 / 区总猎人数的 10% 或 15%；7、9、10、12、16A、17、19、19A、20、20A、26、27 等偏远鹿单元限为 5 年平均非居民人数；限额马鹿区按设限时居民、非居民、向导的比例分配。DAV 减价标签鹿 500 张（全州通用）、马鹿 300 张（只限非限额区）。\n- 2026 年结果：马鹿全部在第一申请期发完、总中签率 32.15%，全部来自第一或第二志愿；鹿总中签率 53.72%，全部来自第一到第三志愿，部分单元因全州总数先用完而没发满。马鹿第一志愿中签率从 Pioneer B 的 1%（2 张 / 166 人）、Smoky-Bennett B 2%、Big Desert B 和 Diamond Creek B 4%、Lemhi A 7%，到 Lolo A、Lolo B、Selway A 的 100%。\n- 非居民受控猎标签不算在一般季名额里，但受控猎本身仍受 10% 上限。非居民 Junior Mentored 青少年只在限额马鹿区需要抽签；前爱达荷居民的终身执照持有人从居民名额购买。\n- 2027 年的季节要到 2027 年 3 月才由委员会确定，4 月出 2027 年手册；抽签时只能参照 2026 年手册。猎季被整个取消时 IDFG 才会通知持签人。\n\n**其他抽签与特殊标签**\n- **Super Hunt**：每年 34 张（鹿、马鹿、叉角羚、驼鹿）加 2 份四物种组合，可在全州任何开放的一般季或受控猎使用；每份 $6、组合 $20，不需要执照、份数不限，不影响其他申请。\n- **特别大角羊标签**：每年 2 张（1 张拍卖、1 张抽奖），从非居民大角羊名额中出，不计入 10% 上限，不受终生限额。抽奖票由 Idaho Wild Sheep Foundation 销售，7 月最后一个星期五开奖。\n- **Governor's Wildlife Partnership 拍卖标签**：鹿、马鹿、叉角羚每种最多 3 张，驼鹿、雪羊、大角羊各 1 张，居民非居民都能竞拍。\n- **LAP（Landowner Appreciation Program）**：给为鹿、马鹿、叉角羚、黑熊提供栖息地的登记土地主另设的抽签（大型猎物手册 p.111），与普通申请人无关，也不受非居民 10% 上限和等待期限制。",
+    "rows": [
+      {
+        "speciesZh": "非居民一般季鹿（regular / 白尾鹿）",
+        "speciesIds": [
+          "mule-deer",
+          "whitetail-deer"
+        ],
+        "choices": "最多 5 个志愿（regular 和白尾鹿单元可填在同一份申请）；每人 1 份鹿申请",
+        "firstRoundZh": "纯随机号；先处理全部第一志愿，再依次第 2–5 志愿",
+        "splitZh": "无积分，100% 随机",
+        "nonresidentZh": "全州 15,500 张（含向导分配，2027 年 1,906 张）；各单元另限为总猎人数的 10% 或 15%，部分偏远单元按 5 年平均",
+        "resetZh": "无积分；第一申请期中签者不能报第二申请期"
+      },
+      {
+        "speciesZh": "非居民一般季马鹿（马鹿区 A / B 标签）",
+        "speciesIds": [
+          "elk"
+        ],
+        "choices": "最多 5 个志愿；每人 1 份马鹿申请；最多 4 人组队",
+        "firstRoundZh": "纯随机号；先处理全部第一志愿，再依次第 2–5 志愿",
+        "splitZh": "无积分，100% 随机",
+        "nonresidentZh": "全州 12,815 张（含限额区和向导分配，2027 年向导 3,044 张）；非限额区限总猎人数的 10% 或 15%，限额区按比例分配",
+        "resetZh": "无积分；第一申请期中签者不能报第二申请期"
+      },
+      {
+        "speciesZh": "鹿、马鹿、叉角羚受控猎",
+        "speciesIds": [
+          "mule-deer",
+          "whitetail-deer",
+          "elk",
+          "pronghorn"
+        ],
+        "choices": "第一、第二志愿（第二志愿自动参加）；另可交 1 份额外猎（X）申请；2–4 人组队",
+        "firstRoundZh": "纯随机号；先全部第一志愿，再第二志愿",
+        "splitZh": "无积分，100% 随机",
+        "nonresidentZh": "每猎号 ≤10%；19 张及以下的猎号最多 1 张；第二轮和剩余标签不限",
+        "resetZh": "无积分；抽中限量只限公鹿 / 公马鹿猎次年不能报同物种限量只限公猎；抽中任何限量叉角羚猎次年不能报限量叉角羚猎"
+      },
+      {
+        "speciesZh": "黑熊受控猎（春季 / 秋季）",
+        "speciesIds": [
+          "black-bear"
+        ],
+        "choices": "第一、第二志愿；2 人组队",
+        "firstRoundZh": "纯随机号",
+        "splitZh": "无积分",
+        "nonresidentZh": "每猎号 ≤10%（≤19 张最多 1 张）；用猎犬的非居民须另申请 Hound Hunter Permit",
+        "resetZh": "无积分，无等待期"
+      },
+      {
+        "speciesZh": "驼鹿",
+        "speciesIds": [
+          "moose"
+        ],
+        "choices": "驼鹿 / 大角羊 / 雪羊每年只能报一种；第一、第二志愿；2 人组队",
+        "firstRoundZh": "纯随机号",
+        "splitZh": "无积分",
+        "nonresidentZh": "每物种 ≤10%；MSG 手册：≤10 张的猎号最多 1 张（IDAPA 写 ≤19 张）",
+        "resetZh": "中签后 2 年不能申请；终生 1 头有角 + 1 头无角（Super Hunt、剩余标签例外）"
+      },
+      {
+        "speciesZh": "大角羊（Rocky Mountain / California）",
+        "speciesIds": [
+          "rocky-mountain-bighorn-sheep"
+        ],
+        "choices": "同上；同年不能同时报 Rocky Mountain 和 California 公羊",
+        "firstRoundZh": "纯随机号",
+        "splitZh": "无积分",
+        "nonresidentZh": "每物种 ≤10%（拍卖、抽奖特别标签不计）；≤10 张的猎号最多 1 张",
+        "resetZh": "中签后 2 年不能申请；终生 1 只 Rocky Mountain + 1 只 California 公羊；母羊 5 年"
+      },
+      {
+        "speciesZh": "雪羊",
+        "speciesIds": [
+          "mountain-goat"
+        ],
+        "choices": "同上",
+        "firstRoundZh": "纯随机号",
+        "splitZh": "无积分",
+        "nonresidentZh": "每物种 ≤10%；≤10 张的猎号最多 1 张",
+        "resetZh": "中签后 2 年不能申请；1977 年以来打到过雪羊终生不能再申请"
+      },
+      {
+        "speciesZh": "火鸡受控猎",
+        "speciesIds": [
+          "wild-turkey"
+        ],
+        "choices": "第一、第二志愿；2 人组队",
+        "firstRoundZh": "纯随机号",
+        "splitZh": "无积分",
+        "nonresidentZh": "≤10%；剩余标签不限",
+        "resetZh": "无积分，无等待期"
+      },
+      {
+        "speciesZh": "天鹅受控猎",
+        "speciesIds": [
+          "tundra-swan"
+        ],
+        "choices": "1 个猎号（9301，50 张）；2 人组队",
+        "firstRoundZh": "纯随机号",
+        "splitZh": "无积分",
+        "nonresidentZh": "≤10%（即最多 5 张）",
+        "resetZh": "无积分"
+      }
+    ],
+    "keyPointsZh": [
+      "**非居民一般季鹿 / 马鹿标签要抽签（2026 年起）**：2027 年标签的申请期是 2026 年 12 月 5–15 日，**本站更新时（2026-12-19）已截止**；2027 年 1 月初出结果，**1 月 20 日前**须买标签。没抽中或想换区的，**2 月 5–15 日**第二申请期再报（只剩第一期没卖出的名额，3 月 20 日前买），之后是全年不定期的退回标签销售（Returned Tag Sale，先到先得）。",
+      "**完全没有积分**：受控猎和非居民抽签都是纯随机，每年从零开始，往年没中不加分，也没有「买分」。组队按一份申请算，不提高中签率；但含非居民的组队超出非居民上限就不能中。",
+      "**非居民 10% 上限**（原文）：「In controlled hunts with 19 or fewer tags, no more than one nonresident tag may be issued. In controlled hunts with more than 19 tags, except unlimited controlled hunts, no more than 10 percent of the tags may be issued to nonresidents.」**第二轮抽签和剩余标签不受此限**，也不受等待期限制。",
+      "**驼鹿 / 大角羊 / 雪羊只能报一种，而且报了就不能报其他受控猎**：同年只能申请其中一个物种，并且第一申请期不能再报鹿、马鹿、叉角羚的普通受控猎（不限量受控猎、额外猎、黑熊、火鸡受控猎和指定损害猎除外，8 月的第二轮和剩余标签也可以）。中签后 2 年不能再报同物种；驼鹿一生 1 头有角 + 1 头无角，大角羊一生 1 只 Rocky Mountain + 1 只 California 公羊，雪羊 1977 年以来打到过就终生不能再报。",
+      "**先买执照再申请**：非居民申请任何受控猎或鹿 / 马鹿抽签前都要先买当年的狩猎执照（$185 + $10 附加费，2027 年执照 2026 年 12 月 1 日开售），没中也不退。驼鹿 / 大角羊 / 雪羊须在申请时把标签费一起付清（非居民共 $2,672.50），没中退标签费、扣 $45.75 申请费。",
+      "**只有两个志愿、志愿顺序很重要**：受控猎的第一志愿全部抽完才轮到第二志愿，热门猎号的第二志愿基本没机会；非居民鹿 / 马鹿抽签有 5 个志愿，但 2026 年马鹿全部发在第一、第二志愿，鹿全部发在第一到第三志愿。",
+      "**中签后按时买标签**：鹿、马鹿、叉角羚、秋季熊受控猎须在 **8 月 1 日**前买，否则作废、进入 8 月 5–15 日的第二轮；8 月 25 日上午 10 点（MT）起剩余标签先到先得。非居民抽签的标签 1 月 20 日 / 3 月 20 日前买。",
+      "**等待期**：抽中限量的只限公鹿 / 只限公马鹿受控猎（第一申请期），次年不能报同物种的限量只限公猎；叉角羚抽中任何限量猎，次年不能报限量叉角羚猎。",
+      "**非居民鹿 / 马鹿标签可以改打熊、狮、狼**：没用过的非居民鹿或马鹿标签，在同一单元 / 区、同时也开放熊、美洲狮或狼季时，可以用来打 1 头黑熊、美洲狮或灰狼（用掉后就不能再打鹿 / 马鹿）。",
+      "**Super Hunt 是不用执照的抽奖**：每份 $6（组合 $20），份数不限，中奖可在全州任何开放的鹿、马鹿、叉角羚或驼鹿猎使用，5 月 31 日和 8 月 10 日两次截止。"
+    ]
+  },
+  "deadlines": [
+    {
+      "id": "id-2026-nr-draw-close",
+      "titleZh": "2027 非居民一般季鹿 / 马鹿抽签第一申请期截止（已过）",
+      "date": "2026-12-15",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer",
+        "elk"
+      ],
+      "noteZh": "申请期 2026 年 12 月 5–15 日（DAV 减价抽签同期，且只有这一期），须先买 2027 年狩猎执照，每物种 $18 申请费，最多 5 个志愿、4 人组队。本站更新时（2026-12-19）已截止；2027 年 1 月初公布结果。",
+      "url": "https://idfg.idaho.gov/licenses/tag/quotas/nonresident"
+    },
+    {
+      "id": "id-2027-license-year",
+      "titleZh": "2027 年执照生效，2026 年执照和标签到期",
+      "date": "2027-01-01",
+      "speciesIds": [],
+      "noteZh": "执照和多数标签按日历年有效（设陷阱执照 7 月 1 日至次年 6 月 30 日）。2027 年执照 2026 年 12 月 1 日已开售；跨年的猎季（如 1 月的秋季火鸡、冬季狮、狼）须买新一年的执照和标签。",
+      "url": "https://idfg.idaho.gov/licenses/fees-nonresident"
+    },
+    {
+      "id": "id-2027-nr-draw-claim-1",
+      "titleZh": "非居民抽签第一期中签者购买标签截止",
+      "date": "2027-01-20",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer",
+        "elk"
+      ],
+      "noteZh": "1 月初公布结果；没在 1 月 20 日前买的标签作废并转入 2 月的第二申请期（DAV 标签可等到 3 月 20 日）。",
+      "url": "https://idfg.idaho.gov/licenses/tag/quotas/nonresident"
+    },
+    {
+      "id": "id-2027-spring-bear-apply",
+      "titleZh": "2027 春季黑熊受控猎申请截止",
+      "date": "2027-02-15",
+      "speciesIds": [
+        "black-bear"
+      ],
+      "noteZh": "申请期 1 月 15 日–2 月 15 日（2027 年春季共 150 张）；剩余标签 4 月 1 日起先到先得。",
+      "url": "https://idfg.idaho.gov/licenses/controlled/apply"
+    },
+    {
+      "id": "id-2027-nr-draw-second",
+      "titleZh": "非居民抽签第二申请期截止",
+      "date": "2027-02-15",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer",
+        "elk"
+      ],
+      "noteZh": "第二申请期 2 月 5–15 日，只抽第一期没卖出的非居民标签；第一期中签的人（即使没买）不能参加。3 月初公布结果。",
+      "url": "https://idfg.idaho.gov/licenses/tag/quotas/nonresident"
+    },
+    {
+      "id": "id-2027-spring-turkey-apply",
+      "titleZh": "2027 春季火鸡受控猎申请截止",
+      "date": "2027-03-01",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "申请期 2 月 1 日–3 月 1 日，3 月 20 日前出结果；剩余标签 3 月 25 日上午 10 点（MDT）先到先得。",
+      "url": "https://idfg.idaho.gov/sites/default/files/seasons-rules-upland-game-2026-2027_0.pdf"
+    },
+    {
+      "id": "id-2027-nr-draw-claim-2",
+      "titleZh": "非居民抽签第二期及所有 DAV 标签购买截止",
+      "date": "2027-03-20",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer",
+        "elk"
+      ],
+      "noteZh": "过期未买的标签进入当年第一次退回标签销售（Returned Tag Sale，先到先得，日期 IDFG 12 月公布）。非居民 Junior Mentored 的鹿和非限额马鹿区标签 3 月下旬开售。",
+      "url": "https://idfg.idaho.gov/licenses/tag/quotas/nonresident"
+    },
+    {
+      "id": "id-2027-big-game-brochure",
+      "titleZh": "2027 年大型猎物季节公布",
+      "date": "2027-04-01",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer",
+        "elk",
+        "pronghorn",
+        "black-bear",
+        "mountain-lion",
+        "gray-wolf"
+      ],
+      "noteZh": "委员会 2027 年 3 月定季节，2027 年大型猎物手册 4 月出版（具体日期未公布）；受控猎猎号和名额以新手册为准，已抽到的非居民标签须按 2027 年规则使用。",
+      "url": "https://idfg.idaho.gov/rules/big-game"
+    },
+    {
+      "id": "id-2027-msg-apply",
+      "titleZh": "驼鹿、大角羊、雪羊受控猎申请截止",
+      "date": "2027-04-30",
+      "speciesIds": [
+        "moose",
+        "rocky-mountain-bighorn-sheep",
+        "mountain-goat"
+      ],
+      "noteZh": "IDFG 常年申请期 4 月 1–30 日；第二轮 6 月 15–25 日。2027–2028 年的驼鹿、大角羊、雪羊手册尚未出版，猎号和名额以新手册为准。",
+      "url": "https://idfg.idaho.gov/licenses/controlled/apply"
+    },
+    {
+      "id": "id-2027-super-hunt-1",
+      "titleZh": "Super Hunt 第一轮截止",
+      "date": "2027-05-31",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer",
+        "elk",
+        "pronghorn",
+        "moose"
+      ],
+      "noteZh": "6 月开奖；第一轮的票不参加第二轮（8 月 10 日截止）。不需要执照，份数不限。",
+      "url": "https://idfg.idaho.gov/licenses/controlled/apply"
+    },
+    {
+      "id": "id-2027-big-game-apply",
+      "titleZh": "鹿、马鹿、叉角羚、秋季熊、秋季火鸡、天鹅受控猎申请截止",
+      "date": "2027-06-05",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer",
+        "elk",
+        "pronghorn",
+        "black-bear",
+        "wild-turkey",
+        "tundra-swan"
+      ],
+      "noteZh": "IDFG 常年申请期 5 月 1 日–6 月 5 日，7 月初出结果（秋季火鸡 7 月 10 日前，剩余标签 7 月 15 日开卖）。",
+      "url": "https://idfg.idaho.gov/licenses/controlled/apply"
+    },
+    {
+      "id": "id-2027-msg-second",
+      "titleZh": "驼鹿、大角羊、雪羊第二轮申请截止",
+      "date": "2027-06-25",
+      "speciesIds": [
+        "moose",
+        "rocky-mountain-bighorn-sheep",
+        "mountain-goat"
+      ],
+      "noteZh": "第二轮 6 月 15–25 日，非居民 10% 上限和等待期不适用，往年打过的人也能报。",
+      "url": "https://idfg.idaho.gov/licenses/controlled/apply"
+    },
+    {
+      "id": "id-2027-tag-exchange",
+      "titleZh": "一般季鹿 / 马鹿换签截止；设陷阱报告截止",
+      "date": "2027-07-31",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer",
+        "elk",
+        "bobcat",
+        "river-otter",
+        "beaver"
+      ],
+      "noteZh": "2026 年 7 月 1 日起的新规：一般季鹿、马鹿标签 7 月 31 日后不能再换（IDAPA 13.01.04），换签费 $3.75；已有一般季标签的受控猎中签者也须在 7 月 31 日前换成受控猎标签。设陷阱者须在 7 月 31 日前交 Mandatory Furtaker Report。",
+      "url": "https://idfg.idaho.gov/sites/default/files/seasons-rules-big-game-2026.pdf"
+    },
+    {
+      "id": "id-2027-ch-tag-purchase",
+      "titleZh": "受控猎中签者购买标签截止",
+      "date": "2027-08-01",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer",
+        "elk",
+        "pronghorn",
+        "black-bear"
+      ],
+      "noteZh": "2026 年手册的日期（每年相同）：不限量猎以外的鹿、马鹿、叉角羚、秋季熊受控猎标签须在 8 月 1 日前买，否则作废、进入第二轮。2027 年以新手册为准。",
+      "url": "https://idfg.idaho.gov/sites/default/files/seasons-rules-big-game-2026.pdf"
+    },
+    {
+      "id": "id-2027-sage-crane-sale",
+      "titleZh": "艾草松鸡、沙丘鹤标签开售",
+      "date": "2027-08-02",
+      "speciesIds": [
+        "greater-sage-grouse",
+        "sandhill-crane"
+      ],
+      "noteZh": "上午 10 点（MT）起先到先得，额满为止（2026 年为 8 月 3 日；2027 年日期见 2026 & 2027 高地鸟手册和 2026–27 候鸟手册）。2027 年艾草松鸡的季节和名额要到 2027 年 7 月才定。",
+      "url": "https://idfg.idaho.gov/sites/default/files/seasons-rules-upland-game-2026-2027_0.pdf"
+    },
+    {
+      "id": "id-2027-super-hunt-2",
+      "titleZh": "Super Hunt 第二轮截止",
+      "date": "2027-08-10",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer",
+        "elk",
+        "pronghorn",
+        "moose"
+      ],
+      "noteZh": "8 月开奖；第一轮（5 月 31 日截止）的票不参加第二轮。",
+      "url": "https://idfg.idaho.gov/licenses/controlled/apply"
+    },
+    {
+      "id": "id-2027-second-drawing",
+      "titleZh": "鹿、马鹿、叉角羚、秋季熊、天鹅第二轮申请截止",
+      "date": "2027-08-15",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer",
+        "elk",
+        "pronghorn",
+        "black-bear",
+        "tundra-swan"
+      ],
+      "noteZh": "第二轮 8 月 5–15 日，抽第一轮没人报或没人买的名额；非居民 10% 上限和等待期不适用。8 月 25 日前通知。",
+      "url": "https://idfg.idaho.gov/licenses/controlled/apply"
+    },
+    {
+      "id": "id-2027-leftover",
+      "titleZh": "受控猎剩余标签先到先得",
+      "date": "2027-08-25",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer",
+        "elk",
+        "pronghorn",
+        "black-bear"
+      ],
+      "noteZh": "2026 年手册的日期（8 月 25 日或下一个工作日上午 10 点 MT）；不受非居民上限限制。2027 年以新手册为准。",
+      "url": "https://idfg.idaho.gov/sites/default/files/seasons-rules-big-game-2026.pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "nonresident-draw",
+      "titleZh": "非居民一般季鹿 / 马鹿标签：抽签（2026 年起）",
+      "summaryZh": "非居民不能再直接买一般季鹿、马鹿标签：每年 12 月 5–15 日抽签（2027 年标签的已截止），最多 5 个志愿、4 人组队、每物种 $18，没有积分。",
+      "essential": true,
+      "bodyZh": "- **从 2026 年猎季起，非居民一般季鹿、马鹿标签（包括 DAV 标签）一律随机抽签**，不再直接购买（IDFG 2026 年大型猎物手册 p.7、p.119；2027 Nonresident Supplement）。居民的一般季鹿和非限额马鹿区标签仍然不限量。\n- **2027 年标签**：第一申请期 **2026 年 12 月 5–15 日**（已截止），2027 年 1 月初公布，**1 月 20 日**前买标签；第二申请期 **2027 年 2 月 5–15 日**，3 月初公布，**3 月 20 日**前买；剩下的进入退回标签销售（Returned Tag Sale），全年不定期举行。\n- **申请条件**：先买 2027 年可猎大型猎物的狩猎执照（$185 + $10 附加费）；每物种 $18 申请费；执照费和申请费都不退。鹿 1 份（regular 和白尾鹿可填在同一份）、马鹿 1 份；每份最多 5 个志愿；最多 4 人组队，所有成员申请前都须有执照，组队只有在剩余名额够全队时才中。DAV 可再报 DAV 减价抽签（鹿 500 张、马鹿 300 张，只限非限额区），两个都中只能选一张。\n- **怎么抽**：每份申请一个随机号，先按号处理所有第一志愿，再依次处理第二到第五志愿。**不用积分**。\n- **名额**：鹿全州 15,500 张、马鹿 12,815 张（含向导分配名额：2027 年鹿 1,906、马鹿 3,044），每个鹿单元和马鹿区另有非居民上限。2026 年马鹿总中签率 32.15%、鹿 53.72%。\n- **抽到之后**：标签可用于该单元 / 区一般季的各种武器季（射箭、前装枪须另买许可）；7 月 31 日前可付费换区（视剩余名额）；没用的标签可以在同单元同时开放时改打黑熊、美洲狮或灰狼。向导分配名额中 7 月 31 日前没卖出的，8 月初公开销售，非居民可当第一或第二张，居民可按非居民价当第二张（第二张鹿标签不能用于 10、10A、12、16A、17、19、20 单元，Elk City 区没有第二张马鹿标签）。\n- **2027 年季节还没定**：委员会 2027 年 3 月才定季节，抽签时只能参照 2026 年手册；季节有变自己负责查，猎季被整个取消 IDFG 才会通知。\n- 非居民的受控猎标签不占一般季名额，但每个受控猎号仍受 10% 上限。",
+      "url": "https://idfg.idaho.gov/licenses/tag/quotas/nonresident"
+    },
+    {
+      "id": "controlled-hunt-limits",
+      "titleZh": "受控猎：非居民 10% 上限、志愿、组队与等待期",
+      "summaryZh": "受控猎纯随机、只有两个志愿；非居民每个猎号最多 10%（19 张及以下最多 1 张），第二轮和剩余标签不限；抽中限量公鹿 / 公马鹿 / 叉角羚次年不能再报。",
+      "essential": true,
+      "bodyZh": "- **非居民上限（大型猎物手册 p.109 原文）**：「In controlled hunts with 19 or fewer tags, no more than one nonresident tag may be issued. In controlled hunts with more than 19 tags, except unlimited controlled hunts, no more than 10 percent of the tags may be issued to nonresidents.」委员会还限制了部分不限量受控猎的非居民标签，见各猎号备注。IDAPA 13.01.04.315 写的是「nineteen (19) or fewer」和「more than twenty (20) tags」（恰好 20 张的情况字面上没写到），逐个猎号计算；向导分配猎、LAP、土地主许可猎、紧急损害猎不受限。\n- **驼鹿 / 大角羊 / 雪羊**按物种计算 10%，手册写「10 张或以下的猎号最多 1 张」；拍卖和抽奖的特别大角羊标签不计入。\n- **第二轮和剩余标签**：「The 10 percent nonresident quota and the waiting period restrictions do not apply in the second drawing or leftover tag sales.」第二轮 8 月 5–15 日（MSG 6 月 15–25 日），剩余标签 8 月 25 日上午 10 点（MT）起先到先得。\n- **志愿**：第一、第二两个；第二志愿自动参加。**每人每物种 1 份申请**，另加 1 份额外猎（X 系列）申请；重复申请全部作废。第一轮中签的人不能参加同年第二轮（申请额外猎除外）。不限量受控猎只在第一申请期，部分标明「first choice only」的只能填第一志愿。\n- **组队**：鹿、马鹿、叉角羚 2–4 人；黑熊、火鸡、驼鹿、大角羊、雪羊、天鹅 2 人；志愿须相同，一人不合格整份作废；含非居民的组队只有在不超过非居民上限时才能中。\n- **等待期**：第一申请期抽中限量只限公鹿或只限公马鹿猎，次年不能报同物种限量只限公受控猎；抽中任何限量叉角羚猎，次年不能报限量叉角羚猎（例：2026 年抽中的 2028 年才能再报）。驼鹿、大角羊、雪羊中签后 2 年不能报同物种。\n- **抽中后**：鹿、马鹿受控猎中签者不能再用同物种的其他标签打猎（额外猎、损害猎和非居民一般季第二张标签除外）。居民报了受控马鹿猎，限额马鹿区一般季标签开售后要等 5 天才能买。\n- **青少年猎号**：9–17 岁可报（猎时须 10–17 岁）。受控猎标签可转给自己的子女或孙辈（18 岁以下，驼鹿 / 大角羊 / 雪羊 / 灰熊除外），居民只能转给居民、非居民只能转给非居民。\n- 往年中签率在 IDFG Hunt Planner（idfg.idaho.gov/huntplanner）和 idfg.idaho.gov/CHodds 查询。",
+      "url": "https://idfg.idaho.gov/licenses/controlled/apply"
+    },
+    {
+      "id": "moose-sheep-goat",
+      "titleZh": "驼鹿、大角羊、雪羊：终生限额与「只能报一种」",
+      "summaryZh": "三种每年只能报一种，报了就不能报其他大型猎物受控猎；中签后 2 年不能再报；驼鹿、大角羊、雪羊都有终生收获限制。",
+      "essential": true,
+      "bodyZh": "- **只能报一种（MSG 手册原文）**：「A person may apply for only one species. Any person applying for any moose, bighorn sheep, or mountain goat hunt is prohibited from applying for any other big game controlled hunt in the same year.」例外：鹿、马鹿、叉角羚的损害猎，黑熊受控猎，鹿、马鹿、叉角羚的剩余受控猎标签，不限量受控猎，以及鹿、马鹿、叉角羚、火鸡的额外猎。IDAPA 13.01.04.320.11.a 另列灰狼受控猎。\n- **申请期**：每年 4 月 1–30 日（2026 年 6 月 10 日前通知）；第二轮 6 月 15–25 日（7 月初抽）；剩余标签 7 月 10 日起。可在代售点、IDFG 办事处、GoOutdoorsIdaho.com 申请。第二轮和剩余标签对所有人开放，往年打过、在等待期内的人也能买，非居民上限不适用。\n- **费用**：申请时付全额标签费加申请费——非居民 $2,626.75 + $45.75 = $2,672.50，居民 $199.75 + $16.75（Price Lock 合计 $183.50）；没中退还标签费。\n- **驼鹿**：中签后 2 年不能再申请驼鹿；一生最多 1 头有角（角长于 6 英寸）+ 1 头无角驼鹿，Super Hunt 和剩余标签例外。10 天内把角交到 IDFG 区域办事处或执法官检查；没打到的须在猎季结束后 10 天内交回标签，否则可能失去以后的申请资格。\n- **大角羊**：爱达荷 I-84 以北是 Rocky Mountain 大角羊，以南是 California 大角羊（本站同用一个物种页）。中签后 2 年不能再申请；一生最多 1 只 Rocky Mountain + 1 只 California 公羊（拍卖、抽奖标签例外），同年不能同时报两种；打过母羊 5 年内不能再报母羊。羊角须在 10 天内检查并打金属钉标记。2025 & 2026 年共 100 张（含特别抽奖和拍卖标签）；2026 年更正：5007 猎号减 1 张，California 7001（40 区，因疾病清群）和 7002（41 区）取消。\n- **雪羊**：2025 & 2026 年共 40 张，法律上公母都可以打（猎号备注注明带仔母羊不能打），IDFG 鼓励只打公羊；领标签前须通过 IDFG 的雪羊性别辨认课程。中签后 2 年不能再申请；1977 年以来在爱达荷打到过雪羊的人终生不能再申请。\n- **特别大角羊标签**：1 张拍卖、1 张抽奖（Idaho Wild Sheep Foundation 售票，$20 一张，7 月最后一个星期五开奖），不受终生限额，不计入 10% 上限。\n- 2027–2028 年驼鹿、大角羊、雪羊手册尚未出版（本站更新时只有 2025 & 2026 年版）。",
+      "url": "https://idfg.idaho.gov/rules/moose-sheep-goat"
+    },
+    {
+      "id": "hunter-education",
+      "titleZh": "猎人教育（Hunter Education）与弓猎教育",
+      "summaryZh": "1975 年 1 月 1 日及以后出生的人买狩猎执照须有猎人教育证书（以前在任何州持过狩猎执照的除外）；买射箭许可须有弓猎教育证书。",
+      "essential": true,
+      "bodyZh": "- 买狩猎执照时，**1975 年 1 月 1 日或以后出生**的人须出示猎人教育证书，除非以前持有过爱达荷或其他州的有效狩猎执照。外州（如加州）的猎人教育证书有效，第一次买爱达荷执照时须提供证书号和发证州，可以自己加到 GoOutdoorsIdaho.com 账户里；非居民抽签期间请 IDFG 代加的，须在 12 月 12 日下午 2 点前交才能保证在截止前处理好。\n- 买**射箭许可（Archery Permit）**须有弓猎教育证书，或证明曾在爱达荷或外州持过只限射箭的标签；交弓猎教育证书请 IDFG 处理须预留 3–5 个工作日，不要等到开售前一刻。\n- 设陷阱：2011 年 7 月 1 日以后第一次买爱达荷设陷阱执照的人须先上设陷阱教育课；设陷阱猎狼还须上狼设陷阱教育课（两者不能互相代替）。\n- 猎黑熊须先通过网上黑熊 / 灰熊辨认测试；抽中雪羊须通过性别辨认课程。\n- **Hunting Passport**（$1.75，一生一次）：从没持过任何州狩猎执照的人（居民或非居民，8 岁以上）可以不上猎人教育先试猎一年，须由 18 岁以上持爱达荷狩猎执照的成人陪同（一人最多带两人）；不能申请受控猎。",
+      "url": "https://idfg.idaho.gov/hunt/education"
+    },
+    {
+      "id": "harvest-reporting",
+      "titleZh": "强制报告、送检与标签",
+      "summaryZh": "每张鹿、马鹿、叉角羚标签都要在收获或猎季结束后 10 天内报告；熊、狮、狼 10 天内本人送检头骨和皮；猎到后立刻在标签上剪去月份和日期。",
+      "essential": true,
+      "bodyZh": "- **鹿、马鹿、叉角羚**：每张标签都要报告（不管有没有去猎）：收获后 10 天内，或没猎到 / 没去猎的在猎季结束后 10 天内，网上、Go Outdoors Idaho App 或电话 1-877-268-9365。\n- **黑熊、美洲狮、灰狼**：10 天内把头骨和带性别证据的皮交到 IDFG 区域办事处、检查站或执法官处，取一颗前臼齿、皮上挂出口标签（export tag），填写死亡报告；须解冻后再送。Boise 总部不能检查。可委托他人送检（须附 proxy statement）。\n- **驼鹿、大角羊、雪羊**：10 天内送检（角或头）；没打到的猎季结束后 10 天内交回标签。\n- **短尾猫、水獭**：短尾猫毛皮须送 IDFG 办事处或检查点挂标签；水獭须在 72 小时内送到捕获地所在区域办事处；每张标签居民 $3、非居民 $3.50，另加 $1.75 手续费。**天鹅** 3 天内送检整只鸟。\n- **标签**：猎到后立即在标签上剪掉月份和日期并挂在胴体上，一直保留到加工或最后储存；有角限制的猎，角要随胴体运输；限骡鹿或限白尾鹿的季节，去头后须保留连在胴体上的尾巴。替别人运输猎物须有书面 proxy statement。\n- **必须停车接受检查**：遇到 IDFG 检查站，不管有没有猎物、是否在外州打猎，都要停车报告。\n- **肉不能浪费**：鹿、马鹿、驼鹿等须带走后腿（到踝）、前腿（到膝）、背脊和里脊；黑熊、美洲狮、灰狼不要求带肉。",
+      "url": "https://idfg.idaho.gov/sites/default/files/seasons-rules-big-game-2026.pdf"
+    },
+    {
+      "id": "cwd",
+      "titleZh": "慢性消耗病（CWD）：强制检测、运输与进口限制",
+      "summaryZh": "14、18、23、63A、64、69 单元和 1 单元一部分的鹿 10 天内必须送检；14、18 单元和 1 单元一部分是 CWD 管理区，鹿、马鹿、驼鹿的胴体不能整只运出；从有 CWD 的州（包括加州）带入的部位有限制。",
+      "essential": true,
+      "bodyZh": "- **强制检测（2026 年起）**：在 **14、18、23、63A、64、69 单元和 1 单元的一部分**（Boundary 县 Selkirk 山脊以东）猎到的骡鹿和白尾鹿，须在 **10 天内**交淋巴结或整个头（齐颅底以下至少 3 英寸割下）给 IDFG 检测；Boise 总部不能取样。\n- **CWD 管理区**：14、18 单元和 1 单元上述部分。不能把鹿、马鹿、驼鹿的胴体或任何部位运出管理区，只允许法规列出的例外（切好包装的肉、不含脑和脊髓的四分体或去骨肉、可食内脏（脑除外）、不带头的皮、上犬齿、成品标本、干燥的角、清理干净的头骨，欧式头骨只能在管理区内处理）；头、淋巴结交 IDFG 取样时，猎人可留头骨盖，其余由 IDFG 处理。\n- **进口限制**：禁止把有 CWD 记录的州、加拿大省份或国家的野生鹿、马鹿、驼鹿胴体或部位带进爱达荷，例外同上（切好包装的肉、不含脑和脊髓的四分体或去骨肉、清理干净的头骨 / 头骨盖、不带头的皮、犬齿、成品标本、干燥的角）。违规的胴体会被没收，处理费用由违规者承担。最新信息见 idfg.idaho.gov/cwd。",
+      "url": "https://idfg.idaho.gov/cwd"
+    },
+    {
+      "id": "hunter-orange",
+      "titleZh": "猎人橙",
+      "summaryZh": "爱达荷猎大型猎物不强制穿猎人橙；只有在雉鸡放养区（Upland Game Bird Permit 区）雉鸡季期间，所有高地鸟猎人须在腰以上穿至少 36 平方英寸的猎人橙。",
+      "bodyZh": "- 2026 年大型猎物手册和驼鹿、大角羊、雪羊手册都没有猎人橙要求，鹿、马鹿季也不强制；不少单元的射箭、前装枪季和任意武器季或受控猎时间重叠，自愿穿更安全。\n- **雉鸡放养区**：雉鸡季期间在 IDFG 放养雉鸡的地点（须 Upland Game Bird Permit 的 WMA 等）猎任何高地鸟，须在腰以上穿可见的猎人橙，至少 36 平方英寸；这些地点雉鸡季射猎时间从上午 10 点开始（Clearwater 区上午 8 点）。",
+      "url": "https://idfg.idaho.gov/rules/upland"
+    },
+    {
+      "id": "wolves",
+      "titleZh": "灰狼：全年可猎可设陷阱，标签不限张数",
+      "summaryZh": "灰狼在爱达荷是大型猎物，私人土地全州 7/1–6/30 开放并允许扩展手段；狼标签每张 1 只、张数不限（非居民 $31.75）；设陷阱须设陷阱执照加狼设陷阱教育。",
+      "bodyZh": "- **狩猎季（2026 年 7 月–2027 年 6 月）**：私人土地全州 7 月 1 日–6 月 30 日，允许扩展手段（expanded methods：不受武器限制、私人土地经许可可用饵、可用狗、持许可可在狩猎时间外打）；公共土地中 1、2、3、5、8、8A、11、11A、13、19A、21、21A、25 等单元 7 月 1 日–6 月 30 日按一般规则，4、4A、6、7、9、10、10A、12、14–20A 等单元 4 月 1 日–11 月 14 日一般规则、11 月 15 日–3 月 31 日扩展手段，逐单元见手册 p.80。\n- **设陷阱季**另列（手册 p.81–83）；手册注明爱达荷的狼设陷阱季正在联邦法院诉讼中，19 个县的设陷阱季已因法院裁决关闭，下套前须查 IDFG 网站。\n- **标签**：没有日限额和季限额，一张标签一只，张数不限；配狩猎执照买的日历年内有效，配设陷阱执照买的 7 月 1 日至次年 6 月 30 日有效。未用的非居民鹿 / 马鹿标签也能在同单元同时开放时打狼。\n- **方法**：季节表注明的地方可用电子诱叫；除扩展手段季外不能用狗；不能在 IDFG 大型猎物投喂点半英里内（私人土地除外）或垃圾场 200 码内猎狼；在联邦土地上为猎狼放饵属违法倾倒，持熊饵许可在合法熊饵站顺带打狼除外。\n- **设陷阱**：须设陷阱执照（非居民 $331.75）、狼设陷阱教育证书和狼标签；每 72 小时巡查一次，2026 年 7 月 1 日起可用远程传输相机代替（只限狼陷阱）。\n- **送检**：10 天内交头骨和皮检查。爱达荷禁猎渔貂、敏狐、猞猁、狼獾，设狼陷阱时注意误捕，误捕须按规定在 72 小时内报告。",
+      "url": "https://idfg.idaho.gov/sites/default/files/seasons-rules-big-game-2026.pdf"
+    },
+    {
+      "id": "bears-lions-hounds",
+      "titleZh": "黑熊、美洲狮：辨熊测试、饵站、猎犬与幼崽保护",
+      "summaryZh": "猎黑熊先过网上黑熊 / 灰熊辨认测试；带幼崽的母熊、带斑点幼崽的母狮和斑点幼崽都不能打；用饵要熊饵许可，用狗要猎犬许可（非居民名额有限）。",
+      "bodyZh": "- **辨熊测试**：猎黑熊前须通过 IDFG（或其他州机构）的网上黑熊 / 灰熊辨认测试，带打印或电子证书，可以重考。季节表在北部 1–7、9、17 单元和东部 60–62A 等单元注明可能遇到灰熊；灰熊受联邦保护，不能打。\n- **限制**：不能打带幼崽的母熊；不能打带斑点的美洲狮幼崽或带斑点幼崽的母狮；不能设陷阱或活捉熊、狮；不能在垃圾场 200 码内猎熊，或在 IDFG 大型猎物投喂点半英里内猎狮（私人土地除外）。不要求带走熊、狮的肉。\n- **用饵**：只有黑熊可以用饵（狼另有规定），须 Bear Baiting Permit（IDFG 办事处或邮寄办理），每人最多 3 个饵站；不能用任何猎鸟、大型猎物、高地猎物、猎鱼（包括养殖来源）或受保护动物的部位，不能用盐，哺乳动物饵须去皮；饵站离水源 200 英尺以上、离营地和住宅半英里以上；部分单元禁用饵。饵站被灰熊使用须立即报告，当季停用。\n- **猎犬**：黑熊、美洲狮、短尾猫、狐可以用狗，须 Hound Hunter Permit；各单元有禁止用狗的时段和训练季（见季节表）。非居民许可 11 月 15 日–12 月 1 日申请（次年用），不是向导的非居民每年最多 70 张。非居民报允许用狗的黑熊受控猎，须在前一年 12 月已抽到猎犬许可。可在合法狩猎时间、击中后 72 小时内用 1 条拴绳的血迹追踪犬寻找受伤的大型猎物，不需要许可。\n- **电子诱叫**：只能在季节表注明的地方用于美洲狮、黑熊和灰狼；美洲狮在 1、60、60A、61、62、62A 单元为避免和灰熊冲突而受限制（见季节表）。\n- **非居民第二张标签**：熊、狮在指定的北部和荒野单元有 $41.75 的减价 / 第二张标签，每年最多 2 张一般季标签。",
+      "url": "https://idfg.idaho.gov/sites/default/files/seasons-rules-big-game-2026.pdf"
+    },
+    {
+      "id": "weapons",
+      "titleZh": "合法武器与弹药",
+      "summaryZh": "大型猎物不能用边缘发火枪（美洲狮和陷阱中的狼除外）、霰弹不能小于 #00 鹿弹、枪上不能装电子设备；前装枪和弓有最低口径、拉力和箭重；猎水禽须用无毒弹和不超过 3 发的霰弹枪。",
+      "bodyZh": "- **大型猎物枪械**：枪连镜、背带等不超过 16 磅；霰弹不能小于 #00 鹿弹；不能用边缘发火步枪 / 手枪或前装手枪（美洲狮和陷阱中的狼除外）；不能用全自动；枪和瞄准镜上不能装电子设备（电池或氚光十字线可以）。\n- **前装枪**：鹿、叉角羚、美洲狮、狼至少 .45 口径，马鹿、驼鹿、大角羊、雪羊、黑熊至少 .50；前装枪专属季只能用开放式或觇孔瞄具（不能用瞄准镜和电子设备）、散装黑火药或替代品（不能用药饼）、燧发或外露火帽（不能用 209 底火）。\n- **弓**：拉力至少 40 磅，箭加箭头至少 300 格令、箭长至少 24 英寸（十字弓箭至少 12 英寸）；十字弓至少 150 磅，但射箭专属季不能用十字弓（有残障许可除外）；弓和箭上不能装电子设备（发光箭尾可以），射箭专属季不能用放大瞄具。\n- **气枪**：只能用预充气（PCP）气枪，鹿、叉角羚、美洲狮、狼至少 .35 口径，马鹿、驼鹿、大角羊、雪羊、黑熊至少 .45；火鸡可用至少 .30 口径的 PCP 气枪。\n- **高地鸟、火鸡**：只能用霰弹（弹壳不超过 3½ 英寸）或前装霰弹枪（森林松鸡可用任何枪械）；火鸡铅弹不大于 BB、钢弹不大于 T。不能用电子诱叫、不能用饵、不能从船上射。\n- **候鸟**：猎水禽（鸭、雁、骨顶鸡、天鹅）必须用无毒弹；猎天鹅、鸽、沙丘鹤时不能携带大于 T 号（直径 0.2 英寸）的弹丸，鸽和沙丘鹤不要求无毒弹；霰弹枪最多装 3 发（乌鸦除外；光雁专属季 2027 年 2 月 16 日–3 月 10 日在 3、4 区可用电子诱叫和不封堵的霰弹枪）。\n- **新科技限制（2026 年起）**：每年 8 月 30 日–12 月 31 日不能用热成像、夜视、公共土地上的实时传输追踪相机或无人机来狩猎或侦察大型猎物和猎鸟；猎狼、美洲狮、掠食动物，回收受伤猎物和巡查陷阱除外。",
+      "url": "https://idfg.idaho.gov/sites/default/files/seasons-rules-big-game-2026.pdf"
+    },
+    {
+      "id": "methods-vehicles",
+      "titleZh": "狩猎时间、车辆、无人机与禁用手段",
+      "summaryZh": "大型猎物从日出前半小时到日落后半小时；不能从公路上或隔着公路开枪；不能用无人机或飞机找猎物；部分单元 8 月 30 日–11 月 14 日实行 Motorized Hunting Rule。",
+      "bodyZh": "- **狩猎时间**：大型猎物和高地鸟日出前半小时到日落后半小时；火鸡和候鸟日出前半小时到日落（候鸟按手册时间表，乌鸦另计）；雉鸡放养区雉鸡季上午 10 点起（Clearwater 区上午 8 点）。灰狼在扩展手段季经许可可在狩猎时间外打。\n- **一年一头**：每人每个日历年最多 1 头鹿、马鹿、叉角羚、驼鹿、大角羊、雪羊、黑熊或灰狼，例外是损害猎、额外猎各可多 1 头；鹿、马鹿、叉角羚、美洲狮、黑熊、灰狼都不能超过本人合法持有的标签数（例如非居民第二张鹿 / 马鹿标签、第二张熊 / 狮标签、多张狼标签）。\n- **禁止**：从政府维护道路的路面、路肩或路堤上或隔着它开枪；从机动车（含无人机）上打猎（持残障机动车狩猎许可、车辆停在公路外且静止的除外）；用飞机或无人机找猎物并告诉地面的人，或在同一天用飞机找到后去打；用任何机动车或无人机驱赶猎物；帮别人填标签（party hunting）、转让或使用别人的执照标签；用强光照射打猎（掠食动物和不受保护动物在私人土地有书面许可、公共土地有 IDFG 许可时除外；浣熊在公共土地不需许可）；用无线电遥测找大型猎物（用于猎犬的除外）；用饵（黑熊饵站和狼的规定除外）；除黑熊、美洲狮外用狗猎大型猎物。\n- **Motorized Hunting Rule**：在法规列出的单元猎大型猎物（含驼鹿、大角羊、雪羊）时，8 月 30 日–11 月 14 日只能在对机动车开放、全尺寸汽车能通行的已建道路上使用机动车（2026 年起终止日从 12 月 31 日改为 11 月 14 日，30、30A、36A、37、47、49、70、72 单元已移除）；不适用于高地鸟和高地猎物，猎狼的扩展手段季也不适用。详见手册 p.104–106。另须遵守 USFS、BLM 和私人土地的道路和越野车限制。\n- **电子诱叫**：大型猎物只有美洲狮、黑熊、灰狼在季节表注明的地方可用；高地鸟、火鸡不能用；候鸟只有光雁专属季（3、4 区 2 月 16 日–3 月 10 日）可用。\n- **Wildlife Violator Compact**：50 个州都是成员，任何成员州吊销的狩猎、钓鱼、设陷阱资格，其他州可以同样吊销；非居民不处理爱达荷的罚单，本州执照也会被吊销。Snake River 作为俄勒冈和爱达荷边界的河段和岛屿，持任一州有效执照都可以按该州规定打猎、钓鱼、设陷阱。",
+      "url": "https://idfg.idaho.gov/sites/default/files/seasons-rules-big-game-2026.pdf"
+    },
+    {
+      "id": "trespass",
+      "titleZh": "私人土地许可与封闭区",
+      "summaryZh": "进入任何私人土地打猎、射击、捡回猎物都要书面或其他合法许可；第一次被判非法侵入就强制吊销执照一年。国家公园、国家纪念地和多数州立公园禁猎。",
+      "bodyZh": "- **侵入法**：不论私人土地有没有围栏、耕种或张贴告示，进入或停留在上面射击、打猎、设陷阱或捡回猎物，都须有书面许可或其他合法许可（手册有许可表格）。第一次被判侵入私人土地，强制吊销狩猎 / 钓鱼 / 设陷阱执照一年，并罚款、没收猎物。不能在未持有独占租约的公共土地上张贴禁止进入告示。\n- **IDFG 开放计划**：Access Yes!、Large Tracts 等私人土地对公众开放，有各自的规定（idfg.idaho.gov/access）。可通航河流在高水位线以下属于公共通道。\n- **禁猎区**：所有国家公园、国家纪念地和国家历史公园（Craters of the Moon 在 2000 年 11 月新增的国家保护区部分、Hagerman Fossil Beds 在 Snake River 高水位线以上 50 英尺范围内可猎）；所有州立公园（Thousand Springs 州立公园 Billingsley Creek 单元、Castle Rock 州立公园、City of Rocks 内的州立公园土地除外；Farragut 州立公园只能射箭；候鸟手册另列 Hells Gate、Heyburn 可猎水禽）；Harriman State Park 野生动物保护区；Ada 县 Highway 21、Warm Springs Avenue、New York Canal 围成的区域；Nez Perce 县 Mann's Lake 及其外 300 码；Elmore 县 Glenns Ferry 桥到 Sailor Creek 桥之间的 Snake River 岛屿；以及法律、委员会或联邦野生动物保护区（NWR）另行规定的封闭区。\n- **印第安保留地**：联邦法律禁止未经许可进入印第安保留地打猎、钓鱼、设陷阱。",
+      "url": "https://idfg.idaho.gov/sites/default/files/seasons-rules-big-game-2026.pdf"
+    },
+    {
+      "id": "nonresident-tips",
+      "titleZh": "加州（非居民）猎人须知",
+      "summaryZh": "鹿 / 马鹿要在 12 月抽签，受控猎每号最多 10% 给非居民，驼鹿 / 大角羊 / 雪羊要在 4 月预付 $2,672.50；非居民执照雉鸡开季头 5 天不能用；捡角也要狩猎执照。",
+      "bodyZh": "- **居民身份**：须在爱达荷实际居住满 6 个月并持爱达荷驾照（或身份证等）；在爱达荷有房产或交房产税不算。加州居民一律按非居民。\n- **鹿 / 马鹿的时间线**：12 月 1 日买新一年执照 → 12 月 5–15 日非居民抽签 → 1 月 20 日前买标签 → 2 月 5–15 日第二期 → 3 月 20 日前买 → 3 月定季节、4 月出新手册 → 5 月 1 日–6 月 5 日受控猎（想报受控猎的，非居民抽签的标签不影响申请资格）→ 7 月 31 日前可换区 → 8 月初向导剩余标签和退回标签销售。\n- **退签**：非居民鹿、马鹿标签自愿退签（非伤病等特殊原因）按邮戳日期退部分标签费：5 月 1 日前 75%、5 月 1 日–6 月 30 日 50%、7 月 25%、8 月 1 日起不退，执照费不退；因伤病、怀孕、军事部署、死亡退签扣 $50 手续费。\n- **驼鹿 / 大角羊 / 雪羊**：4 月申请时就要付 $2,672.50，没中才退 $2,626.75；而且报了就不能报其他大型猎物受控猎。\n- **雉鸡**：非居民狩猎执照和小型猎物执照在雉鸡季头 5 天无效（居民 10/15 开季，非居民 10/20 起）。\n- **捡角**：2024 年 7 月 1 日起，非居民在爱达荷捡拾脱落的鹿角、羊角须持爱达荷狩猎执照（小型猎物、非狩猎执照不行）。\n- **一张鹿 / 马鹿标签可以改打熊、狮、狼**：没用的非居民鹿或马鹿标签可在同单元同时开放的季节打 1 头黑熊、美洲狮或灰狼；用掉以后要再打鹿 / 马鹿，只能等有剩余的非居民一般季标签。\n- **只能网上或到店买**：2026 年 12 月 1 日起停止电话销售；需要剪口的标签和许可只能邮寄，要等实体标签到手才能打猎，邮件确认不能代替标签。\n- **时区**：Panhandle、Clearwater 两个区用太平洋时间，其余用山地时间；剩余标签、艾草松鸡和沙丘鹤标签的开卖时间都按山地时间。\n- **越野车**：非居民在爱达荷开 ATV、越野摩托等须向 Idaho Department of Parks and Recreation 买 $12 的 certificate of number 贴纸。\n- **牲口和猎犬**：带马、骡或猎犬入境须有健康证明（咨询 Idaho Department of Agriculture）；在 BLM、国家森林和 IDFG 野生动物管理区用驮畜或营地用草，只能用认证无杂草（weed-free）的干草和饲料。",
+      "url": "https://idfg.idaho.gov/licenses/tag/quotas/nonresident"
+    },
+    {
+      "id": "prohibited-species",
+      "titleZh": "禁猎和保护物种",
+      "summaryZh": "灰熊、驯鹿、野牛、加拿大猞猁没有猎季；渔貂、敏狐、狼獾全州禁猎；山鹌鹑、甘贝尔鹌鹑、侏兔没有猎季；多种地松鼠、飞鼠、鼠兔、蝙蝠受保护；除欧洲椋鸟、灰斑鸠、家麻雀和野鸽外所有鸟都受保护。",
+      "bodyZh": "- **没有猎季**：驯鹿（caribou）、野牛（bison）、灰熊、加拿大猞猁；除野牛外都是受威胁或濒危物种，受州和联邦法律保护。\n- **毛皮动物全州禁猎**：渔貂（fisher）、敏狐（kit fox）、猞猁、狼獾；误捕的活体须立即放生，死的须在 72 小时内通知 IDFG 并上交（误捕上交的短尾猫、渔貂 IDFG 补偿 $25）。猎短尾猫前学会和猞猁区分（猞猁尾尖整圈黑、耳簇长）。疑似猞猁的目击请报告 USFWS Boise 办公室。\n- **高地鸟**：山鹌鹑（mountain quail）和甘贝尔鹌鹑没有猎季；尖尾松鸡只开放东南部 Area 1；母雉鸡不能打。\n- **受保护哺乳动物**：侏兔（pygmy rabbit，和棉尾兔区分：侏兔不到一英尺、尾巴浅灰没有白色）；北爱达荷地松鼠（联邦受威胁）、南爱达荷地松鼠、岩松鼠、Piute 地松鼠、Merriam 地松鼠、金背地松鼠、西南部的 Wyoming 地松鼠 nevadensis 亚种；花栗鼠、鼠兔、北方飞鼠、蝙蝠，以及狼獾、敏狐。\n- **鸟**：除欧洲椋鸟、灰斑鸠（Eurasian collared-dove）、家麻雀和野鸽外，爱达荷所有鸟都受保护，猎鸟只能按猎季规定猎取；所有鹰、猫头鹰、雕和秃鹫都受保护，受保护鸟类的任何部位（即使是捡到的死鸟）都不能拥有。候鸟手册没有秧鸡、黑雁（brant）、斑尾鸽季。\n- **受限个体**：带幼崽的母熊、带斑点幼崽的母狮和斑点幼崽、带仔母雪羊都不能打。",
+      "url": "https://idfg.idaho.gov/sites/default/files/seasons-rules-big-game-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "label": "IDFG Idaho Big Game 2026 Seasons & Rules（重要日期 p.7、强制报告 p.9、鹿 p.10–33、马鹿 p.34–61、叉角羚 p.63–67、黑熊 p.68–73、美洲狮 p.74–76、灰狼 p.77–83、通用规定 p.95–107、受控猎 p.108–112、Super Hunt p.115、执照与费用 p.116–123）",
+      "url": "https://idfg.idaho.gov/sites/default/files/seasons-rules-big-game-2026.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "IDFG 2027 Nonresident Supplement for General Season Deer and Elk（申请日期 p.3–4、全州名额与向导分配 p.4、问答 p.5–7、CWD p.8）",
+      "url": "https://idfg.idaho.gov/sites/default/files/seasons-rules-big-game-supplemental-proclamation-2027.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "IDFG 2026 Nonresident Supplement for General Season Deer and Elk（第一次非居民一般季抽签）",
+      "url": "https://idfg.idaho.gov/sites/default/files/seasons-rules-big-game-supplemental-proclamation-2026-2.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "IDFG Nonresident Draw 页面（2027 年抽签日期、每物种 $18 申请费、抽签流程、不用积分、组队与 DAV 规定）",
+      "url": "https://idfg.idaho.gov/licenses/tag/quotas/nonresident",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "IDFG 2026 Nonresident General Season Deer & Elk Tag Draw Odds（各马鹿区、鹿单元第 1–5 志愿的名额、申请人数、中签人数和中签率）",
+      "url": "https://idfg.idaho.gov/sites/default/files/nonresident-draw-data-and-descriptions_2026-draw.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "IDFG Moose, Bighorn Sheep & Mountain Goat 2025 & 2026 Seasons & Rules（驼鹿、大角羊、雪羊季节与终生限额；受控猎申请、非居民限制、第二轮与剩余标签；费用）",
+      "url": "https://idfg.idaho.gov/sites/default/files/seasons-rules-moose-sheep-goat-2025-26.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "IDFG Upland Game, Turkey & Furbearer 2026 & 2027 Seasons & Rules（高地鸟 p.6–15、兔与红松鼠 p.16–17、火鸡 p.18–29、鹰猎 p.30、毛皮动物 p.31–41、地松鼠 p.42、通用规定 p.43–45、费用 p.46–53）",
+      "url": "https://idfg.idaho.gov/sites/default/files/seasons-rules-upland-game-2026-2027_0.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "IDFG Migratory Game Bird 2026–2027 Seasons & Rules（鸭、秋沙鸭、沙锥与骨顶鸡 p.8、雁 p.9–11、天鹅 p.12、鸽与乌鸦 p.13、沙丘鹤 p.14、证件与联邦规定 p.24–26、封闭区 p.26–28）",
+      "url": "https://idfg.idaho.gov/sites/default/files/seasons-rules-migratory-2026-27.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "IDFG 2026–2027 Sage-grouse Seasons & Rules（12 个猎区的标签配额、季节、限额）",
+      "url": "https://idfg.idaho.gov/sites/default/files/sage-grouse-seasons-rules-2026-2027.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "IDFG Nonresident License, Tag & Permit Fees 页面（2026 年 12 月查看）",
+      "url": "https://idfg.idaho.gov/licenses/fees-nonresident",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "IDFG Resident License, Tag & Permit Fees 页面（2026 年 12 月查看）",
+      "url": "https://idfg.idaho.gov/licenses/fees-resident",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "IDFG Access / Depredation Fee 页面",
+      "url": "https://idfg.idaho.gov/licenses/access-depredation-fee",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "IDFG Controlled Hunt Application Periods 页面（各物种常年申请期）",
+      "url": "https://idfg.idaho.gov/licenses/controlled/apply",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "IDAPA 13.01.04 Rules Governing Licensing（2026-07-01 生效；010 定义、315 非居民限制、320 申请资格、330 组队申请、340 非居民抽签、350 受控猎标签使用、550 非居民名额、601 退款与换签）",
+      "url": "https://adminrules.idaho.gov/rules/current/13/130104.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "Idaho Code §36-408（委员会可限制非居民参加受控猎、向导保留名额上限 25%、2 张特别大角羊标签、Governor's Wildlife Partnership 拍卖标签、狼标签不限张数）",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title36/t36ch4/sect36-408/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "IDFG Resident General Season Elk Tags 页面（居民限额马鹿区标签销售与剩余数）",
+      "url": "https://idfg.idaho.gov/licenses/tag/resident/elk",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "verifiedAt": "2026-12-19"
+}

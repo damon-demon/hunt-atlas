@@ -1,14 +1,16 @@
 // Loads every JSON data file at build time. Adding a state = adding files under states/<code>/.
 import eatingRatingIndex, { inferred as eatingInferredIds } from 'virtual:eating-ratings';
 import huntIndex, { files as huntFileSpecies } from 'virtual:hunt-index';
-import type { Business, Category, DrawHistory, Eating, Hunt, Species, SpeciesStateNotes, StateInfo, StateSpecies } from '../types';
+import stateIndex from 'virtual:state-index';
+import type { Business, Category, DrawHistory, Eating, Hunt, Species, SpeciesStateNotes, StateInfo, StateSpecies, StateSummary } from '../types';
 
 type Mod<T> = Record<string, { default: T }>;
 
 const categoryMods = import.meta.glob('./categories.json', { eager: true }) as Mod<Category[]>;
 const speciesMods = import.meta.glob('./species/*.json', { eager: true }) as Mod<Species>;
-const stateMods = import.meta.glob('./states/*/state.json', { eager: true }) as Mod<StateInfo>;
-const stateSpeciesMods = import.meta.glob('./states/*/species*.json', { eager: true }) as Mod<StateSpecies[]>;
+// State rules and species notes: a small build-time index up front (vite.config.ts), full files lazy per state.
+const stateLoaders = import.meta.glob('./states/*/state.json', { import: 'default' }) as Record<string, () => Promise<StateInfo>>;
+const stateSpeciesLoaders = import.meta.glob('./states/*/species*.json', { import: 'default' }) as Record<string, () => Promise<StateSpecies[]>>;
 // Hunts: lazy per state (MBs per state); counts come from a build-time index (vite.config.ts).
 const huntLoaders = import.meta.glob('./states/*/hunts-*.json', { import: 'default' }) as Record<string, () => Promise<Hunt[]>>;
 const businessMods = import.meta.glob('./states/*/businesses.json', { eager: true }) as Mod<Business[]>;
@@ -29,16 +31,35 @@ export const species: Species[] = Object.values(speciesMods)
 
 export const speciesById = new Map(species.map((s) => [s.id, s]));
 
-export const states: StateInfo[] = Object.values(stateMods).map((m) => m.default);
+/** Every covered state: names, map view, deadlines (full rules and fees: loadStateFull). */
+export const states: StateSummary[] = stateIndex;
 export const stateByCode = new Map(states.map((s) => [s.code, s]));
 
-/** stateSpecies.get('CA')?.get('elk') */
-export const stateSpecies = new Map<string, Map<string, StateSpecies>>();
-for (const [path, mod] of Object.entries(stateSpeciesMods)) {
-  const code = stateOfPath(path);
-  const m = stateSpecies.get(code) ?? new Map<string, StateSpecies>();
-  for (const s of mod.default) m.set(s.speciesId, s);
-  stateSpecies.set(code, m);
+/** stateSpecies.get('CA')?.get('elk') — brief rows: status, access, one-line summary, zone layer. */
+export const stateSpecies = new Map(states.map((s) => [s.code, new Map(s.species.map((x) => [x.speciesId, x]))]));
+
+/** A state's full state.json and species files. */
+export interface StateFull {
+  info: StateInfo;
+  species: Map<string, StateSpecies>;
+}
+const stateFullCache = new Map<string, Promise<StateFull | undefined>>();
+/** Full rules, fees and per-species notes for a state (lazy, cached). */
+export function loadStateFull(code: string): Promise<StateFull | undefined> {
+  let p = stateFullCache.get(code);
+  if (!p) {
+    const c = code.toLowerCase();
+    const info = stateLoaders[`./states/${c}/state.json`];
+    const files = Object.keys(stateSpeciesLoaders).filter((path) => path.split('/')[2] === c).sort();
+    p = info
+      ? Promise.all([info(), Promise.all(files.map((f) => stateSpeciesLoaders[f]()))]).then(([i, lists]) => ({
+          info: i,
+          species: new Map(lists.flat().map((x) => [x.speciesId, x])),
+        }))
+      : Promise.resolve(undefined);
+    stateFullCache.set(code, p);
+  }
+  return p;
 }
 
 const huntFileCache = new Map<string, Promise<Hunt[]>>();
@@ -122,15 +143,22 @@ export function loadDrawHistory(state: string, speciesId?: string): Promise<Map<
 export const membersOf = new Map<string, Species[]>();
 for (const s of species) if (s.memberOf) membersOf.set(s.memberOf, [...(membersOf.get(s.memberOf) ?? []), s]);
 
-/** State rules for a species, falling back to its group hub (CA regulates ducks as one group). */
-export function stateSpeciesFor(speciesId: string, state: string): { ss: StateSpecies; viaGroup?: Species } | undefined {
-  const own = stateSpecies.get(state)?.get(speciesId);
+/** A species' row in a state's map, falling back to its group hub (CA regulates ducks as one group). */
+function pickStateSpecies<T>(m: Map<string, T> | undefined, speciesId: string, state: string): { ss: T; viaGroup?: Species } | undefined {
+  const own = m?.get(speciesId);
   if (own) return { ss: own };
-  const sp = speciesById.get(speciesId);
   // Inherit the group's state rules only where this species actually occurs and is huntable.
-  const hub = sp?.memberOf && sp.usStates.includes(state) ? sp.memberOf : undefined;
-  const viaHub = hub ? stateSpecies.get(state)?.get(hub) : undefined;
+  const hub = hubIn(speciesId, state);
+  const viaHub = hub ? m?.get(hub) : undefined;
   return viaHub ? { ss: viaHub, viaGroup: speciesById.get(hub!) } : undefined;
+}
+/** Brief state rules for a species (no loading needed). */
+export function stateSpeciesFor(speciesId: string, state: string) {
+  return pickStateSpecies(stateSpecies.get(state), speciesId, state);
+}
+/** Full state rules for a species, from loadStateFull's result. */
+export function fullStateSpeciesFor(full: StateFull, speciesId: string, state: string) {
+  return pickStateSpecies(full.species, speciesId, state);
 }
 
 /** The group hub whose hunts/rules apply to this species in `state`, if any (only where the species itself is huntable). */
@@ -161,4 +189,4 @@ export function coveredStatesFor(speciesId: string): string[] {
   return [...stateSpecies.keys()].filter((code) => stateSpeciesFor(speciesId, code));
 }
 
-export const rawModules = { categoryMods, speciesMods, stateMods, stateSpeciesMods, businessMods };
+export const rawModules = { categoryMods, speciesMods, businessMods };
