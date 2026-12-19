@@ -77,7 +77,8 @@ describe('referential integrity', () => {
     for (const h of hunts) {
       if (h.drawNonresident && h.drawNonresident.pool !== 'nonresident') bad.push(`${h.id}: drawNonresident.pool must be 'nonresident'`);
       if (h.drawNonresident && h.draw && h.draw.pool !== 'resident') bad.push(`${h.id}: draw.pool must be 'resident' when drawNonresident is set`);
-      if (h.drawNonresident && !h.draw && h.access === 'draw') bad.push(`${h.id}: resident draw missing (use draw with pool 'resident', or accessNonresident when residents buy over the counter)`);
+      if (h.nonresidentOnly && (h.draw || h.residentOnly)) bad.push(`${h.id}: nonresidentOnly hunt has resident draw or residentOnly`);
+      if (h.drawNonresident && !h.draw && h.access === 'draw' && !h.nonresidentOnly) bad.push(`${h.id}: resident draw missing (use draw with pool 'resident', or accessNonresident when residents buy over the counter)`);
       if (h.accessNonresident !== undefined && h.accessNonresident === h.access) bad.push(`${h.id}: accessNonresident equals access`);
       if (h.accessNonresident === 'draw' && !h.drawNonresident) bad.push(`${h.id}: nonresident draw without drawNonresident`);
       if (h.draw?.pool === 'nonresident') bad.push(`${h.id}: nonresident numbers belong in drawNonresident`);

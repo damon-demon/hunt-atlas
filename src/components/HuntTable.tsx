@@ -75,6 +75,7 @@ export function HuntTable({ rows, selectedId, onSelect }: { rows: ScoredHunt[]; 
                       {s.hunt.sexZh ? ` · ${s.hunt.sexZh}` : ''}
                       {s.hunt.residentOnly ? ' · 仅限居民' : ''}
                       {s.hunt.nonresidentGuideRequired ? ' · 外州须雇向导' : ''}
+                      {s.hunt.nonresidentOnly ? ' · 仅限外州' : ''}
                     </small>
                   </span>
                 </button>

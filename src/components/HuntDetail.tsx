@@ -1,5 +1,5 @@
 import type { Business, Hunt } from '../types';
-import { accessFor, SHRINK_K, type ScoredHunt } from '../lib/scoring';
+import { accessFor, pointsMatter, SHRINK_K, type ScoredHunt } from '../lib/scoring';
 import { accessZh, huntLabel, num, pct, scoreColor, weaponZh } from '../lib/format';
 import { plannerActions, usePlanner } from '../lib/planner';
 import { PointsChart } from './PointsChart';
@@ -48,10 +48,11 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, pool, 
         <div className="tag-body">
           <h2 id="detail-title">{h.nameZh ?? h.name}</h2>
           <p className="tag-en">{h.name}</p>
-          {(h.residentOnly || h.nonresidentGuideRequired) && (
+          {(h.residentOnly || h.nonresidentOnly || h.nonresidentGuideRequired) && (
             <p className="tag-flags">
               {h.residentOnly && <span className="chip stop">仅限本州居民</span>}
               {h.nonresidentGuideRequired && <span className="chip blaze">外州须雇向导</span>}
+              {h.nonresidentOnly && <span className="chip ink">仅限外州</span>}
             </p>
           )}
           <dl className="tag-facts">
@@ -87,7 +88,9 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, pool, 
                 : weighted
                   ? (d.byPoints?.length ?? 0) > 0 && d.weighting === 'squared-points'
                     ? `积分平方加权抽签 · 按你的 ${points ?? 0} 分 · ${d.year} 年数据`
-                    : `按积分加权的随机抽签 · 没公布各积分档数据，这是所有申请人的平均中签率（积分少的人更低）· ${counts}`
+                    : (d.byPoints?.length ?? 0) > 0
+                      ? `积分加权抽签 · 按你的 ${points ?? 0} 分 · ${d.year} 年这一积分档的实际中签率`
+                      : `按积分加权的随机抽签 · 没公布各积分档数据，这是所有申请人的平均中签率（积分少的人更低）· ${counts}`
                   : !usesPoints
                     ? `随机抽签，不看积分 · 单次申请的中签率 · ${counts}`
                     : `按你的 ${points ?? 0} 分 · ${d.year} 年数据${d.minPointsDrawn !== undefined ? ` · 最低中签 ${d.minPointsDrawn} 分` : ''}`}
@@ -120,7 +123,7 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, pool, 
       </div>
 
       {d?.byPoints && d.byPoints.length > 0 && <PointsChart draw={d} myPoints={points} />}
-      {d && access === 'draw' && usesPoints && d.weighting !== 'points' && <CreepPanel hunt={h} points={points ?? 0} residency={s.residency} pool={pool} />}
+      {d && access === 'draw' && pointsMatter(h) && d.weighting !== 'points' && <CreepPanel hunt={h} points={points ?? 0} residency={s.residency} pool={pool} />}
       {d && access === 'draw' && !usesPoints && d.preferenceShare === undefined && <LotteryPanel hunt={h} residency={s.residency} />}
       {d?.noteZh && <p className="note">{d.noteZh}</p>}
       {h.harvest?.noteZh && <p className="note">{h.harvest.noteZh}</p>}

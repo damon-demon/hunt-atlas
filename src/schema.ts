@@ -169,6 +169,7 @@ export const huntSchema = z
     quota: z.number().nonnegative().optional(),
     nonresidentQuota: z.number().nonnegative().optional(),
     residentOnly: z.boolean().optional(),
+    nonresidentOnly: z.boolean().optional(),
     nonresidentGuideRequired: z.boolean().optional(),
     draw: drawStats.optional(),
     drawNonresident: drawStats.optional(),

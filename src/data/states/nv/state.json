@@ -1,0 +1,986 @@
+{
+  "code": "NV",
+  "nameZh": "内华达州",
+  "nameEn": "Nevada",
+  "agency": {
+    "name": "Nevada Department of Wildlife (NDOW)",
+    "url": "https://www.ndow.org"
+  },
+  "licenseYear": "2026-27",
+  "center": [
+    39.3,
+    -116.8
+  ],
+  "zoom": 6,
+  "mapNoteZh": "猎区是 NDOW 的狩猎单元（hunt unit），用官方三位编号表示，例如 014、161、291；多数抽签猎号对应一组单元（如 011 - 013、061, 062, 064, 066 - 068），地图会标出组里的每个单元。边界来自 NDOW 在 ArcGIS Online 上发布的猎区数据（HuntNV 用的同一套），为了加载快做了简化（只删减了多余的点，没有挪动边界）。少数猎号只包括单元的一部分（如马鹿的 108B / 108C 和 113 North、Nelson 大角羊的 181 East / West、加州大角羊的 031 Double Hs、035 Jacksons / Bloody Runs），地图仍画整个单元。Sheldon 国家野生动物保护区封闭部分、Death Valley 和 Great Basin 国家公园、Nellis 靶场 / Nevada Test Site 不属于任何单元。以法规里的文字描述为准。",
+  "licenses": [
+    {
+      "id": "hunting-license",
+      "nameZh": "年度狩猎执照（居民 Adult Hunting；非居民只有 Adult Combination）",
+      "nameEn": "Adult Hunting License (Resident) / Adult Combination (Nonresident)",
+      "residentFee": 38,
+      "nonresidentFee": 155,
+      "noteZh": "18 岁及以上；自购买日起 365 天有效，不按日历年。12 岁及以上猎狩猎鸟类或哺乳动物都要执照（不受保护的物种除外）。非居民没有单独的狩猎执照，$155 的成人组合执照含全年钓鱼。抽签时可以选「只在中签后才买执照」，但这样没中也不给奖励积分；每张有效执照、每个积分类别每年最多 1 分，要留意执照到期日。另加 $1 手续费。",
+      "group": "license",
+      "required": true
+    },
+    {
+      "id": "combination-license",
+      "nameZh": "居民狩猎 + 钓鱼组合执照",
+      "nameEn": "Adult Combination (Hunt/Fish) - Resident",
+      "residentFee": 75,
+      "noteZh": "居民可代替 $38 的狩猎执照；非居民的执照本身就是组合执照（$155，见上）。组合执照不能因没中签申请退款。",
+      "group": "license",
+      "optional": true
+    },
+    {
+      "id": "youth-combination",
+      "nameZh": "青少年组合执照（12–17 岁）",
+      "nameEn": "Youth Combination (12–17)",
+      "residentFee": 15,
+      "nonresidentFee": 15,
+      "noteZh": "居民和非居民同价。18 岁以下用枪打猎须由父母 / 监护人或其授权的持证成人全程陪同；14 岁及以上经父母同意、自己持有效执照可单独打猎（不能用全自动枪）。12 岁以下不能猎大型猎物。未成年人买执照须由父母或监护人签字。",
+      "group": "license",
+      "optional": true
+    },
+    {
+      "id": "apprentice-license",
+      "nameZh": "学徒狩猎执照（Apprentice Hunting License）",
+      "nameEn": "Apprentice Hunting License",
+      "residentFee": 15,
+      "nonresidentFee": 15,
+      "noteZh": "12 岁及以上；只在 NDOW 办事处出售。",
+      "group": "license",
+      "optional": true
+    },
+    {
+      "id": "specialty-combination",
+      "nameZh": "居民特殊组合执照（老人 / 军人 / 重度残障 / 残障退伍军人 / 原住民）",
+      "nameEn": "Specialty Combination (Senior, Serviceman, Severely Disabled, Disabled Veteran, Native American)",
+      "residentFee": 15,
+      "noteZh": "须核实资格；老人版须 65 岁以上且在内华达居住满 6 个月；原住民版 $10。只限居民。",
+      "group": "license",
+      "optional": true
+    },
+    {
+      "id": "nr-1-day-combination",
+      "nameZh": "非居民 1 天组合许可（钓鱼 + 高地鸟 / 水禽）",
+      "nameEn": "1-Day Combination Permit to Fish & Hunt Upland Game and Waterfowl",
+      "nonresidentFee": 23,
+      "noteZh": "18 岁及以上；每多连续一天加 $8。用于钓鱼和猎高地鸟、水禽，不能用于大型猎物。",
+      "group": "license",
+      "speciesIds": [
+        "ring-necked-pheasant",
+        "california-quail",
+        "gambels-quail",
+        "mountain-quail",
+        "chukar",
+        "gray-partridge",
+        "dusky-grouse",
+        "sooty-grouse",
+        "ruffed-grouse",
+        "greater-sage-grouse",
+        "himalayan-snowcock",
+        "ducks",
+        "lesser-scaup",
+        "greater-scaup",
+        "geese",
+        "brant",
+        "snow-goose",
+        "rosss-goose",
+        "american-coot",
+        "gallinules",
+        "wilsons-snipe",
+        "tundra-swan",
+        "mourning-dove",
+        "white-winged-dove"
+      ],
+      "optional": true
+    },
+    {
+      "id": "trapping-license",
+      "nameZh": "设陷阱执照",
+      "nameEn": "Trapping License",
+      "residentFee": 40,
+      "nonresidentFee": 188,
+      "noteZh": "用陷阱、套索等捕任何毛皮动物（短尾猫、狐、水獭、水貂、河狸、麝鼠）都要；卖生皮（不论枪猎还是陷阱）也要。居民青少年（12–17 岁）$15。持设陷阱执照的人在开放季可以不买狩猎执照猎郊狼、獾、臭鼬、浣熊、鼬、环尾猫和毛皮动物。每年 5 月 1–31 日必须在网上交毛皮动物收获问卷（没捕到也要交），否则停证一年（补交并付 $50 可恢复）。短尾猫和灰狐不对非居民开放。",
+      "group": "license",
+      "speciesIds": [
+        "bobcat",
+        "gray-fox",
+        "kit-fox",
+        "red-fox",
+        "beaver",
+        "mink",
+        "muskrat",
+        "river-otter"
+      ],
+      "optional": true
+    },
+    {
+      "id": "trap-registration",
+      "nameZh": "陷阱登记号（每个）",
+      "nameEn": "Trap Registration Number",
+      "residentFee": 5,
+      "nonresidentFee": 5,
+      "noteZh": "每个陷阱、套索须登记编号（每个 $5）或刻上主人姓名和地址；只在已标示或围栏的私人土地上使用的除外。",
+      "group": "other",
+      "speciesIds": [
+        "bobcat",
+        "gray-fox",
+        "kit-fox",
+        "red-fox",
+        "beaver",
+        "mink",
+        "muskrat",
+        "river-otter"
+      ],
+      "optional": true
+    },
+    {
+      "id": "federal-duck-stamp",
+      "nameZh": "联邦鸭票（Federal Duck Stamp）",
+      "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+      "residentFee": 30,
+      "nonresidentFee": 30,
+      "noteZh": "16 岁及以上猎鸭、秋沙鸭、雁、天鹅须持有；可在 ndowlicensing.com 购买，全美通用。",
+      "group": "validation",
+      "speciesIds": [
+        "ducks",
+        "lesser-scaup",
+        "greater-scaup",
+        "geese",
+        "brant",
+        "snow-goose",
+        "rosss-goose",
+        "tundra-swan"
+      ]
+    },
+    {
+      "id": "hip",
+      "nameZh": "候鸟 HIP 登记号（免费）",
+      "nameEn": "Harvest Information Program (HIP) Number",
+      "residentFee": 0,
+      "nonresidentFee": 0,
+      "noteZh": "免费但每年都要办：除 12 岁以下的内华达居民外，猎任何候鸟（鸭、雁、天鹅、骨顶、沙锥、鸽）都要在下田前取得并记在执照上；每年 7 月 1 日–次年 3 月 10 日在 ndowlicensing.com 或电话 855-542-6369 办理。每个州要分别登记。",
+      "group": "validation",
+      "speciesIds": [
+        "ducks",
+        "lesser-scaup",
+        "greater-scaup",
+        "geese",
+        "brant",
+        "snow-goose",
+        "rosss-goose",
+        "american-coot",
+        "gallinules",
+        "wilsons-snipe",
+        "tundra-swan",
+        "mourning-dove",
+        "white-winged-dove"
+      ]
+    },
+    {
+      "id": "big-game-application",
+      "nameZh": "大型猎物抽签申请费（每份）",
+      "nameEn": "Big Game Tag Application Fee (all big game except mountain lion)",
+      "residentFee": 10,
+      "nonresidentFee": 10,
+      "noteZh": "不退。每个物种 / 类别交一份申请（最多 5 个志愿）；另加 $3 Game Tag 申请费和 $1 手续费，马鹿再加 $5 Elk Damage Fee。火鸡申请费同为 $10。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "mule-deer",
+        "elk",
+        "pronghorn",
+        "desert-bighorn-sheep",
+        "rocky-mountain-bighorn-sheep",
+        "mountain-goat",
+        "moose",
+        "black-bear",
+        "wild-turkey"
+      ]
+    },
+    {
+      "id": "game-tag-application",
+      "nameZh": "Game Tag 申请费（每份）",
+      "nameEn": "Game Tag Application Fee",
+      "residentFee": 3,
+      "nonresidentFee": 3,
+      "noteZh": "每份大型猎物和火鸡申请都收（NRS 502.253），不退；申请时可选这 $3 用于清除掠食动物，或用于栖息地、研究和非掠食动物管理。只买积分的申请免收。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "mule-deer",
+        "elk",
+        "pronghorn",
+        "desert-bighorn-sheep",
+        "rocky-mountain-bighorn-sheep",
+        "mountain-goat",
+        "moose",
+        "black-bear",
+        "wild-turkey"
+      ]
+    },
+    {
+      "id": "elk-damage-fee",
+      "nameZh": "Elk Damage Fee（每份马鹿申请）",
+      "nameEn": "Elk Damage Fee",
+      "residentFee": 5,
+      "nonresidentFee": 5,
+      "noteZh": "不退；用于防治马鹿造成的损害（NRS 502.250）。只买积分的申请免收。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "elk"
+      ]
+    },
+    {
+      "id": "bonus-point-only",
+      "nameZh": "只买积分申请（Bonus Point Only，每份）",
+      "nameEn": "Bonus Point Only Application",
+      "residentFee": 10,
+      "nonresidentFee": 10,
+      "noteZh": "今年不想抽、只想累计积分时用；免收 Elk Damage Fee 和 $3 Game Tag 申请费。须持有效狩猎执照；处于等待期的人不能买。主抽签申请期可买，第二轮申请期可买所有大型猎物的积分；火鸡另有只买积分的截止日。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "mule-deer",
+        "elk",
+        "pronghorn",
+        "desert-bighorn-sheep",
+        "rocky-mountain-bighorn-sheep",
+        "mountain-goat",
+        "moose",
+        "black-bear",
+        "wild-turkey"
+      ],
+      "optional": true
+    },
+    {
+      "id": "silver-state-application",
+      "nameZh": "Silver State 特别标签抽签申请费",
+      "nameEn": "Silver State Tag Application",
+      "residentFee": 20,
+      "nonresidentFee": 20,
+      "noteZh": "居民和非居民都能报、不分名额；不看积分、中了也不清零积分，不受等待期限制，每个物种最多中 1 张。2026 年羚羊、Nelson 公羊、加州公羊、马鹿、雪羊（只限 102 单元）、骡鹿、火鸡各 1 张。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "pronghorn",
+        "desert-bighorn-sheep",
+        "rocky-mountain-bighorn-sheep",
+        "elk",
+        "mountain-goat",
+        "mule-deer",
+        "wild-turkey"
+      ],
+      "optional": true
+    },
+    {
+      "id": "piw-application",
+      "nameZh": "Partnership in Wildlife（PIW）抽签申请费",
+      "nameEn": "Partnership in Wildlife Tag Application",
+      "residentFee": 10,
+      "nonresidentFee": 10,
+      "noteZh": "在主抽签申请时勾选，Silver State 之后、一般标签之前抽，只能个人申请；不看积分，没中不给积分，中签后该类别积分清零，等待期照常适用。2026 年羚羊 5、Nelson 公羊 1、马鹿 3、骡鹿居民 11 / 非居民 1 张，骡鹿以外不分居民和非居民。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "pronghorn",
+        "desert-bighorn-sheep",
+        "elk",
+        "mule-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "deer-tag",
+      "nameZh": "骡鹿标签（中签后）",
+      "nameEn": "Deer Tag",
+      "residentFee": 30,
+      "nonresidentFee": 240,
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "mule-deer"
+      ]
+    },
+    {
+      "id": "nr-guided-deer-tag",
+      "nameZh": "非居民向导骡鹿标签（Restricted Nonresident Deer）",
+      "nameEn": "Restricted Nonresident (Guided) Deer Tag",
+      "nonresidentFee": 300,
+      "noteZh": "单独的 2–3 月抽签；申请须由持证 master guide 联署（NRS 502.148）。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "mule-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "antelope-tag",
+      "nameZh": "叉角羚标签（中签后）",
+      "nameEn": "Antelope Tag",
+      "residentFee": 60,
+      "nonresidentFee": 300,
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "pronghorn"
+      ]
+    },
+    {
+      "id": "elk-tag",
+      "nameZh": "马鹿标签（中签后；非居民有角 $1,200、无角 $500）",
+      "nameEn": "Elk Tag (Nonresident Antlered / Antlerless)",
+      "residentFee": 120,
+      "nonresidentFee": 1200,
+      "noteZh": "居民有角、无角都是 $120；非居民有角 $1,200，无角 $500。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "elk"
+      ]
+    },
+    {
+      "id": "bighorn-tag",
+      "nameZh": "大角羊标签（中签后）",
+      "nameEn": "Bighorn Sheep Tag",
+      "residentFee": 120,
+      "nonresidentFee": 1200,
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "desert-bighorn-sheep",
+        "rocky-mountain-bighorn-sheep"
+      ]
+    },
+    {
+      "id": "goat-tag",
+      "nameZh": "雪羊标签（中签后）",
+      "nameEn": "Rocky Mountain Goat Tag",
+      "residentFee": 120,
+      "nonresidentFee": 1200,
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "mountain-goat"
+      ]
+    },
+    {
+      "id": "moose-tag",
+      "nameZh": "驼鹿标签（中签后，只有居民猎号）",
+      "nameEn": "Moose Tag",
+      "residentFee": 120,
+      "noteZh": "NAC 502.363 定的非居民驼鹿标签费是 $1,200，但 2026 年只有居民名额。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "moose"
+      ]
+    },
+    {
+      "id": "black-bear-tag",
+      "nameZh": "黑熊标签（中签后）",
+      "nameEn": "Black Bear Tag",
+      "residentFee": 100,
+      "nonresidentFee": 300,
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "black-bear"
+      ]
+    },
+    {
+      "id": "mountain-lion-tag",
+      "nameZh": "美洲狮标签（直接买）",
+      "nameEn": "Mountain Lion Tag",
+      "residentFee": 28,
+      "nonresidentFee": 100,
+      "noteZh": "不用抽签，在 NDOW 办事处、代售点或网上直接买，每人每年最多 2 张；猎时须带纸质标签。NRS 502.250 列的居民价是 $25，手册价是 $28。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "mountain-lion"
+      ]
+    },
+    {
+      "id": "turkey-tag",
+      "nameZh": "火鸡标签（中签后）",
+      "nameEn": "Turkey Tag",
+      "residentFee": 20,
+      "nonresidentFee": 50,
+      "noteZh": "火鸡只能抽签（另有 Paradise Valley 私人土地猎号、Silver State 和 Heritage 标签）；每人每个日历年最多 1 张。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "wild-turkey"
+      ]
+    },
+    {
+      "id": "swan-permit",
+      "nameZh": "天鹅许可（抽签，另付 $10 申请费）",
+      "nameEn": "Swan Permit + Swan Permit Application",
+      "residentFee": 10,
+      "nonresidentFee": 10,
+      "noteZh": "每年 750 张，先抽签，剩余的在结果公布 14 天后先到先得；申请费 $10 另付。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "tundra-swan"
+      ]
+    },
+    {
+      "id": "carson-lake-permit",
+      "nameZh": "Carson Lake 使用许可",
+      "nameEn": "Carson Lake Permit",
+      "residentFee": 60,
+      "nonresidentFee": 60,
+      "noteZh": "年度 $60，1 天 $15；在 Carson Lake（Fallon 附近）打猎须持有。",
+      "group": "access",
+      "speciesIds": [
+        "ducks",
+        "lesser-scaup",
+        "greater-scaup",
+        "geese",
+        "brant",
+        "snow-goose",
+        "rosss-goose",
+        "american-coot",
+        "gallinules",
+        "wilsons-snipe",
+        "tundra-swan"
+      ],
+      "optional": true
+    },
+    {
+      "id": "duplicate-tag",
+      "nameZh": "补办标签",
+      "nameEn": "Duplicate Tag",
+      "residentFee": 10,
+      "nonresidentFee": 10,
+      "group": "other",
+      "optional": true
+    }
+  ],
+  "feesNoteZh": "价格来自 2026–2027 年大型猎物手册 p.4 和小型猎物手册 p.4（eRegulations 版），与 NRS 502.240、502.250 和 NAC 502.331、502.363 一致；所有价格另加每笔 $1 手续费。执照自购买日起 365 天有效，不按日历年。非居民没有单独的狩猎执照，只能买 $155 的成人组合执照。抽签时先付不退的申请费：每份大型猎物申请 $10，另加 $3 Game Tag 申请费（马鹿再加 $5 Elk Damage Fee）；中签后 7 天内付标签费，否则视同中签（照样进入等待期、扣积分）而标签转给候补。只为抽签买的执照没中签可在当年 8 月最后一个工作日前申请退款，但组合执照不能退（非居民的执照都是组合执照），退了执照也拿不到积分。美洲狮标签直接买（居民 $28、非居民 $100）；NRS 502.250 列的居民狮标签是 $25，本站按手册价。",
+  "pointSystem": {
+    "type": "bonus",
+    "summaryZh": "内华达除美洲狮外的所有大型猎物都靠每年春天的一次主抽签发放：网上申请，每个物种 / 性别类别最多 5 个志愿，按奖励积分平方加权抽签——有 b 个积分的申请拿 b² + 1 个随机号，只用最小的号。积分按类别（如有角骡鹿、有角马鹿、无角马鹿、各亚种公羊）分开累计，中签后清零，连续 2 年不申请就作废。非居民约占 10% 的名额（委员会政策 24），与居民分池抽签；骡鹿另有 2–3 月单独抽签的非居民向导专场。2026 年主抽签 3 月 23 日–5 月 13 日申请、5 月 29 日出结果；2027 年的日期本站更新时还没公布。",
+    "headlineZh": "积分平方（b² + 1 个随机号）；每类别 5 个志愿；非居民约 10% 名额；2027 年主抽签日期未公布（2026 年为 3/23–5/13）。",
+    "explainZh": "**一年一次的大型猎物主抽签**\n- 除美洲狮外，所有大型猎物标签（骡鹿、马鹿、叉角羚、三种大角羊、雪羊、驼鹿、黑熊）都靠每年春天的电脑随机抽签发放，只能在 ndowlicensing.com 网上申请。**2026 年：3 月 23 日–5 月 13 日晚 11 点（PST）申请，5 月 29 日前出结果**；第二轮 6 月 8–15 日申请、6 月 26 日出结果（居民和非居民都能报剩余标签，青少年标签只限居民）；之后剩余标签先到先得（FCFS）。**2027 年的申请日期本站更新时（2026-12-19）还没在 eRegulations 公布**，委员会通过的「2026-2027 Application Deadlines and Draw Result Dates」（CR 26-01 及 A1）只在 ndow.org 上。\n- 非居民向导骡鹿另有 2–3 月的单独抽签（2026 年 2 月 9 日–3 月 9 日，3 月 20 日出结果）。火鸡、天鹅、Sheldon 艾草松鸡另有各自的申请期。\n\n**积分平方怎么算（原文）**\n- 手册 p.10：「Applications with bonus points are assigned additional random numbers by squaring the bonus point total and adding one for the current year. Numbers are assigned randomly from 1–100 million. The lowest number assigned per application is analyzed and used for potential draw success.」\n- NAC 502.4189(1)：「Each applicant in a drawing for a tag for a season receives a number of additional draw numbers that is equal to the number of bonus points that he or she has accumulated squared, as expressed in the following equation: n=b2 where \"n\" is the number of additional draw numbers and \"b\" is the number of bonus points. … The applicant's lowest randomly assigned draw number is the number used for the drawing.」\n- 也就是：**有 b 个积分的申请一共拿 b² + 1 个随机号**（0 分 1 个、1 分 2 个、2 分 5 个、5 分 26 个、10 分 101 个），只用其中最小的号。积分多的人机会大很多，但 0 分也有机会，不是按积分排队。\n\n**抽签顺序**\n- 所有申请先按最小随机号从小到大排，再按下列「抽签组」顺序处理（手册 p.10）：1. Silver State；2. Partnership in Wildlife；3. 青少年骡鹿；4. 落基山 / 加州 / Nelson 公羊、有角马鹿、角长于耳的叉角羚、有角骡鹿、雪羊、黑熊、有角驼鹿；5. 有角马鹿损害猎、管理公羊；6. 加州 / Nelson 母羊、无角马鹿、角短于耳的叉角羚、无角骡鹿、青少年叉角羚；7. Spike 马鹿；8. 无角马鹿损害猎。\n- 这样可以把所有物种都报上，先抽的组先发：例如先中了有角马鹿，同年的无角马鹿申请就不再考虑。手册没有写明第 2–5 志愿是逐份处理还是先处理完所有人的第一志愿。\n\n**志愿和申请份数**\n- 每个物种和性别类别最多 **5 个志愿**（不同单元组 / 季节）。手册 p.12：「Applicants can choose up to five (5) different units and seasons per species and sex class so long as there are five (5) different hunt choices available. Utilizing all five (5) choices is highly recommended to maximize an applicant's chances of receiving a tag.」\n- 一般每物种（或亚种）一份申请，例外：骡鹿可报有角 1 份 + 无角 1 份（如有）或青少年 1 份；叉角羚可报角长于耳 1 份 + 角短于耳或青少年 1 份；马鹿可分别报有角、有角损害猎、spike、各类无角；大角羊每个亚种报公羊 1 份、每类管理公羊 1 份、母羊 1 份。\n- **每个物种每个猎季最多拿 1 张标签**，不管从哪种抽签或先到先得拿到的。\n\n**积分规则**\n- 积分按「物种 / 亚种 / 性别」类别分开累计：例如马鹿有有角、无角、spike 三个独立类别，大角羊每个亚种的公羊各自一类；青少年骡鹿的积分记在有角骡鹿名下。骡鹿、马鹿、雪羊、叉角羚、黑熊、驼鹿、火鸡、大角羊都有积分；**损害猎和管理猎没有积分**。\n- 没中签自动加 1 分；也可以只买积分（$10）。拿积分须持有效狩猎执照，每张执照每个类别每年最多 1 分；选「只在中签后才买执照」或之后退了执照，都不给积分。处于等待期的人不能买积分。\n- **中签（包括 PIW 和先到先得买到标签）积分清零**；**连续 2 年该类别有猎季却没申请也没买积分，积分全部作废**（海外服役可申请恢复）。\n- 积分不分居民身份：搬家后积分跟着人走（NAC 502.4189(3)）。中签后在猎季开始前最后一个工作日之前退回标签可恢复积分（标签再给候补）。\n\n**组队（party）**\n- 只有骡鹿、无角马鹿、角短于耳的叉角羚可以组队（NAC 502.4185），2 人或以上，居民和非居民可以混合，但只有双方都开放的志愿有效，而且每个成员都要有对应居民 / 非居民的剩余名额；剩余名额不够全队就整队不中（例如 4 人队只剩 2 张）。\n- 组队积分 = 全队积分平均后四舍五入（NAC 502.4189(4)）。成人不能加入青少年组队；青少年可以加入含成人的组队。\n\n**非居民**\n- 手册 p.12：「Quotas for resident and non-resident allocations are set in Commission Policy 24 at approximately 90% resident – 10% non-resident.」居民和非居民在各自名额池里抽，每个猎号表都分列居民、非居民名额；很多猎号非居民只有 1–2 张。\n- 非居民能报的：有角骡鹿（任意武器 / 射箭 / 前装枪）、向导骡鹿、角长于耳的叉角羚、有角和无角马鹿、Nelson 公羊和母羊、加州公羊、雪羊、黑熊；**落基山大角羊、驼鹿、spike 马鹿、马鹿损害猎、管理公羊、角短于耳的叉角羚和所有青少年猎只有居民名额**（2026 年没有无角骡鹿猎号）。\n- 特别标签（Silver State、Dream、Heritage 以及 PIW 中除骡鹿外的标签）不分居民和非居民。\n\n**中签之后**\n- 结果公布后 7 天内付标签费，过期视同中签（照样扣积分、进入等待期），标签转给候补。结果公布后 7 天内也可以在网上退标签。\n- 标签约 3 周内寄出，7 月 1 日前应收到。候补（alternate）只按第一志愿补，一直补到开猎前 14 天。\n- 每张大型猎物标签都要交狩猎调查问卷（hunt survey questionnaire），没交的下一年不能申请，补交并付 $50 罚款才能继续。\n\n**往年中签率**\n- NDOW 的 HuntNV 规划工具（ArcGIS，experience.arcgis.com/experience/83e23630dfb64d84952b983924e5a2f7）按猎号给出申请人数、各志愿中签人数、中签率和收获率，但没有按积分分档的数据；按积分的抽签结果报告只在 ndow.org 上。",
+    "rows": [
+      {
+        "speciesZh": "骡鹿（有角、无角、青少年）",
+        "speciesIds": [
+          "mule-deer"
+        ],
+        "choices": "每类最多 5 个志愿；可同时报有角 1 份 + 无角或青少年 1 份；可组队",
+        "firstRoundZh": "积分平方加权的最小随机号；青少年在第 3 组、有角在第 4 组、无角在第 6 组",
+        "splitZh": "100% 加权随机（b² + 1 个号），没有保留给高分的名额",
+        "nonresidentZh": "有角骡鹿约 10% 给非居民（各猎号单列，多为 1–9 张）；青少年只限居民（2026 年没有无角骡鹿猎号）；另有向导骡鹿专场",
+        "resetZh": "中签或先到先得买到清零；连续 2 年不申请作废；无等待期"
+      },
+      {
+        "speciesZh": "非居民向导骡鹿（Restricted Nonresident Guided）",
+        "speciesIds": [
+          "mule-deer"
+        ],
+        "choices": "单独抽签（2–3 月）；须持证 master guide 联署申请",
+        "firstRoundZh": "单独的随机抽签；每名 master guide 最多 30 份中签申请",
+        "splitZh": "名额从非居民步枪鹿名额中扣除，不超过上一年非居民鹿标签的 16% 或 400 张（取大）",
+        "nonresidentZh": "只限非居民；报了就不能再报同年主抽签的非居民鹿（PIW 和 Silver State 可以）",
+        "resetZh": "标签费 $300；猎时 master guide 或其 subguide 全程陪同"
+      },
+      {
+        "speciesZh": "马鹿（有角、无角、spike；另有损害猎和管理猎）",
+        "speciesIds": [
+          "elk"
+        ],
+        "choices": "每类最多 5 个志愿；有角、spike、无角各报一份；无角可组队",
+        "firstRoundZh": "有角第 4 组、有角损害猎第 5 组、无角第 6 组、spike 第 7 组、无角损害猎第 8 组",
+        "splitZh": "100% 加权随机；损害猎和管理猎不给积分",
+        "nonresidentZh": "有角和无角都有非居民名额（有角每组 1–8 张）；spike 和损害猎只限居民",
+        "resetZh": "有角马鹿中签后 7 个开放猎季不能再报有角马鹿；无角、spike、损害猎没有等待期"
+      },
+      {
+        "speciesZh": "叉角羚（角长于耳 / 角短于耳 / 青少年）",
+        "speciesIds": [
+          "pronghorn"
+        ],
+        "choices": "最多 5 个志愿；角长于耳 1 份 + 角短于耳或青少年 1 份；角短于耳可组队",
+        "firstRoundZh": "角长于耳第 4 组，角短于耳和青少年第 6 组",
+        "splitZh": "100% 加权随机",
+        "nonresidentZh": "只有角长于耳有非居民名额（任意武器每组 1–21 张，射箭和前装枪更少）；角短于耳和青少年只限居民",
+        "resetZh": "角长于耳中签后 3 个开放猎季不能再报；角短于耳没有等待期"
+      },
+      {
+        "speciesZh": "大角羊（Nelson 沙漠、加州、落基山；公羊 / 母羊 / 管理公羊）",
+        "speciesIds": [
+          "desert-bighorn-sheep",
+          "rocky-mountain-bighorn-sheep"
+        ],
+        "choices": "最多 5 个志愿；每个亚种公羊 1 份、母羊 1 份、每类管理公羊 1 份",
+        "firstRoundZh": "公羊第 4 组、管理公羊第 5 组、母羊第 6 组",
+        "splitZh": "100% 加权随机；管理公羊不给积分",
+        "nonresidentZh": "2026 年 Nelson 公羊非居民 15 张、Nelson 母羊 5 张、加州公羊 4 张；落基山大角羊只限居民",
+        "resetZh": "公羊中签后 10 个开放猎季不能再报同亚种公羊；母羊 2 个；管理公羊一生一次"
+      },
+      {
+        "speciesZh": "雪羊",
+        "speciesIds": [
+          "mountain-goat"
+        ],
+        "choices": "最多 5 个志愿（只有 101、102、103 单元）",
+        "firstRoundZh": "第 4 组",
+        "splitZh": "100% 加权随机",
+        "nonresidentZh": "2026 年非居民只有 102 单元 2 张（居民 19 张）",
+        "resetZh": "中签后 10 个开放猎季不能再报"
+      },
+      {
+        "speciesZh": "驼鹿",
+        "speciesIds": [
+          "moose"
+        ],
+        "choices": "1 个猎号（北部 Elko 一带单元组）",
+        "firstRoundZh": "第 4 组",
+        "splitZh": "100% 加权随机",
+        "nonresidentZh": "2026 年只有居民 3 张，非居民没有名额",
+        "resetZh": "有角驼鹿一生只能中一次（NAC 502.363）"
+      },
+      {
+        "speciesZh": "黑熊",
+        "speciesIds": [
+          "black-bear"
+        ],
+        "choices": "最多 5 个志愿（西部 Carson / Sierra 一带 3 个单元组）",
+        "firstRoundZh": "第 4 组",
+        "splitZh": "100% 加权随机",
+        "nonresidentZh": "手册列的（2025 年）名额是居民 38、非居民 4",
+        "resetZh": "打到熊后 5 个开放猎季不能再报；没打到不受限"
+      },
+      {
+        "speciesZh": "火鸡",
+        "speciesIds": [
+          "wild-turkey"
+        ],
+        "choices": "每个抽签期只能报一种猎（春季 / 秋季 / 青少年），最多 5 个志愿；只能个人申请",
+        "firstRoundZh": "单独的火鸡抽签（春季 1 月、秋季 8 月）",
+        "splitZh": "有积分（NAC 502.4187）",
+        "nonresidentZh": "少数猎号有非居民名额（多为 1 张）；青少年春猎只限居民",
+        "resetZh": "每人每个日历年最多 1 张火鸡标签"
+      },
+      {
+        "speciesZh": "美洲狮",
+        "speciesIds": [
+          "mountain-lion"
+        ],
+        "choices": "不抽签",
+        "firstRoundZh": "直接买标签（每人每年最多 2 张）",
+        "splitZh": "全州收获上限（2026-27 年 247 头）到了就关闭",
+        "nonresidentZh": "居民和非居民都能买；非居民 $100",
+        "resetZh": "无积分、无等待期"
+      }
+    ],
+    "keyPointsZh": [
+      "**2027 年的主抽签日期还没公布**：本站更新时（2026-12-19）eRegulations 上只有 2026–2027 手册（2026 年 3 月 23 日–5 月 13 日申请、5 月 29 日出结果）。2027 年的季节、名额和申请日期要等委员会通过后才会出现；按往年节奏，非居民向导骡鹿在 2–3 月、主抽签在 3–5 月。",
+      "**积分平方**：每份申请拿 **b² + 1** 个随机号（b = 该类别的积分），只用最小的那个号。NAC 502.4189 原文：「n=b2 where \"n\" is the number of additional draw numbers and \"b\" is the number of bonus points」。不是按积分排队，0 分也有机会。",
+      "**非居民约 10%**（原文）：「Quotas for resident and non-resident allocations are set in Commission Policy 24 at approximately 90% resident – 10% non-resident.」居民和非居民分池抽，很多猎号非居民只有 1–2 张；落基山大角羊、驼鹿、spike 马鹿、角短于耳的叉角羚和青少年猎只限居民。",
+      "**5 个志愿要填满**：每物种 / 性别类别最多 5 个志愿，NDOW 原话「Utilizing all five (5) choices is highly recommended」。各类别（如有角马鹿、无角马鹿、spike）可以同年都报，先抽的类别先发。",
+      "**积分会作废**：某类别有猎季却连续 2 年既没申请也没买积分，该类别积分全部清零；中签、PIW 中签或先到先得买到标签也清零。不想打的年份花 $10 买积分（须持有效执照）。",
+      "**执照按 365 天算**：内华达执照自购买日起 365 天有效，每张执照每个类别每年最多拿 1 分；非居民执照 $155（组合执照，不能退）。选「只在中签后才买执照」没中就拿不到积分。",
+      "**等待期**：公羊 10 个开放猎季（每个亚种分别算）、雪羊 10、有角马鹿 7、角长于耳叉角羚 3、母羊 2、打到熊 5；有角驼鹿一生一次。Silver State、Dream、Heritage 标签不受等待期限制。",
+      "**非居民向导骡鹿**：2–3 月单独抽签、$300 标签费，须持证 master guide 联署并全程陪同；报了就不能再报同年主抽签的非居民鹿。适合积分少但愿意请向导的人。",
+      "**一定要交问卷**：每张大型猎物标签都要在 1 月 31 日下午 5 点（PST）前交狩猎调查问卷（猎季在 1 月 31 日后结束的 2 月 28 日前），否则下一年不能申请，补交须付 $50。",
+      "**没有按积分分档的中签数据**：HuntNV 只给每个猎号的总申请人数、各志愿中签人数和中签率，本站据此显示平均中签率；积分少的人实际机会更低。"
+    ]
+  },
+  "deadlines": [
+    {
+      "id": "nv-2026-guided-deer-close",
+      "titleZh": "2026 非居民向导骡鹿抽签申请截止（已过）",
+      "date": "2026-03-09",
+      "speciesIds": [
+        "mule-deer"
+      ],
+      "noteZh": "申请期 2026 年 2 月 9 日–3 月 9 日，3 月 20 日出结果；须由持证 master guide 联署。NDOW 说这个抽签每年 2–3 月举行，2027 年的具体日期本站更新时还没公布。",
+      "url": "https://www.eregulations.com/nevada/hunting/big-game/application-process"
+    },
+    {
+      "id": "nv-2026-main-draw-close",
+      "titleZh": "2026 大型猎物主抽签申请截止（已过）",
+      "date": "2026-05-13",
+      "speciesIds": [
+        "mule-deer",
+        "elk",
+        "pronghorn",
+        "desert-bighorn-sheep",
+        "rocky-mountain-bighorn-sheep",
+        "mountain-goat",
+        "moose",
+        "black-bear"
+      ],
+      "noteZh": "申请期 2026 年 3 月 23 日–5 月 13 日晚 11 点（PST），只能在 ndowlicensing.com 网上申请；PIW、Silver State 同期申请。2027 年的申请日期本站更新时（2026-12-19）还没公布。",
+      "url": "https://www.eregulations.com/nevada/hunting/big-game/application-process"
+    },
+    {
+      "id": "nv-2026-main-draw-results",
+      "titleZh": "2026 主抽签结果公布（已过）",
+      "date": "2026-05-29",
+      "speciesIds": [
+        "mule-deer",
+        "elk",
+        "pronghorn",
+        "desert-bighorn-sheep",
+        "rocky-mountain-bighorn-sheep",
+        "mountain-goat",
+        "moose",
+        "black-bear"
+      ],
+      "noteZh": "中签后 7 天内付标签费，7 天内也可以在网上退标签；标签 7 月 1 日前寄到。",
+      "url": "https://www.eregulations.com/nevada/hunting/big-game/big-game-tag-information"
+    },
+    {
+      "id": "nv-2026-second-draw-close",
+      "titleZh": "2026 大型猎物第二轮抽签申请截止（已过）",
+      "date": "2026-06-15",
+      "speciesIds": [
+        "mule-deer",
+        "elk",
+        "pronghorn",
+        "desert-bighorn-sheep",
+        "rocky-mountain-bighorn-sheep",
+        "mountain-goat",
+        "moose",
+        "black-bear"
+      ],
+      "noteZh": "申请期 6 月 8–15 日，6 月 26 日出结果；居民和非居民都能报剩余标签（青少年标签只限居民），这一期还可以买所有大型猎物的积分。之后剩余标签在网上先到先得。",
+      "url": "https://www.eregulations.com/nevada/hunting/big-game/application-process"
+    },
+    {
+      "id": "nv-2026-sheldon-sage-grouse",
+      "titleZh": "Sheldon 艾草松鸡专场预约申请截止（已过）",
+      "date": "2026-08-10",
+      "speciesIds": [
+        "greater-sage-grouse"
+      ],
+      "noteZh": "Sheldon 国家野生动物保护区（033 单元）9 月 26–27 日专场，40 个预约名额抽签，最多 4 人组队，居民和非居民都能报；8 月 21 日前出结果。",
+      "url": "https://www.eregulations.com/nevada/hunting/small-game/upland-game-bird-rabbit-dove-crow"
+    },
+    {
+      "id": "nv-2026-fall-turkey-close",
+      "titleZh": "2026 秋季火鸡抽签申请截止（已过）",
+      "date": "2026-08-10",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "晚 11 点截止，8 月 21 日前出结果；秋猎 11 月 1–30 日在 Pershing 和 Lincoln 县（各居民 10、非居民 1 张）和 051 单元私人土地。",
+      "url": "https://www.eregulations.com/nevada/hunting/small-game/wild-turkey-seasons"
+    },
+    {
+      "id": "nv-2026-swan-close",
+      "titleZh": "2026-27 天鹅许可抽签申请截止（已过）",
+      "date": "2026-09-09",
+      "speciesIds": [
+        "tundra-swan"
+      ],
+      "noteZh": "8 月 17 日起申请，9 月 18 日前出结果；共 750 张，剩余的在结果公布 14 天后先到先得。",
+      "url": "https://www.eregulations.com/nevada/hunting/small-game/migratory-game-bird-seasons"
+    },
+    {
+      "id": "nv-2026-snowcock-questionnaire",
+      "titleZh": "雪鸡和 2026 秋季火鸡问卷截止",
+      "date": "2026-12-31",
+      "speciesIds": [
+        "himalayan-snowcock",
+        "wild-turkey"
+      ],
+      "noteZh": "持雪鸡免费许可的人请在 12 月 31 日前交问卷；持秋季火鸡标签的人不论有没有打到都必须交，逾期须付 $50，并在下一个春季火鸡申请期结束前补交，否则一年内不发火鸡标签。",
+      "url": "https://www.eregulations.com/nevada/hunting/small-game/wild-turkey-regulations"
+    },
+    {
+      "id": "nv-2027-spring-turkey-close",
+      "titleZh": "2027 春季火鸡抽签申请截止",
+      "date": "2027-01-25",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "晚 11 点截止（只买积分可到 2 月 1 日），2 月 12 日前出结果；每人每个抽签期只能报一种火鸡猎、最多 5 个志愿，只能个人申请。非居民春猎名额只有 102 / 065、241–242、Pershing 县各 1 张，203 单元 4 月两期各 1 张。",
+      "url": "https://www.eregulations.com/nevada/hunting/small-game/wild-turkey-seasons"
+    },
+    {
+      "id": "nv-2027-big-game-questionnaire",
+      "titleZh": "大型猎物狩猎调查问卷截止",
+      "date": "2027-01-31",
+      "speciesIds": [
+        "mule-deer",
+        "elk",
+        "pronghorn",
+        "desert-bighorn-sheep",
+        "rocky-mountain-bighorn-sheep",
+        "mountain-goat",
+        "moose",
+        "black-bear",
+        "mountain-lion"
+      ],
+      "noteZh": "每张大型猎物标签（不论有没有打到）都要在 1 月 31 日下午 5 点（PST）前在网上交问卷；猎季在 1 月 31 日后结束的到 2 月 28 日。没交的须付 $50 罚款并补交，否则不能参加下一年的大型猎物抽签。",
+      "url": "https://www.eregulations.com/nevada/hunting/big-game/application-process"
+    },
+    {
+      "id": "nv-2027-lion-season-end",
+      "titleZh": "2026-27 美洲狮猎季结束（新季 3 月 1 日开始）",
+      "date": "2027-02-28",
+      "speciesIds": [
+        "mountain-lion"
+      ],
+      "noteZh": "美洲狮季每年 3 月 1 日开到次年 2 月最后一天，或全州收获达到上限时提前关闭；标签在猎季结束时失效，新季要买新标签。同日天鹅许可问卷截止，棉尾兔、白尾长耳大野兔和狐季也在 2 月 28 日结束。",
+      "url": "https://www.eregulations.com/nevada/hunting/big-game/mountain-lion"
+    },
+    {
+      "id": "nv-2027-bobcat-seal",
+      "titleZh": "短尾猫毛皮封印截止",
+      "date": "2027-03-03",
+      "speciesIds": [
+        "bobcat"
+      ],
+      "noteZh": "短尾猫季 2026 年 11 月 14 日–2027 年 2 月 21 日；猎到的短尾猫须在季末 10 天内本人送检、封印毛皮（每个 $5，只收现金或支票），并交下颌骨；3 月 3 日是各地最后一次封印活动。",
+      "url": "https://www.eregulations.com/nevada/hunting/small-game/furbearer-regulations"
+    },
+    {
+      "id": "nv-2027-furbearer-questionnaire",
+      "titleZh": "毛皮动物收获问卷和 2027 春季火鸡问卷截止",
+      "date": "2027-05-31",
+      "speciesIds": [
+        "bobcat",
+        "gray-fox",
+        "kit-fox",
+        "red-fox",
+        "beaver",
+        "mink",
+        "muskrat",
+        "river-otter",
+        "wild-turkey"
+      ],
+      "noteZh": "所有设陷阱执照持有人 5 月 1–31 日必须在网上交问卷（没捕到也要交），否则停证一年；春季火鸡标签持有人同日截止。",
+      "url": "https://www.eregulations.com/nevada/hunting/small-game/furbearer-regulations"
+    }
+  ],
+  "rules": [
+    {
+      "id": "nonresident-draw",
+      "titleZh": "非居民：名额、费用和能报的猎",
+      "essential": true,
+      "summaryZh": "非居民约占 10% 的名额（委员会政策 24），与居民分池抽签；执照 $155，鹿 $240、叉角羚 $300、有角马鹿 / 大角羊 / 雪羊 $1,200；落基山大角羊、驼鹿和青少年猎只限居民。",
+      "bodyZh": "- **名额（原文）**：「Quotas for resident and non-resident allocations are set in Commission Policy 24 at approximately 90% resident – 10% non-resident.」每个猎号都分列居民和非居民名额，居民和非居民在各自的池子里按积分平方抽签。\n- **非居民能报的**：有角骡鹿（任意武器、射箭、前装枪）、非居民向导骡鹿、角长于耳的叉角羚（任意武器、射箭、前装枪）、有角和无角马鹿（任意武器、射箭、前装枪）、Nelson 沙漠大角羊公羊（2026 年 15 张）和母羊（268 单元 5 张）、加州大角羊公羊（032、034、035、068 Early 各 1 张）、雪羊（102 单元 2 张）、黑熊（手册列 4 张，为 2025 年名额）。\n- **只限居民**：落基山大角羊（091、102、115 单元）、驼鹿、spike 马鹿、马鹿损害猎、角短于耳的叉角羚、管理公羊、所有青少年猎（2026 年没有无角骡鹿猎号）。\n- **费用**：非居民组合执照 $155（必须，没有单独的狩猎执照，也不能因没中签退款）；每份申请 $10 + $3 Game Tag 费 + $1 手续费，马鹿另加 $5。中签后付标签费：鹿 $240、叉角羚 $300、黑熊 $300、无角马鹿 $500、有角马鹿 / 大角羊 / 雪羊各 $1,200。美洲狮标签 $100 直接买。\n- **特别标签不分居民身份**：Silver State（$20，不看积分）、Dream Tag（第三方抽奖）、Heritage（拍卖）以及 PIW（羚羊、Nelson 公羊、马鹿不分；骡鹿居民 11 / 非居民 1）。\n- **土地主损害补偿标签**：私人农地主人可以申请鹿、叉角羚的损害补偿标签，并可按双方商定的价格卖给任何持有效内华达狩猎执照的人（包括非居民）。\n- **第二轮和先到先得**：主抽签剩下的标签进入 6 月第二轮（非居民可报），再剩下的先到先得；买到标签积分同样清零、等待期照样适用。",
+      "url": "https://www.eregulations.com/nevada/hunting/big-game/application-process"
+    },
+    {
+      "id": "nr-guided-deer",
+      "titleZh": "非居民向导骡鹿（Restricted Nonresident Guided Mule Deer）",
+      "essential": true,
+      "summaryZh": "非居民可报 2–3 月单独抽签的向导骡鹿，须由持证 master guide 联署申请并全程陪同；报了就不能再报同年主抽签的非居民鹿。",
+      "bodyZh": "- **是什么**：专给雇用内华达持证向导的非居民的有角骡鹿任意武器标签（NRS 502.147–502.149，NAC 502.4231–502.4238）。手册原文：「A guide must accompany restricted nonresident hunters in the field at all times and sign off on all restricted nonresident guided hunt applications before the draw is conducted.」\n- **申请期**：每年 2–3 月单独抽签（2026 年 2 月 9 日–3 月 9 日，3 月 20 日出结果）。标签费 $300（NRS 502.148），另加执照和申请费。\n- **向导条件**：master guide 须持有该单元的鹿向导执照，在联邦土地上带猎还要持联邦特别使用许可（special use permit）；每名 master guide 最多 30 份中签申请。申请人不能是向导本人、该单元的持证 subguide，或向导 / subguide 的直系亲属（配偶、父母子女、继子女）。\n- **名额**：从非居民步枪鹿名额中扣除，不超过上一年非居民鹿标签的 16% 或 400 张（取大），每个单元不超过上一年该单元非居民步枪鹿标签的 37.5%。2026–2027 年名额例：061、062、064、066–068 Early 32 张；071–079、091 Early 29 张；101–109 Early 22、Mid 23、Late 5 张；141–145 Early 14 张；151–156 Early 14 张。\n- **限制**：报了向导鹿就不能报同年主抽签的非居民鹿标签，但可以报 PIW 和 Silver State（NAC 502.4237）；不能和居民混合组队（NAC 502.4185）。\n- **订向导时**：NDOW 提醒确认 master guide 在内华达持证，并在服务前拿到书面合同。",
+      "url": "https://www.eregulations.com/nevada/hunting/big-game/mule-deer-hunts"
+    },
+    {
+      "id": "waiting-periods",
+      "titleZh": "等待期、终生限制和一年一张",
+      "essential": true,
+      "summaryZh": "公羊和雪羊中签后 10 个开放猎季不能再报，有角马鹿 7 个，角长于耳叉角羚 3 个，母羊 2 个，打到熊 5 个；有角驼鹿一生一次；每物种每季最多 1 张标签。",
+      "bodyZh": "- **等待期（手册 p.12，中签后不论有没有打到）**：大角羊公羊（含 PIW）**10 个开放猎季**（每个亚种分开算，NAC 502.345）；母羊 2 个；雪羊 10 个；有角马鹿（含 PIW）7 个；角长于耳的叉角羚（含 PIW）3 个；黑熊**打到了** 5 个、没打到不受限；无角马鹿、spike、马鹿损害猎、角短于耳的叉角羚没有等待期。\n- **驼鹿**：「A person who obtains an antlered moose tag … is not eligible to apply in his or her lifetime for another tag to hunt antlered moose only.」（NAC 502.363）\n- **管理公羊**（一角公羊等）是单独类别、不给积分，中签就是一生一次，所以没有等待期。\n- **Silver State、Dream、Heritage 标签不受等待期限制**，处于等待期也能报（PIW 要受等待期限制）。处于等待期的人不能买该类别的积分。\n- **一年一张**：每个物种每个猎季最多 1 张标签（Heritage 拍卖标签例外，可以和抽签标签并存）；先中了有角马鹿，同年的无角马鹿申请就不再考虑。中签后 7 天内没付款也算中签，照样进入等待期、扣积分。",
+      "url": "https://www.eregulations.com/nevada/hunting/big-game/application-process"
+    },
+    {
+      "id": "specialty-tags",
+      "titleZh": "特别标签：Silver State、PIW、Dream、Heritage 和土地主标签",
+      "summaryZh": "Silver State 抽签 $20、不看积分不清零；PIW $10、不看积分但中了清零；Dream 由第三方抽奖、Heritage 拍卖；都可以在任何开放单元猎，名额很少。",
+      "bodyZh": "- **Silver State Tag**（$20 申请费）：随主抽签申请，在所有标签中最先抽，居民和非居民同池，**不看积分、中了也不清零，不受等待期限制**；季节更长（2026 年大型猎物 8 月 1 日–12 月 31 日），可在任何开放单元用任何合法武器。2026 年羚羊、Nelson 公羊、加州公羊、马鹿（091 除外）、雪羊（只限 102）、骡鹿、火鸡各 1 张。\n- **Partnership in Wildlife（PIW，$10）**：在主抽签申请时勾选，Silver State 之后、一般标签之前抽，只能个人申请（NAC 502.4273）；「The Department shall not consider bonus points as giving an applicant an increased opportunity to receive a tag in a Partnership in Wildlife Drawing」，中签后该类别积分清零，没中不给积分，等待期适用。2026 年羚羊 5、Nelson 公羊 1、马鹿 3、骡鹿居民 11 / 非居民 1 张，季节按一般季。\n- **Dream Tag**：由第三方非营利组织抽奖发放（NVDreamTag.org），居民和非居民都能参加；不扣积分、不受等待期限制，可在任何开放单元猎。2026 年羚羊、Nelson 公羊、马鹿、骡鹿各 1 张。\n- **Heritage Tag**：由第三方拍卖，可以和抽签标签同时持有；2026 年羚羊 2、Nelson 公羊 2、马鹿 2、骡鹿 2、火鸡 4 张。NRS 502.250 规定拍卖 / 竞标 / Silver State 每年最多 15 张大型猎物标签和 5 张火鸡标签。委员会已通过 2027 年 Heritage 标签季节和名额（CR 26-04）。\n- **特别大角羊标签的收获上限**：各单元组按名额决定最多允许几只特别标签收获（名额 1–2 张：0；3–6：1；7–12：2；13–20：3；20 以上：4），猎前须每天打 Specialty Bighorn Sheep 热线 1-833-923-0754 确认单元是否已关闭，收获当天晚 9 点（PST）前电话报告。\n- **土地主标签**：马鹿激励标签（Elk Incentive）发给与 NDOW 签协议、支持马鹿并开放公共土地通道的土地主；鹿和叉角羚损害补偿标签可由土地主自用，或按商定价格卖给任何持有效内华达狩猎执照的人。",
+      "url": "https://www.eregulations.com/nevada/hunting/big-game/big-game-tag-information"
+    },
+    {
+      "id": "hunter-education",
+      "titleZh": "猎人教育（Hunter Education）和年龄限制",
+      "essential": true,
+      "summaryZh": "1960 年 1 月 1 日以后出生的人买内华达狩猎执照须出示猎人教育证明（外州和加拿大各省的证书都认）；12 岁以下不能猎大型猎物。",
+      "bodyZh": "- **要求**：「Anyone born after January 1, 1960 is required to provide proof of Hunter Education, in order to purchase a Nevada hunting license.」（NRS 502.330）证明可以是任何州或加拿大省份的正式猎人教育卡或证书（须有编号和州 / 省标志），或印有猎人教育编号的往年狩猎执照。加州的猎人教育证书可用。\n- **年龄**：12 岁及以上猎狩猎鸟类或哺乳动物须有执照；12 岁以下不能猎大型猎物，但可以陪同持证成人下田。18 岁以下用枪打猎须由父母 / 监护人或其授权的持证成人全程陪同；14 岁及以上经父母同意、自己持有效执照可单独打猎（NRS 202.300、502.010）。\n- **青少年猎**：青少年骡鹿、叉角羚、火鸡等猎号的年龄按 NAC 502.063 计算（开猎前满 12 岁、猎季最后一天前未满 18 岁），而且只限居民；2026 年起每人在主抽签中最多拿 1 张青少年大型猎物标签。\n- **学徒执照**：12 岁及以上，$15，只在 NDOW 办事处出售。",
+      "url": "https://www.eregulations.com/nevada/hunting/big-game/licenses-tag-fees"
+    },
+    {
+      "id": "harvest-reporting",
+      "titleZh": "标签、问卷和强制送检",
+      "essential": true,
+      "summaryZh": "猎到后立即用刀在标签上打孔并挂在猎物上；每张大型猎物标签都要在 1 月 31 日前交问卷；大角羊、雪羊、驼鹿、美洲狮 5 天内送检，黑熊 24 小时内报告、72 小时内送检。",
+      "bodyZh": "- **标签**：猎到后立刻用刀或其他尖物在标签上打孔（用笔划不算），把标签挂在猎物上；一张标签打两只以上是 E 类重罪，枪和车都可能被没收。验证后的标签可当运输许可，替别人运输须填好运输人信息。\n- **狩猎调查问卷**：每张大型猎物标签（不论打没打到）都要在 1 月 31 日下午 5 点（PST）前交，猎季在 1 月 31 日后结束的到 2 月 28 日（NAC 502.405）；没交的下一年不能申请，补交须付 $50。火鸡、天鹅、雪鸡、毛皮动物各有自己的问卷。\n- **送检**：大角羊公羊 5 天内送 NDOW 检查并打角塞（horn plug）；母羊只交问卷，不用送检，但持标签者须先上网上性别鉴定课；雪羊 5 天内送检（持标签者须先上性别鉴定课）；驼鹿 5 天内本人把头骨和角送检；美洲狮 5 天内本人送检，头骨须解冻、嘴撑开，皮完整，并报告性别和经纬度坐标。\n- **黑熊**：猎前须打热线 1-800-800-1667 确认猎季没关；打到后 24 小时内电话报告、72 小时内把头骨和皮送检；持标签者和其向导都必须先上一次黑熊入门课（2026 年 7 月 16 日、7 月 25 日，Reno，可 Zoom）。\n- **带走的肉**：大型猎物至少带走前腿、后腿和背脊肉；鹿角 / 羊角和带性别特征的部分须随胴体保留。",
+      "url": "https://www.eregulations.com/nevada/hunting/big-game/laws-regulations"
+    },
+    {
+      "id": "cwd",
+      "titleZh": "慢性消耗病（CWD）：运输限制区和外州胴体",
+      "essential": true,
+      "summaryZh": "内华达尚未发现 CWD，但加州 Bishop 附近已有病例；在 192–196、201–208、211–213、291 单元（运输限制区）猎到的鹿须在 1 周内送检；从加州等外州带回鹿、马鹿、驼鹿只能带去骨的肉、干净头骨和角等。",
+      "bodyZh": "- **现状**：截至手册出版，内华达还没发现 CWD；离内华达最近的病例在加州 Bishop（2024 年春一头路杀鹿，同年秋 Bishop 市内又有 2 例），与内华达接壤的 5 个州有 3 个已发现。\n- **运输限制区（TRZ）**：由内华达农业部检疫令设立，包括 **192–196、201–208、211–213、291 单元**。在 TRZ 猎到骡鹿**必须交 CWD 样本**，NDOW 须在猎获后 1 周内收到：可送 Reno（Valley Road）或 Tonopah 办事处，或用自采样套件后交到任何 NDOW 办事处；CWD 热线 (800) 800-1667。\n- **外州和 TRZ 的胴体**：在外州（包括加州）猎到的任何鹿、马鹿、驼鹿、驯鹿，以及在 TRZ 猎到的鹿，只能把以下部分带进内华达或带出 TRZ：包好的肉或腿（不带脊椎、脑和头）、不带脊椎和脑的皮、干净的带角头骨片、角、做好的标本、上犬齿、单独装袋的 CWD 样本。\n- **处理**：TRZ 内的脊椎、头、脑组织最好留在猎获地，或送 TRZ 内指定的垃圾填埋场、Reno / Tonopah 办事处或检查站，不能带出 TRZ 或丢在其他地方。",
+      "url": "https://www.eregulations.com/nevada/hunting/big-game/chronic-wasting-disease-cwd"
+    },
+    {
+      "id": "hunter-orange",
+      "titleZh": "猎人橙",
+      "summaryZh": "内华达的大型猎物和小型猎物法规都没有强制穿猎人橙的规定。",
+      "bodyZh": "- 2026–2027 年大型猎物手册和小型猎物手册都没有强制穿猎人橙（blaze orange）的条款；手册里的「橙色」只出现在私人土地标示（围栏柱顶涂荧光橙漆表示禁止进入）。\n- 骡鹿任意武器季人多，自己穿橙色更安全；在 Nellis 靶场（280–282 单元）等军事区还要遵守基地的安全规定。",
+      "url": "https://www.eregulations.com/nevada/hunting/big-game/laws-regulations"
+    },
+    {
+      "id": "weapons",
+      "titleZh": "合法武器和弹药",
+      "summaryZh": "大型猎物可用 .22–.50 口径中心发火步枪、.22 以上中心发火手枪（枪管 ≥4 英寸）、40 磅以上的弓；霰弹枪只能猎鹿和美洲狮；前装枪专场只能用 .45 以上单管、不带瞄准镜；弩只能在任意合法武器季使用。",
+      "bodyZh": "- **步枪**：中心发火、口径 .22 到 .50、弹壳不超过 3 英寸；不能用全金属被甲弹和曳光弹；任何一次扣扳机能打出多发的枪都禁止。边缘发火枪（.22 LR 等）不能猎大型猎物，包括美洲狮。\n- **手枪**：中心发火、.22 以上、枪管至少 4 英寸。\n- **霰弹枪**：只能猎鹿和美洲狮，10–20 号；猎高地鸟不大于 10 号，猎候鸟须塞塞子、最多装 3 发，猎水禽须用无毒弹。\n- **前装枪专场**：.45 口径以上单管，开放式或孔式瞄具，不能装瞄准镜或电子设备，用黑火药或替代品，可用 in-line 前装枪。\n- **弓**：拉力至少 40 磅，复合弓 let-off 不超过 80%；箭长至少 24 英寸、重至少 300 格令，猎头宽至少 7/8 英寸；不能带毒药、炸药或电子追踪器。弓箭专场不能用弩。\n- **弩**：只能在任意合法武器（Any Legal Weapon）季猎大型猎物，拉力至少 125 磅；永久残障者可申请弓猎残障许可在弓箭季用弩。\n- **瞄具**：瞄具可以用内置电池、光纤或氚光源照明，但不能投射可见光束；视力残障者可申请在弓箭 / 前装枪季用 1 倍瞄准镜的许可。",
+      "url": "https://www.eregulations.com/nevada/hunting/big-game/laws-regulations"
+    },
+    {
+      "id": "methods-vehicles",
+      "titleZh": "狩猎时间、车辆、飞机 / 无人机、相机和鹿角",
+      "summaryZh": "大型猎物日出前半小时到日落后半小时（美洲狮全天）；车上不能放上膛的步枪和霰弹枪，不能从公路上或隔着公路开枪；7 月 1 日–次年 2 月底不能用飞机或无人机找猎物；8–12 月公共土地禁用相机陷阱；禁用夜视和热成像。",
+      "bodyZh": "- **时间**：大型猎物从日出前半小时到日落后半小时；美洲狮白天黑夜都可以（注意县里的夜间开枪规定）。高地鸟、兔多为日出到日落，候鸟日出前半小时到日落。\n- **车辆**：任何车辆（包括 ATV、摩托车、雪地车）停在或行驶在公共道路上时，车上的步枪和霰弹枪都不能上膛（NRS 503.165）；不能从联邦、州、县主干道上或隔着这些道路开枪（NRS 503.175）。BLM 土地上要走现有道路；荒野区和荒野研究区不能用机动或机械交通工具（包括猎物推车）。\n- **飞机和无人机**：每年 7 月 1 日–次年 2 月最后一天，不能用飞机、热气球、无人机或卫星为打猎或设陷阱寻找、观察大型猎物、狩猎鸟类和毛皮动物（NAC 503.148）；任何时候都不能用无人机协助打大型猎物，或用飞机传递猎物位置。\n- **相机陷阱**：每年 8 月 1 日–12 月 31 日不能在公共土地上放置或使用相机陷阱，能实时传输的相机 7 月 1 日–12 月 31 日禁用（NAC 503.1485）。\n- **夜视和热成像**：打猎或寻找狩猎动物时不能持有或使用夜视、热成像、电子增光等设备（NAC 503.1455）。\n- **诱饵和水源**：不能用诱饵猎大型猎物；不能在水源 100 码内扎营挡住野生动物或牲畜喝水；野生动物过街天桥 / 通道半英里内禁猎。\n- **捡鹿角**：每年 1 月 1 日–4 月 30 日，Elko、Eureka、Lander、Lincoln、Nye、White Pine 县公共土地上禁止捡拾掉落的鹿角，5 月 1 日–6 月 30 日须先上网课取得证书（NAC 503.172）。\n- **其他**：浪费可食部分违法；国家林地要用无杂草证明的干草。",
+      "url": "https://www.eregulations.com/nevada/hunting/big-game/laws-regulations"
+    },
+    {
+      "id": "bears-lions-hounds",
+      "titleZh": "黑熊、美洲狮和猎犬",
+      "summaryZh": "黑熊只在西部 3 个单元组抽签猎、达到收获上限就关闭，不能打带幼崽的母熊；美洲狮全年可买标签（每人每年 2 张），可在开放季用猎犬；带斑点幼崽的母狮和斑点幼崽不能打。",
+      "bodyZh": "- **黑熊**：9 月 15 日–12 月 1 日或达到收获上限为止，单元组 192 / 194 / 195 / 196（192、194 部分区域禁猎）、201 / 202 / 204 / 206、203 / 291，各组有总收获和母熊上限；不能打幼崽或带幼崽的母熊；熊胆不能卖。猎前和打到后都要打热线 1-800-800-1667。\n- **美洲狮**：全州除 033、269、280–284、286 单元外开放，3 月 1 日–次年 2 月底，或全州收获达到上限（2026-27 年 247 头）就关闭；猎前须打热线确认。091 单元不再与犹他州互通。雇向导猎狮时，master guide 必须保证客户亲自参与追踪和射杀（NAC 504.701）。\n- **猎犬**：只能在开放季、开放单元，持狩猎执照和对应的熊或狮标签时用狗追猎熊、狮；追毛皮动物须在开放季并持狩猎或设陷阱执照；3 月 1 日–6 月 30 日不能用狗追火鸡。追狮时不在车上的人可以用手持电筒。\n- **意外捕获**：陷阱误捕或误杀熊、狮须在 48 小时内报告 NDOW。",
+      "url": "https://www.eregulations.com/nevada/hunting/big-game/mountain-lion"
+    },
+    {
+      "id": "trespass-closed-areas",
+      "titleZh": "私人土地和封闭区",
+      "summaryZh": "内华达八成以上是公共土地，但不能未经许可在已耕种、已警告或有标示的私人土地上打猎；国家公园、Sheldon 保护区部分区域、Nellis 靶场等地禁猎。",
+      "bodyZh": "- **私人土地**：内华达八成以上是公共土地，但在已耕种的私人土地、主人或住户警告过的土地，或有禁止打猎标志的土地上打猎、设陷阱都须取得许可（NRS 503.240）；围栏柱顶涂荧光橙漆、立牌都算标示（NRS 207.200）。很多大角羊和火鸡猎区的通道要经过私人土地。\n- **封闭区（NAC 504.340，摘要）**：Lake Mead 国家游憩区部分区域、Stillwater 保护区 Division Road 以南、Ruby Lake 保护区（指定区域除外）、Death Valley 和 Great Basin 国家公园、Sheldon 保护区（指定区域除外，Little Sheldon 关闭）、Nellis 空军靶场 / Nevada Test Site / Desert 保护区（大角羊和部分鹿猎除外）、Pahranagat 保护区、Ash Meadows 保护区（指定区域除外）。\n- **军事区**：在 280–282 单元的 Nevada Test and Training Range 猎大角羊，猎人和同行者都要通过背景审查、满 14 岁、参加 Nellis 空军基地安全说明会，区内同时最多 5 人；181 单元 NAS Fallon 部分也要参加安全说明会。\n- **WMA**：多个州野生动物管理区限制猎日和枪种（如 Mason Valley WMA 水禽季只在周六、周日、周三和节假日开放），霰弹必须无毒、不大于 T 号；Overton、Key Pittman 等 WMA 水禽须预约抽签。",
+      "url": "https://www.eregulations.com/nevada/hunting/big-game/hunting-on-private-property"
+    },
+    {
+      "id": "nonresident-small-game",
+      "titleZh": "非居民打小型猎物、高地鸟和毛皮动物",
+      "summaryZh": "非居民可以猎石鸡、鹌鹑、松鸡、雪鸡、雉鸡、兔和水禽，但艾草松鸡一般季、短尾猫和灰狐不对非居民开放；许多掠食和不受保护的动物不需要执照。",
+      "bodyZh": "- **开放给非居民**：石鸡和灰山鹑、三种鹌鹑、蓝松鸡（乌松鸡、蓝镰翅鸡）和披肩榛鸡、雪鸡（须免费许可）、雉鸡、棉尾兔和白尾长耳大野兔、所有候鸟（天鹅须抽中许可）、赤狐和敏狐、河狸、水貂、麝鼠、水獭。\n- **不对非居民开放**：艾草松鸡一般季（只有 Sheldon 保护区专场接受非居民）、短尾猫（手册：「Bobcat trapping is closed to nonresidents」，季节表也标明不对非居民开放）、灰狐、青少年春季火鸡；火鸡只有少数非居民名额。\n- **执照**：非居民 $155 组合执照，或 $23 的 1 天组合许可（猎高地鸟和水禽，每多一天 $8）；猎候鸟还要免费的 HIP 登记号，16 岁以上猎水禽要 $30 联邦鸭票。设陷阱执照非居民 $188。\n- **不需要执照的**（NAC 503.193）：不受保护的鸟（家麻雀、欧洲椋鸟、灰斑鸠、原鸽）和不受保护的哺乳动物（黑尾长耳大野兔、环尾猫、獾、浣熊、郊狼（参加狩猎比赛除外）、臭鼬、鼬、地松鼠）。牛蛙也不需要执照（NAC 503.100）。",
+      "url": "https://www.eregulations.com/nevada/hunting/small-game/licenses-tags-stamp-fees"
+    },
+    {
+      "id": "nonresident-tips",
+      "titleZh": "加州（非居民）猎人须知",
+      "summaryZh": "先买 $155 组合执照才能拿积分；每物种填满 5 个志愿，没把握时花 $10 只买积分，别连续 2 年断档；高分才有希望的大角羊、雪羊、有角马鹿标签费 $1,200；在加州打到的鹿和马鹿带回内华达须去骨。",
+      "bodyZh": "- **积分要从现在开始攒**：内华达是积分平方，积分越多越有利；每个类别（有角骡鹿、有角马鹿、Nelson 公羊、加州公羊、雪羊、角长于耳叉角羚、黑熊）分别累计。不打算去的年份也花 $10 买积分，**连续 2 年没有动作积分就作废**。\n- **执照按 365 天算**：$155 的执照从购买日起算一年，同一张执照每个类别每年只给 1 分；在主抽签申请期内买，能同时覆盖当年主抽签和第二轮。选「只在中签后才买执照」省 $155，但没中就拿不到积分。\n- **非居民名额很少**：许多猎号非居民只有 1–2 张，而且落基山大角羊、驼鹿、角短于耳的叉角羚、spike 马鹿和青少年猎只限居民。想早点打到骡鹿可以考虑 2–3 月的向导鹿（$300 标签 + 向导费），但报了就不能再报同年主抽签的非居民鹿。\n- **Silver State 和 Dream Tag 不看积分**：每年 $20 就能报 Silver State（不清零积分、不受等待期限制），适合长期在等的羊、雪羊。\n- **从加州带回猎物**：内华达禁止把外州的鹿、马鹿、驼鹿带骨胴体带进州，只能带去骨肉、干净头骨片和角等（CWD 规定）。在内华达 192–196、201–208、211–213、291 单元打到的鹿须送 CWD 检测。\n- **别忘了问卷**：每张大型猎物标签都要在 1 月 31 日前交问卷，否则下一年不能申请。",
+      "url": "https://www.eregulations.com/nevada/hunting/big-game/application-process"
+    },
+    {
+      "id": "prohibited-species",
+      "titleZh": "没有猎季和受保护的物种",
+      "summaryZh": "灰狼虽列为大型猎物但没有猎季；侏兔和白靴兔、斑尾鸽、尖尾松鸡、沙丘鹤没有猎季；狼獾、西部灰松鼠、鼠兔、蝙蝠等受保护；渡鸦全年禁猎。",
+      "bodyZh": "- **列为狩猎动物但没有猎季**：灰狼、领西貒（peccary）列在 NAC 503.020 的大型狩猎哺乳动物中，但没有设猎季；侏兔是狩猎哺乳动物，手册写明「There are no open seasons on pygmy rabbit and snowshoe hare」；尖尾松鸡、山齿鹑、鳞斑鹑是法定高地鸟，但没有猎季；沙丘鹤属于候鸟但内华达没有沙丘鹤季；印加地鸠、地鸠和斑尾鸽没有猎季。\n- **受保护的哺乳动物（NAC 503.030）**：所有蝙蝠，以及几种花鼠、Sierra Nevada 白靴兔、太平洋貂、Sierra Nevada 山河狸、两种更格卢鼠、西部跳鼠、美洲鼠兔（另列为受威胁）、Humboldt 鼯鼠、西部灰松鼠、狼獾和两种田鼠。\n- **受保护的鸟**：除法定候鸟和高地鸟外，所有受《候鸟条约法》保护的鸟都受保护，包括渡鸦（乌鸦季照常，注意分辨）、所有猛禽、秃鹰和金雕。\n- **两栖类**：北方豹蛙、遗存豹蛙、哥伦比亚斑点蛙和几种蟾蜍受保护；牛蛙是入侵物种，可以不用执照捕捉。",
+      "url": "https://www.eregulations.com/nevada/hunting/small-game/upland-game-bird-rabbit-dove-crow"
+    }
+  ],
+  "sources": [
+    {
+      "label": "NDOW 2026–2027 Nevada Big Game Seasons, Applications & Hunting Regulations（eRegulations PDF；费用 p.4、执照要求 p.5、2026 年新变化 p.8、抽签规则 p.10–14、标签信息与特别标签 p.18–24、CWD p.28、各物种季节与 2026 年名额 p.30–53、通用法规与强制送检 p.54–59、WMA 与封闭区 p.61–63）",
+      "url": "https://www.eregulations.com/assets/docs/resources/NV/26NVBG_LR3.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "eRegulations：Nevada Big Game – Application Process（2026 申请日程、抽签顺序、积分、组队、等待期）",
+      "url": "https://www.eregulations.com/nevada/hunting/big-game/application-process",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "eRegulations：Nevada Big Game – Licenses & Tag Fees（执照、标签和申请费，居民资格，猎人教育）",
+      "url": "https://www.eregulations.com/nevada/hunting/big-game/licenses-tag-fees",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "eRegulations：Nevada Big Game – Big Game Tag Information（退签、候补、先到先得、Silver State / PIW / Dream / Heritage、土地主标签）",
+      "url": "https://www.eregulations.com/nevada/hunting/big-game/big-game-tag-information",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "eRegulations：Nevada Big Game – Laws & Regulations（武器、狩猎时间、车辆、飞机与无人机、相机、鹿角、送检）",
+      "url": "https://www.eregulations.com/nevada/hunting/big-game/laws-regulations",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "eRegulations：Nevada Big Game – Chronic Wasting Disease (CWD)（运输限制区、强制检测、外州胴体）",
+      "url": "https://www.eregulations.com/nevada/hunting/big-game/chronic-wasting-disease-cwd",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "eRegulations：Nevada Big Game – Hunting on Private Property",
+      "url": "https://www.eregulations.com/nevada/hunting/big-game/hunting-on-private-property",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "NDOW 2026–2027 Nevada Small Game Hunting Regulations & Seasons（eRegulations PDF；费用与免执照物种 p.4–5、高地鸟与兔 p.7–13、候鸟 p.18–25、鹰猎 p.26、WMA p.28–29、火鸡 p.36–38、毛皮动物 p.40–41、封闭区 p.42–43、通用法规与武器 p.44–45）",
+      "url": "https://www.eregulations.com/assets/docs/resources/NV/26NVSG_LR_2026-08-28-044500_vdqq.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "eRegulations：Nevada Small Game – Licenses, Tags & Stamp Fees（含免执照物种）",
+      "url": "https://www.eregulations.com/nevada/hunting/small-game/licenses-tags-stamp-fees",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "eRegulations：Nevada Small Game – Upland Game Bird, Rabbit, Dove & Crow（2026–27 季节和限额）",
+      "url": "https://www.eregulations.com/nevada/hunting/small-game/upland-game-bird-rabbit-dove-crow",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "eRegulations：Nevada Small Game – Migratory Game Bird Seasons（2026–27 鸭、雁、骨顶、沙锥、天鹅）",
+      "url": "https://www.eregulations.com/nevada/hunting/small-game/migratory-game-bird-seasons",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "eRegulations：Nevada Small Game – Wild Turkey Seasons（2026 秋季、2027 春季猎号和名额）",
+      "url": "https://www.eregulations.com/nevada/hunting/small-game/wild-turkey-seasons",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "eRegulations：Nevada Small Game – Furbearer Regulations（2026–27 毛皮动物季节、陷阱规定、短尾猫封印）",
+      "url": "https://www.eregulations.com/nevada/hunting/small-game/furbearer-regulations",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "eRegulations：Nevada Small Game – Areas Closed to Hunting & Trapping",
+      "url": "https://www.eregulations.com/nevada/hunting/small-game/areas-closed-to-hunting-trapping",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "NAC Chapter 502（执照、标签与抽签：502.331 申请、502.341–502.373 各物种标签与等待期、502.4175–502.4225 抽签、积分与组队、502.4231–502.4238 非居民向导鹿、502.4273–502.429 PIW）",
+      "url": "https://www.leg.state.nv.us/NAC/NAC-502.html",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "NAC Chapter 503（物种分类 503.020–503.075、牛蛙 503.100 / 503.580、免执照 503.193、狩猎手段与器材）",
+      "url": "https://www.leg.state.nv.us/NAC/NAC-503.html",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "NAC Chapter 504（封闭区 504.340、WMA、向导 504.701）",
+      "url": "https://www.leg.state.nv.us/NAC/NAC-504.html",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "NRS Chapter 502（502.010 执照要求、502.015 居民定义、502.147–502.149 非居民向导鹿、502.240 执照费、502.250 标签与申请费、502.330 猎人教育）",
+      "url": "https://www.leg.state.nv.us/NRS/NRS-502.html",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "NRS Chapter 503（503.165 车内上膛枪、503.175 隔路开枪、503.240 私人土地）",
+      "url": "https://www.leg.state.nv.us/NRS/NRS-503.html",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "Nevada Board of Wildlife Commissioners 网站（已通过的委员会规定清单：CR 25-07 季节、CR 26-01 申请日程、CR 26-04 2027 Heritage、CR 26-11 2026-2027 名额、CR 26-13 2026-2027 / 2027-2028 高地鸟与毛皮动物季节等）",
+      "url": "https://nvboardofwildlife.org/",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "verifiedAt": "2026-12-19"
+}

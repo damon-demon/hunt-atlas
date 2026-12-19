@@ -34,7 +34,7 @@ const clamp01 = (n: number) => Math.max(0, Math.min(1, n));
 export function pointsMatter(hunt: Hunt): boolean {
   return (
     (hunt.access === 'draw' || hunt.accessNonresident === 'draw') &&
-    [hunt.draw, hunt.drawNonresident].some((d) => d && d.weighting !== 'points' && (d.weighting || (d.byPoints?.length ?? 0) > 0 || d.minPointsDrawn !== undefined))
+    [hunt.draw, hunt.drawNonresident].some((d) => d && ((d.byPoints?.length ?? 0) > 0 || d.minPointsDrawn !== undefined))
   );
 }
 
@@ -48,6 +48,7 @@ export function pointsMatter(hunt: Hunt): boolean {
  */
 export function estimateDrawOdds(hunt: Hunt, points: number | undefined, residency: Residency = 'resident'): number | undefined {
   if (hunt.residentOnly && residency === 'nonresident') return 0; // closed to nonresidents
+  if (hunt.nonresidentOnly && residency === 'resident') return 0; // closed to residents
   const access = accessFor(hunt, residency);
   if (access === 'otc' || access === 'otc-quota') return 1;
   if (access !== 'draw') return undefined; // auction/raffle, landowner: not something odds describe
@@ -61,6 +62,7 @@ export function estimateDrawOdds(hunt: Hunt, points: number | undefined, residen
     // Weighted by points, formula unknown: last year's official rate at your level when published, else the average.
     const level = rows.find((r) => r.points === p);
     if (level?.drawn !== undefined) return clamp01(level.drawn / level.applicants);
+    if (d.drawn !== undefined && total > 0) return clamp01(d.drawn / total);
     return d.tags !== undefined && total > 0 ? clamp01(d.tags / total) : undefined;
   }
   if (d.weighting === 'squared-points') {
@@ -68,6 +70,8 @@ export function estimateDrawOdds(hunt: Hunt, points: number | undefined, residen
     const level = rows.find((r) => r.points === p);
     if (level?.drawn !== undefined) return clamp01(level.drawn / level.applicants);
     if (rows.length > 0 && d.tags !== undefined) return levelOdds(d, p);
+    // No levels: the pool's realized first-choice rate (where lower choices also use up tags, e.g. Nevada, tags ÷ applicants overstates it).
+    if (d.drawn !== undefined && total > 0) return clamp01(d.drawn / total);
     if (d.tags !== undefined && total > 0) return clamp01(d.tags / total);
     return undefined;
   }

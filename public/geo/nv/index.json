@@ -1,0 +1,857 @@
+{
+  "mapNoteZh": "地图边界来自 NDOW（内华达州野生动物局）在 ArcGIS Online 上发布的狩猎单元（Hunt Unit）数据，也就是 NDOW 抽签查询工具 HuntNV 用的单元边界；单元编号是三位数（如 014、161），抽签按单元组发签（如“011 - 013”= 011、012、013 三个单元），单元组由同一套单元边界合并而成。为了加载快做了简化（只删减了多余的点，没有挪动边界）。少数抽签只包括某个单元的一部分（如马鹿的 108B / 108C、马鹿 113 North、181 East / West），地图只能画出整个单元，具体范围看抽签说明。NDOW 不保证 GIS 数据完全准确，以法规里的文字描述为准（NAC 504.210 的单元边界描述）。",
+  "layers": [
+    {
+      "layer": "units",
+      "nameZh": "狩猎单元（Hunt Unit）",
+      "file": "units.geojson",
+      "source": {
+        "label": "NDOW (Nevada Department of Wildlife) ArcGIS Online: NDOW Hunt Unit Boundaries, layer \"Hunt Units\" (item 4e4da5dbe7ff4cd593cf2619ed3b451b), the unit layer of NDOW's HuntNV map; same unit polygons as HuntNV's grouped-boundaries layer",
+        "url": "https://services.arcgis.com/RyxlXSfFi87rAosq/arcgis/rest/services/NDOW_Hunt_Unit_Boundaries/FeatureServer/3",
+        "accessed": "2026-12-19"
+      },
+      "zones": [
+        {
+          "zoneId": "011",
+          "name": "Unit 011"
+        },
+        {
+          "zoneId": "012",
+          "name": "Unit 012"
+        },
+        {
+          "zoneId": "013",
+          "name": "Unit 013"
+        },
+        {
+          "zoneId": "014",
+          "name": "Unit 014"
+        },
+        {
+          "zoneId": "015",
+          "name": "Unit 015"
+        },
+        {
+          "zoneId": "021",
+          "name": "Unit 021"
+        },
+        {
+          "zoneId": "022",
+          "name": "Unit 022"
+        },
+        {
+          "zoneId": "031",
+          "name": "Unit 031"
+        },
+        {
+          "zoneId": "032",
+          "name": "Unit 032"
+        },
+        {
+          "zoneId": "033",
+          "name": "Unit 033"
+        },
+        {
+          "zoneId": "034",
+          "name": "Unit 034"
+        },
+        {
+          "zoneId": "035",
+          "name": "Unit 035"
+        },
+        {
+          "zoneId": "041",
+          "name": "Unit 041"
+        },
+        {
+          "zoneId": "042",
+          "name": "Unit 042"
+        },
+        {
+          "zoneId": "043",
+          "name": "Unit 043"
+        },
+        {
+          "zoneId": "044",
+          "name": "Unit 044"
+        },
+        {
+          "zoneId": "045",
+          "name": "Unit 045"
+        },
+        {
+          "zoneId": "046",
+          "name": "Unit 046"
+        },
+        {
+          "zoneId": "051",
+          "name": "Unit 051"
+        },
+        {
+          "zoneId": "061",
+          "name": "Unit 061"
+        },
+        {
+          "zoneId": "062",
+          "name": "Unit 062"
+        },
+        {
+          "zoneId": "064",
+          "name": "Unit 064"
+        },
+        {
+          "zoneId": "065",
+          "name": "Unit 065"
+        },
+        {
+          "zoneId": "066",
+          "name": "Unit 066"
+        },
+        {
+          "zoneId": "067",
+          "name": "Unit 067"
+        },
+        {
+          "zoneId": "068",
+          "name": "Unit 068"
+        },
+        {
+          "zoneId": "071",
+          "name": "Unit 071"
+        },
+        {
+          "zoneId": "072",
+          "name": "Unit 072"
+        },
+        {
+          "zoneId": "073",
+          "name": "Unit 073"
+        },
+        {
+          "zoneId": "074",
+          "name": "Unit 074"
+        },
+        {
+          "zoneId": "075",
+          "name": "Unit 075"
+        },
+        {
+          "zoneId": "076",
+          "name": "Unit 076"
+        },
+        {
+          "zoneId": "077",
+          "name": "Unit 077"
+        },
+        {
+          "zoneId": "078",
+          "name": "Unit 078"
+        },
+        {
+          "zoneId": "079",
+          "name": "Unit 079"
+        },
+        {
+          "zoneId": "081",
+          "name": "Unit 081"
+        },
+        {
+          "zoneId": "091",
+          "name": "Unit 091"
+        },
+        {
+          "zoneId": "101",
+          "name": "Unit 101"
+        },
+        {
+          "zoneId": "102",
+          "name": "Unit 102"
+        },
+        {
+          "zoneId": "103",
+          "name": "Unit 103"
+        },
+        {
+          "zoneId": "104",
+          "name": "Unit 104"
+        },
+        {
+          "zoneId": "105",
+          "name": "Unit 105"
+        },
+        {
+          "zoneId": "106",
+          "name": "Unit 106"
+        },
+        {
+          "zoneId": "107",
+          "name": "Unit 107"
+        },
+        {
+          "zoneId": "108",
+          "name": "Unit 108"
+        },
+        {
+          "zoneId": "109",
+          "name": "Unit 109"
+        },
+        {
+          "zoneId": "111",
+          "name": "Unit 111"
+        },
+        {
+          "zoneId": "112",
+          "name": "Unit 112"
+        },
+        {
+          "zoneId": "113",
+          "name": "Unit 113"
+        },
+        {
+          "zoneId": "114",
+          "name": "Unit 114"
+        },
+        {
+          "zoneId": "115",
+          "name": "Unit 115"
+        },
+        {
+          "zoneId": "121",
+          "name": "Unit 121"
+        },
+        {
+          "zoneId": "131",
+          "name": "Unit 131"
+        },
+        {
+          "zoneId": "132",
+          "name": "Unit 132"
+        },
+        {
+          "zoneId": "133",
+          "name": "Unit 133"
+        },
+        {
+          "zoneId": "134",
+          "name": "Unit 134"
+        },
+        {
+          "zoneId": "141",
+          "name": "Unit 141"
+        },
+        {
+          "zoneId": "142",
+          "name": "Unit 142"
+        },
+        {
+          "zoneId": "143",
+          "name": "Unit 143"
+        },
+        {
+          "zoneId": "144",
+          "name": "Unit 144"
+        },
+        {
+          "zoneId": "145",
+          "name": "Unit 145"
+        },
+        {
+          "zoneId": "151",
+          "name": "Unit 151"
+        },
+        {
+          "zoneId": "152",
+          "name": "Unit 152"
+        },
+        {
+          "zoneId": "153",
+          "name": "Unit 153"
+        },
+        {
+          "zoneId": "154",
+          "name": "Unit 154"
+        },
+        {
+          "zoneId": "155",
+          "name": "Unit 155"
+        },
+        {
+          "zoneId": "156",
+          "name": "Unit 156"
+        },
+        {
+          "zoneId": "161",
+          "name": "Unit 161"
+        },
+        {
+          "zoneId": "162",
+          "name": "Unit 162"
+        },
+        {
+          "zoneId": "163",
+          "name": "Unit 163"
+        },
+        {
+          "zoneId": "164",
+          "name": "Unit 164"
+        },
+        {
+          "zoneId": "171",
+          "name": "Unit 171"
+        },
+        {
+          "zoneId": "172",
+          "name": "Unit 172"
+        },
+        {
+          "zoneId": "173",
+          "name": "Unit 173"
+        },
+        {
+          "zoneId": "181",
+          "name": "Unit 181"
+        },
+        {
+          "zoneId": "182",
+          "name": "Unit 182"
+        },
+        {
+          "zoneId": "183",
+          "name": "Unit 183"
+        },
+        {
+          "zoneId": "184",
+          "name": "Unit 184"
+        },
+        {
+          "zoneId": "192",
+          "name": "Unit 192"
+        },
+        {
+          "zoneId": "194",
+          "name": "Unit 194"
+        },
+        {
+          "zoneId": "195",
+          "name": "Unit 195"
+        },
+        {
+          "zoneId": "196",
+          "name": "Unit 196"
+        },
+        {
+          "zoneId": "201",
+          "name": "Unit 201"
+        },
+        {
+          "zoneId": "202",
+          "name": "Unit 202"
+        },
+        {
+          "zoneId": "203",
+          "name": "Unit 203"
+        },
+        {
+          "zoneId": "204",
+          "name": "Unit 204"
+        },
+        {
+          "zoneId": "205",
+          "name": "Unit 205"
+        },
+        {
+          "zoneId": "206",
+          "name": "Unit 206"
+        },
+        {
+          "zoneId": "207",
+          "name": "Unit 207"
+        },
+        {
+          "zoneId": "208",
+          "name": "Unit 208"
+        },
+        {
+          "zoneId": "211",
+          "name": "Unit 211"
+        },
+        {
+          "zoneId": "212",
+          "name": "Unit 212"
+        },
+        {
+          "zoneId": "213",
+          "name": "Unit 213"
+        },
+        {
+          "zoneId": "221",
+          "name": "Unit 221"
+        },
+        {
+          "zoneId": "222",
+          "name": "Unit 222"
+        },
+        {
+          "zoneId": "223",
+          "name": "Unit 223"
+        },
+        {
+          "zoneId": "231",
+          "name": "Unit 231"
+        },
+        {
+          "zoneId": "241",
+          "name": "Unit 241"
+        },
+        {
+          "zoneId": "242",
+          "name": "Unit 242"
+        },
+        {
+          "zoneId": "243",
+          "name": "Unit 243"
+        },
+        {
+          "zoneId": "244",
+          "name": "Unit 244"
+        },
+        {
+          "zoneId": "245",
+          "name": "Unit 245"
+        },
+        {
+          "zoneId": "251",
+          "name": "Unit 251"
+        },
+        {
+          "zoneId": "252",
+          "name": "Unit 252"
+        },
+        {
+          "zoneId": "253",
+          "name": "Unit 253"
+        },
+        {
+          "zoneId": "254",
+          "name": "Unit 254"
+        },
+        {
+          "zoneId": "261",
+          "name": "Unit 261"
+        },
+        {
+          "zoneId": "262",
+          "name": "Unit 262"
+        },
+        {
+          "zoneId": "263",
+          "name": "Unit 263"
+        },
+        {
+          "zoneId": "264",
+          "name": "Unit 264"
+        },
+        {
+          "zoneId": "265",
+          "name": "Unit 265"
+        },
+        {
+          "zoneId": "266",
+          "name": "Unit 266"
+        },
+        {
+          "zoneId": "267",
+          "name": "Unit 267"
+        },
+        {
+          "zoneId": "268",
+          "name": "Unit 268"
+        },
+        {
+          "zoneId": "269",
+          "name": "Unit 269"
+        },
+        {
+          "zoneId": "271",
+          "name": "Unit 271"
+        },
+        {
+          "zoneId": "272",
+          "name": "Unit 272"
+        },
+        {
+          "zoneId": "280",
+          "name": "Unit 280"
+        },
+        {
+          "zoneId": "281",
+          "name": "Unit 281"
+        },
+        {
+          "zoneId": "282",
+          "name": "Unit 282"
+        },
+        {
+          "zoneId": "283",
+          "name": "Unit 283"
+        },
+        {
+          "zoneId": "284",
+          "name": "Unit 284"
+        },
+        {
+          "zoneId": "286",
+          "name": "Unit 286"
+        },
+        {
+          "zoneId": "291",
+          "name": "Unit 291"
+        }
+      ]
+    },
+    {
+      "layer": "unit-groups",
+      "nameZh": "单元组（HuntNV 抽签用的单元组合，如 011 - 013）",
+      "file": "unit-groups.geojson",
+      "source": {
+        "label": "NDOW ArcGIS Online: NDOWHuntUnitBoundaries_GroupedBounds (item 0b33cfb9bbd84559bb51a1b5bc6bb31e), the unit groups used by NDOW's HuntNV draw planner; each group drawn as the union of its units",
+        "url": "https://services.arcgis.com/RyxlXSfFi87rAosq/arcgis/rest/services/NDOWHuntUnitBoundaries_GroupedBounds/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "zones": [
+        {
+          "zoneId": "011-013",
+          "name": "Units 011 - 013"
+        },
+        {
+          "zoneId": "012-014",
+          "name": "Units 012 - 014"
+        },
+        {
+          "zoneId": "021-022",
+          "name": "Units 021, 022"
+        },
+        {
+          "zoneId": "032-033",
+          "name": "Units 032, 033"
+        },
+        {
+          "zoneId": "032-034",
+          "name": "Units 032, 034"
+        },
+        {
+          "zoneId": "041-042",
+          "name": "Units 041, 042"
+        },
+        {
+          "zoneId": "043-046",
+          "name": "Units 043 - 046"
+        },
+        {
+          "zoneId": "043-044-046",
+          "name": "Units 043, 044, 046"
+        },
+        {
+          "zoneId": "044-182",
+          "name": "Units 044, 182"
+        },
+        {
+          "zoneId": "061-062-064-066-068",
+          "name": "Units 061, 062, 064, 066 - 068"
+        },
+        {
+          "zoneId": "061-062-064-066-068-071-077-081-101-103",
+          "name": "Units 061, 062, 064, 066 - 068, 071 - 077, 081, 101-103"
+        },
+        {
+          "zoneId": "061-062-064-071-073",
+          "name": "Units 061, 062, 064, 071, 073"
+        },
+        {
+          "zoneId": "061-071",
+          "name": "Units 061, 071"
+        },
+        {
+          "zoneId": "062-064-066-068",
+          "name": "Units 062, 064, 066 - 068"
+        },
+        {
+          "zoneId": "062-066",
+          "name": "Units 062, 066"
+        },
+        {
+          "zoneId": "065-142-144",
+          "name": "Units 065, 142, 144"
+        },
+        {
+          "zoneId": "067-068",
+          "name": "Units 067, 068"
+        },
+        {
+          "zoneId": "071-079-091",
+          "name": "Units 071 - 079, 091"
+        },
+        {
+          "zoneId": "072-074",
+          "name": "Units 072 - 074"
+        },
+        {
+          "zoneId": "072-075",
+          "name": "Units 072 - 075"
+        },
+        {
+          "zoneId": "072-074-075",
+          "name": "Units 072, 074 - 075"
+        },
+        {
+          "zoneId": "076-077-079-081",
+          "name": "Units 076, 077, 079, 081"
+        },
+        {
+          "zoneId": "076-077-079-081-091",
+          "name": "Units 076, 077, 079, 081, 091"
+        },
+        {
+          "zoneId": "078-105-107-109",
+          "name": "Units 078, 105 - 107, 109"
+        },
+        {
+          "zoneId": "078-105-107-121",
+          "name": "Units 078, 105 - 107, 121"
+        },
+        {
+          "zoneId": "078-107",
+          "name": "Units 078, 107"
+        },
+        {
+          "zoneId": "101-103",
+          "name": "Units 101 - 103"
+        },
+        {
+          "zoneId": "101-104-108-109-144",
+          "name": "Units 101 - 104, 108 - 109, 144"
+        },
+        {
+          "zoneId": "101-109",
+          "name": "Units 101 - 109"
+        },
+        {
+          "zoneId": "104-108b-121",
+          "name": "Units 104, 108B, 121 (108B = northern part of Unit 108)"
+        },
+        {
+          "zoneId": "105-106-109",
+          "name": "Units 105, 106, 109"
+        },
+        {
+          "zoneId": "108c-131-132",
+          "name": "Units 108C, 131 - 132 (108C = southern part of Unit 108)"
+        },
+        {
+          "zoneId": "111-113",
+          "name": "Units 111 - 113"
+        },
+        {
+          "zoneId": "111-114",
+          "name": "Units 111 - 114"
+        },
+        {
+          "zoneId": "111-115",
+          "name": "Units 111 - 115"
+        },
+        {
+          "zoneId": "111-112",
+          "name": "Units 111, 112"
+        },
+        {
+          "zoneId": "114-115",
+          "name": "Units 114, 115"
+        },
+        {
+          "zoneId": "115-231-242",
+          "name": "Units 115, 231, 242"
+        },
+        {
+          "zoneId": "131-134",
+          "name": "Units 131 - 134"
+        },
+        {
+          "zoneId": "131-132-164",
+          "name": "Units 131, 132, 164"
+        },
+        {
+          "zoneId": "131-145-163-164",
+          "name": "Units 131, 145, 163 - 164"
+        },
+        {
+          "zoneId": "132-134-245",
+          "name": "Units 132 - 134, 245"
+        },
+        {
+          "zoneId": "133-245",
+          "name": "Units 133, 245"
+        },
+        {
+          "zoneId": "134-251",
+          "name": "Units 134, 251"
+        },
+        {
+          "zoneId": "141-145",
+          "name": "Units 141 - 145"
+        },
+        {
+          "zoneId": "141-143-151-156",
+          "name": "Units 141, 143, 151 - 156"
+        },
+        {
+          "zoneId": "141-143-152-154-155",
+          "name": "Units 141, 143, 152, 154 - 155"
+        },
+        {
+          "zoneId": "144-145",
+          "name": "Units 144, 145"
+        },
+        {
+          "zoneId": "151-156",
+          "name": "Units 151 - 156"
+        },
+        {
+          "zoneId": "151-153-156",
+          "name": "Units 151, 153, 156"
+        },
+        {
+          "zoneId": "161-162",
+          "name": "Units 161 - 162"
+        },
+        {
+          "zoneId": "161-164",
+          "name": "Units 161 - 164"
+        },
+        {
+          "zoneId": "161-164-171-173",
+          "name": "Units 161 - 164, 171 - 173"
+        },
+        {
+          "zoneId": "162-163",
+          "name": "Units 162 - 163"
+        },
+        {
+          "zoneId": "171-173",
+          "name": "Units 171 - 173"
+        },
+        {
+          "zoneId": "181-184",
+          "name": "Units 181 - 184"
+        },
+        {
+          "zoneId": "183-153",
+          "name": "Units 183, 153"
+        },
+        {
+          "zoneId": "192-194-196-201-204-206-291",
+          "name": "Units 192, 194 - 196, 201 - 204, 206, 291"
+        },
+        {
+          "zoneId": "194-196",
+          "name": "Units 194, 196"
+        },
+        {
+          "zoneId": "201-202-204-208",
+          "name": "Units 201 - 202, 204 - 208"
+        },
+        {
+          "zoneId": "201-204",
+          "name": "Units 201, 204"
+        },
+        {
+          "zoneId": "202-204",
+          "name": "Units 202, 204"
+        },
+        {
+          "zoneId": "202-205-208",
+          "name": "Units 202, 205 - 208"
+        },
+        {
+          "zoneId": "203-291",
+          "name": "Units 203, 291"
+        },
+        {
+          "zoneId": "205-208",
+          "name": "Units 205 - 208"
+        },
+        {
+          "zoneId": "206-208",
+          "name": "Units 206, 208"
+        },
+        {
+          "zoneId": "211-213",
+          "name": "Units 211 - 213"
+        },
+        {
+          "zoneId": "221-223",
+          "name": "Units 221 - 223"
+        },
+        {
+          "zoneId": "221-223-241",
+          "name": "Units 221 - 223, 241"
+        },
+        {
+          "zoneId": "221-and-223",
+          "name": "Units 221, 223"
+        },
+        {
+          "zoneId": "222-223",
+          "name": "Units 222 - 223"
+        },
+        {
+          "zoneId": "241-245",
+          "name": "Units 241 - 245"
+        },
+        {
+          "zoneId": "241-242",
+          "name": "Units 241, 242"
+        },
+        {
+          "zoneId": "242-271",
+          "name": "Units 242, 271"
+        },
+        {
+          "zoneId": "251-254",
+          "name": "Units 251 - 254"
+        },
+        {
+          "zoneId": "261-268",
+          "name": "Units 261 - 268"
+        },
+        {
+          "zoneId": "262-263-264-265-266",
+          "name": "Units 262, 263, 264, 265, 266"
+        },
+        {
+          "zoneId": "264-265-266",
+          "name": "Units 264, 265, 266"
+        },
+        {
+          "zoneId": "267-268",
+          "name": "Units 267, 268"
+        },
+        {
+          "zoneId": "271-272",
+          "name": "Units 271, 272"
+        },
+        {
+          "zoneId": "283-284",
+          "name": "Units 283 - 284"
+        },
+        {
+          "zoneId": "any-open-unit",
+          "name": "Any Open Unit"
+        },
+        {
+          "zoneId": "any-open-unit-except-unit-091",
+          "name": "Any Open Unit Except Unit 091"
+        }
+      ]
+    }
+  ]
+}

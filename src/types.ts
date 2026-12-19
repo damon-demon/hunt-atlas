@@ -188,7 +188,7 @@ export interface DrawStats {
   pool?: 'all' | 'resident' | 'nonresident';
   /**
    * No preference round; one random draw where more points = more weight.
-   * 'squared-points': weight = (points + 1)², modelled per point level. 'points': weighted, but the agency's formula isn't
+   * 'squared-points': weight = (points + 1)², modelled per point level (Nevada's NAC 502.4189 is 1 + points², lowest of the numbers used: only matters once per-level tables exist). 'points': weighted, but the agency's formula isn't
    * published in a source we can use (WA: WAC 220-412-080 only says "weighted point selection system") — average odds only.
    */
   weighting?: 'squared-points' | 'points';
@@ -232,6 +232,8 @@ export interface Hunt {
   nonresidentQuota?: number;
   /** closed to nonresidents (e.g. AK Tier II, many AK general moose seasons) */
   residentOnly?: boolean;
+  /** open only to nonresidents (e.g. NV nonresident guided deer hunts); `draw` is then omitted */
+  nonresidentOnly?: boolean;
   /** nonresidents must hunt with a licensed guide (or a qualifying resident relative), e.g. AK brown bear, Dall sheep, goat */
   nonresidentGuideRequired?: boolean;
   draw?: DrawStats; // all applicants, or residents when draw.pool === 'resident'

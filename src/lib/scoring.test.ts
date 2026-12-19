@@ -253,3 +253,26 @@ describe('residents over the counter, nonresidents by draw', () => {
     expect(estimateDrawOdds(h, 0, 'nonresident')).toBeCloseTo(0.25);
   });
 });
+
+describe('nonresident-only hunts', () => {
+  it('give residents zero odds', () => {
+    const h = {
+      id: 'nv-x', state: 'NV', speciesIds: ['mule-deer'], zoneIds: ['014'], name: 'x', weapon: 'general', access: 'draw', nonresidentOnly: true,
+      drawNonresident: { year: 2026, applicants: 100, tags: 10, drawn: 10, pool: 'nonresident' },
+      sources: [], verifiedAt: '2026-12-19',
+    } as Hunt;
+    expect(estimateDrawOdds(h, 0, 'resident')).toBe(0);
+    expect(estimateDrawOdds(h, 0, 'nonresident')).toBeCloseTo(0.1);
+  });
+});
+
+describe('weighted draw without a per-point table', () => {
+  it('uses the realized first-choice rate, not tags ÷ applicants', () => {
+    const h = {
+      id: 'nv-y', state: 'NV', speciesIds: ['mule-deer'], zoneIds: ['101'], name: 'x', weapon: 'general', access: 'draw', pointPool: 'mule-deer-antlered',
+      draw: { year: 2025, applicants: 574, tags: 600, drawn: 166, pool: 'resident', weighting: 'squared-points' },
+      sources: [], verifiedAt: '2026-12-19',
+    } as Hunt;
+    expect(estimateDrawOdds(h, 0, 'resident')).toBeCloseTo(166 / 574);
+  });
+});

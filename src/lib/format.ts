@@ -67,7 +67,7 @@ const LAYER_LABEL: Record<string, string> = {
  *  Map-only slug ids ("fern-ridge") are not shown; the label names the kind of area instead. */
 export function huntLabel(h: { huntCode?: string; zoneIds: string[]; state: string; zoneLayer?: string }): string {
   if (h.huntCode) return h.huntCode;
-  if (h.zoneIds.length === 0) return '全州';
+  if (h.zoneIds.length === 0) return h.zoneLayer ? '猎区' : '全州'; // no zone on a zoned layer: an area the map can't draw (e.g. a county)
   if (h.zoneIds.every((z) => SLUG.test(z))) return LAYER_LABEL[h.zoneLayer ?? ''] ?? '猎区';
   if (h.zoneIds.length > 2) return '多区';
   return h.zoneIds.join(', ');
