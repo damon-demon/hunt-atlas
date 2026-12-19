@@ -173,6 +173,11 @@ export interface DrawPointRow {
   points: number; // may be fractional (party average, e.g. 7.5)
   applicants: number; // first-choice applicants at this point level
   drawn?: number; // drawn in the POINTS round at this level (official or simulated from published rules)
+  /**
+   * The agency prints everyone below this many points as one row (Wyoming "< 14"). The row sits at `points` = lumpBelow − 1
+   * for the math (they all rank below the cutoff) and is labelled "<lumpBelow" on screen.
+   */
+  lumpBelow?: number;
 }
 
 export interface DrawStats {

@@ -28,8 +28,10 @@ export function LotteryPanel({ hunt, residency }: Props) {
   const [hover, setHover] = useState<number | null>(null);
   const hist = useHistory(hunt.state, hunt.speciesIds[0]);
   if (!hist || !hist.has(hunt.id)) return null;
-  if ([hunt.draw, hunt.drawNonresident].some((x) => x && (x.preferenceShare !== undefined || x.byPoints?.length || x.weighting))) return null; // pure lotteries only
-  const rows = seriesFor(hunt, hist, residency)
+  // Pure lotteries only, judged on your own drawing (Wyoming residents draw at random where nonresidents use points).
+  const series = seriesFor(hunt, hist, residency);
+  if (series.some((x) => x.preferenceShare !== undefined || x.byPoints?.length || x.weighting)) return null;
+  const rows = series
     .map((d) => ({ d, r: rateOf(d) }))
     .filter((x): x is { d: DrawStats; r: number } => x.r !== undefined)
     .sort((a, b) => a.d.year - b.d.year);

@@ -15,7 +15,10 @@ export function PointsChart({ draw, myPoints }: { draw: DrawStats; myPoints?: nu
   const drawnLabel = draw.randomWeight ? '抽中（两轮合计）' : draw.weighting ? '抽中' : '积分轮抽中';
   const p = myPoints ?? 0;
   const myRow = [...data].reverse().find((r) => r.points <= p)?.points;
-  const ahead = data.filter((r) => r.points > p).reduce((s, r) => s + r.applicants, 0);
+  // A merged below-cutoff row (Wyoming "< 14") that spans your level isn't "ahead" of you: count it apart.
+  const spans = (r: (typeof data)[number]) => r.lumpBelow !== undefined && p < r.lumpBelow;
+  const ahead = data.filter((r) => r.points > p && !spans(r)).reduce((s, r) => s + r.applicants, 0);
+  const lump = data.find((r) => r.points > p && spans(r));
   const pointsTags = draw.tags !== undefined ? Math.round(draw.tags * (draw.preferenceShare ?? 1)) : undefined;
 
   const W = 560;
@@ -54,6 +57,7 @@ export function PointsChart({ draw, myPoints }: { draw: DrawStats; myPoints?: nu
       </figcaption>
       <p className="chart-sub">
         比你积分高的申请人：<b>{num(ahead)}</b>
+        {lump && <>（另有 {num(lump.applicants)} 人不到 {lump.lumpBelow} 分，官方没公布细分）</>}
         {pointsTags !== undefined && (
           <>
             {' '}
@@ -101,7 +105,7 @@ export function PointsChart({ draw, myPoints }: { draw: DrawStats; myPoints?: nu
                 )}
                 {showLabel && (
                   <text x={x + bw / 2} y={H - 8} className={isMe ? 'axis me' : 'axis'} textAnchor="middle">
-                    {r.points}
+                    {r.lumpBelow !== undefined ? `<${r.lumpBelow}` : r.points}
                   </text>
                 )}
               </g>
@@ -111,7 +115,7 @@ export function PointsChart({ draw, myPoints }: { draw: DrawStats; myPoints?: nu
         </svg>
         {hovered && (
           <div className="tip" role="status">
-            <b>{hovered.points} 分</b> · 申请 {num(hovered.applicants)}
+            <b>{hovered.lumpBelow !== undefined ? `不到 ${hovered.lumpBelow} 分（合并一档）` : `${hovered.points} 分`}</b> · 申请 {num(hovered.applicants)}
             {hovered.drawn !== undefined && ` · ${drawnLabel} ${num(hovered.drawn)}（${pct(hovered.drawn / hovered.applicants, 0)}）`}
           </div>
         )}
@@ -129,7 +133,7 @@ export function PointsChart({ draw, myPoints }: { draw: DrawStats; myPoints?: nu
           <tbody>
             {[...data].reverse().map((r) => (
               <tr key={r.points} className={r.points === myRow ? 'me' : undefined}>
-                <td>{r.points}</td>
+                <td>{r.lumpBelow !== undefined ? `<${r.lumpBelow}` : r.points}</td>
                 <td className="n">{num(r.applicants)}</td>
                 {hasDrawn && <td className="n">{num(r.drawn)}</td>}
               </tr>

@@ -103,7 +103,7 @@ export function StatePage() {
       <section className="facts" aria-label="一页看懂">
         {base && (
           <div className="fact">
-            <span className="fact-k">基本执照（16 岁以上必备）</span>
+            <span className="fact-k">必备 · {base.nameZh}</span>
             <span className="fact-v">
               {usd(base.residentFee)} <small>居民</small>
             </span>

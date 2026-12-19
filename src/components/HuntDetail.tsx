@@ -1,4 +1,4 @@
-import type { Business, Hunt } from '../types';
+import type { Business, DrawStats, Hunt } from '../types';
 import { accessFor, pointsMatter, SHRINK_K, type ScoredHunt } from '../lib/scoring';
 import { accessZh, huntLabel, isLongLabel, num, pct, scoreColor, weaponZh } from '../lib/format';
 import { plannerActions, usePlanner } from '../lib/planner';
@@ -27,8 +27,11 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, pool, 
   const split = !!h.drawNonresident || h.draw?.pool === 'resident';
   const who = s.residency === 'nonresident' ? '外州' : '居民';
   const weighted = !!d?.weighting;
-  // Points matter if either residency's table is by points (a nonresident table may be empty when nobody applied).
-  const pointsDraw = [h.draw, h.drawNonresident].some((x) => x && (x.weighting === 'squared-points' || (x.byPoints?.length ?? 0) > 0 || x.minPointsDrawn !== undefined));
+  // Your own drawing decides; an empty table (nobody of your residency applied) borrows the other residency's kind.
+  // Wyoming: residents draw at random while nonresidents use points, in the same hunt.
+  const byPointsDraw = (x?: DrawStats) =>
+    !!x && (x.weighting === 'squared-points' || (x.byPoints?.length ?? 0) > 0 || x.minPointsDrawn !== undefined || x.preferenceShare !== undefined);
+  const pointsDraw = !!d && (byPointsDraw(d) || (!d.applicants && [h.draw, h.drawNonresident].some(byPointsDraw)));
   const usesPoints = !!d && (weighted || pointsDraw);
   // Shared drawing with a nonresident cap (e.g. Idaho): tags are the hunt's total, the pool's own number is drawn.
   const counts = !d
@@ -126,7 +129,7 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, pool, 
       </div>
 
       {d?.byPoints && d.byPoints.length > 0 && <PointsChart draw={d} myPoints={points} />}
-      {d && access === 'draw' && pointsMatter(h) && d.weighting !== 'points' && <CreepPanel hunt={h} points={points ?? 0} residency={s.residency} pool={pool} />}
+      {d && access === 'draw' && pointsMatter(h) && pointsDraw && d.weighting !== 'points' && <CreepPanel hunt={h} points={points ?? 0} residency={s.residency} pool={pool} />}
       {d && access === 'draw' && !usesPoints && d.preferenceShare === undefined && <LotteryPanel hunt={h} residency={s.residency} />}
       {d?.noteZh && <p className="note">{d.noteZh}</p>}
       {h.harvest?.noteZh && <p className="note">{h.harvest.noteZh}</p>}

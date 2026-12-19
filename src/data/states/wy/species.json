@@ -1,0 +1,1069 @@
+[
+  {
+    "speciesId": "mule-deer",
+    "status": "open",
+    "access": [
+      "draw",
+      "otc",
+      "otc-quota",
+      "landowner",
+      "auction-raffle"
+    ],
+    "summaryZh": "怀俄明的鹿许可不分骡鹿和白尾鹿，按猎区（hunt area）和许可类型（Type）发，许可可能两种都能打，也可能只限其中一种。**非居民**：一般季鹿许可按 17 个区域（A–Y）限量、必须在 1 月 4 日–6 月 1 日的抽签里报（2026 年合计 10,175 张），中签后只在法规为该区域列出的猎区有效（区域里只发限量许可的猎区不能用）；限量配额猎区（例如很多 Type 1 公骡鹿猎区）非居民最多拿 20%。两者都分 regular（$374）和 special（$1,200）两个抽签，各自 75% 按偏好积分、25% 随机；抽中第一志愿清零积分。抽签剩下的许可 6 月下旬进剩余许可抽签，7 月 15 日起先到先得。**居民**：一般季鹿许可不限量，7 月 15 日起直接买；限量猎区纯随机抽签。减价母鹿 / 幼鹿（doe/fawn）许可不用积分。部分猎区须交 CWD 样本；整只鹿胴体不能运出怀俄明。",
+    "seasonsZh": "2026 年（2027 年季节 5 月 1 日公布）：\n- **许可类型**：一般季（general）和限量（Type 1 / 2 / 3 / 9 等全价，Type 6 / 7 / 8 减价）；Type 含义按猎区定，例如公骡鹿、任意鹿、任意白尾鹿（Type 3）、只限射箭（Type 9）\n- **特别射箭季**：大多数猎区 9 月 1–30 日（或到正规季开始）；持一般或限量许可 + 射箭许可可猎\n- **正规季**：按猎区和许可类型不同\n- 季节按猎区和许可类型定（2026 年见 ADE 规定各章）。WGFD：「Traditionally, antelope special archery seasons for most hunt areas open August 15 and close the day the regular season opens. For elk and deer, the special archery seasons in most hunt areas traditionally open September 1 and close September 30 or earlier in September when the regular seasons open.」2027 年季节在 2027 年 4 月委员会会议定、5 月 1 日公布。",
+    "bagLimitZh": "- 每张许可 1 头，按许可类型限性别 / 种类\n- 初始抽签每人 1 张全价鹿许可 + 最多 2 张减价母鹿许可；之后可再买 1 张全价（须是限量 Type 3 任意白尾鹿），全年最多 2 张能打公 / 任意鹿的许可，其中最多 1 张能打骡鹿；减价母鹿最多 4 张（部分猎区白尾母鹿不限）\n- 离开猎杀地点前签胴体券；须带走食用部分（前后腿到膝 / 跗关节、背脊肉和里脊）",
+    "tagFees": [
+      {
+        "nameZh": "抽签申请费",
+        "nameEn": "Drawing Application Fee",
+        "residentFee": 5,
+        "nonresidentFee": 15,
+        "noteZh": "每份申请，不退；许可费没抽中退回。信用卡另收 2.5%。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "鹿许可（regular）",
+        "nameEn": "Deer License",
+        "residentFee": 42,
+        "nonresidentFee": 374,
+        "noteZh": "青少年居民 $15、非居民 $110；非居民一般季区域许可同价。",
+        "group": "tag",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "非居民 special 鹿许可",
+        "nameEn": "Nonresident Special Deer License",
+        "nonresidentFee": 1200,
+        "noteZh": "比 regular 多 $826，单独抽签，占非居民名额 40%。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "nameZh": "减价母鹿 / 幼鹿许可（doe/fawn）",
+        "nameEn": "Reduced Price Doe/Fawn Deer License",
+        "residentFee": 22,
+        "nonresidentFee": 34,
+        "noteZh": "不用积分；青少年 $14 / $19。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民偏好积分（每年 1 分）",
+        "nameEn": "Nonresident Preference Point",
+        "nonresidentFee": 75,
+        "noteZh": "2027 年起 $75（2026 年马鹿 $52、鹿 $41、叉角羚 $31）；可在申请时勾选、没中从退款扣，或 7 月 1 日–11 月 1 日只买；青少年 $10。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "射箭许可（特别射箭季用）",
+        "nameEn": "Archery License",
+        "residentFee": 16,
+        "nonresidentFee": 72,
+        "noteZh": "一张通用所有大型和战利品物种；Type 9 只限射箭许可不用另买。",
+        "group": "other",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "保育印花",
+        "nameEn": "Conservation Stamp",
+        "residentFee": 21.5,
+        "nonresidentFee": 21.5,
+        "noteZh": "12 个月有效。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "deer-areas",
+    "sources": [
+      {
+        "label": "WGFD 2027 Hunting License Application Information（新变化与剩余许可 p.1、申请期和金额 p.2–4、土地主许可与「每年 1 张」p.5、各物种 p.6–11、偏好积分 p.12–13、Super Tag p.14、最低年龄 p.14、居民资格 p.15、特别射箭季 p.16、网上申请与组队 p.17–21）",
+        "url": "https://wgfd.wyo.gov/media/34444/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD 2026 Antelope, Deer and Elk Hunting Regulations（一般规定 p.4–16：CWD 与胴体运输 p.7–8、橙色衣物 / 向导 p.9、收获调查 p.9、出州运输与州际标签 p.12–13、技术与追踪犬 p.14、Wind River Reservation p.14；非居民一般季鹿区域 Chapter 6 Sec 6；非居民一般季马鹿区域、Elk Special Management Permit、Grand Teton / National Elk Refuge Chapter 7 Sec 6–8）",
+        "url": "https://wgfd.wyo.gov/media/33850/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD Commission Regulation Chapter 44：Issuance of Licenses, Permits, Stamps, Tags, Preference Points and Competitive Raffle Chances（2026 年 7 月版；名额分配 Sec 4、Governor / Commissioner 许可 Sec 10–11、组队 Sec 16、申请期 Sec 18、偏好积分 Sec 19、剩余许可抽签 Sec 20、退款与保留 Sec 21、积分费 Sec 19）",
+        "url": "https://wgfd.wyo.gov/media/34010/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD License Fee List（各类执照、许可、积分、印花价格）",
+        "url": "https://wgfd.wyo.gov/licenses-applications/license-fee-list",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD Draw Results & Odds（2026 年各物种抽签报告 PDF）",
+        "url": "https://wgfd.wyo.gov/licenses-applications/draw-results-odds",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD Leftover Licenses 页面",
+        "url": "https://wgfd.wyo.gov/licenses-applications/leftover-licenses",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "whitetail-deer",
+    "status": "open",
+    "access": [
+      "draw",
+      "otc",
+      "otc-quota",
+      "landowner",
+      "auction-raffle"
+    ],
+    "summaryZh": "白尾鹿和骡鹿共用怀俄明的鹿许可和猎区（规则见骡鹿）。很多东部猎区有限量 Type 3「任意白尾鹿」许可，非居民和居民都可以在初始抽签里报；初始抽签后还能再取得**第二张**全价鹿许可，但必须是剩余许可抽签或先到先得的限量 Type 3 白尾鹿许可。部分猎区在剩余许可抽签后，减价白尾母鹿许可可以不限量购买。非居民鹿许可 regular $374、special $1,200；白尾鹿猎区多为私人土地，须先取得土地主许可。",
+    "seasonsZh": "同骡鹿：特别射箭季多为 9 月 1–30 日，正规季按猎区定（2026 年规定）。东部部分 Type 3 白尾鹿季节延到 11 月或 12 月。\n- 季节按猎区和许可类型定（2026 年见 ADE 规定各章）。WGFD：「Traditionally, antelope special archery seasons for most hunt areas open August 15 and close the day the regular season opens. For elk and deer, the special archery seasons in most hunt areas traditionally open September 1 and close September 30 or earlier in September when the regular seasons open.」2027 年季节在 2027 年 4 月委员会会议定、5 月 1 日公布。",
+    "bagLimitZh": "- 每张许可 1 头；全年最多 2 张能打公 / 任意鹿的许可（第二张须是限量 Type 3 任意白尾鹿），其中最多 1 张能打骡鹿\n- 减价母鹿 / 幼鹿许可最多 4 张，部分猎区白尾母鹿不限",
+    "tagFees": [
+      {
+        "nameZh": "抽签申请费",
+        "nameEn": "Drawing Application Fee",
+        "residentFee": 5,
+        "nonresidentFee": 15,
+        "noteZh": "每份申请，不退；许可费没抽中退回。信用卡另收 2.5%。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "鹿许可（regular）",
+        "nameEn": "Deer License",
+        "residentFee": 42,
+        "nonresidentFee": 374,
+        "noteZh": "青少年 $15 / $110。",
+        "group": "tag",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "非居民 special 鹿许可",
+        "nameEn": "Nonresident Special Deer License",
+        "nonresidentFee": 1200,
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "nameZh": "减价母鹿 / 幼鹿许可",
+        "nameEn": "Reduced Price Doe/Fawn Deer License",
+        "residentFee": 22,
+        "nonresidentFee": 34,
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民偏好积分（每年 1 分）",
+        "nameEn": "Nonresident Preference Point",
+        "nonresidentFee": 75,
+        "noteZh": "2027 年起 $75（2026 年马鹿 $52、鹿 $41、叉角羚 $31）；可在申请时勾选、没中从退款扣，或 7 月 1 日–11 月 1 日只买；青少年 $10。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "保育印花",
+        "nameEn": "Conservation Stamp",
+        "residentFee": 21.5,
+        "nonresidentFee": 21.5,
+        "noteZh": "12 个月有效。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "deer-areas",
+    "sources": [
+      {
+        "label": "WGFD 2027 Hunting License Application Information（新变化与剩余许可 p.1、申请期和金额 p.2–4、土地主许可与「每年 1 张」p.5、各物种 p.6–11、偏好积分 p.12–13、Super Tag p.14、最低年龄 p.14、居民资格 p.15、特别射箭季 p.16、网上申请与组队 p.17–21）",
+        "url": "https://wgfd.wyo.gov/media/34444/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD 2026 Antelope, Deer and Elk Hunting Regulations（一般规定 p.4–16：CWD 与胴体运输 p.7–8、橙色衣物 / 向导 p.9、收获调查 p.9、出州运输与州际标签 p.12–13、技术与追踪犬 p.14、Wind River Reservation p.14；非居民一般季鹿区域 Chapter 6 Sec 6；非居民一般季马鹿区域、Elk Special Management Permit、Grand Teton / National Elk Refuge Chapter 7 Sec 6–8）",
+        "url": "https://wgfd.wyo.gov/media/33850/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD Commission Regulation Chapter 44：Issuance of Licenses, Permits, Stamps, Tags, Preference Points and Competitive Raffle Chances（2026 年 7 月版；名额分配 Sec 4、Governor / Commissioner 许可 Sec 10–11、组队 Sec 16、申请期 Sec 18、偏好积分 Sec 19、剩余许可抽签 Sec 20、退款与保留 Sec 21、积分费 Sec 19）",
+        "url": "https://wgfd.wyo.gov/media/34010/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD License Fee List（各类执照、许可、积分、印花价格）",
+        "url": "https://wgfd.wyo.gov/licenses-applications/license-fee-list",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD Draw Results & Odds（2026 年各物种抽签报告 PDF）",
+        "url": "https://wgfd.wyo.gov/licenses-applications/draw-results-odds",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "elk",
+    "status": "open",
+    "access": [
+      "draw",
+      "otc",
+      "otc-quota",
+      "landowner",
+      "auction-raffle"
+    ],
+    "summaryZh": "**非居民**马鹿抽签最早截止：2027 年 1 月 4 日–**2 月 1 日**，5 月 20 日出结果。非居民一般季马鹿许可按 Eastern（1,000 张）、Southern（1,050）、Western（2,775）三个区域限量抽签；限量配额猎区非居民最多拿 16%（全价和减价分开算）。都分 regular（$692，含钓鱼）和 special（$1,950）两个抽签，各自 75% 按偏好积分、25% 随机；抽中第一志愿清零积分。**居民**一般季马鹿许可不限量，7 月 15 日起直接买；限量猎区纯随机（居民在非居民抽完后至少保有 84%）。减价母马鹿 / 幼马鹿（cow/calf）不用积分。Jackson 一带（70、71、75、77、78、80–98 区）须另买 $15.50 的 Elk Special Management Permit；Grand Teton（75 区）和 National Elk Refuge（77 区）另须公园 / 保护区许可。西北部很多猎区含荒野区，非居民须有向导。",
+    "seasonsZh": "2026 年（2027 年季节 5 月 1 日公布）：\n- **一般季**：居民一般季许可在开一般季的猎区有效；非居民区域许可只在法规为该区域列出的猎区有效，季节按猎区\n- **特别射箭季**：大多数猎区 9 月 1–30 日（或到正规季开始）\n- **限量**：Type 1 任意马鹿、Type 2 / 3 / 4 / 5 / 9 等全价，Type 6 / 7 / 8 减价母马鹿 / 幼马鹿；Type 9 只限射箭\n- **Grand Teton（75 区）、National Elk Refuge（77 区）**：另有日期、武器和关闭区规定\n- 季节按猎区和许可类型定（2026 年见 ADE 规定各章）。WGFD：「Traditionally, antelope special archery seasons for most hunt areas open August 15 and close the day the regular season opens. For elk and deer, the special archery seasons in most hunt areas traditionally open September 1 and close September 30 or earlier in September when the regular seasons open.」2027 年季节在 2027 年 4 月委员会会议定、5 月 1 日公布。",
+    "bagLimitZh": "- 每张许可 1 头；初始抽签每人 1 张全价 + 1 张减价，之后最多共 3 张马鹿许可（其中最多 1 张 general / 0 / 1 / 2 / 3 / 9 型）\n- Grand Teton 每人最多 1 头\n- 青少年持能打公马鹿的全价许可时，也可在许可有效猎区打无角马鹿（75、77 区除外）\n- 带回加州前去头和脊椎（CWD 规定）",
+    "tagFees": [
+      {
+        "nameZh": "抽签申请费",
+        "nameEn": "Drawing Application Fee",
+        "residentFee": 5,
+        "nonresidentFee": 15,
+        "noteZh": "每份申请，不退；许可费没抽中退回。信用卡另收 2.5%。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "马鹿许可（regular；非居民含钓鱼）",
+        "nameEn": "Elk License / Elk and Fishing",
+        "residentFee": 57,
+        "nonresidentFee": 692,
+        "noteZh": "青少年 $25 / $275；非居民一般季区域许可同价。",
+        "group": "tag",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "非居民 special 马鹿许可（含钓鱼）",
+        "nameEn": "Nonresident Special Elk and Fishing License",
+        "nonresidentFee": 1950,
+        "noteZh": "比 regular 多 $1,258，单独抽签，占非居民名额 40%。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "nameZh": "减价母马鹿 / 幼马鹿许可（cow/calf）",
+        "nameEn": "Reduced Price Cow/Calf Elk License",
+        "residentFee": 43,
+        "nonresidentFee": 288,
+        "noteZh": "不用积分；青少年 $20 / $100；非居民减价许可不含钓鱼。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "nameZh": "Elk Special Management Permit",
+        "nameEn": "Elk Special Management Permit",
+        "residentFee": 15.5,
+        "nonresidentFee": 15.5,
+        "noteZh": "70、71、75、77、78、80–98 区须有。",
+        "group": "other",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民偏好积分（每年 1 分）",
+        "nameEn": "Nonresident Preference Point",
+        "nonresidentFee": 75,
+        "noteZh": "2027 年起 $75（2026 年马鹿 $52、鹿 $41、叉角羚 $31）；可在申请时勾选、没中从退款扣，或 7 月 1 日–11 月 1 日只买；青少年 $10。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "射箭许可（特别射箭季用）",
+        "nameEn": "Archery License",
+        "residentFee": 16,
+        "nonresidentFee": 72,
+        "noteZh": "一张通用所有大型和战利品物种；Type 9 只限射箭许可不用另买。",
+        "group": "other",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "保育印花",
+        "nameEn": "Conservation Stamp",
+        "residentFee": 21.5,
+        "nonresidentFee": 21.5,
+        "noteZh": "12 个月有效。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "elk-areas",
+    "sources": [
+      {
+        "label": "WGFD 2027 Hunting License Application Information（新变化与剩余许可 p.1、申请期和金额 p.2–4、土地主许可与「每年 1 张」p.5、各物种 p.6–11、偏好积分 p.12–13、Super Tag p.14、最低年龄 p.14、居民资格 p.15、特别射箭季 p.16、网上申请与组队 p.17–21）",
+        "url": "https://wgfd.wyo.gov/media/34444/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD 2026 Antelope, Deer and Elk Hunting Regulations（一般规定 p.4–16：CWD 与胴体运输 p.7–8、橙色衣物 / 向导 p.9、收获调查 p.9、出州运输与州际标签 p.12–13、技术与追踪犬 p.14、Wind River Reservation p.14；非居民一般季鹿区域 Chapter 6 Sec 6；非居民一般季马鹿区域、Elk Special Management Permit、Grand Teton / National Elk Refuge Chapter 7 Sec 6–8）",
+        "url": "https://wgfd.wyo.gov/media/33850/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD Commission Regulation Chapter 44：Issuance of Licenses, Permits, Stamps, Tags, Preference Points and Competitive Raffle Chances（2026 年 7 月版；名额分配 Sec 4、Governor / Commissioner 许可 Sec 10–11、组队 Sec 16、申请期 Sec 18、偏好积分 Sec 19、剩余许可抽签 Sec 20、退款与保留 Sec 21、积分费 Sec 19）",
+        "url": "https://wgfd.wyo.gov/media/34010/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD License Fee List（各类执照、许可、积分、印花价格）",
+        "url": "https://wgfd.wyo.gov/licenses-applications/license-fee-list",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD Draw Results & Odds（2026 年各物种抽签报告 PDF）",
+        "url": "https://wgfd.wyo.gov/licenses-applications/draw-results-odds",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD Leftover Licenses 页面",
+        "url": "https://wgfd.wyo.gov/licenses-applications/leftover-licenses",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "pronghorn",
+    "status": "open",
+    "access": [
+      "draw",
+      "otc-quota",
+      "landowner",
+      "auction-raffle"
+    ],
+    "summaryZh": "叉角羚**没有一般季许可**（「No general antelope licenses are offered. All antelope licenses are limited quota.」），全部按猎区和许可类型抽签，1 月 4 日–6 月 1 日申请，6 月 17 日出结果。非居民最多拿限量配额的 20%，分 regular（$326）和 special（$1,200）两个抽签，各自 75% 按偏好积分、25% 随机；居民纯随机。减价母羚 / 幼羚（doe/fawn）不用积分，初始抽签最多报 2 张，之后最多共 4 张。剩余许可 6 月下旬抽签、7 月 15 日起先到先得。很多猎区私人土地和公共土地交错，须查清土地权属。",
+    "seasonsZh": "2026 年（2027 年季节 5 月 1 日公布）：\n- **特别射箭季**：大多数猎区 8 月 15 日开始，到正规季开始前结束\n- **正规季**：按猎区和许可类型不同\n- 季节按猎区和许可类型定（2026 年见 ADE 规定各章）。WGFD：「Traditionally, antelope special archery seasons for most hunt areas open August 15 and close the day the regular season opens. For elk and deer, the special archery seasons in most hunt areas traditionally open September 1 and close September 30 or earlier in September when the regular seasons open.」2027 年季节在 2027 年 4 月委员会会议定、5 月 1 日公布。",
+    "bagLimitZh": "- 每张许可 1 头；全价许可每年 1 张，减价母羚最多 4 张\n- 胴体券须在离开猎杀地点前签名并挂上",
+    "tagFees": [
+      {
+        "nameZh": "抽签申请费",
+        "nameEn": "Drawing Application Fee",
+        "residentFee": 5,
+        "nonresidentFee": 15,
+        "noteZh": "每份申请，不退；许可费没抽中退回。信用卡另收 2.5%。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "叉角羚许可（regular）",
+        "nameEn": "Antelope License",
+        "residentFee": 37,
+        "nonresidentFee": 326,
+        "noteZh": "青少年 $15 / $110。",
+        "group": "tag",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "非居民 special 叉角羚许可",
+        "nameEn": "Nonresident Special Antelope License",
+        "nonresidentFee": 1200,
+        "noteZh": "比 regular 多 $874，单独抽签。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "nameZh": "减价母羚 / 幼羚许可（doe/fawn）",
+        "nameEn": "Reduced Price Doe/Fawn Antelope License",
+        "residentFee": 22,
+        "nonresidentFee": 34,
+        "noteZh": "不用积分；青少年 $14 / $19。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民偏好积分（每年 1 分）",
+        "nameEn": "Nonresident Preference Point",
+        "nonresidentFee": 75,
+        "noteZh": "2027 年起 $75（2026 年马鹿 $52、鹿 $41、叉角羚 $31）；可在申请时勾选、没中从退款扣，或 7 月 1 日–11 月 1 日只买；青少年 $10。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "射箭许可（特别射箭季用）",
+        "nameEn": "Archery License",
+        "residentFee": 16,
+        "nonresidentFee": 72,
+        "noteZh": "一张通用所有大型和战利品物种；Type 9 只限射箭许可不用另买。",
+        "group": "other",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "保育印花",
+        "nameEn": "Conservation Stamp",
+        "residentFee": 21.5,
+        "nonresidentFee": 21.5,
+        "noteZh": "12 个月有效。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "antelope-areas",
+    "sources": [
+      {
+        "label": "WGFD 2027 Hunting License Application Information（新变化与剩余许可 p.1、申请期和金额 p.2–4、土地主许可与「每年 1 张」p.5、各物种 p.6–11、偏好积分 p.12–13、Super Tag p.14、最低年龄 p.14、居民资格 p.15、特别射箭季 p.16、网上申请与组队 p.17–21）",
+        "url": "https://wgfd.wyo.gov/media/34444/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD 2026 Antelope, Deer and Elk Hunting Regulations（一般规定 p.4–16：CWD 与胴体运输 p.7–8、橙色衣物 / 向导 p.9、收获调查 p.9、出州运输与州际标签 p.12–13、技术与追踪犬 p.14、Wind River Reservation p.14；非居民一般季鹿区域 Chapter 6 Sec 6；非居民一般季马鹿区域、Elk Special Management Permit、Grand Teton / National Elk Refuge Chapter 7 Sec 6–8）",
+        "url": "https://wgfd.wyo.gov/media/33850/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD Commission Regulation Chapter 44：Issuance of Licenses, Permits, Stamps, Tags, Preference Points and Competitive Raffle Chances（2026 年 7 月版；名额分配 Sec 4、Governor / Commissioner 许可 Sec 10–11、组队 Sec 16、申请期 Sec 18、偏好积分 Sec 19、剩余许可抽签 Sec 20、退款与保留 Sec 21、积分费 Sec 19）",
+        "url": "https://wgfd.wyo.gov/media/34010/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD License Fee List（各类执照、许可、积分、印花价格）",
+        "url": "https://wgfd.wyo.gov/licenses-applications/license-fee-list",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD Draw Results & Odds（2026 年各物种抽签报告 PDF）",
+        "url": "https://wgfd.wyo.gov/licenses-applications/draw-results-odds",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD Leftover Licenses 页面",
+        "url": "https://wgfd.wyo.gov/licenses-applications/leftover-licenses",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "moose",
+    "status": "open",
+    "access": [
+      "draw",
+      "auction-raffle"
+    ],
+    "summaryZh": "驼鹿只能抽签：2027 年 1 月 4 日–4 月 30 日申请，只能填 1 个猎区、不能组队，5 月 20 日出结果。居民和非居民都用偏好积分：每个猎区至少 75% 名额从最高积分往下发，其余在没中的人里随机。法律规定居民 90% / 非居民 10%；2026 年非居民 34 张、1,709 人申请，其中只有 3 张走随机（大部分猎区只有 1 张非居民许可，全部给最高积分），2026 年非居民 Type 1 驼鹿的最高积分档多在 22–28 分（按 WGFD 2026 抽签报告）。Type 1（any / antlered）终身一次；Type 4（antlerless）中签后 5 年不能再报或买积分。非居民许可 $2,752，积分 $150；7、8、14、15、19、32 区 2026 年关闭。西北部很多猎区含荒野区，非居民须有向导。",
+    "seasonsZh": "2026 年：\n- **特别射箭季**：多为 9 月 1–30 日（或 9 月 1–9 / 14 / 19 日）\n- **正规季**：多为 9 月 10 / 15 / 20 日或 10 月 1 日开始，到 10 月 31 日、11 月 10 / 15 / 20 日结束\n- 7、8、14、15、19、32 区关闭；26 区有私人灌溉地 8 月季\n- 2027 年季节和名额 4 月委员会会议定",
+    "bagLimitZh": "- 每张许可 1 头；Type 1 任意 / 有角驼鹿（部分猎区不能打带幼崽的母驼鹿），Type 4 无角\n- 终身一次（Type 1）；Type 4 中签后 5 年等待\n- 整只驼鹿胴体不能运出怀俄明（CWD 规定）",
+    "tagFees": [
+      {
+        "nameZh": "抽签申请费",
+        "nameEn": "Drawing Application Fee",
+        "residentFee": 5,
+        "nonresidentFee": 15,
+        "noteZh": "每份申请，不退；许可费没抽中退回。信用卡另收 2.5%。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "驼鹿许可",
+        "nameEn": "Moose License",
+        "residentFee": 152,
+        "nonresidentFee": 2752,
+        "noteZh": "非居民申请时应付 $2,767（含申请费）。",
+        "group": "tag",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "驼鹿偏好积分",
+        "nameEn": "Moose Preference Point",
+        "residentFee": 7,
+        "nonresidentFee": 150,
+        "noteZh": "居民没中自动得分；非居民申请时选积分选项或 7 月 1 日–11 月 1 日只买。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "保育印花",
+        "nameEn": "Conservation Stamp",
+        "residentFee": 21.5,
+        "nonresidentFee": 21.5,
+        "noteZh": "12 个月有效。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "moose-areas",
+    "sources": [
+      {
+        "label": "WGFD Commission Regulation Chapter 8：Moose Hunting Seasons（2026）",
+        "url": "https://wgfd.wyo.gov/media/33696/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD 2027 Hunting License Application Information（新变化与剩余许可 p.1、申请期和金额 p.2–4、土地主许可与「每年 1 张」p.5、各物种 p.6–11、偏好积分 p.12–13、Super Tag p.14、最低年龄 p.14、居民资格 p.15、特别射箭季 p.16、网上申请与组队 p.17–21）",
+        "url": "https://wgfd.wyo.gov/media/34444/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD Commission Regulation Chapter 44：Issuance of Licenses, Permits, Stamps, Tags, Preference Points and Competitive Raffle Chances（2026 年 7 月版；名额分配 Sec 4、Governor / Commissioner 许可 Sec 10–11、组队 Sec 16、申请期 Sec 18、偏好积分 Sec 19、剩余许可抽签 Sec 20、退款与保留 Sec 21、积分费 Sec 19）",
+        "url": "https://wgfd.wyo.gov/media/34010/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Wyoming Statutes Title 23 Game and Fish（23-1-101 定义、23-1-703 驼鹿 / 大角羊 / 雪羊 / 野牛 / 灰熊许可、23-2-101 费用与 special 许可、23-2-106 猎人教育、23-2-107 野牛、23-2-306 保育印花、23-2-401 荒野向导）",
+        "url": "https://wyoleg.gov/statutes/compress/title23.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD License Fee List（各类执照、许可、积分、印花价格）",
+        "url": "https://wgfd.wyo.gov/licenses-applications/license-fee-list",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD Draw Results & Odds（2026 年各物种抽签报告 PDF）",
+        "url": "https://wgfd.wyo.gov/licenses-applications/draw-results-odds",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "rocky-mountain-bighorn-sheep",
+    "status": "open",
+    "access": [
+      "draw",
+      "auction-raffle"
+    ],
+    "summaryZh": "全价公羊许可（Type 1 any ram / Type 2 小于 3/4 卷角）只能抽签：2027 年 1 月 4 日–4 月 30 日，只能填 1 个猎区、不能组队，5 月 20 日出结果。居民和非居民都用偏好积分（至少 75% 从最高积分往下发），终身一次。法律规定居民 90% / 非居民 10%，名额少于 10 张的猎区可能只给居民；2026 年非居民 18 张、2,149 人申请，随机只有 1 张，各猎区中签的最高积分档多为 26–29 分。非居民许可 $3,002、积分 $150。母羊 / 羊羔（ewe/lamb，Type 6 / 7）许可不用积分、只能填 1 个猎区，中签后 5 年不能再报（2026 年非居民 10 张、279 人）。猎到后 15 天内交角登记并打塞。多数猎区在西北部荒野区，非居民须有向导。",
+    "seasonsZh": "2026 年：\n- **特别射箭季**：多为 8 月 1–14 日或 8 月 15–31 日\n- **正规季**：多为 8 月 15 日或 9 月 1 日到 10 月 15 / 31 日；部分猎区有 8 月早季或只限某条流域的季节\n- **母羊 / 羊羔**：如 7 区 10 月 15 日–11 月 15 日\n- 2027 年季节和名额 4 月委员会会议定",
+    "bagLimitZh": "- 每张许可 1 只；Type 1 any ram、Type 2 小于 3/4 卷角的公羊，母羊许可只能打母羊或羊羔\n- 全价公羊终身一次；母羊许可中签后 5 年等待\n- 15 天内交连头骨板的角登记、打金属塞",
+    "tagFees": [
+      {
+        "nameZh": "抽签申请费",
+        "nameEn": "Drawing Application Fee",
+        "residentFee": 5,
+        "nonresidentFee": 15,
+        "noteZh": "每份申请，不退；许可费没抽中退回。信用卡另收 2.5%。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "大角羊许可（公羊）",
+        "nameEn": "Bighorn Sheep License",
+        "residentFee": 152,
+        "nonresidentFee": 3002,
+        "noteZh": "非居民申请时应付 $3,017。",
+        "group": "tag",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "母羊 / 羊羔许可（ewe/lamb）",
+        "nameEn": "Ewe/Lamb Bighorn Sheep License",
+        "residentFee": 36,
+        "nonresidentFee": 240,
+        "noteZh": "青少年 $20 / $100。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "nameZh": "大角羊偏好积分",
+        "nameEn": "Bighorn Sheep Preference Point",
+        "residentFee": 7,
+        "nonresidentFee": 150,
+        "noteZh": "只对全价公羊许可。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "保育印花",
+        "nameEn": "Conservation Stamp",
+        "residentFee": 21.5,
+        "nonresidentFee": 21.5,
+        "noteZh": "12 个月有效。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "sheep-areas",
+    "sources": [
+      {
+        "label": "WGFD Commission Regulation Chapter 9：Bighorn Sheep and Mountain Goat Hunting Seasons（2026）",
+        "url": "https://wgfd.wyo.gov/media/33697/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD 2027 Hunting License Application Information（新变化与剩余许可 p.1、申请期和金额 p.2–4、土地主许可与「每年 1 张」p.5、各物种 p.6–11、偏好积分 p.12–13、Super Tag p.14、最低年龄 p.14、居民资格 p.15、特别射箭季 p.16、网上申请与组队 p.17–21）",
+        "url": "https://wgfd.wyo.gov/media/34444/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD Commission Regulation Chapter 44：Issuance of Licenses, Permits, Stamps, Tags, Preference Points and Competitive Raffle Chances（2026 年 7 月版；名额分配 Sec 4、Governor / Commissioner 许可 Sec 10–11、组队 Sec 16、申请期 Sec 18、偏好积分 Sec 19、剩余许可抽签 Sec 20、退款与保留 Sec 21、积分费 Sec 19）",
+        "url": "https://wgfd.wyo.gov/media/34010/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Wyoming Statutes Title 23 Game and Fish（23-1-101 定义、23-1-703 驼鹿 / 大角羊 / 雪羊 / 野牛 / 灰熊许可、23-2-101 费用与 special 许可、23-2-106 猎人教育、23-2-107 野牛、23-2-306 保育印花、23-2-401 荒野向导）",
+        "url": "https://wyoleg.gov/statutes/compress/title23.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD License Fee List（各类执照、许可、积分、印花价格）",
+        "url": "https://wgfd.wyo.gov/licenses-applications/license-fee-list",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD Draw Results & Odds（2026 年各物种抽签报告 PDF）",
+        "url": "https://wgfd.wyo.gov/licenses-applications/draw-results-odds",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "mountain-goat",
+    "status": "open",
+    "access": [
+      "draw",
+      "auction-raffle"
+    ],
+    "summaryZh": "雪羊纯随机抽签，没有积分：2027 年 1 月 4 日–4 月 30 日申请，5 月 20 日出结果。2026 年只有 1、2、3 区开放（4 区关闭），总共约 30 张；法律规定居民 90% / 非居民 10%，2026 年非居民只有 3 张、853 人申请（约 1 比 284）。Type 1 / 2 终身一次（1995 年后中过的不能再报），之后仍可报 Type A。非居民许可 $2,752。猎到后 15 天内交角登记。猎区在西北部高山和荒野区，非居民须有向导。",
+    "seasonsZh": "2026 年：\n- **特别射箭季** 8 月 15–31 日\n- **正规季** 9 月 1 日–10 月 31 日\n- 1、2、3 区开放（3 区有 Type 1 和 Type 2），4 区关闭",
+    "bagLimitZh": "- 每张许可 1 只（任意雪羊）\n- Type 1 / 2 终身一次\n- 15 天内交连头骨板的角登记",
+    "tagFees": [
+      {
+        "nameZh": "抽签申请费",
+        "nameEn": "Drawing Application Fee",
+        "residentFee": 5,
+        "nonresidentFee": 15,
+        "noteZh": "每份申请，不退；许可费没抽中退回。信用卡另收 2.5%。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "雪羊许可",
+        "nameEn": "Mountain Goat License",
+        "residentFee": 152,
+        "nonresidentFee": 2752,
+        "noteZh": "非居民申请时应付 $2,767。",
+        "group": "tag",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "保育印花",
+        "nameEn": "Conservation Stamp",
+        "residentFee": 21.5,
+        "nonresidentFee": 21.5,
+        "noteZh": "12 个月有效。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "goat-areas",
+    "sources": [
+      {
+        "label": "WGFD Commission Regulation Chapter 9：Bighorn Sheep and Mountain Goat Hunting Seasons（2026）",
+        "url": "https://wgfd.wyo.gov/media/33697/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD 2027 Hunting License Application Information（新变化与剩余许可 p.1、申请期和金额 p.2–4、土地主许可与「每年 1 张」p.5、各物种 p.6–11、偏好积分 p.12–13、Super Tag p.14、最低年龄 p.14、居民资格 p.15、特别射箭季 p.16、网上申请与组队 p.17–21）",
+        "url": "https://wgfd.wyo.gov/media/34444/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD Commission Regulation Chapter 44：Issuance of Licenses, Permits, Stamps, Tags, Preference Points and Competitive Raffle Chances（2026 年 7 月版；名额分配 Sec 4、Governor / Commissioner 许可 Sec 10–11、组队 Sec 16、申请期 Sec 18、偏好积分 Sec 19、剩余许可抽签 Sec 20、退款与保留 Sec 21、积分费 Sec 19）",
+        "url": "https://wgfd.wyo.gov/media/34010/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Wyoming Statutes Title 23 Game and Fish（23-1-101 定义、23-1-703 驼鹿 / 大角羊 / 雪羊 / 野牛 / 灰熊许可、23-2-101 费用与 special 许可、23-2-106 猎人教育、23-2-107 野牛、23-2-306 保育印花、23-2-401 荒野向导）",
+        "url": "https://wyoleg.gov/statutes/compress/title23.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD License Fee List（各类执照、许可、积分、印花价格）",
+        "url": "https://wgfd.wyo.gov/licenses-applications/license-fee-list",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD Draw Results & Odds（2026 年各物种抽签报告 PDF）",
+        "url": "https://wgfd.wyo.gov/licenses-applications/draw-results-odds",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "bison",
+    "status": "open",
+    "access": [
+      "draw",
+      "auction-raffle"
+    ],
+    "summaryZh": "野生野牛（Jackson 野牛群）纯随机抽签，没有积分：2027 年 3 月 1 日–4 月 30 日申请，5 月 20 日出结果；选 any 野牛或母 / 幼野牛其一，不能组队。2026 年只有 2 区开放（3 区关闭）：any 30 张、母 / 幼 70 张；居民 90% / 非居民 10%，2026 年非居民 any 3 张、394 人申请，母 / 幼 7 张、52 人申请。any 野牛终身一次，母 / 幼野牛中签后 5 年不能再报；须在当年 9 月 15 日前满 14 岁。非居民 any $6,002、母 / 幼 $2,752。中签后可申请 National Elk Refuge 野牛许可。",
+    "seasonsZh": "2026 年 2 区：8 月 15 日–次年 1 月 31 日（1 月 2–31 日只限部分区域）；3 区关闭",
+    "bagLimitZh": "- 每张许可 1 头（any 野牛或母 / 幼野牛）\n- 72 小时内交狩猎信息卡\n- 须穿荧光橙 / 粉",
+    "tagFees": [
+      {
+        "nameZh": "抽签申请费",
+        "nameEn": "Drawing Application Fee",
+        "residentFee": 5,
+        "nonresidentFee": 15,
+        "noteZh": "每份申请，不退；许可费没抽中退回。信用卡另收 2.5%。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "any 野牛许可",
+        "nameEn": "Any Wild Bison License",
+        "residentFee": 414,
+        "nonresidentFee": 6002,
+        "noteZh": "非居民申请时应付 $6,017。",
+        "group": "tag",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "母 / 幼野牛许可",
+        "nameEn": "Female or Calf Wild Bison License",
+        "residentFee": 260,
+        "nonresidentFee": 2752,
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "nameZh": "保育印花",
+        "nameEn": "Conservation Stamp",
+        "residentFee": 21.5,
+        "nonresidentFee": 21.5,
+        "noteZh": "12 个月有效。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "bison-areas",
+    "sources": [
+      {
+        "label": "WGFD Commission Regulation Chapter 15：Wild Bison Recreational Hunting Season（2026）",
+        "url": "https://wgfd.wyo.gov/media/33700/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD 2027 Hunting License Application Information（新变化与剩余许可 p.1、申请期和金额 p.2–4、土地主许可与「每年 1 张」p.5、各物种 p.6–11、偏好积分 p.12–13、Super Tag p.14、最低年龄 p.14、居民资格 p.15、特别射箭季 p.16、网上申请与组队 p.17–21）",
+        "url": "https://wgfd.wyo.gov/media/34444/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD Commission Regulation Chapter 44：Issuance of Licenses, Permits, Stamps, Tags, Preference Points and Competitive Raffle Chances（2026 年 7 月版；名额分配 Sec 4、Governor / Commissioner 许可 Sec 10–11、组队 Sec 16、申请期 Sec 18、偏好积分 Sec 19、剩余许可抽签 Sec 20、退款与保留 Sec 21、积分费 Sec 19）",
+        "url": "https://wgfd.wyo.gov/media/34010/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Wyoming Statutes Title 23 Game and Fish（23-1-101 定义、23-1-703 驼鹿 / 大角羊 / 雪羊 / 野牛 / 灰熊许可、23-2-101 费用与 special 许可、23-2-106 猎人教育、23-2-107 野牛、23-2-306 保育印花、23-2-401 荒野向导）",
+        "url": "https://wyoleg.gov/statutes/compress/title23.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD License Fee List（各类执照、许可、积分、印花价格）",
+        "url": "https://wgfd.wyo.gov/licenses-applications/license-fee-list",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD Draw Results & Odds（2026 年各物种抽签报告 PDF）",
+        "url": "https://wgfd.wyo.gov/licenses-applications/draw-results-odds",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "black-bear",
+    "status": "open",
+    "access": [
+      "otc-quota",
+      "otc"
+    ],
+    "summaryZh": "黑熊许可不限量、直接买（居民 $47、非居民 $373），每年 1 张；春季和秋季猎季按猎区定，每个猎区有母熊死亡上限，达到就关（出猎前打 1-800-264-1280 确认）。可以在登记过的诱饵点猎熊（联邦和州土地须先登记），不能用狗。72 小时内交皮和头骨登记。西北部是灰熊区：灰熊禁猎，诱饵点有灰熊出没须立即报告并停用。非居民进荒野区须有向导。",
+    "seasonsZh": "2026 年：\n- **春季**：多为 4 月 15 日或 5 月 1 / 15 日到 6 月 15 日（部分猎区 4 月有特别射箭季）\n- **秋季**：多为 8 月 15 日或 9 月 1 日到 10 月 31 日或 11 月 15 日\n- 各区春季和秋季分别设母熊死亡上限",
+    "bagLimitZh": "- 每人每年 1 头（许可当年 12 月 31 日到期）\n- 不能打幼熊和带幼熊的母熊\n- 72 小时内交皮和头骨登记",
+    "tagFees": [
+      {
+        "nameZh": "黑熊许可",
+        "nameEn": "Black Bear License",
+        "residentFee": 47,
+        "nonresidentFee": 373,
+        "noteZh": "不限量，直接买。",
+        "group": "tag",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "射箭许可（特别射箭季用）",
+        "nameEn": "Archery License",
+        "residentFee": 16,
+        "nonresidentFee": 72,
+        "noteZh": "一张通用所有大型和战利品物种；Type 9 只限射箭许可不用另买。",
+        "group": "other",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "保育印花",
+        "nameEn": "Conservation Stamp",
+        "residentFee": 21.5,
+        "nonresidentFee": 21.5,
+        "noteZh": "12 个月有效。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "bear-areas",
+    "sources": [
+      {
+        "label": "WGFD 2026 Black Bear Regulations（费用、诱饵、灰熊注意事项、猎区与季节 Sec 9、灰熊死亡报告 Sec 11）",
+        "url": "https://wgfd.wyo.gov/media/33578/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD Commission Regulation Chapter 3：Black Bear Hunting Seasons（2026）",
+        "url": "https://wgfd.wyo.gov/media/33353/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD Commission Regulation Chapter 44：Issuance of Licenses, Permits, Stamps, Tags, Preference Points and Competitive Raffle Chances（2026 年 7 月版；名额分配 Sec 4、Governor / Commissioner 许可 Sec 10–11、组队 Sec 16、申请期 Sec 18、偏好积分 Sec 19、剩余许可抽签 Sec 20、退款与保留 Sec 21、积分费 Sec 19）",
+        "url": "https://wgfd.wyo.gov/media/34010/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD License Fee List（各类执照、许可、积分、印花价格）",
+        "url": "https://wgfd.wyo.gov/licenses-applications/license-fee-list",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "mountain-lion",
+    "status": "open",
+    "access": [
+      "otc-quota",
+      "otc"
+    ],
+    "summaryZh": "美洲狮许可不限量、直接买（居民 $32、非居民 $373），按猎区死亡上限关季，部分猎区居民和非居民分开计（例如 1 区居民 20、非居民 4）。可以用猎犬；每人每年 1 头全价，另可在 5、7、8、9、15、16、19、24、25、27、31 区多买 1 张减价许可（$20 / $92）。72 小时内交皮和头骨登记。猎区达到死亡上限后有**只限居民**的追猎季（不杀），非居民不能参加。",
+    "seasonsZh": "2026–27 年：多数猎区 9 月 1 日到次年 3 月 31 日（部分到 8 月 31 日全年开放），达到死亡上限即关",
+    "bagLimitZh": "- 每人每个日历年 1 头（全价）+ 减价猎区再 1 头\n- 不能打幼狮和带幼狮的母狮\n- 72 小时内登记；1 区须 24 小时内电话报告",
+    "tagFees": [
+      {
+        "nameZh": "美洲狮许可",
+        "nameEn": "Mountain Lion License",
+        "residentFee": 32,
+        "nonresidentFee": 373,
+        "noteZh": "不限量，直接买。",
+        "group": "tag",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "减价美洲狮许可",
+        "nameEn": "Reduced Price Mountain Lion License",
+        "residentFee": 20,
+        "nonresidentFee": 92,
+        "noteZh": "须先有当年全价许可，只限指定猎区。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "保育印花",
+        "nameEn": "Conservation Stamp",
+        "residentFee": 21.5,
+        "nonresidentFee": 21.5,
+        "noteZh": "12 个月有效。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "lion-areas",
+    "sources": [
+      {
+        "label": "WGFD 2026 Mountain Lion Regulations（费用、居民追猎季、用犬、减价许可、登记）",
+        "url": "https://wgfd.wyo.gov/media/34092/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD Commission Regulation Chapter 42：Mountain Lion Hunting Seasons（2026）",
+        "url": "https://wgfd.wyo.gov/media/32904/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD Commission Regulation Chapter 44：Issuance of Licenses, Permits, Stamps, Tags, Preference Points and Competitive Raffle Chances（2026 年 7 月版；名额分配 Sec 4、Governor / Commissioner 许可 Sec 10–11、组队 Sec 16、申请期 Sec 18、偏好积分 Sec 19、剩余许可抽签 Sec 20、退款与保留 Sec 21、积分费 Sec 19）",
+        "url": "https://wgfd.wyo.gov/media/34010/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD License Fee List（各类执照、许可、积分、印花价格）",
+        "url": "https://wgfd.wyo.gov/licenses-applications/license-fee-list",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "gray-wolf",
+    "status": "open",
+    "access": [
+      "otc-quota",
+      "otc"
+    ],
+    "summaryZh": "怀俄明的灰狼有两种身份：西北角 Yellowstone 国家公园周围法定的**狼战利品区**（1–14 区：东界大致沿 WY-120 和 Greybull River、Shoshone 国家森林和 Wind River Reservation 边界，南到 Boulder Creek、Hoback 和 Jackson 一带，西到爱达荷州界）里是战利品动物，须买狼许可（居民 $21、非居民 $187，不限量，每人每年最多 2 张），2026 年 9 月 15 日（12 区 10 月 15 日）–12 月 31 日，每区死亡上限 1–6 头、达到就关；**12 区**只在 10 月 15 日到次年 2 月底算战利品动物。州内其他地方狼是**掠食动物**：不用许可、全年不限量，但须在 10 天内向 WGFD 报告。Yellowstone、Grand Teton、National Elk Refuge 和 Wind River Reservation 不在州管理范围。战利品区猎到须 24 小时内报告、72 小时内交皮和头骨登记；非居民在荒野区猎战利品区的狼须有向导。",
+    "seasonsZh": "2026 年战利品区：\n- 1–11、13、14 区：9 月 15 日–12 月 31 日\n- 12 区：10 月 15 日–12 月 31 日（3 月 1 日–10 月 14 日为掠食动物）\n- 6 区在 John D. Rockefeller Jr. Memorial Parkway 的部分关闭\n- 掠食区：全年",
+    "bagLimitZh": "- 战利品区：每张许可 1 头，每人每年最多 2 张；每区死亡上限 1–6 头\n- 掠食区：不限\n- 戴项圈的狼须把项圈交还 WGFD",
+    "tagFees": [
+      {
+        "nameZh": "灰狼许可（战利品区）",
+        "nameEn": "Gray Wolf License",
+        "residentFee": 21,
+        "nonresidentFee": 187,
+        "noteZh": "不限量，直接买；掠食区不需要。",
+        "group": "tag",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "保育印花",
+        "nameEn": "Conservation Stamp",
+        "residentFee": 21.5,
+        "nonresidentFee": 21.5,
+        "noteZh": "12 个月有效。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "wolf-areas",
+    "sources": [
+      {
+        "label": "WGFD Commission Regulation Chapter 47：Gray Wolf Hunting Seasons（2026）",
+        "url": "https://wgfd.wyo.gov/media/34011/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD 2026 Gray Wolf Regulations",
+        "url": "https://wgfd.wyo.gov/media/34091/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Wyoming Statutes Title 23 Game and Fish（23-1-101 定义、23-1-703 驼鹿 / 大角羊 / 雪羊 / 野牛 / 灰熊许可、23-2-101 费用与 special 许可、23-2-106 猎人教育、23-2-107 野牛、23-2-306 保育印花、23-2-401 荒野向导）",
+        "url": "https://wyoleg.gov/statutes/compress/title23.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD Commission Regulation Chapter 44：Issuance of Licenses, Permits, Stamps, Tags, Preference Points and Competitive Raffle Chances（2026 年 7 月版；名额分配 Sec 4、Governor / Commissioner 许可 Sec 10–11、组队 Sec 16、申请期 Sec 18、偏好积分 Sec 19、剩余许可抽签 Sec 20、退款与保留 Sec 21、积分费 Sec 19）",
+        "url": "https://wgfd.wyo.gov/media/34010/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD License Fee List（各类执照、许可、积分、印花价格）",
+        "url": "https://wgfd.wyo.gov/licenses-applications/license-fee-list",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "wild-turkey",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw",
+      "landowner"
+    ],
+    "summaryZh": "全州只有 1 个火鸡猎区。一般季（general）许可直接买（居民 $16、非居民 $74），全州有效；限量 Type 3 许可须抽签（春季 2027 年 1 月 4 日–2 月 1 日、秋季 4 月 1 日–6 月 1 日，不收申请费），只在 Converse、Natrona、Campbell、Johnson、Sheridan 五县有效（秋季还在 Big Horn、Crook、Hot Springs、Park、Washakie、Weston 的私人土地有效）。居民 80% / 非居民 20%。春季在私人土地以外不能用步枪。",
+    "seasonsZh": "- **2026 秋季**：一般季射箭 9 月 1–30 日、任意武器 10 月 1 日–次年 1 月 31 日；Type 3（1,200 张）同期\n- **2027 春季**：一般季 4 月 20 日–5 月 31 日（公火鸡或有须火鸡）；Type 3（800 张）4 月 1 日–5 月 31 日",
+    "bagLimitZh": "- 每张许可 1 只；春季只能打公火鸡或有须的火鸡\n- 初始抽签每季 1 张；之后每季最多 3 张（至少 2 张为 Type 3）\n- 春季在私人土地以外禁用步枪；运输时须带性别证明",
+    "tagFees": [
+      {
+        "nameZh": "火鸡许可",
+        "nameEn": "Wild Turkey License",
+        "residentFee": 16,
+        "nonresidentFee": 74,
+        "noteZh": "一般季直接买；Type 3 抽签，不收申请费。",
+        "group": "tag",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "保育印花",
+        "nameEn": "Conservation Stamp",
+        "residentFee": 21.5,
+        "nonresidentFee": 21.5,
+        "noteZh": "12 个月有效。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "turkey-areas",
+    "sources": [
+      {
+        "label": "WGFD Commission Regulation Chapter 20：Wild Turkey Hunting Seasons（2026 秋季 / 2027 春季）",
+        "url": "https://wgfd.wyo.gov/media/33701/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD 2026 Game Bird & Small Game Regulations（费用 p.3、乌鸦季 p.6、鸭票 / HIP p.6–8、受保护鸟类 / 艾草松鸡许可 p.9、高地鸟与小型猎物 Chapter 11、候鸟 Chapter 14、火鸡 Chapter 20）",
+        "url": "https://wgfd.wyo.gov/media/33960/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD 2027 Hunting License Application Information（新变化与剩余许可 p.1、申请期和金额 p.2–4、土地主许可与「每年 1 张」p.5、各物种 p.6–11、偏好积分 p.12–13、Super Tag p.14、最低年龄 p.14、居民资格 p.15、特别射箭季 p.16、网上申请与组队 p.17–21）",
+        "url": "https://wgfd.wyo.gov/media/34444/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD Commission Regulation Chapter 44：Issuance of Licenses, Permits, Stamps, Tags, Preference Points and Competitive Raffle Chances（2026 年 7 月版；名额分配 Sec 4、Governor / Commissioner 许可 Sec 10–11、组队 Sec 16、申请期 Sec 18、偏好积分 Sec 19、剩余许可抽签 Sec 20、退款与保留 Sec 21、积分费 Sec 19）",
+        "url": "https://wgfd.wyo.gov/media/34010/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD License Fee List（各类执照、许可、积分、印花价格）",
+        "url": "https://wgfd.wyo.gov/licenses-applications/license-fee-list",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "brown-bear",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "灰熊在怀俄明法律上是战利品动物，但没有猎季、不发许可。Chapter 44 原文：「No licenses shall be issued for this species until such time as the Commission may establish an open grizzly bear hunting season.」灰熊在西北部 Bridger-Teton、Shoshone、Caribou-Targhee 国家森林一带常见，任何灰熊死亡须立即报告 1-877-WGFD-TIP；猎黑熊前须学会分辨两种熊。",
+    "sources": [
+      {
+        "label": "WGFD Commission Regulation Chapter 44：Issuance of Licenses, Permits, Stamps, Tags, Preference Points and Competitive Raffle Chances（2026 年 7 月版；名额分配 Sec 4、Governor / Commissioner 许可 Sec 10–11、组队 Sec 16、申请期 Sec 18、偏好积分 Sec 19、剩余许可抽签 Sec 20、退款与保留 Sec 21、积分费 Sec 19）",
+        "url": "https://wgfd.wyo.gov/media/34010/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD Commission Regulation Chapter 68：Grizzly Bear Hunting Seasons",
+        "url": "https://wgfd.wyo.gov/media/29261/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "WGFD 2026 Black Bear Regulations（费用、诱饵、灰熊注意事项、猎区与季节 Sec 9、灰熊死亡报告 Sec 11）",
+        "url": "https://wgfd.wyo.gov/media/33578/download?inline",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Wyoming Statutes Title 23 Game and Fish（23-1-101 定义、23-1-703 驼鹿 / 大角羊 / 雪羊 / 野牛 / 灰熊许可、23-2-101 费用与 special 许可、23-2-106 猎人教育、23-2-107 野牛、23-2-306 保育印花、23-2-401 荒野向导）",
+        "url": "https://wyoleg.gov/statutes/compress/title23.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  }
+]

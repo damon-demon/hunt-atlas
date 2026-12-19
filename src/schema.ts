@@ -34,7 +34,7 @@ const drawStats = z
     drawn: z.number().nonnegative().optional(),
     minPointsDrawn: z.number().nonnegative().optional(),
     byPoints: z
-      .array(z.object({ points: z.number().nonnegative(), applicants: z.number().nonnegative(), drawn: z.number().nonnegative().optional() }).strict())
+      .array(z.object({ points: z.number().nonnegative(), applicants: z.number().nonnegative(), drawn: z.number().nonnegative().optional(), lumpBelow: z.number().positive().optional() }).strict())
       .optional(),
     preferenceShare: frac.optional(),
     order: z.enum(['points-first', 'random-first']).optional(),
@@ -218,7 +218,7 @@ export const businessSchema = z
 export const drawHistorySchema = z
   .object({
     huntId: z.string(),
-    years: z.array(drawStats).min(1),
+    years: z.array(drawStats), // empty for hunts drawn only by nonresidents (data.test checks)
     yearsNonresident: z.array(drawStats).min(1).optional(),
     noteZh: z.string().optional(),
     sources,

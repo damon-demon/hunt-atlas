@@ -1,0 +1,1121 @@
+{
+  "code": "WY",
+  "nameZh": "怀俄明州",
+  "nameEn": "Wyoming",
+  "agency": {
+    "name": "Wyoming Game and Fish Department (WGFD)",
+    "url": "https://wgfd.wyo.gov"
+  },
+  "licenseYear": "2026-27",
+  "center": [
+    43.0,
+    -107.55
+  ],
+  "zoom": 6,
+  "mapNoteZh": "怀俄明的猎区（hunt area）按物种分别编号：鹿、马鹿、叉角羚、驼鹿、大角羊、雪羊、野牛、黑熊、美洲狮、火鸡和灰狼各有一套边界，同一个号码在不同物种里是不同的地方（例如鹿 7 区是 South Osage，马鹿 7 区是 Laramie Peak）；骡鹿和白尾鹿共用一套鹿猎区。猎区编号就是 WGFD 法规里的 Hunt Area 号码，一个猎号由「猎区 + 许可类型（Type）」组成，例如马鹿 7 区 Type 1；许可类型代表性别、季节长短、武器或猎区的一部分，含义每个猎区不同。只在猎区一部分有效的许可（例如「国家森林以外」「私人土地」、某几个县）地图上画的是整个猎区。边界来自 WGFD 官方猎区 GIS，部分物种的图层是较早年份的版本（例如野牛 2016、狼 2018、黑熊 2020），以 2026 年法规里的文字边界描述为准。非居民一般季鹿许可按 17 个区域（A–Y）、一般季马鹿按 Eastern / Southern / Western 三个区域发，每张只在法规为该区域列出的猎区有效（区域里只发限量许可的猎区不能用）。黑熊 35 区是其余全州（1–33 区、Grand Teton 和 National Elk Refuge 以外），没有 34 区。火鸡全州只有 1 个猎区，限量 Type 3 许可只在部分县有效。灰狼地图只画西北部的战利品区（1–14 区，其中 12 区 Alpine 是季节性战利品区），其他地方狼是掠食动物、没有猎区。Yellowstone 国家公园禁猎；Grand Teton 的马鹿猎区是 75 区（Snake River）和 79 区（Teton Park，2026 年关闭），National Elk Refuge 是马鹿 77 区，都有特别规定；Wind River Reservation 只有非原住民所有的土地能用州许可。猎区边界和荒野区边界不一致，非居民须另外核对荒野区。",
+  "licenses": [
+    {
+      "id": "conservation-stamp",
+      "nameZh": "保育印花（Conservation Stamp，12 个月）",
+      "nameEn": "Conservation Stamp",
+      "residentFee": 21.5,
+      "nonresidentFee": 21.5,
+      "noteZh": "持狩猎或钓鱼许可打猎 / 钓鱼时都要带，居民非居民同价，12 个月有效；W.S. 23-2-306 列了少数豁免的执照（WGFD 手册说明鸟类 / 小型猎物日执照和毛皮动物执照不用）。终身保育印花 $185.50。光雁保护令季也要有保育印花。",
+      "group": "validation",
+      "stage": "buy",
+      "required": true
+    },
+    {
+      "id": "application-fee",
+      "nameZh": "大型猎物 / 野牛抽签申请费（每份申请）",
+      "nameEn": "Drawing Application Fee",
+      "residentFee": 5,
+      "nonresidentFee": 15,
+      "noteZh": "马鹿、鹿、叉角羚、驼鹿、大角羊、雪羊、野牛的初始抽签每份申请收，不退；WGFD 申请手册列的「应付金额」已含这笔费（例如非居民马鹿 $692 + $15 = $707）。没抽中的许可费退回原信用卡。火鸡、沙丘鹤、毛皮动物许可和 Springer 雉鸡许可抽签不收申请费；只买积分也不收。所有用信用卡 / 借记卡的交易另收 2.5% 手续费。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer",
+        "elk",
+        "pronghorn",
+        "moose",
+        "rocky-mountain-bighorn-sheep",
+        "mountain-goat",
+        "bison"
+      ]
+    },
+    {
+      "id": "nr-ade-point",
+      "nameZh": "非居民马鹿 / 鹿 / 叉角羚偏好积分（每物种每年 1 分）",
+      "nameEn": "Nonresident Elk / Deer / Antelope Preference Point",
+      "nonresidentFee": 75,
+      "noteZh": "2027 年 1 月 1 日起每个物种 $75（Chapter 44：「Nonresident antelope, deer and elk (effective January 1, 2027) ..... $75 each」）；2026 年（7 月 1 日–11 月 2 日积分期，已过）是马鹿 $52、鹿 $41、叉角羚 $31。非居民青少年 $10。**2027 年新变化**：可以在初始抽签申请时勾选积分选项，没抽中就从退款里扣积分费；不勾的话 7 月 1 日–11 月 1 日另买。抽中第一志愿的当年不能再买积分。只有非居民有这三种积分，居民鹿 / 马鹿 / 叉角羚是纯随机。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer",
+        "elk",
+        "pronghorn"
+      ],
+      "optional": true
+    },
+    {
+      "id": "moose-sheep-point",
+      "nameZh": "驼鹿 / 全价大角羊偏好积分",
+      "nameEn": "Moose / Full Price Bighorn Sheep Preference Point",
+      "residentFee": 7,
+      "nonresidentFee": 150,
+      "noteZh": "居民和非居民都有。居民申请没抽中会自动得 1 分（全额退许可费）；非居民在申请时勾选积分选项，没抽中就从退款里扣 $150；也可以 7 月 1 日–11 月 1 日（2027 年）只买积分。母大角羊（ewe/lamb）、雪羊和野牛没有积分。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "moose",
+        "rocky-mountain-bighorn-sheep"
+      ],
+      "optional": true
+    },
+    {
+      "id": "antelope-license",
+      "nameZh": "叉角羚全价许可（regular）",
+      "nameEn": "Antelope License",
+      "residentFee": 37,
+      "nonresidentFee": 326,
+      "noteZh": "全部限量配额（「No general antelope licenses are offered. All antelope licenses are limited quota.」），抽中才扣许可费。青少年居民 $15、非居民 $110。减价母羚 / 幼羚（doe/fawn）居民 $22、非居民 $34（青少年 $14 / $19），初始抽签每人最多报 2 张，之后最多共 4 张。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "pronghorn"
+      ]
+    },
+    {
+      "id": "nr-special-antelope",
+      "nameZh": "非居民叉角羚 special 许可（高价抽签）",
+      "nameEn": "Nonresident Special Antelope License",
+      "nonresidentFee": 1200,
+      "noteZh": "法律把非居民名额的 40% 留给多付 $874 的 special 申请人，单独抽（也是 75% 积分 / 25% 随机）；不能和 regular 申请人组队，申请后不能在 regular 和 special 之间改。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "pronghorn"
+      ],
+      "optional": true
+    },
+    {
+      "id": "deer-license",
+      "nameZh": "鹿全价许可（regular；骡鹿 / 白尾鹿）",
+      "nameEn": "Deer License",
+      "residentFee": 42,
+      "nonresidentFee": 374,
+      "noteZh": "居民一般季鹿许可不限量，7 月 15 日起直接买（也可在抽签里报限量猎区）；非居民的一般季鹿许可按区域（region）限量、必须抽签。青少年居民 $15、非居民 $110。减价母鹿 / 幼鹿（doe/fawn）居民 $22、非居民 $34。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer"
+      ]
+    },
+    {
+      "id": "nr-special-deer",
+      "nameZh": "非居民鹿 special 许可（高价抽签）",
+      "nameEn": "Nonresident Special Deer License",
+      "nonresidentFee": 1200,
+      "noteZh": "非居民名额的 40% 留给多付 $826 的 special 申请人，单独抽；最多 75 张 special 鹿许可可拨给全国弓猎活动（national bow hunt）。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "elk-license",
+      "nameZh": "马鹿全价许可（regular；非居民含全年钓鱼）",
+      "nameEn": "Elk License (nonresident: Elk and Fishing)",
+      "residentFee": 57,
+      "nonresidentFee": 692,
+      "noteZh": "居民一般季马鹿许可不限量，7 月 15 日起直接买；非居民一般季马鹿许可按区域（Eastern / Southern / Western）限量、必须抽签。非居民全价马鹿许可附带当年钓鱼权（减价许可没有）。青少年居民 $25、非居民 $275。减价母马鹿 / 幼马鹿（cow/calf）居民 $43、非居民 $288（青少年 $20 / $100）。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "elk"
+      ]
+    },
+    {
+      "id": "nr-special-elk",
+      "nameZh": "非居民马鹿 special 许可（高价抽签，含钓鱼）",
+      "nameEn": "Nonresident Special Elk License",
+      "nonresidentFee": 1950,
+      "noteZh": "非居民名额的 40% 留给多付 $1,258 的 special 申请人，单独抽。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "elk"
+      ],
+      "optional": true
+    },
+    {
+      "id": "elk-smp",
+      "nameZh": "马鹿特别管理许可（Elk Special Management Permit）",
+      "nameEn": "Elk Special Management Permit",
+      "residentFee": 15.5,
+      "nonresidentFee": 15.5,
+      "noteZh": "在马鹿猎区 70、71、75、77、78、80–98（Jackson / 西北部）猎马鹿时须另买。Grand Teton National Park（75 区）和 National Elk Refuge（77 区）还要公园 / 保护区许可。",
+      "group": "other",
+      "stage": "buy",
+      "speciesIds": [
+        "elk"
+      ],
+      "optional": true
+    },
+    {
+      "id": "moose-license",
+      "nameZh": "驼鹿许可",
+      "nameEn": "Moose License",
+      "residentFee": 152,
+      "nonresidentFee": 2752,
+      "noteZh": "抽中才扣。Type 1（any / antlered）终身一次；Type 4（antlerless）抽中后 5 年不能再报或买积分。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "moose"
+      ]
+    },
+    {
+      "id": "sheep-license",
+      "nameZh": "大角羊全价许可（公羊）",
+      "nameEn": "Bighorn Sheep License",
+      "residentFee": 152,
+      "nonresidentFee": 3002,
+      "noteZh": "终身一次。母羊 / 羊羔（ewe/lamb，Type 6 / 7）居民 $36、非居民 $240（青少年 $20 / $100），不用积分，抽中后 5 年不能再报。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "rocky-mountain-bighorn-sheep"
+      ]
+    },
+    {
+      "id": "goat-license",
+      "nameZh": "雪羊许可",
+      "nameEn": "Mountain Goat License",
+      "residentFee": 152,
+      "nonresidentFee": 2752,
+      "noteZh": "纯随机抽签，Type 1 / 2 终身一次（Type A 例外）。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "mountain-goat"
+      ]
+    },
+    {
+      "id": "bison-license",
+      "nameZh": "野牛许可（any wild bison）",
+      "nameEn": "Wild Bison License (any)",
+      "residentFee": 414,
+      "nonresidentFee": 6002,
+      "noteZh": "纯随机抽签，终身一次。母野牛 / 幼野牛（female or calf）居民 $260、非居民 $2,752，抽中后 5 年不能再报。须在当年 9 月 15 日前年满 14 岁。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "bison"
+      ]
+    },
+    {
+      "id": "black-bear-license",
+      "nameZh": "黑熊许可",
+      "nameEn": "Black Bear License",
+      "residentFee": 47,
+      "nonresidentFee": 373,
+      "noteZh": "不限量（「Black bear licenses shall not be limited in number」），直接买；每区设母熊死亡上限，到了就关。许可在当年 12 月 31 日到期。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "black-bear"
+      ]
+    },
+    {
+      "id": "lion-license",
+      "nameZh": "美洲狮许可",
+      "nameEn": "Mountain Lion License",
+      "residentFee": 32,
+      "nonresidentFee": 373,
+      "noteZh": "不限量，直接买，按猎区死亡上限关季（部分猎区居民和非居民分开计）。减价美洲狮许可居民 $20、非居民 $92，须先有当年全价许可，只在 5、7、8、9、15、16、19、24、25、27、31 区有效。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "mountain-lion"
+      ]
+    },
+    {
+      "id": "wolf-license",
+      "nameZh": "灰狼许可（只在战利品区需要）",
+      "nameEn": "Gray Wolf License",
+      "residentFee": 21,
+      "nonresidentFee": 187,
+      "noteZh": "不限量，直接买，每人每年最多 2 张（每张 1 头）；只在西北部的狼战利品区（trophy game area，1–14 区）需要。其他地方狼属于掠食动物（predatory animal），不用许可。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "gray-wolf"
+      ]
+    },
+    {
+      "id": "turkey-license",
+      "nameZh": "火鸡许可（春季 / 秋季）",
+      "nameEn": "Wild Turkey License",
+      "residentFee": 16,
+      "nonresidentFee": 74,
+      "noteZh": "一般季（general）许可直接买；限量 Type 3 许可须抽签（春季 1 月、秋季 4–6 月申请，没有申请费）。每季初始抽签各 1 张，之后每季最多 3 张（其中至少 2 张须为 Type 3）。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "wild-turkey"
+      ]
+    },
+    {
+      "id": "archery-license",
+      "nameZh": "射箭许可（Archery License）",
+      "nameEn": "Archery License",
+      "residentFee": 16,
+      "nonresidentFee": 72,
+      "noteZh": "在大型猎物和战利品动物的特别射箭季（special archery season）用弓猎时须在狩猎许可之外另买，一张通用所有物种；青少年居民 $6、非居民 $12。Type 9（只限射箭）许可不用另买。WGFD 建议抽签结果出来后再买。",
+      "group": "other",
+      "stage": "buy",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer",
+        "elk",
+        "pronghorn",
+        "moose",
+        "rocky-mountain-bighorn-sheep",
+        "mountain-goat",
+        "bison",
+        "black-bear",
+        "mountain-lion",
+        "gray-wolf"
+      ],
+      "optional": true
+    },
+    {
+      "id": "bird-small-game-license",
+      "nameZh": "鸟类 / 小型猎物执照（12 个月）",
+      "nameEn": "Game Bird / Small Game License (12-month)",
+      "residentFee": 27,
+      "nonresidentFee": 74,
+      "noteZh": "猎高地鸟、候鸟、兔和松鼠用；居民只猎鸟或只猎小型猎物各 $16。日执照（daily）居民 $9、非居民 $22（不用保育印花）；非居民青少年 12 个月 $40。火鸡另买火鸡许可；乌鸦、郊狼等掠食动物不需要执照。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "brant",
+        "american-coot",
+        "wilsons-snipe",
+        "rails",
+        "sandhill-crane",
+        "mourning-dove",
+        "ring-necked-pheasant",
+        "chukar",
+        "gray-partridge",
+        "dusky-grouse",
+        "ruffed-grouse",
+        "greater-sage-grouse",
+        "sharp-tailed-grouse",
+        "cottontail-rabbit",
+        "snowshoe-hare",
+        "tree-squirrel"
+      ]
+    },
+    {
+      "id": "federal-duck-stamp",
+      "nameZh": "联邦鸭票（Federal Duck Stamp）",
+      "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+      "residentFee": 29,
+      "nonresidentFee": 29,
+      "noteZh": "16 岁及以上猎鸭、雁、秋沙鸭须有，6 月 30 日到期；猎骨顶鸡、沙丘鹤、哀鸽、秧鸡、沙锥和乌鸦不需要。价格按 WGFD 2026 鸟类手册（$29）。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "brant"
+      ]
+    },
+    {
+      "id": "hip",
+      "nameZh": "怀俄明 HIP 许可（候鸟收获信息登记）",
+      "nameEn": "Wyoming Harvest Information Program (HIP) Permit",
+      "residentFee": 0.5,
+      "nonresidentFee": 0.5,
+      "noteZh": "猎鸽、鸭、雁、秋沙鸭、骨顶鸡、秧鸡、鹤、沙锥都要，只能在 WGFD 网站办，每年 6 月 30 日到期，别州的 HIP 不通用。费用表列 $0.50，2026 鸟类手册写「Free online」。14 岁以下没有鸟类执照的不用。光雁保护令季不需要 HIP 和鸭票。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "brant",
+        "american-coot",
+        "wilsons-snipe",
+        "rails",
+        "sandhill-crane",
+        "mourning-dove"
+      ]
+    },
+    {
+      "id": "sage-grouse-permit",
+      "nameZh": "艾草松鸡许可（免费）",
+      "nameEn": "Sage Grouse Hunting Permit",
+      "residentFee": 0,
+      "nonresidentFee": 0,
+      "noteZh": "猎艾草松鸡的人每年都要领（用于调查），网上、总部和地区办事处免费领。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "greater-sage-grouse"
+      ]
+    },
+    {
+      "id": "pheasant-smp",
+      "nameZh": "雉鸡特别管理许可（Pheasant Special Management Permit）",
+      "nameEn": "Pheasant Special Management Permit",
+      "residentFee": 15.5,
+      "nonresidentFee": 15.5,
+      "noteZh": "在 Glendo、Springer、Table Mountain、Ocean Lake、Yellowtail、Bud Love、Sand Mesa 等放养雉鸡的栖息地管理区和部分 Access Yes 土地猎雉鸡时须有。Springer 10 月雉鸡季另须抽签取得免费的 Springer 许可。",
+      "group": "other",
+      "stage": "buy",
+      "speciesIds": [
+        "ring-necked-pheasant"
+      ],
+      "optional": true
+    },
+    {
+      "id": "light-goose-permit",
+      "nameZh": "光雁保护令许可（Light Goose Conservation Order Permit）",
+      "nameEn": "Conservation Order Special Management Permit",
+      "residentFee": 15.5,
+      "noteZh": "2 月 15 日–4 月 30 日 Central Flyway 光雁（雪雁、细嘴雁）保护令季用，另须鸟类执照和保育印花，不需要鸭票和 HIP。费用表只列居民版（Resident Light Goose Management Permit）；鸟类手册只写 $15.50、没说非居民能不能买，本站没查到明确答案。",
+      "group": "other",
+      "stage": "buy",
+      "speciesIds": [
+        "geese"
+      ],
+      "optional": true
+    },
+    {
+      "id": "furbearer-license",
+      "nameZh": "毛皮动物狩猎 / 诱捕执照",
+      "nameEn": "Furbearer Hunting or Trapping License",
+      "residentFee": 45,
+      "nonresidentFee": 249,
+      "noteZh": "猎或诱捕獾、河狸、bobcat、松貂、水貂、麝鼠、鼬时须有（不用保育印花）；居民青少年 $6。非居民执照只在 Cheyenne 总部办，且只发给「其本州也向怀俄明居民发同类诱捕执照」的人——须交公证的住址声明和本州相关法规副本。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "american-badger",
+        "beaver",
+        "bobcat",
+        "american-marten",
+        "mink",
+        "muskrat",
+        "weasel"
+      ],
+      "optional": true
+    },
+    {
+      "id": "interstate-game-tag",
+      "nameZh": "州际猎物标签（Interstate Game Tag）",
+      "nameEn": "Interstate Game Tag",
+      "residentFee": 8,
+      "nonresidentFee": 8,
+      "noteZh": "不是本人随身带着许可和胴体券运送猎物时（例如托运、寄回家、交别人带）须挂；非居民合法猎到的大型 / 战利品动物挂了这个标签可以超过 25 磅出州。",
+      "group": "other",
+      "stage": "buy",
+      "optional": true
+    },
+    {
+      "id": "resident-guide",
+      "nameZh": "居民向导执照（Resident Guide License，免费）",
+      "nameEn": "Resident Guide License",
+      "residentFee": 0,
+      "noteZh": "持有效大型或战利品动物许可的居民，带非居民进联邦或州指定的荒野区（wilderness）猎大型 / 战利品动物前须免费办理；每位居民向导每年最多带 2 名非居民。",
+      "group": "other",
+      "stage": "buy",
+      "optional": true
+    },
+    {
+      "id": "super-tag",
+      "nameZh": "Super Tag 抽奖（每注）",
+      "nameEn": "Super Tag / Super Tag Trifecta Raffle Chance",
+      "residentFee": 10,
+      "nonresidentFee": 10,
+      "noteZh": "Super Tag 每注 $10，Trifecta（一人中 3 种）每注 $30，不限注数、不退款；中奖后按居民 / 非居民价付许可费。居民和非居民没有优先；中奖许可不受终身一次限制，也不清零积分。2027 年奖池 2026-02-17 至 2027-02-01，2027-02-12 开奖。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer",
+        "elk",
+        "pronghorn",
+        "moose",
+        "rocky-mountain-bighorn-sheep",
+        "mountain-goat",
+        "bison",
+        "black-bear",
+        "mountain-lion",
+        "gray-wolf"
+      ],
+      "optional": true
+    }
+  ],
+  "feesNoteZh": "价格来自 WGFD License Fee List（2026-12-19 查）和 2027 年申请手册的应付金额表。抽签的大型猎物和野牛许可：申请时付「许可费 + 申请费」（居民 $5、非居民 $15，不退），没抽中退回许可费；非居民在 2027 年可以勾选积分选项，没抽中时从退款里扣积分费。所有信用卡 / 借记卡交易加收 2.5% 手续费。怀俄明没有像犹他那样必须先买的通用狩猎执照：每个物种的许可本身就是执照，另加保育印花（$21.50）。非居民全价马鹿许可附带钓鱼权；非居民鹿、马鹿、叉角羚有 regular 和 special（高价）两种，special 单独抽签。居民青少年、Pioneer（75 岁以上、在州 50 年）和 Pioneer Heritage（70 岁以上、在州 50 年）有优惠价，非居民不适用。",
+  "pointSystem": {
+    "type": "preference",
+    "summaryZh": "驼鹿和全价大角羊（居民和非居民）以及非居民马鹿、鹿、叉角羚用偏好积分：每个猎区至少 75% 名额从最高积分往下发（只看第一志愿），其余最多 25% 在积分轮没中的人中纯随机抽。居民马鹿 / 鹿 / 叉角羚、雪羊、野牛、母大角羊、减价许可、火鸡和沙丘鹤都是纯随机。非居民鹿、马鹿、叉角羚另分 regular（60%）和高价 special（40%）两个抽签；非居民最多拿限量配额的 20%（鹿、叉角羚）、16%（马鹿）、10%（驼鹿、大角羊、雪羊、野牛）。",
+    "headlineZh": "偏好积分 75% + 随机 25%；非居民鹿 / 马鹿 / 叉角羚分 regular 和 special；2027 年抽签 1 月 4 日开放，非居民马鹿 2 月 1 日截止。",
+    "explainZh": "**偏好积分（preference point）+ 随机**\n- **谁有积分**：Chapter 44 Sec 19：「Preference point drawings provide a drawing advantage for full price bighorn sheep and moose licenses and nonresident antelope, deer and elk licenses」。也就是说驼鹿和全价大角羊居民、非居民都有积分；**马鹿、鹿、叉角羚只有非居民有积分**；居民的马鹿 / 鹿 / 叉角羚、所有人的雪羊、野牛、母大角羊、减价（母鹿 / 母马鹿 / 母羚）许可、火鸡、沙丘鹤都是纯随机。\n- **积分轮怎么抽**：「the license applicants shall be grouped according to their preference point balance for that species … applicants with the highest number of preference points to be given a drawing advantage … In the event that the available quota is less than the number of applicants at a preference point level, a random drawing will determine the issuance of available licenses. All applicants participate in the preference point drawing regardless of their preference point balance. The preference point drawing advantage shall only apply to an applicant's first choice selection.」\n- **75 / 25**：WGFD 积分页：「75 percent of available licenses in each hunt area and license type will be allocated to the preference-point drawing … The remaining 25 percent … in a random drawing, regardless of preference points.」非居民马鹿 / 鹿 / 叉角羚的规则是「not less than 75%」进积分轮、「up to 25%」随机；驼鹿和大角羊由法律（W.S. 23-1-703(b)）规定，随机部分从「all applicants in the hunt area who were not selected … through the preference point drawing」中抽。名额很少的猎区 75% 取整后随机部分常常是 0（例如只有 1 张非居民驼鹿许可的猎区）。\n- **抽签报告里的积分**：WGFD 的偏好积分抽签报告按积分一档一档列出该档的剩余名额、发出张数、第一志愿人数和中签率；用的是申请时已有的积分（手册：「Any preference points awarded in 2026 will be available for use in the 2027 initial drawings」——当年没抽中才得的那 1 分下一年才用）。组队积分取平均，所以报告里会出现「< 18」这样的档，表示介于 17 和 18 之间的平均分；每个猎区最后一行「< N」是积分轮没轮到的所有人（本站对报告格式的解读，WGFD 没有专门说明）。\n\n**怎么得积分**\n- **非居民马鹿 / 鹿 / 叉角羚**：2019–2026 年只能在 7 月 1 日–10 月底的积分期另买（2026 年到 11 月 2 日，马鹿 $52、鹿 $41、叉角羚 $31）；**2027 年起**可在初始抽签申请时勾选积分选项，没抽中就从退款里扣 **$75**，不勾的人 2027 年 7 月 1 日–11 月 1 日另买 $75。抽中第一志愿的当年不能买积分。非居民青少年积分 $10。\n- **驼鹿 / 全价大角羊**：居民申请没抽中自动得 1 分（全额退许可费），也可在积分期只买（$7）；非居民在申请时选积分选项，没抽中从退款扣 $150，或在积分期只买 $150。\n- 每人每物种每年最多 1 分；只买积分不收申请费；青少年须申请时满 11 岁、当年 12 月 31 日前满 12 岁。积分绑在 sportsperson ID 上、按物种不按猎区，换猎区不受影响；建了两个客户号导致积分分散的不予恢复。\n\n**积分什么时候没**\n- 非居民马鹿 / 鹿 / 叉角羚：在初始抽签抽中**第一志愿**就全部清零；第二、三志愿、减价许可、剩余许可或 Super Tag / Governor 许可都不清零。\n- 驼鹿 / 大角羊：抽中就清零（Super Tag 和 Governor 许可除外）；any / antlered 驼鹿和全价公大角羊之后终身不能再报，也不能再买积分。\n- 所有积分物种：**连续 2 年**既没申请也没买积分，全部清零。\n- 退款：因正当理由退回许可（Chapter 44 Sec 21）时恢复用掉的积分；选择「保留许可到下一年」（reservation）则不恢复积分，且下一年不能再申请该物种全价许可（另收 $10）。\n\n**申请期（2027 年，已公布）**\n- 2027 年申请手册和 WGFD 日期页都已公布 2027 年日期：**1 月 4 日上午 8 点（MT）**开放（野牛 3 月 1 日、秋季火鸡 / 沙丘鹤 / 毛皮动物 / Springer 4 月 1 日），截止都是当天午夜（MT）。\n- **非居民马鹿：1 月 4 日–2 月 1 日**，可修改 / 撤回到 5 月 10 日，5 月 20 日出结果；**春季限量火鸡：1 月 4 日–2 月 1 日**，2 月 11 日出结果。\n- **驼鹿、大角羊（含母羊）、雪羊：1 月 4 日–4 月 30 日；野牛 3 月 1 日–4 月 30 日**，5 月 20 日出结果。\n- **非居民鹿和叉角羚、居民马鹿 / 鹿 / 叉角羚：1 月 4 日–6 月 1 日**，6 月 17 日出结果；秋季火鸡同期，6 月 17 日出结果；沙丘鹤、毛皮动物限量许可、Springer：4 月 1 日–6 月 1 日，7 月 14 日出结果。\n- **剩余许可抽签**：2027 年 6 月 21–25 日申请，7 月 8 日出结果；**7 月 15 日**起剩下的许可先到先得（居民一般季鹿 / 马鹿也是 7 月 15 日开卖）。\n- **只买积分**：2027 年 7 月 1 日–11 月 1 日。\n- 2027 年起最终名额、季节和许可类型在 **4 月委员会会议**定、5 月 1 日在网站公布；申请手册不再列暂定季节，WGFD 让申请人参考 2026 年规定和 Hunt Planner，5 月 1 日后再修改申请。WGFD 还提议改为三年一定的季节周期，2027 年 4 月委员会会议决定。\n- 2026 年的申请期（已过）：1 月 2 日开放；非居民马鹿和春季火鸡 2 月 2 日截止，驼鹿 / 大角羊 / 雪羊 / 野牛 4 月 30 日（5 月 21 日出结果），其余 6 月 1 日（6 月 18 日出结果）；积分期 7 月 1 日–11 月 2 日。\n\n**志愿和组队**\n- 马鹿、鹿、叉角羚最多填第一、二、三志愿；驼鹿、大角羊只能填 1 个猎区。\n- 组队最多 6 人，同一组的人得到同一个随机号、结果相同，「Applying as a party does not increase the drawing odds」；居民和非居民不能组队，非居民 regular 和 special 不能组队；驼鹿、大角羊、雪羊、野牛不能组队。组队的积分取平均到小数点后第 4 位。\n- 撤回框（withdrawal block）：勾了以后如果没抽中全价许可，就不参加同物种减价许可抽签。\n\n**非居民名额（法律和 Chapter 44）**\n- 叉角羚、鹿：限量配额的 80% 给居民；马鹿：16% 给非居民（全价和减价各算）；驼鹿、大角羊、雪羊、野牛（和灰熊）：90% 居民 / 10% 非居民。火鸡、Springer：80% 居民；限量沙丘鹤：20% 非居民。\n- 非居民马鹿 / 鹿 / 叉角羚的名额先扣非居民土地主许可，再 40% 给 special、60% 给 regular；special 每张多付 $1,258（马鹿）、$826（鹿）、$874（叉角羚）。\n- 非居民一般季（region general）鹿 / 马鹿：每个区域一个定额（2026 年鹿 A 区 2,000、C 区 1,800、Y 区 1,000……合计 10,175；马鹿 Eastern 1,000、Southern 1,050、Western 2,775），只在法规为该区域列出的猎区有效（区域里只发限量许可的猎区不能用）。\n- 剩余许可：剩余许可抽签是纯随机，居民和非居民抽同一个池子（可以混组）；之后先到先得。\n\n**每年能有几张（简要）**\n- 每个大型 / 战利品物种每年 1 张，例外：鹿最多 2 张全价（第二张须是剩余或先到先得的限量 Type 3 白尾鹿），减价母鹿最多 4 张；马鹿最多 3 张（其中最多 1 张 general / 0 / 1 / 2 / 3 / 9 型）；减价母羚最多 4 张；灰狼最多 2 张；美洲狮 1 张全价 + 1 张减价；火鸡每季最多 3 张。\n- 驼鹿、大角羊、雪羊、野牛的终身一次和 5 年等待见「等待期」规则。\n\n**其他发证渠道**\n- **Super Tag / Super Tag Trifecta**：法定抽奖，每注 $10 / $30、不限注数，奖品是大角羊、驼鹿、雪羊、野牛、马鹿、鹿、叉角羚、黑熊、美洲狮或灰狼许可；居民非居民一视同仁，中奖许可不受终身一次限制、不清零积分（但在名额 10 张及以下的驼鹿、大角羊、野牛猎区无效）。2027 年奖池 2027 年 2 月 1 日截止，2 月 12 日开奖；2028 年奖池 2027 年 2 月 16 日开始。\n- **Commissioner 许可**：每位委员可授权非营利组织拍卖或抽奖全价马鹿、鹿、叉角羚许可；**Governor complimentary 许可**由州长发放。\n- **土地主许可**：在猎区内有至少 160 英亩连片私有土地并达到动物使用天数的土地主及其直系亲属，可申请马鹿、鹿、叉角羚和火鸡土地主许可，在初始抽签前先发。",
+    "rows": [
+      {
+        "speciesZh": "非居民全价马鹿 / 鹿 / 叉角羚（regular 和 special 两个抽签）",
+        "speciesIds": [
+          "mule-deer",
+          "whitetail-deer",
+          "elk",
+          "pronghorn"
+        ],
+        "choices": "最多 3 个志愿；可最多 6 人组队，但只能和同一抽签（regular 或 special）的非居民组队；初始抽签另可报减价许可（母鹿 / 母羚最多 2 张、母马鹿 1 张，不用积分）",
+        "firstRoundZh": "非居民土地主许可先发；剩下的 40% 给 special、60% 给 regular，两个抽签各自进行。每个猎区和许可类型至少 75% 进偏好积分轮：所有申请人（包括 0 分）都参加，从最高积分档往下发，同一积分档名额不够时在该档内随机；积分只对第一志愿有用",
+        "splitZh": "75% 偏好积分 / 25% 随机；随机轮只在偏好积分轮没抽中的人中进行，积分没有加成，并且按第一、二、三志愿处理（Chapter 44：「All unsuccessful applicants … shall participate in the respective random drawing for all remaining choices, giving no advantage to applicants with preference points」）",
+        "nonresidentZh": "限量配额许可里非居民最多拿：叉角羚和鹿 20%（居民 80%）、马鹿 16%（全价和减价各 16%）；非居民一般季（region general）鹿和马鹿按区域定额，2026 年鹿 17 个区域合计 10,175 张、马鹿 3 个区域合计 4,825 张，也走同样的 regular / special 和 75 / 25 抽签",
+        "resetZh": "在初始抽签抽中第一志愿就清零；抽中第二、三志愿、减价许可或剩余许可都不清零，第二、三志愿中签当年还能拿积分；连续 2 年既没在申请时选积分也没在积分期买，全部清零"
+      },
+      {
+        "speciesZh": "驼鹿 / 全价大角羊（居民和非居民）",
+        "speciesIds": [
+          "moose",
+          "rocky-mountain-bighorn-sheep"
+        ],
+        "choices": "只能填 1 个猎区；不能组队；居民和非居民分开抽",
+        "firstRoundZh": "W.S. 23-1-703(b)：每个猎区不少于 75% 名额「randomly selected through a preference point drawing from among the group of applicants with the largest number of assigned points」，从最高积分档往下发，同档内随机",
+        "splitZh": "75% 偏好积分 / 25% 随机；随机部分从该猎区所有在积分轮没被选中的申请人中抽，积分没有加成。非居民名额很少时 75% 取整后随机部分常为 0：2026 年非居民驼鹿 34 张里随机只有 3 张、全价大角羊 18 张里随机只有 1 张",
+        "nonresidentZh": "法律规定居民 90% / 非居民 10%；2026 年非居民驼鹿 34 张、1,709 人申请，全价大角羊 18 张、2,149 人申请（本站按 WGFD 2026 抽签报告统计，只买积分的人不计入）",
+        "resetZh": "抽中即清零；any / antlered 驼鹿（Type 1）和全价大角羊终身一次（2022-07-01 起法律规定）；无角驼鹿（Type 4）抽中后 5 年不能申请也不能买积分；连续 2 年既没申请也没买积分，全部清零"
+      },
+      {
+        "speciesZh": "居民马鹿 / 鹿 / 叉角羚（限量配额）",
+        "speciesIds": [
+          "mule-deer",
+          "whitetail-deer",
+          "elk",
+          "pronghorn"
+        ],
+        "choices": "最多 3 个志愿；可最多 6 人组队（只限居民）",
+        "firstRoundZh": "没有积分。居民土地主许可先发，其余纯随机（「Random Drawing」 means a drawing where there is not a drawing advantage for preference points and all applicants have an equal chance）",
+        "splitZh": "100% 随机",
+        "nonresidentZh": "居民至少拿限量配额的 80%（叉角羚、鹿），马鹿在非居民抽完后至少 84%；居民一般季鹿和马鹿许可不限量，7 月 15 日起直接买",
+        "resetZh": "没有积分可丢"
+      },
+      {
+        "speciesZh": "雪羊 / 野牛 / 母大角羊（ewe/lamb）",
+        "speciesIds": [
+          "mountain-goat",
+          "bison",
+          "rocky-mountain-bighorn-sheep"
+        ],
+        "choices": "不能组队；母大角羊只能填 1 个猎区；野牛选 any 或 female / calf 其一",
+        "firstRoundZh": "没有积分，纯随机",
+        "splitZh": "100% 随机",
+        "nonresidentZh": "居民 90% / 非居民 10%（野牛任一方报名不足时可调剂给另一方）；2026 年非居民雪羊 3 张、853 人，any 野牛 3 张、394 人，母 / 幼野牛 7 张、52 人，母大角羊 10 张、279 人（本站按 2026 抽签报告统计）",
+        "resetZh": "雪羊 Type 1 / 2 和 any 野牛终身一次（Type A 雪羊例外）；母 / 幼野牛和母大角羊抽中后 5 年不能再报"
+      },
+      {
+        "speciesZh": "火鸡（限量 Type 3）/ 限量沙丘鹤 / Springer 雉鸡",
+        "speciesIds": [
+          "wild-turkey",
+          "sandhill-crane",
+          "ring-necked-pheasant"
+        ],
+        "choices": "火鸡每季初始抽签 1 张；沙丘鹤最多 2 人组队（居民非居民不能混组）；Springer 每人 1 份申请",
+        "firstRoundZh": "没有积分，纯随机；火鸡按居民土地主 → 居民 → 非居民土地主 → 非居民的顺序抽",
+        "splitZh": "100% 随机",
+        "nonresidentZh": "火鸡和 Springer 居民 80% / 非居民 20%；限量沙丘鹤非居民 20%",
+        "resetZh": "没有积分可丢"
+      }
+    ],
+    "keyPointsZh": [
+      "**马上要做的（2027 年）**：2027 年抽签 **2027 年 1 月 4 日上午 8 点（MT）**开放。**非居民马鹿和春季限量火鸡 2 月 1 日午夜截止**；驼鹿、大角羊、雪羊 4 月 30 日截止（野牛 3 月 1 日才开）；非居民鹿、叉角羚和居民马鹿 6 月 1 日截止。",
+      "**非居民 75 / 25**（Chapter 44 原文）：「not less than seventy-five percent (75%) of the available special and regular nonresident licenses to a preference point drawing … up to twenty-five percent (25%) … to a random drawing」；随机轮只在积分轮没中的人里抽，积分不加成，第二、三志愿也在随机轮里处理。",
+      "**Regular 还是 special**：非居民鹿、马鹿、叉角羚的名额 60% 给 regular、40% 给 special；special 每张多付（马鹿 +$1,258、鹿 +$826、叉角羚 +$874，即 $1,950 / $1,200 / $1,200），两个抽签分开、积分通用，申请后不能改。",
+      "**2027 年新变化**：非居民马鹿 / 鹿 / 叉角羚积分涨到每种 **$75**（2026 年 $52 / $41 / $31），并且可以在申请时勾选积分选项，没抽中就从退款里扣；不勾的话 7 月 1 日–11 月 1 日另买。",
+      "**非居民名额上限**：限量配额里叉角羚和鹿 20%、马鹿 16%，驼鹿、大角羊、雪羊、野牛 10%；非居民一般季鹿按 17 个区域、一般季马鹿按 3 个区域限量（2026 年合计 10,175 张和 4,825 张）。居民鹿和马鹿一般季许可不限量、7 月 15 日直接买。",
+      "**积分只对第一志愿有用**：抽中第一志愿就清零，第二、三志愿中签不清零；所以想攒分的人第一志愿填难抽的猎区、第二志愿填好抽的（WGFD 手册原话的建议）。",
+      "**终身一次和 5 年等待**：any / antlered 驼鹿、全价公大角羊、雪羊（Type 1 / 2）、any 野牛都是终身一次；无角驼鹿、母 / 幼野牛、母大角羊抽中后 5 年不能再报。",
+      "**荒野区须有向导**：非居民在联邦或州指定的荒野区（wilderness）猎任何大型或战利品动物，须有持证职业向导或居民向导陪同，每名向导最多带 2 名非居民（W.S. 23-2-401）。",
+      "**组队**：最多 6 人，居民和非居民不能混组，regular 和 special 也不能混；驼鹿、大角羊、雪羊、野牛不能组队。组队积分取平均（到小数点后 4 位）。",
+      "**积分会过期**：连续 2 年既没申请也没买积分，该物种积分全部清零。",
+      "**不用抽签的**：黑熊、美洲狮、灰狼（战利品区）许可直接买，按猎区死亡上限关季；一般季火鸡直接买；抽签剩下的许可 7 月中旬起先到先得。"
+    ]
+  },
+  "deadlines": [
+    {
+      "id": "wy-2026-wolf-trophy-close",
+      "titleZh": "灰狼战利品区猎季结束；2026 年黑熊许可到期",
+      "date": "2026-12-31",
+      "speciesIds": [
+        "gray-wolf",
+        "black-bear",
+        "dusky-grouse",
+        "ruffed-grouse",
+        "sharp-tailed-grouse"
+      ],
+      "noteZh": "狼战利品区（1–14 区）猎季 12 月 31 日结束（达到死亡上限的区会提前关，出猎前打 1-800-264-1280 确认）；12 区 10 月 15 日到次年 2 月底仍算战利品区，但猎季同样到 12 月 31 日。黑熊许可在当年最后一天到期。蓝镰翅鸡、披肩榛鸡、尖尾松鸡也在 12 月 31 日收季。",
+      "url": "https://wgfd.wyo.gov/media/34011/download?inline"
+    },
+    {
+      "id": "wy-2027-draw-open",
+      "titleZh": "2027 年抽签开放（马鹿、鹿、叉角羚、驼鹿、大角羊、雪羊、春季火鸡）",
+      "date": "2027-01-04",
+      "speciesIds": [
+        "elk",
+        "mule-deer",
+        "whitetail-deer",
+        "pronghorn",
+        "moose",
+        "rocky-mountain-bighorn-sheep",
+        "mountain-goat",
+        "wild-turkey"
+      ],
+      "noteZh": "上午 8 点（MT）起在 WGFD 网站申请。野牛 3 月 1 日才开；秋季火鸡、沙丘鹤、毛皮动物限量许可、Springer 4 月 1 日开。2027 年申请手册不列暂定季节，最终季节和名额 4 月委员会会议定、5 月 1 日公布。",
+      "url": "https://wgfd.wyo.gov/media/34444/download?inline"
+    },
+    {
+      "id": "wy-2027-nr-elk-close",
+      "titleZh": "2027 非居民马鹿抽签截止",
+      "date": "2027-02-01",
+      "speciesIds": [
+        "elk"
+      ],
+      "noteZh": "申请期 2027 年 1 月 4 日–2 月 1 日午夜（MT）；可修改 / 撤回到 5 月 10 日，5 月 20 日出结果。应付金额（含 $15 申请费）：regular 马鹿 + 钓鱼 $707、special $1,965、青少年 $290、母马鹿 / 幼马鹿 $303。**2027 年新**：申请时可选积分选项，没中扣 $75。",
+      "url": "https://wgfd.wyo.gov/media/34444/download?inline"
+    },
+    {
+      "id": "wy-2027-spring-turkey-close",
+      "titleZh": "2027 春季限量火鸡抽签截止",
+      "date": "2027-02-01",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "1 月 4 日–2 月 1 日，2 月 11 日出结果；居民 $16、非居民 $74，不收申请费。限量 Type 3（800 张）在 4 月 1 日–5 月 31 日、只在 Converse、Natrona、Campbell、Johnson、Sheridan 五县有效；一般季（4 月 20 日–5 月 31 日）许可直接买、不用抽签。",
+      "url": "https://wgfd.wyo.gov/media/33701/download?inline"
+    },
+    {
+      "id": "wy-2027-super-tag-close",
+      "titleZh": "2027 Super Tag / Trifecta 抽奖截止",
+      "date": "2027-02-01",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer",
+        "elk",
+        "pronghorn",
+        "moose",
+        "rocky-mountain-bighorn-sheep",
+        "mountain-goat",
+        "bison",
+        "black-bear",
+        "mountain-lion",
+        "gray-wolf"
+      ],
+      "noteZh": "奖池 2026-02-17 至 2027-02-01，2027-02-12 开奖；每注 $10（Trifecta $30），不限注数、不退款。2028 年奖池 2027-02-16 开始。",
+      "url": "https://wgfd.wyo.gov/media/34444/download?inline"
+    },
+    {
+      "id": "wy-2027-light-goose",
+      "titleZh": "光雁保护令季开始（Central Flyway）",
+      "date": "2027-02-15",
+      "speciesIds": [
+        "geese"
+      ],
+      "noteZh": "2 月 15 日–4 月 30 日，每天 50 只、持有不限；须鸟类执照、保育印花和 $15.50 保护令许可，不需要鸭票和 HIP；可用电子叫声、霰弹枪不用塞子。",
+      "url": "https://wgfd.wyo.gov/media/33699/download?inline"
+    },
+    {
+      "id": "wy-2027-bobcat-registration",
+      "titleZh": "Bobcat 生皮登记截止",
+      "date": "2027-03-11",
+      "speciesIds": [
+        "bobcat"
+      ],
+      "noteZh": "2026–27 季 bobcat 猎 / 诱捕季 3 月 1 日结束；所有猎到的 bobcat 须在 3 月 11 日下午 5 点前把未冷冻的生皮交给狩猎监督官或地区办事处登记挂标签（遇周末顺延到下一个工作日），过期后持有未挂标签的生皮违法。",
+      "url": "https://wgfd.wyo.gov/media/34090/download?inline"
+    },
+    {
+      "id": "wy-2027-small-game-lion-close",
+      "titleZh": "小型猎物季和多数美洲狮猎区收季",
+      "date": "2027-03-31",
+      "speciesIds": [
+        "cottontail-rabbit",
+        "snowshoe-hare",
+        "tree-squirrel",
+        "mountain-lion",
+        "weasel"
+      ],
+      "noteZh": "棉尾兔、白靴兔和松鼠 9 月 1 日–3 月 31 日；多数美洲狮猎区 3 月 31 日结束（达到死亡上限的提前关）；鼬 3 月 31 日、水貂 / 麝鼠 / 河狸 4 月 30 日结束。",
+      "url": "https://wgfd.wyo.gov/media/33698/download?inline"
+    },
+    {
+      "id": "wy-2027-oial-close",
+      "titleZh": "2027 驼鹿 / 大角羊 / 雪羊 / 野牛抽签截止",
+      "date": "2027-04-30",
+      "speciesIds": [
+        "moose",
+        "rocky-mountain-bighorn-sheep",
+        "mountain-goat",
+        "bison"
+      ],
+      "noteZh": "驼鹿、大角羊、母大角羊、雪羊 1 月 4 日开放，野牛 3 月 1 日开放，都到 4 月 30 日午夜（MT），修改 / 撤回同日截止，5 月 20 日出结果。非居民应付：驼鹿 $2,767、大角羊 $3,017、雪羊 $2,767、any 野牛 $6,017、母 / 幼野牛 $2,767、母大角羊 $255（均含 $15 申请费）。",
+      "url": "https://wgfd.wyo.gov/media/34444/download?inline"
+    },
+    {
+      "id": "wy-2027-final-regs",
+      "titleZh": "2027 最终季节、名额和许可类型公布",
+      "date": "2027-05-01",
+      "speciesIds": [
+        "elk",
+        "mule-deer",
+        "whitetail-deer",
+        "pronghorn",
+        "moose",
+        "rocky-mountain-bighorn-sheep",
+        "mountain-goat",
+        "bison"
+      ],
+      "noteZh": "委员会 4 月会议定案，5 月 1 日上网；申请人可在各自截止日前修改或撤回。WGFD 提议从 2027 年起改为三年一定的季节周期，也在 4 月会议决定。",
+      "url": "https://wgfd.wyo.gov/media/34444/download?inline"
+    },
+    {
+      "id": "wy-2027-nr-elk-modify",
+      "titleZh": "非居民马鹿修改 / 撤回申请截止",
+      "date": "2027-05-10",
+      "speciesIds": [
+        "elk"
+      ],
+      "noteZh": "看完 5 月 1 日公布的最终季节后可改猎区和类型，但不能在 regular / special 或全价 / 减价之间改；组队申请只能由组织者改。",
+      "url": "https://wgfd.wyo.gov/licenses-applications/application-dates-deadlines"
+    },
+    {
+      "id": "wy-2027-may-results",
+      "titleZh": "非居民马鹿和驼鹿 / 大角羊 / 雪羊 / 野牛抽签结果",
+      "date": "2027-05-20",
+      "speciesIds": [
+        "elk",
+        "moose",
+        "rocky-mountain-bighorn-sheep",
+        "mountain-goat",
+        "bison"
+      ],
+      "noteZh": "在 gfdrawresults.wyo.gov 查；中签许可 30 天内寄出，没中退回原信用卡（非居民选了积分选项的扣积分费）。",
+      "url": "https://wgfd.wyo.gov/licenses-applications/draw-results-odds"
+    },
+    {
+      "id": "wy-2027-june-close",
+      "titleZh": "2027 鹿 / 叉角羚 / 居民马鹿 / 秋季火鸡抽签截止",
+      "date": "2027-06-01",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer",
+        "pronghorn",
+        "elk",
+        "wild-turkey",
+        "sandhill-crane",
+        "ring-necked-pheasant",
+        "american-badger",
+        "beaver",
+        "bobcat",
+        "american-marten",
+        "mink",
+        "muskrat",
+        "weasel"
+      ],
+      "noteZh": "非居民鹿和叉角羚、居民马鹿 / 鹿 / 叉角羚 1 月 4 日–6 月 1 日，6 月 17 日出结果；秋季火鸡 4 月 1 日–6 月 1 日，6 月 17 日出结果；沙丘鹤、毛皮动物限量许可、Springer 雉鸡 4 月 1 日–6 月 1 日，7 月 14 日出结果。非居民应付（含 $15 申请费）：鹿 $389、special 鹿 $1,215、叉角羚 $341、special 叉角羚 $1,215、母鹿 / 母羚 $49。",
+      "url": "https://wgfd.wyo.gov/media/34444/download?inline"
+    },
+    {
+      "id": "wy-2027-june-results",
+      "titleZh": "鹿 / 叉角羚 / 居民马鹿 / 秋季火鸡抽签结果",
+      "date": "2027-06-17",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer",
+        "pronghorn",
+        "elk",
+        "wild-turkey"
+      ],
+      "noteZh": "结果出来后剩余名额进 6 月 21–25 日的剩余许可抽签。",
+      "url": "https://wgfd.wyo.gov/media/34444/download?inline"
+    },
+    {
+      "id": "wy-2027-leftover-close",
+      "titleZh": "剩余许可抽签申请截止（马鹿、鹿、叉角羚）",
+      "date": "2027-06-25",
+      "speciesIds": [
+        "elk",
+        "mule-deer",
+        "whitetail-deer",
+        "pronghorn"
+      ],
+      "noteZh": "2027 年 6 月 21–25 日申请，7 月 8 日出暂定结果；纯随机，居民和非居民抽同一个池子，可以混组。非居民一般季鹿 / 马鹿的剩余名额也在这里发。",
+      "url": "https://wgfd.wyo.gov/media/34444/download?inline"
+    },
+    {
+      "id": "wy-2027-pp-open",
+      "titleZh": "2027 只买积分期开始",
+      "date": "2027-07-01",
+      "speciesIds": [
+        "elk",
+        "mule-deer",
+        "whitetail-deer",
+        "pronghorn",
+        "moose",
+        "rocky-mountain-bighorn-sheep"
+      ],
+      "noteZh": "7 月 1 日–11 月 1 日；非居民马鹿 / 鹿 / 叉角羚每种 $75（青少年 $10），驼鹿 / 大角羊非居民 $150、居民 $7，不收申请费、不能撤回。当年初始抽签抽中第一志愿的人不能买。",
+      "url": "https://wgfd.wyo.gov/media/34444/download?inline"
+    },
+    {
+      "id": "wy-2027-fcfs",
+      "titleZh": "剩余许可先到先得 + 居民一般季鹿 / 马鹿开卖",
+      "date": "2027-07-15",
+      "speciesIds": [
+        "elk",
+        "mule-deer",
+        "whitetail-deer",
+        "pronghorn"
+      ],
+      "noteZh": "初始抽签和剩余许可抽签都剩下的限量许可、非居民一般季区域许可，从这天起先到先得（WGFD 网站的 Leftover Licenses 列表）；居民一般季鹿和马鹿许可同日开卖。",
+      "url": "https://wgfd.wyo.gov/licenses-applications/leftover-licenses"
+    },
+    {
+      "id": "wy-2027-pp-close",
+      "titleZh": "2027 只买积分期截止",
+      "date": "2027-11-01",
+      "speciesIds": [
+        "elk",
+        "mule-deer",
+        "whitetail-deer",
+        "pronghorn",
+        "moose",
+        "rocky-mountain-bighorn-sheep"
+      ],
+      "noteZh": "连续 2 年既没申请也没买积分会清零；2027 年没申请也没在申请时选积分的人，这是保分的最后机会。",
+      "url": "https://wgfd.wyo.gov/media/34444/download?inline"
+    },
+    {
+      "id": "wy-2026-nr-elk-close",
+      "titleZh": "2026 非居民马鹿和春季火鸡抽签截止（已过）",
+      "date": "2026-02-02",
+      "speciesIds": [
+        "elk",
+        "wild-turkey"
+      ],
+      "noteZh": "2026 年 1 月 2 日–2 月 2 日；非居民马鹿可改到 5 月 8 日、5 月 21 日出结果；春季火鸡 2 月 12 日出结果。",
+      "url": "https://web.archive.org/web/20260204111025/https://wgfd.wyo.gov/licenses-applications/application-dates-deadlines"
+    },
+    {
+      "id": "wy-2026-oial-close",
+      "titleZh": "2026 驼鹿 / 大角羊 / 雪羊 / 野牛抽签截止（已过）",
+      "date": "2026-04-30",
+      "speciesIds": [
+        "moose",
+        "rocky-mountain-bighorn-sheep",
+        "mountain-goat",
+        "bison"
+      ],
+      "noteZh": "2026 年 1 月 2 日（野牛 3 月 2 日）–4 月 30 日，5 月 21 日出结果。",
+      "url": "https://web.archive.org/web/20260204111025/https://wgfd.wyo.gov/licenses-applications/application-dates-deadlines"
+    },
+    {
+      "id": "wy-2026-june-close",
+      "titleZh": "2026 鹿 / 叉角羚 / 居民马鹿 / 秋季火鸡抽签截止（已过）",
+      "date": "2026-06-01",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer",
+        "pronghorn",
+        "elk",
+        "wild-turkey",
+        "sandhill-crane"
+      ],
+      "noteZh": "2026 年 1 月 2 日（秋季火鸡、沙丘鹤、毛皮动物、Springer 4 月 1 日）–6 月 1 日；鹿、叉角羚、居民马鹿、秋季火鸡 6 月 18 日出结果，沙丘鹤、毛皮动物、Springer 7 月 15 日。",
+      "url": "https://web.archive.org/web/20260204111025/https://wgfd.wyo.gov/licenses-applications/application-dates-deadlines"
+    },
+    {
+      "id": "wy-2026-pp-close",
+      "titleZh": "2026 只买积分期截止（已过）",
+      "date": "2026-11-02",
+      "speciesIds": [
+        "elk",
+        "mule-deer",
+        "whitetail-deer",
+        "pronghorn",
+        "moose",
+        "rocky-mountain-bighorn-sheep"
+      ],
+      "noteZh": "2026 年 7 月 1 日–11 月 2 日；非居民马鹿 $52、鹿 $41、叉角羚 $31（2027 年起都是 $75），驼鹿 / 大角羊非居民 $150、居民 $7。",
+      "url": "https://web.archive.org/web/20260204111025/https://wgfd.wyo.gov/licenses-applications/application-dates-deadlines"
+    }
+  ],
+  "rules": [
+    {
+      "id": "nonresident-draw",
+      "titleZh": "非居民怎么申请怀俄明的大型猎物",
+      "essential": true,
+      "summaryZh": "每个物种单独申请并预付许可费 + $15 申请费；鹿、马鹿、叉角羚选 regular 或高价 special 抽签，75% 按积分、25% 随机；驼鹿、大角羊也用积分，雪羊和野牛纯随机。非居民最多拿 20%（鹿、叉角羚）、16%（马鹿）、10%（驼鹿、大角羊、雪羊、野牛）。",
+      "bodyZh": "- **不用先买通用执照**：每个物种的许可就是执照，申请时预付「许可费 + 申请费」（非居民 $15，不退），没抽中退回许可费；另须保育印花（$21.50）。信用卡交易加 2.5%。\n- **Regular 还是 special**：非居民鹿、马鹿、叉角羚名额先扣非居民土地主许可，再 60% 给 regular、40% 给 special。Special 每张多付：马鹿 $1,258（$1,950，含钓鱼）、鹿 $826（$1,200）、叉角羚 $874（$1,200）；regular 分别 $692 / $374 / $326。两个抽签分开、积分通用；申请后不能改。\n- **积分**：非居民马鹿、鹿、叉角羚、驼鹿、全价大角羊有偏好积分；至少 75% 名额从最高积分往下发（只看第一志愿），最多 25% 在积分轮没中的人中纯随机抽（积分不加成，第二、三志愿也在这一轮）。雪羊、野牛、母大角羊和减价许可没有积分。\n- **2027 年新**：申请马鹿、鹿、叉角羚时可勾积分选项，没中从退款扣 $75；不勾就在 7 月 1 日–11 月 1 日另买 $75（2026 年分别是 $52 / $41 / $31）。驼鹿 / 大角羊积分 $150。\n- **一般季（region general）**：非居民的一般季鹿和马鹿许可不是直接买，而是按区域限量抽签（鹿 17 个区域、马鹿 Eastern / Southern / Western 3 个区域，2026 年合计 10,175 和 4,825 张），中签后只在法规为该区域列出的猎区有效（区域里只发限量许可的猎区不能用）。\n- **申请期（2027）**：马鹿 1 月 4 日–2 月 1 日；驼鹿、大角羊、雪羊 1 月 4 日–4 月 30 日（野牛 3 月 1 日起）；鹿和叉角羚 1 月 4 日–6 月 1 日。剩余许可抽签 6 月 21–25 日，7 月 15 日起先到先得。\n- **不用抽签**：黑熊（$373）、美洲狮（$373）、灰狼（战利品区，$187）许可直接买；一般季火鸡（$74）直接买；鸟类 / 小型猎物执照 $74（日执照 $22）。\n- **荒野区要向导**（见下条）；**最低年龄**：猎大型和战利品动物须当年 12 月 31 日前满 12 岁（11 岁可申请），野牛须 9 月 15 日前满 14 岁。",
+      "url": "https://wgfd.wyo.gov/media/34444/download?inline"
+    },
+    {
+      "id": "wilderness-guide",
+      "titleZh": "非居民进荒野区须有向导",
+      "essential": true,
+      "summaryZh": "非居民在联邦或州指定的荒野区（wilderness）猎任何大型或战利品动物，须有持证职业向导或居民向导陪同，每名向导最多带 2 名非居民。",
+      "bodyZh": "- W.S. 23-2-401(a) 原文：「No nonresident shall hunt big or trophy game animals on any designated wilderness area … unless accompanied by a licensed professional guide or a resident guide. There shall be at least one (1) licensed professional guide or resident guide accompanying each two (2) nonresident hunters.」\n- 适用于大型猎物（叉角羚、大角羊、鹿、马鹿、驼鹿、雪羊）和战利品动物（黑熊、美洲狮、战利品区的灰狼）；WGFD FAQ 说明只针对大型和战利品动物，鸟、小型猎物和掠食动物不适用。\n- **居民向导**：持有效大型或战利品动物许可的居民，在带非居民进荒野区前须到总部或地区办事处免费办居民向导执照；每位居民向导每年在荒野区最多带 2 名猎人。职业向导须持怀俄明 Board of Outfitters and Professional Guides 的执照。\n- 西北部很多驼鹿、大角羊、雪羊、马鹿和熊的猎区包含联邦荒野区；猎区边界和荒野区边界不一致，进山前须自己用 USFS 地图核对。\n- 在荒野区猎到灰狼、美洲狮或黑熊时，登记时限另有放宽（例如狼：走出荒野区后 72 小时内或猎到后 10 天内，以先到者为准）。",
+      "url": "https://wyoleg.gov/statutes/compress/title23.pdf"
+    },
+    {
+      "id": "waiting-periods",
+      "titleZh": "终身一次和 5 年等待期（驼鹿、大角羊、雪羊、野牛）",
+      "essential": true,
+      "summaryZh": "any / antlered 驼鹿、全价公大角羊、雪羊 Type 1 / 2、any 野牛终身一次；无角驼鹿、母 / 幼野牛、母大角羊抽中后 5 年不能再报。",
+      "bodyZh": "- **法律**（W.S. 23-1-703(c)）：2022 年 7 月 1 日起取得灰熊、雪羊、any / antlered 驼鹿、any ram 或 any 大角羊、any 野牛许可的人，以后终身不能再取得同类许可。\n- **驼鹿**：Type 1（any / antlered）终身一次；Type 4（antlerless）抽中后 5 年内不能申请或取得任何驼鹿许可，也不能买驼鹿积分（手册例子：2020 年中 Type 4，2025 年才能再报）。\n- **大角羊**：Type 1 / 2 全价公羊许可终身一次（手册：「If you drew a bighorn sheep license after 2017, you may not apply again」）；母羊 / 羊羔（Type 6 / 7）不用积分，抽中后 5 年不能再报。\n- **雪羊**：Type 1 / 2 终身一次（1995 年后抽中过的不能再报）；2019 年起取得过 Type 1 / 2 的人仍可报 Type A。\n- **野牛**：any 野牛（Type 1）终身一次（2017–2021 年抽中但没猎到的保留资格）；母 / 幼野牛（Type 4）抽中后 5 年不能再报。\n- **例外**：Super Tag / Trifecta 和 Governor 许可不受终身一次限制，也不清零积分。\n- **每年 1 张**：每个大型 / 战利品物种每年只能申请或取得 1 张许可，例外见积分说明里的「每年能有几张」。",
+      "url": "https://wgfd.wyo.gov/media/34444/download?inline"
+    },
+    {
+      "id": "refunds-reservation",
+      "titleZh": "撤回、退款和保留许可",
+      "summaryZh": "申请可在截止日前撤回（结果出来后才退款）；许可原则上不退、不能转让，正当理由退回时恢复积分，选择「保留到下一年」不恢复积分。",
+      "bodyZh": "- **撤回 / 修改**：在各物种的修改截止日前可在网上改猎区和类型或撤回申请；不能在 regular / special、全价 / 减价之间改；组队申请只能由组织者改；Super Tag 和只买积分不能撤回。撤回的许可费在抽签后才退，申请费不退。\n- **许可不能转让**（WGFD FAQ：「Wyoming regulation specifically prohibits the transfer of licenses from one individual to another」）；用不上可以捐给残障退伍军人计划。\n- **正当理由退回**（Chapter 44 Sec 21：伤病、死亡、服役等）：退款并恢复用掉的积分；须在规定期限内交书面申请和证明（多数许可在猎季结束后 / 当年 12 月 31 日前）。\n- **保留许可（reservation）**：可以把许可保留到下一年用，但不恢复积分，下一年不能再申请该物种的全价许可，另收 $10。",
+      "url": "https://wgfd.wyo.gov/media/34010/download?inline"
+    },
+    {
+      "id": "hunter-education",
+      "titleZh": "猎人教育和最低年龄",
+      "summaryZh": "1966 年 1 月 1 日及以后出生、用枪打猎的人须带猎人教育证明（别州的证书也认）；没有的可申请一年的临时豁免跟导师打猎。",
+      "bodyZh": "- W.S. 23-2-106：1966 年 1 月 1 日或以后出生的人，在自家土地以外用枪猎取任何野生动物，须持猎人安全证书；其他州或省的证书都认。射箭猎不需要（法律只管枪）。\n- **临时豁免（Hunter Education Temporary Exception）**：没上过课的人可在网上申请，有效 1 年，须由 18 岁以上、持猎人教育证书和当年怀俄明狩猎许可的导师在视线和声音范围内全程陪同；猎大型和战利品动物至少 12 岁。只适用于怀俄明。\n- **Grand Teton National Park（马鹿 75 区）**：不论年龄都须有猎人教育证书，导师计划和豁免都不适用。\n- **年龄**：猎大型和战利品动物须当年 12 月 31 日前满 12 岁（11 岁可以申请）；14 岁以下须由成年人陪同，陪同的人须有猎人教育证书或近 5 年内有过怀俄明大型猎物许可（W.S. 23-2-102）；野牛须申请当年 9 月 15 日前满 14 岁。青少年价适用于申请时未满 18 岁的人。",
+      "url": "https://wgfd.wyo.gov/news-events/those-without-hunter-education-can-still-hunt-fall"
+    },
+    {
+      "id": "hunter-orange",
+      "titleZh": "荧光橙 / 荧光粉衣物",
+      "summaryZh": "大型和战利品动物的正规猎季（含限量前装枪季）须穿至少一件荧光橙或荧光粉外衣；特别射箭季和 Type 9 射箭季豁免。",
+      "bodyZh": "- ADE 手册：「All persons hunting big or trophy game during an open regular season, shall wear in a visible manner one (1) or more exterior garments of a fluorescent orange or fluorescent pink color」，帽子、衬衫、夹克、外套、背心或毛衣都行，荧光橙 / 粉迷彩也合法。\n- 限量前装枪季同样要穿；用弓或十字弓在特别射箭季或只限射箭的 Type 9 季打猎的人豁免。\n- 野牛猎人也须穿。在栖息地管理区（WHMA）和 Glendo 一带猎雉鸡也须穿一件荧光橙或粉外衣。\n- 用拴绳追踪犬找伤猎物的人也须穿。",
+      "url": "https://wgfd.wyo.gov/media/33850/download?inline"
+    },
+    {
+      "id": "cwd-carcass",
+      "titleZh": "CWD 和胴体运输（带回加州前必读）",
+      "summaryZh": "整只鹿、马鹿、驼鹿胴体不能运出怀俄明；只能带去骨肉（不带脊椎和头）、清理过的头骨 / 角、牙、皮和成品标本。部分猎区强制交 CWD 样本。",
+      "bodyZh": "- **出州**：只能带「edible portions with no part of the spinal column or head; cleaned hide without the head; skull or skull plate or antlers that have been cleaned of all meat and brain tissue; teeth; or finished taxidermy mounts」；「Whole deer, elk and moose carcasses shall not be transported out of Wyoming.」\n- **州内**：带头和脊椎的胴体只能运到营地、私人住所、标本师、加工厂或 CWD 采样点，头和脊椎须留在猎杀地点或扔到怀俄明的认可垃圾场 / 焚化炉。\n- **强制采样**：WGFD 可指定猎区强制交 CWD 样本（2026 年部分鹿猎区，例如 15、34、61、74–77、87 区）；不交违法。2026 年 12 月 WGFD 还公布在新的驼鹿和马鹿猎区检出 CWD。\n- **外州猎物进怀俄明**：须直接运到私人住所、标本师、加工厂或采样点。\n- 带回加州还要遵守加州自己的入境规定，本站没有核对加州条文，以 CDFW 为准。\n- **出州数量**：非本人随身带着许可和胴体券时，每只大型 / 战利品动物最多 25 磅，除非是非食用的战利品部分或由非居民合法猎得并挂了州际猎物标签（$8）。",
+      "url": "https://wgfd.wyo.gov/media/33850/download?inline"
+    },
+    {
+      "id": "reporting-registration",
+      "titleZh": "收获调查和强制登记",
+      "summaryZh": "鹿、马鹿、叉角羚等的收获调查是抽样问卷（WGFD 请求作答）；大角羊 / 雪羊角、黑熊、美洲狮、灰狼、bobcat 和野牛有强制登记或报告时限。",
+      "bodyZh": "- **收获调查**：「Each year the Department and its contractors send harvest survey questionnaires to a sample of sportspersons」——不是所有人都要报，但收到的请务必回（没猎到也要回）。\n- **大角羊、雪羊**：猎到后 15 天内把连着头骨板的角交 WGFD 办事处登记（工作日 8:00–17:00），大角羊角还要打金属塞（plug）。\n- **黑熊、美洲狮**：72 小时内把皮和头骨交 WGFD 登记（荒野区另有放宽）；美洲狮 1 区须 24 小时内电话报告。\n- **灰狼（战利品区）**：24 小时内打 1-800-264-1280 报告或交验，72 小时内交皮和头骨登记；**掠食区**猎到的狼须 10 天内向 WGFD 报告（不用许可，但要报）。\n- **野牛**：72 小时内交狩猎信息卡（hunter information card）。**Bobcat**：须登记并挂标签。\n- **灰熊**：任何灰熊死亡须立即报告 1-877-WGFD-TIP。\n- 胴体券（carcass coupon）须在离开猎杀地点前签名、撕日期并挂上；土地主许可的土地主券须交给土地主。",
+      "url": "https://wgfd.wyo.gov/media/33850/download?inline"
+    },
+    {
+      "id": "technology-methods",
+      "titleZh": "技术和方法限制",
+      "summaryZh": "8 月 1 日–次年 1 月 31 日不能用飞行器（含无人机）为猎取大型猎物侦察；禁止用热成像 / 红外和实时视频设备找猎物；能远程传图的蜂窝 / Wi-Fi 相机不能用于猎取；只有美洲狮能用猎犬。",
+      "bodyZh": "- 飞行器（aircraft，包括无人机 UAV）：「Use any aircraft with the intent to spot, locate and aid in the taking of any big game animal from August 1 through January 31 of the following calendar year」违法；战利品动物在任何开放猎季都不能用飞行器侦察。\n- 禁止用装在枪 / 弓上的热成像或红外设备，也禁止用实时视频、热成像、红外等可见光以外的成像设备来「spot, locate and aid in the taking」大型、战利品动物或野牛。\n- 只能存储在机内、不能通过蜂窝或 Wi-Fi 远程传图的猎物相机可以用。\n- **猎犬**：大型和战利品动物都不能用狗猎，**美洲狮除外**；猎熊不能用狗。伤猎物可在 72 小时内用 1 条拴绳（最长 50 英尺）的追血犬追踪，追踪的人须穿荧光橙 / 粉。\n- 公共道路上或从公共道路射击违法（包括郊狼和草原犬鼠）。",
+      "url": "https://wgfd.wyo.gov/media/33850/download?inline"
+    },
+    {
+      "id": "trophy-game-wolf-grizzly",
+      "titleZh": "战利品动物：灰狼两种身份、灰熊禁猎",
+      "summaryZh": "西北部狼战利品区（1–14 区）猎狼须许可、按死亡上限关季；州内其他地方狼是掠食动物，全年不用许可但 10 天内须报告。灰熊没有猎季。",
+      "bodyZh": "- **战利品动物**（W.S. 23-1-101）：黑熊、灰熊、美洲狮，以及法定战利品区内的灰狼。\n- **狼战利品区**：西北角 Yellowstone 国家公园周围（东界大致沿 WY-120 和 Greybull River、Shoshone 国家森林和 Wind River Reservation 边界，南到 Boulder Creek、Hoback 和 Jackson 一带，西到爱达荷州界）的 1–14 区，2026 年 9 月 15 日（12 区 10 月 15 日）–12 月 31 日，每区死亡上限 1–6 头，达到就关；须狼许可（居民 $21、非居民 $187，每人每年最多 2 张）。\n- **季节性战利品区（12 区，Alpine）**：10 月 15 日到次年 2 月底算战利品动物，3 月 1 日–10 月 14 日算掠食动物、不用许可。\n- **掠食区**：州内其余地方（Yellowstone 国家公园、Grand Teton、National Elk Refuge 和 Wind River Reservation 除外）狼是掠食动物，不用许可、不限季节和数量，但须在 10 天内向 WGFD 报告。\n- **灰熊**：Chapter 44：「No licenses shall be issued for this species until such time as the Commission may establish an open grizzly bear hunting season.」灰熊在西北部 Bridger-Teton、Shoshone、Caribou-Targhee 国家森林一带常见；WGFD 建议带防熊喷雾，Grand Teton 75 区和 79 区的马鹿猎人必须带。猎熊前须分清黑熊和灰熊，用过诱饵的灰熊出没时该诱饵点当季关闭。",
+      "url": "https://wgfd.wyo.gov/media/34011/download?inline"
+    },
+    {
+      "id": "federal-lands",
+      "titleZh": "国家公园、保护区和保留地",
+      "summaryZh": "Grand Teton（马鹿 75 区）和 National Elk Refuge（77 区）须另有许可和特别规定；Yellowstone 禁猎；Wind River Reservation 只有非原住民所有的私有地能用州许可。",
+      "bodyZh": "- **Grand Teton National Park（马鹿 75 区）**：每人最多 1 头马鹿；不论年龄须有猎人教育证书；须公园许可和 Elk Special Management Permit；须带防熊喷雾；部分道路和建筑周边关闭。\n- **National Elk Refuge（马鹿 77 区、野牛 2 区）**：须保护区许可；马鹿猎季第一周后未用的马鹿许可可参加 77 区许可抽签；中签的野牛猎人可通过 Access Yes 页面申请保护区野牛许可。\n- **Yellowstone National Park** 不能打猎；John D. Rockefeller Jr. Memorial Parkway 的狼 6 区部分关闭。\n- **Wind River Reservation**：只有非原住民所有、有完整产权的土地（non-Indian owned fee title lands）能用州许可；土地性质复杂，须自己查清。\n- **私人土地**：须先取得许可；Access Yes Walk-In 和 Hunter Management Area 只在规定物种和日期开放。怀俄明是 Wildlife Violator Compact 成员，在怀俄明被吊销的狩猎资格会通报加州。",
+      "url": "https://wgfd.wyo.gov/media/33850/download?inline"
+    },
+    {
+      "id": "small-game-migratory",
+      "titleZh": "鸟类和小型猎物：执照、印花和 HIP",
+      "summaryZh": "须鸟类 / 小型猎物执照（非居民 12 个月 $74、日执照 $22）和保育印花；候鸟另须怀俄明 HIP，16 岁以上猎鸭雁须联邦鸭票；只能用无毒弹猎水禽。",
+      "bodyZh": "- **执照**：非居民 12 个月鸟类 / 小型猎物执照 $74（18 岁以下 $40）、日执照 $22；居民 $27（只猎鸟或只猎小型猎物 $16）、日执照 $9。日执照不用保育印花。\n- **候鸟**：猎鸽、鸭、雁、秋沙鸭、骨顶鸡、秧鸡、鹤、沙锥须有怀俄明 HIP 许可（只能在 WGFD 网站办，6 月 30 日到期）；16 岁以上猎鸭、雁、秋沙鸭须带联邦鸭票。猎鸭、雁、秋沙鸭、骨顶鸡只能用无毒弹；霰弹枪最多装 3 发（光雁保护令季除外）。\n- **沙丘鹤**：任何年龄都须有对应猎区的许可；1–6、8 区限量抽签（每人每年 1 张），7 区（东部 8 县）一般许可 8 月 1 日起网上领、不限量。\n- **艾草松鸡**须免费许可；**雉鸡**在部分管理区须 $15.50 特别管理许可。\n- **受保护**：黑嘴天鹅（trumpeter swan）、渡鸦和所有猛禽、鸣禽受保护；怀俄明没有天鹅猎季。\n- **14 岁以下**未取得猎人安全证书的，可在成人陪同下猎小型猎物和鸟。",
+      "url": "https://wgfd.wyo.gov/media/33960/download?inline"
+    },
+    {
+      "id": "predators-nongame",
+      "titleZh": "掠食动物和非猎物动物（郊狼、草原犬鼠等）",
+      "summaryZh": "郊狼、长耳大野兔、豪猪、浣熊、赤狐、臭鼬和掠食区的狼不用许可、不限量；草原犬鼠是非猎物动物，同样不用许可；但用枪仍须猎人教育证明，不能从公共道路上射击。",
+      "bodyZh": "- **掠食动物**（W.S. 23-1-101）：「Coyote, jackrabbit, porcupine, raccoon, red fox, skunk or stray cat」，加上战利品区以外的灰狼。WGFD FAQ：「There are no license requirements or stamps required to hunt coyotes in Wyoming. There are no bag limits. The only restriction on taking coyotes is that you cannot shoot a coyote from any public road.」\n- **草原犬鼠**：WGFD FAQ：「Prairie dogs are defined as non-game animals. There are no license requirements or stamps required to shoot prairie dogs. There are no bag limits. It is illegal to shoot prairie dogs from any public road.」\n- **Chapter 52 不用许可可猎取**（个人使用，皮可卖）：least chipmunk、黄腹旱獭、几种鼠、北美负鼠、北方囊鼠、浓尾林鼠、草甸田鼠，以及州指定害兽（如草原犬鼠和怀俄明地松鼠）；灰斑鸠、外来鸟类和疣鼻天鹅（只限个人使用）。其他非猎物动物不在名单上的，须科研 / 教育许可。\n- **两爬**：除名单上的少数物种（如侏儒褪色响尾蛇、北方刺鳖、华丽箱龟、西部蟾蜍）外，可无许可个人猎取；牛蛙须当场处死、不能活体持有。\n- 用枪的人仍须有猎人教育证明（1966 年后出生）；在私人土地须取得许可。",
+      "url": "https://wgfd.wyo.gov/hunting-trapping/hunting-trapping-frequently-asked-questions"
+    },
+    {
+      "id": "prohibited-species",
+      "titleZh": "禁猎和受保护物种",
+      "summaryZh": "灰熊（没有猎季）、加拿大猞猁、狼獾、渔貂、黑足雪貂、鼠兔是受保护动物；灰狐、敏狐、水獭没有猎季（误捕须报告）；没有天鹅、鹌鹑和雷鸟猎季。",
+      "bodyZh": "- **受保护动物**（W.S. 23-1-101(a)(ix)）：「black-footed ferret, fisher, lynx, pika or wolverine」。\n- **灰熊**：法律上是战利品动物，但委员会没开猎季，不发许可；联邦也列为受威胁物种。\n- **灰狐、敏狐、水獭**（Chapter 52）：不在任何猎季里；误捕或致伤须尽快通知 WGFD 执法人员，水獭胴体须上交，灰狐 / 敏狐的皮经许可并挂免费标签后才能保留。\n- **鸟类**：黑嘴天鹅受保护，也没有其他天鹅猎季；渡鸦、猛禽、鸣禽受保护。怀俄明法律把鹌鹑和雷鸟列为猎鸟，但 2026 年 Chapter 11 没有为它们设猎季。\n- **两爬**：Chapter 52 名单上的物种（如北方刺鳖、华丽箱龟、侏儒褪色响尾蛇）只能凭科研 / 教育许可采集。",
+      "url": "https://wyoleg.gov/statutes/compress/title23.pdf"
+    },
+    {
+      "id": "nonresident-tips",
+      "titleZh": "给加州非居民的提示",
+      "summaryZh": "先定目标物种和是否值得付 special；马鹿 2 月 1 日、驼鹿 / 大角羊 / 雪羊 4 月 30 日、鹿和叉角羚 6 月 1 日截止；不抽中也可以从退款里扣积分；进荒野区须向导。",
+      "bodyZh": "- **时间线（2027）**：1 月 4 日开放 → 2 月 1 日非居民马鹿截止 → 4 月 30 日驼鹿 / 大角羊 / 雪羊 / 野牛截止 → 5 月 1 日最终季节公布 → 5 月 20 日马鹿和终身一次物种结果 → 6 月 1 日鹿 / 叉角羚截止 → 6 月 17 日结果 → 6 月 21–25 日剩余许可抽签 → 7 月 15 日先到先得 → 7 月 1 日–11 月 1 日只买积分。\n- **钱要先付**：申请时整笔许可费都会先扣（例如非居民驼鹿 $2,767、大角羊 $3,017、special 马鹿 $1,965），结果出来才退；要准备足够的信用卡额度。\n- **攒分策略**（手册原话）：「to maintain your preference points, do not apply for an easy-to-draw area as your first choice」——第一志愿填难抽的猎区，第二、三志愿填往年随机轮中签率高的猎区，这样既能打猎又不清零积分。\n- **好抽的选择**：叉角羚和鹿的很多猎区、非居民一般季区域许可、减价母鹿 / 母马鹿许可、剩余许可（7 月 15 日起先到先得）；黑熊、美洲狮直接买。\n- **荒野区**：西北部很多驼鹿、大角羊、雪羊、马鹿猎区包含荒野区，非居民须请持证向导或带一名持居民向导执照的怀俄明居民（每人最多带 2 名非居民）。\n- **带肉回加州**：只能带去骨肉、清理过的头骨 / 角、皮和成品标本（CWD 规定）；自己带着许可和胴体券开车回家不需要州际标签，托运或交别人带要挂 $8 州际猎物标签。\n- **钓鱼**：非居民全价马鹿许可含钓鱼权（许可 6 月寄到后生效），其他许可不含。",
+      "url": "https://wgfd.wyo.gov/media/34444/download?inline"
+    }
+  ],
+  "sources": [
+    {
+      "label": "WGFD Commission Regulation Chapter 44：Issuance of Licenses, Permits, Stamps, Tags, Preference Points and Competitive Raffle Chances（2026 年 7 月版；名额分配 Sec 4、Governor / Commissioner 许可 Sec 10–11、组队 Sec 16、申请期 Sec 18、偏好积分 Sec 19、剩余许可抽签 Sec 20、退款与保留 Sec 21、积分费 Sec 19）",
+      "url": "https://wgfd.wyo.gov/media/34010/download?inline",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "WGFD 2027 Hunting License Application Information（新变化与剩余许可 p.1、申请期和金额 p.2–4、土地主许可与「每年 1 张」p.5、各物种 p.6–11、偏好积分 p.12–13、Super Tag p.14、最低年龄 p.14、居民资格 p.15、特别射箭季 p.16、网上申请与组队 p.17–21）",
+      "url": "https://wgfd.wyo.gov/media/34444/download?inline",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "WGFD Application Dates & Deadlines 页面（现在显示 2027 年日期）",
+      "url": "https://wgfd.wyo.gov/licenses-applications/application-dates-deadlines",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "WGFD Application Dates & Deadlines 页面 2026 年版（Internet Archive 2026-02-04 存档）",
+      "url": "https://web.archive.org/web/20260204111025/https://wgfd.wyo.gov/licenses-applications/application-dates-deadlines",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "WGFD License Fee List（各类执照、许可、积分、印花价格）",
+      "url": "https://wgfd.wyo.gov/licenses-applications/license-fee-list",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "WGFD Preference Points 页面",
+      "url": "https://wgfd.wyo.gov/hunting-trapping/preference-points",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "WGFD Application Process 页面（regular / special、志愿、组队、修改与撤回）",
+      "url": "https://wgfd.wyo.gov/licenses-applications/application-process",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "WGFD Draw Results & Odds（2026 年各物种抽签报告 PDF）",
+      "url": "https://wgfd.wyo.gov/licenses-applications/draw-results-odds",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "WGFD Leftover Licenses 页面",
+      "url": "https://wgfd.wyo.gov/licenses-applications/leftover-licenses",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "WGFD 2026 Antelope, Deer and Elk Hunting Regulations（一般规定 p.4–16：CWD 与胴体运输 p.7–8、橙色衣物 / 向导 p.9、收获调查 p.9、出州运输与州际标签 p.12–13、技术与追踪犬 p.14、Wind River Reservation p.14；非居民一般季鹿区域 Chapter 6 Sec 6；非居民一般季马鹿区域、Elk Special Management Permit、Grand Teton / National Elk Refuge Chapter 7 Sec 6–8）",
+      "url": "https://wgfd.wyo.gov/media/33850/download?inline",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "WGFD Commission Regulation Chapter 2：General Hunting Regulation",
+      "url": "https://wgfd.wyo.gov/media/33692/download?inline",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "WGFD Commission Regulation Chapter 8：Moose Hunting Seasons（2026）",
+      "url": "https://wgfd.wyo.gov/media/33696/download?inline",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "WGFD Commission Regulation Chapter 9：Bighorn Sheep and Mountain Goat Hunting Seasons（2026）",
+      "url": "https://wgfd.wyo.gov/media/33697/download?inline",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "WGFD Commission Regulation Chapter 15：Wild Bison Recreational Hunting Season（2026）",
+      "url": "https://wgfd.wyo.gov/media/33700/download?inline",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "WGFD 2026 Black Bear Regulations（费用、诱饵、灰熊注意事项、猎区与季节 Sec 9、灰熊死亡报告 Sec 11）",
+      "url": "https://wgfd.wyo.gov/media/33578/download?inline",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "WGFD 2026 Mountain Lion Regulations（费用、居民追猎季、用犬、减价许可、登记）",
+      "url": "https://wgfd.wyo.gov/media/34092/download?inline",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "WGFD Commission Regulation Chapter 47：Gray Wolf Hunting Seasons（2026）",
+      "url": "https://wgfd.wyo.gov/media/34011/download?inline",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "WGFD Commission Regulation Chapter 68：Grizzly Bear Hunting Seasons",
+      "url": "https://wgfd.wyo.gov/media/29261/download?inline",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "WGFD 2026 Game Bird & Small Game Regulations（费用 p.3、乌鸦季 p.6、鸭票 / HIP p.6–8、受保护鸟类 / 艾草松鸡许可 p.9、高地鸟与小型猎物 Chapter 11、候鸟 Chapter 14、火鸡 Chapter 20）",
+      "url": "https://wgfd.wyo.gov/media/33960/download?inline",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "WGFD Commission Regulation Chapter 11：Upland Game Bird and Small Game Hunting Seasons（2026）",
+      "url": "https://wgfd.wyo.gov/media/33698/download?inline",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "WGFD Commission Regulation Chapter 14：Migratory Game Bird Hunting Seasons（2026–27）",
+      "url": "https://wgfd.wyo.gov/media/33699/download?inline",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "WGFD Commission Regulation Chapter 20：Wild Turkey Hunting Seasons（2026 秋季 / 2027 春季）",
+      "url": "https://wgfd.wyo.gov/media/33701/download?inline",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "WGFD 2026/27 Furbearing Animal Hunting or Trapping Regulations（费用、保育印花豁免、非居民诱捕执照、各物种季节）",
+      "url": "https://wgfd.wyo.gov/media/34090/download?inline",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "WGFD Commission Regulation Chapter 52：Nongame Wildlife（灰狐 / 敏狐 / 水獭误捕 Sec 5、两爬 Sec 7、鸟类与乌鸦季 Sec 8、哺乳动物 Sec 10）",
+      "url": "https://wgfd.wyo.gov/media/33031/download?inline",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "WGFD Hunting FAQ（郊狼、草原犬鼠、猎人教育等）",
+      "url": "https://wgfd.wyo.gov/hunting-trapping/hunting-trapping-frequently-asked-questions",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "WGFD 新闻 2026-10-19：Those without hunter education can still hunt this fall（猎人教育临时豁免）",
+      "url": "https://wgfd.wyo.gov/news-events/those-without-hunter-education-can-still-hunt-fall",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "WGFD 新闻 2026-11-17：Game and Fish proposes multiyear season-setting structure",
+      "url": "https://wgfd.wyo.gov/news-events/game-and-fish-proposes-multiyear-season-setting-structure",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "Wyoming Statutes Title 23 Game and Fish（23-1-101 定义、23-1-703 驼鹿 / 大角羊 / 雪羊 / 野牛 / 灰熊许可、23-2-101 费用与 special 许可、23-2-106 猎人教育、23-2-107 野牛、23-2-306 保育印花、23-2-401 荒野向导）",
+      "url": "https://wyoleg.gov/statutes/compress/title23.pdf",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "verifiedAt": "2026-12-19"
+}

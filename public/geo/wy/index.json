@@ -1,0 +1,2053 @@
+{
+  "mapNoteZh": "地图边界来自怀俄明州狩猎与渔业局（WGFD）在 ArcGIS Online 上公开发布的猎区（hunt area）GIS 数据。每个物种有自己的一套猎区编号，用 WGFD 法规里印的号码表示（不补零），例如马鹿 7 号区 = Laramie Peak、鹿 7 号区 = South Osage；编号和名称已与 2026 年委员会法规里的猎区描述逐一核对。为了加载快做了简化：只删减了多余的点，相邻猎区共用的边界简化后仍完全重合，没有挪动边界（鹿、马鹿、叉角羚与原图最多差约 46 米，其他物种约 14 米，小猎区按比例更精细）。部分物种的数据年份较早（野牛 2016、灰狼 2018、黑熊 2020、雪羊 2021、美洲狮 2022、驼鹿和大角羊 2023），仍是 WGFD 现在发布的版本。“只在私有土地有效”“国家森林以外有效”、按县限定等限制地图画不出来，地图只画整个猎区；2026 年关闭的猎区（法规写 Closed）也照样画出。灰狼只画狩猎类（trophy game）管理区内的猎区，州内其余地区的狼属于有害动物，不分猎区。WGFD 的猎区数据按 1:100,000 比例绘制，仅供参考，以法规里的文字描述为准。",
+  "layers": [
+    {
+      "layer": "deer-areas",
+      "nameZh": "鹿猎区（Deer Hunt Area，骡鹿和白尾鹿共用）",
+      "file": "deer-areas.geojson",
+      "source": {
+        "label": "WGFD (Wyoming Game and Fish Department) GIS: Deer Hunt Areas, ArcGIS Online item 0a8fd0553990444b8e07463ab511c062",
+        "url": "https://services6.arcgis.com/cWzdqIyxbijuhPLw/arcgis/rest/services/DeerHuntAreas/FeatureServer/3",
+        "accessed": "2026-12-19"
+      },
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Crook"
+        },
+        {
+          "zoneId": "2",
+          "name": "Bearlodge"
+        },
+        {
+          "zoneId": "3",
+          "name": "Keyhole"
+        },
+        {
+          "zoneId": "4",
+          "name": "Sand Creek"
+        },
+        {
+          "zoneId": "5",
+          "name": "Inyan Kara"
+        },
+        {
+          "zoneId": "6",
+          "name": "Skull Creek"
+        },
+        {
+          "zoneId": "7",
+          "name": "South Osage"
+        },
+        {
+          "zoneId": "8",
+          "name": "Upton-Four Horse"
+        },
+        {
+          "zoneId": "9",
+          "name": "Blacktail Creek"
+        },
+        {
+          "zoneId": "10",
+          "name": "Rochelle Hills"
+        },
+        {
+          "zoneId": "11",
+          "name": "Mule Creek"
+        },
+        {
+          "zoneId": "12",
+          "name": "Hat Creek"
+        },
+        {
+          "zoneId": "13",
+          "name": "Lusk"
+        },
+        {
+          "zoneId": "14",
+          "name": "Twenty Mile"
+        },
+        {
+          "zoneId": "15",
+          "name": "Southeast Wyoming"
+        },
+        {
+          "zoneId": "17",
+          "name": "Northwest Gillette"
+        },
+        {
+          "zoneId": "18",
+          "name": "Campbell"
+        },
+        {
+          "zoneId": "19",
+          "name": "Pumpkin Buttes"
+        },
+        {
+          "zoneId": "21",
+          "name": "Thunder Basin"
+        },
+        {
+          "zoneId": "22",
+          "name": "Douglas"
+        },
+        {
+          "zoneId": "23",
+          "name": "Clearmont"
+        },
+        {
+          "zoneId": "24",
+          "name": "Sheridan"
+        },
+        {
+          "zoneId": "25",
+          "name": "Tongue-Goose"
+        },
+        {
+          "zoneId": "26",
+          "name": "Ucross"
+        },
+        {
+          "zoneId": "27",
+          "name": "Buffalo"
+        },
+        {
+          "zoneId": "28",
+          "name": "Hunter Mesa"
+        },
+        {
+          "zoneId": "29",
+          "name": "Johnson"
+        },
+        {
+          "zoneId": "30",
+          "name": "Upper Powder River"
+        },
+        {
+          "zoneId": "31",
+          "name": "Salt Creek"
+        },
+        {
+          "zoneId": "32",
+          "name": "Beartrap Creek"
+        },
+        {
+          "zoneId": "33",
+          "name": "Red Fork"
+        },
+        {
+          "zoneId": "34",
+          "name": "Natrona"
+        },
+        {
+          "zoneId": "35",
+          "name": "Upper Nowood"
+        },
+        {
+          "zoneId": "36",
+          "name": "Badwater"
+        },
+        {
+          "zoneId": "37",
+          "name": "Copper Mountain"
+        },
+        {
+          "zoneId": "39",
+          "name": "Bates Creek"
+        },
+        {
+          "zoneId": "40",
+          "name": "Buffalo Creek"
+        },
+        {
+          "zoneId": "41",
+          "name": "Lower Nowood"
+        },
+        {
+          "zoneId": "46",
+          "name": "Cloud Peak"
+        },
+        {
+          "zoneId": "47",
+          "name": "Webber Canyon"
+        },
+        {
+          "zoneId": "50",
+          "name": "Upper Shell-Beaver Creek"
+        },
+        {
+          "zoneId": "51",
+          "name": "Beaver Creek"
+        },
+        {
+          "zoneId": "52",
+          "name": "Crystal Creek"
+        },
+        {
+          "zoneId": "53",
+          "name": "Devils Canyon"
+        },
+        {
+          "zoneId": "59",
+          "name": "South Laramie Mountains"
+        },
+        {
+          "zoneId": "60",
+          "name": "Pole Mountain"
+        },
+        {
+          "zoneId": "61",
+          "name": "Harriman"
+        },
+        {
+          "zoneId": "64",
+          "name": "Laramie Peak"
+        },
+        {
+          "zoneId": "65",
+          "name": "South Converse"
+        },
+        {
+          "zoneId": "66",
+          "name": "Bates Hole-Hat Six"
+        },
+        {
+          "zoneId": "67",
+          "name": "Casper Mountain"
+        },
+        {
+          "zoneId": "70",
+          "name": "Shirley Mountain"
+        },
+        {
+          "zoneId": "74",
+          "name": "Kyle"
+        },
+        {
+          "zoneId": "75",
+          "name": "Four Mile"
+        },
+        {
+          "zoneId": "76",
+          "name": "Sheep Mountain"
+        },
+        {
+          "zoneId": "77",
+          "name": "Boulder Ridge"
+        },
+        {
+          "zoneId": "78",
+          "name": "French Creek"
+        },
+        {
+          "zoneId": "79",
+          "name": "Kennaday Peak"
+        },
+        {
+          "zoneId": "80",
+          "name": "Spring Creek"
+        },
+        {
+          "zoneId": "81",
+          "name": "Blackhall"
+        },
+        {
+          "zoneId": "82",
+          "name": "Baggs"
+        },
+        {
+          "zoneId": "84",
+          "name": "Atlantic Rim"
+        },
+        {
+          "zoneId": "87",
+          "name": "Ferris"
+        },
+        {
+          "zoneId": "88",
+          "name": "Kendrick"
+        },
+        {
+          "zoneId": "89",
+          "name": "Rattlesnake"
+        },
+        {
+          "zoneId": "90",
+          "name": "Muskrat"
+        },
+        {
+          "zoneId": "92",
+          "name": "South Wind River"
+        },
+        {
+          "zoneId": "94",
+          "name": "Twin Creek"
+        },
+        {
+          "zoneId": "96",
+          "name": "Green Mountain"
+        },
+        {
+          "zoneId": "97",
+          "name": "Sweetwater Rocks"
+        },
+        {
+          "zoneId": "98",
+          "name": "Chain Lakes"
+        },
+        {
+          "zoneId": "100",
+          "name": "South Wamsutter"
+        },
+        {
+          "zoneId": "101",
+          "name": "Black Butte"
+        },
+        {
+          "zoneId": "102",
+          "name": "Aspen Mountain"
+        },
+        {
+          "zoneId": "105",
+          "name": "Beartooth"
+        },
+        {
+          "zoneId": "106",
+          "name": "Crandall-Sunlight"
+        },
+        {
+          "zoneId": "109",
+          "name": "Bald Ridge"
+        },
+        {
+          "zoneId": "110",
+          "name": "Grinnell"
+        },
+        {
+          "zoneId": "111",
+          "name": "Elk Fork"
+        },
+        {
+          "zoneId": "112",
+          "name": "Ishawooa"
+        },
+        {
+          "zoneId": "113",
+          "name": "Boulder"
+        },
+        {
+          "zoneId": "114",
+          "name": "Wall Mountain"
+        },
+        {
+          "zoneId": "115",
+          "name": "Thorofare"
+        },
+        {
+          "zoneId": "116",
+          "name": "Meeteetse"
+        },
+        {
+          "zoneId": "117",
+          "name": "Franc's Peak"
+        },
+        {
+          "zoneId": "118",
+          "name": "Upper Gooseberry Creek"
+        },
+        {
+          "zoneId": "119",
+          "name": "Anchor"
+        },
+        {
+          "zoneId": "120",
+          "name": "Hamilton Dome"
+        },
+        {
+          "zoneId": "121",
+          "name": "Heart Mountain"
+        },
+        {
+          "zoneId": "122",
+          "name": "Shoshone River"
+        },
+        {
+          "zoneId": "123",
+          "name": "Yellowtail"
+        },
+        {
+          "zoneId": "124",
+          "name": "Emblem"
+        },
+        {
+          "zoneId": "125",
+          "name": "Fifteen Mile"
+        },
+        {
+          "zoneId": "127",
+          "name": "Cottonwood"
+        },
+        {
+          "zoneId": "128",
+          "name": "Wind River"
+        },
+        {
+          "zoneId": "130",
+          "name": "Big Sandy"
+        },
+        {
+          "zoneId": "131",
+          "name": "Steamboat"
+        },
+        {
+          "zoneId": "132",
+          "name": "Cedar Mountain"
+        },
+        {
+          "zoneId": "133",
+          "name": "Uinta"
+        },
+        {
+          "zoneId": "134",
+          "name": "Bear River Divide"
+        },
+        {
+          "zoneId": "135",
+          "name": "West Green River"
+        },
+        {
+          "zoneId": "138",
+          "name": "Boulder"
+        },
+        {
+          "zoneId": "139",
+          "name": "Pinedale"
+        },
+        {
+          "zoneId": "140",
+          "name": "New Fork"
+        },
+        {
+          "zoneId": "141",
+          "name": "Green River"
+        },
+        {
+          "zoneId": "142",
+          "name": "Piney-Horse Creek"
+        },
+        {
+          "zoneId": "143",
+          "name": "South Piney"
+        },
+        {
+          "zoneId": "144",
+          "name": "Greys River"
+        },
+        {
+          "zoneId": "145",
+          "name": "Salt River"
+        },
+        {
+          "zoneId": "148",
+          "name": "Teton"
+        },
+        {
+          "zoneId": "149",
+          "name": "Targhee"
+        },
+        {
+          "zoneId": "150",
+          "name": "Wilson"
+        },
+        {
+          "zoneId": "151",
+          "name": "Fall Creek"
+        },
+        {
+          "zoneId": "152",
+          "name": "Lower Hoback"
+        },
+        {
+          "zoneId": "153",
+          "name": "Monument Ridge"
+        },
+        {
+          "zoneId": "154",
+          "name": "Raspberry Ridge"
+        },
+        {
+          "zoneId": "155",
+          "name": "Crystal Peak"
+        },
+        {
+          "zoneId": "156",
+          "name": "Spread Creek"
+        },
+        {
+          "zoneId": "157",
+          "name": "Boysen"
+        },
+        {
+          "zoneId": "160",
+          "name": "Beaver Creek"
+        },
+        {
+          "zoneId": "163",
+          "name": "Middle Fork"
+        },
+        {
+          "zoneId": "164",
+          "name": "Nowater"
+        },
+        {
+          "zoneId": "165",
+          "name": "YU Bench"
+        },
+        {
+          "zoneId": "168",
+          "name": "Medicine Butte"
+        },
+        {
+          "zoneId": "169",
+          "name": "Tisdale Mountain"
+        },
+        {
+          "zoneId": "171",
+          "name": "Crowheart Butte"
+        }
+      ]
+    },
+    {
+      "layer": "elk-areas",
+      "nameZh": "马鹿猎区（Elk Hunt Area）",
+      "file": "elk-areas.geojson",
+      "source": {
+        "label": "WGFD (Wyoming Game and Fish Department) GIS: Elk Hunt Areas, ArcGIS Online item 1cd21d69c98649f782a8d44380343259",
+        "url": "https://services6.arcgis.com/cWzdqIyxbijuhPLw/arcgis/rest/services/ElkHuntAreas/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Black Hills"
+        },
+        {
+          "zoneId": "2",
+          "name": "Fortification"
+        },
+        {
+          "zoneId": "3",
+          "name": "Rawhide"
+        },
+        {
+          "zoneId": "6",
+          "name": "Pole Mountain"
+        },
+        {
+          "zoneId": "7",
+          "name": "Laramie Peak"
+        },
+        {
+          "zoneId": "8",
+          "name": "Boulder Ridge"
+        },
+        {
+          "zoneId": "9",
+          "name": "South Snowy Range"
+        },
+        {
+          "zoneId": "10",
+          "name": "Rock Creek"
+        },
+        {
+          "zoneId": "11",
+          "name": "Medicine Bow River"
+        },
+        {
+          "zoneId": "12",
+          "name": "Kennaday Peak"
+        },
+        {
+          "zoneId": "13",
+          "name": "Encampment River"
+        },
+        {
+          "zoneId": "15",
+          "name": "Spring Creek"
+        },
+        {
+          "zoneId": "16",
+          "name": "Shirley Mountain"
+        },
+        {
+          "zoneId": "19",
+          "name": "Muddy Mountain"
+        },
+        {
+          "zoneId": "21",
+          "name": "Baggs"
+        },
+        {
+          "zoneId": "22",
+          "name": "Ferris"
+        },
+        {
+          "zoneId": "23",
+          "name": "Rattlesnake"
+        },
+        {
+          "zoneId": "24",
+          "name": "Green Mountain"
+        },
+        {
+          "zoneId": "25",
+          "name": "South Pass"
+        },
+        {
+          "zoneId": "27",
+          "name": "Upper Sweetwater"
+        },
+        {
+          "zoneId": "28",
+          "name": "Cony Mountain"
+        },
+        {
+          "zoneId": "30",
+          "name": "Aspen Mountain"
+        },
+        {
+          "zoneId": "31",
+          "name": "Little Mountain"
+        },
+        {
+          "zoneId": "32",
+          "name": "Pine Mountain"
+        },
+        {
+          "zoneId": "33",
+          "name": "Middle Fork"
+        },
+        {
+          "zoneId": "34",
+          "name": "Upper Powder River"
+        },
+        {
+          "zoneId": "35",
+          "name": "Hunter Mesa"
+        },
+        {
+          "zoneId": "36",
+          "name": "Rock Creek"
+        },
+        {
+          "zoneId": "37",
+          "name": "Goose"
+        },
+        {
+          "zoneId": "38",
+          "name": "Tongue"
+        },
+        {
+          "zoneId": "39",
+          "name": "Deer Creek"
+        },
+        {
+          "zoneId": "40",
+          "name": "Horse Creek"
+        },
+        {
+          "zoneId": "41",
+          "name": "Medicine Lodge"
+        },
+        {
+          "zoneId": "45",
+          "name": "Paint Rock Creek"
+        },
+        {
+          "zoneId": "47",
+          "name": "Copper Mountain"
+        },
+        {
+          "zoneId": "48",
+          "name": "Upper Nowood"
+        },
+        {
+          "zoneId": "49",
+          "name": "Otter Creek"
+        },
+        {
+          "zoneId": "51",
+          "name": "Sunlight-Crandall"
+        },
+        {
+          "zoneId": "54",
+          "name": "Bald Ridge"
+        },
+        {
+          "zoneId": "55",
+          "name": "Grinnell"
+        },
+        {
+          "zoneId": "56",
+          "name": "Wapiti Ridge"
+        },
+        {
+          "zoneId": "58",
+          "name": "Sage Creek"
+        },
+        {
+          "zoneId": "59",
+          "name": "Boulder Basin"
+        },
+        {
+          "zoneId": "60",
+          "name": "Thorofare"
+        },
+        {
+          "zoneId": "61",
+          "name": "North Greybull River"
+        },
+        {
+          "zoneId": "62",
+          "name": "South Greybull River"
+        },
+        {
+          "zoneId": "63",
+          "name": "Wood River-Gooseberry Creek"
+        },
+        {
+          "zoneId": "64",
+          "name": "Owl Creek"
+        },
+        {
+          "zoneId": "65",
+          "name": "Heart Mountain"
+        },
+        {
+          "zoneId": "66",
+          "name": "Basin"
+        },
+        {
+          "zoneId": "67",
+          "name": "Wiggins Fork"
+        },
+        {
+          "zoneId": "68",
+          "name": "Warm Springs"
+        },
+        {
+          "zoneId": "69",
+          "name": "Whiskey Mountain"
+        },
+        {
+          "zoneId": "70",
+          "name": "Buffalo Fork"
+        },
+        {
+          "zoneId": "71",
+          "name": "Pacific Creek"
+        },
+        {
+          "zoneId": "72",
+          "name": "Berry Creek"
+        },
+        {
+          "zoneId": "73",
+          "name": "Targhee-Alta"
+        },
+        {
+          "zoneId": "75",
+          "name": "Snake River"
+        },
+        {
+          "zoneId": "77",
+          "name": "National Elk Refuge"
+        },
+        {
+          "zoneId": "78",
+          "name": "Wilson"
+        },
+        {
+          "zoneId": "79",
+          "name": "Teton Park"
+        },
+        {
+          "zoneId": "80",
+          "name": "Sheep Creek"
+        },
+        {
+          "zoneId": "81",
+          "name": "Spread Creek"
+        },
+        {
+          "zoneId": "82",
+          "name": "Crystal Peak"
+        },
+        {
+          "zoneId": "83",
+          "name": "Fish Creek"
+        },
+        {
+          "zoneId": "84",
+          "name": "Lower Hoback"
+        },
+        {
+          "zoneId": "85",
+          "name": "Fall Creek"
+        },
+        {
+          "zoneId": "86",
+          "name": "Monument Ridge"
+        },
+        {
+          "zoneId": "87",
+          "name": "Raspberry Ridge"
+        },
+        {
+          "zoneId": "88",
+          "name": "Greys Feedground"
+        },
+        {
+          "zoneId": "89",
+          "name": "Lower Greys River"
+        },
+        {
+          "zoneId": "90",
+          "name": "Upper Greys River"
+        },
+        {
+          "zoneId": "91",
+          "name": "Salt River"
+        },
+        {
+          "zoneId": "92",
+          "name": "Piney-Horse Creek"
+        },
+        {
+          "zoneId": "93",
+          "name": "Waterdog Lakes"
+        },
+        {
+          "zoneId": "94",
+          "name": "South Piney"
+        },
+        {
+          "zoneId": "95",
+          "name": "Green River"
+        },
+        {
+          "zoneId": "96",
+          "name": "New Fork"
+        },
+        {
+          "zoneId": "97",
+          "name": "Pinedale"
+        },
+        {
+          "zoneId": "98",
+          "name": "Boulder"
+        },
+        {
+          "zoneId": "99",
+          "name": "Big Sandy"
+        },
+        {
+          "zoneId": "100",
+          "name": "Steamboat"
+        },
+        {
+          "zoneId": "102",
+          "name": "West Green River"
+        },
+        {
+          "zoneId": "103",
+          "name": "Raymond Mountain"
+        },
+        {
+          "zoneId": "104",
+          "name": "Lincoln"
+        },
+        {
+          "zoneId": "105",
+          "name": "Carter Lease"
+        },
+        {
+          "zoneId": "106",
+          "name": "Uinta"
+        },
+        {
+          "zoneId": "107",
+          "name": "Hickey Mountain"
+        },
+        {
+          "zoneId": "108",
+          "name": "South Rawlins"
+        },
+        {
+          "zoneId": "110",
+          "name": "Upper Platte River"
+        },
+        {
+          "zoneId": "111",
+          "name": "Seminoe"
+        },
+        {
+          "zoneId": "113",
+          "name": "Rochelle Hills"
+        },
+        {
+          "zoneId": "116",
+          "name": "North Black Hills"
+        },
+        {
+          "zoneId": "117",
+          "name": "South Black Hills"
+        },
+        {
+          "zoneId": "118",
+          "name": "Shamrock Hills"
+        },
+        {
+          "zoneId": "120",
+          "name": "Buffalo Creek"
+        },
+        {
+          "zoneId": "122",
+          "name": "Pine Ridge"
+        },
+        {
+          "zoneId": "123",
+          "name": "Black Thunder"
+        },
+        {
+          "zoneId": "124",
+          "name": "Powder Rim"
+        },
+        {
+          "zoneId": "125",
+          "name": "Elk Mountain"
+        },
+        {
+          "zoneId": "126",
+          "name": "Lost Springs (non-herd unit)"
+        },
+        {
+          "zoneId": "127",
+          "name": "Crowheart Butte"
+        },
+        {
+          "zoneId": "128",
+          "name": "Muskrat"
+        },
+        {
+          "zoneId": "129",
+          "name": "Non-Herd Unit"
+        },
+        {
+          "zoneId": "130",
+          "name": "Bolten Rim"
+        }
+      ]
+    },
+    {
+      "layer": "antelope-areas",
+      "nameZh": "叉角羚猎区（Antelope Hunt Area）",
+      "file": "antelope-areas.geojson",
+      "source": {
+        "label": "WGFD (Wyoming Game and Fish Department) GIS: Antelope Hunt Areas, ArcGIS Online item 42bb4935293d4c45ad58411840b40456",
+        "url": "https://services6.arcgis.com/cWzdqIyxbijuhPLw/arcgis/rest/services/AntelopeHuntAreas/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Crook"
+        },
+        {
+          "zoneId": "2",
+          "name": "Bearlodge"
+        },
+        {
+          "zoneId": "3",
+          "name": "Keyhole"
+        },
+        {
+          "zoneId": "4",
+          "name": "Arch Creek"
+        },
+        {
+          "zoneId": "5",
+          "name": "Inyan Kara"
+        },
+        {
+          "zoneId": "6",
+          "name": "South Newcastle"
+        },
+        {
+          "zoneId": "7",
+          "name": "South Upton"
+        },
+        {
+          "zoneId": "8",
+          "name": "Niobrara"
+        },
+        {
+          "zoneId": "9",
+          "name": "Lance Creek"
+        },
+        {
+          "zoneId": "10",
+          "name": "Lake De Smet"
+        },
+        {
+          "zoneId": "11",
+          "name": "Rawhide Butte"
+        },
+        {
+          "zoneId": "15",
+          "name": "Clearmont"
+        },
+        {
+          "zoneId": "16",
+          "name": "Ucross"
+        },
+        {
+          "zoneId": "17",
+          "name": "Gillette"
+        },
+        {
+          "zoneId": "18",
+          "name": "Rockypoint"
+        },
+        {
+          "zoneId": "19",
+          "name": "Rozet"
+        },
+        {
+          "zoneId": "20",
+          "name": "Upper Powder River"
+        },
+        {
+          "zoneId": "21",
+          "name": "Middle Fork"
+        },
+        {
+          "zoneId": "22",
+          "name": "Crazy Woman"
+        },
+        {
+          "zoneId": "23",
+          "name": "Pumpkin Buttes"
+        },
+        {
+          "zoneId": "24",
+          "name": "Thunder Basin"
+        },
+        {
+          "zoneId": "25",
+          "name": "Ormsby"
+        },
+        {
+          "zoneId": "26",
+          "name": "Bear Creek"
+        },
+        {
+          "zoneId": "27",
+          "name": "Bill"
+        },
+        {
+          "zoneId": "29",
+          "name": "Shawnee"
+        },
+        {
+          "zoneId": "30",
+          "name": "LaPrele"
+        },
+        {
+          "zoneId": "31",
+          "name": "Hat Six"
+        },
+        {
+          "zoneId": "32",
+          "name": "Bates Creek"
+        },
+        {
+          "zoneId": "34",
+          "name": "Goshen Hole"
+        },
+        {
+          "zoneId": "37",
+          "name": "Harriman"
+        },
+        {
+          "zoneId": "38",
+          "name": "Iron Mountain"
+        },
+        {
+          "zoneId": "42",
+          "name": "Laramie Plains"
+        },
+        {
+          "zoneId": "43",
+          "name": "Cooper Lake"
+        },
+        {
+          "zoneId": "44",
+          "name": "South Laramie"
+        },
+        {
+          "zoneId": "45",
+          "name": "West Laramie"
+        },
+        {
+          "zoneId": "46",
+          "name": "Kyle"
+        },
+        {
+          "zoneId": "47",
+          "name": "Shirley Basin"
+        },
+        {
+          "zoneId": "48",
+          "name": "Leo-Hanna"
+        },
+        {
+          "zoneId": "50",
+          "name": "Elk Mountain"
+        },
+        {
+          "zoneId": "51",
+          "name": "Big Creek"
+        },
+        {
+          "zoneId": "52",
+          "name": "Spring Creek"
+        },
+        {
+          "zoneId": "53",
+          "name": "Baggs"
+        },
+        {
+          "zoneId": "55",
+          "name": "Red Rim"
+        },
+        {
+          "zoneId": "56",
+          "name": "Iron Springs"
+        },
+        {
+          "zoneId": "57",
+          "name": "South Wamsutter"
+        },
+        {
+          "zoneId": "58",
+          "name": "Black Butte-Kenny Rim"
+        },
+        {
+          "zoneId": "59",
+          "name": "Aspen Mountain"
+        },
+        {
+          "zoneId": "60",
+          "name": "Table Rock"
+        },
+        {
+          "zoneId": "61",
+          "name": "Chain Lakes"
+        },
+        {
+          "zoneId": "62",
+          "name": "South Ferris"
+        },
+        {
+          "zoneId": "63",
+          "name": "North Ferris"
+        },
+        {
+          "zoneId": "64",
+          "name": "Bison Basin"
+        },
+        {
+          "zoneId": "65",
+          "name": "South Pass"
+        },
+        {
+          "zoneId": "66",
+          "name": "Lander"
+        },
+        {
+          "zoneId": "67",
+          "name": "Sand Draw"
+        },
+        {
+          "zoneId": "68",
+          "name": "Split Rock"
+        },
+        {
+          "zoneId": "69",
+          "name": "South Rattlesnake"
+        },
+        {
+          "zoneId": "70",
+          "name": "Kendrick"
+        },
+        {
+          "zoneId": "71",
+          "name": "East Poison Spider"
+        },
+        {
+          "zoneId": "72",
+          "name": "West Poison Spider"
+        },
+        {
+          "zoneId": "73",
+          "name": "North Natrona"
+        },
+        {
+          "zoneId": "74",
+          "name": "Deer Creek"
+        },
+        {
+          "zoneId": "75",
+          "name": "Badwater"
+        },
+        {
+          "zoneId": "76",
+          "name": "Copper Mountain"
+        },
+        {
+          "zoneId": "77",
+          "name": "Fifteen Mile Creek"
+        },
+        {
+          "zoneId": "78",
+          "name": "McCullough Peaks"
+        },
+        {
+          "zoneId": "79",
+          "name": "Big Horn"
+        },
+        {
+          "zoneId": "80",
+          "name": "Badger Basin"
+        },
+        {
+          "zoneId": "81",
+          "name": "South Fork"
+        },
+        {
+          "zoneId": "82",
+          "name": "North Greybull River"
+        },
+        {
+          "zoneId": "83",
+          "name": "Owl Creek"
+        },
+        {
+          "zoneId": "84",
+          "name": "Wind River"
+        },
+        {
+          "zoneId": "85",
+          "name": "Gros Ventre"
+        },
+        {
+          "zoneId": "86",
+          "name": "Hoback"
+        },
+        {
+          "zoneId": "87",
+          "name": "Pinedale"
+        },
+        {
+          "zoneId": "88",
+          "name": "Beaver"
+        },
+        {
+          "zoneId": "89",
+          "name": "Piney"
+        },
+        {
+          "zoneId": "90",
+          "name": "Square Top"
+        },
+        {
+          "zoneId": "91",
+          "name": "Dry Sandy"
+        },
+        {
+          "zoneId": "92",
+          "name": "Steamboat"
+        },
+        {
+          "zoneId": "93",
+          "name": "West Green River"
+        },
+        {
+          "zoneId": "94",
+          "name": "Carter Lease"
+        },
+        {
+          "zoneId": "95",
+          "name": "Cedar Mountain"
+        },
+        {
+          "zoneId": "96",
+          "name": "West Farson"
+        },
+        {
+          "zoneId": "97",
+          "name": "Boysen"
+        },
+        {
+          "zoneId": "98",
+          "name": "Sage"
+        },
+        {
+          "zoneId": "99",
+          "name": "Uinta"
+        },
+        {
+          "zoneId": "100",
+          "name": "Bear River Divide"
+        },
+        {
+          "zoneId": "101",
+          "name": "Yellow Point"
+        },
+        {
+          "zoneId": "102",
+          "name": "Buffalo"
+        },
+        {
+          "zoneId": "103",
+          "name": "Dwyer"
+        },
+        {
+          "zoneId": "106",
+          "name": "Long Creek"
+        },
+        {
+          "zoneId": "107",
+          "name": "Upper Sweetwater"
+        },
+        {
+          "zoneId": "108",
+          "name": "Bridger Pass"
+        },
+        {
+          "zoneId": "109",
+          "name": "Beckton"
+        },
+        {
+          "zoneId": "110",
+          "name": "South Greybull River"
+        },
+        {
+          "zoneId": "111",
+          "name": "Chalk Bluffs"
+        },
+        {
+          "zoneId": "112",
+          "name": "Pine Mountain"
+        },
+        {
+          "zoneId": "113",
+          "name": "Salt Creek"
+        },
+        {
+          "zoneId": "114",
+          "name": "Nowater"
+        },
+        {
+          "zoneId": "115",
+          "name": "Upper Nowood"
+        },
+        {
+          "zoneId": "117",
+          "name": "Crowheart Butte"
+        }
+      ]
+    },
+    {
+      "layer": "moose-areas",
+      "nameZh": "驼鹿猎区（Moose Hunt Area）",
+      "file": "moose-areas.geojson",
+      "source": {
+        "label": "WGFD (Wyoming Game and Fish Department) GIS: Moose Hunt Areas, ArcGIS Online item 98a7e5b6751345b7a651d8ececc7a55d",
+        "url": "https://services6.arcgis.com/cWzdqIyxbijuhPLw/arcgis/rest/services/MooseHuntAreas/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Goose Creek"
+        },
+        {
+          "zoneId": "2",
+          "name": "Lander Area"
+        },
+        {
+          "zoneId": "3",
+          "name": "Pinedale"
+        },
+        {
+          "zoneId": "5",
+          "name": "Upper Green River"
+        },
+        {
+          "zoneId": "6",
+          "name": "Wind River"
+        },
+        {
+          "zoneId": "7",
+          "name": "Buffalo River"
+        },
+        {
+          "zoneId": "8",
+          "name": "Thorofare-Yellowstone"
+        },
+        {
+          "zoneId": "9",
+          "name": "Greybull-Owl Creek"
+        },
+        {
+          "zoneId": "10",
+          "name": "South Hoback"
+        },
+        {
+          "zoneId": "11",
+          "name": "Absaroka"
+        },
+        {
+          "zoneId": "14",
+          "name": "Fox Park"
+        },
+        {
+          "zoneId": "15",
+          "name": "Glade Creek-Pilgrim Creek"
+        },
+        {
+          "zoneId": "16",
+          "name": "Alta"
+        },
+        {
+          "zoneId": "17",
+          "name": "Lower Gros Ventre-Spread Creek"
+        },
+        {
+          "zoneId": "18",
+          "name": "Fish Creek"
+        },
+        {
+          "zoneId": "19",
+          "name": "Wilson"
+        },
+        {
+          "zoneId": "20",
+          "name": "Fall Creek-Targhee"
+        },
+        {
+          "zoneId": "21",
+          "name": "North Hoback"
+        },
+        {
+          "zoneId": "22",
+          "name": "Raspberry Ridge"
+        },
+        {
+          "zoneId": "23",
+          "name": "Greys River-Salt River"
+        },
+        {
+          "zoneId": "24",
+          "name": "Big Piney-On National Forest"
+        },
+        {
+          "zoneId": "25",
+          "name": "Big Piney-Off National Forest"
+        },
+        {
+          "zoneId": "26",
+          "name": "Lincoln"
+        },
+        {
+          "zoneId": "27",
+          "name": "Uinta"
+        },
+        {
+          "zoneId": "28",
+          "name": "Crystal Creek-Flat Creek"
+        },
+        {
+          "zoneId": "30",
+          "name": "Sweetwater"
+        },
+        {
+          "zoneId": "32",
+          "name": "Enos Lake"
+        },
+        {
+          "zoneId": "33",
+          "name": "Lower Green River"
+        },
+        {
+          "zoneId": "34",
+          "name": "Hunter Mesa"
+        },
+        {
+          "zoneId": "35",
+          "name": "Henry's Fork"
+        },
+        {
+          "zoneId": "36",
+          "name": "Bear River Divide"
+        },
+        {
+          "zoneId": "37",
+          "name": "Grassy Lake"
+        },
+        {
+          "zoneId": "38",
+          "name": "Snowy Range"
+        },
+        {
+          "zoneId": "40",
+          "name": "Lower Hams Fork"
+        },
+        {
+          "zoneId": "41",
+          "name": "Sierra Madres"
+        },
+        {
+          "zoneId": "42",
+          "name": "West Big Horn"
+        },
+        {
+          "zoneId": "44",
+          "name": "East Flaming Gorge"
+        },
+        {
+          "zoneId": "45",
+          "name": "Pole Mountain"
+        }
+      ]
+    },
+    {
+      "layer": "sheep-areas",
+      "nameZh": "大角羊猎区（Bighorn Sheep Hunt Area）",
+      "file": "sheep-areas.geojson",
+      "source": {
+        "label": "WGFD (Wyoming Game and Fish Department) GIS: Bighorn Sheep Hunt Areas, ArcGIS Online item 3912346a5aa94f558f49d4882581e798",
+        "url": "https://services6.arcgis.com/cWzdqIyxbijuhPLw/arcgis/rest/services/BighornSheepHuntAreas/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Clark's Fork"
+        },
+        {
+          "zoneId": "2",
+          "name": "Trout Peak"
+        },
+        {
+          "zoneId": "3",
+          "name": "Wapiti Ridge"
+        },
+        {
+          "zoneId": "4",
+          "name": "Yount's Peak"
+        },
+        {
+          "zoneId": "5",
+          "name": "Franc's Peak"
+        },
+        {
+          "zoneId": "6",
+          "name": "Targhee"
+        },
+        {
+          "zoneId": "7",
+          "name": "Jackson"
+        },
+        {
+          "zoneId": "8",
+          "name": "Sheep Mountain"
+        },
+        {
+          "zoneId": "9",
+          "name": "Dinwoody"
+        },
+        {
+          "zoneId": "10",
+          "name": "Jakey's Fork"
+        },
+        {
+          "zoneId": "12",
+          "name": "Porcupine"
+        },
+        {
+          "zoneId": "17",
+          "name": "Ferris-Seminoe"
+        },
+        {
+          "zoneId": "18",
+          "name": "Douglas Creek"
+        },
+        {
+          "zoneId": "19",
+          "name": "Laramie Peak"
+        },
+        {
+          "zoneId": "20",
+          "name": "Kouba Canyon"
+        },
+        {
+          "zoneId": "21",
+          "name": "Encampment River"
+        },
+        {
+          "zoneId": "22",
+          "name": "Dubois Badlands"
+        },
+        {
+          "zoneId": "24",
+          "name": "Big Piney"
+        },
+        {
+          "zoneId": "26",
+          "name": "Bennett Mountain"
+        }
+      ]
+    },
+    {
+      "layer": "goat-areas",
+      "nameZh": "雪羊猎区（Mountain Goat Hunt Area）",
+      "file": "goat-areas.geojson",
+      "source": {
+        "label": "WGFD (Wyoming Game and Fish Department) GIS: Rocky Mountain Goat Hunt Areas, ArcGIS Online item 32dbf94b9a0843fe9e6be9bf90c918ff",
+        "url": "https://services6.arcgis.com/cWzdqIyxbijuhPLw/arcgis/rest/services/RockyMountainGoatHuntAreas/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Beartooth"
+        },
+        {
+          "zoneId": "2",
+          "name": "Palisades"
+        },
+        {
+          "zoneId": "3",
+          "name": "North Absaroka"
+        },
+        {
+          "zoneId": "4",
+          "name": "Targhee"
+        },
+        {
+          "zoneId": "5",
+          "name": "South Absaroka"
+        }
+      ]
+    },
+    {
+      "layer": "bison-areas",
+      "nameZh": "野牛猎区（Wild Bison Hunt Area）",
+      "file": "bison-areas.geojson",
+      "source": {
+        "label": "WGFD (Wyoming Game and Fish Department) GIS: Bison Hunt Areas, ArcGIS Online item f548f562e3594916a4a75a2c9e5d7f02",
+        "url": "https://services6.arcgis.com/cWzdqIyxbijuhPLw/arcgis/rest/services/BisonHuntAreas/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Absaroka"
+        },
+        {
+          "zoneId": "2",
+          "name": "Jackson"
+        },
+        {
+          "zoneId": "3",
+          "name": "North Fork"
+        }
+      ]
+    },
+    {
+      "layer": "bear-areas",
+      "nameZh": "黑熊猎区（Black Bear Hunt Area）",
+      "file": "bear-areas.geojson",
+      "source": {
+        "label": "WGFD (Wyoming Game and Fish Department) GIS: Black Bear Hunt Areas, ArcGIS Online item 230204cd0d5c4d1bb606cfa12c131fd0",
+        "url": "https://services6.arcgis.com/cWzdqIyxbijuhPLw/arcgis/rest/services/BlackBearHuntAreas/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Northwest Bighorn"
+        },
+        {
+          "zoneId": "2",
+          "name": "Burgess Junction"
+        },
+        {
+          "zoneId": "3",
+          "name": "Paint Rock"
+        },
+        {
+          "zoneId": "4",
+          "name": "Story"
+        },
+        {
+          "zoneId": "5",
+          "name": "Upper Nowood"
+        },
+        {
+          "zoneId": "6",
+          "name": "Mayoworth"
+        },
+        {
+          "zoneId": "7",
+          "name": "Laramie Peak"
+        },
+        {
+          "zoneId": "8",
+          "name": "Snowy Range"
+        },
+        {
+          "zoneId": "9",
+          "name": "Sierra Madre"
+        },
+        {
+          "zoneId": "10",
+          "name": "Uinta"
+        },
+        {
+          "zoneId": "11",
+          "name": "Smith's Fork"
+        },
+        {
+          "zoneId": "12",
+          "name": "Pine Mountain"
+        },
+        {
+          "zoneId": "13",
+          "name": "Lander"
+        },
+        {
+          "zoneId": "14",
+          "name": "South Piney"
+        },
+        {
+          "zoneId": "15",
+          "name": "Piney-Horse Creek"
+        },
+        {
+          "zoneId": "16",
+          "name": "Greys River"
+        },
+        {
+          "zoneId": "17",
+          "name": "Hoback"
+        },
+        {
+          "zoneId": "18",
+          "name": "Fall Creek"
+        },
+        {
+          "zoneId": "19",
+          "name": "Green River"
+        },
+        {
+          "zoneId": "20",
+          "name": "Gros Ventre"
+        },
+        {
+          "zoneId": "21",
+          "name": "Conant Basin"
+        },
+        {
+          "zoneId": "22",
+          "name": "Pacific Creek"
+        },
+        {
+          "zoneId": "23",
+          "name": "Ramshorn"
+        },
+        {
+          "zoneId": "24",
+          "name": "Darby Creek"
+        },
+        {
+          "zoneId": "25",
+          "name": "North Absaroka"
+        },
+        {
+          "zoneId": "26",
+          "name": "South Absaroka"
+        },
+        {
+          "zoneId": "27",
+          "name": "Grass Creek"
+        },
+        {
+          "zoneId": "28",
+          "name": "Wind River"
+        },
+        {
+          "zoneId": "29",
+          "name": "Spread Creek"
+        },
+        {
+          "zoneId": "30",
+          "name": "Star Valley"
+        },
+        {
+          "zoneId": "31",
+          "name": "Crowheart Butte"
+        },
+        {
+          "zoneId": "32",
+          "name": "Cody"
+        },
+        {
+          "zoneId": "33",
+          "name": "Casper Mountain"
+        },
+        {
+          "zoneId": "35",
+          "name": "Area 35"
+        }
+      ]
+    },
+    {
+      "layer": "lion-areas",
+      "nameZh": "美洲狮猎区（Mountain Lion Hunt Area）",
+      "file": "lion-areas.geojson",
+      "source": {
+        "label": "WGFD (Wyoming Game and Fish Department) GIS: Mountain Lion Hunt Areas, ArcGIS Online item 2eb8795fa56547caae75f8367e0fda9f",
+        "url": "https://services6.arcgis.com/cWzdqIyxbijuhPLw/arcgis/rest/services/MountainLionHuntAreas/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Bearlodge"
+        },
+        {
+          "zoneId": "2",
+          "name": "Teton"
+        },
+        {
+          "zoneId": "3",
+          "name": "Bridger"
+        },
+        {
+          "zoneId": "4",
+          "name": "Popo Agie"
+        },
+        {
+          "zoneId": "5",
+          "name": "Iron Mountain"
+        },
+        {
+          "zoneId": "6",
+          "name": "Laramie Peak"
+        },
+        {
+          "zoneId": "7",
+          "name": "South Snowy Range"
+        },
+        {
+          "zoneId": "8",
+          "name": "Seminoe"
+        },
+        {
+          "zoneId": "9",
+          "name": "Sierra Madre"
+        },
+        {
+          "zoneId": "10",
+          "name": "Haystacks"
+        },
+        {
+          "zoneId": "11",
+          "name": "Red Desert"
+        },
+        {
+          "zoneId": "12",
+          "name": "Flaming Gorge"
+        },
+        {
+          "zoneId": "13",
+          "name": "Wasatch"
+        },
+        {
+          "zoneId": "14",
+          "name": "Lincoln"
+        },
+        {
+          "zoneId": "15",
+          "name": "Kaycee"
+        },
+        {
+          "zoneId": "16",
+          "name": "Gas Hills"
+        },
+        {
+          "zoneId": "17",
+          "name": "Piney"
+        },
+        {
+          "zoneId": "18",
+          "name": "Wind River"
+        },
+        {
+          "zoneId": "19",
+          "name": "Northwest"
+        },
+        {
+          "zoneId": "20",
+          "name": "Owl Creek/Bighorn Basin"
+        },
+        {
+          "zoneId": "21",
+          "name": "Shell"
+        },
+        {
+          "zoneId": "22",
+          "name": "Ten Sleep"
+        },
+        {
+          "zoneId": "23",
+          "name": "Sheridan"
+        },
+        {
+          "zoneId": "24",
+          "name": "Rochelle"
+        },
+        {
+          "zoneId": "25",
+          "name": "Hartville"
+        },
+        {
+          "zoneId": "26",
+          "name": "Greys River"
+        },
+        {
+          "zoneId": "27",
+          "name": "Casper Mountain"
+        },
+        {
+          "zoneId": "28",
+          "name": "Crowheart Butte"
+        },
+        {
+          "zoneId": "29",
+          "name": "Hoback"
+        },
+        {
+          "zoneId": "30",
+          "name": "Newcastle"
+        },
+        {
+          "zoneId": "31",
+          "name": "Elk Mountain"
+        },
+        {
+          "zoneId": "32",
+          "name": "Hulett"
+        }
+      ]
+    },
+    {
+      "layer": "turkey-areas",
+      "nameZh": "火鸡猎区（Wild Turkey Hunt Area，全州一个区）",
+      "file": "turkey-areas.geojson",
+      "source": {
+        "label": "WGFD (Wyoming Game and Fish Department) GIS: Wild Turkey Hunt Areas, ArcGIS Online item 78d7d1511c654f67b20495dcfb338dcf",
+        "url": "https://services6.arcgis.com/cWzdqIyxbijuhPLw/arcgis/rest/services/TurkeyHuntAreas/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Statewide"
+        }
+      ]
+    },
+    {
+      "layer": "wolf-areas",
+      "nameZh": "灰狼猎区（Gray Wolf Hunt Area，狼的狩猎类管理区）",
+      "file": "wolf-areas.geojson",
+      "source": {
+        "label": "WGFD (Wyoming Game and Fish Department) GIS: Wolf Hunt Areas, ArcGIS Online item ec5bbacd1a244ce6aa182a63963c80b8",
+        "url": "https://services6.arcgis.com/cWzdqIyxbijuhPLw/arcgis/rest/services/Wolf_Hunt_Areas/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Clarks Fork"
+        },
+        {
+          "zoneId": "2",
+          "name": "North Fork"
+        },
+        {
+          "zoneId": "3",
+          "name": "South Fork"
+        },
+        {
+          "zoneId": "4",
+          "name": "Greybull"
+        },
+        {
+          "zoneId": "5",
+          "name": "Wind River"
+        },
+        {
+          "zoneId": "6",
+          "name": "Pacific Creek"
+        },
+        {
+          "zoneId": "7",
+          "name": "Targhee"
+        },
+        {
+          "zoneId": "8",
+          "name": "Fish Creek"
+        },
+        {
+          "zoneId": "9",
+          "name": "Crystal Creek"
+        },
+        {
+          "zoneId": "10",
+          "name": "Rim"
+        },
+        {
+          "zoneId": "11",
+          "name": "Green River"
+        },
+        {
+          "zoneId": "12",
+          "name": "Alpine"
+        },
+        {
+          "zoneId": "13",
+          "name": "Whiskey Mountain"
+        },
+        {
+          "zoneId": "14",
+          "name": "Fremont Lake"
+        }
+      ]
+    }
+  ]
+}

@@ -120,7 +120,9 @@ describe('referential integrity', () => {
     for (const [id, d] of drawHistory) {
       const h = byId.get(id);
       if (!h) bad.push(`${id}: no such hunt`);
-      else if (!h.draw) bad.push(`${id}: hunt has no current draw stats`);
+      else if (!h.draw && !h.drawNonresident) bad.push(`${id}: hunt has no current draw stats`);
+      // Hunts drawn only by nonresidents (WY special licenses, region general licenses) keep `years` empty.
+      if (h && !h.draw && d.years.length) bad.push(`${id}: resident history but no resident draw`);
       const ys = d.years.map((y) => y.year);
       if (new Set(ys).size !== ys.length) bad.push(`${id}: duplicate years`);
       if (h?.draw && ys.some((y) => y >= h.draw!.year)) bad.push(`${id}: history year >= current draw year ${h.draw.year}`);
