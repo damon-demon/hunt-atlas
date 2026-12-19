@@ -1,0 +1,1693 @@
+{
+  "mapNoteZh": "地图边界来自犹他州野生动物资源局（DWR）的狩猎边界 GIS，也就是 DWR 的 Utah Hunt Planner（狩猎规划地图）用的同一套边界（图层 DWR_Hunt_Boundaries_combined）。每个边界有 DWR 的编号（如 94 = Henry Mtns），一个边界可被多个狩猎共用，一个狩猎也可以包括多个边界（如全州保育证、通用季任意公马鹿、熊的追猎区）；边界之间会重叠（单元、子单元、通用季大区、CWMU 私人合作猎场等），点击时显示最上面的一个。为了加载快做了简化：只删减了多余的点（简化后与原图最多差约 310 米，小的边界按比例更精细，不超过其大小的 0.5%），没有挪动边界；DWR 分开绘制、彼此只差几米到 25 米的同一条界线合并成了一条线。部分狩猎只在私有土地或登记的土地上有效（Private Land Only、Landowner Association、CWMU），地图只能画出所在的整个边界。CWMU、印第安保留地、国家公园等在很多边界里被排除，以边界说明为准。DWR 声明地图仅供参考（\"provided for reference only\"），以狩猎指南（guidebook）和法规里的边界文字描述为准。",
+  "layers": [
+    {
+      "layer": "boundaries",
+      "nameZh": "狩猎边界（DWR Hunt Boundary，所有物种共用）",
+      "file": "boundaries.geojson",
+      "source": {
+        "label": "Utah DWR (Division of Wildlife Resources) hunt boundaries, ArcGIS map service",
+        "url": "https://dwrmapserv.utah.gov/dwrarcgis/rest/services/hunt/Boundaries_and_Tables/MapServer/0",
+        "accessed": "2026-12-19"
+      },
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Antelope Island"
+        },
+        {
+          "zoneId": "6",
+          "name": "Nine Mile, Green River Valley"
+        },
+        {
+          "zoneId": "7",
+          "name": "Book Cliffs"
+        },
+        {
+          "zoneId": "8",
+          "name": "Book Cliffs, East"
+        },
+        {
+          "zoneId": "11",
+          "name": "Nine Mile, Price River Valley"
+        },
+        {
+          "zoneId": "12",
+          "name": "Book Cliffs, Little Creek Roadless"
+        },
+        {
+          "zoneId": "15",
+          "name": "Book Cliffs, South"
+        },
+        {
+          "zoneId": "16",
+          "name": "Box Elder, Desert"
+        },
+        {
+          "zoneId": "17",
+          "name": "Box Elder, Grouse-Sawtooth"
+        },
+        {
+          "zoneId": "18",
+          "name": "Box Elder, Hansel Mtn"
+        },
+        {
+          "zoneId": "20",
+          "name": "Box Elder, Newfoundland Mtn"
+        },
+        {
+          "zoneId": "21",
+          "name": "Oquirrh-Stansbury, Settlement Cyn"
+        },
+        {
+          "zoneId": "23",
+          "name": "San Juan, Monticello"
+        },
+        {
+          "zoneId": "24",
+          "name": "Box Elder, Promontory"
+        },
+        {
+          "zoneId": "25",
+          "name": "Box Elder, Puddle Valley"
+        },
+        {
+          "zoneId": "26",
+          "name": "Box Elder, Raft River"
+        },
+        {
+          "zoneId": "27",
+          "name": "Box Elder, Snowville"
+        },
+        {
+          "zoneId": "28",
+          "name": "Box Elder, West Bear River"
+        },
+        {
+          "zoneId": "29",
+          "name": "Cache"
+        },
+        {
+          "zoneId": "32",
+          "name": "Cache, Crawford Mtn"
+        },
+        {
+          "zoneId": "33",
+          "name": "Cache, Meadowville"
+        },
+        {
+          "zoneId": "36",
+          "name": "Cache, North"
+        },
+        {
+          "zoneId": "38",
+          "name": "Cache, Rich"
+        },
+        {
+          "zoneId": "39",
+          "name": "Cache, Richards Hollow"
+        },
+        {
+          "zoneId": "41",
+          "name": "Cache, South"
+        },
+        {
+          "zoneId": "43",
+          "name": "Manti, Central"
+        },
+        {
+          "zoneId": "45",
+          "name": "Manti, Ferron Canyon"
+        },
+        {
+          "zoneId": "47",
+          "name": "Manti, Gordon Creek-Price Canyon"
+        },
+        {
+          "zoneId": "49",
+          "name": "Manti, Horn Mtn"
+        },
+        {
+          "zoneId": "51",
+          "name": "Manti"
+        },
+        {
+          "zoneId": "52",
+          "name": "Manti, North"
+        },
+        {
+          "zoneId": "55",
+          "name": "Manti, Morhland Stump Flat"
+        },
+        {
+          "zoneId": "56",
+          "name": "Nebo (excludes West Face)"
+        },
+        {
+          "zoneId": "57",
+          "name": "Nebo-West Face"
+        },
+        {
+          "zoneId": "58",
+          "name": "Manti, North"
+        },
+        {
+          "zoneId": "59",
+          "name": "Manti, Northwest"
+        },
+        {
+          "zoneId": "63",
+          "name": "Manti, Southeast"
+        },
+        {
+          "zoneId": "69",
+          "name": "Chalk Creek"
+        },
+        {
+          "zoneId": "71",
+          "name": "Chalk Creek/Kamas"
+        },
+        {
+          "zoneId": "75",
+          "name": "Oquirrh-Stansbury, West"
+        },
+        {
+          "zoneId": "76",
+          "name": "East Canyon, Davis"
+        },
+        {
+          "zoneId": "79",
+          "name": "East Canyon, Morgan-Summit"
+        },
+        {
+          "zoneId": "81",
+          "name": "Fillmore, Oak Creek South"
+        },
+        {
+          "zoneId": "85",
+          "name": "Fillmore, Oak Creek LE"
+        },
+        {
+          "zoneId": "86",
+          "name": "Oquirrh-Stansbury, East"
+        },
+        {
+          "zoneId": "88",
+          "name": "Fillmore, Pahvant"
+        },
+        {
+          "zoneId": "92",
+          "name": "Cache/Ogden"
+        },
+        {
+          "zoneId": "93",
+          "name": "Chalk Creek/East Canyon/Morgan-South Rich"
+        },
+        {
+          "zoneId": "94",
+          "name": "Henry Mtns"
+        },
+        {
+          "zoneId": "96",
+          "name": "Boulder-Circle Cliffs"
+        },
+        {
+          "zoneId": "97",
+          "name": "Kaiparowits"
+        },
+        {
+          "zoneId": "98",
+          "name": "Kaiparowits, East"
+        },
+        {
+          "zoneId": "99",
+          "name": "Kaiparowits, Escalante"
+        },
+        {
+          "zoneId": "100",
+          "name": "Kaiparowits, West"
+        },
+        {
+          "zoneId": "101",
+          "name": "Herriman South Valley Extended Archery Area"
+        },
+        {
+          "zoneId": "102",
+          "name": "High Uintas Kamas"
+        },
+        {
+          "zoneId": "104",
+          "name": "Kamas, Oakley"
+        },
+        {
+          "zoneId": "106",
+          "name": "South Wasatch Front Extended Archery Area"
+        },
+        {
+          "zoneId": "107",
+          "name": "Nebo, Moroni Hills"
+        },
+        {
+          "zoneId": "108",
+          "name": "Dolores Triangle"
+        },
+        {
+          "zoneId": "109",
+          "name": "Utah Lake Extended Archery Area"
+        },
+        {
+          "zoneId": "110",
+          "name": "San Rafael, Poison Springs Bench"
+        },
+        {
+          "zoneId": "115",
+          "name": "Monroe/Plateau, Seveir Valley"
+        },
+        {
+          "zoneId": "116",
+          "name": "West Desert, Tintic Valley"
+        },
+        {
+          "zoneId": "117",
+          "name": "Morgan-South Rich"
+        },
+        {
+          "zoneId": "122",
+          "name": "Morgan-South Rich, South Rich"
+        },
+        {
+          "zoneId": "128",
+          "name": "Nine Mile, Anthro"
+        },
+        {
+          "zoneId": "129",
+          "name": "Nine Mile, Anthro-Myton Bench"
+        },
+        {
+          "zoneId": "132",
+          "name": "Nine Mile, West Anthro"
+        },
+        {
+          "zoneId": "134",
+          "name": "North Slope, Greendale"
+        },
+        {
+          "zoneId": "135",
+          "name": "North Slope, Henrys Fork-Burnt Fork"
+        },
+        {
+          "zoneId": "138",
+          "name": "North Slope, Summit"
+        },
+        {
+          "zoneId": "140",
+          "name": "North Slope, Three Corners"
+        },
+        {
+          "zoneId": "142",
+          "name": "North Slope, West Daggett"
+        },
+        {
+          "zoneId": "143",
+          "name": "North Slope, Summit/West Daggett"
+        },
+        {
+          "zoneId": "145",
+          "name": "High Uintas Central"
+        },
+        {
+          "zoneId": "146",
+          "name": "High Uintas East"
+        },
+        {
+          "zoneId": "147",
+          "name": "High Uintas Leidy Peak"
+        },
+        {
+          "zoneId": "148",
+          "name": "High Uintas West"
+        },
+        {
+          "zoneId": "157",
+          "name": "Ogden, Willard Peak"
+        },
+        {
+          "zoneId": "163",
+          "name": "Paunsaugunt"
+        },
+        {
+          "zoneId": "171",
+          "name": "Plateau"
+        },
+        {
+          "zoneId": "172",
+          "name": "Boulder"
+        },
+        {
+          "zoneId": "175",
+          "name": "Fishlake/Thousand Lakes"
+        },
+        {
+          "zoneId": "183",
+          "name": "San Juan Bull Elk"
+        },
+        {
+          "zoneId": "185",
+          "name": "San Juan, Elk Ridge"
+        },
+        {
+          "zoneId": "186",
+          "name": "San Juan, Hatch Point"
+        },
+        {
+          "zoneId": "187",
+          "name": "San Juan, Lockhart"
+        },
+        {
+          "zoneId": "188",
+          "name": "San Juan, Montezuma Canyon"
+        },
+        {
+          "zoneId": "190",
+          "name": "San Juan, South"
+        },
+        {
+          "zoneId": "191",
+          "name": "San Rafael"
+        },
+        {
+          "zoneId": "193",
+          "name": "San Rafael, Dirty Devil"
+        },
+        {
+          "zoneId": "194",
+          "name": "San Rafael, North"
+        },
+        {
+          "zoneId": "200",
+          "name": "Wasatch Mtns, Timpanogos"
+        },
+        {
+          "zoneId": "201",
+          "name": "Heist"
+        },
+        {
+          "zoneId": "202",
+          "name": "San Rafael, North A"
+        },
+        {
+          "zoneId": "206",
+          "name": "Diamond Mtn"
+        },
+        {
+          "zoneId": "208",
+          "name": "Vernal"
+        },
+        {
+          "zoneId": "218",
+          "name": "Uintah Basin Extended Archery Area"
+        },
+        {
+          "zoneId": "222",
+          "name": "Wasatch Mtns"
+        },
+        {
+          "zoneId": "224",
+          "name": "Wasatch Mtns, Avintaquin"
+        },
+        {
+          "zoneId": "225",
+          "name": "Wasatch Mtns, Box Elder Peak"
+        },
+        {
+          "zoneId": "226",
+          "name": "Wasatch Mtns, Cascade"
+        },
+        {
+          "zoneId": "227",
+          "name": "Wasatch Mtns, Currant Creek"
+        },
+        {
+          "zoneId": "231",
+          "name": "Wasatch Mtns, Lone Peak"
+        },
+        {
+          "zoneId": "233",
+          "name": "Wasatch Mtns, Provo Peak"
+        },
+        {
+          "zoneId": "234",
+          "name": "Wasatch Mtns, Salt Lake"
+        },
+        {
+          "zoneId": "237",
+          "name": "Wasatch Mtns, Timpanogos A"
+        },
+        {
+          "zoneId": "238",
+          "name": "Wasatch Mtns, Wallsburg"
+        },
+        {
+          "zoneId": "239",
+          "name": "Wasatch Mtns, West-Strawberry"
+        },
+        {
+          "zoneId": "240",
+          "name": "Wasatch Mtns, West Heber"
+        },
+        {
+          "zoneId": "241",
+          "name": "West Desert, Deep Creek"
+        },
+        {
+          "zoneId": "243",
+          "name": "West Desert, Mtn Ranges"
+        },
+        {
+          "zoneId": "244",
+          "name": "West Desert, Riverbed"
+        },
+        {
+          "zoneId": "245",
+          "name": "West Desert, Rush Valley"
+        },
+        {
+          "zoneId": "246",
+          "name": "West Desert, Snake Valley"
+        },
+        {
+          "zoneId": "247",
+          "name": "West Desert, Tintic-Vernon"
+        },
+        {
+          "zoneId": "248",
+          "name": "West Desert, Vernon"
+        },
+        {
+          "zoneId": "251",
+          "name": "Kamas/North Slope, Summit"
+        },
+        {
+          "zoneId": "276",
+          "name": "East Canyon"
+        },
+        {
+          "zoneId": "277",
+          "name": "Nine Mile, Range Creek"
+        },
+        {
+          "zoneId": "280",
+          "name": "Ogden Extended Archery Area"
+        },
+        {
+          "zoneId": "282",
+          "name": "Wasatch Front Extended Archery Area"
+        },
+        {
+          "zoneId": "289",
+          "name": "North Slope, Three Corners/West Daggett"
+        },
+        {
+          "zoneId": "301",
+          "name": "Book Cliffs, Floy Canyon"
+        },
+        {
+          "zoneId": "302",
+          "name": "Cache, North"
+        },
+        {
+          "zoneId": "303",
+          "name": "Cache, South"
+        },
+        {
+          "zoneId": "304",
+          "name": "Cache, Wellsville"
+        },
+        {
+          "zoneId": "305",
+          "name": "Pine Valley, Beaver Dam"
+        },
+        {
+          "zoneId": "306",
+          "name": "Pine Valley, Virgin River"
+        },
+        {
+          "zoneId": "307",
+          "name": "San Juan, Lockhart"
+        },
+        {
+          "zoneId": "308",
+          "name": "San Juan, North"
+        },
+        {
+          "zoneId": "309",
+          "name": "San Juan, San Juan River"
+        },
+        {
+          "zoneId": "310",
+          "name": "San Juan, South"
+        },
+        {
+          "zoneId": "311",
+          "name": "Sanpete Valley Extended Archery Area"
+        },
+        {
+          "zoneId": "312",
+          "name": "Wasatch Front Extended Archery Area"
+        },
+        {
+          "zoneId": "314",
+          "name": "Kaiparowits (HAMS)"
+        },
+        {
+          "zoneId": "443",
+          "name": "San Rafael, Desert"
+        },
+        {
+          "zoneId": "444",
+          "name": "Diamond Mtn/Vernal/Bonanza"
+        },
+        {
+          "zoneId": "445",
+          "name": "Manti, Northeast"
+        },
+        {
+          "zoneId": "446",
+          "name": "Manti, Southwest"
+        },
+        {
+          "zoneId": "448",
+          "name": "Wasatch Mtns, West-Central"
+        },
+        {
+          "zoneId": "449",
+          "name": "Book Cliffs, Bitter Creek/South"
+        },
+        {
+          "zoneId": "452",
+          "name": "Diamond Mtn/Vernal"
+        },
+        {
+          "zoneId": "453",
+          "name": "Mt Dutton/Paunsaugunt"
+        },
+        {
+          "zoneId": "454",
+          "name": "Statewide"
+        },
+        {
+          "zoneId": "455",
+          "name": "Boulder/Kaiparowits"
+        },
+        {
+          "zoneId": "456",
+          "name": "Cache/East Canyon/Morgan-South Rich/Ogden"
+        },
+        {
+          "zoneId": "457",
+          "name": "Chalk Creek/Kamas/North Slope, Summit"
+        },
+        {
+          "zoneId": "461",
+          "name": "Diamond Mtn/Bonanza"
+        },
+        {
+          "zoneId": "462",
+          "name": "Panguitch Lake/Zion"
+        },
+        {
+          "zoneId": "463",
+          "name": "Wasatch Mtns, Avintaquin/Currant Creek"
+        },
+        {
+          "zoneId": "480",
+          "name": "Wasatch Mtns, Timpanogos B"
+        },
+        {
+          "zoneId": "484",
+          "name": "Little Red Creek"
+        },
+        {
+          "zoneId": "485",
+          "name": "Moon Ranch"
+        },
+        {
+          "zoneId": "488",
+          "name": "White's Valley"
+        },
+        {
+          "zoneId": "489",
+          "name": "Green Canyon"
+        },
+        {
+          "zoneId": "490",
+          "name": "Sharp Mountain"
+        },
+        {
+          "zoneId": "491",
+          "name": "South Canyon"
+        },
+        {
+          "zoneId": "492",
+          "name": "North Peaks"
+        },
+        {
+          "zoneId": "493",
+          "name": "Ingham Peak"
+        },
+        {
+          "zoneId": "494",
+          "name": "Clear Creek"
+        },
+        {
+          "zoneId": "495",
+          "name": "Indian Creek"
+        },
+        {
+          "zoneId": "496",
+          "name": "Rattlesnake Pass"
+        },
+        {
+          "zoneId": "497",
+          "name": "Golden Spike"
+        },
+        {
+          "zoneId": "499",
+          "name": "Washakie"
+        },
+        {
+          "zoneId": "500",
+          "name": "Blind Springs"
+        },
+        {
+          "zoneId": "501",
+          "name": "Pocatello Valley"
+        },
+        {
+          "zoneId": "502",
+          "name": "Promontory Point"
+        },
+        {
+          "zoneId": "503",
+          "name": "Nucor West"
+        },
+        {
+          "zoneId": "504",
+          "name": "Park Valley Hereford"
+        },
+        {
+          "zoneId": "505",
+          "name": "Coldwater Ranch"
+        },
+        {
+          "zoneId": "509",
+          "name": "The Rose of Snowville"
+        },
+        {
+          "zoneId": "510",
+          "name": "Blue Spring Hills"
+        },
+        {
+          "zoneId": "511",
+          "name": "West Hills"
+        },
+        {
+          "zoneId": "512",
+          "name": "Dove Creek"
+        },
+        {
+          "zoneId": "513",
+          "name": "North Promontory"
+        },
+        {
+          "zoneId": "514",
+          "name": "Fort Ranch"
+        },
+        {
+          "zoneId": "516",
+          "name": "Double Cone"
+        },
+        {
+          "zoneId": "517",
+          "name": "Cactus Ranch LLC"
+        },
+        {
+          "zoneId": "518",
+          "name": "Mountain Meadow"
+        },
+        {
+          "zoneId": "519",
+          "name": "Engineer Springs"
+        },
+        {
+          "zoneId": "520",
+          "name": "East Fork Chalk Creek"
+        },
+        {
+          "zoneId": "521",
+          "name": "Two Bear"
+        },
+        {
+          "zoneId": "522",
+          "name": "Ensign Ranches"
+        },
+        {
+          "zoneId": "524",
+          "name": "Weber Florence Creek"
+        },
+        {
+          "zoneId": "525",
+          "name": "Grass Valley/Clark Canyon"
+        },
+        {
+          "zoneId": "526",
+          "name": "Alton"
+        },
+        {
+          "zoneId": "527",
+          "name": "Bar J Ranch"
+        },
+        {
+          "zoneId": "529",
+          "name": "Boobe Hole"
+        },
+        {
+          "zoneId": "530",
+          "name": "Grazing Pasture"
+        },
+        {
+          "zoneId": "531",
+          "name": "Johnson Mountain Ranch"
+        },
+        {
+          "zoneId": "533",
+          "name": "Mt Carmel"
+        },
+        {
+          "zoneId": "534",
+          "name": "Oak Ranch"
+        },
+        {
+          "zoneId": "535",
+          "name": "Old Woman Plateau"
+        },
+        {
+          "zoneId": "537",
+          "name": "Zane"
+        },
+        {
+          "zoneId": "539",
+          "name": "Scofield Canyons"
+        },
+        {
+          "zoneId": "540",
+          "name": "Scofield East"
+        },
+        {
+          "zoneId": "541",
+          "name": "Scofield West"
+        },
+        {
+          "zoneId": "542",
+          "name": "Preston Nutter Ranch"
+        },
+        {
+          "zoneId": "543",
+          "name": "Roan Cliffs"
+        },
+        {
+          "zoneId": "545",
+          "name": "Castle Valley Outdoors"
+        },
+        {
+          "zoneId": "546",
+          "name": "Spring Creek/Dodge"
+        },
+        {
+          "zoneId": "547",
+          "name": "Summit Point"
+        },
+        {
+          "zoneId": "548",
+          "name": "Redd Ranches"
+        },
+        {
+          "zoneId": "549",
+          "name": "Circle E Ranch"
+        },
+        {
+          "zoneId": "550",
+          "name": "Hiawatha"
+        },
+        {
+          "zoneId": "551",
+          "name": "Minnie Maud Ridge"
+        },
+        {
+          "zoneId": "552",
+          "name": "Soldier Summit"
+        },
+        {
+          "zoneId": "553",
+          "name": "Three C"
+        },
+        {
+          "zoneId": "554",
+          "name": "Double R Ranch"
+        },
+        {
+          "zoneId": "555",
+          "name": "Heaston East"
+        },
+        {
+          "zoneId": "556",
+          "name": "Little Pole Canyon"
+        },
+        {
+          "zoneId": "557",
+          "name": "Allen Ranch"
+        },
+        {
+          "zoneId": "558",
+          "name": "Westlake"
+        },
+        {
+          "zoneId": "559",
+          "name": "Bally Watts"
+        },
+        {
+          "zoneId": "560",
+          "name": "Causey Spring"
+        },
+        {
+          "zoneId": "561",
+          "name": "Beaver Hollow"
+        },
+        {
+          "zoneId": "562",
+          "name": "Strawberry Ridge"
+        },
+        {
+          "zoneId": "565",
+          "name": "Middle Ridge"
+        },
+        {
+          "zoneId": "567",
+          "name": "Durst Mountain"
+        },
+        {
+          "zoneId": "568",
+          "name": "Deseret"
+        },
+        {
+          "zoneId": "569",
+          "name": "Tunnel Hollow"
+        },
+        {
+          "zoneId": "571",
+          "name": "Woodruff Creek South"
+        },
+        {
+          "zoneId": "572",
+          "name": "Mountain Top"
+        },
+        {
+          "zoneId": "573",
+          "name": "Guildersleeve"
+        },
+        {
+          "zoneId": "574",
+          "name": "Pisgah Mountain"
+        },
+        {
+          "zoneId": "575",
+          "name": "Bear Springs"
+        },
+        {
+          "zoneId": "576",
+          "name": "SJ Ranch"
+        },
+        {
+          "zoneId": "577",
+          "name": "Hardscrabble"
+        },
+        {
+          "zoneId": "578",
+          "name": "Skull Crack"
+        },
+        {
+          "zoneId": "579",
+          "name": "Folley Ridge"
+        },
+        {
+          "zoneId": "580",
+          "name": "Jacob's Creek"
+        },
+        {
+          "zoneId": "581",
+          "name": "Antelope Creek"
+        },
+        {
+          "zoneId": "582",
+          "name": "Bear Mountain"
+        },
+        {
+          "zoneId": "585",
+          "name": "Skull Valley South"
+        },
+        {
+          "zoneId": "586",
+          "name": "Wallsburg"
+        },
+        {
+          "zoneId": "589",
+          "name": "Junction Valley"
+        },
+        {
+          "zoneId": "590",
+          "name": "Rabbit Creek"
+        },
+        {
+          "zoneId": "592",
+          "name": "Pine Canyon"
+        },
+        {
+          "zoneId": "598",
+          "name": "Buckhorn Ranch"
+        },
+        {
+          "zoneId": "599",
+          "name": "Avintaquin Canyon"
+        },
+        {
+          "zoneId": "602",
+          "name": "Thatcher Mountain"
+        },
+        {
+          "zoneId": "603",
+          "name": "Park Valley"
+        },
+        {
+          "zoneId": "604",
+          "name": "Bluebell"
+        },
+        {
+          "zoneId": "606",
+          "name": "Deer Haven"
+        },
+        {
+          "zoneId": "607",
+          "name": "Box Elder"
+        },
+        {
+          "zoneId": "609",
+          "name": "Ogden"
+        },
+        {
+          "zoneId": "610",
+          "name": "Chalk Creek/East Canyon/Morgan-South Rich"
+        },
+        {
+          "zoneId": "611",
+          "name": "Kamas"
+        },
+        {
+          "zoneId": "612",
+          "name": "North Slope"
+        },
+        {
+          "zoneId": "613",
+          "name": "Yellowstone"
+        },
+        {
+          "zoneId": "614",
+          "name": "Vernal/Bonanza"
+        },
+        {
+          "zoneId": "615",
+          "name": "Nine Mile"
+        },
+        {
+          "zoneId": "616",
+          "name": "Nebo"
+        },
+        {
+          "zoneId": "617",
+          "name": "La Sal Mtns"
+        },
+        {
+          "zoneId": "618",
+          "name": "San Juan, Abajo Mtns"
+        },
+        {
+          "zoneId": "619",
+          "name": "Manti/San Rafael"
+        },
+        {
+          "zoneId": "620",
+          "name": "Wasatch Mtns, West"
+        },
+        {
+          "zoneId": "621",
+          "name": "Wasatch Mtns, East"
+        },
+        {
+          "zoneId": "622",
+          "name": "Oquirrh-Stansbury"
+        },
+        {
+          "zoneId": "625",
+          "name": "Southwest Desert"
+        },
+        {
+          "zoneId": "628",
+          "name": "Beaver"
+        },
+        {
+          "zoneId": "629",
+          "name": "Monroe"
+        },
+        {
+          "zoneId": "630",
+          "name": "Mt Dutton"
+        },
+        {
+          "zoneId": "632",
+          "name": "Thousand Lakes"
+        },
+        {
+          "zoneId": "633",
+          "name": "Fishlake"
+        },
+        {
+          "zoneId": "634",
+          "name": "Panguitch Lake"
+        },
+        {
+          "zoneId": "635",
+          "name": "Zion"
+        },
+        {
+          "zoneId": "636",
+          "name": "Pine Valley"
+        },
+        {
+          "zoneId": "637",
+          "name": "Henry Mtns (bison)"
+        },
+        {
+          "zoneId": "639",
+          "name": "Cache, East Rich"
+        },
+        {
+          "zoneId": "640",
+          "name": "Cotton Thomas"
+        },
+        {
+          "zoneId": "667",
+          "name": "Book Cliffs, Bitter Creek (pronghorn)"
+        },
+        {
+          "zoneId": "668",
+          "name": "Fillmore, Oak Creek (cougar)"
+        },
+        {
+          "zoneId": "672",
+          "name": "Beaver, West"
+        },
+        {
+          "zoneId": "681",
+          "name": "Wasatch Mtns, Avintaquin-Wildcat"
+        },
+        {
+          "zoneId": "682",
+          "name": "Box Elder, Pilot Mtn"
+        },
+        {
+          "zoneId": "683",
+          "name": "Box Elder, Pilot Mtn B"
+        },
+        {
+          "zoneId": "684",
+          "name": "La Sal"
+        },
+        {
+          "zoneId": "685",
+          "name": "Beaver, East"
+        },
+        {
+          "zoneId": "688",
+          "name": "La Sal, Potash/South Cisco"
+        },
+        {
+          "zoneId": "695",
+          "name": "Boulder East"
+        },
+        {
+          "zoneId": "697",
+          "name": "Boulder West"
+        },
+        {
+          "zoneId": "698",
+          "name": "Fishlake/Thousand Lakes East"
+        },
+        {
+          "zoneId": "699",
+          "name": "Fishlake/Thousand Lakes West"
+        },
+        {
+          "zoneId": "703",
+          "name": "Parker Mtn"
+        },
+        {
+          "zoneId": "710",
+          "name": "San Juan"
+        },
+        {
+          "zoneId": "711",
+          "name": "Wasatch Mtns, Currant Creek-North"
+        },
+        {
+          "zoneId": "714",
+          "name": "Book Cliffs, North"
+        },
+        {
+          "zoneId": "715",
+          "name": "Cache/Morgan-South Rich/Ogden"
+        },
+        {
+          "zoneId": "718",
+          "name": "Panguitch Lake/Zion, North"
+        },
+        {
+          "zoneId": "719",
+          "name": "Parker Mtn 1"
+        },
+        {
+          "zoneId": "721",
+          "name": "TL Bar Ranch"
+        },
+        {
+          "zoneId": "729",
+          "name": "Pine Valley, North"
+        },
+        {
+          "zoneId": "730",
+          "name": "Pine Valley, South"
+        },
+        {
+          "zoneId": "731",
+          "name": "West Cache Extended Archery Area"
+        },
+        {
+          "zoneId": "732",
+          "name": "Chimney Rock"
+        },
+        {
+          "zoneId": "733",
+          "name": "Dilly Ranch"
+        },
+        {
+          "zoneId": "734",
+          "name": "Jump Creek"
+        },
+        {
+          "zoneId": "735",
+          "name": "Indian Head"
+        },
+        {
+          "zoneId": "736",
+          "name": "Patmos Ridge"
+        },
+        {
+          "zoneId": "737",
+          "name": "Plymouth Peak"
+        },
+        {
+          "zoneId": "740",
+          "name": "Sand Creek"
+        },
+        {
+          "zoneId": "741",
+          "name": "Spring Creek Acres"
+        },
+        {
+          "zoneId": "742",
+          "name": "Wasatch Mtns, North"
+        },
+        {
+          "zoneId": "743",
+          "name": "Wasatch Mtns/Central Mtns"
+        },
+        {
+          "zoneId": "744",
+          "name": "Manti South/San Rafael, North"
+        },
+        {
+          "zoneId": "751",
+          "name": "San Rafael, South-Dirty Devil"
+        },
+        {
+          "zoneId": "752",
+          "name": "Book Cliffs, Rattlesnake Canyon/Nine Mile, South"
+        },
+        {
+          "zoneId": "753",
+          "name": "Nine Mile, North"
+        },
+        {
+          "zoneId": "755",
+          "name": "Box Elder, West"
+        },
+        {
+          "zoneId": "756",
+          "name": "San Rafael, South"
+        },
+        {
+          "zoneId": "802",
+          "name": "Fillmore B"
+        },
+        {
+          "zoneId": "805",
+          "name": "West Willow Creek Ranch"
+        },
+        {
+          "zoneId": "806",
+          "name": "George Creek"
+        },
+        {
+          "zoneId": "807",
+          "name": "East Zion"
+        },
+        {
+          "zoneId": "808",
+          "name": "Blackhawk"
+        },
+        {
+          "zoneId": "814",
+          "name": "Vernal, Mosby Mtn"
+        },
+        {
+          "zoneId": "817",
+          "name": "Wasatch Mtns, Avintaquin-White River"
+        },
+        {
+          "zoneId": "818",
+          "name": "San Juan, Desert"
+        },
+        {
+          "zoneId": "819",
+          "name": "San Juan, Mountains"
+        },
+        {
+          "zoneId": "820",
+          "name": "Nine Mile, Jack Creek"
+        },
+        {
+          "zoneId": "821",
+          "name": "Nine Mile, Gray Canyon"
+        },
+        {
+          "zoneId": "823",
+          "name": "North Slope, Bare Top/West Daggett"
+        },
+        {
+          "zoneId": "824",
+          "name": "Cottonwood Ridge"
+        },
+        {
+          "zoneId": "826",
+          "name": "Pahvant Ensign"
+        },
+        {
+          "zoneId": "827",
+          "name": "Rock House"
+        },
+        {
+          "zoneId": "829",
+          "name": "Snowville Flat"
+        },
+        {
+          "zoneId": "830",
+          "name": "Cedar Springs"
+        },
+        {
+          "zoneId": "839",
+          "name": "Pine Valley, Enterprise"
+        },
+        {
+          "zoneId": "840",
+          "name": "Pine Valley, New Harmony"
+        },
+        {
+          "zoneId": "845",
+          "name": "Wasatch Mtns, West-Central"
+        },
+        {
+          "zoneId": "849",
+          "name": "Southeastern Region (fall turkey)"
+        },
+        {
+          "zoneId": "854",
+          "name": "Nebo/Wasatch Mtns"
+        },
+        {
+          "zoneId": "856",
+          "name": "Rosette"
+        },
+        {
+          "zoneId": "858",
+          "name": "Mountain Sky Ranch"
+        },
+        {
+          "zoneId": "859",
+          "name": "East Canyon, Davis-North Salt Lake"
+        },
+        {
+          "zoneId": "861",
+          "name": "Manti, West"
+        },
+        {
+          "zoneId": "862",
+          "name": "Manti, South"
+        },
+        {
+          "zoneId": "865",
+          "name": "Navajo Nation SR permit area"
+        },
+        {
+          "zoneId": "866",
+          "name": "Navajo Nation SER permit area"
+        },
+        {
+          "zoneId": "867",
+          "name": "Box Elder, Grouse Creek"
+        },
+        {
+          "zoneId": "868",
+          "name": "Box Elder, Sawtooth"
+        },
+        {
+          "zoneId": "869",
+          "name": "Barney Top/Kaiparowits"
+        },
+        {
+          "zoneId": "870",
+          "name": "Boulder Elk"
+        },
+        {
+          "zoneId": "871",
+          "name": "Southwest Desert, North"
+        },
+        {
+          "zoneId": "872",
+          "name": "Southwest Desert, South"
+        },
+        {
+          "zoneId": "873",
+          "name": "Parker Mtn, Highlands"
+        },
+        {
+          "zoneId": "874",
+          "name": "West Ridge"
+        },
+        {
+          "zoneId": "875",
+          "name": "Raft River"
+        },
+        {
+          "zoneId": "876",
+          "name": "Iron Spring"
+        },
+        {
+          "zoneId": "878",
+          "name": "5S"
+        },
+        {
+          "zoneId": "879",
+          "name": "LaSal, Mtns-North"
+        },
+        {
+          "zoneId": "880",
+          "name": "Vernal, Buckskin Hills-Jensen"
+        },
+        {
+          "zoneId": "881",
+          "name": "Fillmore, Oak City (Archery Only)"
+        },
+        {
+          "zoneId": "882",
+          "name": "Nine Mile, Anthro Pleasant Valley"
+        },
+        {
+          "zoneId": "884",
+          "name": "Southeastern Region (Turkey LE)"
+        },
+        {
+          "zoneId": "885",
+          "name": "Southern Region (Turkey LE)"
+        },
+        {
+          "zoneId": "886",
+          "name": "Northeastern Region (Turkey LE)"
+        },
+        {
+          "zoneId": "887",
+          "name": "Central Region (Turkey LE)"
+        },
+        {
+          "zoneId": "888",
+          "name": "Northern Region (Turkey LE)"
+        },
+        {
+          "zoneId": "889",
+          "name": "Book Cliffs, Little Creek/South"
+        },
+        {
+          "zoneId": "890",
+          "name": "First Light"
+        },
+        {
+          "zoneId": "892",
+          "name": "Big Piney Ranch"
+        },
+        {
+          "zoneId": "893",
+          "name": "Southwest Desert, Burbank/Garrison"
+        },
+        {
+          "zoneId": "895",
+          "name": "Vernal-Ouray Valley"
+        },
+        {
+          "zoneId": "898",
+          "name": "Central Region (fall turkey)"
+        },
+        {
+          "zoneId": "899",
+          "name": "Book Cliffs, Bitter Creek/East"
+        },
+        {
+          "zoneId": "901",
+          "name": "Nebo/San Pitch Mtns"
+        },
+        {
+          "zoneId": "902",
+          "name": "Valley Mtns"
+        },
+        {
+          "zoneId": "905",
+          "name": "Faust Valley"
+        },
+        {
+          "zoneId": "906",
+          "name": "Salt Wells"
+        },
+        {
+          "zoneId": "908",
+          "name": "Dry Creek"
+        },
+        {
+          "zoneId": "909",
+          "name": "Vernal, Ashley Valley"
+        },
+        {
+          "zoneId": "910",
+          "name": "Fillmore, Fillmore City"
+        },
+        {
+          "zoneId": "911",
+          "name": "Northern Region (fall turkey)"
+        },
+        {
+          "zoneId": "912",
+          "name": "Northern Region (fall turkey)"
+        },
+        {
+          "zoneId": "913",
+          "name": "Northern Region (fall turkey)"
+        },
+        {
+          "zoneId": "914",
+          "name": "Northern Region (fall turkey)"
+        },
+        {
+          "zoneId": "915",
+          "name": "Northern Region (fall turkey)"
+        },
+        {
+          "zoneId": "916",
+          "name": "Northern Region (fall turkey)"
+        },
+        {
+          "zoneId": "918",
+          "name": "Green River Flat"
+        },
+        {
+          "zoneId": "919",
+          "name": "Prohibition Springs"
+        },
+        {
+          "zoneId": "920",
+          "name": "Wasatch Mtns, Tabby Mtn"
+        },
+        {
+          "zoneId": "921",
+          "name": "Wasatch Mtns, Rabbit Gulch"
+        },
+        {
+          "zoneId": "922",
+          "name": "Kimberly"
+        },
+        {
+          "zoneId": "923",
+          "name": "The Dirty Dozen"
+        },
+        {
+          "zoneId": "924",
+          "name": "Ogden (excludes Hyrum)"
+        },
+        {
+          "zoneId": "925",
+          "name": "Cedar/Stansbury"
+        },
+        {
+          "zoneId": "926",
+          "name": "West Desert, Swasey"
+        },
+        {
+          "zoneId": "927",
+          "name": "Oquirrh/Tintic"
+        },
+        {
+          "zoneId": "928",
+          "name": "Little Rockies"
+        },
+        {
+          "zoneId": "929",
+          "name": "San Juan, Mancos Mesa"
+        },
+        {
+          "zoneId": "930",
+          "name": "Moab Valley"
+        },
+        {
+          "zoneId": "931",
+          "name": "Uinta Basin Private Lands Any Bull Elk"
+        },
+        {
+          "zoneId": "932",
+          "name": "Castle Valley"
+        },
+        {
+          "zoneId": "933",
+          "name": "Escalante, East"
+        },
+        {
+          "zoneId": "934",
+          "name": "Escalante, West"
+        },
+        {
+          "zoneId": "937",
+          "name": "Wasatch Mtns, Salt Lake-Timpanogos"
+        },
+        {
+          "zoneId": "940",
+          "name": "Parker Mtn, Plains"
+        },
+        {
+          "zoneId": "941",
+          "name": "East Canyon, East"
+        },
+        {
+          "zoneId": "942",
+          "name": "Southern Region (fall turkey)"
+        },
+        {
+          "zoneId": "943",
+          "name": "Southern Region (fall turkey)"
+        },
+        {
+          "zoneId": "944",
+          "name": "Southern Region (fall turkey)"
+        },
+        {
+          "zoneId": "945",
+          "name": "Southern Region (fall turkey)"
+        },
+        {
+          "zoneId": "946",
+          "name": "Southeastern Region (fall turkey)"
+        },
+        {
+          "zoneId": "947",
+          "name": "Oquirrh"
+        },
+        {
+          "zoneId": "948",
+          "name": "House/Tintic"
+        },
+        {
+          "zoneId": "949",
+          "name": "West Cache Extended Archery Area (Elk)"
+        },
+        {
+          "zoneId": "950",
+          "name": "Mt Dutton, North"
+        },
+        {
+          "zoneId": "951",
+          "name": "Paunsaugunt, East Creek"
+        },
+        {
+          "zoneId": "952",
+          "name": "Manti, Ferron Lower Escarpment"
+        },
+        {
+          "zoneId": "953",
+          "name": "Wasatch Mtns, Red Creek West"
+        },
+        {
+          "zoneId": "954",
+          "name": "Wasatch Mtns, Wildcat/Timber Canyon"
+        },
+        {
+          "zoneId": "955",
+          "name": "Beaver city"
+        },
+        {
+          "zoneId": "956",
+          "name": "Southern Region (fall turkey)"
+        },
+        {
+          "zoneId": "960",
+          "name": "Wasatch Mountain Golf Course - Youth Nuisance Turkey Hunt"
+        },
+        {
+          "zoneId": "10003",
+          "name": "Mineral Mountain"
+        }
+      ]
+    }
+  ]
+}

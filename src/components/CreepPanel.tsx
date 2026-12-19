@@ -12,7 +12,13 @@ const YEARS = 10;
 type Forecast = { kind: 'fit'; m: CreepModel } | { kind: 'drift'; m: DriftModel; trend: Residency };
 
 /** States where the applicant-flow model lost to simpler methods in backtests: they use the pool's cutoff drift. */
-const DRIFT_STATES = new Set(['OR']);
+const DRIFT_STATES = new Set(['OR', 'UT']);
+/**
+ * Whose cutoff trend a nonresident forecast follows, by state (backtested): Oregon's nonresident tables are small and
+ * noisy, so the hunt's resident trend; Utah's nonresident cutoffs rise faster than residents', and the nonresident
+ * pool's average change is unbiased (2019–2024 origins, 1–3 years ahead: −0.2 to +0.1 points vs −0.6 to −1.3).
+ */
+const NR_TREND: Record<string, 'resident' | 'pool'> = { OR: 'resident', UT: 'pool' };
 
 function modelFor(h: Hunt, hist: History, residency: Residency, pool: Hunt[]): Forecast | undefined {
   const cur = drawFor(h, residency);
@@ -22,7 +28,8 @@ function modelFor(h: Hunt, hist: History, residency: Residency, pool: Hunt[]): F
     if (!cur) return undefined;
     // The hunt's own resident trend, shrunk toward similar hunts. Nonresidents are ranked in the same drawing but
     // their tables are small and noisy, so they use the resident trend too (backtested better); else their pool's trend.
-    const res = drawFor(h, 'resident') ? fitDrift(seriesFor(h, hist, 'resident'), pool.filter((x) => x.access === 'draw' && pointKey(x) === key && drawFor(x, 'resident')).map((x) => seriesFor(x, hist, 'resident')), 'own+level') : undefined;
+    const useRes = residency === 'resident' || NR_TREND[h.state] !== 'pool';
+    const res = useRes && drawFor(h, 'resident') ? fitDrift(seriesFor(h, hist, 'resident'), pool.filter((x) => x.access === 'draw' && pointKey(x) === key && drawFor(x, 'resident')).map((x) => seriesFor(x, hist, 'resident')), 'own+level') : undefined;
     if (res) return { kind: 'drift', m: res, trend: 'resident' };
     const m = fitDrift(seriesFor(h, hist, residency), same.map((x) => seriesFor(x, hist, residency)), 'pool');
     return m && { kind: 'drift', m, trend: residency };
@@ -54,7 +61,8 @@ const deerError = extend(DEER_MAE);
  * Rebuild: python3 -I hunt-work/tools/creep-eval/final.py <repo> (resident) and nr_eval.py <repo> (nonresident).
  */
 type Mae = [number, number, number];
-const OR_DRIFT_MAE: Record<string, Record<Residency, Partial<Record<'all' | 'cut1-4' | 'cut5', Mae>>>> = {
+type MaeTable = Record<string, Partial<Record<Residency, Partial<Record<'all' | 'cut1-4' | 'cut5', Mae>>>>>;
+const OR_DRIFT_MAE: MaeTable = {
   bear: { nonresident: { all: [0.34, 0.45, 0.53], 'cut1-4': [0.32, 0.44, 0.51] }, resident: { all: [0.23, 0.32, 0.36], 'cut1-4': [0.19, 0.27, 0.3] } },
   deer: {
     nonresident: { all: [0.92, 1.51, 1.68], 'cut1-4': [0.61, 0.81, 1.19], cut5: [1.69, 2.68, 2.89] },
@@ -73,11 +81,38 @@ const OR_DRIFT_MAE: Record<string, Record<Residency, Partial<Record<'all' | 'cut
     resident: { all: [0.65, 0.71, 0.88], 'cut1-4': [0.54, 0.7, 0.83], cut5: [0.68, 0.72, 0.9] },
   },
 };
+/**
+ * Utah drift backtest (DWR draw results 2017–2026, cutoffs from each year's applicants per point level under R657-62-8;
+ * origins 2019–2024, fitted only on years up to the origin): mean absolute error of the points-round cutoff 1–3 drawings
+ * ahead. Residents: the hunt's own trend shrunk toward its pool, by pool. Nonresidents: the nonresident pool average
+ * (366 / 268 / 170 cases). `*` = every bonus pool. The applicant-flow model ran 1–2 points low here, like Oregon.
+ * Rebuild: the ut backtests in hunt-work/notes/UT-FOLLOWUPS.md.
+ */
+const UT_DRIFT_MAE: MaeTable = {
+  '*': { resident: { all: [1.33, 1.64, 2.01] }, nonresident: { all: [1.42, 1.78, 1.73] } },
+  'le-deer': { resident: { all: [1.48, 1.81, 2.27] } },
+  'le-elk': { resident: { all: [1.66, 1.99, 2.34] } },
+  'le-pronghorn': { resident: { all: [0.89, 1.1, 1.34] } },
+  'le-bear': { resident: { all: [1.2, 1.63, 2.03] } },
+  'oial-moose': { resident: { all: [0.48, 0.67, 0.58] } },
+  'oial-desert-bighorn': { resident: { all: [0.75, 0.89, 1.07] } },
+  'oial-rocky-mountain-bighorn': { resident: { all: [0.96, 0.79, 1.19] } },
+  'oial-mountain-goat': { resident: { all: [1.03, 1.08, 1.35] } },
+  // Preference pools (strict points order; same drift method).
+  'antlerless-elk': { resident: { all: [0.61, 0.74, 0.87] }, nonresident: { all: [0.77, 0.98, 1.05] } },
+  'antlerless-deer': { resident: { all: [0.62, 0.78, 1.25] }, nonresident: { all: [0.62, 0.78, 1.25] } }, // one shared pool
+  'doe-pronghorn': { resident: { all: [0.42, 0.57, 0.76] }, nonresident: { all: [1.39, 1.38, 0.78] } },
+  // General deer: 53/15/8 nonresident cases; too few resident (9/3/0) or dedicated-hunter ones, so they borrow these.
+  'general-deer': { resident: { all: [0.41, 0.51, 0.63] }, nonresident: { all: [0.41, 0.51, 0.63] } },
+  'dedicated-hunter': { resident: { all: [0.41, 0.51, 0.63] }, nonresident: { all: [0.41, 0.51, 0.63] } },
+};
+const DRIFT_MAE: Record<string, MaeTable> = { OR: OR_DRIFT_MAE, UT: UT_DRIFT_MAE };
 const fmtCut = (c: number) => (Math.abs(c - Math.round(c)) < 0.05 ? String(Math.round(c)) : c.toFixed(1));
 
 function errorFor(h: Hunt, f: Forecast, residency: Residency): ((k: number) => number) | undefined {
   if (f.kind === 'fit') return h.id.startsWith('ca-deer') ? deerError : undefined;
-  const t = h.state === 'OR' && h.pointPool ? OR_DRIFT_MAE[h.pointPool]?.[residency] : undefined;
+  const table = DRIFT_MAE[h.state];
+  const t = table && ((h.pointPool && table[h.pointPool]?.[residency]) || table['*']?.[residency]);
   const d = drawFor(h, residency);
   const c = d && observedCutoff(d);
   const g = c === undefined ? undefined : c >= 5 ? 'cut5' : c >= 1 ? 'cut1-4' : undefined;
@@ -176,7 +211,7 @@ export function CreepPanel({ hunt, points, residency, pool }: Props) {
       {catchYear && <p className="creep-flag ok">预计 {catchYear.year} 年你的积分能追上分数线（那年 {catchYear.points} 分）。</p>}
       {neverCatch && (
         <p className="creep-flag warn">
-          分数线涨得和你攒分一样快：10 年内按积分追不上，主要靠随机轮（每年约 {pct(proj[proj.length - 1].odds, 1)}）。
+          10 年内你的积分追不上分数线，主要靠随机轮（每年约 {pct(proj[proj.length - 1].odds, 1)}）。
         </p>
       )}
 
@@ -234,7 +269,11 @@ export function CreepPanel({ hunt, points, residency, pool }: Props) {
       <p className="chart-sub">
         {model.kind === 'fit' ? (
           <>
-            模型：没抽中的人每年 +1 分{weighted ? '，抽签权重 =（积分 + 1）²' : ''}；
+            模型：没抽中的人每年 +1 分{weighted ? '，抽签权重 =（积分 + 1）²' : ''}
+            {d.randomWeight && d.preferenceShare !== undefined
+              ? `，${d.preferenceShare > 0 ? `约 ${Math.round(d.preferenceShare * 100)}% 名额按积分从高到低发，其余` : '名额全部'}随机抽，每人有“积分 + 1”个抽签号、取最小的一个`
+              : ''}
+            ；
             {model.m.basis === 'fitted'
               ? `按这个狩猎 ${model.m.pairs} 组相邻年份拟合`
               : `这个狩猎历史数据不足，借用同类狩猎 ${model.m.pairs} 组相邻年份拟合`}
@@ -252,9 +291,11 @@ export function CreepPanel({ hunt, points, residency, pool }: Props) {
               ? `这个狩猎自己 ${model.m.ownPairs} 组相邻年份的${model.trend === 'resident' ? '本州' : ''}分数线变化，向同一积分池里分数线相近的狩猎（${model.m.poolPairs} 组）拉近`
               : `同一积分池 ${model.m.hunts} 个狩猎、${model.m.poolPairs} 组相邻年份的${residency === 'nonresident' ? '外州' : '本州'}分数线平均变化`}
             ，预计每年 {model.m.perYear >= 0 ? '+' : ''}
-            {model.m.perYear.toFixed(2)} 分；把 {d.year} 年{residency === 'nonresident' ? '外州' : '本州'}各积分档的中签率整体每年平移这么多，{err ? '中签概率已按回测误差打了折扣，' : ''}名额和规则按 {d.year} 年不变。历年分数线为积分轮最低中签分（按 ODFW 报告各积分档中签人数）。
+            {model.m.perYear.toFixed(2)} 分；把 {d.year} 年{residency === 'nonresident' ? '外州' : '本州'}各积分档的中签率整体每年平移这么多，{err ? '中签概率已按回测误差打了折扣，' : ''}名额和规则按 {d.year} 年不变。{hunt.state === 'UT' ? '历年分数线为积分轮最低中签分（按 DWR 公布的各积分档申请人数和名额，依规则推算）。' : '历年分数线为积分轮最低中签分（按 ODFW 报告各积分档中签人数）。'}
             {err
-              ? ` 回测（2017–2026 年 ODFW 报告，${residency === 'nonresident' ? '外州' : '本州'}、竞争程度相近的狩猎）：预测 1 年后平均误差约 ${err(1).toFixed(1)} 分，3 年后约 ${err(3).toFixed(1)} 分，基本不偏高也不偏低。加州用的“申请人流动”模型在俄勒冈系统性低估分数线，所以这里不用。`
+              ? hunt.state === 'UT'
+                ? ` 回测（2017–2026 年 DWR 抽签结果，${residency === 'nonresident' ? '外州' : '本州'}）：预测 1 年后平均误差约 ${err(1).toFixed(1)} 分，3 年后约 ${err(3).toFixed(1)} 分，基本不偏高也不偏低。加州用的“申请人流动”模型在犹他系统性低估分数线（1 年后约低 1 分，3 年后约低 2 分），所以这里不用。`
+                : ` 回测（2017–2026 年 ODFW 报告，${residency === 'nonresident' ? '外州' : '本州'}、竞争程度相近的狩猎）：预测 1 年后平均误差约 ${err(1).toFixed(1)} 分，3 年后约 ${err(3).toFixed(1)} 分，基本不偏高也不偏低。加州用的“申请人流动”模型在俄勒冈系统性低估分数线，所以这里不用。`
               : ''}
           </>
         )}

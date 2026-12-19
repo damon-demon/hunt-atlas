@@ -11,6 +11,8 @@ export function PointsChart({ draw, myPoints }: { draw: DrawStats; myPoints?: nu
   const data = [...(draw.byPoints ?? [])].filter((r) => r.applicants > 0).sort((a, b) => a.points - b.points);
   if (data.length === 0) return null;
   const hasDrawn = data.some((r) => r.drawn !== undefined);
+  // Bonus and weighted draws publish each level's draws from every round; elsewhere the count is the points round's.
+  const drawnLabel = draw.randomWeight ? '抽中（两轮合计）' : draw.weighting ? '抽中' : '积分轮抽中';
   const p = myPoints ?? 0;
   const myRow = [...data].reverse().find((r) => r.points <= p)?.points;
   const ahead = data.filter((r) => r.points > p).reduce((s, r) => s + r.applicants, 0);
@@ -44,7 +46,7 @@ export function PointsChart({ draw, myPoints }: { draw: DrawStats; myPoints?: nu
         <span className="chart-note">
           {hasDrawn && (
             <>
-              <i className="sw-bar drawn" /> 积分轮抽中 <i className="sw-bar" /> 未抽中 ·{' '}
+              <i className="sw-bar drawn" /> {drawnLabel} <i className="sw-bar" /> 未抽中 ·{' '}
             </>
           )}
           橙框 = 你的积分档
@@ -110,7 +112,7 @@ export function PointsChart({ draw, myPoints }: { draw: DrawStats; myPoints?: nu
         {hovered && (
           <div className="tip" role="status">
             <b>{hovered.points} 分</b> · 申请 {num(hovered.applicants)}
-            {hovered.drawn !== undefined && ` · 积分轮抽中 ${num(hovered.drawn)}（${pct(hovered.drawn / hovered.applicants, 0)}）`}
+            {hovered.drawn !== undefined && ` · ${drawnLabel} ${num(hovered.drawn)}（${pct(hovered.drawn / hovered.applicants, 0)}）`}
           </div>
         )}
       </div>
@@ -121,7 +123,7 @@ export function PointsChart({ draw, myPoints }: { draw: DrawStats; myPoints?: nu
             <tr>
               <th>积分</th>
               <th className="n">申请人数</th>
-              {hasDrawn && <th className="n">积分轮抽中</th>}
+              {hasDrawn && <th className="n">{drawnLabel}</th>}
             </tr>
           </thead>
           <tbody>

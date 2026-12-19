@@ -1076,6 +1076,12 @@ legend {
   text-align: center;
   word-break: break-word;
 }
+.tag-code.long {
+  font-size: clamp(26px, 3vw, 34px);
+  line-height: 1;
+  word-break: normal;
+  overflow-wrap: anywhere;
+}
 .tag-state {
   font-family: var(--f-mono);
   font-size: 11px;

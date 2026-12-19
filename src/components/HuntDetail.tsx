@@ -1,6 +1,6 @@
 import type { Business, Hunt } from '../types';
 import { accessFor, pointsMatter, SHRINK_K, type ScoredHunt } from '../lib/scoring';
-import { accessZh, huntLabel, num, pct, scoreColor, weaponZh } from '../lib/format';
+import { accessZh, huntLabel, isLongLabel, num, pct, scoreColor, weaponZh } from '../lib/format';
 import { plannerActions, usePlanner } from '../lib/planner';
 import { PointsChart } from './PointsChart';
 import { CreepPanel } from './CreepPanel';
@@ -42,17 +42,18 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, pool, 
       <div className="tag">
         <div className="tag-stub">
           <span className="grommet" aria-hidden="true" />
-          <span className="tag-code">{huntLabel(h)}</span>
+          <span className={isLongLabel(huntLabel(h)) ? 'tag-code long' : 'tag-code'}>{huntLabel(h)}</span>
           <span className="tag-state">{h.state} · {d?.year ?? h.harvest?.year ?? ''}</span>
         </div>
         <div className="tag-body">
           <h2 id="detail-title">{h.nameZh ?? h.name}</h2>
           <p className="tag-en">{h.name}</p>
-          {(h.residentOnly || h.nonresidentOnly || h.nonresidentGuideRequired) && (
+          {(h.residentOnly || h.nonresidentOnly || h.nonresidentGuideRequired || h.privateLandOnly) && (
             <p className="tag-flags">
               {h.residentOnly && <span className="chip stop">仅限本州居民</span>}
               {h.nonresidentGuideRequired && <span className="chip blaze">外州须雇向导</span>}
               {h.nonresidentOnly && <span className="chip ink">仅限外州</span>}
+              {h.privateLandOnly && <span className="chip blaze">仅限私人土地，须自己取得地主许可</span>}
             </p>
           )}
           <dl className="tag-facts">
@@ -93,7 +94,9 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, pool, 
                       : `按积分加权的随机抽签 · 没公布各积分档数据，这是所有申请人的平均中签率（积分少的人更低）· ${counts}`
                   : !usesPoints
                     ? `随机抽签，不看积分 · 单次申请的中签率 · ${counts}`
-                    : `按你的 ${points ?? 0} 分 · ${d.year} 年数据${d.minPointsDrawn !== undefined ? ` · 最低中签 ${d.minPointsDrawn} 分` : ''}`}
+                    : d.randomWeight
+                      ? `奖励积分抽签 · 按你的 ${points ?? 0} 分 · 用 ${d.year} 年各积分档申请人数按 DWR 规则推算（积分轮 + 随机轮）`
+                      : `按你的 ${points ?? 0} 分 · ${d.year} 年数据${d.minPointsDrawn !== undefined ? ` · 最低中签 ${d.minPointsDrawn} 分` : ''}`}
           </span>
         </div>
         {s.raw.perHunter !== undefined ? (

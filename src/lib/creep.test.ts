@@ -155,3 +155,54 @@ describe('drift projection (Oregon)', () => {
     for (let i = 1; i < path.length; i++) expect(path[i].cumulative).toBeGreaterThanOrEqual(path[i - 1].cumulative);
   });
 });
+
+describe('bonus draw (Utah: half to the highest points, then a lottery weighted by points + 1)', () => {
+  const d: DrawStats = {
+    year: 2026,
+    tags: 10,
+    preferenceShare: 0.5,
+    order: 'points-first',
+    randomWeight: 'points+1',
+    byPoints: [
+      { points: 20, applicants: 3 },
+      { points: 15, applicants: 4 },
+      { points: 10, applicants: 10 },
+      { points: 0, applicants: 100 },
+    ],
+  };
+
+  it('fills the points round from the top, then weights the random round', () => {
+    expect(levelOdds(d, 20)).toBe(1);
+    const at15 = levelOdds(d, 15)!;
+    const at10 = levelOdds(d, 10)!;
+    const at0 = levelOdds(d, 0)!;
+    expect(at15).toBeGreaterThan(0.5); // 2 of 4 in the points round, plus a weighted random chance
+    expect(at10).toBeGreaterThan(at0 * 5);
+    expect(cutoffPoints(d)).toBe(15);
+    // Expected permits across all levels add up to the tags.
+    const expected = d.byPoints!.reduce((s, r) => s + r.applicants * levelOdds(d, r.points)!, 0);
+    expect(expected).toBeCloseTo(10, 1);
+  });
+
+  it('estimates from the rules, not a level realized count', () => {
+    const official: DrawStats = { ...d, byPoints: d.byPoints!.map((r) => ({ ...r, drawn: r.points === 0 ? 0 : r.applicants })) };
+    expect(rateAt(official, 0)).toBeCloseTo(levelOdds(d, 0)!);
+    expect(rateAt(official, 0)).toBeGreaterThan(0);
+  });
+
+  it('a one-permit pool (no points round) is a pure weighted lottery', () => {
+    const one: DrawStats = { ...d, tags: 1, preferenceShare: 0 };
+    expect(cutoffPoints(one)).toBeUndefined();
+    const ratio = levelOdds(one, 20)! / levelOdds(one, 0)!; // 21 draw numbers vs 1, a bit under 21 without replacement
+    expect(ratio).toBeGreaterThan(19);
+    expect(ratio).toBeLessThan(21);
+  });
+
+  it('projects forward without losing the rules', () => {
+    const m = { retention: 0.9, newEntrants: 100, basis: 'fitted' as const, pairs: 3 };
+    const next = projectNext(d, m);
+    expect(next.randomWeight).toBe('points+1');
+    const ys = projectYears(d, m, 0, 5);
+    expect(ys[4].cumulative).toBeGreaterThan(ys[0].odds);
+  });
+});

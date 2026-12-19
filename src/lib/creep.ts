@@ -35,16 +35,18 @@ function prefFraction(above: number, atLevel: number, tags: number): number {
  */
 export const SQUARED_OFFSET = 1;
 const sqWeight = (p: number) => (p + SQUARED_OFFSET) ** 2;
+/** Bonus draw random round: one draw number for the application plus one per point, lowest counts (Utah R657-62-8(5)). */
+const linWeight = (p: number) => p + 1;
 
 /**
- * Chance of being drawn in a weighted draw without replacement, via the standard approximation
- * P(drawn | weight w) = 1 − e^(−λw), with λ chosen so the expected number drawn equals the tags.
+ * Weighted draw without replacement, via the standard approximation P(drawn | weight w) = 1 − e^(−λw),
+ * with λ chosen so the expected number drawn equals the tags. Infinity = everyone draws.
  */
-function weightedOdds(rows: { points: number; applicants: number }[], tags: number, p: number): number {
+function solveLambda(rows: { points: number; applicants: number }[], tags: number, weight: (p: number) => number): number {
   const total = rows.reduce((s, r) => s + r.applicants, 0);
-  if (tags >= total) return 1;
+  if (tags >= total) return Infinity;
   if (tags <= 0) return 0;
-  const expected = (lam: number) => rows.reduce((s, r) => s + r.applicants * (1 - Math.exp(-lam * sqWeight(r.points))), 0);
+  const expected = (lam: number) => rows.reduce((s, r) => s + r.applicants * (1 - Math.exp(-lam * weight(r.points))), 0);
   let lo = 0;
   let hi = 1;
   for (let i = 0; i < 200 && expected(hi) < tags; i++) hi *= 2;
@@ -53,20 +55,43 @@ function weightedOdds(rows: { points: number; applicants: number }[], tags: numb
     if (expected(mid) < tags) lo = mid;
     else hi = mid;
   }
-  return clamp01(1 - Math.exp(-((lo + hi) / 2) * sqWeight(p)));
+  return (lo + hi) / 2;
+}
+const oddsAt = (lam: number, w: number) => (lam === Infinity ? 1 : clamp01(1 - Math.exp(-lam * w)));
+
+// λ depends only on the drawing, not on the level asked about: solve once per DrawStats object.
+const lambdaCache = new WeakMap<DrawStats, number>();
+function cachedLambda(d: DrawStats, solve: () => number): number {
+  let lam = lambdaCache.get(d);
+  if (lam === undefined) lambdaCache.set(d, (lam = solve()));
+  return lam;
 }
 
 /** Per-level outcome of one drawing: points-round fraction and overall odds. Same rules as estimateDrawOdds. */
 function outcome(d: DrawStats, p: number): { pref: number; odds: number } | undefined {
   if (!usable(d)) return undefined;
   const rows = rowsOf(d);
-  if (d.weighting === 'squared-points') return { pref: 0, odds: weightedOdds(rows, d.tags!, p) };
+  if (d.weighting === 'squared-points') return { pref: 0, odds: oddsAt(cachedLambda(d, () => solveLambda(rows, d.tags!, sqWeight)), sqWeight(p)) };
   if (d.weighting === 'points') return undefined; // formula unknown: no per-level model
   const total = rows.reduce((s, r) => s + r.applicants, 0);
   const pointsTags = d.tags! * (d.preferenceShare ?? 1);
   const randomTags = d.tags! - pointsTags;
   const above = rows.filter((r) => r.points > p).reduce((s, r) => s + r.applicants, 0);
   const atLevel = rows.find((r) => key(r.points) === key(p))?.applicants ?? 0;
+  if (d.randomWeight === 'points+1') {
+    // Bonus draw (Utah): the points round to the highest levels, then everyone left in a lottery weighted by points + 1.
+    const pref = prefFraction(above, atLevel, pointsTags);
+    const lam = cachedLambda(d, () => {
+      let higher = 0;
+      const left = rows.map((r) => {
+        const f = prefFraction(higher, r.applicants, pointsTags);
+        higher += r.applicants;
+        return { points: r.points, applicants: r.applicants * (1 - f) };
+      });
+      return solveLambda(left, d.tags! - Math.min(pointsTags, total), linWeight);
+    });
+    return { pref, odds: clamp01(pref + (1 - pref) * oddsAt(lam, linWeight(p))) };
+  }
   if (d.order === 'random-first') {
     const rr = Math.min(1, randomTags / total);
     const pref = prefFraction(above * (1 - rr), atLevel * (1 - rr), pointsTags);
@@ -92,6 +117,9 @@ export function rateAt(d: DrawStats, p: number): number | undefined {
   const total = d.applicants ?? rows.reduce((s, r) => s + r.applicants, 0);
   if (!usable(d) || total <= 0) return undefined;
   const level = rows.find((r) => r.points === p);
+  // Bonus draw: replay both rounds from the applicant counts. A level's realized count (e.g. 0 of 30 drawn at 0 points
+  // with 8 random permits) is one roll of the dice, not the chance; the model matches DWR's 2026 results within ~1.4 points.
+  if (d.randomWeight) return levelOdds(d, p);
   if (d.order !== 'random-first' && !d.weighting && level?.drawn !== undefined) {
     const pointsTags = d.tags! * (d.preferenceShare ?? 1);
     const remaining = total - Math.min(pointsTags, total);
@@ -172,6 +200,7 @@ export function projectNext(d: DrawStats, m: CreepModel): DrawStats {
     tags: d.tags,
     preferenceShare: d.preferenceShare,
     order: d.order,
+    randomWeight: d.randomWeight,
     pool: d.pool,
     weighting: d.weighting,
     byPoints,

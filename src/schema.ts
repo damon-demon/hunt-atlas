@@ -38,6 +38,7 @@ const drawStats = z
       .optional(),
     preferenceShare: frac.optional(),
     order: z.enum(['points-first', 'random-first']).optional(),
+    randomWeight: z.literal('points+1').optional(),
     pool: z.enum(['all', 'resident', 'nonresident']).optional(),
     weighting: z.enum(['squared-points', 'points']).optional(),
     noteZh: z.string().optional(),
@@ -171,6 +172,7 @@ export const huntSchema = z
     residentOnly: z.boolean().optional(),
     nonresidentOnly: z.boolean().optional(),
     nonresidentGuideRequired: z.boolean().optional(),
+    privateLandOnly: z.boolean().optional(),
     draw: drawStats.optional(),
     drawNonresident: drawStats.optional(),
     harvest: z

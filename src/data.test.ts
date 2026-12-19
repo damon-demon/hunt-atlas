@@ -84,7 +84,9 @@ describe('referential integrity', () => {
       if (h.draw?.pool === 'nonresident') bad.push(`${h.id}: nonresident numbers belong in drawNonresident`);
       if (h.residentOnly && (h.drawNonresident || h.nonresidentQuota || h.nonresidentGuideRequired || h.accessNonresident)) bad.push(`${h.id}: residentOnly hunt has nonresident fields`);
       for (const d of [h.draw, h.drawNonresident])
-        if (d?.weighting && (d.preferenceShare !== undefined || d.order !== undefined)) bad.push(`${h.id}: weighted draw with preference settings`);
+        if (d?.weighting && (d.preferenceShare !== undefined || d.order !== undefined || d.randomWeight)) bad.push(`${h.id}: weighted draw with preference settings`);
+      for (const d of [h.draw, h.drawNonresident])
+        if (d?.randomWeight && (d.preferenceShare === undefined || d.order === 'random-first')) bad.push(`${h.id}: bonus draw needs preferenceShare and a points-first order`);
       // Outside CA every species shares one unit map, so draws must name their point pool.
       // Points shared across hunts need an explicit pool outside CA (AK-style pure lotteries have no points).
       if (h.state !== 'CA' && h.access === 'draw' && !h.pointPool && pointsMatter(h)) bad.push(`${h.id}: point draw without pointPool`);

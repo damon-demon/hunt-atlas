@@ -35,7 +35,12 @@ export const businessLetter: Record<BusinessType, string> = { guide: 'G', taxide
 
 export const metricZh = { odds: '抽中概率', success: '成功率', quality: '猎物质量' } as const;
 
-export const pct = (n: number | undefined, digits = 0) => (n === undefined ? '—' : `${(n * 100).toFixed(digits)}%`);
+export const pct = (n: number | undefined, digits = 0) => {
+  if (n === undefined) return '—';
+  const s = (n * 100).toFixed(digits);
+  // A real but tiny chance shouldn't read as zero.
+  return n > 0 && Number(s) === 0 ? `<${(10 ** -digits).toFixed(digits)}%` : `${s}%`;
+};
 export const num = (n: number | undefined) => (n === undefined ? '—' : n.toLocaleString('en-US'));
 export const usd = (n: number | undefined) =>
   n === undefined ? '—' : `$${n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;

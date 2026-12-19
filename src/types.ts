@@ -184,6 +184,11 @@ export interface DrawStats {
   byPoints?: DrawPointRow[];
   preferenceShare?: number; // fraction of tags allocated by points (e.g. 0.9)
   order?: 'points-first' | 'random-first'; // which round is drawn first (default points-first)
+  /**
+   * Random round weighted by points: every applicant holds points + 1 draw numbers and the lowest one counts
+   * (Utah R657-62-8(5)). With it, byPoints[].drawn counts permits from both rounds.
+   */
+  randomWeight?: 'points+1';
   /** who these numbers cover (default 'all'): one shared pool, or residents / nonresidents drawn or reported separately */
   pool?: 'all' | 'resident' | 'nonresident';
   /**
@@ -236,6 +241,8 @@ export interface Hunt {
   nonresidentOnly?: boolean;
   /** nonresidents must hunt with a licensed guide (or a qualifying resident relative), e.g. AK brown bear, Dall sheep, goat */
   nonresidentGuideRequired?: boolean;
+  /** valid only on private land, and the hunter arranges access with a landowner (e.g. Utah private-lands-only permits; not CWMUs, whose permit includes access) */
+  privateLandOnly?: boolean;
   draw?: DrawStats; // all applicants, or residents when draw.pool === 'resident'
   drawNonresident?: DrawStats; // separate nonresident numbers (pool 'nonresident'), when the state draws or reports them apart
   harvest?: HarvestStats;

@@ -1,0 +1,1030 @@
+{
+  "code": "UT",
+  "nameZh": "犹他州",
+  "nameEn": "Utah",
+  "agency": {
+    "name": "Utah Division of Wildlife Resources (DWR)",
+    "url": "https://wildlife.utah.gov"
+  },
+  "licenseYear": "2026-27",
+  "center": [
+    39.3,
+    -111.7
+  ],
+  "zoom": 6,
+  "mapNoteZh": "猎区是 DWR 的狩猎边界（hunt boundary），用 DWR 的边界编号表示，例如 94 = Henry Mtns，名称如 Book Cliffs, Bitter Creek。所有物种共用一套边界：一条边界常被多个猎号共用（如同一单元的射箭、前装枪、步枪猎号），一个猎号也可以由多条边界合成（如全州保育许可、一般季任意公马鹿和 spike、扩展射箭区、熊的追猎区、秋季火鸡区），边界之间会重叠（单元、子单元、一般季大区、CWMU）。边界来自 DWR ArcGIS 服务器上的狩猎边界数据，也就是 Utah Hunt Planner（hunt.utah.gov）用的同一套；为了加载快做了简化（只删减了多余的点，没有挪动边界）。只限私人土地或登记土地的猎号（Private Land Only、Landowner Association、CWMU）地图只能画出所在的整条边界。DWR 说明所有猎区都不包括马鹿 CWMU、原住民托管地、国家公园和其他禁猎区，边界内也可能有私人土地；DWR 声明地图仅供参考，以手册和 hunt.utah.gov 的边界文字描述为准。",
+  "licenses": [
+    {
+      "id": "hunting-license",
+      "nameZh": "365 天狩猎执照（18–64 岁）",
+      "nameEn": "365-day Hunting License (18–64)",
+      "residentFee": 40,
+      "nonresidentFee": 144,
+      "noteZh": "从购买日起 365 天有效（不是日历年）。申请任何抽签许可或积分前必须先有狩猎或组合执照（执照在申请当天有效即可），出猎时也必须有效——3 月买的执照能用到次年 3 月，覆盖同年秋季猎季。65 岁以上居民 $31（非居民仍 $144）；多年执照（最多 5 年）居民 $39 / 年、非居民 $143 / 年。1965 年 12 月 31 日以后出生的人须先有 DWR 认可的猎人教育证明才能买执照或许可。非居民大型猎物许可另附 365 天钓鱼执照。",
+      "group": "license",
+      "required": true
+    },
+    {
+      "id": "combination-license",
+      "nameZh": "365 天组合执照（狩猎 + 钓鱼，18–64 岁）",
+      "nameEn": "365-day Combination License (18–64)",
+      "residentFee": 44,
+      "nonresidentFee": 190,
+      "noteZh": "可代替狩猎执照，同时能钓鱼；65 岁以上居民 $35；多年组合执照居民 $43 / 年、非居民 $189 / 年。",
+      "group": "license",
+      "optional": true
+    },
+    {
+      "id": "youth-hunting-license",
+      "nameZh": "青少年 365 天狩猎执照（14–17 岁）",
+      "nameEn": "365-day Hunting License (14–17)",
+      "residentFee": 16,
+      "nonresidentFee": 44,
+      "noteZh": "13 岁及以下居民 $11、非居民 $44；17 岁及以下组合执照居民 $20、非居民 $58。猎大型猎物须年满 12 岁（11 岁、当年 12 月 31 日前满 12 岁的可先申请）。",
+      "group": "license",
+      "optional": true
+    },
+    {
+      "id": "nr-3day-small-game",
+      "nameZh": "非居民 3 天小型猎物执照",
+      "nameEn": "Nonresident 3-day Small Game License",
+      "nonresidentFee": 89,
+      "noteZh": "只能猎水禽和高地猎物（upland game），不能用来申请或取得任何许可——包括免费的斑尾鸽 / 白尾雷鸟许可、火鸡、沙丘鹤、天鹅和松鸡许可。",
+      "group": "license",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "brant",
+        "american-coot",
+        "wilsons-snipe",
+        "mourning-dove",
+        "white-winged-dove",
+        "eurasian-collared-dove",
+        "american-crow",
+        "ring-necked-pheasant",
+        "california-quail",
+        "gambels-quail",
+        "chukar",
+        "gray-partridge",
+        "dusky-grouse",
+        "ruffed-grouse",
+        "cottontail-rabbit",
+        "snowshoe-hare"
+      ],
+      "optional": true
+    },
+    {
+      "id": "furbearer-license",
+      "nameZh": "毛皮动物执照（Furbearer License）",
+      "nameEn": "Furbearer License",
+      "residentFee": 33,
+      "nonresidentFee": 255,
+      "noteZh": "猎或设陷阱捕獾、河狸、bobcat、灰狐、敏狐、松貂、水貂、环尾猫、斑臭鼬和鼬时需要（另须狩猎或组合执照以外的这张执照）。郊狼、麝鼠、浣熊、赤狐、条纹臭鼬不需要毛皮动物执照，但设陷阱仍须陷阱登记。1984 年 12 月 31 日以后出生的人买 bobcat / marten 许可前须有毛皮猎人教育（furharvester education）。",
+      "group": "license",
+      "speciesIds": [
+        "american-badger",
+        "beaver",
+        "bobcat",
+        "gray-fox",
+        "kit-fox",
+        "american-marten",
+        "mink",
+        "ringtail",
+        "western-spotted-skunk",
+        "weasel"
+      ],
+      "optional": true
+    },
+    {
+      "id": "trap-registration",
+      "nameZh": "陷阱登记（Trap Registration License，一次付清）",
+      "nameEn": "Trap Registration License",
+      "residentFee": 10,
+      "nonresidentFee": 20,
+      "noteZh": "任何设陷阱的人都要（包括捕郊狼、浣熊和美洲狮），只付一次；陷阱上须标登记号。",
+      "group": "other",
+      "speciesIds": [
+        "american-badger",
+        "beaver",
+        "bobcat",
+        "gray-fox",
+        "kit-fox",
+        "american-marten",
+        "mink",
+        "ringtail",
+        "western-spotted-skunk",
+        "weasel",
+        "coyote",
+        "raccoon",
+        "red-fox",
+        "muskrat",
+        "striped-skunk",
+        "mountain-lion"
+      ],
+      "optional": true
+    },
+    {
+      "id": "federal-duck-stamp",
+      "nameZh": "联邦鸭票（Federal Duck Stamp）",
+      "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+      "residentFee": 25,
+      "nonresidentFee": 25,
+      "noteZh": "16 岁及以上猎水禽（鸭、雁、天鹅等）须有，7 月 1 日至次年 6 月 30 日有效；可在邮局或 DWR 网站买电子鸭票（可能另收手续费），DWR 办事处不卖。",
+      "group": "validation",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "brant",
+        "tundra-swan"
+      ]
+    },
+    {
+      "id": "hip",
+      "nameZh": "候鸟 HIP 登记号（免费）",
+      "nameEn": "Migratory Game Bird Harvest Information Program (HIP)",
+      "residentFee": 0,
+      "nonresidentFee": 0,
+      "noteZh": "猎任何候鸟（鸭、雁、天鹅、鹤、骨顶鸡、沙锥、鸽类、乌鸦）的人不论年龄都要；2026–27 季的号码有效期 2026-03-11 至 2027-03-10，在 wildlife.utah.gov/uthip 网上登记后写在执照上。",
+      "group": "validation",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "brant",
+        "american-coot",
+        "wilsons-snipe",
+        "tundra-swan",
+        "sandhill-crane",
+        "mourning-dove",
+        "white-winged-dove",
+        "band-tailed-pigeon",
+        "american-crow"
+      ]
+    },
+    {
+      "id": "wma-access-permit",
+      "nameZh": "WMA 数字通行许可（免费）",
+      "nameEn": "WMA Digital Access Permit",
+      "residentFee": 0,
+      "nonresidentFee": 0,
+      "noteZh": "进入 Davis、Salt Lake、Utah、Weber 四县的野生动物 / 水禽管理区（WMA）时，18 岁以上须有这张免费许可或有效的狩猎、钓鱼、组合执照；DWR 说 3 年内逐步推广到全州的 WMA。",
+      "group": "access",
+      "optional": true
+    },
+    {
+      "id": "draw-application",
+      "nameZh": "抽签申请费（每物种 / 每个积分）",
+      "nameEn": "Drawing Application Fee",
+      "residentFee": 10,
+      "nonresidentFee": 21,
+      "noteZh": "大型猎物、无角、熊、火鸡、鹤天鹅松鸡抽签都按物种（或每个积分）收，不退；许可费只有抽中才扣。信用卡 / 借记卡另收 2.2%。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "mule-deer",
+        "elk",
+        "pronghorn",
+        "moose",
+        "bison",
+        "desert-bighorn-sheep",
+        "rocky-mountain-bighorn-sheep",
+        "mountain-goat",
+        "black-bear",
+        "wild-turkey",
+        "sandhill-crane",
+        "tundra-swan",
+        "greater-sage-grouse",
+        "sharp-tailed-grouse"
+      ]
+    },
+    {
+      "id": "point-only",
+      "nameZh": "只买积分（bonus / preference point）",
+      "nameEn": "Bonus or Preference Point Only",
+      "residentFee": 10,
+      "nonresidentFee": 21,
+      "noteZh": "在申请期选积分代码、付申请费即得 1 分（大型猎物 3 月–4 月申请期或 6 月无角申请期都可以买）。非居民每年可为所有限量和终身一次物种各买 1 分，居民最多 1 个限量物种 + 1 个终身一次物种；同一物种不能同时申请许可和积分。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "mule-deer",
+        "elk",
+        "pronghorn",
+        "moose",
+        "bison",
+        "desert-bighorn-sheep",
+        "rocky-mountain-bighorn-sheep",
+        "mountain-goat",
+        "black-bear",
+        "wild-turkey",
+        "sandhill-crane",
+        "tundra-swan",
+        "greater-sage-grouse",
+        "sharp-tailed-grouse"
+      ],
+      "optional": true
+    },
+    {
+      "id": "general-deer-permit",
+      "nameZh": "一般季公鹿许可",
+      "nameEn": "General-season Buck Deer Permit",
+      "residentFee": 46,
+      "nonresidentFee": 599,
+      "noteZh": "抽签（偏好积分）中签后付；抽签剩下的 7 月 7 日先到先得（买了会清零偏好积分）。青少年一般季鹿居民 $40、非居民 $499。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "mule-deer"
+      ]
+    },
+    {
+      "id": "le-deer-permit",
+      "nameZh": "限量 / 管理 / cactus 公鹿许可",
+      "nameEn": "Limited-entry Buck Deer Permit",
+      "residentFee": 94,
+      "nonresidentFee": 1070,
+      "noteZh": "奖励积分抽签；CWMU 公鹿同价。多季限量公鹿（multiseason）居民 $170、非居民 $2,130。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "mule-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "premium-deer-permit",
+      "nameZh": "精品限量公鹿许可（Premium LE：Henry Mtns、Paunsaugunt）",
+      "nameEn": "Premium Limited-entry Buck Deer Permit",
+      "residentFee": 185,
+      "nonresidentFee": 1398,
+      "noteZh": "多季精品限量居民 $336、非居民 $2,330；精品 CWMU 公鹿同价。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "mule-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "dedicated-hunter",
+      "nameZh": "Dedicated Hunter 三年计划（成人）",
+      "nameEn": "Dedicated Hunter Program (adult)",
+      "residentFee": 215,
+      "nonresidentFee": 1248,
+      "noteZh": "在大型猎物抽签里申请，中了 3 年内每年都能猎同一个一般季鹿单元的所有季节，须做 32 小时志愿服务；青少年居民 $120、非居民 $915；终身执照持有人 $86。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "mule-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "antlerless-deer-permit",
+      "nameZh": "无角鹿许可",
+      "nameEn": "Antlerless Deer Permit",
+      "residentFee": 35,
+      "nonresidentFee": 236,
+      "noteZh": "6 月无角抽签（偏好积分）；两头母鹿许可（two-doe）居民 $50、非居民 $434。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "mule-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "general-elk-permit",
+      "nameZh": "一般季公马鹿许可（任意公马鹿 / spike / 射箭）",
+      "nameEn": "General-season Bull Elk Permit",
+      "residentFee": 56,
+      "nonresidentFee": 849,
+      "noteZh": "不用抽签，7 月先到先得：射箭 7/7、任意公马鹿 7/9、spike 7/16（2026 年）；多季 spike 居民 $200、非居民 $1,255；青少年一般季马鹿居民 $50、非居民 $749。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "elk"
+      ]
+    },
+    {
+      "id": "le-elk-permit",
+      "nameZh": "限量公马鹿许可",
+      "nameEn": "Limited-entry Bull Elk Permit",
+      "residentFee": 314,
+      "nonresidentFee": 1950,
+      "noteZh": "奖励积分抽签；CWMU 公马鹿同价。多季限量公马鹿居民 $564、非居民 $2,655。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "elk"
+      ]
+    },
+    {
+      "id": "antlerless-elk-permit",
+      "nameZh": "无角马鹿许可",
+      "nameEn": "Antlerless Elk Permit",
+      "residentFee": 56,
+      "nonresidentFee": 649,
+      "noteZh": "6 月无角抽签（偏好积分）或之后买剩余；私人土地无角马鹿同价。Antlerless elk control 许可居民 $40、非居民 $236（7 月 28 日起直接买，不影响积分）。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "elk"
+      ],
+      "optional": true
+    },
+    {
+      "id": "le-pronghorn-permit",
+      "nameZh": "限量公叉角羚许可",
+      "nameEn": "Limited-entry Buck Pronghorn Permit",
+      "residentFee": 63,
+      "nonresidentFee": 571,
+      "noteZh": "奖励积分抽签；CWMU 同价。母叉角羚（doe）居民 $35、非居民 $236，两头母羚居民 $60、非居民 $434（无角抽签）。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "pronghorn"
+      ]
+    },
+    {
+      "id": "moose-permit",
+      "nameZh": "公驼鹿许可（终身一次）",
+      "nameEn": "Bull Moose Permit",
+      "residentFee": 454,
+      "nonresidentFee": 3488,
+      "noteZh": "无角驼鹿居民 $249、非居民 $2,200（无角抽签）。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "moose"
+      ]
+    },
+    {
+      "id": "bison-permit",
+      "nameZh": "野牛许可（终身一次，Antelope Island 以外）",
+      "nameEn": "Bison Permit",
+      "residentFee": 460,
+      "nonresidentFee": 4840,
+      "noteZh": "Antelope Island 野牛居民 $1,221；Fees 页列非居民 $5,754，但 2026 手册猎号表只列居民价。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "bison"
+      ]
+    },
+    {
+      "id": "bighorn-permit",
+      "nameZh": "大角羊公羊许可（沙漠 / 落基山，终身一次）",
+      "nameEn": "Bighorn Sheep Ram Permit",
+      "residentFee": 564,
+      "nonresidentFee": 3988,
+      "noteZh": "落基山大角羊母羊（ewe）居民 $110、非居民 $2,100（无角抽签）。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "desert-bighorn-sheep",
+        "rocky-mountain-bighorn-sheep"
+      ]
+    },
+    {
+      "id": "goat-permit",
+      "nameZh": "雪羊许可（终身一次）",
+      "nameEn": "Mountain Goat Permit",
+      "residentFee": 454,
+      "nonresidentFee": 3488,
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "mountain-goat"
+      ]
+    },
+    {
+      "id": "bear-permit",
+      "nameZh": "黑熊 harvest-objective 许可",
+      "nameEn": "Black Bear Harvest-objective Permit",
+      "residentFee": 93,
+      "nonresidentFee": 600,
+      "noteZh": "3 月 10 日起直接买（猎季开始后买的 3 天后才生效，2026 年最晚 11 月 5 日买）；限量熊许可同价，多季限量熊居民 $183、非居民 $889。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "black-bear"
+      ]
+    },
+    {
+      "id": "bear-pursuit-permit",
+      "nameZh": "黑熊追猎许可（pursuit，只追不杀）",
+      "nameEn": "Bear Pursuit Permit",
+      "residentFee": 45,
+      "nonresidentFee": 342,
+      "noteZh": "买后 365 天有效，只能在追猎季用；受限追猎（restricted pursuit）许可同价，须抽签。追美洲狮不需要任何许可。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "black-bear"
+      ],
+      "optional": true
+    },
+    {
+      "id": "turkey-permit",
+      "nameZh": "火鸡许可（春季一般季 / 限量 / CWMU）",
+      "nameEn": "Wild Turkey Permit",
+      "residentFee": 40,
+      "nonresidentFee": 175,
+      "noteZh": "春季一般季 3 月 11 日起直接买；限量和 CWMU 须抽签。青少年一般季居民 $25（手册注明非居民不适用）。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "wild-turkey"
+      ]
+    },
+    {
+      "id": "crane-permit",
+      "nameZh": "沙丘鹤许可（每张 1 只）",
+      "nameEn": "Sandhill Crane Permit",
+      "residentFee": 40,
+      "nonresidentFee": 175,
+      "noteZh": "抽签，另付申请费。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "sandhill-crane"
+      ]
+    },
+    {
+      "id": "swan-permit",
+      "nameZh": "苔原天鹅许可（每张 1 只）",
+      "nameEn": "Tundra Swan Permit",
+      "residentFee": 40,
+      "nonresidentFee": 175,
+      "noteZh": "抽签，另付申请费；每年申请前须完成天鹅辨认课程。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "tundra-swan"
+      ]
+    },
+    {
+      "id": "grouse-permit",
+      "nameZh": "艾草松鸡 / 尖尾松鸡许可（每张 2 只）",
+      "nameEn": "Sage-grouse / Sharp-tailed Grouse Permit",
+      "residentFee": 0,
+      "nonresidentFee": 0,
+      "noteZh": "许可本身免费，但须通过抽签取得并付不退的申请费（居民 $10、非居民 $21）。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "greater-sage-grouse",
+        "sharp-tailed-grouse"
+      ]
+    },
+    {
+      "id": "pigeon-ptarmigan-permit",
+      "nameZh": "斑尾鸽 / 白尾雷鸟许可（免费）",
+      "nameEn": "Band-tailed Pigeon / White-tailed Ptarmigan Permit",
+      "residentFee": 0,
+      "nonresidentFee": 0,
+      "noteZh": "用于统计，2026 年 7 月 30 日起网上和代售点领取；须先有狩猎或组合执照（3 天小型猎物执照不行）。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "band-tailed-pigeon",
+        "white-tailed-ptarmigan"
+      ]
+    },
+    {
+      "id": "bobcat-permit",
+      "nameZh": "Bobcat 许可（每张 1 只，最多 6 张）",
+      "nameEn": "Bobcat Permit",
+      "residentFee": 17,
+      "nonresidentFee": 89,
+      "noteZh": "2026–27 季 10 月 1–31 日在网上和代售点卖；须同时持毛皮动物执照和陷阱登记。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "bobcat"
+      ]
+    },
+    {
+      "id": "marten-permit",
+      "nameZh": "Marten 许可（免费）",
+      "nameEn": "Marten Permit",
+      "residentFee": 0,
+      "nonresidentFee": 0,
+      "noteZh": "DWR 办事处免费领，每季 1 张；2026–27 季 2026-08-27 至 2027-03-01 可领。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "american-marten"
+      ]
+    },
+    {
+      "id": "late-harvest-report",
+      "nameZh": "迟交收获报告罚款",
+      "nameEn": "Late Harvest Reporting Penalty",
+      "residentFee": 25,
+      "nonresidentFee": 25,
+      "noteZh": "大型猎物、无角、终身一次、火鸡、天鹅许可没按时交收获报告，下一年不能申请抽签或积分，补交报告并付这笔罚款后恢复资格。Fees 页、野外规定和无角手册写 $25，2026 大型猎物申请手册写 $50。",
+      "group": "other",
+      "optional": true
+    }
+  ],
+  "feesNoteZh": "价格来自 DWR Fees 页面（2026-10-08 更新）和 2026 年各手册的费用表。非居民执照 2025 年 7 月 1 日、非居民许可和申请费 2025 年 9 月 1 日起涨价（立法会授权，用于购买栖息地）。所有信用卡 / 借记卡交易加收 2.2% 手续费。执照从购买日起 365 天有效，不按日历年。抽签申请费居民 $10、非居民 $21（每物种或每个积分）不退，许可费抽中才扣；非居民大型猎物许可附带 365 天钓鱼执照。Sportsman 许可和残障退伍军人折扣执照只限居民。",
+  "pointSystem": {
+    "type": "hybrid",
+    "summaryZh": "两套积分：限量（limited-entry）和终身一次（once-in-a-lifetime）物种、限量黑熊、限量火鸡、无角驼鹿和母大角羊用奖励积分——每个猎号 50% 名额给最高积分，其余随机（每个积分多一个随机号）；一般季公鹿、无角鹿、无角马鹿、母叉角羚、沙丘鹤、天鹅和两种松鸡用偏好积分，高分先抽、不保留比例。非居民名额按猎号单列，规则没有固定比例（2025 年约占限量和终身一次许可的 7–10%）。",
+    "headlineZh": "奖励积分 + 偏好积分；限量 / 终身一次每猎号一半名额给最高分；2027 年大型猎物抽签日期未公布（2026 年 3/19–4/23）；限量火鸡 12/15–29 正在申请。",
+    "explainZh": "**两套积分（hybrid）**\n- **奖励积分（bonus point）**：限量（limited-entry）公鹿、公马鹿、公叉角羚（含精品限量、管理公鹿、CWMU），五种终身一次物种（公驼鹿、野牛、沙漠大角羊、落基山大角羊、雪羊），限量黑熊和受限追猎，无角驼鹿，母大角羊，限量火鸡。规则原文（R657-62-8(4)(a)）：「Fifty percent of the permits for each hunt unit will be reserved for applicants with the greatest number of bonus points.」这一半按**第一志愿**从最高积分往下发；另一半在其余所有人中随机抽，DWR 的说法是：「Each year you apply for a permit, you receive a random drawing number for your current application and a random drawing number for every bonus point you have. Your lowest random number is then used in the drawing.」所以积分在随机那一半里也有用。\n- **偏好积分（preference point）**：一般季公鹿、无角鹿、无角马鹿、母叉角羚、沙丘鹤、艾草松鸡、尖尾松鸡、苔原天鹅；Dedicated Hunter 另有自己的偏好积分。高分先抽、**不保留 50%**：DWR 原话「with the preference point system, we look at everyone with the highest number of points first and evaluate their first choice… But we do not reserve 50% of the permits」。\n- 没抽中（或只买积分）每物种加 1 分；组队时积分取平均、向下取整。积分不能转让，也不能在物种之间转移。申请或买积分都要先有当年有效的狩猎 / 组合执照。\n\n**申请期（2027 年大型猎物日期还没公布）**\n- 2027 年大型猎物申请手册本站更新时（2026-12-19）**还没出**，以下是 2026 年的日期，供参考：\n- 大型猎物（限量、终身一次、一般季公鹿、Dedicated Hunter、青少年抽签马鹿）：**2026 年 3 月 19 日上午 8 点到 4 月 23 日晚 11 点（MDT）**，5 月 31 日前出结果，7 月初寄许可。\n- 无角（无角鹿、马鹿、母叉角羚、无角驼鹿、母大角羊）：6 月 9–23 日，7 月 8 日前出结果；这期间也是**第二次买大型猎物积分**的机会。\n- 黑熊：2 月 10–24 日，3 月 5 日出结果，3 月 10 日起卖 harvest-objective 和剩余许可。\n- 沙丘鹤、天鹅、两种松鸡：6 月 30 日–7 月 14 日，7 月 23 日出结果。\n- **限量火鸡（2027 年春季）：2026 年 12 月 15–29 日，正在申请**，2027 年 1 月 7 日出结果，3 月 11 日卖剩余限量和一般季许可。\n- 2026 年起申请改用新系统 utahdraws.com（电话 855-883-7297）；DWR 不再发静态中签率 PDF，只在 utahdraws.com 上提供互动查询。申请期内可在 utahdraws.com 免费修改申请（整份撤回后再交会重新收费），申请费不退。\n\n**谁能报什么**\n- **居民**每年可报：1 个限量物种（公鹿、公马鹿或公叉角羚，含 CWMU）+ 1 个终身一次物种（许可或积分都算），另加一般季公鹿或 Dedicated Hunter 其一。\n- **非居民**可报**所有**限量物种和所有终身一次物种，再加 1 个一般季物种；手册原文：「If eligible, nonresidents may apply for all limited-entry* and once-in-a-lifetime species, in addition to one general-season species.」非居民不能在抽签里报 CWMU（只能直接向 CWMU 经营者买）。同一物种不能同时报许可和积分。\n- 不论居民非居民，**每年最多抽中 1 个限量或终身一次许可**，每种大型猎物每年只能有 1 张许可（马鹿例外，见下）。\n\n**抽签顺序（R657-62-18）**\n1. 限量公鹿（含精品限量、CWMU、管理公鹿）→ 2. 限量公马鹿（含 CWMU）→ 3. 限量公叉角羚（含 CWMU）→ 4. 终身一次物种 → 5. 一般季公鹿：终身执照持有人、青少年 Dedicated Hunter、Dedicated Hunter、青少年、其他人 → 6. 青少年抽签任意公马鹿。\n- 抽中限量公鹿、公马鹿或公叉角羚的人不再参加终身一次抽签（终身一次那边改加 1 分）。\n- 居民名额和非居民名额**分开**处理；所有志愿处理完后如果还有剩，再把居民和非居民的剩余名额互相开放（「a second evaluation will be done allowing cross-over usage of remaining resident and nonresident permit quotas」）。\n\n**非居民名额**\n- R657-62、R657-5 和 Utah Code 23A 里**都没有找到固定的非居民百分比**；名额由委员会逐猎号定，手册猎号表用黑字表示「至少 1 张非居民许可」、蓝字表示「只限居民」，具体张数在 Utah Hunt Planner（hunt.utah.gov）和 utahdraws.com 上看。\n- 本站按 2025 年 DWR 抽签报告的总数计算：非居民约拿到限量公鹿 9.0%、公马鹿 9.2%、公叉角羚 10.2%、驼鹿 7.4%、野牛 9.3%、沙漠大角羊 10.5%、落基山大角羊 10.0%、雪羊 8.9%、一般季公鹿 7.3%。\n- 报告里的积分是申请人**申请时已有的积分**（报告有 0 分一行）；这是本站根据报告格式的推断，DWR 没有明说。\n\n**组队**\n- 限量公鹿、公马鹿、公叉角羚、一般季公鹿和居民 CWMU 可最多 4 人组队，所有人填相同志愿；名额不够全组就整组跳过。**终身一次物种、sportsman、熊、无角驼鹿和母大角羊不能组队**。\n- 居民和非居民可以混组，但手册提醒：如果组里有非居民、而某个猎号没有非居民名额，**整组（包括居民）都抽不到那个猎号**。\n\n**等待期和终身一次**\n- 通过抽签取得限量、精品限量、管理或 CWMU 公鹿：**5 季**不能再报；限量、管理或 CWMU 公马鹿：**5 季**；公叉角羚：**2 季**；限量熊和受限追猎：**2 年**；无角驼鹿和母大角羊：**5 季**。\n- 一般季许可、保育（conservation）、sportsman、expo 许可、从土地主 / CWMU 经营者手里取得的鹿、马鹿、叉角羚许可**没有等待期**（但从 CWMU 取得的公驼鹿有）。\n- 终身一次物种每种一生只能取得一次，不论来自抽签、expo、保育组织还是土地主；在 expo 或保育组织拿到终身一次许可的人不能再在公开抽签里报该物种。Nine Mile 单元的野牛许可 7 月直接卖，**买了就终身不能再报野牛**。\n- 买抽签剩下的限量或终身一次许可会**清零积分并开始等待期**（R657-62-15）。\n\n**退签和积分**\n- 猎季开始前至少 30 天退签：恢复已有积分，但当年不加分；不到 30 天退：**积分全部作废**。只要在开季前退，等待期免除。组队抽中的须全组一起退才恢复积分。Dedicated Hunter 须在 8 月 15 日前退。退款材料须在猎季结束后 30 天内交（以前是 90 天）。\n\n**抽签后（7 月柜台销售，2026 年，均为上午 8 点 MDT）**\n- 7 月 7 日：一般季射箭公马鹿、青少年一般季马鹿、剩余限量许可、剩余一般季公鹿、青少年射箭公鹿、Nine Mile 野牛。\n- 7 月 9 日：一般季任意公马鹿、Uinta Basin 私人土地任意公马鹿。7 月 16 日：spike 和多季 spike。7 月 28 日：剩余无角、elk control、私人土地无角马鹿。\n- 2026 年早期步枪 + 前装枪任意公马鹿合计上限 15,000 张（晚期步枪任意公马鹿不限），spike 上限 15,000 张（其中多季 spike 最多 4,500）。\n\n**其他发证渠道（简要）**\n- **CWMU**（Cooperative Wildlife Management Unit，私人土地合作单元）：2027–29 年共 130 个，每年私人许可 1,994 张、公共许可 1,265 张；公共许可在抽签里发（只限居民），非居民只能向经营者买。\n- **保育许可（conservation）**：由免税保育组织拍卖或募款发放；**expo 许可**：在 Wildlife Expo 的抽签里发（R657-55）；**sportsman 许可**：每物种 1 张，只限居民，2027 年的申请期 2026 年 10 月下旬，不用积分。\n- **Dedicated Hunter**：3 年内猎同一个一般季鹿单元的所有季节，须做 32 小时志愿服务，在大型猎物抽签里申请，没抽中得 Dedicated Hunter 偏好积分。\n- **马鹿每年最多 3 张**：最多 1 张公马鹿；无角马鹿抽签最多 1 张，柜台（elk control、私人土地、剩余无角）最多 2 张。",
+    "rows": [
+      {
+        "speciesZh": "一般季公鹿（general-season buck deer）",
+        "speciesIds": [
+          "mule-deer"
+        ],
+        "choices": "最多 5 个志愿；可最多 4 人组队（居民和非居民可混组）；一般季公鹿和 Dedicated Hunter 只能报其一",
+        "firstRoundZh": "按顺序：终身执照持有人 → Dedicated Hunter（最多 15%）→ 青少年（最多 20%）→ 其余按偏好积分从高到低，每个积分档先看所有人的第一志愿",
+        "splitZh": "纯偏好积分（高分先），不保留比例；同分按随机号",
+        "nonresidentZh": "规则没有固定比例，按猎号分居民 / 非居民名额；2025 年非居民 8,133 人申请、3,780 人中签（约占许可 7.3%，总体约 1 比 2.2）",
+        "resetZh": "抽中任何一般季公鹿许可（不论第几志愿）清零；买抽签剩余的一般季公鹿许可也清零（青少年射箭除外）；无等待期"
+      },
+      {
+        "speciesZh": "限量公鹿 / 公马鹿 / 公叉角羚（含精品限量、管理公鹿、CWMU）",
+        "speciesIds": [
+          "mule-deer",
+          "elk",
+          "pronghorn"
+        ],
+        "choices": "可填多个志愿（第一志愿全部处理完再处理第二志愿）；可最多 4 人组队，积分取平均向下取整；居民每年只能报其中 1 种，非居民可三种都报（非居民不能在抽签里报 CWMU）",
+        "firstRoundZh": "每个猎号先拿出 50% 名额，按第一志愿给积分最高的人（同分按随机号），逐级往下",
+        "splitZh": "50% 给最高积分；另 50% 在其余所有人中抽——每个积分多给一个随机号，取最小的号，所以积分在这一半里也有用",
+        "nonresidentZh": "规则没有固定比例，按猎号单列（手册黑字猎号至少 1 张非居民名额，蓝字只限居民）。2025 年非居民：限量公鹿 154 张 / 16,967 人申请（约 1 比 110）、公马鹿 330 / 19,388（约 1 比 59）、公叉角羚 179 / 6,724（约 1 比 38），各占约 9–10%",
+        "resetZh": "抽中清零；等待期公鹿和公马鹿 5 季、公叉角羚 2 季；每人每年最多抽中 1 个限量或终身一次许可"
+      },
+      {
+        "speciesZh": "终身一次（once-in-a-lifetime）：公驼鹿、野牛、沙漠大角羊、落基山大角羊、雪羊",
+        "speciesIds": [
+          "moose",
+          "bison",
+          "desert-bighorn-sheep",
+          "rocky-mountain-bighorn-sheep",
+          "mountain-goat"
+        ],
+        "choices": "可填多个志愿；不能组队；居民每年只能报 1 种终身一次物种（另可报 1 种限量），非居民 5 种都能报",
+        "firstRoundZh": "同限量：每个猎号 50% 名额按第一志愿给最高积分；抽签在限量公鹿、公马鹿、公叉角羚之后进行，当年抽中限量的人不再参加终身一次抽签（改得 1 个奖励积分）",
+        "splitZh": "50% 给最高积分 / 50% 按积分加权随机",
+        "nonresidentZh": "规则没有固定比例。2025 年非居民：驼鹿 10 张 / 9,771 人（约 1 比 977）、野牛 12 / 8,258（约 1 比 688）、沙漠大角羊 9 / 12,553（约 1 比 1,395）、落基山大角羊 5 / 12,285（约 1 比 2,457）、雪羊 9 / 9,099（约 1 比 1,011）",
+        "resetZh": "抽中后该物种终身不能再申请（沙漠和落基山大角羊分开算）；经 expo、保育组织或土地主取得的终身一次许可同样算用掉"
+      },
+      {
+        "speciesZh": "无角鹿 / 无角马鹿 / 母叉角羚",
+        "speciesIds": [
+          "mule-deer",
+          "elk",
+          "pronghorn"
+        ],
+        "choices": "每物种最多 5 个志愿；可最多 4 人组队；6 月无角抽签（2026 年 6/9–6/23）",
+        "firstRoundZh": "偏好积分高分先；20% 名额留给青少年",
+        "splitZh": "纯偏好积分，不保留比例",
+        "nonresidentZh": "居民和非居民名额分开处理，处理完都有剩时互相调剂；非居民可报所有无角物种",
+        "resetZh": "抽中清零；买剩余无角许可、CWMU 无角或保育无角马鹿也清零，elk control 和私人土地无角马鹿不清零；无等待期"
+      },
+      {
+        "speciesZh": "无角驼鹿 / 母大角羊",
+        "speciesIds": [
+          "moose",
+          "rocky-mountain-bighorn-sheep"
+        ],
+        "choices": "最多 2 个志愿；不能组队；居民每年只能报其中 1 种，非居民都能报",
+        "firstRoundZh": "奖励积分（无角驼鹿积分代码 ANM、母大角羊 ANR，和公驼鹿 / 公羊积分分开），同限量的 50% 规则",
+        "splitZh": "50% 给最高积分 / 50% 按积分加权随机",
+        "nonresidentZh": "居民 / 非居民分开处理，剩余可互相调剂",
+        "resetZh": "抽中清零；5 季等待期"
+      },
+      {
+        "speciesZh": "限量黑熊 / 受限追猎（restricted pursuit）",
+        "speciesIds": [
+          "black-bear"
+        ],
+        "choices": "最多 3 个志愿；不能组队；不能同时报许可和积分（可报熊许可 + 受限追猎积分）",
+        "firstRoundZh": "奖励积分，50% 名额给最高积分",
+        "splitZh": "50% 给最高积分 / 50% 按积分加权随机",
+        "nonresidentZh": "按猎号单列，2026 年春季限量熊多数单元非居民 0–5 张（例如 Book Cliffs, Bitter Creek/South 居民 49 / 非居民 5、La Sal Mtns 40 / 3）",
+        "resetZh": "抽中清零；2 年等待期（2026 年抽中，2029 年才能再报）；买 harvest-objective 许可不清零、不触发等待期"
+      },
+      {
+        "speciesZh": "限量火鸡（春季）",
+        "speciesIds": [
+          "wild-turkey"
+        ],
+        "choices": "最多 5 个志愿；可最多 4 人组队（居民非居民可混组）",
+        "firstRoundZh": "奖励积分；每个猎号 50% 名额（向上取整）给最高积分；15% 留给青少年",
+        "splitZh": "50% 给最高积分 / 50% 按积分加权随机",
+        "nonresidentZh": "规则没写非居民比例；非居民可以报",
+        "resetZh": "抽中限量或 CWMU、或买剩余限量许可清零；买一般季火鸡许可不清零；无等待期"
+      },
+      {
+        "speciesZh": "沙丘鹤 / 苔原天鹅 / 艾草松鸡 / 尖尾松鸡",
+        "speciesIds": [
+          "sandhill-crane",
+          "tundra-swan",
+          "greater-sage-grouse",
+          "sharp-tailed-grouse"
+        ],
+        "choices": "最多 4 个志愿；可最多 4 人组队（居民非居民可混组）；每物种每年只能有 1 张",
+        "firstRoundZh": "偏好积分高分先；15% 留给青少年",
+        "splitZh": "纯偏好积分，不保留比例",
+        "nonresidentZh": "规则没写非居民比例；非居民可以报（3 天小型猎物执照不行）",
+        "resetZh": "抽中或买剩余许可清零；无等待期，但误猎黑嘴天鹅（trumpeter）的人成人 5 年、青少年 3 年不能报天鹅"
+      }
+    ],
+    "keyPointsZh": [
+      "**2027 年大型猎物抽签日期还没公布**：2027 年申请手册本站更新时（2026-12-19）还没出；2026 年是 **3 月 19 日–4 月 23 日**，5 月 31 日前出结果。2027 年的季节、名额和费用也以 2027 年手册为准。",
+      "**现在能申请的**：2027 年春季限量火鸡和 CWMU 火鸡抽签 **2026 年 12 月 15–29 日**（犹他时间晚 11 点截止），2027 年 1 月 7 日出结果；没中的 3 月 11 日起可直接买一般季火鸡许可（非居民 $175）。",
+      "**一半名额给最高分**（R657-62-8 原文）：「Fifty percent of the permits for each hunt unit will be reserved for applicants with the greatest number of bonus points.」另一半随机，但每个积分多给一个随机号；所以奖励积分物种要长期攒分。",
+      "**偏好积分物种高分先抽**：一般季公鹿、无角、鹤 / 天鹅 / 松鸡没有 50% 保留，积分最高的人先按第一志愿发；2025 年一般季公鹿非居民 8,133 人申请、3,780 人中（约 1 比 2.2），是对非居民最好抽的大型猎物抽签之一。",
+      "**非居民没有固定比例**：规则里没有写死的百分比，按猎号单列；2025 年非居民约占限量和终身一次许可的 7–10%，终身一次物种非居民中签率约千分之一（驼鹿 1 比 977、落基山大角羊 1 比 2,457）。",
+      "**非居民可以每年给所有限量和终身一次物种各买 1 分**（每物种 $21 + 先买 $144 狩猎执照），居民最多 1 个限量 + 1 个终身一次；但每年最多只能抽中 1 个限量或终身一次许可，且限量先抽，抽中限量就不参加终身一次。",
+      "**马鹿不用抽签也能猎**：一般季任意公马鹿、spike、射箭公马鹿许可 7 月先到先得（射箭 7/7、任意公马鹿 7/9、spike 7/16），非居民 $849；2026 年任意公马鹿早期步枪 + 前装枪合计上限 15,000 张。",
+      "**等待期**：限量公鹿、公马鹿 5 季，公叉角羚 2 季，限量熊 2 年，无角驼鹿 / 母大角羊 5 季；终身一次物种一生一次。买抽签剩下的限量许可也会清零积分并开始等待期。",
+      "**组队陷阱**：终身一次物种不能组队；居民带非居民组队时，没有非居民名额的猎号全组都抽不到。",
+      "**执照**：申请任何许可或积分都要先有狩猎或组合执照（365 天有效，非居民 $144）；3 天小型猎物执照不能申请任何许可。1965 年以后出生须有猎人教育证明。",
+      "**收获报告必交**：所有大型猎物、无角、终身一次许可（2026 年秋起也包括火鸡）猎季结束后 30 天内都要报，没猎到也要报（1 月 16 日以后结束的猎季 2 月 15 日前）；没报的下一年不能申请，补报并交 $25 罚款后恢复。"
+    ]
+  },
+  "deadlines": [
+    {
+      "id": "ut-2027-turkey-draw-close",
+      "titleZh": "2027 春季限量火鸡 / CWMU 火鸡抽签截止",
+      "date": "2026-12-29",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "申请期 2026 年 12 月 15 日上午 8 点到 12 月 29 日晚 11 点（犹他时间），最多 5 个志愿、可 4 人组队、奖励积分（只买积分用代码 TKY）；申请费居民 $10、非居民 $21，须先有狩猎或组合执照。",
+      "url": "https://utahdraws.com"
+    },
+    {
+      "id": "ut-2027-turkey-results",
+      "titleZh": "2027 限量火鸡抽签结果",
+      "date": "2027-01-07",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "在 utahdraws.com 查结果；信用卡须有效到 2027 年 2 月。",
+      "url": "https://utahdraws.com"
+    },
+    {
+      "id": "ut-2027-board-bear",
+      "titleZh": "Wildlife Board 会议：2027 年黑熊许可数和规则",
+      "date": "2027-01-07",
+      "speciesIds": [
+        "black-bear"
+      ],
+      "noteZh": "DWR 提议 2027 年熊许可总数增加 111 张（春季 310→328、夏季 244→305、秋季 189→203、harvest-objective 324→333、多季 148→157），并允许每人每年最多 2 张熊许可（抽签最多 1 张）；同时提议增加猎人教育线上课程选项（只限居民）。都还是提案，委员会通过后才生效；网上意见 12 月 29 日截止。",
+      "url": "https://wildlife.utah.gov/news/2026/11/30/dwr-proposes-updates-to-bear-management-plan-and-permit-numbers-and-hunter-education-course-options"
+    },
+    {
+      "id": "ut-swan-report",
+      "titleZh": "苔原天鹅强制收获报告截止",
+      "date": "2027-01-12",
+      "speciesIds": [
+        "tundra-swan"
+      ],
+      "noteZh": "2026 年持天鹅许可的人不论有没有猎到都要报；没报的须补报、付 $25 罚款（猎到的还要把天鹅头带到 DWR 检查）才能申请 2027 年天鹅许可。",
+      "url": "https://wildlife.utah.gov/harvest"
+    },
+    {
+      "id": "ut-late-season-report",
+      "titleZh": "1 月 16 日以后结束的猎季：收获报告截止",
+      "date": "2027-02-15",
+      "speciesIds": [
+        "mule-deer",
+        "elk",
+        "bison"
+      ],
+      "noteZh": "其他猎季须在结束后 30 天内报；1 月 16 日或以后结束的（如 West Cache 扩展射箭马鹿到 1 月 31 日、Henry Mtns 射箭野牛到 1 月 31 日）统一在 2 月 15 日前报。没报的不能参加 2027 年大型猎物和无角抽签，补报并付 $25 罚款后恢复。",
+      "url": "https://wildlife.utah.gov/harvest"
+    },
+    {
+      "id": "ut-fall-turkey-end",
+      "titleZh": "秋季火鸡管理猎结束（30 天内须报告）",
+      "date": "2027-02-28",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "2026 年秋季起火鸡也强制收获报告：猎季结束 30 天内报，没猎到也要报，否则不能报 2027 年 12 月的限量火鸡抽签（补报 + $25 罚款可恢复）。",
+      "url": "https://wildlife.utah.gov/harvest"
+    },
+    {
+      "id": "ut-furbearer-tags",
+      "titleZh": "Bobcat / marten 永久标签截止",
+      "date": "2027-03-05",
+      "speciesIds": [
+        "bobcat",
+        "american-marten"
+      ],
+      "noteZh": "2026–27 季 bobcat 和 marten 猎季 3 月 1 日结束，须在 3 月 5 日前预约到 DWR 办事处装永久标签（bobcat 须交下颌骨）。",
+      "url": "https://wildlife.utah.gov/guidebooks/black-bear-cougar-furbearer-guidebook.pdf"
+    },
+    {
+      "id": "ut-hip-expire",
+      "titleZh": "2026–27 季 HIP 号码到期",
+      "date": "2027-03-10",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "sandhill-crane",
+        "tundra-swan",
+        "mourning-dove"
+      ],
+      "noteZh": "2026–27 季 HIP 号码有效期 2026-03-11 至 2027-03-10；下个候鸟季须重新登记。白雁春季猎也在 3 月 10 日结束。",
+      "url": "https://wildlife.utah.gov/uthip"
+    },
+    {
+      "id": "ut-2027-turkey-otc",
+      "titleZh": "剩余限量火鸡和春季一般季火鸡许可开卖",
+      "date": "2027-03-11",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "上午 8 点（MDT）起网上、代售点和 DWR 办事处先到先得；一般季火鸡全州 5 月 3–31 日，青少年 4 月 30 日–5 月 2 日。买剩余限量许可会清零火鸡积分，买一般季不会。",
+      "url": "https://wildlife.utah.gov/guidebooks/waterfowl-upland-game-turkey-guidebook.pdf"
+    },
+    {
+      "id": "ut-2027-le-turkey-season",
+      "titleZh": "2027 春季限量火鸡季开始",
+      "date": "2027-04-10",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "限量猎 4 月 10–29 日（Central、Northeastern、Northern、Southeastern、Southern 五个区），CWMU 4 月 10 日–5 月 31 日内由经营者安排至少 5 天。",
+      "url": "https://wildlife.utah.gov/guidebooks/waterfowl-upland-game-turkey-guidebook.pdf"
+    },
+    {
+      "id": "ut-2026-bear-draw",
+      "titleZh": "2026 黑熊抽签截止（已过）",
+      "date": "2026-02-24",
+      "speciesIds": [
+        "black-bear"
+      ],
+      "noteZh": "2026 年申请期 2 月 10–24 日（MST），3 月 5 日出结果，3 月 10 日起卖 harvest-objective 和剩余许可。2027 年的熊抽签日期还没公布，参考往年大约也在 2 月。",
+      "url": "https://wildlife.utah.gov/guidebooks/black-bear-cougar-furbearer-guidebook.pdf"
+    },
+    {
+      "id": "ut-2026-big-game-draw",
+      "titleZh": "2026 大型猎物抽签截止（已过）",
+      "date": "2026-04-23",
+      "speciesIds": [
+        "mule-deer",
+        "elk",
+        "pronghorn",
+        "moose",
+        "bison",
+        "desert-bighorn-sheep",
+        "rocky-mountain-bighorn-sheep",
+        "mountain-goat"
+      ],
+      "noteZh": "2026 年申请期 3 月 19 日–4 月 23 日（MDT），5 月 31 日前出结果，7 月初寄许可。2027 年的日期要等 2027 年大型猎物申请手册（本站更新时还没出）。",
+      "url": "https://wildlife.utah.gov/guidebooks/biggameapp.pdf"
+    },
+    {
+      "id": "ut-2026-antlerless-draw",
+      "titleZh": "2026 无角抽签截止（已过）",
+      "date": "2026-06-23",
+      "speciesIds": [
+        "mule-deer",
+        "elk",
+        "pronghorn",
+        "moose",
+        "rocky-mountain-bighorn-sheep"
+      ],
+      "noteZh": "2026 年申请期 6 月 9–23 日，7 月 8 日前出结果，剩余许可 7 月 28 日开卖；这期间也能补买大型猎物积分。",
+      "url": "https://wildlife.utah.gov/guidebooks/antlerless_guidebook.pdf"
+    },
+    {
+      "id": "ut-2026-crane-swan-grouse-draw",
+      "titleZh": "2026 沙丘鹤 / 天鹅 / 松鸡抽签截止（已过）",
+      "date": "2026-07-14",
+      "speciesIds": [
+        "sandhill-crane",
+        "tundra-swan",
+        "greater-sage-grouse",
+        "sharp-tailed-grouse"
+      ],
+      "noteZh": "2026 年申请期 6 月 30 日–7 月 14 日，7 月 23 日出结果，剩余许可 8 月 6 日开卖；申请天鹅前须先完成当年的天鹅辨认课程。",
+      "url": "https://wildlife.utah.gov/guidebooks/waterfowl-upland-game-turkey-guidebook.pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "nonresident-draw",
+      "titleZh": "非居民怎么申请犹他的大型猎物",
+      "essential": true,
+      "summaryZh": "先买 $144 的 365 天狩猎执照；每年 3–4 月的大型猎物抽签可报所有限量和终身一次物种（或只买积分），再加 1 个一般季物种；马鹿一般季许可 7 月直接买。",
+      "bodyZh": "- **执照**：申请任何许可或积分前须有狩猎（非居民 $144）或组合执照（$190），365 天有效；3 天小型猎物执照（$89）不能用来申请。\n- **能报什么**：非居民可同时报所有限量物种（公鹿、公马鹿、公叉角羚）和所有终身一次物种（公驼鹿、野牛、沙漠大角羊、落基山大角羊、雪羊）的许可或积分，外加一般季公鹿或 Dedicated Hunter 其一；同一物种不能既报许可又报积分。但**每年最多只能抽中 1 个限量或终身一次许可**，限量先抽。\n- **非居民不能在抽签里报 CWMU**，只能直接向 CWMU 经营者买（经营者许可没有等待期，终身一次物种除外）。\n- **名额**：规则没有固定百分比，按猎号单列；2025 年非居民约占限量和终身一次许可的 7–10%（见积分说明）。\n- **费用**：申请费每物种 / 每个积分 $21（不退）；抽中才扣许可费，例如非居民一般季公鹿 $599、限量公马鹿 $1,950、公驼鹿 $3,488、大角羊 $3,988、野牛 $4,840；信用卡加 2.2%。非居民大型猎物许可附带 365 天钓鱼执照。\n- **不用抽签的机会**：一般季任意公马鹿、spike、射箭公马鹿许可 7 月先到先得（$849）；黑熊 harvest-objective 许可 3 月 10 日起直接买（$600）；美洲狮只要狩猎执照；春季一般季火鸡 3 月 11 日起直接买（$175）。\n- **现役军人**：非居民现役军人申请豁免后，申请费和狩猎 / 组合执照可按居民价（R657-62-30）；规则只提到这两项。",
+      "url": "https://wildlife.utah.gov/guidebooks/biggameapp.pdf"
+    },
+    {
+      "id": "waiting-periods",
+      "titleZh": "等待期、终身一次和「每年 1 个」限制",
+      "essential": true,
+      "summaryZh": "抽中限量公鹿 / 公马鹿后 5 季、公叉角羚 2 季、限量熊 2 年、无角驼鹿 / 母大角羊 5 季不能再报；终身一次物种一生一次。",
+      "bodyZh": "- **限量 / 精品限量 / 管理 / CWMU 公鹿**（抽签取得）：**5 季**；**限量 / 管理 / CWMU 公马鹿**：**5 季**；**公叉角羚**：**2 季**（R657-62-18(6)）。\n- **限量熊和受限追猎**：**2 年**（2026 年抽中，2029 年才能再报）；可以在等待期内买 harvest-objective 熊许可，不会开始新的等待期。\n- **无角驼鹿、母大角羊**：**5 季**。一般季许可、无角鹿、无角马鹿、母叉角羚、火鸡、鹤 / 天鹅 / 松鸡都没有等待期。\n- **终身一次**：公驼鹿、野牛、落基山大角羊、沙漠大角羊、雪羊每种一生只能取得一次（两种大角羊分开算），不论来自抽签、sportsman、expo、保育组织还是土地主；在 expo 或保育组织拿到的，不能再在公开抽签里报同一物种。偷猎终身一次物种被定罪的人永久不能再报该物种。\n- **没有等待期的情况**：保育、sportsman、expo 许可，从土地主 / CWMU 经营者取得的鹿、马鹿、叉角羚许可，举报偷猎奖励许可（从 CWMU 取得的公驼鹿除外）。\n- **买剩余许可也算**：等待期内也能买抽签剩下的限量许可，但会清零积分并重新开始等待期；Nine Mile 野牛柜台许可算终身一次。\n- **每年 1 个**：每人每年最多抽中 1 个限量或终身一次许可；每种大型猎物每年 1 张许可（马鹿最多 3 张：1 公 + 最多 2 无角柜台 + 1 无角抽签，三者总数不超过 3）。",
+      "url": "https://wildlife.utah.gov/rules/r657-62"
+    },
+    {
+      "id": "surrender-points",
+      "titleZh": "退签、积分和退款",
+      "summaryZh": "开季前至少 30 天退签保留积分（当年不加分），不到 30 天积分作废；组队须全组一起退。",
+      "bodyZh": "- **至少 30 天前**退签：恢复以前的积分，但当年不加 1 分；**不到 30 天**：该物种积分全部作废，也不加分。只要在开季前退，等待期免除。\n- 春季熊许可和多季熊许可没有 30 天的空档，须在春季开季前退才能保留积分。\n- **组队**抽中的：全组都退、并且都在 30 天前退才恢复积分；有人不到 30 天退，全组积分作废；个人单独退只限入伍、伤病或死亡。\n- Dedicated Hunter 须在 8 月 15 日前退。\n- 退款（例如医疗原因）材料须在**猎季结束后 30 天内**交（以前是 90 天）。申请费一律不退。",
+      "url": "https://wildlife.utah.gov/licenses/points"
+    },
+    {
+      "id": "hunter-education",
+      "titleZh": "猎人教育和年龄",
+      "essential": true,
+      "summaryZh": "1965 年 12 月 31 日以后出生须有认可的猎人教育证明才能买执照或许可；猎大型猎物须满 12 岁。",
+      "bodyZh": "- **1965 年 12 月 31 日以后出生**的人须有 DWR 认可的猎人教育证明（犹他的 blue card 或 DWR 系统里的猎人教育号）才能买执照或申请许可；手册提到外州、外省、外国的认可课程在搬来犹他时须转登记。\n- **Trial Hunting Program**（R657-68）：没上过猎人教育的人可以在 21 岁以上持证猎人陪同下试猎最多 3 年（猎大型猎物仍须满 12 岁），**不能用于限量和终身一次猎**。\n- **年龄**：猎大型猎物须满 12 岁；11 岁、当年 12 月 31 日前满 12 岁的可以先申请。16 岁以下猎大型猎物须由 21 岁以上的家长 / 监护人或其认可的成人陪同，距离要能看见并直接说话（对讲机、手机不算）。小型猎物和火鸡没有最低年龄，但 14 岁以下须由家长或其认可的 21 岁以上成人陪同，14–15 岁须有 21 岁以上成人陪同。\n- 毛皮动物：1984 年 12 月 31 日以后出生的人买 bobcat 或 marten 许可前须完成毛皮猎人教育。\n- 熊：每年持任何熊许可（包括追猎）都须先完成当年的线上熊课程并随身带证明。",
+      "url": "https://wildlife.utah.gov/guidebooks/biggameapp.pdf"
+    },
+    {
+      "id": "harvest-reporting",
+      "titleZh": "强制收获报告",
+      "essential": true,
+      "summaryZh": "所有大型猎物、无角、终身一次许可和（2026 年秋起）火鸡许可，猎季结束 30 天内必须报，没猎到也要报；熊和美洲狮 48 小时内到 DWR 检查。",
+      "bodyZh": "- **大型猎物、无角、终身一次**：猎季结束后 **30 天内**在 wildlife.utah.gov/harvest 交报告，没猎到也要交；1 月 16 日或以后结束的猎季统一 **2 月 15 日**前交。一般季射箭公鹿 / 公马鹿的扩展射箭季结束后 30 天内交。\n- **后果**：没交的人下一年不能申请大型猎物、无角抽签或买积分；补交报告并付 **$25** 罚款后恢复（Fees 页和野外规定手册写 $25，2026 大型猎物申请手册写 $50）。\n- **火鸡（新）**：2026 年秋季起所有火鸡许可都要在猎季结束 30 天内报；用 app 的电子标签（e-tag）也算完成报告。\n- **苔原天鹅**：猎到的 72 小时内把整只或头带到 DWR 办事处（或周五、六到 Bear River 保护区办公室）检查；没猎到也要在 2027 年 1 月 12 日前报告。\n- **黑熊、美洲狮**：48 小时内报告准确地点（最好 GPS）并预约到 DWR 办事处装永久标签，带未冻的皮和头骨；bobcat 和 marten 须在规定日期内装永久标签（bobcat 交下颌骨）。\n- **CWD 强制采样**：部分猎号猎到的鹿须交样本（见 CWD 规定）。",
+      "url": "https://wildlife.utah.gov/harvest"
+    },
+    {
+      "id": "cwd",
+      "titleZh": "慢性消耗病（CWD）和外州胴体入境",
+      "essential": true,
+      "summaryZh": "从有 CWD 的州 / 省只能带切好的肉、去脊柱和头的四分体、去肉的头骨角等进犹他；非居民可带整只经过犹他，但不能停留超过 24 小时。",
+      "bodyZh": "- **入境限制**（R657-5-42）：从发现鹿或马鹿 CWD 的州或省，不能把死的马鹿、驼鹿、骡鹿、白尾鹿或其部分带进犹他，**只允许**：切好包装的肉、四分体或其他肉块（不能连着脊柱或头）、剔骨肉、不带头的皮、连着角的头骨、不带肉和组织的角、上犬齿（ivories）、做好的标本头。加州本身已有 CWD，从加州带回的胴体也适用。\n- **过境**：非居民可以带从 CWD 地区猎到的马鹿、骡鹿、白尾鹿**经过**犹他，但不能把任何部分留在犹他、在州内停留不超过 24 小时，也不能在犹他加工。\n- **犹他境内**：1998 年以来已确认 435 头骡鹿和 11 头马鹿阳性。2026 年 Castle Valley、Moab Valley 限量步枪猎和新的 Ogden 一般季步枪猎须强制交 CWD 样本；其他监测单元自愿交样。\n- 不要把高风险部位（脑、脊髓、淋巴结）扔在野外以外的地方；具体采样点见 wildlife.utah.gov/cwd。",
+      "url": "https://wildlife.utah.gov/guidebooks/field_regs.pdf"
+    },
+    {
+      "id": "hunter-orange",
+      "titleZh": "猎人橙（blaze orange）",
+      "summaryZh": "大型猎物猎人在有任意武器季的地方须穿至少一件可见的橙色上衣或帽子；火鸡猎不建议穿橙色。",
+      "bodyZh": "- **大型猎物**（Utah Code 23A-11-205）：须穿至少一件从各方向都能看见的猎人橙衣物——帽子、衬衫、夹克、外套、背心或毛衣。\n- **例外**：终身一次猎、全州保育或 sportsman 猎；不和一般季任意武器鹿 / 马鹿猎重叠的地区和时间里的射箭、前装枪、HAMSS 猎；CWMU；城市鹿。\n- **小型猎物和火鸡**：没有规定；DWR 强烈建议猎高地猎物时穿橙色，猎火鸡时**不要**穿（容易被当成火鸡头）。",
+      "url": "https://wildlife.utah.gov/guidebooks/field_regs.pdf"
+    },
+    {
+      "id": "weapons",
+      "titleZh": "武器规定",
+      "summaryZh": "步枪须中心发火 + 扩张弹头；前装枪 .40 以上、季内瞄准镜最多 1 倍；弓 30 磅以上；弩只能用于任意武器许可；武器上不能装电子设备（发光准星除外）。",
+      "bodyZh": "- **步枪**：任何中心发火步枪，须用扩张弹头；不能用全自动枪。**霰弹枪**：20 号以上，用独头弹或 00 号以上鹿弹。**手枪**：.24 口径以上中心发火；猎马鹿、驼鹿、野牛、大角羊、雪羊须在 100 码保有 500 英尺磅能量。\n- **前装枪**：.40 口径以上；前装枪季期间瞄准镜最多 1 倍；弹丸重量鹿 / 叉角羚至少 130 格令（弹托弹 170），马鹿等至少 210 格令（弹托弹 240）。\n- **弓箭**：拉力至少 30 磅，猎头宽至少 7/8 英寸；**弩和气枪只能用于任意武器许可**。弓上和箭上不能装电子设备（发光准星、测距仪的规定见手册）。\n- **限制武器猎**（Beaver West、Boulder/Kaiparowits、Cache 一般季，Thousand Lakes 限量等）和 **HAMSS**（手枪、射箭、前装枪、霰弹枪、直壁弹步枪）猎有额外限制。\n- **小型猎物**：候鸟只能用 10 号以下霰弹枪（容量最多 3 发，春季白雁除外）、弓、弩；水禽、骨顶鸡、沙丘鹤只能用无毒弹。高地鸟用 10 号以下霰弹枪（2–8 号弹）、手枪、弓、弩；棉尾兔和白靴兔可用任何非全自动枪。火鸡只能用 BB 或更小的霰弹、弓、弩（秋季可用边缘发火枪和气枪）。\n- Zion 单元的大型猎物许可持有人 2026 年可领 $50 无铅弹代金券（自愿）。",
+      "url": "https://wildlife.utah.gov/guidebooks/field_regs.pdf"
+    },
+    {
+      "id": "technology",
+      "titleZh": "无人机、红外夜视、追踪相机和诱饵",
+      "summaryZh": "7 月 31 日–1 月 31 日不能用飞机 / 无人机找猎物；7 月 31 日–12 月 31 日公共土地禁用追踪相机、找猎物时不能带夜视仪；大型猎物禁止下饵。",
+      "bodyZh": "- **无人机 / 飞机**：不能用任何飞行器找、观察或锁定受保护野生动物（小型猎物规定全年禁止；大型猎物规定 7 月 31 日–1 月 31 日禁止用于找大型猎物）。\n- **追踪相机**：7 月 31 日–12 月 31 日公共土地上禁止所有追踪相机（研究和监测除外）；私人土地上可以用不能实时传输的相机。买卖追踪相机画面用于猎大型猎物、美洲狮或熊是违法的。\n- **夜视 / 热成像**：7 月 31 日–12 月 31 日找、猎受保护动物时不能带夜视设备；不能用聚光灯找动物（带着武器时）。\n- **诱饵**：大型猎物禁止下饵；熊只有夏季限量猎在指定单元可以下饵（须先登记 bait station）；小型猎物、火鸡和候鸟都禁止下饵。\n- **狗**：猎大型猎物不能用狗，唯一例外是猎后 72 小时内用 1 只拴绳的追踪犬找伤兽；熊和美洲狮用狗另有规定。\n- **合猎**：替别人打或帮别人填标签（party hunting）违法。",
+      "url": "https://wildlife.utah.gov/guidebooks/field_regs.pdf"
+    },
+    {
+      "id": "vehicles-shooting",
+      "titleZh": "车辆、带枪和开枪限制",
+      "summaryZh": "车里只能带上膛手枪（车主同意、18 岁以上）；不能从车上、公路上开枪，600 英尺内有房屋须得到许可。",
+      "bodyZh": "- 车上不能带上膛的步枪、霰弹枪或前装枪（雷管或底火已装、有火药和弹丸即算上膛）；只有 18 岁以上、车主同意的人可以带上膛手枪。\n- 不能从车上开枪，不能在公路上或越过公路开枪，不能朝电线、标志、铁路设施开枪；未经主人书面许可，不能在房屋、建筑或牲畜圈 600 英尺内开枪。\n- 在 WMA 上机动车只能走县道、停车场和标明的路线（R657-6-14）；其他公有土地（国家森林、BLM）的机动车规定以土地管理机构的交通图为准，手册没有单列。",
+      "url": "https://wildlife.utah.gov/guidebooks/field_regs.pdf"
+    },
+    {
+      "id": "trespass-closed-areas",
+      "titleZh": "私人土地、封闭区域和 WMA",
+      "summaryZh": "耕地、标了告示或涂了亮黄 / 橙色漆、围起来的私人土地须有书面许可；国家公园、原住民托管地、军事基地封闭；部分 WMA 须执照或免费通行许可。",
+      "bodyZh": "- **私人土地**（Utah Code 23A-5-317）：耕地、竖了禁止进入告示或在边界涂了亮黄 / 亮橙色漆的土地、围起来的土地，须事先取得土地主或其授权代表的**书面（documented）许可**；DWR 不保证任何土地的通行，也不提供土地主名单。\n- **封闭**：国家公园和国家纪念地封闭（Grand Staircase-Escalante 和 Bears Ears 例外）；原住民托管地（Native American Trust Lands）须有部落许可，所有猎区都不包括；军事基地（包括 Camp Williams）封闭；国家野生动物保护区除非公告开放，否则封闭；Salt Lake 国际机场范围、Goshen Warm Springs WMA 封闭；很多城镇限制开枪。\n- **CWMU**：所有猎区都不包括马鹿 CWMU；CWMU 内的公共土地只对该 CWMU 登记的物种限制。\n- **WMA**：只有列出的 WMA 能猎大型猎物；2026 年 7 月 1 日起 Davis、Salt Lake、Utah、Weber 四县的 WMA，18 岁以上须有有效执照或免费 WMA 数字通行许可（3 年内逐步推广到全州的 WMA）。\n- **Walk-in Access**：DWR 租下的私人土地开放计划，进入前须先领授权号。",
+      "url": "https://wildlife.utah.gov/guidebooks/field_regs.pdf"
+    },
+    {
+      "id": "tagging-waste",
+      "titleZh": "标签、运输和取肉（防浪费）",
+      "summaryZh": "移动胴体前须标签（纸标签或 app 电子标签）；须带走前后腿、背脊肉和里脊；运输时须保留头或性器官证明性别。",
+      "bodyZh": "- **标签**：猎到后移动胴体或离开现场前先标签——撕下纸标签的日期和月份缺口并系好，或在 Utah Hunting and Fishing app 里提交电子标签（e-tag）。\n- **取肉**（Utah Code 23A-5-314、R657-5-51）：开枪后须检查是否打中；须带走膝盖以上的前腿、飞节以上的后腿，以及背脊上的肉（包括外脊和里脊）；不能浪费或任其腐坏。\n- **运输**：用纸标签时须保留头或性器官作为性别证据（用电子标签的不用）；spike 单元的马鹿运输时角须连在头骨片上。\n- **捐赠**：送人须附捐赠单（物种数量、日期、许可号、照片），只送皮不用。",
+      "url": "https://wildlife.utah.gov/guidebooks/field_regs.pdf"
+    },
+    {
+      "id": "shed-antlers",
+      "titleZh": "捡脱落角",
+      "summaryZh": "1 月 1 日–5 月 31 日捡脱落角须先上免费线上道德课；猎获的角和头只能 2 月 1 日–7 月 31 日买卖。",
+      "bodyZh": "- 1 月 1 日到 5 月 31 日捡鹿、马鹿、驼鹿的脱落角或羊角，须先完成 DWR 的线上脱落角道德课并带证明；部分地区冬季封闭。\n- 合法猎获的大型猎物的角、头和羊角只能在 2 月 1 日–7 月 31 日买卖，未鞣制的皮 8 月 1 日–1 月 31 日；**脱落角**和鞣制好的皮全年都能买卖。\n- 不能举办或参加奖金 / 奖品总值超过 $500 的大型猎物比赛。",
+      "url": "https://wildlife.utah.gov/guidebooks/biggameapp.pdf"
+    },
+    {
+      "id": "bears-cougars-dogs",
+      "titleZh": "熊、美洲狮和猎犬",
+      "summaryZh": "每人每年 1 张猎熊许可，须上熊课程；美洲狮全年可猎、只要狩猎执照；追熊春秋最多 16 只狗、夏季 8 只。",
+      "bodyZh": "- **黑熊**：每人每年只能取得 1 张猎熊许可（另可再买追猎许可）；不能猎幼熊或带幼熊的母熊；每年须完成当年的熊课程并随身带证明；48 小时内到 DWR 检查。只有夏季限量猎在指定单元可下饵，开季前全州禁止下饵（包括油、气味剂）。harvest-objective 单元到额就关，DWR 每天中午在 wildlife.utah.gov/bearharvest 公布，次日生效。\n- **追猎**：追熊须有追猎许可（$45 / $342，365 天）；春季和秋季最多 16 只狗，夏季最多 8 只（全队合计）。Book Cliffs、La Sal、San Juan 是受限追猎单元：夏季须抽受限追猎许可，春季只对非居民受限。\n- **美洲狮**：居民和非居民持狩猎或组合执照即可全年猎、追或设陷阱（设陷阱另须陷阱登记），**不用另买许可、没有年度上限**；不能猎幼崽或带幼崽的母狮；同一天不能反复追同一只；48 小时内检查。三个受限追猎单元 3 月 28 日–11 月 1 日只有持熊许可的人能用狗。2023 年以前的限量美洲狮积分保留在账户里但不再使用。美洲狮规则每年由委员会重新批准（1 月 1 日–12 月 31 日）。\n- **狼**：公众在犹他任何地方都不能猎、杀或设陷阱捕狼，误捕须立即报告。",
+      "url": "https://wildlife.utah.gov/guidebooks/black-bear-cougar-furbearer-guidebook.pdf"
+    },
+    {
+      "id": "small-game-migratory",
+      "titleZh": "小型猎物和候鸟的基本要求",
+      "summaryZh": "猎候鸟须 HIP 号（免费），16 岁以上猎水禽还须联邦鸭票；非居民可用 3 天小型猎物执照，但不能取得任何许可。",
+      "bodyZh": "- **执照**：高地鸟、兔、候鸟都须狩猎或组合执照；非居民短期可买 **3 天小型猎物执照（$89）**，但不能用来取得任何许可（斑尾鸽、白尾雷鸟的免费许可也不行）。\n- **HIP**：猎任何候鸟（鸭、雁、天鹅、沙丘鹤、骨顶鸡、沙锥、哀鸽、斑尾鸽、乌鸦）不论年龄都要当季的 HIP 号，免费在 wildlife.utah.gov/uthip 登记。\n- **鸭票**：16 岁以上猎水禽须有联邦鸭票（$25）。\n- **须许可的鸟**：斑尾鸽和白尾雷鸟（免费许可）、沙丘鹤和苔原天鹅（抽签，每张 1 只）、艾草松鸡和尖尾松鸡（抽签，每张 2 只）、火鸡。\n- **青少年猎**：7 月 31 日时 17 岁及以下可参加青少年水禽、石鸡、鹌鹑、雉鸡和火鸡专场。\n- **禁止**：不能用电子诱叫（春季白雁除外）、活诱饵、诱饵（baiting）、无人机；伤了的鸟须立即杀死并计入限额；不能浪费猎物。",
+      "url": "https://wildlife.utah.gov/guidebooks/waterfowl-upland-game-turkey-guidebook.pdf"
+    },
+    {
+      "id": "prohibited-species",
+      "titleZh": "禁猎或须特别许可的物种",
+      "summaryZh": "狼、加拿大猞猁、黑足雪貂、水獭、犹他草原犬鼠、黑嘴天鹅、Abert 松鼠（San Juan / Grand 县）、响尾蛇等不能随意猎取。",
+      "bodyZh": "- **狼**：公众不能猎、杀或设陷阱捕狼（犹他多数地区受联邦濒危物种法保护，DWR 只管 I-80 以北、I-84 以东的区域）。\n- **加拿大猞猁、黑足雪貂**：联邦保护，误捕须立即报告 DWR 和 USFWS。**水獭**：没有猎季，部分河段限制陷阱以保护水獭。\n- **犹他草原犬鼠**：联邦和州保护，西南部 10 个县全年禁猎所有草原犬鼠；Coyote Basin 全年禁猎草原犬鼠以保护黑足雪貂。\n- **黑嘴天鹅（trumpeter swan）**：不论故意或误猎都违法，会被没收并可能受刑事处罚。\n- **须登记证（certificate of registration）**：蝙蝠、鼠兔（pika）、鼩鼱；San Juan 和 Grand 县的 Abert 松鼠和斑点地松鼠；所有响尾蛇（采集许可不包括响尾蛇）。\n- **没有猎季**：秧鸡（rails）、鳞斑鹌鹑（scaled quail，全州关闭）。",
+      "url": "https://wildlife.utah.gov/guidebooks/black-bear-cougar-furbearer-guidebook.pdf"
+    },
+    {
+      "id": "nonresident-tips",
+      "titleZh": "给非居民的提示",
+      "summaryZh": "趁 3–4 月申请期给想要的物种各买 1 分；一般季公鹿和 7 月柜台马鹿是现实的入门选择；用 hunt.utah.gov 查边界。",
+      "bodyZh": "- **积分策略**：奖励积分物种一半名额给最高分，非居民名额又少（多数终身一次猎号只有 0–1 张非居民名额），越早开始攒越好；每物种每年 $21，加 $144 执照。限量和终身一次每年最多抽中 1 个，且限量先抽——同时报限量马鹿和终身一次物种时，抽中马鹿就不再参加终身一次抽签。\n- **好抽的选择**：一般季公鹿（偏好积分，2025 年非居民总体约 1 比 2.2）；一般季任意公马鹿 / spike / 射箭公马鹿 7 月直接买；黑熊 harvest-objective 3 月直接买；春季一般季火鸡 3 月直接买；美洲狮只要执照。\n- **地图**：Utah Hunt Planner（hunt.utah.gov）有所有猎号的边界和文字描述；猎区可能包含私人土地，DWR 不保证通行。\n- **时间点**：执照 365 天有效——在 3 月申请时买，可覆盖同年秋季猎季；抽中后许可 7 月初寄出（也可在 app 里显示，但用纸标签时须带纸许可）。\n- **报告**：猎季结束 30 天内必须交收获报告，否则下一年不能申请。",
+      "url": "https://hunt.utah.gov"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Utah DWR 2026 Big Game Application Guidebook（新变化 p.3、2026 季节 p.8–9、2027 sportsman 许可 p.10、脱落角 p.12、销售日期 p.13、费用 p.14–16、基本要求 p.17–18、组队 p.22、奖励积分 p.23、偏好积分与申请资格 p.24、等待期 p.24–25、强制报告 p.27 / p.30、3 张马鹿许可 p.28、申请 p.31、柜台销售 p.32、Dedicated Hunter p.37、青少年 p.38–39、猎区参考图 p.40–42、猎号表 p.43–68、CWMU p.69–78、定义 p.79–80）",
+      "url": "https://wildlife.utah.gov/guidebooks/biggameapp.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "Utah DWR 2026 Big Game Field Regulations Guidebook（新变化 p.3–7、费用 p.11、CWD p.22–23、强制收获报告 p.24、猎人橙与射猎时间 p.25、武器 p.26–31、车上带枪 p.32、关闭区域 / 非法侵入 / WMA p.33–35、技术与方法限制 p.36–38、标签与运输 p.39–41、外州胴体入境 p.41、浪费与取肉 p.41–42、脱落角 p.42–43、定义 p.72–77）",
+      "url": "https://wildlife.utah.gov/guidebooks/field_regs.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "Utah DWR 2026 Antlerless Application Guidebook（新变化 p.3–6、费用 p.8–9、基本要求 p.10–12、强制报告 p.14–15、每年 3 张马鹿许可 p.16、申请 p.18–21、柜台许可 p.22–23、猎号表 p.25–33、CWMU p.34–37）",
+      "url": "https://wildlife.utah.gov/guidebooks/antlerless_guidebook.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "Utah DWR 2026 Black Bear, Cougar and Furbearer Guidebook（新变化 p.4–8、重要日期 p.10–11、费用 p.12、熊许可类型与等待期 p.20–24、熊抽签 p.25–26、抽签后的熊许可 p.29–30、美洲狮 p.31–32、bobcat / marten 许可 p.33、熊野外规定 p.48–51、美洲狮野外规定 p.57–59、毛皮动物方法 p.61–69、狼 p.67、熊猎号表 p.73–80、毛皮动物季节 p.83）",
+      "url": "https://wildlife.utah.gov/guidebooks/black-bear-cougar-furbearer-guidebook.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "Utah DWR 2026–27 Waterfowl, Upland Game and Turkey Guidebook（新变化 p.3–7、日期与费用 p.8–9、季节速查 p.10–13、基本要求 / 鸭票 / HIP p.14–17、鹤天鹅松鸡许可与抽签 p.18–22、火鸡许可 p.24–29、标签与强制报告 p.30–31、武器与野外规定 p.33–45、草原犬鼠 p.60、候鸟季节与限额 p.64–68、高地鸟 / 火鸡 / 兔季节与限额 p.69–73）",
+      "url": "https://wildlife.utah.gov/guidebooks/waterfowl-upland-game-turkey-guidebook.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "Utah DWR Fees 页面（执照、许可、申请费与杂费全表，2026-10-08 更新）",
+      "url": "https://wildlife.utah.gov/fees",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "Utah Admin. Rule R657-62 Drawing Application Procedures（DWR 规则页；-7 组队、-8 奖励积分、-9 偏好积分、-15 抽签后剩余许可、-18 大型猎物抽签与等待期、-19 熊、-20 无角、-21 / -22 鹤天鹅松鸡、-24 sportsman、-25 火鸡、-30 军人）",
+      "url": "https://wildlife.utah.gov/rules/r657-62",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "Utah Admin. Rule R657-5 Taking Big Game（DWR 规则页；-42 外州胴体入境、-51 浪费与取肉）",
+      "url": "https://wildlife.utah.gov/rules/r657-05",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "Utah DWR An explanation of Utah's hunting permit drawings（抽签顺序、50% 奖励积分名额、一般季鹿抽签流程）",
+      "url": "https://wildlife.utah.gov/licenses/permits",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "Utah DWR How bonus and preference points work（积分页面）",
+      "url": "https://wildlife.utah.gov/licenses/points",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "Utah DWR Wildlife blog: Utah's big game bonus points and preference points system（2023-04-07；文中非居民申请费 $15 已过时，现为 $21）",
+      "url": "https://wildlife.utah.gov/blog/2023/04/07/utahs-big-game-bonus-points-and-preference-points-system",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "Utah DWR Utah Draw System 页面（utahdraws.com 新系统；不再发布静态中签率 PDF）",
+      "url": "https://wildlife.utah.gov/draw",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "Utah DWR 2025 Big Game Draw Results（限量鹿、马鹿、叉角羚和终身一次物种的居民 / 非居民申请人数与中签数，按积分分列；本站汇总各物种 Totals 行）",
+      "url": "https://wildlife.utah.gov/pdf/bg/2025/25_bg-odds.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "Utah DWR 2025 General Season Deer Draw Results（一般季公鹿居民 / 非居民按偏好积分的申请人数与中签数）",
+      "url": "https://wildlife.utah.gov/pdf/bg/2025/25_deer_odds.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "Utah DWR 新闻 2026-12-04：Wildlife Board 批准恢复 Pilot Mountain 大角羊猎、2027–29 CWMU / LOA 等",
+      "url": "https://wildlife.utah.gov/news/2026/12/04/wildlife-board-approves-reinstating-pilot-mountain-bighorn-sheep-hunt-and-cwmu-recommendations-and-other-items",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "Utah DWR 新闻 2026-11-30：2027 年黑熊管理计划与许可数提案、猎人教育新课程选项（RAC 与委员会会议日期）",
+      "url": "https://wildlife.utah.gov/news/2026/11/30/dwr-proposes-updates-to-bear-management-plan-and-permit-numbers-and-hunter-education-course-options",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "Utah Hunt Planner（DWR 猎号边界、季节、名额）",
+      "url": "https://hunt.utah.gov",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "verifiedAt": "2026-12-19"
+}
