@@ -1,0 +1,1335 @@
+[
+  {
+    "speciesId": "ducks",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "野鸭**直接买执照就能打**：非居民狩猎执照（3 天 $40 / 10 天 $75 / 年度 $125）+ 免费的 Migratory Bird Permit（HIP）+ 州水禽许可 $15.50 + 联邦印花 $30（南卡手册印的价格，含 $4 手续费），在 WMA 上再加 WMA permit（非居民 $76）。全州一个鸭季：2026 年 11 月 21–28 日和 12 月 12 日–2027 年 1 月 31 日，每天 6 只（绿头鸭 4、针尾鸭 3、林鸳鸯 3、斑背潜鸭 2 / 1 等）；早季水鸭 9 月 19–27 日。WMA 的 **Category I 水禽区**（Bear Island、Santee Coastal、Santee-Delta、Samworth、Broad River 等管理水塘）**只限抽签**（9 月 1 日–10 月 15 日报名，$20，居民和非居民同池；非居民抽中后不能买临时 WMA permit）；Category II 区只在指定日子开放，每人每次 25 发无毒弹。",
+    "seasonsZh": "2026–27 年（全州一个鸭季）：\n- **早季水鸭**（蓝翅、绿翅）：9 月 19–27 日（日出到日落）\n- **鸭（含海鸭）、骨顶、秋沙鸭**：11 月 21–28 日、12 月 12 日–2027 年 1 月 31 日\n- **州青少年日**：11 月 14 日；**联邦青少年和退伍 / 现役军人日**：2027 年 2 月 6 日、13 日\n- **鹰猎延长季**：10 月 28 日–11 月 20 日、12 月 1–11 日（每天 3 只）\n- WMA Category I 水禽区只限抽签（2026–27 猎日 11 月 21 日–1 月 30 日，日出前半小时到 11 点）",
+    "bagLimitZh": "- 每天 6 只，其中：绿头鸭 4（母 2）、红嘴树鸭 5、针尾鸭 3、林鸳鸯 3、美洲潜鸭 2、帆背潜鸭 2、斑背潜鸭 2（12 月 23 日–1 月 31 日 1 只）、草黄树鸭 1\n- 北美黑鸭 / 北美斑鸭：I-95 以东和以南合计 1 只（黑鸭或斑鸭）；I-95 以西和以北黑鸭 2 只，或黑鸭 1 + 斑鸭 1\n- 秋沙鸭每天 5 只（棕胁秋沙鸭最多 1）；早季水鸭每天 6 只\n- 斑脸海番鸭没有开放季\n- 持有量为日限额的 3 倍",
+    "tagFees": [
+      {
+        "nameZh": "候鸟许可（Migratory Bird Permit，HIP）",
+        "nameEn": "Migratory Bird Permit (HIP)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费，16 岁以上打鸽、鸭雁、丘鹬、沙锥、秧鸡等候鸟都要，买执照时答一份 HIP 调查就拿到；「A HIP certification from another state is not valid in SC」。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "州水禽许可（Migratory Waterfowl Permit，州印花）",
+        "nameEn": "Migratory Waterfowl Permit (State Duck Stamp)",
+        "residentFee": 15.5,
+        "nonresidentFee": 15.5,
+        "noteZh": "16 岁以上打鸭、雁、黑雁要：「in addition to a state hunting license, migratory bird permit and Federal Duck Stamp」；居民和非居民同价 $15.50。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 30,
+        "nonresidentFee": 30,
+        "noteZh": "南卡罗来纳 2026–27 规则手册印的是 **$30.00**：「Price includes $4.00 processing fee for the USSWF vendor」；电子印花在 SCDNR 办公室、代理点、网上和 Go Outdoors SC app 买，「valid through June 30, 2027」，实体印花 2027 年 3 月 10 日后寄来。阿拉巴马 2026–27 水禽指南印的也是 $30，肯塔基 2026–27 指南印的是 $25——两边矛盾，以 USFWS / 邮局实际售价为准。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+        "nameEn": "Nonresident State Hunting License (3 Day)",
+        "nonresidentFee": 40,
+        "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+        "nameEn": "Nonresident State Hunting License (10 Day)",
+        "nonresidentFee": 75,
+        "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "野生动物管理区许可（Wildlife Management Area Permit）",
+        "nameEn": "Wildlife Management Area Permit (Annual)",
+        "residentFee": 30.5,
+        "nonresidentFee": 76,
+        "noteZh": "「Required to hunt on WMA lands, hunting license required」——在任何 WMA 上打猎（含公共鸽场和抽签猎）都要；居民 $30.50（3 年 $91.50），**非居民 $76**。居民的 Sportsman / Junior Sportsman 执照已含。抽中水禽（和火鸡）抽签猎的**居民**可以买只限那次 hunt 的临时 WMA permit（$5.50），「Non-residents are not eligible for temporary WMA permit」。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "水禽抽签猎申请费",
+        "nameEn": "Waterfowl Lottery Application Fee",
+        "residentFee": 20,
+        "nonresidentFee": 20,
+        "noteZh": "「$20 per applicant」，不退，9 月 1 日–10 月 15 日报名；Category I 水禽区「permitted only by means of special permit obtained through an annual lottery」。青少年水禽每个孩子 $5。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：General Migratory Bird Seasons, Shooting Hours, & Bag Limits（2026–27 候鸟季节和限额、青少年 / 军人日）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/general-migratory-bird-seasons-shooting-hours-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Migratory Bird Licensing & Permits（Migratory Bird Permit / HIP、州水禽许可 $15.50、联邦印花 $30、乌鸦）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/migratory-bird-licensing-permits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Licenses & Fees（「Fees Effective July 1, 2026–June 30, 2027」居民 / 非居民价格）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/licenses-fees",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Licenses Recreational Hunting & Fishing（居民定义、身份证明和 SSN、猎人教育、学徒执照、候鸟和水禽许可、标签要求）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/licenses-recreational-hunting-fishing",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Migratory Bird General Regulations（联邦规定摘要）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/migratory-bird-general-regulations",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：WMA Waterfowl on Management Areas（Category I 水禽区只限抽签、Category II 指定日期）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/wma-waterfowl-on-management-areas",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：WMA Regulations（WMA 抽签猎的报名时间和费用表；WMA 通用规定 2.1–11.1，含橙色衣物 7.1）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/wma-regulations",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "SCDNR：Waterfowl Lottery Hunt Information（各水禽区、临时 WMA permit $5.50 非居民不能买、不能转让）",
+        "url": "https://www.dnr.sc.gov/hunting/waterfowllottery.html",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "SCDNR：2026-27 Waterfowl Lottery Hunt Dates（13 处 Category I 水禽区的抽签猎日期）",
+        "url": "https://www.dnr.sc.gov/hunting/pdf/2627WaterfowlHuntDates.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "SCDNR：Youth Only Waterfowl Lottery Hunt Information",
+        "url": "https://www.dnr.sc.gov/hunting/youthhunting/youthwaterfowl.html",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "SCDNR：Public Lottery Hunts（各抽签的网上报名时间、「Average number of preference points for selection」）",
+        "url": "https://www.dnr.sc.gov/hunting/lottery/index.html",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "sea-ducks",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "海番鸭（黑、斑头、白翅）、绒鸭和长尾鸭和鸭同季（11 月 21–28 日、12 月 12 日–2027 年 1 月 31 日），算在每天 6 只鸭里、最多 4 只海鸭，每种最多 3 只（绒鸭最多 1 只母的）。「Sea Duck Area」= 离任何海岸、岛屿或挺水植物至少一英里开阔水面的大西洋水域，那里可以从开着马达的船上补打受伤的水禽。斑脸海番鸭没有开放季。执照和印花同鸭。",
+    "seasonsZh": "2026–27 年（全州一个鸭季）：\n- **早季水鸭**（蓝翅、绿翅）：9 月 19–27 日（日出到日落）\n- **鸭（含海鸭）、骨顶、秋沙鸭**：11 月 21–28 日、12 月 12 日–2027 年 1 月 31 日\n- **州青少年日**：11 月 14 日；**联邦青少年和退伍 / 现役军人日**：2027 年 2 月 6 日、13 日\n- **鹰猎延长季**：10 月 28 日–11 月 20 日、12 月 1–11 日（每天 3 只）\n- WMA Category I 水禽区只限抽签（2026–27 猎日 11 月 21 日–1 月 30 日，日出前半小时到 11 点）",
+    "bagLimitZh": "- 每天最多 4 只海鸭（算在 6 只鸭里）\n- 海番鸭 3、长尾鸭 3、绒鸭 3（母 1）",
+    "tagFees": [
+      {
+        "nameZh": "候鸟许可（Migratory Bird Permit，HIP）",
+        "nameEn": "Migratory Bird Permit (HIP)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费，16 岁以上打鸽、鸭雁、丘鹬、沙锥、秧鸡等候鸟都要，买执照时答一份 HIP 调查就拿到；「A HIP certification from another state is not valid in SC」。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "州水禽许可（Migratory Waterfowl Permit，州印花）",
+        "nameEn": "Migratory Waterfowl Permit (State Duck Stamp)",
+        "residentFee": 15.5,
+        "nonresidentFee": 15.5,
+        "noteZh": "16 岁以上打鸭、雁、黑雁要：「in addition to a state hunting license, migratory bird permit and Federal Duck Stamp」；居民和非居民同价 $15.50。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 30,
+        "nonresidentFee": 30,
+        "noteZh": "南卡罗来纳 2026–27 规则手册印的是 **$30.00**：「Price includes $4.00 processing fee for the USSWF vendor」；电子印花在 SCDNR 办公室、代理点、网上和 Go Outdoors SC app 买，「valid through June 30, 2027」，实体印花 2027 年 3 月 10 日后寄来。阿拉巴马 2026–27 水禽指南印的也是 $30，肯塔基 2026–27 指南印的是 $25——两边矛盾，以 USFWS / 邮局实际售价为准。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+        "nameEn": "Nonresident State Hunting License (3 Day)",
+        "nonresidentFee": 40,
+        "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+        "nameEn": "Nonresident State Hunting License (10 Day)",
+        "nonresidentFee": 75,
+        "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "野生动物管理区许可（Wildlife Management Area Permit）",
+        "nameEn": "Wildlife Management Area Permit (Annual)",
+        "residentFee": 30.5,
+        "nonresidentFee": 76,
+        "noteZh": "「Required to hunt on WMA lands, hunting license required」——在任何 WMA 上打猎（含公共鸽场和抽签猎）都要；居民 $30.50（3 年 $91.50），**非居民 $76**。居民的 Sportsman / Junior Sportsman 执照已含。抽中水禽（和火鸡）抽签猎的**居民**可以买只限那次 hunt 的临时 WMA permit（$5.50），「Non-residents are not eligible for temporary WMA permit」。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：General Migratory Bird Seasons, Shooting Hours, & Bag Limits（2026–27 候鸟季节和限额、青少年 / 军人日）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/general-migratory-bird-seasons-shooting-hours-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Migratory Bird Licensing & Permits（Migratory Bird Permit / HIP、州水禽许可 $15.50、联邦印花 $30、乌鸦）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/migratory-bird-licensing-permits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "harlequin-duck",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "2026–27 年候鸟表：「There is no Open Season on Harlequin Ducks」，南卡罗来纳不能打斑脸海番鸭。",
+    "sources": [
+      {
+        "label": "规则手册：General Migratory Bird Seasons, Shooting Hours, & Bag Limits（2026–27 候鸟季节和限额、青少年 / 军人日）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/general-migratory-bird-seasons-shooting-hours-bag-limits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-coot",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "美洲骨顶和鸭同季（11 月 21–28 日、12 月 12 日–2027 年 1 月 31 日），每天 15 只；要狩猎执照 + HIP + 州水禽许可 + 联邦印花。",
+    "seasonsZh": "2026–27 年：11 月 21–28 日、12 月 12 日–2027 年 1 月 31 日；州青少年日 11 月 14 日",
+    "bagLimitZh": "- 每天 15 只\n- 持有量为日限额的 3 倍",
+    "tagFees": [
+      {
+        "nameZh": "候鸟许可（Migratory Bird Permit，HIP）",
+        "nameEn": "Migratory Bird Permit (HIP)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费，16 岁以上打鸽、鸭雁、丘鹬、沙锥、秧鸡等候鸟都要，买执照时答一份 HIP 调查就拿到；「A HIP certification from another state is not valid in SC」。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "州水禽许可（Migratory Waterfowl Permit，州印花）",
+        "nameEn": "Migratory Waterfowl Permit (State Duck Stamp)",
+        "residentFee": 15.5,
+        "nonresidentFee": 15.5,
+        "noteZh": "16 岁以上打鸭、雁、黑雁要：「in addition to a state hunting license, migratory bird permit and Federal Duck Stamp」；居民和非居民同价 $15.50。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 30,
+        "nonresidentFee": 30,
+        "noteZh": "南卡罗来纳 2026–27 规则手册印的是 **$30.00**：「Price includes $4.00 processing fee for the USSWF vendor」；电子印花在 SCDNR 办公室、代理点、网上和 Go Outdoors SC app 买，「valid through June 30, 2027」，实体印花 2027 年 3 月 10 日后寄来。阿拉巴马 2026–27 水禽指南印的也是 $30，肯塔基 2026–27 指南印的是 $25——两边矛盾，以 USFWS / 邮局实际售价为准。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+        "nameEn": "Nonresident State Hunting License (3 Day)",
+        "nonresidentFee": 40,
+        "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+        "nameEn": "Nonresident State Hunting License (10 Day)",
+        "nonresidentFee": 75,
+        "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "野生动物管理区许可（Wildlife Management Area Permit）",
+        "nameEn": "Wildlife Management Area Permit (Annual)",
+        "residentFee": 30.5,
+        "nonresidentFee": 76,
+        "noteZh": "「Required to hunt on WMA lands, hunting license required」——在任何 WMA 上打猎（含公共鸽场和抽签猎）都要；居民 $30.50（3 年 $91.50），**非居民 $76**。居民的 Sportsman / Junior Sportsman 执照已含。抽中水禽（和火鸡）抽签猎的**居民**可以买只限那次 hunt 的临时 WMA permit（$5.50），「Non-residents are not eligible for temporary WMA permit」。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：General Migratory Bird Seasons, Shooting Hours, & Bag Limits（2026–27 候鸟季节和限额、青少年 / 军人日）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/general-migratory-bird-seasons-shooting-hours-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Migratory Bird Licensing & Permits（Migratory Bird Permit / HIP、州水禽许可 $15.50、联邦印花 $30、乌鸦）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/migratory-bird-licensing-permits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Licenses & Fees（「Fees Effective July 1, 2026–June 30, 2027」居民 / 非居民价格）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/licenses-fees",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Licenses Recreational Hunting & Fishing（居民定义、身份证明和 SSN、猎人教育、学徒执照、候鸟和水禽许可、标签要求）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/licenses-recreational-hunting-fishing",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Migratory Bird General Regulations（联邦规定摘要）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/migratory-bird-general-regulations",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：WMA Waterfowl on Management Areas（Category I 水禽区只限抽签、Category II 指定日期）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/wma-waterfowl-on-management-areas",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：WMA Regulations（WMA 抽签猎的报名时间和费用表；WMA 通用规定 2.1–11.1，含橙色衣物 7.1）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/wma-regulations",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "geese",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "加拿大雁 2026–27 年分 4 段：9 月 1–30 日（每天 15 只）、11 月 21–28 日、12 月 12 日–2027 年 1 月 31 日、2 月 15 日–3 月 1 日（后几段加拿大雁 + 白额雁每天合计 5 只）；雪雁每天 25 只、不限持有量；黑雁 1 月 2–31 日每天 1 只。天鹅没有开放季。执照和印花同鸭；Category I 水禽区的抽签猎在雁季的日子也能打雁，Category II 区后期雁季只开 Parr 和 Monticello 水库。",
+    "seasonsZh": "2026–27 年：\n- **加拿大雁**：9 月 1–30 日（每天 15 只）、11 月 21–28 日、12 月 12 日–2027 年 1 月 31 日、2 月 15 日–3 月 1 日\n- **白额雁和雪雁**：11 月 21–28 日、12 月 12 日–1 月 31 日、2 月 15 日–3 月 1 日\n- **黑雁**：2027 年 1 月 2–31 日\n- 天鹅：没有开放季",
+    "bagLimitZh": "- 9 月：加拿大雁每天 15 只\n- 其余时间：加拿大雁 + 白额雁每天合计 5 只（白额雁最多 2）\n- 雪雁每天 25 只，不限持有量\n- 黑雁每天 1 只",
+    "tagFees": [
+      {
+        "nameZh": "候鸟许可（Migratory Bird Permit，HIP）",
+        "nameEn": "Migratory Bird Permit (HIP)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费，16 岁以上打鸽、鸭雁、丘鹬、沙锥、秧鸡等候鸟都要，买执照时答一份 HIP 调查就拿到；「A HIP certification from another state is not valid in SC」。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "州水禽许可（Migratory Waterfowl Permit，州印花）",
+        "nameEn": "Migratory Waterfowl Permit (State Duck Stamp)",
+        "residentFee": 15.5,
+        "nonresidentFee": 15.5,
+        "noteZh": "16 岁以上打鸭、雁、黑雁要：「in addition to a state hunting license, migratory bird permit and Federal Duck Stamp」；居民和非居民同价 $15.50。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 30,
+        "nonresidentFee": 30,
+        "noteZh": "南卡罗来纳 2026–27 规则手册印的是 **$30.00**：「Price includes $4.00 processing fee for the USSWF vendor」；电子印花在 SCDNR 办公室、代理点、网上和 Go Outdoors SC app 买，「valid through June 30, 2027」，实体印花 2027 年 3 月 10 日后寄来。阿拉巴马 2026–27 水禽指南印的也是 $30，肯塔基 2026–27 指南印的是 $25——两边矛盾，以 USFWS / 邮局实际售价为准。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+        "nameEn": "Nonresident State Hunting License (3 Day)",
+        "nonresidentFee": 40,
+        "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+        "nameEn": "Nonresident State Hunting License (10 Day)",
+        "nonresidentFee": 75,
+        "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "野生动物管理区许可（Wildlife Management Area Permit）",
+        "nameEn": "Wildlife Management Area Permit (Annual)",
+        "residentFee": 30.5,
+        "nonresidentFee": 76,
+        "noteZh": "「Required to hunt on WMA lands, hunting license required」——在任何 WMA 上打猎（含公共鸽场和抽签猎）都要；居民 $30.50（3 年 $91.50），**非居民 $76**。居民的 Sportsman / Junior Sportsman 执照已含。抽中水禽（和火鸡）抽签猎的**居民**可以买只限那次 hunt 的临时 WMA permit（$5.50），「Non-residents are not eligible for temporary WMA permit」。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：General Migratory Bird Seasons, Shooting Hours, & Bag Limits（2026–27 候鸟季节和限额、青少年 / 军人日）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/general-migratory-bird-seasons-shooting-hours-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Migratory Bird Licensing & Permits（Migratory Bird Permit / HIP、州水禽许可 $15.50、联邦印花 $30、乌鸦）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/migratory-bird-licensing-permits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Licenses & Fees（「Fees Effective July 1, 2026–June 30, 2027」居民 / 非居民价格）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/licenses-fees",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Licenses Recreational Hunting & Fishing（居民定义、身份证明和 SSN、猎人教育、学徒执照、候鸟和水禽许可、标签要求）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/licenses-recreational-hunting-fishing",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Migratory Bird General Regulations（联邦规定摘要）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/migratory-bird-general-regulations",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：WMA Waterfowl on Management Areas（Category I 水禽区只限抽签、Category II 指定日期）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/wma-waterfowl-on-management-areas",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：WMA Regulations（WMA 抽签猎的报名时间和费用表；WMA 通用规定 2.1–11.1，含橙色衣物 7.1）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/wma-regulations",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "SCDNR：Waterfowl Lottery Hunt Information（各水禽区、临时 WMA permit $5.50 非居民不能买、不能转让）",
+        "url": "https://www.dnr.sc.gov/hunting/waterfowllottery.html",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "snow-goose",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "雪雁和白额雁同季：11 月 21–28 日、12 月 12 日–2027 年 1 月 31 日、2 月 15 日–3 月 1 日，**每天 25 只、不限持有量**；南卡 2026–27 手册没有春季浅色雁保护令（conservation order）。执照和印花同鸭。",
+    "seasonsZh": "2026–27 年：\n- **加拿大雁**：9 月 1–30 日（每天 15 只）、11 月 21–28 日、12 月 12 日–2027 年 1 月 31 日、2 月 15 日–3 月 1 日\n- **白额雁和雪雁**：11 月 21–28 日、12 月 12 日–1 月 31 日、2 月 15 日–3 月 1 日\n- **黑雁**：2027 年 1 月 2–31 日\n- 天鹅：没有开放季",
+    "bagLimitZh": "- 9 月：加拿大雁每天 15 只\n- 其余时间：加拿大雁 + 白额雁每天合计 5 只（白额雁最多 2）\n- 雪雁每天 25 只，不限持有量\n- 黑雁每天 1 只",
+    "tagFees": [
+      {
+        "nameZh": "候鸟许可（Migratory Bird Permit，HIP）",
+        "nameEn": "Migratory Bird Permit (HIP)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费，16 岁以上打鸽、鸭雁、丘鹬、沙锥、秧鸡等候鸟都要，买执照时答一份 HIP 调查就拿到；「A HIP certification from another state is not valid in SC」。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "州水禽许可（Migratory Waterfowl Permit，州印花）",
+        "nameEn": "Migratory Waterfowl Permit (State Duck Stamp)",
+        "residentFee": 15.5,
+        "nonresidentFee": 15.5,
+        "noteZh": "16 岁以上打鸭、雁、黑雁要：「in addition to a state hunting license, migratory bird permit and Federal Duck Stamp」；居民和非居民同价 $15.50。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 30,
+        "nonresidentFee": 30,
+        "noteZh": "南卡罗来纳 2026–27 规则手册印的是 **$30.00**：「Price includes $4.00 processing fee for the USSWF vendor」；电子印花在 SCDNR 办公室、代理点、网上和 Go Outdoors SC app 买，「valid through June 30, 2027」，实体印花 2027 年 3 月 10 日后寄来。阿拉巴马 2026–27 水禽指南印的也是 $30，肯塔基 2026–27 指南印的是 $25——两边矛盾，以 USFWS / 邮局实际售价为准。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+        "nameEn": "Nonresident State Hunting License (3 Day)",
+        "nonresidentFee": 40,
+        "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+        "nameEn": "Nonresident State Hunting License (10 Day)",
+        "nonresidentFee": 75,
+        "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "野生动物管理区许可（Wildlife Management Area Permit）",
+        "nameEn": "Wildlife Management Area Permit (Annual)",
+        "residentFee": 30.5,
+        "nonresidentFee": 76,
+        "noteZh": "「Required to hunt on WMA lands, hunting license required」——在任何 WMA 上打猎（含公共鸽场和抽签猎）都要；居民 $30.50（3 年 $91.50），**非居民 $76**。居民的 Sportsman / Junior Sportsman 执照已含。抽中水禽（和火鸡）抽签猎的**居民**可以买只限那次 hunt 的临时 WMA permit（$5.50），「Non-residents are not eligible for temporary WMA permit」。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：General Migratory Bird Seasons, Shooting Hours, & Bag Limits（2026–27 候鸟季节和限额、青少年 / 军人日）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/general-migratory-bird-seasons-shooting-hours-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Migratory Bird Licensing & Permits（Migratory Bird Permit / HIP、州水禽许可 $15.50、联邦印花 $30、乌鸦）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/migratory-bird-licensing-permits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "greater-white-fronted-goose",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "2026–27 年候鸟表单列「White-fronted Geese & Snow Geese」：11 月 21–28 日、12 月 12 日–2027 年 1 月 31 日、2 月 15 日–3 月 1 日；和加拿大雁每天合计 5 只，其中白额雁最多 2 只。南卡罗来纳只有零星越冬个体。执照和印花同鸭。",
+    "seasonsZh": "2026–27 年：\n- **加拿大雁**：9 月 1–30 日（每天 15 只）、11 月 21–28 日、12 月 12 日–2027 年 1 月 31 日、2 月 15 日–3 月 1 日\n- **白额雁和雪雁**：11 月 21–28 日、12 月 12 日–1 月 31 日、2 月 15 日–3 月 1 日\n- **黑雁**：2027 年 1 月 2–31 日\n- 天鹅：没有开放季",
+    "bagLimitZh": "- 9 月：加拿大雁每天 15 只\n- 其余时间：加拿大雁 + 白额雁每天合计 5 只（白额雁最多 2）\n- 雪雁每天 25 只，不限持有量\n- 黑雁每天 1 只",
+    "tagFees": [
+      {
+        "nameZh": "候鸟许可（Migratory Bird Permit，HIP）",
+        "nameEn": "Migratory Bird Permit (HIP)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费，16 岁以上打鸽、鸭雁、丘鹬、沙锥、秧鸡等候鸟都要，买执照时答一份 HIP 调查就拿到；「A HIP certification from another state is not valid in SC」。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "州水禽许可（Migratory Waterfowl Permit，州印花）",
+        "nameEn": "Migratory Waterfowl Permit (State Duck Stamp)",
+        "residentFee": 15.5,
+        "nonresidentFee": 15.5,
+        "noteZh": "16 岁以上打鸭、雁、黑雁要：「in addition to a state hunting license, migratory bird permit and Federal Duck Stamp」；居民和非居民同价 $15.50。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 30,
+        "nonresidentFee": 30,
+        "noteZh": "南卡罗来纳 2026–27 规则手册印的是 **$30.00**：「Price includes $4.00 processing fee for the USSWF vendor」；电子印花在 SCDNR 办公室、代理点、网上和 Go Outdoors SC app 买，「valid through June 30, 2027」，实体印花 2027 年 3 月 10 日后寄来。阿拉巴马 2026–27 水禽指南印的也是 $30，肯塔基 2026–27 指南印的是 $25——两边矛盾，以 USFWS / 邮局实际售价为准。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+        "nameEn": "Nonresident State Hunting License (3 Day)",
+        "nonresidentFee": 40,
+        "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+        "nameEn": "Nonresident State Hunting License (10 Day)",
+        "nonresidentFee": 75,
+        "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "野生动物管理区许可（Wildlife Management Area Permit）",
+        "nameEn": "Wildlife Management Area Permit (Annual)",
+        "residentFee": 30.5,
+        "nonresidentFee": 76,
+        "noteZh": "「Required to hunt on WMA lands, hunting license required」——在任何 WMA 上打猎（含公共鸽场和抽签猎）都要；居民 $30.50（3 年 $91.50），**非居民 $76**。居民的 Sportsman / Junior Sportsman 执照已含。抽中水禽（和火鸡）抽签猎的**居民**可以买只限那次 hunt 的临时 WMA permit（$5.50），「Non-residents are not eligible for temporary WMA permit」。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：General Migratory Bird Seasons, Shooting Hours, & Bag Limits（2026–27 候鸟季节和限额、青少年 / 军人日）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/general-migratory-bird-seasons-shooting-hours-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Migratory Bird Licensing & Permits（Migratory Bird Permit / HIP、州水禽许可 $15.50、联邦印花 $30、乌鸦）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/migratory-bird-licensing-permits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "brant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "黑雁 2027 年 1 月 2–31 日，每天 1 只（持有 3 只）；日出前半小时到日落。执照和印花同鸭（「brants, ducks and geese」都要州水禽许可）。",
+    "seasonsZh": "2026–27 年：2027 年 1 月 2–31 日",
+    "bagLimitZh": "- 每天 1 只\n- 持有量为日限额的 3 倍",
+    "tagFees": [
+      {
+        "nameZh": "候鸟许可（Migratory Bird Permit，HIP）",
+        "nameEn": "Migratory Bird Permit (HIP)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费，16 岁以上打鸽、鸭雁、丘鹬、沙锥、秧鸡等候鸟都要，买执照时答一份 HIP 调查就拿到；「A HIP certification from another state is not valid in SC」。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "州水禽许可（Migratory Waterfowl Permit，州印花）",
+        "nameEn": "Migratory Waterfowl Permit (State Duck Stamp)",
+        "residentFee": 15.5,
+        "nonresidentFee": 15.5,
+        "noteZh": "16 岁以上打鸭、雁、黑雁要：「in addition to a state hunting license, migratory bird permit and Federal Duck Stamp」；居民和非居民同价 $15.50。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 30,
+        "nonresidentFee": 30,
+        "noteZh": "南卡罗来纳 2026–27 规则手册印的是 **$30.00**：「Price includes $4.00 processing fee for the USSWF vendor」；电子印花在 SCDNR 办公室、代理点、网上和 Go Outdoors SC app 买，「valid through June 30, 2027」，实体印花 2027 年 3 月 10 日后寄来。阿拉巴马 2026–27 水禽指南印的也是 $30，肯塔基 2026–27 指南印的是 $25——两边矛盾，以 USFWS / 邮局实际售价为准。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+        "nameEn": "Nonresident State Hunting License (3 Day)",
+        "nonresidentFee": 40,
+        "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+        "nameEn": "Nonresident State Hunting License (10 Day)",
+        "nonresidentFee": 75,
+        "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "野生动物管理区许可（Wildlife Management Area Permit）",
+        "nameEn": "Wildlife Management Area Permit (Annual)",
+        "residentFee": 30.5,
+        "nonresidentFee": 76,
+        "noteZh": "「Required to hunt on WMA lands, hunting license required」——在任何 WMA 上打猎（含公共鸽场和抽签猎）都要；居民 $30.50（3 年 $91.50），**非居民 $76**。居民的 Sportsman / Junior Sportsman 执照已含。抽中水禽（和火鸡）抽签猎的**居民**可以买只限那次 hunt 的临时 WMA permit（$5.50），「Non-residents are not eligible for temporary WMA permit」。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：General Migratory Bird Seasons, Shooting Hours, & Bag Limits（2026–27 候鸟季节和限额、青少年 / 军人日）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/general-migratory-bird-seasons-shooting-hours-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Migratory Bird Licensing & Permits（Migratory Bird Permit / HIP、州水禽许可 $15.50、联邦印花 $30、乌鸦）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/migratory-bird-licensing-permits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Licenses Recreational Hunting & Fishing（居民定义、身份证明和 SSN、猎人教育、学徒执照、候鸟和水禽许可、标签要求）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/licenses-recreational-hunting-fishing",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "tundra-swan",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "2026–27 年候鸟表：「Swans — No Open Season」，南卡罗来纳不能打天鹅。",
+    "sources": [
+      {
+        "label": "规则手册：General Migratory Bird Seasons, Shooting Hours, & Bag Limits（2026–27 候鸟季节和限额、青少年 / 军人日）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/general-migratory-bird-seasons-shooting-hours-bag-limits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "mourning-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "哀鸽**直接买执照就能打**：非居民狩猎执照（3 天 $40 起）+ 免费的 HIP。2026–27 年三段：9 月 5 日–10 月 3 日、11 月 13–28 日、12 月 18 日–2027 年 1 月 31 日，每天 15 只。私有地鸽场常见（诱饵规定按联邦法：不能在撒了谷物的地里打）；**WMA 公共鸽场**先到先得、只限下午，要 WMA permit（非居民 $76），每人每次 50 发。9 月 5 日有几处成人带青少年的鸽场猎（不用预约）。",
+    "seasonsZh": "2026–27 年（全州）：\n- 9 月 5 日–10 月 3 日\n- 11 月 13–28 日\n- 12 月 18 日–2027 年 1 月 31 日\n- 日出前半小时到日落\n- **WMA 公共鸽场**：先到先得、只限下午（中午后进场），每人每次 50 发，第一段下午 6 点后不准打；要 WMA permit",
+    "bagLimitZh": "- 每天 15 只\n- 持有量为日限额的 3 倍\n- 灰斑鸠和野鸽不限量",
+    "tagFees": [
+      {
+        "nameZh": "候鸟许可（Migratory Bird Permit，HIP）",
+        "nameEn": "Migratory Bird Permit (HIP)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费，16 岁以上打鸽、鸭雁、丘鹬、沙锥、秧鸡等候鸟都要，买执照时答一份 HIP 调查就拿到；「A HIP certification from another state is not valid in SC」。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+        "nameEn": "Nonresident State Hunting License (3 Day)",
+        "nonresidentFee": 40,
+        "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+        "nameEn": "Nonresident State Hunting License (10 Day)",
+        "nonresidentFee": 75,
+        "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "野生动物管理区许可（Wildlife Management Area Permit）",
+        "nameEn": "Wildlife Management Area Permit (Annual)",
+        "residentFee": 30.5,
+        "nonresidentFee": 76,
+        "noteZh": "「Required to hunt on WMA lands, hunting license required」——在任何 WMA 上打猎（含公共鸽场和抽签猎）都要；居民 $30.50（3 年 $91.50），**非居民 $76**。居民的 Sportsman / Junior Sportsman 执照已含。抽中水禽（和火鸡）抽签猎的**居民**可以买只限那次 hunt 的临时 WMA permit（$5.50），「Non-residents are not eligible for temporary WMA permit」。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：General Migratory Bird Seasons, Shooting Hours, & Bag Limits（2026–27 候鸟季节和限额、青少年 / 军人日）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/general-migratory-bird-seasons-shooting-hours-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：WMA Public Dove Fields（WMA 公共鸽场：先到先得、要 WMA permit、只限下午）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/wma-public-dove-fields",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Migratory Bird Licensing & Permits（Migratory Bird Permit / HIP、州水禽许可 $15.50、联邦印花 $30、乌鸦）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/migratory-bird-licensing-permits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Youth & Mobility Impaired Hunts（青少年日、青少年鹿抽签猎、青少年水禽抽签）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/youth-mobility-impaired-hunts",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Licenses & Fees（「Fees Effective July 1, 2026–June 30, 2027」居民 / 非居民价格）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/licenses-fees",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "white-winged-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "南卡罗来纳 2026–27 候鸟表只列「Mourning Doves」（三段季、每天 15 只），**没有单独列白翅哀鸽**，SCDNR 也没有为它公布别的季节或限额；在鸽季打到前先向 SCDNR 确认。执照同哀鸽（狩猎执照 + HIP）。",
+    "tagFees": [
+      {
+        "nameZh": "候鸟许可（Migratory Bird Permit，HIP）",
+        "nameEn": "Migratory Bird Permit (HIP)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费，16 岁以上打鸽、鸭雁、丘鹬、沙锥、秧鸡等候鸟都要，买执照时答一份 HIP 调查就拿到；「A HIP certification from another state is not valid in SC」。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+        "nameEn": "Nonresident State Hunting License (3 Day)",
+        "nonresidentFee": 40,
+        "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+        "nameEn": "Nonresident State Hunting License (10 Day)",
+        "nonresidentFee": 75,
+        "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "野生动物管理区许可（Wildlife Management Area Permit）",
+        "nameEn": "Wildlife Management Area Permit (Annual)",
+        "residentFee": 30.5,
+        "nonresidentFee": 76,
+        "noteZh": "「Required to hunt on WMA lands, hunting license required」——在任何 WMA 上打猎（含公共鸽场和抽签猎）都要；居民 $30.50（3 年 $91.50），**非居民 $76**。居民的 Sportsman / Junior Sportsman 执照已含。抽中水禽（和火鸡）抽签猎的**居民**可以买只限那次 hunt 的临时 WMA permit（$5.50），「Non-residents are not eligible for temporary WMA permit」。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：General Migratory Bird Seasons, Shooting Hours, & Bag Limits（2026–27 候鸟季节和限额、青少年 / 军人日）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/general-migratory-bird-seasons-shooting-hours-bag-limits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "eurasian-collared-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "灰斑鸠是外来种，不在受保护的非狩猎鸟里（「non-game birds (except English sparrows, pigeons, Eurasian collard doves and starlings)」）；WMA 公共鸽场「No limit on Eurasian collared doves or pigeons」。带上狩猎执照；WMA 上只在开放的鸽场日子和小型猎物季打。",
+    "seasonsZh": "- 不受保护；WMA 鸽场按开放日",
+    "bagLimitZh": "- 不限量",
+    "tagFees": [
+      {
+        "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+        "nameEn": "Nonresident State Hunting License (3 Day)",
+        "nonresidentFee": 40,
+        "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+        "nameEn": "Nonresident State Hunting License (10 Day)",
+        "nonresidentFee": 75,
+        "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "野生动物管理区许可（Wildlife Management Area Permit）",
+        "nameEn": "Wildlife Management Area Permit (Annual)",
+        "residentFee": 30.5,
+        "nonresidentFee": 76,
+        "noteZh": "「Required to hunt on WMA lands, hunting license required」——在任何 WMA 上打猎（含公共鸽场和抽签猎）都要；居民 $30.50（3 年 $91.50），**非居民 $76**。居民的 Sportsman / Junior Sportsman 执照已含。抽中水禽（和火鸡）抽签猎的**居民**可以买只限那次 hunt 的临时 WMA permit（$5.50），「Non-residents are not eligible for temporary WMA permit」。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：General Rules & Regulations（狩猎动物名单、受保护物种、武器、电子诱鸣器、周日打猎、夜猎、免费狩猎日）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/general-rules-regulations",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：WMA Public Dove Fields（WMA 公共鸽场：先到先得、要 WMA permit、只限下午）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/wma-public-dove-fields",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-woodcock",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "丘鹬 2026 年 12 月 18 日–2027 年 1 月 31 日，每天 3 只；狩猎执照 + 免费 HIP（不用印花）。",
+    "seasonsZh": "2026–27 年：12 月 18 日–2027 年 1 月 31 日",
+    "bagLimitZh": "- 每天 3 只",
+    "tagFees": [
+      {
+        "nameZh": "候鸟许可（Migratory Bird Permit，HIP）",
+        "nameEn": "Migratory Bird Permit (HIP)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费，16 岁以上打鸽、鸭雁、丘鹬、沙锥、秧鸡等候鸟都要，买执照时答一份 HIP 调查就拿到；「A HIP certification from another state is not valid in SC」。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+        "nameEn": "Nonresident State Hunting License (3 Day)",
+        "nonresidentFee": 40,
+        "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+        "nameEn": "Nonresident State Hunting License (10 Day)",
+        "nonresidentFee": 75,
+        "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "野生动物管理区许可（Wildlife Management Area Permit）",
+        "nameEn": "Wildlife Management Area Permit (Annual)",
+        "residentFee": 30.5,
+        "nonresidentFee": 76,
+        "noteZh": "「Required to hunt on WMA lands, hunting license required」——在任何 WMA 上打猎（含公共鸽场和抽签猎）都要；居民 $30.50（3 年 $91.50），**非居民 $76**。居民的 Sportsman / Junior Sportsman 执照已含。抽中水禽（和火鸡）抽签猎的**居民**可以买只限那次 hunt 的临时 WMA permit（$5.50），「Non-residents are not eligible for temporary WMA permit」。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：General Migratory Bird Seasons, Shooting Hours, & Bag Limits（2026–27 候鸟季节和限额、青少年 / 军人日）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/general-migratory-bird-seasons-shooting-hours-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Migratory Bird Licensing & Permits（Migratory Bird Permit / HIP、州水禽许可 $15.50、联邦印花 $30、乌鸦）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/migratory-bird-licensing-permits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "wilsons-snipe",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "沙锥（规则写 Common Snipe）2026 年 11 月 14 日–2027 年 2 月 28 日，每天 8 只；狩猎执照 + 免费 HIP。",
+    "seasonsZh": "2026–27 年：11 月 14 日–2027 年 2 月 28 日",
+    "bagLimitZh": "- 每天 8 只",
+    "tagFees": [
+      {
+        "nameZh": "候鸟许可（Migratory Bird Permit，HIP）",
+        "nameEn": "Migratory Bird Permit (HIP)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费，16 岁以上打鸽、鸭雁、丘鹬、沙锥、秧鸡等候鸟都要，买执照时答一份 HIP 调查就拿到；「A HIP certification from another state is not valid in SC」。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+        "nameEn": "Nonresident State Hunting License (3 Day)",
+        "nonresidentFee": 40,
+        "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+        "nameEn": "Nonresident State Hunting License (10 Day)",
+        "nonresidentFee": 75,
+        "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "野生动物管理区许可（Wildlife Management Area Permit）",
+        "nameEn": "Wildlife Management Area Permit (Annual)",
+        "residentFee": 30.5,
+        "nonresidentFee": 76,
+        "noteZh": "「Required to hunt on WMA lands, hunting license required」——在任何 WMA 上打猎（含公共鸽场和抽签猎）都要；居民 $30.50（3 年 $91.50），**非居民 $76**。居民的 Sportsman / Junior Sportsman 执照已含。抽中水禽（和火鸡）抽签猎的**居民**可以买只限那次 hunt 的临时 WMA permit（$5.50），「Non-residents are not eligible for temporary WMA permit」。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：General Migratory Bird Seasons, Shooting Hours, & Bag Limits（2026–27 候鸟季节和限额、青少年 / 军人日）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/general-migratory-bird-seasons-shooting-hours-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Migratory Bird Licensing & Permits（Migratory Bird Permit / HIP、州水禽许可 $15.50、联邦印花 $30、乌鸦）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/migratory-bird-licensing-permits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "rails",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "秧鸡（marsh hen）2026 年 9 月 10–15 日和 9 月 26 日–11 月 28 日：王秧鸡和长嘴秧鸡合计每天 15 只，索拉秧鸡和弗吉尼亚秧鸡合计每天 25 只；狩猎执照 + 免费 HIP。沿海潮汐盐沼里大多靠涨潮时撑船打。",
+    "seasonsZh": "2026–27 年：\n- 9 月 10–15 日\n- 9 月 26 日–11 月 28 日",
+    "bagLimitZh": "- 王秧鸡 + 长嘴秧鸡每天 15 只\n- 索拉秧鸡 + 弗吉尼亚秧鸡每天 25 只\n- 持有量为日限额的 3 倍",
+    "tagFees": [
+      {
+        "nameZh": "候鸟许可（Migratory Bird Permit，HIP）",
+        "nameEn": "Migratory Bird Permit (HIP)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费，16 岁以上打鸽、鸭雁、丘鹬、沙锥、秧鸡等候鸟都要，买执照时答一份 HIP 调查就拿到；「A HIP certification from another state is not valid in SC」。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+        "nameEn": "Nonresident State Hunting License (3 Day)",
+        "nonresidentFee": 40,
+        "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+        "nameEn": "Nonresident State Hunting License (10 Day)",
+        "nonresidentFee": 75,
+        "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "野生动物管理区许可（Wildlife Management Area Permit）",
+        "nameEn": "Wildlife Management Area Permit (Annual)",
+        "residentFee": 30.5,
+        "nonresidentFee": 76,
+        "noteZh": "「Required to hunt on WMA lands, hunting license required」——在任何 WMA 上打猎（含公共鸽场和抽签猎）都要；居民 $30.50（3 年 $91.50），**非居民 $76**。居民的 Sportsman / Junior Sportsman 执照已含。抽中水禽（和火鸡）抽签猎的**居民**可以买只限那次 hunt 的临时 WMA permit（$5.50），「Non-residents are not eligible for temporary WMA permit」。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：General Migratory Bird Seasons, Shooting Hours, & Bag Limits（2026–27 候鸟季节和限额、青少年 / 军人日）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/general-migratory-bird-seasons-shooting-hours-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Migratory Bird Licensing & Permits（Migratory Bird Permit / HIP、州水禽许可 $15.50、联邦印花 $30、乌鸦）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/migratory-bird-licensing-permits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "gallinules",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "水鸡（美洲黑水鸡 common moorhen、紫青水鸡）和秧鸡同季：2026 年 9 月 10–15 日、9 月 26 日–11 月 28 日，合计每天 15 只；联邦青少年 / 军人日（2027 年 2 月 6、13 日）也能打。狩猎执照 + 免费 HIP。",
+    "seasonsZh": "2026–27 年：\n- 9 月 10–15 日\n- 9 月 26 日–11 月 28 日",
+    "bagLimitZh": "- 每天 15 只",
+    "tagFees": [
+      {
+        "nameZh": "候鸟许可（Migratory Bird Permit，HIP）",
+        "nameEn": "Migratory Bird Permit (HIP)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费，16 岁以上打鸽、鸭雁、丘鹬、沙锥、秧鸡等候鸟都要，买执照时答一份 HIP 调查就拿到；「A HIP certification from another state is not valid in SC」。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+        "nameEn": "Nonresident State Hunting License (3 Day)",
+        "nonresidentFee": 40,
+        "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+        "nameEn": "Nonresident State Hunting License (10 Day)",
+        "nonresidentFee": 75,
+        "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "野生动物管理区许可（Wildlife Management Area Permit）",
+        "nameEn": "Wildlife Management Area Permit (Annual)",
+        "residentFee": 30.5,
+        "nonresidentFee": 76,
+        "noteZh": "「Required to hunt on WMA lands, hunting license required」——在任何 WMA 上打猎（含公共鸽场和抽签猎）都要；居民 $30.50（3 年 $91.50），**非居民 $76**。居民的 Sportsman / Junior Sportsman 执照已含。抽中水禽（和火鸡）抽签猎的**居民**可以买只限那次 hunt 的临时 WMA permit（$5.50），「Non-residents are not eligible for temporary WMA permit」。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：General Migratory Bird Seasons, Shooting Hours, & Bag Limits（2026–27 候鸟季节和限额、青少年 / 军人日）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/general-migratory-bird-seasons-shooting-hours-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Migratory Bird Licensing & Permits（Migratory Bird Permit / HIP、州水禽许可 $15.50、联邦印花 $30、乌鸦）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/migratory-bird-licensing-permits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-crow",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "乌鸦私有地 2026 年 11 月 1 日–2027 年 3 月 1 日（WMA 11 月 2 日起），不限量；私有地可以用任何枪、弓或鹰猎，WMA 上只准用小型猎物武器；私有地和 WMA 都能用电子诱鸣器。只要狩猎执照。",
+    "seasonsZh": "- 私有地：11 月 1 日–3 月 1 日\n- WMA：11 月 2 日–3 月 1 日",
+    "bagLimitZh": "- 不限量",
+    "tagFees": [
+      {
+        "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+        "nameEn": "Nonresident State Hunting License (3 Day)",
+        "nonresidentFee": 40,
+        "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+        "nameEn": "Nonresident State Hunting License (10 Day)",
+        "nonresidentFee": 75,
+        "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "野生动物管理区许可（Wildlife Management Area Permit）",
+        "nameEn": "Wildlife Management Area Permit (Annual)",
+        "residentFee": 30.5,
+        "nonresidentFee": 76,
+        "noteZh": "「Required to hunt on WMA lands, hunting license required」——在任何 WMA 上打猎（含公共鸽场和抽签猎）都要；居民 $30.50（3 年 $91.50），**非居民 $76**。居民的 Sportsman / Junior Sportsman 执照已含。抽中水禽（和火鸡）抽签猎的**居民**可以买只限那次 hunt 的临时 WMA permit（$5.50），「Non-residents are not eligible for temporary WMA permit」。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Migratory Bird Licensing & Permits（Migratory Bird Permit / HIP、州水禽许可 $15.50、联邦印花 $30、乌鸦）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/migratory-bird-licensing-permits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Small Game Seasons（2026–27 小型猎物和毛皮动物季、私有地 / WMA）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/small-game-seasons",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "bobwhite-quail",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "山齿鹑 2026 年 11 月 23 日–2027 年 3 月 1 日，每天 12 只（其余时间私有地只能带狗训练，不准带枪）；只要狩猎执照（非居民 3 天 $40 起），WMA 上再加 WMA permit。持照狩猎场里放养的鸟要狩猎场许可（$8.50）。**McBee WMA 和 Bobwhite Hills WMA 的鹌鹑只限抽签**（9 月 1 日–10 月 15 日报名，$20，居民和非居民同池；每次一天、每队最多 10 只、自带猎犬）。私有地青少年鹌鹑日 11 月 21 日。",
+    "seasonsZh": "- 私有地：11 月 23 日–2027 年 3 月 1 日（枪和狗）；3 月 2 日–11 月 21 日只能带狗\n- WMA：9 月 1–14 日只能带狗；11 月 23 日–3 月 1 日（各 WMA 另有规定）\n- 青少年日（私有地）：11 月 21 日",
+    "bagLimitZh": "- 每天 12 只\n- McBee / Bobwhite Hills 抽签猎每队 10 只",
+    "tagFees": [
+      {
+        "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+        "nameEn": "Nonresident State Hunting License (3 Day)",
+        "nonresidentFee": 40,
+        "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+        "nameEn": "Nonresident State Hunting License (10 Day)",
+        "nonresidentFee": 75,
+        "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "野生动物管理区许可（Wildlife Management Area Permit）",
+        "nameEn": "Wildlife Management Area Permit (Annual)",
+        "residentFee": 30.5,
+        "nonresidentFee": 76,
+        "noteZh": "「Required to hunt on WMA lands, hunting license required」——在任何 WMA 上打猎（含公共鸽场和抽签猎）都要；居民 $30.50（3 年 $91.50），**非居民 $76**。居民的 Sportsman / Junior Sportsman 执照已含。抽中水禽（和火鸡）抽签猎的**居民**可以买只限那次 hunt 的临时 WMA permit（$5.50），「Non-residents are not eligible for temporary WMA permit」。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "鹌鹑抽签猎申请费（McBee、Bobwhite Hills WMA）",
+        "nameEn": "Quail Lottery Application Fee",
+        "residentFee": 20,
+        "nonresidentFee": 20,
+        "noteZh": "「$20 per applicant」，不退，9 月 1 日–10 月 15 日报名；每次一天、每队最多 10 只鹌鹑，自带猎犬。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "狩猎场许可（Shooting Preserve Permit）",
+        "nameEn": "Shooting Preserve Permit",
+        "residentFee": 8.5,
+        "nonresidentFee": 8.5,
+        "noteZh": "「For hunting specified released species only on licensed shooting preserves」，居民和非居民同价 $8.50，2027 年 6 月 30 日到期。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Small Game Seasons（2026–27 小型猎物和毛皮动物季、私有地 / WMA）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/small-game-seasons",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "SCDNR：WMA Public Lottery Quail Hunts（McBee、Bobwhite Hills WMA）",
+        "url": "https://www.dnr.sc.gov/hunting/lottery/quail.html",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Game Zone 4 WMAs Only（McBee、Bobwhite Hills 鹌鹑「Hunts by lottery only」）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/game-zone-4-wm-as-only",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：WMA Regulations（WMA 抽签猎的报名时间和费用表；WMA 通用规定 2.1–11.1，含橙色衣物 7.1）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/wma-regulations",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "SCDNR：Public Lottery Hunts（各抽签的网上报名时间、「Average number of preference points for selection」）",
+        "url": "https://www.dnr.sc.gov/hunting/lottery/index.html",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Licenses & Fees（「Fees Effective July 1, 2026–June 30, 2027」居民 / 非居民价格）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/licenses-fees",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "ruffed-grouse",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "披肩榛鸡只在 **Game Zone 1**（山区）：2026 年 11 月 26 日–2027 年 3 月 1 日，每天 3 只；只要狩猎执照，WMA 上加 WMA permit。",
+    "seasonsZh": "- Game Zone 1：11 月 26 日–2027 年 3 月 1 日（私有地和 WMA）",
+    "bagLimitZh": "- 每天 3 只",
+    "tagFees": [
+      {
+        "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+        "nameEn": "Nonresident State Hunting License (3 Day)",
+        "nonresidentFee": 40,
+        "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+        "nameEn": "Nonresident State Hunting License (10 Day)",
+        "nonresidentFee": 75,
+        "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "野生动物管理区许可（Wildlife Management Area Permit）",
+        "nameEn": "Wildlife Management Area Permit (Annual)",
+        "residentFee": 30.5,
+        "nonresidentFee": 76,
+        "noteZh": "「Required to hunt on WMA lands, hunting license required」——在任何 WMA 上打猎（含公共鸽场和抽签猎）都要；居民 $30.50（3 年 $91.50），**非居民 $76**。居民的 Sportsman / Junior Sportsman 执照已含。抽中水禽（和火鸡）抽签猎的**居民**可以买只限那次 hunt 的临时 WMA permit（$5.50），「Non-residents are not eligible for temporary WMA permit」。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Small Game Seasons（2026–27 小型猎物和毛皮动物季、私有地 / WMA）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/small-game-seasons",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  }
+]

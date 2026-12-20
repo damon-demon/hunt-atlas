@@ -1,0 +1,1118 @@
+{
+  "code": "SC",
+  "nameZh": "南卡罗来纳州",
+  "nameEn": "South Carolina",
+  "agency": {
+    "name": "South Carolina Department of Natural Resources (SCDNR)",
+    "url": "https://www.dnr.sc.gov/"
+  },
+  "licenseYear": "2026-27（费用和规则手册 2026 年 7 月 1 日–2027 年 6 月 30 日；年度执照从购买日起算一年，标签和候鸟许可按季节）",
+  "center": [
+    33.62,
+    -80.95
+  ],
+  "zoom": 7,
+  "mapNoteZh": "南卡罗来纳州共 5 个地图层，边界来自南卡罗来纳州自然资源部（SCDNR）ArcGIS Online 上的官方 GIS 数据（县界、狩猎区和公共狩猎地图层），只有 SCDNR 用文字描述的两处——Berkeley 县境内的 Lake Marion 湖面和 Diversion Canal、Santee Delta WMA 东西两区的分界 US 17 公路——用美国人口普查局 TIGER/Line 2025 公开数据画；没有从 PDF 地图或图片描图。县界：46 个县。狩猎区 Game Zone 1–4：Game Zone 1 是 Greenville、Oconee、Pickens 三县 Norfolk Southern 铁路干线和 SC 183 公路以北的山区，用 SCDNR 的狩猎区图层切开这三个县；其余各区按县合并，与 SCDNR 图层和 2026–27 年规定的县名单一致。熊狩猎区（2026–27 年私人土地熊季）：Game Zone 1 全区；Game Zone 2 里的 Anderson、Spartanburg 两县和 Greenville、Oconee、Pickens 三县 Game Zone 1 以南的部分（规定写明只限私人土地）；Game Zone 4 的 Florence、Georgetown、Horry、Marion、Williamsburg 五县；其余 36 个县没有熊季，没有画。短吻鳄狩猎单元 Unit 1–4 按县划分，与 SCDNR 单元说明的县名单一致；规定 Lake Marion 全部属于 Unit 3，所以 Berkeley 县境内的 Lake Marion 湖面（含湖中小岛）和 Diversion Canal 到 SC 45 公路桥的一段（约 42 平方公里）划在 Unit 3，Berkeley 县其余部分在 Unit 2；北部 18 个县不属于任何单元，没有画。公共狩猎地：SCDNR 公共土地图层里开放的 WMA 土地，一个产业一块，共 119 块（SCDNR 自有的 WMA 和遗产保护区 WMA、Francis Marion 和 Sumter 国家森林、州立森林、电力公司和其他机构的 WMA 土地，以及按狩猎区合并的零散 WMA 地块）；另画 74 个分区，叠在所属产业上：抽签猎点（Santee Coastal Reserve WMA 的 Murphy Island 和 Cedar Island、Bear Island WMA 的 Sampson Island、Fants Grove WMA 的 Clemson Waterfowl Area、Moultrie Hunt Unit 的 Sandy Beach 等 WMA）、水禽区和鸽场；Santee Delta WMA 按 US 17 公路分成东区和西区（水禽抽签分开）。Webb、South Fenwick Island、McBee 等抽签猎点都画了。没有画：Ramsey Grove（未来的州立公园，目前不对公众开放，不在 SCDNR 图层里）、Santee Coastal Reserve WMA 的 The Cape（SCDNR 没有单独边界，用整个 Santee Coastal Reserve WMA）、Lancaster Reservoir 水禽区（没有边界）；国家野生动物保护区、军事基地等 WMA 以外的联邦土地。野鸭、哀鸽等候鸟季节全州统一；北美黑鸭和北美斑鸭的每日限额以 I-95 州际公路为界分东西，这条分界没有画。画的是整个区域边界，区内的禁猎区、只限弓猎区、特别用途区等以规定和现场标示为准。为了加载快做了简化：只删减多余的点，相邻县和分区共用的边界简化后仍完全重合，边界最多偏离约 19 米（县界图层；其他图层约 16–17 米）；公共狩猎地里很小的零星小块和小洞省略。边界以 SCDNR 的规定和现场标示为准。",
+  "licenses": [
+    {
+      "id": "hunting-license",
+      "nameZh": "州狩猎执照（State Hunting License，年度）",
+      "nameEn": "State Hunting License (Annual)",
+      "residentFee": 12,
+      "nonresidentFee": 125,
+      "noteZh": "居民年度 $12（3 年 $36），**非居民年度 $125**；非居民还有 10 天 $75、3 天 $40 的短期版（连续天数）。所有狩猎都要（16 岁以下免执照，但鹿、熊、火鸡标签照样要）。1979 年 6 月 30 日以后出生的人买执照前要有猎人教育证书（认其他州的证书）。买执照要出示州政府发的身份证件并提供 SSN（外国人用护照）。「Annual recreational hunting and fishing licenses are valid for one year from the date of purchase」。",
+      "group": "license",
+      "stage": "buy",
+      "required": true
+    },
+    {
+      "id": "hunting-nr-10day",
+      "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+      "nameEn": "Nonresident State Hunting License (10 Day)",
+      "nonresidentFee": 75,
+      "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+      "group": "license",
+      "stage": "buy",
+      "optional": true
+    },
+    {
+      "id": "hunting-nr-3day",
+      "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+      "nameEn": "Nonresident State Hunting License (3 Day)",
+      "nonresidentFee": 40,
+      "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+      "group": "license",
+      "stage": "buy",
+      "optional": true
+    },
+    {
+      "id": "apprentice",
+      "nameZh": "学徒狩猎执照（Apprentice License，只限小型猎物）",
+      "nameEn": "Apprentice License (Small Game Only)",
+      "residentFee": 12,
+      "nonresidentFee": 50,
+      "noteZh": "给 1979 年 6 月 30 日以后出生、没有猎人教育证书的人：居民年度 $12，**非居民 3 天 $50**。只能打小型猎物，要有 21 岁以上、持照且没有狩猎违法记录的猎人在能直接看到和说话的距离内陪同。",
+      "group": "license",
+      "stage": "buy",
+      "optional": true
+    },
+    {
+      "id": "big-game-permit",
+      "nameZh": "大型猎物许可（Big Game Permit）",
+      "nameEn": "Big Game Permit (Annual)",
+      "residentFee": 6,
+      "nonresidentFee": 100,
+      "noteZh": "「Required to hunt bear, deer or turkey, Hunting License and tags required」；居民年度 $6（3 年 $18），**非居民 $100**（只有年度版）。另外还要各物种的标签。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "black-bear",
+        "wild-turkey"
+      ]
+    },
+    {
+      "id": "wma-permit",
+      "nameZh": "野生动物管理区许可（Wildlife Management Area Permit）",
+      "nameEn": "Wildlife Management Area Permit (Annual)",
+      "residentFee": 30.5,
+      "nonresidentFee": 76,
+      "noteZh": "「Required to hunt on WMA lands, hunting license required」——在任何 WMA 上打猎（含公共鸽场和抽签猎）都要；居民 $30.50（3 年 $91.50），**非居民 $76**。居民的 Sportsman / Junior Sportsman 执照已含。抽中水禽（和火鸡）抽签猎的**居民**可以买只限那次 hunt 的临时 WMA permit（$5.50），「Non-residents are not eligible for temporary WMA permit」。",
+      "group": "access",
+      "stage": "buy",
+      "optional": true
+    },
+    {
+      "id": "wma-temporary",
+      "nameZh": "临时 WMA 许可（Temporary WMA Permit，只限居民）",
+      "nameEn": "Temporary WMA Permit (Residents, Lottery Hunts)",
+      "residentFee": 5.5,
+      "noteZh": "抽中水禽抽签猎（和青少年水禽的 16–17 岁青少年）的居民可以买，「good only for the hunt you are selected for」；**非居民不能买**，要买 $76 的年度 WMA permit。",
+      "group": "access",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "ducks",
+        "geese"
+      ],
+      "optional": true
+    },
+    {
+      "id": "deer-tags",
+      "nameZh": "鹿标签：基础标签（居民免费）/ 非居民第一张带角鹿标签",
+      "nameEn": "Deer Tags (Resident Base Set) / Nonresident First Antlered Tag",
+      "residentFee": 0,
+      "nonresidentFee": 50,
+      "noteZh": "**居民**买了狩猎执照 + Big Game Permit 就自动拿到免费基础标签（2026 年起 6 张：3 张不限角的带角鹿 + 3 张 Individual Antlerless）。**非居民没有免费标签**：「Must purchase $50.00 tag before additional antlered (buck) tags may be purchased」——第一张不限角的带角鹿标签 $50，之后每张 $20（再 1 张不限角 + 2 张要 4 点或内展 12 英寸的，4 张合计 $110），母鹿用 Individual Antlerless Tag（$10 一张）。鹿标签不在 Walmart 等代理点卖：7 月 1 日后网上申请（8 月初寄出）或去 SCDNR 办公室拿，网上可以先打印临时标签。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ]
+    },
+    {
+      "id": "deer-tag-nr-additional",
+      "nameZh": "非居民追加带角鹿标签（每张）",
+      "nameEn": "Nonresident Additional Antlered (Buck) Deer Tag",
+      "nonresidentFee": 20,
+      "noteZh": "买了 $50 的第一张后：再 1 张不限角（$20）+ 最多 2 张限角（4 点或内展 12 英寸，各 $20）。非居民全季带角鹿最多 4 头，其中 2 头要达到 4 点或内展 12 英寸。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "deer-antlerless-tag",
+      "nameZh": "母鹿标签（Individual Antlerless Deer Tag，每张）",
+      "nameEn": "Individual Antlerless Deer Tag",
+      "residentFee": 5,
+      "nonresidentFee": 10,
+      "noteZh": "居民 $5、非居民 $10，每人最多买 4 张；买满 4 张送 2 张只限 Game Zone 2–4 私有地的奖励标签。Game Zone 2–4 9 月 15 日起、Game Zone 1 10 月 1 日起有效；Game Zone 1 最多用 3 张，所有 WMA 合计最多用 5 张。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "deer-tag-r-restricted",
+      "nameZh": "居民限角带角鹿标签（Restricted Antlered Tag，每张）",
+      "nameEn": "Resident Restricted Antlered (Buck) Deer Tag",
+      "residentFee": 5,
+      "noteZh": "居民可以再买最多 2 张（$5 一张），带角鹿要一边 4 点或内展至少 12 英寸；居民全季带角鹿最多 5 头。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "bear-tag",
+      "nameZh": "熊标签（Bear Tag）",
+      "nameEn": "Bear Tag",
+      "residentFee": 25,
+      "nonresidentFee": 100,
+      "noteZh": "「a hunter must obtain a bear tag issued in his/her name at a cost of $25 for residents and $100 for nonresidents」，另要狩猎执照和 Big Game Permit；15 岁及以下的青少年免费领。SCDNR 办公室柜台或网上买。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "black-bear"
+      ]
+    },
+    {
+      "id": "turkey-tags",
+      "nameZh": "火鸡标签（Turkey Tags，一套 2 张）",
+      "nameEn": "Turkey Tags (Set of 2)",
+      "residentFee": 25,
+      "nonresidentFee": 125,
+      "noteZh": "「The fee for a SC resident is $25 per set of two (2) tags and for a nonresident $125 per set of two (2) tags」；每人只能有一套，打猎、喊鸡和带猎的人（青少年日除外）都要带。网上或代理点买，3 月初开始寄，2 月底起 SCDNR 办公室柜台也有。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "wild-turkey"
+      ]
+    },
+    {
+      "id": "migratory-bird-permit",
+      "nameZh": "候鸟许可（Migratory Bird Permit，HIP）",
+      "nameEn": "Migratory Bird Permit (HIP)",
+      "residentFee": 0,
+      "nonresidentFee": 0,
+      "noteZh": "免费，16 岁以上打鸽、鸭雁、丘鹬、沙锥、秧鸡等候鸟都要，买执照时答一份 HIP 调查就拿到；「A HIP certification from another state is not valid in SC」。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "american-coot",
+        "geese",
+        "snow-goose",
+        "greater-white-fronted-goose",
+        "brant",
+        "mourning-dove",
+        "white-winged-dove",
+        "american-woodcock",
+        "wilsons-snipe",
+        "rails",
+        "gallinules"
+      ]
+    },
+    {
+      "id": "state-duck-stamp",
+      "nameZh": "州水禽许可（Migratory Waterfowl Permit，州印花）",
+      "nameEn": "Migratory Waterfowl Permit (State Duck Stamp)",
+      "residentFee": 15.5,
+      "nonresidentFee": 15.5,
+      "noteZh": "16 岁以上打鸭、雁、黑雁要：「in addition to a state hunting license, migratory bird permit and Federal Duck Stamp」；居民和非居民同价 $15.50。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "american-coot",
+        "geese",
+        "snow-goose",
+        "greater-white-fronted-goose",
+        "brant"
+      ]
+    },
+    {
+      "id": "federal-duck-stamp",
+      "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+      "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+      "residentFee": 30,
+      "nonresidentFee": 30,
+      "noteZh": "南卡罗来纳 2026–27 规则手册印的是 **$30.00**：「Price includes $4.00 processing fee for the USSWF vendor」；电子印花在 SCDNR 办公室、代理点、网上和 Go Outdoors SC app 买，「valid through June 30, 2027」，实体印花 2027 年 3 月 10 日后寄来。阿拉巴马 2026–27 水禽指南印的也是 $30，肯塔基 2026–27 指南印的是 $25——两边矛盾，以 USFWS / 邮局实际售价为准。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "american-coot",
+        "geese",
+        "snow-goose",
+        "greater-white-fronted-goose",
+        "brant"
+      ]
+    },
+    {
+      "id": "alligator-application",
+      "nameZh": "短吻鳄抽签申请费",
+      "nameEn": "Public Alligator Lottery Application Fee",
+      "residentFee": 10,
+      "nonresidentFee": 10,
+      "noteZh": "$10，不退；报名时账户里要存好付款卡。「No license is required for anyone to apply」；选「Apply for Points Only」也交 $10（不参加当年抽签，只拿 1 分）。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "american-alligator"
+      ]
+    },
+    {
+      "id": "alligator-permit",
+      "nameZh": "短吻鳄狩猎许可和标签（Alligator Hunting Permit/Tag）",
+      "nameEn": "Alligator Hunting Permit and Tag",
+      "residentFee": 100,
+      "nonresidentFee": 100,
+      "noteZh": "抽中后**自动从存的卡里扣 $100**（2026 年起），不退、不能转让；每张许可 1 条、只能在抽中的那个区猎。还要 SC 狩猎执照（不用 Big Game Permit）。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "american-alligator"
+      ]
+    },
+    {
+      "id": "alligator-nr-fee",
+      "nameZh": "非居民短吻鳄狩猎费（Nonresident Alligator Hunting Fee）",
+      "nameEn": "Nonresident Alligator Hunting Fee",
+      "nonresidentFee": 200,
+      "noteZh": "「Required for all nonresidents 16 yrs of age or older who participate in any alligator management program」——抽中的非居民和船上 16 岁以上的**每个非居民帮手**都要交 $200，在出猎前付（代理点或网上）；还要 SC 非居民狩猎执照。",
+      "group": "other",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "american-alligator"
+      ]
+    },
+    {
+      "id": "lottery-deer",
+      "nameZh": "鹿抽签猎申请费（Webb Gun 以外）",
+      "nameEn": "Deer Lottery Application Fee (other than Webb Gun)",
+      "residentFee": 20,
+      "nonresidentFee": 20,
+      "noteZh": "Multi-site、Unrestricted Multi-site、Webb Archery、South Fenwick Archery：「$20 per applicant」，不退，7 月 1 日–8 月 15 日报名。各抽签单独记积分。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "lottery-webb-gun",
+      "nameZh": "Webb 枪猎鹿抽签申请费",
+      "nameEn": "Deer Lottery Application Fee (Webb Gun Hunts)",
+      "residentFee": 25,
+      "nonresidentFee": 25,
+      "noteZh": "「$25 per applicant」，不退；「Cost of the hunt includes the evening meal, overnight accommodations and breakfast」。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "lottery-waterfowl",
+      "nameZh": "水禽抽签猎申请费",
+      "nameEn": "Waterfowl Lottery Application Fee",
+      "residentFee": 20,
+      "nonresidentFee": 20,
+      "noteZh": "「$20 per applicant」，不退，9 月 1 日–10 月 15 日报名；Category I 水禽区「permitted only by means of special permit obtained through an annual lottery」。青少年水禽每个孩子 $5。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "ducks",
+        "geese"
+      ],
+      "optional": true
+    },
+    {
+      "id": "lottery-quail",
+      "nameZh": "鹌鹑抽签猎申请费（McBee、Bobwhite Hills WMA）",
+      "nameEn": "Quail Lottery Application Fee",
+      "residentFee": 20,
+      "nonresidentFee": 20,
+      "noteZh": "「$20 per applicant」，不退，9 月 1 日–10 月 15 日报名；每次一天、每队最多 10 只鹌鹑，自带猎犬。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "bobwhite-quail"
+      ],
+      "optional": true
+    },
+    {
+      "id": "fur-harvest",
+      "nameZh": "诱捕和商业毛皮执照（Trapping and Commercial Fur Harvest License）",
+      "nameEn": "Trapping and Commercial Fur Harvest License",
+      "residentFee": 25,
+      "nonresidentFee": 200,
+      "noteZh": "居民 $25、**非居民 $200**，另要狩猎执照。诱捕（12 月 1 日–3 月 1 日）、出售毛皮或持有 6 只以上毛皮动物都要；只为自用、不超过 5 只的「noncommercial」诱捕只要狩猎执照。WMA 上一律不准诱捕。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "beaver",
+        "bobcat",
+        "coyote",
+        "gray-fox",
+        "red-fox",
+        "mink",
+        "muskrat",
+        "opossum",
+        "river-otter",
+        "raccoon",
+        "skunk",
+        "weasel"
+      ],
+      "optional": true
+    },
+    {
+      "id": "shooting-preserve",
+      "nameZh": "狩猎场许可（Shooting Preserve Permit）",
+      "nameEn": "Shooting Preserve Permit",
+      "residentFee": 8.5,
+      "nonresidentFee": 8.5,
+      "noteZh": "「For hunting specified released species only on licensed shooting preserves」，居民和非居民同价 $8.50，2027 年 6 月 30 日到期。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "bobwhite-quail"
+      ],
+      "optional": true
+    },
+    {
+      "id": "sportsman",
+      "nameZh": "Sportsman 执照（只限居民：狩猎 + Big Game + WMA + 淡水钓鱼）",
+      "nameEn": "Sportsman License (Residents)",
+      "residentFee": 50,
+      "noteZh": "居民年度 $50（3 年 $150），「Includes State Hunting, Big Game, Wildlife Management Areas & Freshwater Fishing」；16–17 岁的 Junior Sportsman $16。非居民没有对应的套餐。",
+      "group": "license",
+      "stage": "buy",
+      "optional": true
+    },
+    {
+      "id": "combination",
+      "nameZh": "Combination 执照（只限居民：狩猎 + Big Game + 淡水钓鱼）",
+      "nameEn": "Combination License (Residents)",
+      "residentFee": 25,
+      "noteZh": "居民年度 $25（3 年 $75），不含 WMA。非居民没有。",
+      "group": "license",
+      "stage": "buy",
+      "optional": true
+    }
+  ],
+  "feesNoteZh": "价格来自 2026–2027 南卡罗来纳狩猎和钓鱼规则手册的费用表（SCDNR 官方，eRegulations 网页版和 PDF 一致，「Fees Effective July 1, 2026–June 30, 2027」，2026-12-20 查）。买执照要州政府发的身份证件和 SSN；居民 = 在南卡罗来纳住满 30 天、有本州驾照或 SCDMV ID，「A person licensed by another state as a resident for any purpose is not eligible」。**非居民最低花费**：鹿 = 狩猎执照（3 天 $40 / 10 天 $75 / 年度 $125）+ Big Game Permit $100 + 第一张鹿标签 $50 = **$190 起**（年度 $275），母鹿每张 +$10，去 WMA 再 +$76；火鸡 = 执照 + Big Game $100 + 火鸡标签 $125（2 张）；熊 = 执照 + Big Game $100 + 熊标签 $100；鸭雁 = 执照 + 免费 HIP + 州水禽许可 $15.50 + 联邦印花 $30；鸽 / 丘鹬 / 沙锥 / 秧鸡 = 执照 + 免费 HIP；小型猎物、野猪、郊狼 = 只要狩猎执照；短吻鳄 = 申请 $10 + 抽中 $100 + 非居民费 $200 + 执照（SCDNR 算最少 $350）。抽签猎申请费：鹿 $20（Webb 枪猎 $25）、水禽 $20、青少年水禽 $5、鹌鹑 $20，不退。",
+  "pointSystem": {
+    "type": "preference",
+    "summaryZh": "南卡罗来纳的鹿、熊、火鸡、鸭雁、鸽和小型猎物都是**直接买执照和标签（不抽签）**；抽签只在 SCDNR 的**公共抽签猎（Public Lottery Hunts）**：**短吻鳄**（4 个区 + 4 个 slot tag 区，6 月 1 日–7 月 15 日）、WMA 鹿（Multi-site、Unrestricted Multi-site、Webb 枪猎、Webb 弓猎、South Fenwick 弓猎，7 月 1 日–8 月 15 日）、Category I 水禽区的鸭猎和青少年水禽、McBee / Bobwhite Hills 鹌鹑（9 月 1 日–10 月 15 日）。每种抽签**单独攒优先积分（preference points）**：报了没中每年 +1，**分高的先抽、同分随机，抽中后清零**；组队按分最少的人算。**居民和非居民一起抽、没有非居民上限**；SCDNR 只公布每种抽签「平均要几分」的范围，短吻鳄另有年度报告。",
+    "headlineZh": "鹿、熊、火鸡、鸭雁直接买执照和标签；抽签猎按种类攒优先积分、分高先中、中了清零，非居民同池不设上限；短吻鳄 6 月 1 日–7 月 15 日，WMA 鹿 7 月 1 日–8 月 15 日，水禽和鹌鹑 9 月 1 日–10 月 15 日。",
+    "explainZh": "**公共抽签猎（Public Lottery Hunts）——GoOutdoorsSC 网上报名**\n- 「Hunters for SCDNR Public Lottery Hunts are chosen randomly through a computer-generated drawing based on preference points」；规则手册：「SCDNR offers a variety of WMA hunts based on preference points. Nonrefundable hunt fees must be submitted at the time of application」。\n- 报名时间和费用（2026–27 规则手册的表，每年相同）：**短吻鳄 6 月 1 日–7 月 15 日**（$10）；**鹿 7 月 1 日–8 月 15 日**（$20，Webb 枪猎 $25）；**水禽 9 月 1 日–10 月 15 日**（$20）；**青少年水禽 9 月 1 日–10 月 15 日**（每个孩子 $5）；**鹌鹑 9 月 1 日–10 月 15 日**（$20）。另有几处 WMA 的青少年鹿抽签猎，「Applications available July 1」。\n- **非居民能报所有抽签**：没有任何页面把抽签限给居民，也没有非居民名额或单独的池。短吻鳄写明「The public hunt is open to all applicants, including nonresidents」（2025 年 86% 的申请人是本州人）。唯一的差别：抽中水禽抽签猎的居民可以买 $5.50 的临时 WMA permit，「Non-residents are not eligible for temporary WMA permit」，非居民要买 $76 的年度 WMA permit。\n\n**优先积分（preference points）**\n- SCDNR 的规则：「applicants are issued a preference point for each consecutive year not drawn. Applications with the most preference points are drawn from first, the next highest number second, etc., until all slots are filled. The preference points revert to zero when the applicant is drawn for a specific hunt」——**纯积分排队**：分最高的先中，到名额用完那一档随机，再低就抽不到。\n- **每种抽签分开记分**：「The Multi-site, Unrestricted Multi-site, Webb Gun, Webb Archery, and South Fenwick Archery lotteries operate independently and maintain separate preference points」；短吻鳄：「Preference points cannot be transferred to another person or to a different type of draw hunt (such as waterfowl or deer)」。可以同时报几种鹿抽签，但注意日期别冲突。Webb Center 另有一种只限母鹿的抽签猎（Antlerless Only，每人 2 头、不供餐宿），SCDNR 没写它算进哪一种积分。\n- **短吻鳄的 points-only**：「Select \"Apply for Points Only\" this ensures you will receive an additional preference point for this year」（照样交 $10，不参加当年抽签）；2025 年 12,243 名申请人里 2,306 人选了它。鹿、水禽、鹌鹑 SCDNR 没写有 points-only。\n- **积分什么时候没**：抽中就清零（短吻鳄「whether the permit is purchased or not」，slot tag 也一样）；同一 hunt 重复报名——「ALL applicants on an application with duplicate names will be disqualified … will lose any accumulated preference points」；SCDNR 旧报名页还提醒：已有账户的人另开新账户就拿不到以前攒的积分。**不报名**：短吻鳄「accumulated preference points are no longer forfeited if you fail to or forget to apply, although DNR does reserve the right to reset any applicant's preference points to zero after extended lapses in applying for any preference-based DNR lottery hunt」；其他抽签只有旧页面「each consecutive year not drawn」的说法，SCDNR 没写清楚漏报一年会不会丢分。\n- 积分余额只能登录 GoOutdoorsSC 账户看。\n\n**SCDNR 公布的「平均要几分」（不是中签率）**\n- 抽签页：「Average number of preference points for selection」——短吻鳄 3–4、鹿 Multi-site 1–2、Unrestricted Multi-site 0–1、Webb 枪猎 3–4、Webb 弓猎 3–4、鹌鹑（McBee）2–3、水禽 2–3、青少年水禽 1–2；「These are the approximate number of preference points to be selected … no guarantee of selection. Actual hunter selection can vary depending on the number of sites and dates chosen and the popularity of the site」。\n- 短吻鳄 2025 年度报告：9,937 人进入抽签、1,400 张许可（每区 350 张，其中 1,000 张普通 + 400 张 4–8 英尺 slot tag），「No hunters with fewer than three preference points were selected … The majority had three (25%) or four (68%) preference points. The remaining selected hunters had five to thirteen」（四个区合在一起说）。\n\n**组队**\n- 「If each person on an application does not have the same number of preference points, the least number of preference points are used for the drawing of the application」；SCDNR 能看到的页面**没有写每组最多几人**。\n- 鹿抽签猎：16 岁以下的孩子不用执照，但要由「a licensed adult 21 years of age or older who was also selected for the same hunt」陪同；Webb 枪猎「No guests are allowed」。水禽：「Only those selected can attend the hunt. Extra youth or adults are not permitted」；青少年水禽「Only the youth will be allowed to hunt」。\n- 短吻鳄：一人一份申请（16 岁以上），可以按偏好顺序选任意几个区（含 slot tag 区），「If successful, you will be selected for one unit only」；抽中的人可以带任意多帮手，16 岁以上都要 SC 狩猎执照，非居民帮手还要交 $200。\n\n**取消和替补**：「Once drawn, cancellations will not be refunded … Cancelled slots will be filled by random selection of applicants who were not drawn」；水禽「There are no transfers!」。\n\n**不在 SCDNR 积分系统里的**：Carolina Sandhills 国家野生动物保护区的火鸡抽签（向保护区报）、Savannah River Site 残障人士火鸡抽签（NWTF）、Manchester State Forest 带狗猎鹿俱乐部（SC 林业委员会抽签）、Tibwin 青少年鹿猎（美国林务局）、私人土地短吻鳄项目和 Deer Quota Program（按地块申请，不抽签）。",
+    "rows": [
+      {
+        "speciesZh": "短吻鳄公共抽签（Alligator：Southern Coastal、Middle Coastal、Midlands、Pee Dee 4 个区 + 各区 4–8 英尺 slot tag）",
+        "speciesIds": [
+          "american-alligator"
+        ],
+        "choices": "按偏好顺序选任意几个区（含 slot tag 区），只会中一个区一种标签；一人一份；可选 points-only；每年 **6 月 1 日–7 月 15 日**",
+        "firstRoundZh": "分高的先中，到名额线那一档随机",
+        "splitZh": "2025 年 9,937 人进抽签、1,400 张许可；少于 3 分的没人中，中签者 25% 是 3 分、68% 是 4 分",
+        "nonresidentZh": "**能报**，和居民同池、没有上限；报名不用执照；抽中后 $100 许可 + 非居民费 $200 + SC 非居民狩猎执照（最少 $350）",
+        "resetZh": "没中每年 +1（points-only 也 +1）；抽中清零（不管买没买许可）；不报名不再丢分，但 SCDNR 保留长期不报时清零的权利"
+      },
+      {
+        "speciesZh": "WMA 鹿 Multi-site 抽签（Belfast、Botany Bay、Coosawhatchie、Hamilton Ridge、Palachucola、Wateree River HP 等，有角规）",
+        "speciesIds": [
+          "whitetail-deer"
+        ],
+        "choices": "选 hunt 地点和日期；每年 **7 月 1 日–8 月 15 日**；$20",
+        "firstRoundZh": "分高的先中，到名额线那一档随机",
+        "splitZh": "SCDNR 说平均要 1–2 分；每次半天 + 两整天，限 3 头（1 头合格公鹿：一边 4 点或内展 12 英寸）",
+        "nonresidentZh": "**能报**（同池）；打猎时要狩猎执照 + Big Game Permit + WMA permit（非居民 $125 + $100 + $76）",
+        "resetZh": "没中每年 +1；抽中清零；和其他鹿抽签分开记分"
+      },
+      {
+        "speciesZh": "WMA 鹿 Unrestricted Multi-site 抽签（Bear Island、Bonneau Ferry、Donnelley、Ramsey Grove，没有角规）",
+        "speciesIds": [
+          "whitetail-deer"
+        ],
+        "choices": "同上；7 月 1 日–8 月 15 日；$20",
+        "firstRoundZh": "分高的先中，到名额线那一档随机",
+        "splitZh": "SCDNR 说平均要 0–1 分；限 3 头，其中公鹿 1 头（不限角）",
+        "nonresidentZh": "**能报**（同池）",
+        "resetZh": "单独记分"
+      },
+      {
+        "speciesZh": "Webb Wildlife Center 枪猎鹿抽签（Webb Gun，指定猎台，含晚餐、住宿和早餐）",
+        "speciesIds": [
+          "whitetail-deer"
+        ],
+        "choices": "7 月 1 日–8 月 15 日；**$25**；只准中心发火步枪（.22 以上）和前装枪（.36 以上）",
+        "firstRoundZh": "分高的先中",
+        "splitZh": "SCDNR 说平均要 3–4 分；两个半天，限 2 头（1 头合格公鹿）；不准带客人",
+        "nonresidentZh": "**能报**（同池）",
+        "resetZh": "单独记分"
+      },
+      {
+        "speciesZh": "Webb Center 弓猎和 South Fenwick Island 弓猎鹿抽签（Webb Archery、South Fenwick Archery，South Fenwick 要自己的船）",
+        "speciesIds": [
+          "whitetail-deer"
+        ],
+        "choices": "7 月 1 日–8 月 15 日；$20",
+        "firstRoundZh": "分高的先中",
+        "splitZh": "Webb 弓猎平均要 3–4 分；各 3 天，每人 2 头（最多 1 头公鹿）",
+        "nonresidentZh": "**能报**（同池）",
+        "resetZh": "两种各自单独记分"
+      },
+      {
+        "speciesZh": "青少年鹿抽签猎（Youth Only：Poinsett Gunnery Range、Wateree River HP、Santee Cooper、Delta South、Fants Grove、Belfast、Moultrie、Congaree Bluffs HP、Manchester State Forest）",
+        "speciesIds": [
+          "whitetail-deer"
+        ],
+        "choices": "「Applications available July 1. Apply online」",
+        "firstRoundZh": "按积分（SCDNR 没单独说明）",
+        "splitZh": "只限 17 岁及以下；SCDNR 认可的青少年和行动不便特别猎每人 2 头、不分公母；日期 10 月–12 月的指定日子",
+        "nonresidentZh": "SCDNR 没写限居民",
+        "resetZh": "SCDNR 没写是否单独记分"
+      },
+      {
+        "speciesZh": "Category I 水禽区抽签（Waterfowl：Bear Island、Beaverdam、Broad River、Clemson、Coosawhatchie、Donnelley、Samworth、Sandy Beach、Santee Coastal、Santee-Delta、Wateree River 等）",
+        "speciesIds": [
+          "ducks",
+          "geese"
+        ],
+        "choices": "每年 **9 月 1 日–10 月 15 日**；$20；2026–27 年猎日 11 月 21 日–2027 年 1 月 30 日",
+        "firstRoundZh": "分高的先中，到名额线那一档随机",
+        "splitZh": "SCDNR 说平均要 2–3 分；日出前半小时到 11 点，每人 25 发无毒弹；只限抽中的人，不能多带人",
+        "nonresidentZh": "**能报**（同池）；但**不能买临时 WMA permit**，要 $76 年度 WMA permit + HIP + 州水禽许可 + 联邦印花",
+        "resetZh": "没中每年 +1；抽中清零"
+      },
+      {
+        "speciesZh": "青少年水禽抽签（Youth Only Waterfowl：Bear Island、Beaverdam、Bonneau Ferry、Broad River、Clemson、Donnelley、Sandy Beach、Santee Coastal、Wateree River）",
+        "speciesIds": [
+          "ducks",
+          "geese"
+        ],
+        "choices": "9 月 1 日–10 月 15 日；**每个孩子 $5**",
+        "firstRoundZh": "分高的先中",
+        "splitZh": "SCDNR 说平均要 1–2 分；「Only the youth will be allowed to hunt」，15 岁及以下的孩子和陪同成人都不用执照和印花",
+        "nonresidentZh": "**能报**（同池）",
+        "resetZh": "和成人水禽分开记分"
+      },
+      {
+        "speciesZh": "WMA 鹌鹑抽签（Quail：McBee WMA、Bobwhite Hills WMA）",
+        "speciesIds": [
+          "bobwhite-quail"
+        ],
+        "choices": "9 月 1 日–10 月 15 日；$20",
+        "firstRoundZh": "分高的先中",
+        "splitZh": "SCDNR 说 McBee 平均要 2–3 分；每次一天，每队最多 10 只鹌鹑，自带猎犬，只能走路打",
+        "nonresidentZh": "**能报**（同池）；要狩猎执照 + WMA permit",
+        "resetZh": "没中每年 +1；抽中清零"
+      }
+    ],
+    "keyPointsZh": [
+      "**鹿、熊、火鸡、鸭雁都直接买执照和标签**，不抽签：非居民狩猎执照（年度 $125 / 10 天 $75 / 3 天 $40）+ Big Game Permit $100 + 鹿标签（第一张 $50）/ 火鸡标签 $125 / 熊标签 $100；进 WMA 再加 WMA permit $76。",
+      "**抽签猎按种类攒优先积分**（短吻鳄、各种 WMA 鹿抽签、水禽、青少年水禽、鹌鹑各自记分），没中每年 +1，**分高的先中，中了清零**；组队按分最少的人算。",
+      "**居民和非居民一起抽，没有非居民上限**；只有抽中水禽猎时非居民不能买 $5.50 的临时 WMA permit。",
+      "**现在（2026 年 12 月）没有开放的抽签**：2027 年预计短吻鳄 6 月 1 日–7 月 15 日、WMA 鹿 7 月 1 日–8 月 15 日、水禽 / 青少年水禽 / 鹌鹑 9 月 1 日–10 月 15 日（按 2026 年推算）。",
+      "**短吻鳄**：2025 年少于 3 分的没人中，大多数中签者 3–4 分；非居民抽中后共约 $350–435（申请 $10 + 许可 $100 + 非居民费 $200 + 执照）。"
+    ]
+  },
+  "deadlines": [
+    {
+      "id": "sc-2027-deer-close",
+      "titleZh": "私有地鹿季结束（四个 Game Zone）",
+      "date": "2027-01-01",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "2026–27 年私有地鹿季到 1 月 1 日结束：Game Zone 1、2 枪猎 10 月 11 日–1 月 1 日；Game Zone 3 8 月 15 日–1 月 1 日；Game Zone 4 枪猎 9 月 1 日–1 月 1 日。WMA 按各自日期。",
+      "url": "https://www.eregulations.com/southcarolina/hunting/deer-seasons-on-private-lands"
+    },
+    {
+      "id": "sc-2027-brant-open",
+      "titleZh": "黑雁季开始（1 月 2–31 日，每天 1 只）",
+      "date": "2027-01-02",
+      "speciesIds": [
+        "brant"
+      ],
+      "noteZh": "要狩猎执照 + HIP + 州水禽许可 + 联邦印花。",
+      "url": "https://www.eregulations.com/southcarolina/hunting/general-migratory-bird-seasons-shooting-hours-bag-limits"
+    },
+    {
+      "id": "sc-2027-youth-deer-day",
+      "titleZh": "全州青少年鹿日（私有地和多数 WMA，不分公母）",
+      "date": "2027-01-02",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "17 岁及以下的青少年，限 2 头、不分公母、不用标签；没上过猎人教育的要 21 岁以上成人陪同，只有孩子能打。",
+      "url": "https://www.eregulations.com/southcarolina/hunting/youth-mobility-impaired-hunts"
+    },
+    {
+      "id": "sc-2027-duck-close",
+      "titleZh": "鸭、骨顶、秋沙鸭、黑雁季结束；哀鸽、丘鹬季结束；雁第三段结束",
+      "date": "2027-01-31",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "american-coot",
+        "brant",
+        "mourning-dove",
+        "american-woodcock",
+        "geese",
+        "snow-goose",
+        "greater-white-fronted-goose"
+      ],
+      "noteZh": "鸭（含海鸭）、骨顶、秋沙鸭 11 月 21–28 日、12 月 12 日–1 月 31 日；哀鸽第三段 12 月 18 日–1 月 31 日；丘鹬 12 月 18 日–1 月 31 日；加拿大雁、白额雁、雪雁 12 月 12 日–1 月 31 日这段结束，2 月 15 日–3 月 1 日再开。",
+      "url": "https://www.eregulations.com/southcarolina/hunting/general-migratory-bird-seasons-shooting-hours-bag-limits"
+    },
+    {
+      "id": "sc-2027-youth-veteran-waterfowl",
+      "titleZh": "联邦青少年和退伍 / 现役军人水禽日",
+      "date": "2027-02-06",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "american-coot",
+        "gallinules"
+      ],
+      "noteZh": "2027 年 2 月 6 日和 13 日：17 岁及以下的青少年（18 岁以上成人陪同）和退伍 / 现役军人可以打鸭、雁、秋沙鸭、骨顶、水鸡；斑背潜鸭每天 2 只。16 岁以上的要执照、HIP、州水禽许可和联邦印花。",
+      "url": "https://www.eregulations.com/southcarolina/hunting/general-migratory-bird-seasons-shooting-hours-bag-limits"
+    },
+    {
+      "id": "sc-2027-late-goose-open",
+      "titleZh": "后期雁季开始（加拿大雁、白额雁、雪雁，2 月 15 日–3 月 1 日）",
+      "date": "2027-02-15",
+      "speciesIds": [
+        "geese",
+        "snow-goose",
+        "greater-white-fronted-goose"
+      ],
+      "noteZh": "加拿大雁 + 白额雁每天合计 5 只（白额雁最多 2）；雪雁每天 25 只、不限持有量。Category II 水禽区后期雁季不开放（Parr、Monticello 水库除外）。",
+      "url": "https://www.eregulations.com/southcarolina/hunting/general-migratory-bird-seasons-shooting-hours-bag-limits"
+    },
+    {
+      "id": "sc-2027-snipe-close",
+      "titleZh": "沙锥季结束",
+      "date": "2027-02-28",
+      "speciesIds": [
+        "wilsons-snipe"
+      ],
+      "noteZh": "2026 年 11 月 14 日–2027 年 2 月 28 日，每天 8 只。",
+      "url": "https://www.eregulations.com/southcarolina/hunting/general-migratory-bird-seasons-shooting-hours-bag-limits"
+    },
+    {
+      "id": "sc-2027-small-game-close",
+      "titleZh": "鹌鹑、兔、松鼠、榛鸡、狐和毛皮动物季、诱捕季、乌鸦季结束；后期雁季结束",
+      "date": "2027-03-01",
+      "speciesIds": [
+        "bobwhite-quail",
+        "cottontail-rabbit",
+        "tree-squirrel",
+        "ruffed-grouse",
+        "red-fox",
+        "gray-fox",
+        "bobcat",
+        "mink",
+        "muskrat",
+        "river-otter",
+        "skunk",
+        "weasel",
+        "american-crow",
+        "coyote",
+        "geese",
+        "snow-goose",
+        "greater-white-fronted-goose"
+      ],
+      "noteZh": "这些都到 3 月 1 日（WMA 上小型猎物也是「no hunting before Sept. 1 or after Mar. 1」）；诱捕季 12 月 1 日–3 月 1 日。浣熊和负鼠到 3 月 15 日。",
+      "url": "https://www.eregulations.com/southcarolina/hunting/small-game-seasons"
+    },
+    {
+      "id": "sc-2027-raccoon-close",
+      "titleZh": "浣熊和负鼠季结束",
+      "date": "2027-03-15",
+      "speciesIds": [
+        "raccoon",
+        "opossum"
+      ],
+      "noteZh": "9 月 15 日–3 月 15 日用枪和狗；之后到 9 月 14 日只能带狗追（私有地）。",
+      "url": "https://www.eregulations.com/southcarolina/hunting/small-game-seasons"
+    },
+    {
+      "id": "sc-2027-youth-turkey",
+      "titleZh": "青少年火鸡周末（私有地 3 月 27–28 日，WMA 3 月 27 日）",
+      "date": "2027-03-27",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "17 岁及以下，两个周末（3 月 27–28 日、5 月 8–9 日）合计 1 只，计入全季限额；青少年日不用执照和标签，成人只能喊鸡和带猎。",
+      "url": "https://www.eregulations.com/southcarolina/hunting/youth-mobility-impaired-hunts"
+    },
+    {
+      "id": "sc-2027-spring-turkey-open",
+      "titleZh": "2027 春季火鸡季开始（私有地和 WMA）",
+      "date": "2027-04-03",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "私有地和 WMA 都是 4 月 3 日–5 月 3 日；全季 2 只公火鸡、每天最多 1 只、4 月 10 日前最多 1 只。非居民：狩猎执照 + Big Game Permit $100 + 火鸡标签 $125；有的 WMA 日期更短。",
+      "url": "https://www.eregulations.com/southcarolina/hunting/turkey-regulations"
+    },
+    {
+      "id": "sc-2027-spring-turkey-close",
+      "titleZh": "2027 春季火鸡季结束",
+      "date": "2027-05-03",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "私有地和 WMA 同一天结束（2026–27 年起 WMA 不再早一天关）。",
+      "url": "https://www.eregulations.com/southcarolina/hunting/turkey-regulations"
+    },
+    {
+      "id": "sc-2027-alligator-draw-open",
+      "titleZh": "短吻鳄公共抽签开始报名（按 2026 年推算）",
+      "date": "2027-06-01",
+      "speciesIds": [
+        "american-alligator"
+      ],
+      "noteZh": "SCDNR 抽签页和 2026–27 规则手册每年列同样的报名时间；在 GoOutdoorsSC 网上报，居民和非居民同池，申请费不退。2027 年 SCDNR 还没公布，本站按 2026 年推算。一人一份，$10 申请费（不退），报名时要存好付款卡；可选「Apply for Points Only」。",
+      "url": "https://www.dnr.sc.gov/wildlife/alligator/drawhunt.html"
+    },
+    {
+      "id": "sc-2027-deer-draw-open",
+      "titleZh": "WMA 鹿抽签猎开始报名（Multi-site、Unrestricted Multi-site、Webb Gun、Webb Archery、South Fenwick Archery；青少年鹿抽签猎）（按 2026 年推算）",
+      "date": "2027-07-01",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "SCDNR 抽签页和 2026–27 规则手册每年列同样的报名时间；在 GoOutdoorsSC 网上报，居民和非居民同池，申请费不退。2027 年 SCDNR 还没公布，本站按 2026 年推算。$20（Webb 枪猎 $25），8 月 15 日截止。",
+      "url": "https://www.dnr.sc.gov/hunting/lottery/index.html"
+    },
+    {
+      "id": "sc-2027-license-year",
+      "titleZh": "2027–28 年度执照价格生效；可以申请 2027 年鹿标签（按 2026 年推算）",
+      "date": "2027-07-01",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "2026–27 价格「Fees Effective July 1, 2026–June 30, 2027」；年度狩猎执照从购买日起算一年，标签和许可按季节。鹿标签「may be requested after July 1 online」，8 月初寄出。",
+      "url": "https://www.eregulations.com/southcarolina/hunting/licenses-fees"
+    },
+    {
+      "id": "sc-2027-alligator-draw-deadline",
+      "titleZh": "短吻鳄公共抽签报名截止（按 2026 年推算）",
+      "date": "2027-07-15",
+      "speciesIds": [
+        "american-alligator"
+      ],
+      "noteZh": "SCDNR 抽签页和 2026–27 规则手册每年列同样的报名时间；在 GoOutdoorsSC 网上报，居民和非居民同池，申请费不退。2027 年 SCDNR 还没公布，本站按 2026 年推算。7 月 15 日晚 11:59 截止，「no added benefit in trying to apply as early as possible」；7 月底发邮件通知，抽中后自动扣 $100。非居民抽中后再交 $200 非居民费、买 SC 非居民狩猎执照。",
+      "url": "https://www.dnr.sc.gov/wildlife/alligator/huntinfo.html"
+    },
+    {
+      "id": "sc-2027-deer-draw-deadline",
+      "titleZh": "WMA 鹿抽签猎报名截止（Multi-site、Unrestricted Multi-site、Webb Gun、Webb Archery、South Fenwick Archery）（按 2026 年推算）",
+      "date": "2027-08-15",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "SCDNR 抽签页和 2026–27 规则手册每年列同样的报名时间；在 GoOutdoorsSC 网上报，居民和非居民同池，申请费不退。2027 年 SCDNR 还没公布，本站按 2026 年推算。7 月 1 日开；$20（Webb 枪猎 $25）；五种鹿抽签各自记分，可以都报但注意日期。",
+      "url": "https://www.dnr.sc.gov/hunting/lottery/index.html"
+    },
+    {
+      "id": "sc-2027-deer-open-zone34",
+      "titleZh": "Game Zone 3、4 私有地鹿季开始（8 月 15 日，前一个月只限公鹿）（按 2026 年推算）",
+      "date": "2027-08-15",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "2026 年：Game Zone 3 8 月 15 日起弓猎和枪猎，Game Zone 4 8 月 15–31 日只准弓猎、9 月 1 日起枪猎；8 月 15 日–9 月 14 日只限公鹿。2027 年的日期以 2027–28 规则手册为准。",
+      "url": "https://www.eregulations.com/southcarolina/hunting/deer-seasons-on-private-lands"
+    },
+    {
+      "id": "sc-2027-waterfowl-draw-open",
+      "titleZh": "水禽、青少年水禽、鹌鹑抽签猎开始报名（按 2026 年推算）",
+      "date": "2027-09-01",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "bobwhite-quail"
+      ],
+      "noteZh": "SCDNR 抽签页和 2026–27 规则手册每年列同样的报名时间；在 GoOutdoorsSC 网上报，居民和非居民同池，申请费不退。2027 年 SCDNR 还没公布，本站按 2026 年推算。",
+      "url": "https://www.dnr.sc.gov/hunting/lottery/index.html"
+    },
+    {
+      "id": "sc-2027-alligator-season",
+      "titleZh": "公共短吻鳄季开始（9 月第二个周六中午）",
+      "date": "2027-09-11",
+      "speciesIds": [
+        "american-alligator"
+      ],
+      "noteZh": "「The public alligator hunt season is from noon on the 2nd Saturday of September to noon on the 2nd Saturday of October」——按这条规定 2027 年是 9 月 11 日中午–10 月 9 日中午；只限抽中的人，白天晚上都能猎。",
+      "url": "https://www.dnr.sc.gov/wildlife/alligator/drawhunt.html"
+    },
+    {
+      "id": "sc-2027-quail-draw-deadline",
+      "titleZh": "McBee / Bobwhite Hills 鹌鹑抽签猎报名截止（按 2026 年推算）",
+      "date": "2027-10-15",
+      "speciesIds": [
+        "bobwhite-quail"
+      ],
+      "noteZh": "SCDNR 抽签页和 2026–27 规则手册每年列同样的报名时间；在 GoOutdoorsSC 网上报，居民和非居民同池，申请费不退。2027 年 SCDNR 还没公布，本站按 2026 年推算。9 月 1 日开；$20。",
+      "url": "https://www.dnr.sc.gov/hunting/lottery/index.html"
+    },
+    {
+      "id": "sc-2027-waterfowl-draw-deadline",
+      "titleZh": "水禽和青少年水禽抽签猎报名截止（按 2026 年推算）",
+      "date": "2027-10-15",
+      "speciesIds": [
+        "ducks",
+        "geese"
+      ],
+      "noteZh": "SCDNR 抽签页和 2026–27 规则手册每年列同样的报名时间；在 GoOutdoorsSC 网上报，居民和非居民同池，申请费不退。2027 年 SCDNR 还没公布，本站按 2026 年推算。9 月 1 日开；水禽 $20、青少年水禽每个孩子 $5。非居民抽中后不能买临时 WMA permit。",
+      "url": "https://www.dnr.sc.gov/hunting/lottery/index.html"
+    }
+  ],
+  "rules": [
+    {
+      "id": "sc-nonresident-licenses",
+      "titleZh": "非居民执照：狩猎执照 + Big Game Permit + 标签",
+      "essential": true,
+      "summaryZh": "非居民狩猎执照年度 $125（10 天 $75、3 天 $40）；打鹿、熊、火鸡再加 Big Game Permit $100 和各自的标签（鹿第一张 $50、熊 $100、火鸡 2 张 $125）；进 WMA 打猎再加 WMA permit $76。非居民没有免费的鹿标签。",
+      "bodyZh": "- **居民认定**：「Resident is a person who is a domiciled (permanent) resident of South Carolina for 30 days. Proof of residency at license vendors is your unexpired South Carolina Driver’s license or SCDMV Identification Card」；「A person licensed by another state as a resident for any purpose is not eligible to apply for, obtain, or hold any South Carolina resident license, permit or tag」。驻南卡罗来纳 30 天以上的军人及家属、本州全日制学生可以买居民执照。\n- **非居民价格（2026–27）**：狩猎执照年度 $125 / 10 天 $75 / 3 天 $40（连续天数）；学徒执照（只限小型猎物）3 天 $50；Big Game Permit $100；WMA permit $76；鹿标签第一张 $50、之后每张 $20（带角鹿最多 4 张）、母鹿标签每张 $10（最多 4 张）；熊标签 $100；火鸡标签 $125（一套 2 张）；HIP 免费；州水禽许可 $15.50；联邦印花 $30；诱捕和商业毛皮执照 $200；非居民短吻鳄狩猎费 $200。\n- **只卖居民**：Sportsman（含 WMA，$50）、Junior Sportsman、Combination、3 年版执照、老年终身执照；居民买执照 + Big Game Permit 就自动拿免费的基础鹿标签（2026 年起 6 张），非居民一张都没有。临时 WMA permit（$5.50，水禽 / 火鸡抽签猎）也只卖居民。\n- **怎么买**：GoOutdoorsSouthCarolina.com、Go Outdoors SC app、代理点或 SCDNR 办公室；「Applicants for all SC hunting & fishing privileges must present a state issued identification document」并提供 SSN（外国人用护照）。鹿标签不在代理点卖：7 月 1 日后网上申请或去 SCDNR 办公室，网上可以先打印临时标签。\n- 执照、许可、标签打猎时都要带在身上（可以出示手机上的电子版），还要带写着姓名和地址的身份证件。",
+      "url": "https://www.eregulations.com/southcarolina/hunting/licenses-fees"
+    },
+    {
+      "id": "sc-lottery-hunts",
+      "titleZh": "公共抽签猎：各自攒优先积分，分高先中、中了清零",
+      "essential": true,
+      "summaryZh": "SCDNR 的抽签猎（短吻鳄、WMA 鹿、Category I 水禽区、青少年水禽、鹌鹑）在 GoOutdoorsSC 网上报名，交不退的申请费。每种抽签单独记分：没中每年 +1，分最高的先中，中了清零。居民和非居民同池，没有非居民上限。",
+      "bodyZh": "- **规则**：「Applications with the most preference points are drawn from first, the next highest number second, etc., until all slots are filled. The preference points revert to zero when the applicant is drawn for a specific hunt」；组队「the least number of preference points are used for the drawing of the application」。\n- **分开记分**：五种鹿抽签（Multi-site、Unrestricted Multi-site、Webb Gun、Webb Archery、South Fenwick Archery）「operate independently and maintain separate preference points」；短吻鳄积分不能转到别的抽签或别人。\n- **报名和费用**：短吻鳄 6 月 1 日–7 月 15 日 $10；鹿 7 月 1 日–8 月 15 日 $20（Webb 枪猎 $25）；水禽 9 月 1 日–10 月 15 日 $20；青少年水禽同期每个孩子 $5；鹌鹑同期 $20。重复报名的整份申请作废并丢掉积分。\n- **非居民**：没有限居民的抽签，也没有非居民名额；抽中后打猎时的执照要求一样（鹿：狩猎执照 + Big Game Permit + WMA permit；水禽：执照 + WMA permit + HIP + 州水禽许可 + 联邦印花，非居民不能买临时 WMA permit）。\n- **SCDNR 只公布平均要几分**（短吻鳄 3–4、Multi-site 1–2、Unrestricted 0–1、Webb 枪猎 / 弓猎 3–4、鹌鹑 2–3、水禽 2–3、青少年水禽 1–2），「no guarantee of selection」；短吻鳄另有年度报告（2025 年少于 3 分无人中签）。\n- **取消**：抽中后取消不退钱，空出的名额从没抽中的人里随机补；不能转让。抽中的人「consent to inspections and searches」，违法或违反 WMA 规定可以当场取消资格。",
+      "url": "https://www.dnr.sc.gov/hunting/drawlicenses.html"
+    },
+    {
+      "id": "sc-alligator",
+      "titleZh": "短吻鳄：只能抽签，非居民另交 $200",
+      "essential": true,
+      "summaryZh": "南卡罗来纳的公共短吻鳄季只限抽签：4 个区（Southern Coastal、Middle Coastal、Midlands、Pee Dee）各 350 张许可（含 slot tag），每年 6 月 1 日–7 月 15 日网上报名（$10）。抽中自动扣 $100 许可费；非居民另交 $200 并买 SC 非居民狩猎执照。季节 9 月第二个周六中午到 10 月第二个周六中午，每张许可 1 条 4 英尺以上。",
+      "bodyZh": "- **区**（县界划分）：Unit 1 Southern Coastal（Aiken、Allendale、Bamberg、Barnwell、Beaufort、Colleton、Hampton、Jasper）；Unit 2 Middle Coast（Berkeley、Charleston、Dorchester，含 Lake Moultrie，不含 Lake Marion）；Unit 3 Midlands（Calhoun、Clarendon、Kershaw、Lexington、Orangeburg、Richland、Sumter，含整个 Lake Marion 和 Berkeley 县里到 Hwy 45 桥的 Diversion Canal）；Unit 4 Pee Dee（Chesterfield、Darlington、Dillon、Florence、Georgetown、Horry、Lee、Marion、Marlboro、Williamsburg）。\n- **报名**：16 岁以上（打猎时满 16 岁），「Applicants can apply for any number of the four management units, including all units … If successful, you will be selected for one unit only」；每个区另有 4–8 英尺的 **slot tag** 选项（2025 年起；只能用绳套、snatch hook、手持套索，不能用鱼叉和弓箭）。没中 +1 分；可以只交 $10 拿分（points only）。\n- **非居民**：「Can I apply if I do not live in South Carolina? Yes … However, you do not have to pay this fee or have a license just to apply」；抽中后要 SC 非居民狩猎执照 + **$200 Nonresident Alligator Hunting Fee**，船上 16 岁以上的非居民帮手也都要交 $200。SCDNR 算的非居民总价：最少 $350（3 天执照）、最多 $435（年度执照）。\n- **2025 年**：12,243 人报名（2,306 人只拿分），9,937 人进抽签、1,400 张许可，「No hunters with fewer than three preference points were selected」；1,129 人买了许可。\n- **猎法**：先活捉（手持绳套、snatch hook、带绳的鱼叉或箭）拉到岸边或船边再处死（手枪或 bangstick），「No shooting of free swimming or basking alligators」，不准用步枪、诱饵、挂钩；白天晚上都能猎（可以用灯）；每张许可 1 条，至少 4 英尺（slot tag 4–8 英尺）。只能在抽中的区的通航公共水域或经地主许可的私有地猎；WMA、国家野生动物保护区等州 / 联邦土地不开放。\n- 标签马上锁在尾巴上；肉可以留但不能卖，皮和部位按规定可卖（CITES 标签）。许可和标签不能转让、不退钱。",
+      "url": "https://www.dnr.sc.gov/wildlife/alligator/huntinfo.html"
+    },
+    {
+      "id": "sc-application-dates",
+      "titleZh": "抽签报名时间（每年固定）",
+      "essential": true,
+      "summaryZh": "现在（12 月）没有开放的抽签。SCDNR 每年同样的时间：短吻鳄 6 月 1 日–7 月 15 日；WMA 鹿 7 月 1 日–8 月 15 日；水禽、青少年水禽、鹌鹑 9 月 1 日–10 月 15 日。",
+      "bodyZh": "- 抽签页：「Alligator June 1 - July 15; Deer July 1 – August 15; Quail September 1 – October 15; Waterfowl and Youth Waterfowl September 1 – October 15」；2026–27 规则手册的抽签表相同，并印了费用。\n- **短吻鳄**：6 月 1 日到 7 月 15 日晚 11:59，网上或 Clemson、Florence、Columbia、Charleston 的 SCDNR 办公室柜台（要信用卡 / 借记卡）；7 月底邮件通知，8 月起寄许可和标签。\n- **WMA 鹿**：7 月 1 日–8 月 15 日（Multi-site、Unrestricted Multi-site、Webb Gun、Webb Archery、South Fenwick Archery）；几处青少年鹿抽签猎也是 7 月 1 日起报。\n- **水禽、青少年水禽、鹌鹑**：9 月 1 日–10 月 15 日；2026–27 年的水禽猎日在 11 月 21 日–2027 年 1 月 30 日。\n- 本站 2027 年的日期按 2026 年推算；以 SCDNR 当年公布的为准。SCDNR 另一个旧页面（huntapp.html，2021 年）写的短吻鳄 5 月 1 日–6 月 15 日已经过时。",
+      "url": "https://www.dnr.sc.gov/hunting/lottery/index.html"
+    },
+    {
+      "id": "sc-hunter-education",
+      "titleZh": "猎人教育",
+      "essential": true,
+      "summaryZh": "居民和非居民，1979 年 6 月 30 日以后出生的人买狩猎执照前要完成猎人教育，其他州和加拿大的证书都认；没有证书可以买学徒执照（只限小型猎物，要有人陪同）。",
+      "bodyZh": "- 「All residents and nonresidents, born after June 30, 1979, must successfully complete a SCDNR-approved hunter education course and present the certificate of completion before a hunting or combination license can be obtained」；「SCDNR accepts hunter education certifications issued by other states in the United States and Canadian provinces」。\n- 课程：免费的 8 小时课堂课，或网上的 Today’s Hunter 课程（第三方收 $29.95，考完可以打印 30 天有效的临时证书）。\n- **学徒执照**（居民年度 $12、非居民 3 天 $50，只限小型猎物）：要由「a SC licensed hunter who is not licensed as an apprentice hunter, is at least 21 years of age, has not been convicted of a hunting violation」在能直接看到和说话的距离内陪同。\n- **16 岁以下**不用执照（鹿、熊、火鸡标签照样要，青少年日除外）；WMA 上 16 岁以下的猎人要有 21 岁以上的成人陪同。",
+      "url": "https://www.eregulations.com/southcarolina/hunting/scdnr-education-outreach-programs"
+    },
+    {
+      "id": "sc-hunter-orange",
+      "titleZh": "橙色衣物（WMA 上）",
+      "essential": true,
+      "summaryZh": "WMA 上在鹿、熊、野猪的枪猎和前装枪季，所有猎人（包括打小型猎物的）都要戴纯国际橙的帽子、外套或背心；只限弓猎的鹿季、打鸽、火鸡、鸭雁和其他候鸟的人除外。规则手册没有规定私有地要穿橙色；抽签鹿猎都要穿。",
+      "bodyZh": "- WMA 规定 7.1：「On WMA lands during any gun and muzzleloader hunting season for deer, bear and hogs, all hunters, including small game hunters, must wear either a hat, coat, or vest of solid visible international orange. Archery hunters during archery only deer seasons and hunters for dove, turkey, ducks, geese and other migratory birds (including crows) are exempt」。\n- 50-11-365：「All users except hunters for dove, ducks, geese, and other migratory birds including crows must wear a hat, coat, or vest of solid international orange during any deer hunting season. Archery hunters during archery only deer seasons are exempt」。\n- WMA 上打野猪任何时候都要穿橙色；WMA 公共训犬区训练鸟犬也要。\n- 鹿抽签猎：「All hunters must wear a coat, vest or hat of solid visible International Orange color while hunt is in progress」。\n- 2026–27 规则手册没有私有地的橙色要求。",
+      "url": "https://www.eregulations.com/southcarolina/hunting/wma-regulations"
+    },
+    {
+      "id": "sc-game-check",
+      "titleZh": "挂标签和 SC Game Check（当天午夜前上报）",
+      "essential": true,
+      "summaryZh": "鹿、火鸡、熊打到后在原地挂好标签再搬动，并在当天午夜前用 SC Game Check 上报（Go Outdoors SC app、网上、短信「Harvest」到 833-472-4263 或打电话）；送去加工厂时要给确认号。",
+      "bodyZh": "- 「All harvested deer must be reported using the SC Game Check system by midnight of the day of harvest and prior to leaving a deer with a processor … a confirmation number will be provided, and it must be recorded」；火鸡和熊同样当天午夜前上报。\n- 上报方式：Go Outdoors SC app（没信号也能记）、GoOutdoorsSouthCarolina.com、短信「Harvest」到 (833) 472-4263，或打 1-833-4SC-GAME。\n- **挂标签**：「All harvested deer in South Carolina are required to be tagged at the point of kill. Tag must remain attached until the deer/carcass is quartered or received by a processor」；火鸡「tagged and validated as prescribed on the tag form before being moved from the point of kill」；熊标签「must be attached to the bear before being moved from the point of kill」。\n- 运输时鹿头不能和身体分开（「Possessing any deer with the head detached while in transit from the point of kill is prohibited」）；加工厂不收没挂标签的鹿。\n- 有检查站的 WMA 打到的鹿要送检查站；抽签猎按各处的签到、签出和数据卡规定。\n- 短吻鳄：标签马上锁在尾巴上，按许可上的说明上报。",
+      "url": "https://www.eregulations.com/southcarolina/hunting/deer-rules-regulations"
+    },
+    {
+      "id": "sc-cwd",
+      "titleZh": "CWD：南卡罗来纳还没有，外州鹿科胴体限入境",
+      "essential": true,
+      "summaryZh": "SCDNR：「CWD has been detected in 36 states, but not South Carolina」。从有 CWD 的州（包括加州、佐治亚、北卡等）带鹿科动物进南卡罗来纳只能带不连脊椎和头的肉、去骨肉、不带头的皮、干净的头骨或角等；不准用天然鹿尿等鹿科分泌物做诱饵。",
+      "bodyZh": "- Reg. 123-54：「No person may import or possess a whole cervid carcass or carcass part from an infected state except the following may be imported: quarters or other portions of meat with no part of the spinal column or head attached; meat that has been boned out; hides with no heads attached; clean (no meat or tissue attached) skulls or skull plates with antlers attached; antlers (detached from the skull plate); clean upper canine teeth … and finished taxidermy heads」。\n- SCDNR 列的有 CWD 的州包括 Alabama、California、Florida、Georgia、Kentucky、North Carolina、Tennessee、Virginia 等 36 个州。\n- **鹿尿诱饵禁令**：「no person shall possess or use any substance that contains or purports to contain excretions from a cervid (deer) including urine, feces, blood, gland oil, or other body fluid for the purpose of taking, attracting, or scouting any wild animal in SC」；人工合成的和自己在南卡罗来纳合法打到的鹿身上取的可以用。\n- 外州猎人把鹿带回家还要符合你自己州的入境规定。",
+      "url": "https://www.dnr.sc.gov/cwd/index.html"
+    },
+    {
+      "id": "sc-wma-rules",
+      "titleZh": "WMA（公共猎区）规定",
+      "essential": true,
+      "summaryZh": "在任何 WMA 打猎都要 WMA permit（非居民 $76）。WMA 上周日不准打猎（另有规定除外），一律不准诱饵，不准诱捕；鹿多数只准打带角的，所有 WMA 合计每人最多 5 头鹿（最多 2 头带角）；每处 WMA 的季节不同，「other」WMA 按 Game Zone 统一。",
+      "bodyZh": "- **许可**：「No person may hunt or take wildlife on WMA land unless an individual is in possession of a valid South Carolina license; a valid WMA permit; and other applicable federal or state permits」。\n- **命名 WMA 和「other」WMA**：大块的「specific」WMA 各有自己的季节（按 Game Zone 列在规则手册里），零散的「other」WMA 地块按所在 Game Zone 统一季节。\n- **周日**：「No Sunday hunting is permitted on any WMA lands unless otherwise specified」；私有地周日可以打。\n- **诱饵**：「On all WMA lands, baiting or hunting over a baited area is prohibited」，清除后 10 天内仍算诱饵区；盐 / 矿物不算诱饵。\n- **鹿**：「Unless otherwise specified by the Department, only antlered deer may be taken on all WMA lands」；所有 WMA 合计每天 2 头、全季 5 头、最多 2 头带角；母鹿要用 Individual Antlerless Tag（所有 WMA 合计最多 5 张，Game Zone 1 最多 3 张）。Quality Deer Management Area 的带角鹿要一边 4 点或内展 12 英寸。驱赶（man drive）只准上午 10 点到下午 2 点，驱赶的人不能带枪。\n- **猎台**：不能钉进树里；8 月 10 日前不能放、1 月 15 日前要撤，并标上 SCDNR customer ID。\n- **其他**：不准诱捕；只能在指定营地露营；车里的枪要退膛并装进枪盒、后备箱或上锁的工具箱；16 岁以下要有 21 岁以上成人陪同；不准喝酒。WMA 上不准夜猎野猪、郊狼、犰狳；带狗猎鹿只在 Game Zone 3、4 指定的 WMA。\n- 「Taking of any amphibian or reptile, except the bullfrog, is prohibited on any Department owned Wildlife Management Areas without written permission」。",
+      "url": "https://www.eregulations.com/southcarolina/hunting/wma-regulations"
+    },
+    {
+      "id": "sc-baiting",
+      "titleZh": "诱饵和电子诱鸣器",
+      "essential": false,
+      "summaryZh": "私有地上全州可以在诱饵旁打鹿；火鸡绝对不能在诱饵旁打（清除后 10 天内也不行）；熊只有 Game Zone 4 的私有地可以用未加工的天然食物诱饵。WMA 上一律不准诱饵。电子诱鸣器只能用于郊狼、野猪和乌鸦。",
+      "bodyZh": "- 鹿：「Baiting or hunting deer over bait is permitted on private lands statewide」。\n- 火鸡：「Unlawful to hunt or take a wild turkey by means of bait or on or over any baited area」，诱饵区在完全清除后 10 天内仍算；种菊苣（chufa）翻出块茎、割倒谷物、撒播谷物、给别的动物的饲料都可能造成诱饵区。\n- 熊：「It is unlawful to feed bears or to hunt bears by the aid of bait」；例外：Game Zone 4「On private land only bears may be hunted over unprocessed bait」。\n- 野猪、郊狼、犰狳：私有地「The use of bait and electronic calls is legal」。\n- 电子诱鸣器：「It is illegal to hunt … any game bird or game animal with the aid of recorded calls」；乌鸦、郊狼、野猪不算狩猎动物，私有地和 WMA 都能用电子诱鸣器。\n- 候鸟诱饵按联邦规定（规则手册 Migratory Bird Baiting Laws）。",
+      "url": "https://www.eregulations.com/southcarolina/hunting/general-rules-regulations"
+    },
+    {
+      "id": "sc-migratory-birds",
+      "titleZh": "候鸟和水禽",
+      "essential": false,
+      "summaryZh": "16 岁以上打候鸟要狩猎执照 + 免费的 Migratory Bird Permit（HIP，外州的 HIP 不认）；打鸭雁再加州水禽许可 $15.50 和联邦印花 $30，在 WMA 上再加 WMA permit。全州一个鸭季：2026 年 11 月 21–28 日、12 月 12 日–2027 年 1 月 31 日，每天 6 只。",
+      "bodyZh": "- 「A waterfowl hunter 16 years of age or older must carry: A valid South Carolina Annual Migratory Waterfowl Permit ($15.50) … A valid federal Migratory Bird Hunting and Conservation Stamp ($30); A valid South Carolina Migratory Bird Permit (No Cost) … A valid South Carolina Hunting License; A valid South Carolina WMA Permit if hunting on a Wildlife Management Area」。\n- 时间：鸭雁、骨顶、秋沙鸭、秧鸡、沙锥、丘鹬、黑雁和哀鸽都是日出前半小时到日落；早季水鸭日出到日落。霰弹枪最多 3 发，联邦规定不准用步枪、手枪、电子诱鸟器、活诱子。\n- **青少年和军人日**：州青少年日 2026 年 11 月 14 日（鸭、秋沙鸭、骨顶）；联邦青少年和退伍 / 现役军人日 2027 年 2 月 6 日和 13 日。\n- **WMA**：「Hunting on Category I Designated Waterfowl Areas is permitted only by means of special permit obtained through an annual lottery」——WMA 规定 10.11 列的 Category I 区：Beaverdam、Bonneau Ferry、Broad River、Clemson、Ramsey Grove、Sandy Beach、Santee Coastal Reserve、Samworth、Santee Delta、Tibwin、Bear Island、Wateree River HP，以及 Coosawhatchie 和 Donnelley 的部分区域；这些 WMA 的水塘 11 月 1 日–2 月 8 日除 SCDNR 指定的 hunt 外不准公众进入；Category II 区只在规定的日期和时段开放；每人每次最多 25 发无毒弹。\n- WMA 公共鸽场：先到先得、只限下午（中午后才能进场），每人每次最多 50 发，第一段（9 月 5 日–10 月 3 日）下午 6 点后不准打；要 WMA permit。\n- 持有量是日限额的 3 倍（雪雁不限持有量）。",
+      "url": "https://www.eregulations.com/southcarolina/hunting/general-migratory-bird-seasons-shooting-hours-bag-limits"
+    },
+    {
+      "id": "sc-night-hunting",
+      "titleZh": "野猪、郊狼、犰狳：全年和夜猎",
+      "essential": false,
+      "summaryZh": "私有地上野猪、郊狼、犰狳白天全年可打、不限量（要狩猎执照），可以用诱饵和电子诱鸣器；夜里打要先把地块在 SCDNR 网上登记（每年一次）。WMA 上只能白天、在开放的季节用那个季节的武器打。活野猪不准从野外带走。",
+      "bodyZh": "- 「A hunting license is required, however there is no closed season on hunting feral hogs, coyotes, and armadillos on private land statewide during daylight hours. The use of bait and electronic calls is legal on private lands statewide」。\n- **夜猎**：「Feral hogs, coyotes and armadillos may be hunted at night on a registered property on which a person has a lawful right to hunt, using any legal firearm, bow and arrow, or crossbow. This includes the use of bait, electronic calls, artificial lights, and night vision devices」；地块在 www.dnr.sc.gov/nighthunt 每年登记，年底交猎获报告。住宅 300 码内要住户同意；不准从铺装公路上或隔着公路打；过去 5 年夜猎鹿、熊、火鸡被定罪的人不能夜猎。\n- **WMA**：「Feral hog, coyotes, and armadillos cannot be hunted at night on WMA lands」；白天在开放的季节用该季合法武器，打野猪要穿橙色，不准用鹿弹，带狗只在专门的野猪 hunt；鹿枪季带大型猎物武器打野猪的人要有鹿的执照、许可和标签。\n- **野猪**：私有地全年可以诱捕，不要执照（不准用钢丝套）；「It is illegal to remove a hog from the wild alive」，运输活猪要有州兽医认可的标识或单据。处理野猪戴手套，猪布鲁氏菌病在南卡野猪里常见。\n- **郊狼**：私有地全年可以带狗；SCDNR 每年在每个 Game Zone 放 4 只带标签的郊狼，上报一只奖 $3,000（每人每财年最多 2 只）。不准进口活郊狼。",
+      "url": "https://www.eregulations.com/southcarolina/hunting/feral-hog-coyote-armadillo-regulations"
+    },
+    {
+      "id": "sc-general-rules",
+      "titleZh": "其他规定：周日、公路、夜间、免费狩猎日",
+      "essential": false,
+      "summaryZh": "私有地上周日可以打所有猎物，WMA 上不行；不准从公路上打猎（除非有相邻地块的许可）；夜间一般不准打猎（浣熊、负鼠、狐、水貂、臭鼬、郊狼、犰狳、野猪除外）。1 月的免费狩猎日只给没有执照的南卡居民。",
+      "bodyZh": "- **周日**：「Hunting is prohibited on Sundays on all WMA lands unless otherwise specified. On private lands statewide, Sunday hunting for all game is legal」。\n- **鹿的狩猎时间**：日出前 1 小时到日落后 1 小时；住宅 300 码内、离地不到 10 英尺用枪打鹿要业主和住户同意；不准从船上打鹿，鹿身体在水里时不能动它；Game Zone 1、2 不准带狗猎鹿。\n- **公路**：「It is unlawful to hunt from a public road unless the hunter has permission to hunt the adjacent property」，含车外带上膛的中心发火步枪或 4 号以上霰弹；定罪后一年不能打猎。\n- **夜间**：「Night hunting is unlawful except that raccoons, opossums, foxes, mink, skunk, coyotes, armadillos and hogs may be hunted at night」；浣熊等只能在被狗逼上树或逼到角落时用灯，只准 4 号以下霰弹或 .22 rimfire。\n- **免费狩猎日**（2027 年 1 月 9–10 日私有地、1 月 9 日 WMA）：「ONLY VALID FOR RESIDENTS OF SC THAT DO NOT HAVE A CURRENT STATE HUNTING LICENSE」，非居民不适用，也不免联邦印花。\n- **无人机、聚光灯**：除地主等人晚 11 点前用灯观察外，不准用灯照射野生动物（夜猎郊狼、犰狳、野猪除外）。",
+      "url": "https://www.eregulations.com/southcarolina/hunting/general-rules-regulations"
+    },
+    {
+      "id": "sc-protected-species",
+      "titleZh": "能打和不能打的动物",
+      "essential": false,
+      "summaryZh": "狩猎动物只能在开放的季节打；州非狩猎和濒危物种名单上的、猛禽和非狩猎鸟（家麻雀、野鸽、灰斑鸠、椋鸟除外）都受保护。天鹅和斑脸海番鸭没有开放季。WMA 上除牛蛙外不准取任何两栖爬行动物；本地淡水龟有持有限额。",
+      "bodyZh": "- 「The following species may be hunted ONLY during legally established seasons: bear, beaver, bobcat, deer, fox, mink, muskrat, opossum, otter, rabbit, raccoon, skunk, squirrel, weasel, waterfowl (goose, brant and duck), bobwhite quail, mourning dove, rails (marsh hen), coot, gallinule, ruffed grouse, crow, wild turkey, common snipe and woodcock」。\n- 「The following species are protected and may not be hunted … without a permit: any species appearing on the state list of non-game and endangered species (R 123-150), birds of prey (eagles, hawks, osprey, owls, kites, and vultures) and non-game birds (except English sparrows, pigeons, Eurasian collard doves and starlings)」。\n- 2026–27 候鸟表：「Swans — No Open Season」，「There is no Open Season on Harlequin Ducks」。\n- **淡水龟**（50-15-70）：拟鳄龟、刺鳖、珍珠鳖（Florida softshell）、两种伪龟（cooter）、鸡龟、锦龟、两种动胸龟（mud turtle）、麝香龟、黄腹彩龟共 11 种每人每种最多持有 5 只，卡罗来纳箱龟和钻纹龟各 2 只，合计 10 只；这 13 种都不能出售、交易或带出州。\n- **WMA 上**：「Taking of any amphibian or reptile, except the bullfrog, is prohibited on any Department owned Wildlife Management Areas without written permission」。\n- 活野生动物（鹿科、熊、火鸡、毛皮动物、野猪等）没有许可不能进口或放生；不准进口活郊狼和狐。",
+      "url": "https://www.eregulations.com/southcarolina/hunting/general-rules-regulations"
+    },
+    {
+      "id": "sc-nonresident-quickstart",
+      "titleZh": "外州猎人怎么开始",
+      "essential": false,
+      "summaryZh": "最容易：买非居民 3 天或 10 天狩猎执照 + Big Game Permit + 鹿标签（$190 起）去私有地打鹿（Game Zone 3、4 从 8 月 15 日开始，能在诱饵旁打）；公共地买 $76 的 WMA permit；短吻鳄和 WMA 抽签猎每年报名攒分。",
+      "bodyZh": "- **鹿**：私有地 Game Zone 3 8 月 15 日–1 月 1 日、Game Zone 4 8 月 15 日（弓猎）/ 9 月 1 日（枪猎）–1 月 1 日，前一个月只限公鹿；非居民全季最多 4 头带角鹿，母鹿每天 2 头（要母鹿标签，$10 一张）。私有地可以在诱饵旁打、周日也能打。WMA 上要 WMA permit，多数只准打带角的，或者 7 月 1 日–8 月 15 日报鹿抽签猎（Unrestricted Multi-site 平均 0–1 分）。\n- **春季火鸡**：2027 年 4 月 3 日–5 月 3 日，全季 2 只公火鸡（4 月 10 日前最多 1 只），非居民标签 $125；只准霰弹枪、前装霰弹枪、弓和弩。\n- **熊**：Game Zone 1（10 月中两周，可以带狗的另有两周）、Game Zone 2（私有地，配额 20 头）、Game Zone 4（东北部 5 个县，配额 40 头，私有地可以用天然食物诱饵），全州每人 1 头，非居民标签 $100。\n- **鸭雁**：执照 + HIP + 州水禽许可 $15.50 + 联邦印花 $30；Category I 水禽区要 9 月 1 日–10 月 15 日报抽签。\n- **短吻鳄**：6 月 1 日–7 月 15 日报名（$10，不用执照），要攒 3–4 年的分；抽中后 $100 + 非居民费 $200 + 执照。\n- **野猪、郊狼**：只要狩猎执照，私有地全年白天、登记后可以夜猎。\n- 1979 年 6 月 30 日以后出生的要猎人教育证书（加州的证书认）；买执照要 SSN。",
+      "url": "https://www.eregulations.com/southcarolina/hunting/licenses-fees"
+    }
+  ],
+  "sources": [
+    {
+      "label": "2026–2027 South Carolina Hunting & Fishing Laws and Regulations Guide（SCDNR 官方规则手册，eRegulations 网页版；「Published July 2026」，2026 年 11 月 3 日更新）",
+      "url": "https://www.eregulations.com/southcarolina/hunting",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "2026–2027 South Carolina Hunting & Fishing Guide（PDF，124 页）",
+      "url": "https://www.eregulations.com/southcarolina/hunting/pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "规则手册：Licenses & Fees（「Fees Effective July 1, 2026–June 30, 2027」居民 / 非居民价格）",
+      "url": "https://www.eregulations.com/southcarolina/hunting/licenses-fees",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "规则手册：Licenses Recreational Hunting & Fishing（居民定义、身份证明和 SSN、猎人教育、学徒执照、候鸟和水禽许可、标签要求）",
+      "url": "https://www.eregulations.com/southcarolina/hunting/licenses-recreational-hunting-fishing",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "规则手册：Deer Tag Information（2026 年起居民免费基础标签 6 张；非居民标签价格；SC Game Check）",
+      "url": "https://www.eregulations.com/southcarolina/hunting/deer-tag-information",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "规则手册：Deer Seasons on Private Lands（2026–27 四个 Game Zone 的私有地鹿季、限额、青少年日）",
+      "url": "https://www.eregulations.com/southcarolina/hunting/deer-seasons-on-private-lands",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "规则手册：Deer Rules & Regulations（挂标签、Game Check、狩猎时间、狗、Individual Antlerless Tag、CWD 胴体入境）",
+      "url": "https://www.eregulations.com/southcarolina/hunting/deer-rules-regulations",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "规则手册：Alligator & Bear Regulations（短吻鳄抽签、熊标签、2026 年熊季和配额）",
+      "url": "https://www.eregulations.com/southcarolina/hunting/alligator-bear-regulations",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "规则手册：Turkey Regulations（2027 春季火鸡季、限额、标签、合法武器）",
+      "url": "https://www.eregulations.com/southcarolina/hunting/turkey-regulations",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "规则手册：Spring Turkey Seasons on WMAs（2027 年 WMA 火鸡日期）",
+      "url": "https://www.eregulations.com/southcarolina/hunting/spring-turkey-seasons-on-wm-as",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "规则手册：Small Game Seasons（2026–27 小型猎物和毛皮动物季、私有地 / WMA）",
+      "url": "https://www.eregulations.com/southcarolina/hunting/small-game-seasons",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "规则手册：Small Game Regulations",
+      "url": "https://www.eregulations.com/southcarolina/hunting/small-game-regulations",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "规则手册：Feral Hog, Coyote & Armadillo Regulations（私有地全年白天、登记地块夜猎、诱捕、郊狼奖励）",
+      "url": "https://www.eregulations.com/southcarolina/hunting/feral-hog-coyote-armadillo-regulations",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "规则手册：Hog Hunting Seasons for WMAs & Heritage Preserves",
+      "url": "https://www.eregulations.com/southcarolina/hunting/hog-hunting-seasons-for-wm-as-heritage-preserves",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "规则手册：Trapping & Commercial Fur Harvesting（毛皮动物名单、Commercial Fur Harvest License、诱捕季）",
+      "url": "https://www.eregulations.com/southcarolina/hunting/trapping-commercial-fur-harvesting",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "规则手册：General Migratory Bird Seasons, Shooting Hours, & Bag Limits（2026–27 候鸟季节和限额、青少年 / 军人日）",
+      "url": "https://www.eregulations.com/southcarolina/hunting/general-migratory-bird-seasons-shooting-hours-bag-limits",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "规则手册：Migratory Bird Licensing & Permits（Migratory Bird Permit / HIP、州水禽许可 $15.50、联邦印花 $30、乌鸦）",
+      "url": "https://www.eregulations.com/southcarolina/hunting/migratory-bird-licensing-permits",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "规则手册：Migratory Bird General Regulations（联邦规定摘要）",
+      "url": "https://www.eregulations.com/southcarolina/hunting/migratory-bird-general-regulations",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "规则手册：Migratory Bird Baiting Laws",
+      "url": "https://www.eregulations.com/southcarolina/hunting/migratory-bird-baiting-laws",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "规则手册：General Rules & Regulations（狩猎动物名单、受保护物种、武器、电子诱鸣器、周日打猎、夜猎、免费狩猎日）",
+      "url": "https://www.eregulations.com/southcarolina/hunting/general-rules-regulations",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "规则手册：WMA Regulations（WMA 抽签猎的报名时间和费用表；WMA 通用规定 2.1–11.1，含橙色衣物 7.1）",
+      "url": "https://www.eregulations.com/southcarolina/hunting/wma-regulations",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "规则手册：Wildlife Management Areas / Types of WMA Properties（命名 WMA 和按 Game Zone 统一季节的「other」WMA）",
+      "url": "https://www.eregulations.com/southcarolina/hunting/types-of-wma-properties",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "规则手册：WMA Waterfowl on Management Areas（Category I 水禽区只限抽签、Category II 指定日期）",
+      "url": "https://www.eregulations.com/southcarolina/hunting/wma-waterfowl-on-management-areas",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "规则手册：WMA Public Dove Fields（WMA 公共鸽场：先到先得、要 WMA permit、只限下午）",
+      "url": "https://www.eregulations.com/southcarolina/hunting/wma-public-dove-fields",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "规则手册：Youth & Mobility Impaired Hunts（青少年日、青少年鹿抽签猎、青少年水禽抽签）",
+      "url": "https://www.eregulations.com/southcarolina/hunting/youth-mobility-impaired-hunts",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "规则手册：Game Zone 3 WMAs Only（Webb、Bonneau Ferry、Wateree River HP 等 WMA 的日期；「Still gun hunts by lottery only」）",
+      "url": "https://www.eregulations.com/southcarolina/hunting/game-zone-3-wm-as-only",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "规则手册：Game Zone 4 WMAs Only（McBee、Bobwhite Hills 鹌鹑「Hunts by lottery only」）",
+      "url": "https://www.eregulations.com/southcarolina/hunting/game-zone-4-wm-as-only",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "规则手册：SCDNR Education & Outreach Programs（猎人教育：1979 年 6 月 30 日以后出生要上课，认其他州证书）",
+      "url": "https://www.eregulations.com/southcarolina/hunting/scdnr-education-outreach-programs",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "SCDNR：Public Lottery Hunts（各抽签的网上报名时间、「Average number of preference points for selection」）",
+      "url": "https://www.dnr.sc.gov/hunting/lottery/index.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "SCDNR：Public Drawing Hunts — License requirements / Preference procedures / Duplicate applicants / Cancellations（旧页面，© 2015，仍从抽签页链接）",
+      "url": "https://www.dnr.sc.gov/hunting/drawlicenses.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "SCDNR：Deer Lottery Hunt Site Information（Multi-site、Unrestricted Multi-site、Webb Gun、Webb Archery、South Fenwick Archery 各自记分）",
+      "url": "https://www.dnr.sc.gov/hunting/deerlotterysites.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "SCDNR：Waterfowl Lottery Hunt Information（各水禽区、临时 WMA permit $5.50 非居民不能买、不能转让）",
+      "url": "https://www.dnr.sc.gov/hunting/waterfowllottery.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "SCDNR：2026-27 Waterfowl Lottery Hunt Dates（13 处 Category I 水禽区的抽签猎日期）",
+      "url": "https://www.dnr.sc.gov/hunting/pdf/2627WaterfowlHuntDates.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "SCDNR：Youth Only Waterfowl Lottery Hunt Information",
+      "url": "https://www.dnr.sc.gov/hunting/youthhunting/youthwaterfowl.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "SCDNR：WMA Public Lottery Quail Hunts（McBee、Bobwhite Hills WMA）",
+      "url": "https://www.dnr.sc.gov/hunting/lottery/quail.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "SCDNR：Alligator Public Draw Hunt（季节：9 月第二个周六中午–10 月第二个周六中午；6 月 1 日–7 月 15 日报名）",
+      "url": "https://www.dnr.sc.gov/wildlife/alligator/drawhunt.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "SCDNR：Lottery Hunt Information for Alligators（四个区和 slot tag 选项、$10 申请费、$100 许可、非居民 $200、积分）",
+      "url": "https://www.dnr.sc.gov/wildlife/alligator/huntinfo.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "SCDNR：FAQs on Alligator Draw Hunts（非居民可以报、points only、不报名不再丢分、费用合计）",
+      "url": "https://www.dnr.sc.gov/wildlife/alligator/faqs.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "SCDNR：2026 Alligator Hunting Guide（「Guide for 2026」：报名、slot tag、执照要求、猎法）",
+      "url": "https://www.dnr.sc.gov/wildlife/alligator/pdf/AlligatorHuntingGuide.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "SCDNR：2025 Public Alligator Hunting Season Report（2026 年 3 月：12,243 人报名、1,400 张许可、少于 3 分无人中签）",
+      "url": "https://www.dnr.sc.gov/wildlife/alligator/pdf/PublicAlligatorHuntingSeasonReport.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "SCDNR：Alligator Management Units and Huntable Waterways（四个区的县名单、不开放的水域）",
+      "url": "https://www.dnr.sc.gov/wildlife/alligator/pdf/ManagementUnitsandHuntableWaterways.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "SCDNR：Hunting Harvest Information / SC Game Check（鹿、火鸡、熊当天午夜前电子上报）",
+      "url": "https://www.dnr.sc.gov/harvestreport/",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "SCDNR：Chronic Wasting Disease（「CWD has been detected in 36 states, but not South Carolina」；Reg. 123-54 胴体入境和鹿尿诱饵）",
+      "url": "https://www.dnr.sc.gov/cwd/index.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "SCDNR：Private Property Night Hunting Registration（野猪、郊狼、犰狳夜猎要登记地块）",
+      "url": "https://www.dnr.sc.gov/nighthunt/",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "S.C. Code Title 50 Chapter 15（50-15-70 本地淡水龟持有限额：每种 5 只、合计 10 只）",
+      "url": "https://www.scstatehouse.gov/code/t50c015.php",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "verifiedAt": "2026-12-20"
+}

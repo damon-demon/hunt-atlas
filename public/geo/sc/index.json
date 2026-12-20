@@ -1,0 +1,1367 @@
+{
+  "mapNoteZh": "南卡罗来纳州共 5 个地图层，边界来自南卡罗来纳州自然资源部（SCDNR）ArcGIS Online 上的官方 GIS 数据（县界、狩猎区和公共狩猎地图层），只有 SCDNR 用文字描述的两处——Berkeley 县境内的 Lake Marion 湖面和 Diversion Canal、Santee Delta WMA 东西两区的分界 US 17 公路——用美国人口普查局 TIGER/Line 2025 公开数据画；没有从 PDF 地图或图片描图。县界：46 个县。狩猎区 Game Zone 1–4：Game Zone 1 是 Greenville、Oconee、Pickens 三县 Norfolk Southern 铁路干线和 SC 183 公路以北的山区，用 SCDNR 的狩猎区图层切开这三个县；其余各区按县合并，与 SCDNR 图层和 2026–27 年规定的县名单一致。熊狩猎区（2026–27 年私人土地熊季）：Game Zone 1 全区；Game Zone 2 里的 Anderson、Spartanburg 两县和 Greenville、Oconee、Pickens 三县 Game Zone 1 以南的部分（规定写明只限私人土地）；Game Zone 4 的 Florence、Georgetown、Horry、Marion、Williamsburg 五县；其余 36 个县没有熊季，没有画。短吻鳄狩猎单元 Unit 1–4 按县划分，与 SCDNR 单元说明的县名单一致；规定 Lake Marion 全部属于 Unit 3，所以 Berkeley 县境内的 Lake Marion 湖面（含湖中小岛）和 Diversion Canal 到 SC 45 公路桥的一段（约 42 平方公里）划在 Unit 3，Berkeley 县其余部分在 Unit 2；北部 18 个县不属于任何单元，没有画。公共狩猎地：SCDNR 公共土地图层里开放的 WMA 土地，一个产业一块，共 119 块（SCDNR 自有的 WMA 和遗产保护区 WMA、Francis Marion 和 Sumter 国家森林、州立森林、电力公司和其他机构的 WMA 土地，以及按狩猎区合并的零散 WMA 地块）；另画 74 个分区，叠在所属产业上：抽签猎点（Santee Coastal Reserve WMA 的 Murphy Island 和 Cedar Island、Bear Island WMA 的 Sampson Island、Fants Grove WMA 的 Clemson Waterfowl Area、Moultrie Hunt Unit 的 Sandy Beach 等 WMA）、水禽区和鸽场；Santee Delta WMA 按 US 17 公路分成东区和西区（水禽抽签分开）。Webb、South Fenwick Island、McBee 等抽签猎点都画了。没有画：Ramsey Grove（未来的州立公园，目前不对公众开放，不在 SCDNR 图层里）、Santee Coastal Reserve WMA 的 The Cape（SCDNR 没有单独边界，用整个 Santee Coastal Reserve WMA）、Lancaster Reservoir 水禽区（没有边界）；国家野生动物保护区、军事基地等 WMA 以外的联邦土地。野鸭、哀鸽等候鸟季节全州统一；北美黑鸭和北美斑鸭的每日限额以 I-95 州际公路为界分东西，这条分界没有画。画的是整个区域边界，区内的禁猎区、只限弓猎区、特别用途区等以规定和现场标示为准。为了加载快做了简化：只删减多余的点，相邻县和分区共用的边界简化后仍完全重合，边界最多偏离约 19 米（县界图层；其他图层约 16–17 米）；公共狩猎地里很小的零星小块和小洞省略。边界以 SCDNR 的规定和现场标示为准。",
+  "center": [
+    33.62,
+    -80.95
+  ],
+  "zoom": 7,
+  "layers": [
+    {
+      "layer": "counties",
+      "nameZh": "县界（46 个县：按县的规则，如熊季县、短吻鳄单元县等）",
+      "file": "counties.geojson",
+      "source": {
+        "label": "SCDNR ArcGIS Online, \"SC Counties\" (CountyBND_SC: 46 counties, field COUNTYNM)",
+        "url": "https://services.arcgis.com/acgZYxoN5Oj8pDLa/arcgis/rest/services/CountyBND_SC/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "SCDNR, Game Zone 2 (counties in Game Zone 2)",
+          "url": "https://www.dnr.sc.gov/hunting/zones/zone2.html",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "SCDNR, Game Zone 3 (counties in Game Zone 3)",
+          "url": "https://www.dnr.sc.gov/hunting/zones/zone3.html",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "SCDNR, Game Zone 4 (counties in Game Zone 4)",
+          "url": "https://www.dnr.sc.gov/hunting/zones/zone4.html",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "abbeville",
+          "name": "Abbeville County"
+        },
+        {
+          "zoneId": "aiken",
+          "name": "Aiken County"
+        },
+        {
+          "zoneId": "allendale",
+          "name": "Allendale County"
+        },
+        {
+          "zoneId": "anderson",
+          "name": "Anderson County"
+        },
+        {
+          "zoneId": "bamberg",
+          "name": "Bamberg County"
+        },
+        {
+          "zoneId": "barnwell",
+          "name": "Barnwell County"
+        },
+        {
+          "zoneId": "beaufort",
+          "name": "Beaufort County"
+        },
+        {
+          "zoneId": "berkeley",
+          "name": "Berkeley County"
+        },
+        {
+          "zoneId": "calhoun",
+          "name": "Calhoun County"
+        },
+        {
+          "zoneId": "charleston",
+          "name": "Charleston County"
+        },
+        {
+          "zoneId": "cherokee",
+          "name": "Cherokee County"
+        },
+        {
+          "zoneId": "chester",
+          "name": "Chester County"
+        },
+        {
+          "zoneId": "chesterfield",
+          "name": "Chesterfield County"
+        },
+        {
+          "zoneId": "clarendon",
+          "name": "Clarendon County"
+        },
+        {
+          "zoneId": "colleton",
+          "name": "Colleton County"
+        },
+        {
+          "zoneId": "darlington",
+          "name": "Darlington County"
+        },
+        {
+          "zoneId": "dillon",
+          "name": "Dillon County"
+        },
+        {
+          "zoneId": "dorchester",
+          "name": "Dorchester County"
+        },
+        {
+          "zoneId": "edgefield",
+          "name": "Edgefield County"
+        },
+        {
+          "zoneId": "fairfield",
+          "name": "Fairfield County"
+        },
+        {
+          "zoneId": "florence",
+          "name": "Florence County"
+        },
+        {
+          "zoneId": "georgetown",
+          "name": "Georgetown County"
+        },
+        {
+          "zoneId": "greenville",
+          "name": "Greenville County"
+        },
+        {
+          "zoneId": "greenwood",
+          "name": "Greenwood County"
+        },
+        {
+          "zoneId": "hampton",
+          "name": "Hampton County"
+        },
+        {
+          "zoneId": "horry",
+          "name": "Horry County"
+        },
+        {
+          "zoneId": "jasper",
+          "name": "Jasper County"
+        },
+        {
+          "zoneId": "kershaw",
+          "name": "Kershaw County"
+        },
+        {
+          "zoneId": "lancaster",
+          "name": "Lancaster County"
+        },
+        {
+          "zoneId": "laurens",
+          "name": "Laurens County"
+        },
+        {
+          "zoneId": "lee",
+          "name": "Lee County"
+        },
+        {
+          "zoneId": "lexington",
+          "name": "Lexington County"
+        },
+        {
+          "zoneId": "marion",
+          "name": "Marion County"
+        },
+        {
+          "zoneId": "marlboro",
+          "name": "Marlboro County"
+        },
+        {
+          "zoneId": "mccormick",
+          "name": "McCormick County"
+        },
+        {
+          "zoneId": "newberry",
+          "name": "Newberry County"
+        },
+        {
+          "zoneId": "oconee",
+          "name": "Oconee County"
+        },
+        {
+          "zoneId": "orangeburg",
+          "name": "Orangeburg County"
+        },
+        {
+          "zoneId": "pickens",
+          "name": "Pickens County"
+        },
+        {
+          "zoneId": "richland",
+          "name": "Richland County"
+        },
+        {
+          "zoneId": "saluda",
+          "name": "Saluda County"
+        },
+        {
+          "zoneId": "spartanburg",
+          "name": "Spartanburg County"
+        },
+        {
+          "zoneId": "sumter",
+          "name": "Sumter County"
+        },
+        {
+          "zoneId": "union",
+          "name": "Union County"
+        },
+        {
+          "zoneId": "williamsburg",
+          "name": "Williamsburg County"
+        },
+        {
+          "zoneId": "york",
+          "name": "York County"
+        }
+      ]
+    },
+    {
+      "layer": "game-zones",
+      "nameZh": "狩猎区（Game Zone 1–4：私人土地鹿季、WMA 规定按区；Game Zone 1 是 Greenville、Oconee、Pickens 三县 Norfolk Southern 铁路干线以北的山区）",
+      "file": "game-zones.geojson",
+      "source": {
+        "label": "SCDNR ArcGIS Online, \"South Carolina Game Zones\" (\"SCDNR Game Zones for South Carolina\": 4 polygons, field GameZone)",
+        "url": "https://services.arcgis.com/acgZYxoN5Oj8pDLa/arcgis/rest/services/South_Carolina_Game_Zones/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "SCDNR, Game Zone 1 (\"Game Zone 1 consists of all properties north of the main line of the Norfolk Southern Railroad from the Georgia State line to South Carolina Hwy 183 in Westminister, then north of SC Hwy 183 to intersection of SC Hwy 183 and the Norfolk So. Railroad main line in Greenville and then north of the mainline of the Norfolk So. Railroad to the Spartanburg County line.\"; partial counties Greenville, Oconee, Pickens)",
+          "url": "https://www.dnr.sc.gov/hunting/zones/zone1.html",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "SCDNR, Game Zone 2 (counties in Game Zone 2)",
+          "url": "https://www.dnr.sc.gov/hunting/zones/zone2.html",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "SCDNR, Game Zone 3 (counties in Game Zone 3)",
+          "url": "https://www.dnr.sc.gov/hunting/zones/zone3.html",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "SCDNR, Game Zone 4 (counties in Game Zone 4)",
+          "url": "https://www.dnr.sc.gov/hunting/zones/zone4.html",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "South Carolina Hunting & Fishing Laws and Regulations 2026-27 (eRegulations), Deer Seasons on Private Lands (seasons and limits by Game Zone 1-4; last updated August 7, 2026)",
+          "url": "https://www.eregulations.com/southcarolina/hunting/deer-seasons-on-private-lands",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "South Carolina Hunting & Fishing Laws and Regulations 2026-27 (eRegulations), Game Zone 1 WMAs Only (county list and named WMAs)",
+          "url": "https://www.eregulations.com/southcarolina/hunting/game-zone-1-wm-as-only",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "South Carolina Hunting & Fishing Laws and Regulations 2026-27 (eRegulations), Game Zone 2 WMAs Only (county list and named WMAs)",
+          "url": "https://www.eregulations.com/southcarolina/hunting/game-zone-2-wm-as-only",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "South Carolina Hunting & Fishing Laws and Regulations 2026-27 (eRegulations), Game Zone 3 WMAs Only (county list and named WMAs)",
+          "url": "https://www.eregulations.com/southcarolina/hunting/game-zone-3-wm-as-only",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "South Carolina Hunting & Fishing Laws and Regulations 2026-27 (eRegulations), Game Zone 4 WMAs Only (county list and named WMAs)",
+          "url": "https://www.eregulations.com/southcarolina/hunting/game-zone-4-wm-as-only",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Game Zone 1 (Greenville, Oconee and Pickens counties north of the Norfolk Southern main line / SC 183)"
+        },
+        {
+          "zoneId": "2",
+          "name": "Game Zone 2 (15 counties and Greenville, Oconee and Pickens south of Game Zone 1)"
+        },
+        {
+          "zoneId": "3",
+          "name": "Game Zone 3 (15 counties)"
+        },
+        {
+          "zoneId": "4",
+          "name": "Game Zone 4 (13 counties)"
+        }
+      ]
+    },
+    {
+      "layer": "bear-zones",
+      "nameZh": "熊狩猎区（2026–27 年私人土地熊季：Game Zone 1 全区、Game Zone 2 的 Anderson、Spartanburg 和 Greenville、Oconee、Pickens 三县 Game Zone 1 以南部分、Game Zone 4 的 Florence、Georgetown、Horry、Marion、Williamsburg 五县；其余地区没有熊季）",
+      "file": "bear-zones.geojson",
+      "source": {
+        "label": "SCDNR ArcGIS Online, \"South Carolina Game Zones\" (\"SCDNR Game Zones for South Carolina\": 4 polygons, field GameZone)",
+        "url": "https://services.arcgis.com/acgZYxoN5Oj8pDLa/arcgis/rest/services/South_Carolina_Game_Zones/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "South Carolina Hunting & Fishing Laws and Regulations 2026-27 (eRegulations), Alligator & Bear Regulations (\"Bear Seasons on Private Lands\": Game Zone 1; \"Game Zone 2 (Private land only in Greenville, Oconee, and Pickens counties south of Game Zone 1 and all of Anderson and Spartanburg counties.)\"; \"Game Zone 4 (Florence, Georgetown, Horry, Marion, and Williamsburg counties only)\"; last updated August 7, 2026)",
+          "url": "https://www.eregulations.com/southcarolina/hunting/alligator-bear-regulations",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "SCDNR ArcGIS Online, \"SC Counties\" (CountyBND_SC: 46 counties, field COUNTYNM)",
+          "url": "https://services.arcgis.com/acgZYxoN5Oj8pDLa/arcgis/rest/services/CountyBND_SC/FeatureServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Game Zone 1 bear area (all of Game Zone 1)"
+        },
+        {
+          "zoneId": "2",
+          "name": "Game Zone 2 bear area (Anderson, Spartanburg and Greenville, Oconee, Pickens south of Game Zone 1)"
+        },
+        {
+          "zoneId": "4",
+          "name": "Game Zone 4 bear area (Florence, Georgetown, Horry, Marion, Williamsburg)"
+        }
+      ]
+    },
+    {
+      "layer": "alligator-units",
+      "nameZh": "短吻鳄狩猎单元（Unit 1–4，按县划分；Lake Marion 全部属于 Unit 3，包括 Berkeley 县境内的湖面和 Diversion Canal 到 SC 45 公路桥；抽签许可）",
+      "file": "alligator-units.geojson",
+      "source": {
+        "label": "SCDNR, Management Units and Huntable Waterways (alligator hunt units: \"Unit 1 - Southern Coastal Counties\", \"Unit 2 - Middle Coast Counties **\", \"Unit 3 - Midlands Counties *\", \"Unit 4 - Pee Dee Counties\"; \"* Includes all of Lake Marion. Also included is the portion of Lake Marion in Berkeley County down the Diversion Canal to the Highway 45 bridge\"; \"** Includes Lake Moultrie, but no portion of Lake Marion.\")",
+        "url": "https://www.dnr.sc.gov/wildlife/alligator/pdf/ManagementUnitsandHuntableWaterways.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "SCDNR, Public Alligator Draw Hunt (season and application window; links the unit map)",
+          "url": "https://www.dnr.sc.gov/wildlife/alligator/drawhunt.html",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "SCDNR ArcGIS Online, \"SC Counties\" (CountyBND_SC: 46 counties, field COUNTYNM)",
+          "url": "https://services.arcgis.com/acgZYxoN5Oj8pDLa/arcgis/rest/services/CountyBND_SC/FeatureServer/0",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 (Berkeley County area water and edges: Lake Marion and the Diversion Canal to the SC 45 bridge; Georgetown County edges: US 17 through Santee Delta WMA)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Alligator Unit 1 - Southern Coastal (8 counties)"
+        },
+        {
+          "zoneId": "2",
+          "name": "Alligator Unit 2 - Middle Coast (Berkeley, Charleston and Dorchester counties, without Lake Marion)"
+        },
+        {
+          "zoneId": "3",
+          "name": "Alligator Unit 3 - Midlands (incl. all of Lake Marion; 7 counties and the Lake Marion water of Berkeley County down the Diversion Canal to the SC 45 bridge)"
+        },
+        {
+          "zoneId": "4",
+          "name": "Alligator Unit 4 - Pee Dee (10 counties)"
+        }
+      ]
+    },
+    {
+      "layer": "wmas",
+      "nameZh": "公共狩猎地（SCDNR 的野生动物管理区 WMA、遗产保护区 WMA、国家森林和州立森林 WMA 等，一个产业一块；另画抽签猎点、Moultrie Hunt Unit 各分区、水禽区和鸽场等分区）",
+      "file": "wmas.geojson",
+      "source": {
+        "label": "SCDNR ArcGIS Online, SCDNR Public Lands Viewer layer 4 \"SCDNR Properties Public Dissolved\" (one polygon per SCDNR property and tract name; fields PropertyName, PropertyUse, PublicAccess; the layer behind the SCDNR Public Lands hub)",
+        "url": "https://services.arcgis.com/acgZYxoN5Oj8pDLa/arcgis/rest/services/DEV_-_SCDNR_Public_Lands_Viewer/FeatureServer/4",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "SCDNR ArcGIS Online, SCDNR Public Lands Viewer layer 3 \"SCDNR Public Properties View\" (tracts: fields PropertyName, PropertyTract; used for the named sub-areas: lottery impoundments, Moultrie Hunt Unit WMAs, waterfowl areas and dove fields)",
+          "url": "https://services.arcgis.com/acgZYxoN5Oj8pDLa/arcgis/rest/services/DEV_-_SCDNR_Public_Lands_Viewer/FeatureServer/3",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "SCDNR, Deer Lottery Hunt Site Information (Multi-site, Unrestricted Multi-site, Webb Gun, Webb Archery, Webb Antlerless and South Fenwick Archery hunt sites)",
+          "url": "https://www.dnr.sc.gov/hunting/deerlotterysites.html",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "SCDNR, Waterfowl Lottery Hunt Information (2026-27 hunt sites) and 2026-27 Waterfowl Lottery Hunt Dates",
+          "url": "https://www.dnr.sc.gov/hunting/waterfowllottery.html",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "SCDNR, 2026-27 Waterfowl Lottery Hunt Dates (\"Cat I Waterfowl Area\": Bear Island, Beaverdam, Broad River, Clemson Waterfowl Area, Coosawhatchie WMA, Donnelley, Samworth, Sandy Beach, Santee-Delta - East, Santee-Delta - West, Santee Coastal - Murphy Island, Santee Coastal - The Cape, Wateree River)",
+          "url": "https://www.dnr.sc.gov/hunting/pdf/2627WaterfowlHuntDates.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "SCDNR, Youth Only Waterfowl Lottery Hunt Information (hunt sites)",
+          "url": "https://www.dnr.sc.gov/hunting/youthhunting/youthwaterfowl.html",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "SCDNR, WMA Public Lottery Quail Hunts (McBee WMA, Bobwhite Hills WMA)",
+          "url": "https://www.dnr.sc.gov/hunting/lottery/quail.html",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "South Carolina Hunting & Fishing Laws and Regulations 2026-27 (eRegulations), Wildlife Management Areas (table \"South Carolina Wildlife Management Area Properties\": area, acreage, map number, counties)",
+          "url": "https://www.eregulations.com/southcarolina/hunting/wildlife-management-areas",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "South Carolina Hunting & Fishing Laws and Regulations 2026-27 (eRegulations), Game Zone 1 WMAs Only (county list and named WMAs)",
+          "url": "https://www.eregulations.com/southcarolina/hunting/game-zone-1-wm-as-only",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "South Carolina Hunting & Fishing Laws and Regulations 2026-27 (eRegulations), Game Zone 2 WMAs Only (county list and named WMAs)",
+          "url": "https://www.eregulations.com/southcarolina/hunting/game-zone-2-wm-as-only",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "South Carolina Hunting & Fishing Laws and Regulations 2026-27 (eRegulations), Game Zone 3 WMAs Only (county list and named WMAs)",
+          "url": "https://www.eregulations.com/southcarolina/hunting/game-zone-3-wm-as-only",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "South Carolina Hunting & Fishing Laws and Regulations 2026-27 (eRegulations), Game Zone 4 WMAs Only (county list and named WMAs)",
+          "url": "https://www.eregulations.com/southcarolina/hunting/game-zone-4-wm-as-only",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "South Carolina Hunting & Fishing Laws and Regulations 2026-27 (eRegulations), WMA Waterfowl on Management Areas (Category I areas; Category II and other WMA waterfowl areas)",
+          "url": "https://www.eregulations.com/southcarolina/hunting/wma-waterfowl-on-management-areas",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "South Carolina Hunting & Fishing Laws and Regulations 2026-27 (eRegulations), WMA Public Dove Fields",
+          "url": "https://www.eregulations.com/southcarolina/hunting/wma-public-dove-fields",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 (Berkeley County area water and edges: Lake Marion and the Diversion Canal to the SC 45 bridge; Georgetown County edges: US 17 through Santee Delta WMA)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "aiken-gopher-tortoise-hp-and-wma",
+          "name": "Aiken Gopher Tortoise HP and WMA"
+        },
+        {
+          "zoneId": "angelus-wma",
+          "name": "Angelus WMA"
+        },
+        {
+          "zoneId": "ashmore-hp-and-wma",
+          "name": "Ashmore HP and WMA"
+        },
+        {
+          "zoneId": "bear-island-wma",
+          "name": "Bear Island WMA"
+        },
+        {
+          "zoneId": "beaver-pond-waterfowl-area",
+          "name": "Beaver Pond Waterfowl Area (Forty Acre Rock HP and WMA)"
+        },
+        {
+          "zoneId": "beaverdam-creek-waterfowl-management-area",
+          "name": "Beaverdam Creek Waterfowl Management Area"
+        },
+        {
+          "zoneId": "beidler-impoundment-waterfowl-area",
+          "name": "Beidler Impoundment Waterfowl Area (Manchester State Forest)"
+        },
+        {
+          "zoneId": "belfast-dove-field",
+          "name": "Belfast Dove Field"
+        },
+        {
+          "zoneId": "belfast-wma",
+          "name": "Belfast WMA"
+        },
+        {
+          "zoneId": "big-oaks-dove-field",
+          "name": "Big Oaks Dove Field (Fants Grove WMA)"
+        },
+        {
+          "zoneId": "bland-dove-field-1",
+          "name": "Bland Dove Field 1 (Manchester State Forest)"
+        },
+        {
+          "zoneId": "bluefield-wma",
+          "name": "Bluefield WMA (Moultrie Hunt Unit)"
+        },
+        {
+          "zoneId": "bobwhite-hills-wma",
+          "name": "Bobwhite Hills WMA"
+        },
+        {
+          "zoneId": "bonneau-ferry-wma",
+          "name": "Bonneau Ferry WMA"
+        },
+        {
+          "zoneId": "bonneau-ferry-wma-lake-emily-waterfowl-area",
+          "name": "Bonneau Ferry WMA - Lake Emily Waterfowl Area"
+        },
+        {
+          "zoneId": "bonneau-ferry-wma-myrant-lake-waterfowl-area",
+          "name": "Bonneau Ferry WMA - Myrant Lake Waterfowl Area"
+        },
+        {
+          "zoneId": "bonneau-ferry-wma-new-lake-waterfowl-area",
+          "name": "Bonneau Ferry WMA - New Lake Waterfowl Area"
+        },
+        {
+          "zoneId": "bonneau-ferry-wma-pump-pond-waterfowl-area",
+          "name": "Bonneau Ferry WMA - Pump Pond Waterfowl Area"
+        },
+        {
+          "zoneId": "bonneau-ferry-wma-quarterman-reserve-waterfowl-area",
+          "name": "Bonneau Ferry WMA - Quarterman Reserve Waterfowl Area"
+        },
+        {
+          "zoneId": "bordeaux-dove-field",
+          "name": "Bordeaux Dove Field (Bordeaux WMA)"
+        },
+        {
+          "zoneId": "bordeaux-wma",
+          "name": "Bordeaux WMA"
+        },
+        {
+          "zoneId": "botany-bay-plantation-dove-field",
+          "name": "Botany Bay Plantation Dove Field"
+        },
+        {
+          "zoneId": "botany-bay-plantation-hp-and-wma",
+          "name": "Botany Bay Plantation HP and WMA"
+        },
+        {
+          "zoneId": "brasstown-creek-hp-and-wma",
+          "name": "Brasstown Creek HP and WMA"
+        },
+        {
+          "zoneId": "broad-river-waterfowl-management-area",
+          "name": "Broad River Waterfowl Management Area"
+        },
+        {
+          "zoneId": "buzzard-roost-hp-and-wma",
+          "name": "Buzzard Roost HP and WMA"
+        },
+        {
+          "zoneId": "caesars-head-jones-gap-wma",
+          "name": "Caesars Head Jones Gap WMA"
+        },
+        {
+          "zoneId": "calhoun-falls-wma",
+          "name": "Calhoun Falls WMA"
+        },
+        {
+          "zoneId": "campbells-crossroads-wma",
+          "name": "Campbells Crossroads WMA"
+        },
+        {
+          "zoneId": "canal-wma",
+          "name": "Canal WMA"
+        },
+        {
+          "zoneId": "canal-wma-dove-field",
+          "name": "Canal WMA Dove Field"
+        },
+        {
+          "zoneId": "cane-creek-dove-field",
+          "name": "Cane Creek Dove Field (Jocassee Gorges)"
+        },
+        {
+          "zoneId": "carr-creek-waterfowl-area",
+          "name": "Carr Creek Waterfowl Area (Samworth WMA)"
+        },
+        {
+          "zoneId": "cartwheel-bay-hp-and-wma",
+          "name": "Cartwheel Bay HP and WMA"
+        },
+        {
+          "zoneId": "causey-dove-field",
+          "name": "Causey Dove Field (Graveley WMA)"
+        },
+        {
+          "zoneId": "chestnut-ridge-hp-and-wma",
+          "name": "Chestnut Ridge HP and WMA"
+        },
+        {
+          "zoneId": "clemson-waterfowl-area",
+          "name": "Clemson Waterfowl Area (Fants Grove WMA)"
+        },
+        {
+          "zoneId": "cliff-pitts-dove-field",
+          "name": "Cliff Pitts Dove Field"
+        },
+        {
+          "zoneId": "cliff-pitts-wma",
+          "name": "Cliff Pitts WMA"
+        },
+        {
+          "zoneId": "coosawhatchie-dove-field",
+          "name": "Coosawhatchie Dove Field"
+        },
+        {
+          "zoneId": "coosawhatchie-hp-and-wma",
+          "name": "Coosawhatchie HP and WMA"
+        },
+        {
+          "zoneId": "crackerneck-dove-field",
+          "name": "Crackerneck Dove Field"
+        },
+        {
+          "zoneId": "crackerneck-wma-and-ecological-reserve",
+          "name": "Crackerneck WMA and Ecological Reserve"
+        },
+        {
+          "zoneId": "davis-dove-field",
+          "name": "Davis Dove Field (Sand Hills State Forest)"
+        },
+        {
+          "zoneId": "delta-south-wma",
+          "name": "Delta South WMA"
+        },
+        {
+          "zoneId": "ditch-pond-hp-and-wma",
+          "name": "Ditch Pond HP and WMA"
+        },
+        {
+          "zoneId": "donnelley-dove-field",
+          "name": "Donnelley Dove Field"
+        },
+        {
+          "zoneId": "donnelley-waterfowl-area-cat-ii",
+          "name": "Donnelley Waterfowl Area (Cat II)"
+        },
+        {
+          "zoneId": "donnelley-wma",
+          "name": "Donnelley WMA"
+        },
+        {
+          "zoneId": "draper-adult-dove-field",
+          "name": "Draper Adult Dove Field"
+        },
+        {
+          "zoneId": "draper-wma",
+          "name": "Draper WMA"
+        },
+        {
+          "zoneId": "draper-youth-dove-field",
+          "name": "Draper Youth Dove Field"
+        },
+        {
+          "zoneId": "dunaway-waterfowl-management-area",
+          "name": "Dunaway Waterfowl Management Area (Sumter National Forest - Enoree Ranger District)"
+        },
+        {
+          "zoneId": "duncan-creek-waterfowl-management-area",
+          "name": "Duncan Creek Waterfowl Management Area (Sumter National Forest - Enoree Ranger District)"
+        },
+        {
+          "zoneId": "dungannon-plantation-hp-and-wma",
+          "name": "Dungannon Plantation HP and WMA"
+        },
+        {
+          "zoneId": "eastatoe-creek-hp-and-wma",
+          "name": "Eastatoe Creek HP and WMA"
+        },
+        {
+          "zoneId": "edisto-river-wma",
+          "name": "Edisto River WMA"
+        },
+        {
+          "zoneId": "enoree-river-waterfowl-management-area",
+          "name": "Enoree River Waterfowl Management Area (Sumter National Forest - Enoree Ranger District)"
+        },
+        {
+          "zoneId": "eva-russell-chandler-hp-and-wma",
+          "name": "Eva Russell Chandler HP and WMA"
+        },
+        {
+          "zoneId": "fants-grove-waterfowl-area",
+          "name": "Fants Grove Waterfowl Area"
+        },
+        {
+          "zoneId": "fants-grove-wma",
+          "name": "Fants Grove WMA"
+        },
+        {
+          "zoneId": "forty-acre-rock-hp-and-wma",
+          "name": "Forty Acre Rock HP and WMA"
+        },
+        {
+          "zoneId": "glassy-mountain-archery-only-area",
+          "name": "Glassy Mountain Archery Only Area (Chestnut Ridge HP and WMA)"
+        },
+        {
+          "zoneId": "graveley-wma",
+          "name": "Graveley WMA"
+        },
+        {
+          "zoneId": "gray-court-tract-dove-field",
+          "name": "Gray Court Tract Dove Field"
+        },
+        {
+          "zoneId": "gray-court-tract-wma",
+          "name": "Gray Court Tract WMA"
+        },
+        {
+          "zoneId": "great-pee-dee-river-hp-and-wma",
+          "name": "Great Pee Dee River HP and WMA"
+        },
+        {
+          "zoneId": "greenfield-wma",
+          "name": "Greenfield WMA (Moultrie Hunt Unit)"
+        },
+        {
+          "zoneId": "greentree-reservoir-waterfowl-area",
+          "name": "Greentree Reservoir Waterfowl Area (Hickory Top WMA)"
+        },
+        {
+          "zoneId": "hallman-dove-field",
+          "name": "Hallman Dove Field"
+        },
+        {
+          "zoneId": "hamilton-ridge-wma",
+          "name": "Hamilton Ridge WMA"
+        },
+        {
+          "zoneId": "hass-pond-waterfowl-rest-area",
+          "name": "Hass Pond Waterfowl Rest Area (Woodbury WMA)"
+        },
+        {
+          "zoneId": "hatchery-wma",
+          "name": "Hatchery WMA (Moultrie Hunt Unit)"
+        },
+        {
+          "zoneId": "hellhole-wma",
+          "name": "Hellhole WMA"
+        },
+        {
+          "zoneId": "henderson-hp-and-wma",
+          "name": "Henderson HP and WMA"
+        },
+        {
+          "zoneId": "herbert-dove-field",
+          "name": "Herbert Dove Field (Sumter National Forest - Enoree Ranger District)"
+        },
+        {
+          "zoneId": "herbert-kirsch-wildlife-conservation-area",
+          "name": "Herbert Kirsch Wildlife Conservation Area"
+        },
+        {
+          "zoneId": "heritage-tract",
+          "name": "Heritage Tract"
+        },
+        {
+          "zoneId": "hickory-top-waterfowl-area",
+          "name": "Hickory Top Waterfowl Area"
+        },
+        {
+          "zoneId": "hickory-top-wma",
+          "name": "Hickory Top WMA"
+        },
+        {
+          "zoneId": "indian-creek-quail-focal-area",
+          "name": "Indian Creek Quail Focal Area"
+        },
+        {
+          "zoneId": "james-l-mason-wma",
+          "name": "James L. Mason WMA"
+        },
+        {
+          "zoneId": "james-ross-wildlife-reservation",
+          "name": "James Ross Wildlife Reservation"
+        },
+        {
+          "zoneId": "jocassee-gorges",
+          "name": "Jocassee Gorges"
+        },
+        {
+          "zoneId": "keowee-wma",
+          "name": "Keowee WMA"
+        },
+        {
+          "zoneId": "lake-blalock-waterfowl-management-area",
+          "name": "Lake Blalock Waterfowl Management Area"
+        },
+        {
+          "zoneId": "lake-cunningham-waterfowl-area",
+          "name": "Lake Cunningham Waterfowl Area"
+        },
+        {
+          "zoneId": "lake-murray-wma",
+          "name": "Lake Murray WMA"
+        },
+        {
+          "zoneId": "lake-paul-wallace-dove-field",
+          "name": "Lake Paul Wallace Dove Field"
+        },
+        {
+          "zoneId": "landsford-canal-forest-legacy-area",
+          "name": "Landsford Canal Forest Legacy Area"
+        },
+        {
+          "zoneId": "landsford-canal-north-dove-field",
+          "name": "Landsford Canal - North Dove Field (bird dog training area)"
+        },
+        {
+          "zoneId": "landsford-canal-south-dove-field",
+          "name": "Landsford Canal - South Dove Field"
+        },
+        {
+          "zoneId": "laurel-fork-hp-and-wma",
+          "name": "Laurel Fork HP and WMA"
+        },
+        {
+          "zoneId": "lewis-ocean-bay-hp-and-wma",
+          "name": "Lewis Ocean Bay HP and WMA"
+        },
+        {
+          "zoneId": "liberty-hill-wma",
+          "name": "Liberty Hill WMA"
+        },
+        {
+          "zoneId": "little-carr-creek-waterfowl-area",
+          "name": "Little Carr Creek Waterfowl Area (Samworth WMA)"
+        },
+        {
+          "zoneId": "little-pee-dee-hp-and-wma",
+          "name": "Little Pee Dee HP and WMA"
+        },
+        {
+          "zoneId": "london-creek-wma",
+          "name": "London Creek WMA"
+        },
+        {
+          "zoneId": "london-creek-wma-dove-field",
+          "name": "London Creek WMA Dove Field"
+        },
+        {
+          "zoneId": "long-creek-tracts",
+          "name": "Long Creek Tracts (Sumter National Forest)"
+        },
+        {
+          "zoneId": "long-creek-tracts-dove-field",
+          "name": "Long Creek Tracts Dove Field (Sumter National Forest - Andrew Pickens Ranger District)"
+        },
+        {
+          "zoneId": "longleaf-pine-hp-and-wma",
+          "name": "Longleaf Pine HP and WMA"
+        },
+        {
+          "zoneId": "love-farm-dove-field",
+          "name": "Love Farm Dove Field"
+        },
+        {
+          "zoneId": "lynchburg-savanna-hp-and-wma",
+          "name": "Lynchburg Savanna HP and WMA"
+        },
+        {
+          "zoneId": "lynches-scenic-river-wma",
+          "name": "Lynches Scenic River WMA"
+        },
+        {
+          "zoneId": "manchester-state-forest",
+          "name": "Manchester State Forest"
+        },
+        {
+          "zoneId": "marsh-waterfowl-area",
+          "name": "Marsh Waterfowl Area"
+        },
+        {
+          "zoneId": "marsh-wma",
+          "name": "Marsh WMA"
+        },
+        {
+          "zoneId": "marys-island-dove-field",
+          "name": "Marys Island Dove Field (Donnelley WMA)"
+        },
+        {
+          "zoneId": "mcbee-wma",
+          "name": "McBee WMA"
+        },
+        {
+          "zoneId": "mccalla-wma",
+          "name": "McCalla WMA"
+        },
+        {
+          "zoneId": "mcconnells-tract",
+          "name": "McConnells Tract"
+        },
+        {
+          "zoneId": "mccullough-dove-field",
+          "name": "McCullough Dove Field"
+        },
+        {
+          "zoneId": "meyer-lake-hp-and-wma",
+          "name": "Meyer Lake HP and WMA"
+        },
+        {
+          "zoneId": "mill-shoals-wma",
+          "name": "Mill Shoals WMA"
+        },
+        {
+          "zoneId": "monticello-reservoir-waterfowl-management-area",
+          "name": "Monticello Reservoir Waterfowl Management Area"
+        },
+        {
+          "zoneId": "moultrie-hunt-unit",
+          "name": "Moultrie Hunt Unit"
+        },
+        {
+          "zoneId": "north-dike-wma",
+          "name": "North Dike WMA (Moultrie Hunt Unit)"
+        },
+        {
+          "zoneId": "northampton-wma",
+          "name": "Northampton WMA"
+        },
+        {
+          "zoneId": "oak-lea-wma",
+          "name": "Oak Lea WMA"
+        },
+        {
+          "zoneId": "oak-lea-wma-public-dove-field",
+          "name": "Oak Lea WMA Public Dove Field"
+        },
+        {
+          "zoneId": "old-island-hp-and-wma",
+          "name": "Old Island HP and WMA"
+        },
+        {
+          "zoneId": "palachucola-wma",
+          "name": "Palachucola WMA"
+        },
+        {
+          "zoneId": "palachucola-wma-dove-field",
+          "name": "Palachucola WMA Dove Field"
+        },
+        {
+          "zoneId": "parksville-dove-field",
+          "name": "Parksville Dove Field"
+        },
+        {
+          "zoneId": "parr-reservoir-waterfowl-management-area",
+          "name": "Parr Reservoir Waterfowl Management Area"
+        },
+        {
+          "zoneId": "pee-dee-station",
+          "name": "Pee Dee Station"
+        },
+        {
+          "zoneId": "pee-dee-station-dove-field",
+          "name": "Pee Dee Station Dove Field"
+        },
+        {
+          "zoneId": "plum-branch",
+          "name": "Plum Branch"
+        },
+        {
+          "zoneId": "porcher-and-hall-wma",
+          "name": "Porcher & Hall WMA (Moultrie Hunt Unit)"
+        },
+        {
+          "zoneId": "potato-creek-hatchery-wma",
+          "name": "Potato Creek Hatchery WMA"
+        },
+        {
+          "zoneId": "power-of-partnerships-dove-field",
+          "name": "Power of Partnerships Dove Field (Sumter National Forest - Long Cane Ranger District)"
+        },
+        {
+          "zoneId": "rifle-range-dove-field",
+          "name": "Rifle Range Dove Field"
+        },
+        {
+          "zoneId": "rock-hill-blackjacks-hp-and-wma",
+          "name": "Rock Hill Blackjacks HP and WMA"
+        },
+        {
+          "zoneId": "ross-mtn-dove-field",
+          "name": "Ross Mtn Dove Field (Sumter National Forest - Andrew Pickens Ranger District)"
+        },
+        {
+          "zoneId": "russell-creek-waterfowl-management-area",
+          "name": "Russell Creek Waterfowl Management Area"
+        },
+        {
+          "zoneId": "sampson-island-unit-waterfowl-area",
+          "name": "Sampson Island Unit Waterfowl Area (Bear Island WMA)"
+        },
+        {
+          "zoneId": "samworth-dove-field",
+          "name": "Samworth Dove Field"
+        },
+        {
+          "zoneId": "samworth-wma",
+          "name": "Samworth WMA"
+        },
+        {
+          "zoneId": "sand-hills-state-forest",
+          "name": "Sand Hills State Forest"
+        },
+        {
+          "zoneId": "sandy-beach-waterfowl-management-area",
+          "name": "Sandy Beach Waterfowl Management Area (Moultrie Hunt Unit)"
+        },
+        {
+          "zoneId": "santee-coastal-reserve-wma",
+          "name": "Santee Coastal Reserve WMA"
+        },
+        {
+          "zoneId": "santee-coastal-reserve-wma-cedar-island",
+          "name": "Santee Coastal Reserve WMA - Cedar Island"
+        },
+        {
+          "zoneId": "santee-coastal-reserve-wma-murphy-island",
+          "name": "Santee Coastal Reserve WMA - Murphy Island"
+        },
+        {
+          "zoneId": "santee-cooper-tract-wma-spartanburg",
+          "name": "Santee Cooper Tract WMA (Spartanburg)"
+        },
+        {
+          "zoneId": "santee-cooper-waterfowl-management-area",
+          "name": "Santee Cooper Waterfowl Management Area"
+        },
+        {
+          "zoneId": "santee-cooper-wma",
+          "name": "Santee Cooper WMA"
+        },
+        {
+          "zoneId": "santee-cooper-wma-dove-field",
+          "name": "Santee Cooper WMA Dove Field"
+        },
+        {
+          "zoneId": "santee-dam-dove-field",
+          "name": "Santee Dam Dove Field"
+        },
+        {
+          "zoneId": "santee-dam-wma",
+          "name": "Santee Dam WMA"
+        },
+        {
+          "zoneId": "santee-delta-wma",
+          "name": "Santee Delta WMA"
+        },
+        {
+          "zoneId": "santee-delta-wma-east",
+          "name": "Santee Delta WMA - East Unit"
+        },
+        {
+          "zoneId": "santee-delta-wma-west",
+          "name": "Santee Delta WMA - West Unit"
+        },
+        {
+          "zoneId": "santee-island-wma",
+          "name": "Santee Island WMA"
+        },
+        {
+          "zoneId": "santee-wma",
+          "name": "Santee WMA"
+        },
+        {
+          "zoneId": "sedalia-dove-field",
+          "name": "Sedalia Dove Field (Sumter National Forest - Enoree Ranger District)"
+        },
+        {
+          "zoneId": "south-fenwick-island-wma",
+          "name": "South Fenwick Island WMA"
+        },
+        {
+          "zoneId": "south-saluda-wma",
+          "name": "South Saluda WMA"
+        },
+        {
+          "zoneId": "st-helena-sound-hp-and-wma",
+          "name": "St. Helena Sound HP and WMA"
+        },
+        {
+          "zoneId": "stevens-creek-hp-and-wma",
+          "name": "Stevens Creek HP and WMA"
+        },
+        {
+          "zoneId": "stumphouse-mountain-hp-and-wma",
+          "name": "Stumphouse Mountain HP and WMA"
+        },
+        {
+          "zoneId": "sumter-national-forest-andrew-pickens-ranger-district",
+          "name": "Sumter National Forest - Andrew Pickens Ranger District"
+        },
+        {
+          "zoneId": "sumter-national-forest-enoree-ranger-district",
+          "name": "Sumter National Forest - Enoree Ranger District"
+        },
+        {
+          "zoneId": "sumter-national-forest-long-cane-ranger-district",
+          "name": "Sumter National Forest - Long Cane Ranger District"
+        },
+        {
+          "zoneId": "tall-pines-dove-fields",
+          "name": "Tall Pines Dove Fields"
+        },
+        {
+          "zoneId": "tall-pines-wma",
+          "name": "Tall Pines WMA"
+        },
+        {
+          "zoneId": "thurmond-tract-dove-field",
+          "name": "Thurmond Tract Dove Field"
+        },
+        {
+          "zoneId": "thurmond-tract-wma",
+          "name": "Thurmond Tract WMA"
+        },
+        {
+          "zoneId": "tillman-sand-ridge-hp-and-wma",
+          "name": "Tillman Sand Ridge HP and WMA"
+        },
+        {
+          "zoneId": "toumey-dove-field-a",
+          "name": "Toumey Dove Field A (Manchester State Forest)"
+        },
+        {
+          "zoneId": "turtle-island-wma",
+          "name": "Turtle Island WMA"
+        },
+        {
+          "zoneId": "tyger-river-waterfowl-management-area",
+          "name": "Tyger River Waterfowl Management Area (Sumter National Forest - Enoree Ranger District)"
+        },
+        {
+          "zoneId": "unnamed-game-zone-1",
+          "name": "Unnamed Game Zone 1"
+        },
+        {
+          "zoneId": "unnamed-game-zone-2",
+          "name": "Unnamed Game Zone 2"
+        },
+        {
+          "zoneId": "unnamed-game-zone-4",
+          "name": "Unnamed Game Zone 4"
+        },
+        {
+          "zoneId": "unnamed-wma",
+          "name": "Unnamed WMA"
+        },
+        {
+          "zoneId": "victoria-bluff-hp-and-wma",
+          "name": "Victoria Bluff HP and WMA"
+        },
+        {
+          "zoneId": "waccamaw-river-hp-and-wma",
+          "name": "Waccamaw River HP and WMA"
+        },
+        {
+          "zoneId": "wadakoe-mountain-hp-and-wma",
+          "name": "Wadakoe Mountain HP and WMA"
+        },
+        {
+          "zoneId": "wambaw-wma",
+          "name": "Wambaw WMA"
+        },
+        {
+          "zoneId": "wateree-river-hp-and-wma",
+          "name": "Wateree River HP and WMA"
+        },
+        {
+          "zoneId": "waterhorn-wma",
+          "name": "Waterhorn WMA"
+        },
+        {
+          "zoneId": "watershed-road-dove-field",
+          "name": "Watershed Road Dove Field (Fants Grove WMA)"
+        },
+        {
+          "zoneId": "watson-cooper-hp-and-wma",
+          "name": "Watson-Cooper HP and WMA"
+        },
+        {
+          "zoneId": "webb-center-dove-field",
+          "name": "Webb Center Dove Field"
+        },
+        {
+          "zoneId": "webb-wildlife-center",
+          "name": "Webb Wildlife Center"
+        },
+        {
+          "zoneId": "wee-tee-wma",
+          "name": "Wee Tee WMA"
+        },
+        {
+          "zoneId": "wilkes-chapel-dove-field",
+          "name": "Wilkes Chapel Dove Field (Sand Hills State Forest)"
+        },
+        {
+          "zoneId": "woodbury-wma",
+          "name": "Woodbury WMA"
+        },
+        {
+          "zoneId": "worth-mountain-wma",
+          "name": "Worth Mountain WMA"
+        },
+        {
+          "zoneId": "worth-mountain-wma-dove-field-1",
+          "name": "Worth Mountain WMA - Dove Field 1"
+        },
+        {
+          "zoneId": "worth-mountain-wma-dove-field-2",
+          "name": "Worth Mountain WMA - Dove Field 2"
+        },
+        {
+          "zoneId": "worthy-bottoms-dove-field",
+          "name": "Worthy Bottoms Dove Field (Sumter National Forest - Enoree Ranger District)"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "wmas",
+      "nameZh": "抽签猎点和水禽区里 SCDNR 没有边界的区域",
+      "source": {
+        "label": "SCDNR, Deer Lottery Hunt Site Information (Multi-site, Unrestricted Multi-site, Webb Gun, Webb Archery, Webb Antlerless and South Fenwick Archery hunt sites)",
+        "url": "https://www.dnr.sc.gov/hunting/deerlotterysites.html",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "SCDNR, 2026-27 Waterfowl Lottery Hunt Dates (\"Cat I Waterfowl Area\": Bear Island, Beaverdam, Broad River, Clemson Waterfowl Area, Coosawhatchie WMA, Donnelley, Samworth, Sandy Beach, Santee-Delta - East, Santee-Delta - West, Santee Coastal - Murphy Island, Santee Coastal - The Cape, Wateree River)",
+          "url": "https://www.dnr.sc.gov/hunting/pdf/2627WaterfowlHuntDates.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "SCDNR, Waterfowl Lottery Hunt Information (2026-27 hunt sites) and 2026-27 Waterfowl Lottery Hunt Dates",
+          "url": "https://www.dnr.sc.gov/hunting/waterfowllottery.html",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "SCDNR, Youth Only Waterfowl Lottery Hunt Information (hunt sites)",
+          "url": "https://www.dnr.sc.gov/hunting/youthhunting/youthwaterfowl.html",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "South Carolina Hunting & Fishing Laws and Regulations 2026-27 (eRegulations), WMA Waterfowl on Management Areas (Category I areas; Category II and other WMA waterfowl areas)",
+          "url": "https://www.eregulations.com/southcarolina/hunting/wma-waterfowl-on-management-areas",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "SCDNR ArcGIS Online, SCDNR Public Lands Viewer layer 4 \"SCDNR Properties Public Dissolved\" (one polygon per SCDNR property and tract name; fields PropertyName, PropertyUse, PublicAccess; the layer behind the SCDNR Public Lands hub)",
+          "url": "https://services.arcgis.com/acgZYxoN5Oj8pDLa/arcgis/rest/services/DEV_-_SCDNR_Public_Lands_Viewer/FeatureServer/4",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "ramsey-grove",
+          "reason": "deer lottery site \"Ramsey Grove - Unrestricted Multi-site\" (deerlotterysites.html): a future state park closed to the public (\"Ramsey Grove is a future South Carolina State Park that is currently closed to the public\"; about 2,600 acres north of Georgetown on Hwy 701 and the Black River); not in the SCDNR public lands layer; use `counties` [\"georgetown\"]"
+        },
+        {
+          "zoneId": "santee-coastal-the-cape",
+          "reason": "waterfowl and youth waterfowl lottery site \"Santee Coastal - The Cape\" (2026-27 Waterfowl Lottery Hunt Dates): The Cape impoundments of Santee Coastal Reserve WMA; SCDNR publishes no boundary of The Cape unit (only Cedar Island, Murphy Island and Washoo Reserve are separate tracts); use `wmas` [\"santee-coastal-reserve-wma\"]"
+        },
+        {
+          "zoneId": "lancaster-reservoir",
+          "reason": "2026-27 Category II waterfowl area \"Lancaster Reservoir\" (Lancaster County, \"Mon. & Fri. AM Only\"): Category II waterfowl area in Lancaster County; not in the SCDNR public lands layer (no boundary); use `counties` [\"lancaster\"]"
+        }
+      ]
+    },
+    {
+      "layer": "alligator-units",
+      "nameZh": "不属于任何短吻鳄单元的北部各县",
+      "source": {
+        "label": "SCDNR, Management Units and Huntable Waterways (alligator hunt units: \"Unit 1 - Southern Coastal Counties\", \"Unit 2 - Middle Coast Counties **\", \"Unit 3 - Midlands Counties *\", \"Unit 4 - Pee Dee Counties\"; \"* Includes all of Lake Marion. Also included is the portion of Lake Marion in Berkeley County down the Diversion Canal to the Highway 45 bridge\"; \"** Includes Lake Moultrie, but no portion of Lake Marion.\")",
+        "url": "https://www.dnr.sc.gov/wildlife/alligator/pdf/ManagementUnitsandHuntableWaterways.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "SCDNR, Public Alligator Draw Hunt (season and application window; links the unit map)",
+          "url": "https://www.dnr.sc.gov/wildlife/alligator/drawhunt.html",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "upstate",
+          "reason": "the 18 counties outside Units 1-4 (Abbeville, Anderson, Cherokee, Chester, Edgefield, Fairfield, Greenville, Greenwood, Lancaster, Laurens, McCormick, Newberry, Oconee, Pickens, Saluda, Spartanburg, Union, York) are in no public alligator hunt unit; not drawn, no zoneIds"
+        }
+      ]
+    },
+    {
+      "layer": "bear-zones",
+      "nameZh": "没有熊季的地区",
+      "source": {
+        "label": "South Carolina Hunting & Fishing Laws and Regulations 2026-27 (eRegulations), Alligator & Bear Regulations (\"Bear Seasons on Private Lands\": Game Zone 1; \"Game Zone 2 (Private land only in Greenville, Oconee, and Pickens counties south of Game Zone 1 and all of Anderson and Spartanburg counties.)\"; \"Game Zone 4 (Florence, Georgetown, Horry, Marion, and Williamsburg counties only)\"; last updated August 7, 2026)",
+        "url": "https://www.eregulations.com/southcarolina/hunting/alligator-bear-regulations",
+        "accessed": "2026-12-20"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "no-bear-season",
+          "reason": "2026-27 \"Bear Seasons on Private Lands\" list only Game Zone 1, the Game Zone 2 part (Anderson, Spartanburg, Greenville / Oconee / Pickens south of Game Zone 1) and five Game Zone 4 counties; the other 36 counties (Game Zone 2: Abbeville, Cherokee, Chester, Edgefield, Fairfield, Greenwood, Lancaster, Laurens, McCormick, Newberry, Saluda, Union, York; all of Game Zone 3; Game Zone 4: Chesterfield, Clarendon, Darlington, Dillon, Kershaw, Lee, Marlboro, Sumter) have no bear season; not drawn, no zoneIds"
+        }
+      ]
+    },
+    {
+      "layer": "federal-areas",
+      "nameZh": "联邦土地（国家野生动物保护区、军事基地等 WMA 以外的联邦土地）",
+      "source": {
+        "label": "SCDNR ArcGIS Online, SCDNR Public Lands Viewer layer 4 \"SCDNR Properties Public Dissolved\" (one polygon per SCDNR property and tract name; fields PropertyName, PropertyUse, PublicAccess; the layer behind the SCDNR Public Lands hub)",
+        "url": "https://services.arcgis.com/acgZYxoN5Oj8pDLa/arcgis/rest/services/DEV_-_SCDNR_Public_Lands_Viewer/FeatureServer/4",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "South Carolina Hunting & Fishing Laws and Regulations 2026-27 (eRegulations), Wildlife Management Areas (table \"South Carolina Wildlife Management Area Properties\": area, acreage, map number, counties)",
+          "url": "https://www.eregulations.com/southcarolina/hunting/wildlife-management-areas",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "national wildlife refuges (e.g. Cape Romain, Ernest F. Hollings ACE Basin, Santee, Carolina Sandhills, Savannah, Waccamaw), military installations and other federal land outside the SCDNR WMA program have their own permits and rules; the SCDNR public lands layer has no boundary for them (no tracing). Not drawn: use `counties` or no zoneIds. National forest WMA lands (Francis Marion, Sumter), state forests and USACE / utility WMA lands are drawn in `wmas`"
+        }
+      ]
+    },
+    {
+      "layer": "duck-bag-areas",
+      "nameZh": "北美黑鸭和北美斑鸭每日限额的 I-95 东西分区",
+      "source": {
+        "label": "South Carolina Hunting & Fishing Laws and Regulations 2026-27 (eRegulations), General Migratory Bird Seasons, Shooting Hours, & Bag Limits (seasons statewide; black duck / mottled duck bag \"east and south of Interstate 95\" vs \"west and north of Interstate 95\"; sea duck area)",
+        "url": "https://www.eregulations.com/southcarolina/hunting/general-migratory-bird-seasons-shooting-hours-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "east-south-of-i-95",
+          "reason": "2026-27 black duck / mottled duck daily bag differs \"east and south of Interstate 95\" vs \"west and north of Interstate 95\"; duck seasons are statewide. Not drawn: no zoneIds (or `counties`)"
+        },
+        {
+          "zoneId": "west-north-of-i-95",
+          "reason": "see `east-south-of-i-95`; not drawn"
+        }
+      ]
+    }
+  ]
+}

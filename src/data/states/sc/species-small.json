@@ -1,0 +1,954 @@
+[
+  {
+    "speciesId": "tree-squirrel",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "灰松鼠和狐松鼠 2026 年 10 月 1 日–2027 年 3 月 1 日，合计每天 10 只；只要狩猎执照（非居民 3 天 $40 起），WMA 上加 WMA permit（很多 WMA 写着「No fox squirrel hunting」）。私有地青少年松鼠日 9 月 26 日。",
+    "seasonsZh": "- 私有地：10 月 1 日–2027 年 3 月 1 日（枪和狗）；3 月 2 日–9 月 30 日只能带狗\n- WMA：9 月 1–14 日只能带狗；10 月 1 日–3 月 1 日\n- 青少年日：9 月 26 日",
+    "bagLimitZh": "- 每天 10 只（灰、狐松鼠合计）",
+    "tagFees": [
+      {
+        "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+        "nameEn": "Nonresident State Hunting License (3 Day)",
+        "nonresidentFee": 40,
+        "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+        "nameEn": "Nonresident State Hunting License (10 Day)",
+        "nonresidentFee": 75,
+        "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "野生动物管理区许可（Wildlife Management Area Permit）",
+        "nameEn": "Wildlife Management Area Permit (Annual)",
+        "residentFee": 30.5,
+        "nonresidentFee": 76,
+        "noteZh": "「Required to hunt on WMA lands, hunting license required」——在任何 WMA 上打猎（含公共鸽场和抽签猎）都要；居民 $30.50（3 年 $91.50），**非居民 $76**。居民的 Sportsman / Junior Sportsman 执照已含。抽中水禽（和火鸡）抽签猎的**居民**可以买只限那次 hunt 的临时 WMA permit（$5.50），「Non-residents are not eligible for temporary WMA permit」。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Small Game Seasons（2026–27 小型猎物和毛皮动物季、私有地 / WMA）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/small-game-seasons",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Small Game Regulations",
+        "url": "https://www.eregulations.com/southcarolina/hunting/small-game-regulations",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：WMA Regulations（WMA 抽签猎的报名时间和费用表；WMA 通用规定 2.1–11.1，含橙色衣物 7.1）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/wma-regulations",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Licenses & Fees（「Fees Effective July 1, 2026–June 30, 2027」居民 / 非居民价格）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/licenses-fees",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Youth & Mobility Impaired Hunts（青少年日、青少年鹿抽签猎、青少年水禽抽签）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/youth-mobility-impaired-hunts",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "cottontail-rabbit",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "兔（规则统称 rabbit：东部棉尾兔、湿地兔、沼泽兔等）2026 年 11 月 26 日–2027 年 3 月 1 日，每天 5 只；只要狩猎执照。只有地主或佃户在兔的枪猎季能在自己控制的地上用最多 5 个兔笼，WMA 上不准；私有地青少年兔日 2027 年 3 月 6 日。",
+    "seasonsZh": "- 私有地：11 月 26 日–2027 年 3 月 1 日（枪和狗）；其余时间只能带狗\n- WMA：9 月 1–14 日只能带狗；11 月 26 日–3 月 1 日\n- 青少年日：2027 年 3 月 6 日",
+    "bagLimitZh": "- 每天 5 只",
+    "tagFees": [
+      {
+        "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+        "nameEn": "Nonresident State Hunting License (3 Day)",
+        "nonresidentFee": 40,
+        "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+        "nameEn": "Nonresident State Hunting License (10 Day)",
+        "nonresidentFee": 75,
+        "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "野生动物管理区许可（Wildlife Management Area Permit）",
+        "nameEn": "Wildlife Management Area Permit (Annual)",
+        "residentFee": 30.5,
+        "nonresidentFee": 76,
+        "noteZh": "「Required to hunt on WMA lands, hunting license required」——在任何 WMA 上打猎（含公共鸽场和抽签猎）都要；居民 $30.50（3 年 $91.50），**非居民 $76**。居民的 Sportsman / Junior Sportsman 执照已含。抽中水禽（和火鸡）抽签猎的**居民**可以买只限那次 hunt 的临时 WMA permit（$5.50），「Non-residents are not eligible for temporary WMA permit」。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Small Game Seasons（2026–27 小型猎物和毛皮动物季、私有地 / WMA）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/small-game-seasons",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Small Game Regulations",
+        "url": "https://www.eregulations.com/southcarolina/hunting/small-game-regulations",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：WMA Regulations（WMA 抽签猎的报名时间和费用表；WMA 通用规定 2.1–11.1，含橙色衣物 7.1）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/wma-regulations",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Licenses & Fees（「Fees Effective July 1, 2026–June 30, 2027」居民 / 非居民价格）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/licenses-fees",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Youth & Mobility Impaired Hunts（青少年日、青少年鹿抽签猎、青少年水禽抽签）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/youth-mobility-impaired-hunts",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "nine-banded-armadillo",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "九带犰狳和野猪、郊狼同一规定：私有地白天全年、不限量，要狩猎执照；登记地块后可以夜猎；WMA 上只能白天在开放的季节用当期武器打。",
+    "seasonsZh": "- 私有地：全年白天；登记地块可以夜猎\n- WMA：开放打猎的日子（白天）",
+    "bagLimitZh": "- 不限量",
+    "tagFees": [
+      {
+        "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+        "nameEn": "Nonresident State Hunting License (3 Day)",
+        "nonresidentFee": 40,
+        "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+        "nameEn": "Nonresident State Hunting License (10 Day)",
+        "nonresidentFee": 75,
+        "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "野生动物管理区许可（Wildlife Management Area Permit）",
+        "nameEn": "Wildlife Management Area Permit (Annual)",
+        "residentFee": 30.5,
+        "nonresidentFee": 76,
+        "noteZh": "「Required to hunt on WMA lands, hunting license required」——在任何 WMA 上打猎（含公共鸽场和抽签猎）都要；居民 $30.50（3 年 $91.50），**非居民 $76**。居民的 Sportsman / Junior Sportsman 执照已含。抽中水禽（和火鸡）抽签猎的**居民**可以买只限那次 hunt 的临时 WMA permit（$5.50），「Non-residents are not eligible for temporary WMA permit」。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Feral Hog, Coyote & Armadillo Regulations（私有地全年白天、登记地块夜猎、诱捕、郊狼奖励）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/feral-hog-coyote-armadillo-regulations",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "SCDNR：Private Property Night Hunting Registration（野猪、郊狼、犰狳夜猎要登记地块）",
+        "url": "https://www.dnr.sc.gov/nighthunt/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：WMA Regulations（WMA 抽签猎的报名时间和费用表；WMA 通用规定 2.1–11.1，含橙色衣物 7.1）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/wma-regulations",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "coyote",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "郊狼私有地白天全年、不限量（可以用诱饵和电子诱鸣器、全年带狗），登记地块后可以夜猎（灯、夜视）；诱捕 12 月 1 日–3 月 1 日。WMA 上白天在开放的季节用当期武器打，可以用电子诱鸣器。SCDNR 每年放 16 只带标签的郊狼，上报一只奖 $3,000。只要狩猎执照；诱捕要诱捕和商业毛皮执照（非居民 $200）。",
+    "seasonsZh": "- **私有地**：全年白天；登记地块可以夜猎\n- **WMA**：开放打猎的日子（白天）\n- **诱捕**：12 月 1 日–3 月 1 日",
+    "bagLimitZh": "- 不限量",
+    "tagFees": [
+      {
+        "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+        "nameEn": "Nonresident State Hunting License (3 Day)",
+        "nonresidentFee": 40,
+        "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+        "nameEn": "Nonresident State Hunting License (10 Day)",
+        "nonresidentFee": 75,
+        "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "诱捕和商业毛皮执照（Trapping and Commercial Fur Harvest License）",
+        "nameEn": "Trapping and Commercial Fur Harvest License",
+        "residentFee": 25,
+        "nonresidentFee": 200,
+        "noteZh": "居民 $25、**非居民 $200**，另要狩猎执照。诱捕（12 月 1 日–3 月 1 日）、出售毛皮或持有 6 只以上毛皮动物都要；只为自用、不超过 5 只的「noncommercial」诱捕只要狩猎执照。WMA 上一律不准诱捕。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "野生动物管理区许可（Wildlife Management Area Permit）",
+        "nameEn": "Wildlife Management Area Permit (Annual)",
+        "residentFee": 30.5,
+        "nonresidentFee": 76,
+        "noteZh": "「Required to hunt on WMA lands, hunting license required」——在任何 WMA 上打猎（含公共鸽场和抽签猎）都要；居民 $30.50（3 年 $91.50），**非居民 $76**。居民的 Sportsman / Junior Sportsman 执照已含。抽中水禽（和火鸡）抽签猎的**居民**可以买只限那次 hunt 的临时 WMA permit（$5.50），「Non-residents are not eligible for temporary WMA permit」。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Feral Hog, Coyote & Armadillo Regulations（私有地全年白天、登记地块夜猎、诱捕、郊狼奖励）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/feral-hog-coyote-armadillo-regulations",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Trapping & Commercial Fur Harvesting（毛皮动物名单、Commercial Fur Harvest License、诱捕季）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/trapping-commercial-fur-harvesting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "SCDNR：Private Property Night Hunting Registration（野猪、郊狼、犰狳夜猎要登记地块）",
+        "url": "https://www.dnr.sc.gov/nighthunt/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：WMA Regulations（WMA 抽签猎的报名时间和费用表；WMA 通用规定 2.1–11.1，含橙色衣物 7.1）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/wma-regulations",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "red-fox",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "赤狐私有地 2026 年 11 月 26 日–2027 年 3 月 1 日可以用枪和狗打（其余时间只能带狗追）、不限量，可以夜猎（被狗逼住时才能用灯）；WMA 上只在夜里带狗。诱捕：12 月 1 日–3 月 1 日（诱捕和商业毛皮执照，非居民 $200；WMA 上不准诱捕）。",
+    "seasonsZh": "- 私有地：11 月 26 日–2027 年 3 月 1 日（枪和狗）\n- WMA：9 月 2 日–11 月 25 日只带狗、11 月 26 日–3 月 1 日枪和狗，都只限夜里\n- 诱捕：12 月 1 日–3 月 1 日（诱捕和商业毛皮执照，非居民 $200；WMA 上不准诱捕）",
+    "bagLimitZh": "- 不限量",
+    "tagFees": [
+      {
+        "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+        "nameEn": "Nonresident State Hunting License (3 Day)",
+        "nonresidentFee": 40,
+        "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+        "nameEn": "Nonresident State Hunting License (10 Day)",
+        "nonresidentFee": 75,
+        "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "诱捕和商业毛皮执照（Trapping and Commercial Fur Harvest License）",
+        "nameEn": "Trapping and Commercial Fur Harvest License",
+        "residentFee": 25,
+        "nonresidentFee": 200,
+        "noteZh": "居民 $25、**非居民 $200**，另要狩猎执照。诱捕（12 月 1 日–3 月 1 日）、出售毛皮或持有 6 只以上毛皮动物都要；只为自用、不超过 5 只的「noncommercial」诱捕只要狩猎执照。WMA 上一律不准诱捕。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Small Game Seasons（2026–27 小型猎物和毛皮动物季、私有地 / WMA）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/small-game-seasons",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Trapping & Commercial Fur Harvesting（毛皮动物名单、Commercial Fur Harvest License、诱捕季）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/trapping-commercial-fur-harvesting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：General Rules & Regulations（狩猎动物名单、受保护物种、武器、电子诱鸣器、周日打猎、夜猎、免费狩猎日）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/general-rules-regulations",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "gray-fox",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "灰狐和赤狐同一规定：私有地 2026 年 11 月 26 日–2027 年 3 月 1 日用枪和狗、不限量，可以夜猎；诱捕：12 月 1 日–3 月 1 日（诱捕和商业毛皮执照，非居民 $200；WMA 上不准诱捕）。",
+    "seasonsZh": "- 私有地：11 月 26 日–2027 年 3 月 1 日（枪和狗）\n- WMA：只限夜里（9 月 2 日–11 月 25 日只带狗，11 月 26 日–3 月 1 日枪和狗）\n- 诱捕：12 月 1 日–3 月 1 日（诱捕和商业毛皮执照，非居民 $200；WMA 上不准诱捕）",
+    "bagLimitZh": "- 不限量",
+    "tagFees": [
+      {
+        "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+        "nameEn": "Nonresident State Hunting License (3 Day)",
+        "nonresidentFee": 40,
+        "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+        "nameEn": "Nonresident State Hunting License (10 Day)",
+        "nonresidentFee": 75,
+        "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "诱捕和商业毛皮执照（Trapping and Commercial Fur Harvest License）",
+        "nameEn": "Trapping and Commercial Fur Harvest License",
+        "residentFee": 25,
+        "nonresidentFee": 200,
+        "noteZh": "居民 $25、**非居民 $200**，另要狩猎执照。诱捕（12 月 1 日–3 月 1 日）、出售毛皮或持有 6 只以上毛皮动物都要；只为自用、不超过 5 只的「noncommercial」诱捕只要狩猎执照。WMA 上一律不准诱捕。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Small Game Seasons（2026–27 小型猎物和毛皮动物季、私有地 / WMA）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/small-game-seasons",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Trapping & Commercial Fur Harvesting（毛皮动物名单、Commercial Fur Harvest License、诱捕季）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/trapping-commercial-fur-harvesting",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "bobcat",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "短尾猫 2026 年 11 月 26 日–2027 年 3 月 1 日（私有地和 WMA）、不限量；诱捕：12 月 1 日–3 月 1 日（诱捕和商业毛皮执照，非居民 $200；WMA 上不准诱捕）；出售或运出州要挂 CITES 标签。",
+    "seasonsZh": "- 打猎：11 月 26 日–2027 年 3 月 1 日\n- 诱捕：12 月 1 日–3 月 1 日（诱捕和商业毛皮执照，非居民 $200；WMA 上不准诱捕）",
+    "bagLimitZh": "- 不限量",
+    "tagFees": [
+      {
+        "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+        "nameEn": "Nonresident State Hunting License (3 Day)",
+        "nonresidentFee": 40,
+        "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+        "nameEn": "Nonresident State Hunting License (10 Day)",
+        "nonresidentFee": 75,
+        "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "诱捕和商业毛皮执照（Trapping and Commercial Fur Harvest License）",
+        "nameEn": "Trapping and Commercial Fur Harvest License",
+        "residentFee": 25,
+        "nonresidentFee": 200,
+        "noteZh": "居民 $25、**非居民 $200**，另要狩猎执照。诱捕（12 月 1 日–3 月 1 日）、出售毛皮或持有 6 只以上毛皮动物都要；只为自用、不超过 5 只的「noncommercial」诱捕只要狩猎执照。WMA 上一律不准诱捕。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Small Game Seasons（2026–27 小型猎物和毛皮动物季、私有地 / WMA）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/small-game-seasons",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Trapping & Commercial Fur Harvesting（毛皮动物名单、Commercial Fur Harvest License、诱捕季）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/trapping-commercial-fur-harvesting",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "raccoon",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "浣熊私有地 2026 年 9 月 15 日–2027 年 3 月 15 日用枪和狗，**每队每天 3 只**（其余时间只能带狗追）；夜里只有被狗逼上树或逼到角落时能用灯，只准 4 号以下霰弹或 .22 rimfire。WMA 上只在夜里带狗。私有地青少年浣熊日 9 月 12 日。诱捕 12 月 1 日–3 月 1 日（商业毛皮执照）。",
+    "seasonsZh": "- 私有地：9 月 15 日–2027 年 3 月 15 日（枪和狗）\n- WMA：9 月 16 日–3 月 15 日（枪和狗，只限夜里）\n- 青少年日：9 月 12 日",
+    "bagLimitZh": "- 每队每天 3 只",
+    "tagFees": [
+      {
+        "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+        "nameEn": "Nonresident State Hunting License (3 Day)",
+        "nonresidentFee": 40,
+        "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+        "nameEn": "Nonresident State Hunting License (10 Day)",
+        "nonresidentFee": 75,
+        "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "诱捕和商业毛皮执照（Trapping and Commercial Fur Harvest License）",
+        "nameEn": "Trapping and Commercial Fur Harvest License",
+        "residentFee": 25,
+        "nonresidentFee": 200,
+        "noteZh": "居民 $25、**非居民 $200**，另要狩猎执照。诱捕（12 月 1 日–3 月 1 日）、出售毛皮或持有 6 只以上毛皮动物都要；只为自用、不超过 5 只的「noncommercial」诱捕只要狩猎执照。WMA 上一律不准诱捕。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Small Game Seasons（2026–27 小型猎物和毛皮动物季、私有地 / WMA）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/small-game-seasons",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Trapping & Commercial Fur Harvesting（毛皮动物名单、Commercial Fur Harvest License、诱捕季）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/trapping-commercial-fur-harvesting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：General Rules & Regulations（狩猎动物名单、受保护物种、武器、电子诱鸣器、周日打猎、夜猎、免费狩猎日）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/general-rules-regulations",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Youth & Mobility Impaired Hunts（青少年日、青少年鹿抽签猎、青少年水禽抽签）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/youth-mobility-impaired-hunts",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "opossum",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "负鼠和浣熊同季：私有地 2026 年 9 月 15 日–2027 年 3 月 15 日，**不限量**，可以夜猎（同浣熊的灯和弹药规定）。",
+    "seasonsZh": "- 私有地：9 月 15 日–2027 年 3 月 15 日（枪和狗）\n- WMA：9 月 16 日–3 月 15 日（枪和狗，只限夜里）",
+    "bagLimitZh": "- 不限量",
+    "tagFees": [
+      {
+        "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+        "nameEn": "Nonresident State Hunting License (3 Day)",
+        "nonresidentFee": 40,
+        "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+        "nameEn": "Nonresident State Hunting License (10 Day)",
+        "nonresidentFee": 75,
+        "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "诱捕和商业毛皮执照（Trapping and Commercial Fur Harvest License）",
+        "nameEn": "Trapping and Commercial Fur Harvest License",
+        "residentFee": 25,
+        "nonresidentFee": 200,
+        "noteZh": "居民 $25、**非居民 $200**，另要狩猎执照。诱捕（12 月 1 日–3 月 1 日）、出售毛皮或持有 6 只以上毛皮动物都要；只为自用、不超过 5 只的「noncommercial」诱捕只要狩猎执照。WMA 上一律不准诱捕。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Small Game Seasons（2026–27 小型猎物和毛皮动物季、私有地 / WMA）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/small-game-seasons",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Trapping & Commercial Fur Harvesting（毛皮动物名单、Commercial Fur Harvest License、诱捕季）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/trapping-commercial-fur-harvesting",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "skunk",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "臭鼬（条纹臭鼬和东部斑臭鼬都在毛皮动物名单里）2026 年 11 月 26 日–2027 年 3 月 1 日、不限量，可以夜猎；诱捕：12 月 1 日–3 月 1 日（诱捕和商业毛皮执照，非居民 $200；WMA 上不准诱捕）。",
+    "seasonsZh": "- 打猎：11 月 26 日–2027 年 3 月 1 日\n- 诱捕：12 月 1 日–3 月 1 日（诱捕和商业毛皮执照，非居民 $200；WMA 上不准诱捕）",
+    "bagLimitZh": "- 不限量",
+    "tagFees": [
+      {
+        "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+        "nameEn": "Nonresident State Hunting License (3 Day)",
+        "nonresidentFee": 40,
+        "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+        "nameEn": "Nonresident State Hunting License (10 Day)",
+        "nonresidentFee": 75,
+        "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "诱捕和商业毛皮执照（Trapping and Commercial Fur Harvest License）",
+        "nameEn": "Trapping and Commercial Fur Harvest License",
+        "residentFee": 25,
+        "nonresidentFee": 200,
+        "noteZh": "居民 $25、**非居民 $200**，另要狩猎执照。诱捕（12 月 1 日–3 月 1 日）、出售毛皮或持有 6 只以上毛皮动物都要；只为自用、不超过 5 只的「noncommercial」诱捕只要狩猎执照。WMA 上一律不准诱捕。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Small Game Seasons（2026–27 小型猎物和毛皮动物季、私有地 / WMA）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/small-game-seasons",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Trapping & Commercial Fur Harvesting（毛皮动物名单、Commercial Fur Harvest License、诱捕季）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/trapping-commercial-fur-harvesting",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "weasel",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "鼬（规则统称 weasel）2026 年 11 月 26 日–2027 年 3 月 1 日、不限量；诱捕：12 月 1 日–3 月 1 日（诱捕和商业毛皮执照，非居民 $200；WMA 上不准诱捕）。",
+    "seasonsZh": "- 打猎：11 月 26 日–2027 年 3 月 1 日\n- 诱捕：12 月 1 日–3 月 1 日（诱捕和商业毛皮执照，非居民 $200；WMA 上不准诱捕）",
+    "bagLimitZh": "- 不限量",
+    "tagFees": [
+      {
+        "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+        "nameEn": "Nonresident State Hunting License (3 Day)",
+        "nonresidentFee": 40,
+        "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+        "nameEn": "Nonresident State Hunting License (10 Day)",
+        "nonresidentFee": 75,
+        "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "诱捕和商业毛皮执照（Trapping and Commercial Fur Harvest License）",
+        "nameEn": "Trapping and Commercial Fur Harvest License",
+        "residentFee": 25,
+        "nonresidentFee": 200,
+        "noteZh": "居民 $25、**非居民 $200**，另要狩猎执照。诱捕（12 月 1 日–3 月 1 日）、出售毛皮或持有 6 只以上毛皮动物都要；只为自用、不超过 5 只的「noncommercial」诱捕只要狩猎执照。WMA 上一律不准诱捕。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Small Game Seasons（2026–27 小型猎物和毛皮动物季、私有地 / WMA）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/small-game-seasons",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Trapping & Commercial Fur Harvesting（毛皮动物名单、Commercial Fur Harvest License、诱捕季）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/trapping-commercial-fur-harvesting",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "mink",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "水貂 2026 年 11 月 26 日–2027 年 3 月 1 日、不限量，可以夜猎；诱捕：12 月 1 日–3 月 1 日（诱捕和商业毛皮执照，非居民 $200；WMA 上不准诱捕）。",
+    "seasonsZh": "- 打猎：11 月 26 日–2027 年 3 月 1 日\n- 诱捕：12 月 1 日–3 月 1 日（诱捕和商业毛皮执照，非居民 $200；WMA 上不准诱捕）",
+    "bagLimitZh": "- 不限量",
+    "tagFees": [
+      {
+        "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+        "nameEn": "Nonresident State Hunting License (3 Day)",
+        "nonresidentFee": 40,
+        "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+        "nameEn": "Nonresident State Hunting License (10 Day)",
+        "nonresidentFee": 75,
+        "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "诱捕和商业毛皮执照（Trapping and Commercial Fur Harvest License）",
+        "nameEn": "Trapping and Commercial Fur Harvest License",
+        "residentFee": 25,
+        "nonresidentFee": 200,
+        "noteZh": "居民 $25、**非居民 $200**，另要狩猎执照。诱捕（12 月 1 日–3 月 1 日）、出售毛皮或持有 6 只以上毛皮动物都要；只为自用、不超过 5 只的「noncommercial」诱捕只要狩猎执照。WMA 上一律不准诱捕。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Small Game Seasons（2026–27 小型猎物和毛皮动物季、私有地 / WMA）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/small-game-seasons",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Trapping & Commercial Fur Harvesting（毛皮动物名单、Commercial Fur Harvest License、诱捕季）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/trapping-commercial-fur-harvesting",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "muskrat",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "麝鼠 2026 年 11 月 26 日–2027 年 3 月 1 日、不限量；诱捕：12 月 1 日–3 月 1 日（诱捕和商业毛皮执照，非居民 $200；WMA 上不准诱捕）。",
+    "seasonsZh": "- 打猎：11 月 26 日–2027 年 3 月 1 日\n- 诱捕：12 月 1 日–3 月 1 日（诱捕和商业毛皮执照，非居民 $200；WMA 上不准诱捕）",
+    "bagLimitZh": "- 不限量",
+    "tagFees": [
+      {
+        "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+        "nameEn": "Nonresident State Hunting License (3 Day)",
+        "nonresidentFee": 40,
+        "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+        "nameEn": "Nonresident State Hunting License (10 Day)",
+        "nonresidentFee": 75,
+        "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "诱捕和商业毛皮执照（Trapping and Commercial Fur Harvest License）",
+        "nameEn": "Trapping and Commercial Fur Harvest License",
+        "residentFee": 25,
+        "nonresidentFee": 200,
+        "noteZh": "居民 $25、**非居民 $200**，另要狩猎执照。诱捕（12 月 1 日–3 月 1 日）、出售毛皮或持有 6 只以上毛皮动物都要；只为自用、不超过 5 只的「noncommercial」诱捕只要狩猎执照。WMA 上一律不准诱捕。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Small Game Seasons（2026–27 小型猎物和毛皮动物季、私有地 / WMA）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/small-game-seasons",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Trapping & Commercial Fur Harvesting（毛皮动物名单、Commercial Fur Harvest License、诱捕季）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/trapping-commercial-fur-harvesting",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "river-otter",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "北美水獭 2026 年 11 月 26 日–2027 年 3 月 1 日、不限量；诱捕：12 月 1 日–3 月 1 日（诱捕和商业毛皮执照，非居民 $200；WMA 上不准诱捕）；出售或运出州要挂 CITES 标签。",
+    "seasonsZh": "- 打猎：11 月 26 日–2027 年 3 月 1 日\n- 诱捕：12 月 1 日–3 月 1 日（诱捕和商业毛皮执照，非居民 $200；WMA 上不准诱捕）",
+    "bagLimitZh": "- 不限量",
+    "tagFees": [
+      {
+        "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+        "nameEn": "Nonresident State Hunting License (3 Day)",
+        "nonresidentFee": 40,
+        "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+        "nameEn": "Nonresident State Hunting License (10 Day)",
+        "nonresidentFee": 75,
+        "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "诱捕和商业毛皮执照（Trapping and Commercial Fur Harvest License）",
+        "nameEn": "Trapping and Commercial Fur Harvest License",
+        "residentFee": 25,
+        "nonresidentFee": 200,
+        "noteZh": "居民 $25、**非居民 $200**，另要狩猎执照。诱捕（12 月 1 日–3 月 1 日）、出售毛皮或持有 6 只以上毛皮动物都要；只为自用、不超过 5 只的「noncommercial」诱捕只要狩猎执照。WMA 上一律不准诱捕。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Small Game Seasons（2026–27 小型猎物和毛皮动物季、私有地 / WMA）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/small-game-seasons",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Trapping & Commercial Fur Harvesting（毛皮动物名单、Commercial Fur Harvest License、诱捕季）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/trapping-commercial-fur-harvesting",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "beaver",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "河狸私有地全年白天可打、不限量；WMA 上 10 月 1 日–3 月 1 日。只要狩猎执照；只为自用（最多 5 只）的诱捕全年可以、只要狩猎执照，商业诱捕（出售毛皮）12 月 1 日–3 月 1 日、要商业毛皮执照；WMA 上不准诱捕。",
+    "seasonsZh": "- 私有地：全年（白天）\n- WMA：10 月 1 日–3 月 1 日\n- 自用诱捕（私有地）：全年；商业诱捕 12 月 1 日–3 月 1 日",
+    "bagLimitZh": "- 不限量",
+    "tagFees": [
+      {
+        "nameZh": "非居民 3 天狩猎执照（State Hunting License, 3 Day）",
+        "nameEn": "Nonresident State Hunting License (3 Day)",
+        "nonresidentFee": 40,
+        "noteZh": "「Hunting license, valid 3 consecutive days」，只卖非居民。短吻鳄抽中的非居民最便宜的组合就是这张（SCDNR 算的最低 $350 = $10 + $100 + $40 + $200）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 10 天狩猎执照（State Hunting License, 10 Day）",
+        "nameEn": "Nonresident State Hunting License (10 Day)",
+        "nonresidentFee": 75,
+        "noteZh": "「Hunting license, valid 10 consecutive days」，只卖非居民；可以代替年度执照（$125）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "诱捕和商业毛皮执照（Trapping and Commercial Fur Harvest License）",
+        "nameEn": "Trapping and Commercial Fur Harvest License",
+        "residentFee": 25,
+        "nonresidentFee": 200,
+        "noteZh": "居民 $25、**非居民 $200**，另要狩猎执照。诱捕（12 月 1 日–3 月 1 日）、出售毛皮或持有 6 只以上毛皮动物都要；只为自用、不超过 5 只的「noncommercial」诱捕只要狩猎执照。WMA 上一律不准诱捕。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Small Game Seasons（2026–27 小型猎物和毛皮动物季、私有地 / WMA）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/small-game-seasons",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Trapping & Commercial Fur Harvesting（毛皮动物名单、Commercial Fur Harvest License、诱捕季）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/trapping-commercial-fur-harvesting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：WMA Regulations（WMA 抽签猎的报名时间和费用表；WMA 通用规定 2.1–11.1，含橙色衣物 7.1）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/wma-regulations",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-bullfrog",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "SCDNR 的规则手册**没有为牛蛙公布季节、限额或执照要求**；只写了 WMA 上「Taking of any amphibian or reptile, except the bullfrog, is prohibited on any Department owned Wildlife Management Areas without written permission」——也就是 SCDNR 自有的 WMA 上只有牛蛙可以取。动手前向 SCDNR 确认要哪种执照。",
+    "sources": [
+      {
+        "label": "规则手册：WMA Regulations（WMA 抽签猎的报名时间和费用表；WMA 通用规定 2.1–11.1，含橙色衣物 7.1）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/wma-regulations",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "common-snapping-turtle",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "拟鳄龟在南卡罗来纳本地淡水龟名单里（50-15-70）：每人最多持有 **5 只**，所有本地龟合计 10 只，不能出售、交易或带出州。规则手册没有季节或执照规定；SCDNR 自有的 WMA 上不准取（要书面许可）。",
+    "bagLimitZh": "- 持有最多 5 只（本地龟合计 10 只）",
+    "sources": [
+      {
+        "label": "S.C. Code Title 50 Chapter 15（50-15-70 本地淡水龟持有限额：每种 5 只、合计 10 只）",
+        "url": "https://www.scstatehouse.gov/code/t50c015.php",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：WMA Regulations（WMA 抽签猎的报名时间和费用表；WMA 通用规定 2.1–11.1，含橙色衣物 7.1）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/wma-regulations",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "florida-softshell-turtle",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "珍珠鳖（Florida softshell）在南卡罗来纳本地淡水龟名单里（50-15-70）：每人最多持有 **5 只**，本地龟合计 10 只，不能出售或带出州；SCDNR 自有的 WMA 上不准取。",
+    "bagLimitZh": "- 持有最多 5 只（本地龟合计 10 只）",
+    "sources": [
+      {
+        "label": "S.C. Code Title 50 Chapter 15（50-15-70 本地淡水龟持有限额：每种 5 只、合计 10 只）",
+        "url": "https://www.scstatehouse.gov/code/t50c015.php",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：WMA Regulations（WMA 抽签猎的报名时间和费用表；WMA 通用规定 2.1–11.1，含橙色衣物 7.1）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/wma-regulations",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "spiny-softshell-turtle",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "刺鳖在南卡罗来纳本地淡水龟名单里（50-15-70）：每人最多持有 **5 只**，本地龟合计 10 只，不能出售或带出州；SCDNR 自有的 WMA 上不准取。",
+    "bagLimitZh": "- 持有最多 5 只（本地龟合计 10 只）",
+    "sources": [
+      {
+        "label": "S.C. Code Title 50 Chapter 15（50-15-70 本地淡水龟持有限额：每种 5 只、合计 10 只）",
+        "url": "https://www.scstatehouse.gov/code/t50c015.php",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：WMA Regulations（WMA 抽签猎的报名时间和费用表；WMA 通用规定 2.1–11.1，含橙色衣物 7.1）",
+        "url": "https://www.eregulations.com/southcarolina/hunting/wma-regulations",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  }
+]
