@@ -1,0 +1,426 @@
+[
+  {
+    "speciesId": "whitetail-deer",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw",
+      "auction-raffle"
+    ],
+    "summaryZh": "白尾鹿遍布全州，**不用抽签**：非居民基础执照 $151 + 单张鹿执照 $20（1 头），想打 2 头带角鹿买组合鹿执照 $190（常规 + 限制标签）或 $266 的 Hunt/Fish Combo；通用无角鹿执照 $20（最多 10 张，下半岛全部开放 DMU、上半岛只在 6 个南部 DMU）。全州带角鹿最多 2 头（DMU 117 只 1 头），带角限制（APR）按 DMU、季节和标签不同。**整个下半岛禁止诱饵**；用枪要穿 hunter orange；打到后 72 小时内上报。DNR 的鹿抽签只有 Shiawassee / Sharonville 的预约鹿猎（随机、居民非居民平等）。",
+    "seasonsZh": "2026–27 年（鹿规则手册）：\n- **早期无角鹿枪猎**（下半岛，DMU 145、245 除外）：9 月 12–13 日\n- **Liberty Hunt**（青少年和残障猎人）：9 月 12–13 日\n- **弓猎**：10 月 1 日–11 月 14 日、12 月 1 日–2027 年 1 月 1 日\n- **Independence Hunt**（残障猎人）：10 月 15–18 日\n- **常规枪猎**：11 月 15–30 日（11 月 10–14 日是安静期）\n- **12 月枪猎**（下半岛）/ **前装枪**（上半岛）：12 月 4–6 日\n- **晚期无角鹿枪猎**（下半岛）：12 月 7 日–2027 年 1 月 1 日",
+    "bagLimitZh": "- 全州带角鹿 2 头（DMU 117：1 头）；单张执照 1 个标签，组合执照 2 个标签（限制标签：一侧至少 4 叉）\n- 通用无角鹿：每张 1 头，每年最多 10 张，按 DMU / 县有使用上限\n- 上半岛 DMU 007、017、021、027、031、036、042、048、066、117、127、131、149、152、249、252、349 不能用通用无角执照\n- 16 岁以下、学徒和 Mentored 猎人不受 APR 限制",
+    "tagFees": [
+      {
+        "nameZh": "单张鹿执照（Single Deer License）",
+        "nameEn": "Single Deer License",
+        "residentFee": 20,
+        "nonresidentFee": 20,
+        "noteZh": "1 个猎杀标签、1 头鹿（弓猎和枪猎季都能用，按季节和 DMU 的带角限制 APR）；**不用抽签，居民和非居民同价**。买了单张鹿执照就不能再买第二张或组合鹿执照——想打 2 头带角鹿要买组合鹿执照。居民 65 岁以上 $8。",
+        "group": "tag",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "组合鹿执照（Deer Combo License）",
+        "nameEn": "Deer Combo License",
+        "residentFee": 40,
+        "nonresidentFee": 190,
+        "noteZh": "2 个猎杀标签：常规标签（regular）+ 限制标签（restricted，带角鹿至少一侧 4 个 ≥1 英寸的叉，WCO 3.101l）；全州带角鹿上限 2 头（DMU 117 只 1 头）。**非居民 $190**（州法写非居民第二张鹿执照 $170）；居民 $40、65 岁以上 $28。买 Hunt/Fish Combo（$266）就已包含。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "通用无角鹿执照（Universal Antlerless）",
+        "nameEn": "Universal Antlerless Deer License",
+        "residentFee": 20,
+        "nonresidentFee": 20,
+        "noteZh": "「No application is needed」：直接买，每人每年最多 10 张（含 DMU 487 的），每张 1 头无角鹿，公有和私有土地都能用；**下半岛**所有开放 DMU 有效，**上半岛只在 DMU 022、055、121、122、155、255**；按 UP 的 DMU / LP 的县有使用上限（1–10 张）。居民和非居民同价。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "打猎 / 钓鱼组合执照（Hunt/Fish Combo）",
+        "nameEn": "Hunt/Fish Combo License",
+        "residentFee": 76,
+        "nonresidentFee": 266,
+        "noteZh": "一张包含：基础执照 + 年度钓鱼执照（所有鱼种）+ 组合鹿执照（常规 + 限制 2 个鹿标签，弓猎和枪猎季都能用）。**非居民 $266，比分开买（基础 $151 + 组合鹿 $190 = $341，再加钓鱼 $76）便宜**；居民 $76、65 岁以上 $43。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "预约鹿猎申请（Reserved Deer Hunt Access Permit Application）",
+        "nameEn": "Reserved Deer Hunt Access Permit Application",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "只用于 Shiawassee（DMU 273）和 Sharonville SGA（DMU 038，只限残障猎人）的预约鹿猎：每年 7 月 15 日–8 月 15 日申请（WCO 3.113：「no later than August 15」），随机抽，居民和非居民平等；中签后通行许可 $0，还要有鹿执照。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "Pure Michigan Hunt 抽奖申请",
+        "nameEn": "Pure Michigan Hunt Application",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "$5 一份、**不限份数**；2026 年 1 月 1 日–12 月 31 日买的抽 2027 年的奖（2027 年 1 月抽 3 人），2027 年买的抽 2028 年。中奖得熊、无角鹿、春秋火鸡、基础执照和马鹿（**马鹿只给居民**）执照，外加一次预约水禽猎。是抽奖，不是可计算中签率的抽签。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "deer-management-units",
+    "sources": [
+      {
+        "label": "Michigan DNR：2026 Michigan Deer Hunting Regulations Summary（「Rules apply Aug. 1, 2026 – July 31, 2027」；季节、执照和价格、APR、诱饵、橙色、CWD 和胴体运输、公共土地）",
+        "url": "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/LED/digests/2026_deer_regs_summary.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Michigan DNR：Deer hunting",
+        "url": "https://www.michigan.gov/dnr/things-to-do/hunting/deer",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Michigan DNR：Reserved deer hunts（Sharonville SGA、Shiawassee River SGA、Shiawassee NWR；7 月 15 日–8 月 15 日申请）",
+        "url": "https://www.michigan.gov/dnr/things-to-do/hunting/deer/reserved-deer-hunts",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wildlife Conservation Order 第 III 章（PDF 2026-10-22 修订版：3.4 马鹿只限居民、3.101l 带角限制、3.113 Shiawassee 预约猎 8 月 15 日截止、3.203 熊季、3.205 非居民不能收费协助猎熊、3.308 春季火鸡 2 月 1 日截止）",
+        "url": "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/ChapterIII.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "MCL 324.43527a（鹿执照和组合鹿执照）",
+        "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-324-43527a",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "black-bear",
+    "status": "open",
+    "access": [
+      "draw",
+      "auction-raffle"
+    ],
+    "summaryZh": "熊要**优先积分抽签**：每年 5 月 1 日–6 月 1 日 $5 申请（或只攒分），22 个 hunt（10 个 BMU × 时段），积分高的先中，6 月 22 日左右出结果；**非居民每个 hunt 最多 5%**（Drummond Island 0 张），剩余熊执照只卖居民。2026 年 6,278 张，非居民中了 257 张，要 1–19 分。中签后基础执照 $151 + 熊执照 $25。可用诱饵（开季前 31 天起，每人 ≤3 个站）和猎犬（按区和日期）；不能请非居民向导；用枪要穿橙色；72 小时内登记。",
+    "seasonsZh": "2026 年（熊规则手册）：\n- **上半岛 6 个 BMU**（Amasa、Baraga、Bergland、Carney、Gwinn、Newberry）：第 1 时段 9 月 9 日–10 月 21 日、第 2 时段 9 月 14 日–10 月 26 日、第 3 时段 9 月 25 日–10 月 26 日\n- **Drummond Island**：9 月 9 日–10 月 21 日\n- **下半岛**（Baldwin、Gladwin、Red Oak）：9 月 12–22 日和 10 月 2–8 日（10 月 2–8 日只能用弓 / 十字弓）\n- Isle Royale、Bois Blanc Island 不开放",
+    "bagLimitZh": "- 每人每年 1 张熊执照、1 头熊\n- 不能打幼熊和带幼熊的母熊",
+    "tagFees": [
+      {
+        "nameZh": "熊抽签申请（Bear Application）",
+        "nameEn": "Bear Application",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "每年 1 份：选 1 个 hunt number（熊管理单元 BMU × 时段）抽签，或选「preference point only」只攒 1 分；申请费不退。2026 年 5 月 1 日–6 月 1 日（2027 年按 DNR 每年同样的日程），6 月 22 日左右出结果。居民和非居民同价。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "熊执照（Bear License）",
+        "nameEn": "Bear License",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "只有抽中的人能买（剩余熊执照**只卖居民**）；买之前要有当年的基础执照。州法：「Beginning March 1, 2014, the fee for a bear hunting license is $25.00」——**非居民同价**。每人每年 1 张熊执照。",
+        "group": "tag",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "无猎杀标签熊执照（No-Kill-Tag Bear License）",
+        "nameEn": "No-Kill-Tag Bear License",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "自己不打熊、但要带枪 / 弓陪同持证熊猎人，或自己的猎犬参与追熊时要买（MCL 324.43528(5) 的「bear participation license」）。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "Pure Michigan Hunt 抽奖申请",
+        "nameEn": "Pure Michigan Hunt Application",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "$5 一份、**不限份数**；2026 年 1 月 1 日–12 月 31 日买的抽 2027 年的奖（2027 年 1 月抽 3 人），2027 年买的抽 2028 年。中奖得熊、无角鹿、春秋火鸡、基础执照和马鹿（**马鹿只给居民**）执照，外加一次预约水禽猎。是抽奖，不是可计算中签率的抽签。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "bear-management-units",
+    "sources": [
+      {
+        "label": "Michigan DNR：2026 Michigan Bear Hunting Regulations Summary（申请期 2026 年 5 月 1 日–6 月 1 日；配额和非居民上限、优先积分、诱饵、猎犬、登记）",
+        "url": "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/LED/digests/2026_bear_regs_summary.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Michigan DNR：Bear hunting",
+        "url": "https://www.michigan.gov/dnr/things-to-do/hunting/bear",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Michigan DNR：Bear drawing statistics（2026 年：72,580 名申请人、6,278 张配额、各 hunt 居民 / 非居民中签数和「Points for Award」）",
+        "url": "https://www.michigan.gov/dnr/things-to-do/hunting/bear/drawing-statistics",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wildlife Conservation Order 第 III 章（PDF 2026-10-22 修订版：3.4 马鹿只限居民、3.101l 带角限制、3.113 Shiawassee 预约猎 8 月 15 日截止、3.203 熊季、3.205 非居民不能收费协助猎熊、3.308 春季火鸡 2 月 1 日截止）",
+        "url": "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/ChapterIII.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "MCL 324.43528（熊执照 $25、申请费 ≤$5、$15 熊参与执照）",
+        "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-324-43528",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Michigan DNR：Bear and elk hunt transfer program",
+        "url": "https://www.michigan.gov/dnr/things-to-do/hunting/elk/bear-and-elk-hunt-transfer-program",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "elk",
+    "status": "limited",
+    "access": [
+      "draw"
+    ],
+    "summaryZh": "**只限密歇根居民**：加权机会抽签（机会 = 以前累积的 + 1），每年 5 月 1 日–6 月 1 日 $5 申请，DNR 分配时段和单元（北下半岛的 EMU X、H、I）。2026 年 200 张（70 任意 + 130 无角），67,713 份申请。中签后付 $100、上培训课；用枪用弓都要穿橙色；打到后要做牛结核检测。非居民不能申请，Pure Michigan Hunt 中奖也不给马鹿。",
+    "seasonsZh": "2026 年（马鹿规则手册）：\n- **第 1 时段**：9 月 23 日–10 月 4 日（EMU X：任意 40、无角 60）\n- **第 2 时段**：12 月 1–15 日（「H and X」任意 10、无角 30；「I and X」任意 20、无角 40）",
+    "bagLimitZh": "- 每张执照 1 头（任意马鹿或无角）\n- 拿过无角执照 10 年、拿过任意马鹿执照终身不能再报",
+    "tagFees": [
+      {
+        "nameZh": "马鹿抽签申请（Elk Application，只限居民）",
+        "nameEn": "Elk Application",
+        "residentFee": 5,
+        "noteZh": "**只限密歇根居民**（WCO 3.4(1)）：每年 1 份，选「Bull or antlerless」「Bull only」或「Chance only」；不能选单元或时段。DNR 马鹿页面：「Elk application period: May 1 - June 1」。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "马鹿执照费（Elk Receipt，只限居民）",
+        "nameEn": "Elk Receipt",
+        "residentFee": 100,
+        "noteZh": "中签后付 $100（MCL 324.43529：「The fee for an elk hunting license is $100.00」），上完强制的马鹿猎人培训后 DNR 寄执照。",
+        "group": "tag",
+        "stage": "if-drawn"
+      }
+    ],
+    "zoneLayer": "elk-management-units",
+    "residentOnly": true,
+    "sources": [
+      {
+        "label": "Michigan DNR：2026 Michigan Elk Hunting Regulations Summary（只限居民、加权机会、2026 年 200 张执照、培训、橙色）",
+        "url": "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/LED/digests/2026-Elk-Hunting-Regs-Summary.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Michigan DNR：Elk hunting（「Elk application period: May 1 - June 1」）",
+        "url": "https://www.michigan.gov/dnr/things-to-do/hunting/elk",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Michigan DNR：Elk drawing statistics（2026 年：67,713 份申请、412,755 个机会、按机会数的中签表）",
+        "url": "https://www.michigan.gov/dnr/things-to-do/hunting/elk/drawing-statistics",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wildlife Conservation Order 第 III 章（PDF 2026-10-22 修订版：3.4 马鹿只限居民、3.101l 带角限制、3.113 Shiawassee 预约猎 8 月 15 日截止、3.203 熊季、3.205 非居民不能收费协助猎熊、3.308 春季火鸡 2 月 1 日截止）",
+        "url": "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/ChapterIII.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "MCL 324.43529（马鹿执照 $100）",
+        "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-324-43529",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "wild-turkey",
+    "status": "open",
+    "access": [
+      "draw",
+      "otc",
+      "auction-raffle"
+    ],
+    "summaryZh": "春季火鸡**随机抽签、居民非居民平等**：2027 年 1 月 1 日–2 月 1 日 $5 申请（0110 上半岛、0201 北下半岛、0302 / 0303 南下半岛），3 月 1 日出结果；**不想抽就直接买**：Hunt 0234（全州 5 月 1–31 日，ZZ 只限私有地）和 0301（ZZ 私有地 4 月 17 日–5 月 31 日）不限量，3 月 15 日起卖，剩余执照非居民也能买。秋季不抽签，8 月 15 日起买（$15，TMU M 限 2,200 张）。春秋都只能打 1 只（春季只打有胡须的），不能用诱饵，不用穿橙色，72 小时内上报。",
+    "seasonsZh": "2027 春季（春季火鸡规则手册）：\n- **0110**（M，上半岛）：4 月 17 日–5 月 31 日，6,000 张\n- **0201**（NN，北下半岛）：4 月 17–30 日，18,000 张\n- **0234**（全州）：5 月 1–31 日，不限量、不用申请\n- **0301**（ZZ 私有地）：4 月 17 日–5 月 31 日，不限量、不用申请\n- **0302** / **0303**（ZZ）：4 月 17–30 日 / 5 月 1–31 日，各 8,000 张\n- 2026 秋季（已结束）：TMU I（0401）和 TMU M（0402）9 月 15 日–11 月 14 日",
+    "bagLimitZh": "- 春季每人每年 1 张执照、1 只有胡须的火鸡\n- 秋季 1 张执照、1 只任意性别",
+    "tagFees": [
+      {
+        "nameZh": "春季火鸡抽签申请（Spring Turkey Application）",
+        "nameEn": "Spring Turkey Application",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "2027 年 **1 月 1 日–2 月 1 日**（WCO 3.308：「on or before February 1」），3 月 1 日出结果；第 1 志愿 + 可选第 2 志愿，可和 1 人组队；随机，居民和非居民平等；申请费不退。17 岁以上才要申请（10–16 岁直接买青少年执照）。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "春季火鸡执照（Spring Turkey License）",
+        "nameEn": "Spring Turkey License",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "抽中后买；Hunt 0234（全州 5 月 1–31 日）和 0301（ZZ 单元私有地）**不用申请**，2027 年 3 月 15 日上午 10 点起直接买；抽签剩余的执照没中的人 3 月 8 日起、所有人 3 月 15 日起买（非居民也行）。每人每年 1 张春季火鸡执照；居民 65 岁以上 $6。",
+        "group": "tag",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "秋季火鸡执照（Fall Turkey License）",
+        "nameEn": "Fall Turkey License",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "**不抽签**：8 月 15 日上午 10 点起直接买，每人每年 1 张、1 只任意性别；TMU I（下半岛，Monroe 县除外）不限量，TMU M（上半岛）限 2,200 张先到先得。居民 65 岁以上 $6。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "Pure Michigan Hunt 抽奖申请",
+        "nameEn": "Pure Michigan Hunt Application",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "$5 一份、**不限份数**；2026 年 1 月 1 日–12 月 31 日买的抽 2027 年的奖（2027 年 1 月抽 3 人），2027 年买的抽 2028 年。中奖得熊、无角鹿、春秋火鸡、基础执照和马鹿（**马鹿只给居民**）执照，外加一次预约水禽猎。是抽奖，不是可计算中签率的抽签。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "turkey-units",
+    "sources": [
+      {
+        "label": "Michigan DNR：2027 Michigan Spring Turkey Hunting Regulations Summary（申请期 2027 年 1 月 1 日–2 月 1 日，3 月 1 日出结果；hunt 0110 / 0201 / 0234 / 0301 / 0302 / 0303）",
+        "url": "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/LED/digests/2027_MI_spring_turkey_regs.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Michigan DNR：2026 Michigan Fall Turkey Hunting Regulations Summary（8 月 15 日起直接买，TMU I 不限量、TMU M 2,200 张）",
+        "url": "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/LED/digests/2026_fall_turkey_regs_summary.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Michigan DNR：Turkey hunting",
+        "url": "https://www.michigan.gov/dnr/things-to-do/hunting/turkey",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wildlife Conservation Order 第 III 章（PDF 2026-10-22 修订版：3.4 马鹿只限居民、3.101l 带角限制、3.113 Shiawassee 预约猎 8 月 15 日截止、3.203 熊季、3.205 非居民不能收费协助猎熊、3.308 春季火鸡 2 月 1 日截止）",
+        "url": "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/Orders/Wildlife-Conservation-Order/ChapterIII.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "MCL 324.43524（火鸡执照 $15）",
+        "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-324-43524",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "wild-pig",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "野猪（Russian boar）是入侵物种：「Russian boar can be hunted and trapped, year-round, statewide with a valid base license」；公有地上任何持有效狩猎执照或隐蔽携枪证（CPL）的人都能打，私有地要地主同意。DNR 请大家上报看到和打到的野猪。",
+    "seasonsZh": "- 全年、全州",
+    "bagLimitZh": "- 不限",
+    "sources": [
+      {
+        "label": "Michigan DNR：2026 Michigan Small Game Hunting Regulations Summary（「Rules apply through July 31, 2027」；季节和限额、基础执照、非居民 3 / 7 天执照、雉鸡执照、印花、Pure Michigan Hunt、受保护物种）",
+        "url": "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/LED/digests/small_game_regs_summary.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Michigan DNR：2026 Michigan Bear Hunting Regulations Summary（申请期 2026 年 5 月 1 日–6 月 1 日；配额和非居民上限、优先积分、诱饵、猎犬、登记）",
+        "url": "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/LED/digests/2026_bear_regs_summary.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "moose",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "驼鹿在密歇根是**受保护野生动物**（「Protected wildlife ... moose」），任何时候都不能打。",
+    "sources": [
+      {
+        "label": "Michigan DNR：2026 Michigan Small Game Hunting Regulations Summary（「Rules apply through July 31, 2027」；季节和限额、基础执照、非居民 3 / 7 天执照、雉鸡执照、印花、Pure Michigan Hunt、受保护物种）",
+        "url": "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/LED/digests/small_game_regs_summary.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "gray-wolf",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "灰狼没有猎季：不在州法的狩猎动物名单里，规则手册只提醒在狼活动区用猎犬时防止冲突、遇到冲突向 DNR 报告。",
+    "sources": [
+      {
+        "label": "Michigan DNR：2026 Michigan Small Game Hunting Regulations Summary（「Rules apply through July 31, 2027」；季节和限额、基础执照、非居民 3 / 7 天执照、雉鸡执照、印花、Pure Michigan Hunt、受保护物种）",
+        "url": "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/LED/digests/small_game_regs_summary.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Michigan DNR：2026 Michigan Furbearer Harvest Regulations Summary（2026-27 毛皮动物季、毛皮采收执照、居民 / 非居民限额、猎杀标签、登记）",
+        "url": "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/LED/digests/2026-Furbearer-Harvest-Regs-Summary.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "mountain-lion",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "美洲狮（cougar）是**受保护野生动物**，任何时候都不能打。",
+    "sources": [
+      {
+        "label": "Michigan DNR：2026 Michigan Small Game Hunting Regulations Summary（「Rules apply through July 31, 2027」；季节和限额、基础执照、非居民 3 / 7 天执照、雉鸡执照、印花、Pure Michigan Hunt、受保护物种）",
+        "url": "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/LED/digests/small_game_regs_summary.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "canada-lynx",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "加拿大猞猁（lynx）是**受保护野生动物**，任何时候都不能打。",
+    "sources": [
+      {
+        "label": "Michigan DNR：2026 Michigan Small Game Hunting Regulations Summary（「Rules apply through July 31, 2027」；季节和限额、基础执照、非居民 3 / 7 天执照、雉鸡执照、印花、Pure Michigan Hunt、受保护物种）",
+        "url": "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/LED/digests/small_game_regs_summary.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "wolverine",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "狼獾是**受保护野生动物**，任何时候都不能打。",
+    "sources": [
+      {
+        "label": "Michigan DNR：2026 Michigan Small Game Hunting Regulations Summary（「Rules apply through July 31, 2027」；季节和限额、基础执照、非居民 3 / 7 天执照、雉鸡执照、印花、Pure Michigan Hunt、受保护物种）",
+        "url": "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/LED/digests/small_game_regs_summary.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  }
+]

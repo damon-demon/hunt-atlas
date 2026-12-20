@@ -45,6 +45,8 @@ const STATIC_NOTE: Record<string, (h: Hunt) => string> = {
       : '鹿抽签只有 2024–2025 两年分档数据，没法回测；积分全州通用、可以随时换 DPA，按单个区拟合申请人流动不可靠，所以按今年的申请人分布不变来算。',
   IA: () =>
     'DNR 只公布了 2026 年一年的分档结果，没法回测；积分全州通用（各区、枪猎和弓猎共用一个积分），可以随时换区。只买分不申请的人不在 DNR 的统计里，他们以后申请时会把分数线推高，所以这个预测偏乐观。',
+  MI: () =>
+    'DNR 网页只公布了 2026 年一年的各机会档数据，没法回测。密歇根叫“机会”（chances），本站的“分” = 机会数 − 1（今年申请那一次不算）；没抽中的人每年都多一次机会，所以实际竞争会比“其他人不变”更激烈，预测偏乐观。',
 };
 
 function modelFor(h: Hunt, hist: History, residency: Residency, pool: Hunt[]): Forecast | undefined {
@@ -52,7 +54,8 @@ function modelFor(h: Hunt, hist: History, residency: Residency, pool: Hunt[]): F
   const key = pointKey(h);
   // Pool hunts this residency draws for (WY general licenses: residents buy them, nonresidents draw).
   const same = pool.filter((x) => accessFor(x, residency) === 'draw' && pointKey(x) === key && drawFor(x, residency));
-  if (STATIC_FIT[h.state] || STATIC_NOTE[h.state]) return cur && { kind: 'fit', m: staticModel() };
+  // The static forecast needs the per-level table (a published cutoff alone can't be carried forward).
+  if (STATIC_FIT[h.state] || STATIC_NOTE[h.state]) return cur && cur.tags !== undefined && (cur.byPoints?.length ?? 0) > 0 ? { kind: 'fit', m: staticModel() } : undefined;
   if (DRIFT_STATES.has(h.state)) {
     if (!cur) return undefined;
     // The hunt's own resident trend, shrunk toward similar hunts. Nonresidents are ranked in the same drawing but

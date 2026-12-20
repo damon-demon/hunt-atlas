@@ -116,7 +116,9 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, pool, 
                         ? `75% 按偏好分、25% 只在没有分也不买分的人里随机抽 · ${d.year} 年：不买分 ${pct(noPointsOdds(d), 1)}；买分进 0 分档 ${pct(rateAt(d, 0), 1)}，下一年有 1 分时 ${pct(rateAt(d, 1), 1)}`
                         : `偏好分抽签 · 按你的 ${points} 分 · ${d.year} 年这一档的中签率（有分的人不进 25% 随机池）`
                     : d.randomWeight
-                      ? `奖励积分抽签 · 按你的 ${points ?? 0} 分 · 用 ${d.year} 年各积分档申请人数按 DWR 规则推算（积分轮 + 随机轮）`
+                      ? d.preferenceShare === 0
+                        ? `加权随机抽签（机会数 = 积分 + 1）· 按你的 ${points ?? 0} 分 · 用 ${d.year} 年各积分档申请人数推算`
+                        : `奖励积分抽签 · 按你的 ${points ?? 0} 分 · 用 ${d.year} 年各积分档申请人数按 DWR 规则推算（积分轮 + 随机轮）`
                       : `按你的 ${points ?? 0} 分 · ${d.year} 年数据${d.minPointsDrawn !== undefined ? ` · 最低中签 ${d.minPointsDrawn} 分` : ''}`}
           </span>
         </div>

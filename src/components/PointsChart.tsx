@@ -12,7 +12,8 @@ export function PointsChart({ draw, myPoints }: { draw: DrawStats; myPoints?: nu
   if (data.length === 0) return null;
   const hasDrawn = data.some((r) => r.drawn !== undefined);
   // Bonus and weighted draws publish each level's draws from every round; elsewhere the count is the points round's.
-  const drawnLabel = draw.randomWeight ? '抽中（两轮合计）' : draw.weighting ? '抽中' : '积分轮抽中';
+  const allRandom = draw.randomWeight !== undefined && draw.preferenceShare === 0; // one weighted lottery (Michigan elk)
+  const drawnLabel = allRandom ? '抽中' : draw.randomWeight ? '抽中（两轮合计）' : draw.weighting ? '抽中' : '积分轮抽中';
   const p = myPoints ?? 0;
   const myRow = [...data].reverse().find((r) => r.points <= p)?.points;
   // A merged below-cutoff row (Wyoming "< 14") that spans your level isn't "ahead" of you: count it apart.
@@ -58,7 +59,9 @@ export function PointsChart({ draw, myPoints }: { draw: DrawStats; myPoints?: nu
       <p className="chart-sub">
         比你积分高的申请人：<b>{num(ahead)}</b>
         {lump && <>（另有 {num(lump.applicants)} 人不到 {lump.lumpBelow} 分，官方没公布细分）</>}
-        {pointsTags !== undefined && (
+        {allRandom && draw.tags !== undefined ? (
+          <> · {num(draw.tags)} 个名额全部加权随机抽（机会数 = 积分 + 1）</>
+        ) : pointsTags !== undefined && (
           <>
             {' '}
             · 积分轮名额 <b>{num(pointsTags)}</b>

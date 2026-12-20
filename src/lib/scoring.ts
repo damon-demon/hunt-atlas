@@ -94,8 +94,9 @@ export function estimateDrawOdds(hunt: Hunt, points: number | undefined, residen
   }
 
   if (d.minPointsDrawn !== undefined && p > d.minPointsDrawn) return 1;
-  // Pure preference queue with only the cutoff published (e.g. Wisconsin bobcat): an unpublished share of the cutoff level drew.
-  if (d.minPointsDrawn !== undefined && d.preferenceShare === 1 && p === d.minPointsDrawn) return undefined;
+  // Pure preference queue with only the cutoff published (e.g. Wisconsin bobcat, Michigan bear): nobody below it drew,
+  // an unpublished share of the cutoff level did.
+  if (d.minPointsDrawn !== undefined && d.preferenceShare === 1) return p < d.minPointsDrawn ? 0 : undefined;
   // Pure lottery with an official drawn count: that pool's realized rate. Where residents and nonresidents share one
   // drawing (only a cap on nonresidents, e.g. Idaho), `tags` is the hunt's total and would overstate a pool's odds.
   if (d.preferenceShare === undefined && d.drawn !== undefined && d.applicants) return clamp01(d.drawn / d.applicants);

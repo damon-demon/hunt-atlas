@@ -63,6 +63,12 @@ describe('estimateDrawOdds', () => {
     expect(estimateDrawOdds(h, 2)).toBeUndefined();
     expect(estimateDrawOdds(h, 1)).toBe(0);
   });
+  it('reads a published cutoff without applicant counts', () => {
+    const h: Hunt = { ...base, draw: { year: 2026, tags: 8, minPointsDrawn: 6, preferenceShare: 1 } };
+    expect(estimateDrawOdds(h, 7)).toBe(1);
+    expect(estimateDrawOdds(h, 6)).toBeUndefined();
+    expect(estimateDrawOdds(h, 5)).toBe(0);
+  });
   it('clamps ratio to 1', () => {
     const h: Hunt = { ...base, draw: { year: 2026, tags: 500, applicants: 100 } };
     expect(estimateDrawOdds(h, 0)).toBe(1);
