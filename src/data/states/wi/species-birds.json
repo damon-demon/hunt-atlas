@@ -1,0 +1,1045 @@
+[
+  {
+    "speciesId": "ducks",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "鸭分北鸭区、南鸭区和开阔水域区（Great Lakes 等离岸水域），9 月初有早季水鸭。非居民要小型猎物执照（$90，或 5 天 $60）、州水禽印花 $12、联邦印花和 HIP，**不用抽签**。只能用无铅弹、霰弹枪最多 3 发；DNR 州有地的掩体有搭建和标示规定，Great Lakes 和大湖泊的开阔水域掩体要离岸 500 英尺以上。Green Bay、Milwaukee Harbor 等处有 PCB / PFAS 食用建议。海番鸭、长尾鸭等海鸭没有单列规则，算在每天 6 只的总数里（「For species of ducks not listed ... the combined total with all other species may not exceed 6 ducks」）。天鹅全部受保护。",
+    "seasonsZh": "2026–27 年（规则手册）：\n- **早季水鸭**：9 月 1–9 日（每天 6 只）\n- **青少年水禽日**：9 月 19–20 日\n- **北鸭区**：9 月 26 日–11 月 24 日\n- **南鸭区**：10 月 3–11 日、10 月 17 日–12 月 6 日\n- **开阔水域区**：10 月 17 日–12 月 15 日",
+    "bagLimitZh": "- 每天 6 只鸭：绿头鸭 ≤4（母 ≤2）、黑鸭 2、针尾鸭 3、帆背潜鸭 2、红头潜鸭 2、林鸳鸯 3；斑背潜鸭按区和日期每天 1–2 只\n- 另外秋沙鸭每天 5 只（其中冠秋沙鸭 ≤2）\n- 持有上限为每日限额的 3 倍",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game Hunting License",
+        "residentFee": 18,
+        "nonresidentFee": 90,
+        "noteZh": "打小型猎物（松鼠、兔、雪鞋兔）、高地鸟（雉鸡还要印花）、候鸟（鸭雁还要印花和雁许可）、乌鸦和不受保护物种都要这张。**居民**用它也能打毛皮动物（郊狼、狐、浣熊、短尾猫）；**非居民打毛皮动物要另买非居民毛皮动物执照（$165）**。非居民首次购买（或过去 10 年没买过任何执照）价 **$44.75**；12 岁以下 $7；居民 12–17 岁 $9、65 岁以上 $9。有效期 4 月 1 日–次年 3 月 31 日。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物执照",
+        "nameEn": "Nonresident Small Game License (5-day)",
+        "nonresidentFee": 60,
+        "noteZh": "只给非居民，连续 5 天有效，可代替年度小型猎物执照（$90）；印花、雁许可照样要另买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "州水禽印花（Waterfowl Stamp）",
+        "nameEn": "Wisconsin Waterfowl Stamp",
+        "residentFee": 12,
+        "nonresidentFee": 12,
+        "noteZh": "打鸭、雁、黑雁要；16 岁以下、或只打骨顶、黑水鸡、秧鸡、哀鸽、丘鹬不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 30.5,
+        "nonresidentFee": 30.5,
+        "noteZh": "Go Wild 价格表：「$25 stamp fee, $4 fulfillment fee, and a $1.50 state processing fee」= $30.50（规则手册价格表印 $28.50）。16 岁以上打水禽要；纸质或电子印花都行。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（HIP Certification）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费；打任何候鸟（鸭、雁、骨顶、黑水鸡、秧鸡、沙锥、丘鹬、哀鸽）前在买执照时登记。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：2026-27 候鸟季和限额、水禽执照要求",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=8",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：候鸟狩猎规定（无铅弹、掩体、诱饵）、健康建议、高地鸟季",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=9",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：用狗、醒目服装、受保护物种、License Fees 价格表、猎人教育",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=1",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Nonresident licenses（非居民价格表、首次购买价、军人和学生）",
+        "url": "https://dnr.wisconsin.gov/GoWild/nonresident.html",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Waterfowl hunting",
+        "url": "https://dnr.wisconsin.gov/topic/hunt/waterfowl",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Harvest Information Program (HIP)",
+        "url": "https://dnr.wisconsin.gov/topic/hunt/hip",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-coot",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "骨顶和所在鸭区同季，每天 15 只；只要小型猎物执照和 HIP，**不用州和联邦印花**；必须用无铅弹。",
+    "seasonsZh": "- 与所打鸭区的鸭季相同",
+    "bagLimitZh": "- 每天 15 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game Hunting License",
+        "residentFee": 18,
+        "nonresidentFee": 90,
+        "noteZh": "打小型猎物（松鼠、兔、雪鞋兔）、高地鸟（雉鸡还要印花）、候鸟（鸭雁还要印花和雁许可）、乌鸦和不受保护物种都要这张。**居民**用它也能打毛皮动物（郊狼、狐、浣熊、短尾猫）；**非居民打毛皮动物要另买非居民毛皮动物执照（$165）**。非居民首次购买（或过去 10 年没买过任何执照）价 **$44.75**；12 岁以下 $7；居民 12–17 岁 $9、65 岁以上 $9。有效期 4 月 1 日–次年 3 月 31 日。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物执照",
+        "nameEn": "Nonresident Small Game License (5-day)",
+        "nonresidentFee": 60,
+        "noteZh": "只给非居民，连续 5 天有效，可代替年度小型猎物执照（$90）；印花、雁许可照样要另买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "HIP 候鸟登记（HIP Certification）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费；打任何候鸟（鸭、雁、骨顶、黑水鸡、秧鸡、沙锥、丘鹬、哀鸽）前在买执照时登记。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：2026-27 候鸟季和限额、水禽执照要求",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=8",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：候鸟狩猎规定（无铅弹、掩体、诱饵）、健康建议、高地鸟季",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=9",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "gallinules",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "黑水鸡（common gallinule）9 月 1 日–11 月 9 日，每天 15 只；小型猎物执照 + HIP，不用印花；必须用无铅弹。",
+    "seasonsZh": "- 9 月 1 日–11 月 9 日",
+    "bagLimitZh": "- 每天 15 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game Hunting License",
+        "residentFee": 18,
+        "nonresidentFee": 90,
+        "noteZh": "打小型猎物（松鼠、兔、雪鞋兔）、高地鸟（雉鸡还要印花）、候鸟（鸭雁还要印花和雁许可）、乌鸦和不受保护物种都要这张。**居民**用它也能打毛皮动物（郊狼、狐、浣熊、短尾猫）；**非居民打毛皮动物要另买非居民毛皮动物执照（$165）**。非居民首次购买（或过去 10 年没买过任何执照）价 **$44.75**；12 岁以下 $7；居民 12–17 岁 $9、65 岁以上 $9。有效期 4 月 1 日–次年 3 月 31 日。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物执照",
+        "nameEn": "Nonresident Small Game License (5-day)",
+        "nonresidentFee": 60,
+        "noteZh": "只给非居民，连续 5 天有效，可代替年度小型猎物执照（$90）；印花、雁许可照样要另买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "HIP 候鸟登记（HIP Certification）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费；打任何候鸟（鸭、雁、骨顶、黑水鸡、秧鸡、沙锥、丘鹬、哀鸽）前在买执照时登记。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：2026-27 候鸟季和限额、水禽执照要求",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=8",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：候鸟狩猎规定（无铅弹、掩体、诱饵）、健康建议、高地鸟季",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=9",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "geese",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "雁分北区、南区和密西西比河区，另有 9 月 1–15 日早季。打**加拿大雁**除了小型猎物执照、州水禽印花、联邦印花和 HIP，还要当季的加拿大雁许可（早季 $3、常规季全州 $3，即买即发、不抽签）。白色雁（雪雁、罗斯雁）每天 20 只，白额雁 1 只。只能用无铅弹。",
+    "seasonsZh": "2026–27 年（规则手册）：\n- **早季**：9 月 1–15 日（加拿大雁 5 只、光雁 20 只）\n- **北雁区**：9 月 16 日–12 月 16 日\n- **南雁区**：9 月 16 日–10 月 11 日、10 月 17 日–12 月 6 日、12 月 19 日–2027 年 1 月 2 日\n- **密西西比河区**：10 月 3–11 日、10 月 17 日–2027 年 1 月 5 日",
+    "bagLimitZh": "- 常规季每天：加拿大雁 3 只（南区节日段 12 月 19 日–1 月 2 日为 5 只）、白色雁（雪雁 / 蓝雁、罗斯雁）20 只、黑雁 1 只、白额雁 1 只\n- 持有上限为每日限额的 3 倍",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game Hunting License",
+        "residentFee": 18,
+        "nonresidentFee": 90,
+        "noteZh": "打小型猎物（松鼠、兔、雪鞋兔）、高地鸟（雉鸡还要印花）、候鸟（鸭雁还要印花和雁许可）、乌鸦和不受保护物种都要这张。**居民**用它也能打毛皮动物（郊狼、狐、浣熊、短尾猫）；**非居民打毛皮动物要另买非居民毛皮动物执照（$165）**。非居民首次购买（或过去 10 年没买过任何执照）价 **$44.75**；12 岁以下 $7；居民 12–17 岁 $9、65 岁以上 $9。有效期 4 月 1 日–次年 3 月 31 日。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物执照",
+        "nameEn": "Nonresident Small Game License (5-day)",
+        "nonresidentFee": 60,
+        "noteZh": "只给非居民，连续 5 天有效，可代替年度小型猎物执照（$90）；印花、雁许可照样要另买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "州水禽印花（Waterfowl Stamp）",
+        "nameEn": "Wisconsin Waterfowl Stamp",
+        "residentFee": 12,
+        "nonresidentFee": 12,
+        "noteZh": "打鸭、雁、黑雁要；16 岁以下、或只打骨顶、黑水鸡、秧鸡、哀鸽、丘鹬不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 30.5,
+        "nonresidentFee": 30.5,
+        "noteZh": "Go Wild 价格表：「$25 stamp fee, $4 fulfillment fee, and a $1.50 state processing fee」= $30.50（规则手册价格表印 $28.50）。16 岁以上打水禽要；纸质或电子印花都行。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（HIP Certification）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费；打任何候鸟（鸭、雁、骨顶、黑水鸡、秧鸡、沙锥、丘鹬、哀鸽）前在买执照时登记。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "加拿大雁许可（Canada Goose Permit，早季 / 常规季）",
+        "nameEn": "Early Goose Permit / Regular Statewide Goose Permit",
+        "residentFee": 3,
+        "nonresidentFee": 3,
+        "noteZh": "打加拿大雁要：早季（9 月 1–15 日）一张 $3，常规季（全州）一张 $3，按季分别买；申请即发、不抽签。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "goose-zones",
+    "sources": [
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：2026-27 候鸟季和限额、水禽执照要求",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=8",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：候鸟狩猎规定（无铅弹、掩体、诱饵）、健康建议、高地鸟季",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=9",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：用狗、醒目服装、受保护物种、License Fees 价格表、猎人教育",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=1",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Nonresident licenses（非居民价格表、首次购买价、军人和学生）",
+        "url": "https://dnr.wisconsin.gov/GoWild/nonresident.html",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Waterfowl hunting",
+        "url": "https://dnr.wisconsin.gov/topic/hunt/waterfowl",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "brant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "黑雁在各雁区常规季每天 1 只；要小型猎物执照、州水禽印花、联邦印花和 HIP（不用加拿大雁许可）。",
+    "seasonsZh": "- 与常规雁季相同（北区 9 月 16 日–12 月 16 日等）",
+    "bagLimitZh": "- 每天 1 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game Hunting License",
+        "residentFee": 18,
+        "nonresidentFee": 90,
+        "noteZh": "打小型猎物（松鼠、兔、雪鞋兔）、高地鸟（雉鸡还要印花）、候鸟（鸭雁还要印花和雁许可）、乌鸦和不受保护物种都要这张。**居民**用它也能打毛皮动物（郊狼、狐、浣熊、短尾猫）；**非居民打毛皮动物要另买非居民毛皮动物执照（$165）**。非居民首次购买（或过去 10 年没买过任何执照）价 **$44.75**；12 岁以下 $7；居民 12–17 岁 $9、65 岁以上 $9。有效期 4 月 1 日–次年 3 月 31 日。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物执照",
+        "nameEn": "Nonresident Small Game License (5-day)",
+        "nonresidentFee": 60,
+        "noteZh": "只给非居民，连续 5 天有效，可代替年度小型猎物执照（$90）；印花、雁许可照样要另买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "州水禽印花（Waterfowl Stamp）",
+        "nameEn": "Wisconsin Waterfowl Stamp",
+        "residentFee": 12,
+        "nonresidentFee": 12,
+        "noteZh": "打鸭、雁、黑雁要；16 岁以下、或只打骨顶、黑水鸡、秧鸡、哀鸽、丘鹬不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 30.5,
+        "nonresidentFee": 30.5,
+        "noteZh": "Go Wild 价格表：「$25 stamp fee, $4 fulfillment fee, and a $1.50 state processing fee」= $30.50（规则手册价格表印 $28.50）。16 岁以上打水禽要；纸质或电子印花都行。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（HIP Certification）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费；打任何候鸟（鸭、雁、骨顶、黑水鸡、秧鸡、沙锥、丘鹬、哀鸽）前在买执照时登记。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：2026-27 候鸟季和限额、水禽执照要求",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=8",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "snow-goose",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "雪雁（含蓝雁）和罗斯雁合称「白色雁」：早季（9 月 1–15 日）和常规雁季每天 20 只；要小型猎物执照、两种印花和 HIP，不用加拿大雁许可。规则手册没有春季光雁保护令。",
+    "seasonsZh": "- 早季 9 月 1–15 日\n- 常规雁季（各雁区）",
+    "bagLimitZh": "- 每天 20 只白色雁（与罗斯雁合计）",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game Hunting License",
+        "residentFee": 18,
+        "nonresidentFee": 90,
+        "noteZh": "打小型猎物（松鼠、兔、雪鞋兔）、高地鸟（雉鸡还要印花）、候鸟（鸭雁还要印花和雁许可）、乌鸦和不受保护物种都要这张。**居民**用它也能打毛皮动物（郊狼、狐、浣熊、短尾猫）；**非居民打毛皮动物要另买非居民毛皮动物执照（$165）**。非居民首次购买（或过去 10 年没买过任何执照）价 **$44.75**；12 岁以下 $7；居民 12–17 岁 $9、65 岁以上 $9。有效期 4 月 1 日–次年 3 月 31 日。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物执照",
+        "nameEn": "Nonresident Small Game License (5-day)",
+        "nonresidentFee": 60,
+        "noteZh": "只给非居民，连续 5 天有效，可代替年度小型猎物执照（$90）；印花、雁许可照样要另买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "州水禽印花（Waterfowl Stamp）",
+        "nameEn": "Wisconsin Waterfowl Stamp",
+        "residentFee": 12,
+        "nonresidentFee": 12,
+        "noteZh": "打鸭、雁、黑雁要；16 岁以下、或只打骨顶、黑水鸡、秧鸡、哀鸽、丘鹬不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 30.5,
+        "nonresidentFee": 30.5,
+        "noteZh": "Go Wild 价格表：「$25 stamp fee, $4 fulfillment fee, and a $1.50 state processing fee」= $30.50（规则手册价格表印 $28.50）。16 岁以上打水禽要；纸质或电子印花都行。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（HIP Certification）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费；打任何候鸟（鸭、雁、骨顶、黑水鸡、秧鸡、沙锥、丘鹬、哀鸽）前在买执照时登记。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：2026-27 候鸟季和限额、水禽执照要求",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=8",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "rosss-goose",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "罗斯雁和雪雁合计每天 20 只（早季和常规雁季）；要小型猎物执照、两种印花和 HIP。",
+    "seasonsZh": "- 早季 9 月 1–15 日\n- 常规雁季（各雁区）",
+    "bagLimitZh": "- 与雪雁合计每天 20 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game Hunting License",
+        "residentFee": 18,
+        "nonresidentFee": 90,
+        "noteZh": "打小型猎物（松鼠、兔、雪鞋兔）、高地鸟（雉鸡还要印花）、候鸟（鸭雁还要印花和雁许可）、乌鸦和不受保护物种都要这张。**居民**用它也能打毛皮动物（郊狼、狐、浣熊、短尾猫）；**非居民打毛皮动物要另买非居民毛皮动物执照（$165）**。非居民首次购买（或过去 10 年没买过任何执照）价 **$44.75**；12 岁以下 $7；居民 12–17 岁 $9、65 岁以上 $9。有效期 4 月 1 日–次年 3 月 31 日。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物执照",
+        "nameEn": "Nonresident Small Game License (5-day)",
+        "nonresidentFee": 60,
+        "noteZh": "只给非居民，连续 5 天有效，可代替年度小型猎物执照（$90）；印花、雁许可照样要另买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "州水禽印花（Waterfowl Stamp）",
+        "nameEn": "Wisconsin Waterfowl Stamp",
+        "residentFee": 12,
+        "nonresidentFee": 12,
+        "noteZh": "打鸭、雁、黑雁要；16 岁以下、或只打骨顶、黑水鸡、秧鸡、哀鸽、丘鹬不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 30.5,
+        "nonresidentFee": 30.5,
+        "noteZh": "Go Wild 价格表：「$25 stamp fee, $4 fulfillment fee, and a $1.50 state processing fee」= $30.50（规则手册价格表印 $28.50）。16 岁以上打水禽要；纸质或电子印花都行。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（HIP Certification）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费；打任何候鸟（鸭、雁、骨顶、黑水鸡、秧鸡、沙锥、丘鹬、哀鸽）前在买执照时登记。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：2026-27 候鸟季和限额、水禽执照要求",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=8",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "mourning-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "哀鸽 9 月 1 日–11 月 29 日，每天 15 只；小型猎物执照 + HIP，不用印花。**在 DNR 管理的土地上只能用无铅弹**；可以在经正常农业操作或食物地上打，不能撒饵。",
+    "seasonsZh": "- 9 月 1 日–11 月 29 日",
+    "bagLimitZh": "- 每天 15 只，持有 45 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game Hunting License",
+        "residentFee": 18,
+        "nonresidentFee": 90,
+        "noteZh": "打小型猎物（松鼠、兔、雪鞋兔）、高地鸟（雉鸡还要印花）、候鸟（鸭雁还要印花和雁许可）、乌鸦和不受保护物种都要这张。**居民**用它也能打毛皮动物（郊狼、狐、浣熊、短尾猫）；**非居民打毛皮动物要另买非居民毛皮动物执照（$165）**。非居民首次购买（或过去 10 年没买过任何执照）价 **$44.75**；12 岁以下 $7；居民 12–17 岁 $9、65 岁以上 $9。有效期 4 月 1 日–次年 3 月 31 日。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物执照",
+        "nameEn": "Nonresident Small Game License (5-day)",
+        "nonresidentFee": 60,
+        "noteZh": "只给非居民，连续 5 天有效，可代替年度小型猎物执照（$90）；印花、雁许可照样要另买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "HIP 候鸟登记（HIP Certification）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费；打任何候鸟（鸭、雁、骨顶、黑水鸡、秧鸡、沙锥、丘鹬、哀鸽）前在买执照时登记。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：2026-27 候鸟季和限额、水禽执照要求",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=8",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：候鸟狩猎规定（无铅弹、掩体、诱饵）、健康建议、高地鸟季",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=9",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "eurasian-collared-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "欧亚斑鸠在威斯康星属于**不受保护物种**（NR 10.04）：全年、不限量、没有射猎时间限制，但要小型猎物执照（或诱捕执照）。",
+    "seasonsZh": "- 全年",
+    "bagLimitZh": "- 不限",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game Hunting License",
+        "residentFee": 18,
+        "nonresidentFee": 90,
+        "noteZh": "打小型猎物（松鼠、兔、雪鞋兔）、高地鸟（雉鸡还要印花）、候鸟（鸭雁还要印花和雁许可）、乌鸦和不受保护物种都要这张。**居民**用它也能打毛皮动物（郊狼、狐、浣熊、短尾猫）；**非居民打毛皮动物要另买非居民毛皮动物执照（$165）**。非居民首次购买（或过去 10 年没买过任何执照）价 **$44.75**；12 岁以下 $7；居民 12–17 岁 $9、65 岁以上 $9。有效期 4 月 1 日–次年 3 月 31 日。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wis. Admin. Code ch. NR 10 Game and Hunting（Register June 2026 No. 846：熊、短尾猫 / 渔貂 / 水獭、火鸡、尖尾松鸡、受保护和不受保护物种）",
+        "url": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/10",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：不受保护物种、毛皮动物狩猎季和执照要求、短尾猫",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=11",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-woodcock",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "丘鹬 9 月 19 日–11 月 2 日，每天 3 只；小型猎物执照 + HIP，不用印花。适合丘鹬和披肩榛鸡的林地可用 DNR 的 FFLIGHT 地图找。",
+    "seasonsZh": "- 9 月 19 日–11 月 2 日",
+    "bagLimitZh": "- 每天 3 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game Hunting License",
+        "residentFee": 18,
+        "nonresidentFee": 90,
+        "noteZh": "打小型猎物（松鼠、兔、雪鞋兔）、高地鸟（雉鸡还要印花）、候鸟（鸭雁还要印花和雁许可）、乌鸦和不受保护物种都要这张。**居民**用它也能打毛皮动物（郊狼、狐、浣熊、短尾猫）；**非居民打毛皮动物要另买非居民毛皮动物执照（$165）**。非居民首次购买（或过去 10 年没买过任何执照）价 **$44.75**；12 岁以下 $7；居民 12–17 岁 $9、65 岁以上 $9。有效期 4 月 1 日–次年 3 月 31 日。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物执照",
+        "nameEn": "Nonresident Small Game License (5-day)",
+        "nonresidentFee": 60,
+        "noteZh": "只给非居民，连续 5 天有效，可代替年度小型猎物执照（$90）；印花、雁许可照样要另买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "HIP 候鸟登记（HIP Certification）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费；打任何候鸟（鸭、雁、骨顶、黑水鸡、秧鸡、沙锥、丘鹬、哀鸽）前在买执照时登记。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：2026-27 候鸟季和限额、水禽执照要求",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=8",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：马鹿季；州立公园、私有开放土地（MFL / FCL / VPA / THAP）、联邦土地、Fort McCoy、县有林、部落土地",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=12",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "wilsons-snipe",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "沙锥 9 月 1 日–11 月 9 日，每天 8 只；小型猎物执照 + HIP；必须用无铅弹。",
+    "seasonsZh": "- 9 月 1 日–11 月 9 日",
+    "bagLimitZh": "- 每天 8 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game Hunting License",
+        "residentFee": 18,
+        "nonresidentFee": 90,
+        "noteZh": "打小型猎物（松鼠、兔、雪鞋兔）、高地鸟（雉鸡还要印花）、候鸟（鸭雁还要印花和雁许可）、乌鸦和不受保护物种都要这张。**居民**用它也能打毛皮动物（郊狼、狐、浣熊、短尾猫）；**非居民打毛皮动物要另买非居民毛皮动物执照（$165）**。非居民首次购买（或过去 10 年没买过任何执照）价 **$44.75**；12 岁以下 $7；居民 12–17 岁 $9、65 岁以上 $9。有效期 4 月 1 日–次年 3 月 31 日。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物执照",
+        "nameEn": "Nonresident Small Game License (5-day)",
+        "nonresidentFee": 60,
+        "noteZh": "只给非居民，连续 5 天有效，可代替年度小型猎物执照（$90）；印花、雁许可照样要另买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "HIP 候鸟登记（HIP Certification）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费；打任何候鸟（鸭、雁、骨顶、黑水鸡、秧鸡、沙锥、丘鹬、哀鸽）前在买执照时登记。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：2026-27 候鸟季和限额、水禽执照要求",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=8",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：候鸟狩猎规定（无铅弹、掩体、诱饵）、健康建议、高地鸟季",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=9",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "rails",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "秧鸡（弗吉尼亚秧鸡和黑脸田鸡 sora）9 月 1 日–11 月 9 日，合计每天 25 只；小型猎物执照 + HIP；必须用无铅弹。",
+    "seasonsZh": "- 9 月 1 日–11 月 9 日",
+    "bagLimitZh": "- 弗吉尼亚秧鸡和 sora 合计每天 25 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game Hunting License",
+        "residentFee": 18,
+        "nonresidentFee": 90,
+        "noteZh": "打小型猎物（松鼠、兔、雪鞋兔）、高地鸟（雉鸡还要印花）、候鸟（鸭雁还要印花和雁许可）、乌鸦和不受保护物种都要这张。**居民**用它也能打毛皮动物（郊狼、狐、浣熊、短尾猫）；**非居民打毛皮动物要另买非居民毛皮动物执照（$165）**。非居民首次购买（或过去 10 年没买过任何执照）价 **$44.75**；12 岁以下 $7；居民 12–17 岁 $9、65 岁以上 $9。有效期 4 月 1 日–次年 3 月 31 日。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物执照",
+        "nameEn": "Nonresident Small Game License (5-day)",
+        "nonresidentFee": 60,
+        "noteZh": "只给非居民，连续 5 天有效，可代替年度小型猎物执照（$90）；印花、雁许可照样要另买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "HIP 候鸟登记（HIP Certification）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费；打任何候鸟（鸭、雁、骨顶、黑水鸡、秧鸡、沙锥、丘鹬、哀鸽）前在买执照时登记。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：2026-27 候鸟季和限额、水禽执照要求",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=8",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：候鸟狩猎规定（无铅弹、掩体、诱饵）、健康建议、高地鸟季",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=9",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-crow",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "乌鸦 2026 年 11 月 21 日–2027 年 3 月 24 日，每天 15 只，要小型猎物执照。造成损害时私人土地上季外也可处理（要用无铅弹）。",
+    "seasonsZh": "- 11 月 21 日–2027 年 3 月 24 日",
+    "bagLimitZh": "- 每天 15 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game Hunting License",
+        "residentFee": 18,
+        "nonresidentFee": 90,
+        "noteZh": "打小型猎物（松鼠、兔、雪鞋兔）、高地鸟（雉鸡还要印花）、候鸟（鸭雁还要印花和雁许可）、乌鸦和不受保护物种都要这张。**居民**用它也能打毛皮动物（郊狼、狐、浣熊、短尾猫）；**非居民打毛皮动物要另买非居民毛皮动物执照（$165）**。非居民首次购买（或过去 10 年没买过任何执照）价 **$44.75**；12 岁以下 $7；居民 12–17 岁 $9、65 岁以上 $9。有效期 4 月 1 日–次年 3 月 31 日。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物执照",
+        "nameEn": "Nonresident Small Game License (5-day)",
+        "nonresidentFee": 60,
+        "noteZh": "只给非居民，连续 5 天有效，可代替年度小型猎物执照（$90）；印花、雁许可照样要另买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：候鸟狩猎规定（无铅弹、掩体、诱饵）、健康建议、高地鸟季",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=9",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：居民资格、抽签申请截止（Permit Application Deadlines）、转让、土地主例外",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=2",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "ring-necked-pheasant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "雉鸡全州 10 月 17 日（9 点开始）–2027 年 1 月 3 日；非居民要小型猎物执照（$90）+ 雉鸡印花（$10）。DNR 在不少野生动物区放养雉鸡（地图显示 DNR 2026 年的放养地块，也可用 FFLIGHT 查）；部分 DNR 地块 10 月到 11 月 3 日工作日中午收枪，「hen and rooster」区可以打母鸡。运输时要留头或一只完整的翅膀。",
+    "seasonsZh": "- 10 月 17 日（9 点）–2027 年 1 月 3 日（全州）",
+    "bagLimitZh": "- 开猎周末每天 1 只公鸡，之后每天 2 只公鸡\n- 「hen and rooster」区：开猎周末每天 1 只、之后 2 只（公母都可）\n- 持有上限为每日限额的 3 倍",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game Hunting License",
+        "residentFee": 18,
+        "nonresidentFee": 90,
+        "noteZh": "打小型猎物（松鼠、兔、雪鞋兔）、高地鸟（雉鸡还要印花）、候鸟（鸭雁还要印花和雁许可）、乌鸦和不受保护物种都要这张。**居民**用它也能打毛皮动物（郊狼、狐、浣熊、短尾猫）；**非居民打毛皮动物要另买非居民毛皮动物执照（$165）**。非居民首次购买（或过去 10 年没买过任何执照）价 **$44.75**；12 岁以下 $7；居民 12–17 岁 $9、65 岁以上 $9。有效期 4 月 1 日–次年 3 月 31 日。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物执照",
+        "nameEn": "Nonresident Small Game License (5-day)",
+        "nonresidentFee": 60,
+        "noteZh": "只给非居民，连续 5 天有效，可代替年度小型猎物执照（$90）；印花、雁许可照样要另买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "雉鸡印花（Pheasant Stamp）",
+        "nameEn": "Pheasant Stamp",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "打雉鸡要；12 岁以下 / 带教 $4.50。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "pheasant-stocked-properties",
+    "sources": [
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：候鸟狩猎规定（无铅弹、掩体、诱饵）、健康建议、高地鸟季",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=9",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：雉鸡规定、小型猎物季和限额",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=10",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：用狗、醒目服装、受保护物种、License Fees 价格表、猎人教育",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=1",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Small game hunting",
+        "url": "https://dnr.wisconsin.gov/topic/hunt/smgame",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "ruffed-grouse",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "披肩榛鸡分 A、B 两个区：A 区 9 月 12 日–2027 年 1 月 3 日每天 5 只，B 区 10 月 17 日–12 月 8 日每天 2 只；要小型猎物执照。云杉松鸡受保护，不要误打。",
+    "seasonsZh": "- A 区：9 月 12 日–2027 年 1 月 3 日\n- B 区：10 月 17 日–12 月 8 日",
+    "bagLimitZh": "- A 区每天 5 只，B 区每天 2 只\n- 持有上限为每日限额的 3 倍",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game Hunting License",
+        "residentFee": 18,
+        "nonresidentFee": 90,
+        "noteZh": "打小型猎物（松鼠、兔、雪鞋兔）、高地鸟（雉鸡还要印花）、候鸟（鸭雁还要印花和雁许可）、乌鸦和不受保护物种都要这张。**居民**用它也能打毛皮动物（郊狼、狐、浣熊、短尾猫）；**非居民打毛皮动物要另买非居民毛皮动物执照（$165）**。非居民首次购买（或过去 10 年没买过任何执照）价 **$44.75**；12 岁以下 $7；居民 12–17 岁 $9、65 岁以上 $9。有效期 4 月 1 日–次年 3 月 31 日。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物执照",
+        "nameEn": "Nonresident Small Game License (5-day)",
+        "nonresidentFee": 60,
+        "noteZh": "只给非居民，连续 5 天有效，可代替年度小型猎物执照（$90）；印花、雁许可照样要另买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "ruffed-grouse-zones",
+    "sources": [
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：候鸟狩猎规定（无铅弹、掩体、诱饵）、健康建议、高地鸟季",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=9",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：雉鸡规定、小型猎物季和限额",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=10",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "gray-partridge",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "灰山鹑（Hungarian partridge）10 月 17 日（9 点）–2027 年 1 月 3 日，每天 3 只，**Clark、Marathon、Taylor 三县关闭**；要小型猎物执照。",
+    "seasonsZh": "- 10 月 17 日（9 点）–2027 年 1 月 3 日（Clark、Marathon、Taylor 县不开）",
+    "bagLimitZh": "- 每天 3 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game Hunting License",
+        "residentFee": 18,
+        "nonresidentFee": 90,
+        "noteZh": "打小型猎物（松鼠、兔、雪鞋兔）、高地鸟（雉鸡还要印花）、候鸟（鸭雁还要印花和雁许可）、乌鸦和不受保护物种都要这张。**居民**用它也能打毛皮动物（郊狼、狐、浣熊、短尾猫）；**非居民打毛皮动物要另买非居民毛皮动物执照（$165）**。非居民首次购买（或过去 10 年没买过任何执照）价 **$44.75**；12 岁以下 $7；居民 12–17 岁 $9、65 岁以上 $9。有效期 4 月 1 日–次年 3 月 31 日。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物执照",
+        "nameEn": "Nonresident Small Game License (5-day)",
+        "nonresidentFee": 60,
+        "noteZh": "只给非居民，连续 5 天有效，可代替年度小型猎物执照（$90）；印花、雁许可照样要另买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：候鸟狩猎规定（无铅弹、掩体、诱饵）、健康建议、高地鸟季",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=9",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "bobwhite-quail",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "山齿鹑 10 月 17 日（9 点）–12 月 9 日，每天 5 只；要小型猎物执照。",
+    "seasonsZh": "- 10 月 17 日（9 点）–12 月 9 日",
+    "bagLimitZh": "- 每天 5 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game Hunting License",
+        "residentFee": 18,
+        "nonresidentFee": 90,
+        "noteZh": "打小型猎物（松鼠、兔、雪鞋兔）、高地鸟（雉鸡还要印花）、候鸟（鸭雁还要印花和雁许可）、乌鸦和不受保护物种都要这张。**居民**用它也能打毛皮动物（郊狼、狐、浣熊、短尾猫）；**非居民打毛皮动物要另买非居民毛皮动物执照（$165）**。非居民首次购买（或过去 10 年没买过任何执照）价 **$44.75**；12 岁以下 $7；居民 12–17 岁 $9、65 岁以上 $9。有效期 4 月 1 日–次年 3 月 31 日。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物执照",
+        "nameEn": "Nonresident Small Game License (5-day)",
+        "nonresidentFee": 60,
+        "noteZh": "只给非居民，连续 5 天有效，可代替年度小型猎物执照（$90）；印花、雁许可照样要另买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：候鸟狩猎规定（无铅弹、掩体、诱饵）、健康建议、高地鸟季",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=9",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "sharp-tailed-grouse",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "尖尾松鸡**2026 年没有季节**（规则手册：「*No season in 2026」）。有季节时要抽许可（$3，8 月 1 日截止，按 29.192 累积优先），每张许可配 1 个胴体标签。",
+    "sources": [
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：候鸟狩猎规定（无铅弹、掩体、诱饵）、健康建议、高地鸟季",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=9",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：居民资格、抽签申请截止（Permit Application Deadlines）、转让、土地主例外",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=2",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wis. Admin. Code ch. NR 10 Game and Hunting（Register June 2026 No. 846：熊、短尾猫 / 渔貂 / 水獭、火鸡、尖尾松鸡、受保护和不受保护物种）",
+        "url": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/10",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "spruce-grouse",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "云杉松鸡在威斯康星是**受威胁物种**（NR 27），禁止猎取；在北部林区打披肩榛鸡时注意分辨。",
+    "sources": [
+      {
+        "label": "Wis. Admin. Code ch. NR 27 Endangered and threatened species（美洲貂濒危；云杉松鸡、大草原松鸡受威胁）",
+        "url": "https://docs.legis.wisconsin.gov/document/administrativecode/ch.%20NR%2027.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "greater-prairie-chicken",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "大草原松鸡在威斯康星是**受威胁物种**（NR 27），禁止猎取。",
+    "sources": [
+      {
+        "label": "Wis. Admin. Code ch. NR 27 Endangered and threatened species（美洲貂濒危；云杉松鸡、大草原松鸡受威胁）",
+        "url": "https://docs.legis.wisconsin.gov/document/administrativecode/ch.%20NR%2027.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "sandhill-crane",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "威斯康星**没有沙丘鹤狩猎季**（规则手册的候鸟季表里没有），没有季节的野鸟都受保护。",
+    "sources": [
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：2026-27 候鸟季和限额、水禽执照要求",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=8",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wis. Admin. Code ch. NR 10 Game and Hunting（Register June 2026 No. 846：熊、短尾猫 / 渔貂 / 水獭、火鸡、尖尾松鸡、受保护和不受保护物种）",
+        "url": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/10",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "tundra-swan",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "威斯康星**没有天鹅狩猎季**，天鹅全部受保护。",
+    "sources": [
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：2026-27 候鸟季和限额、水禽执照要求",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=8",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wis. Admin. Code ch. NR 10 Game and Hunting（Register June 2026 No. 846：熊、短尾猫 / 渔貂 / 水獭、火鸡、尖尾松鸡、受保护和不受保护物种）",
+        "url": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/10",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  }
+]

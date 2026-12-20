@@ -90,7 +90,9 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, pool, 
               : !d
                 ? split ? `没有${who}的抽签数据` : '暂无抽签数据'
                 : s.raw.odds === undefined
-                  ? `${d.year} 年${d.applicants === 0 ? `没有${who}首选申请人` : '数据不全'}，无法估算`
+                  ? d.minPointsDrawn !== undefined && (points ?? 0) === d.minPointsDrawn
+                    ? `${d.year} 年最低 ${d.minPointsDrawn} 分中签：正好 ${d.minPointsDrawn} 分的人中了一部分，没公布比例；多 1 分就稳中`
+                    : `${d.year} 年${d.applicants === 0 ? `没有${who}首选申请人` : '数据不全'}，无法估算`
                   : d.tags === 0
                     ? `${d.year} 年${who} ${num(d.applicants)} 人首选申请，没有人中签`
                 : weighted

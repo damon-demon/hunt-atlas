@@ -1,0 +1,476 @@
+[
+  {
+    "speciesId": "whitetail-deer",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "白尾鹿遍布全州，**不用抽签**：非居民枪猎鹿、弓猎或十字弓执照各 $200（首次购买或 10 年没买过 $99.75），随时网上或代理处买。每张执照附 1 个全州通用的带角鹿授权，Farmland 区按所选 DMU 另附 1–5 个无角授权；还可以买奖励无角授权（非居民 $20，2026 年 8 月 17 日起按区开卖，每人每天 1 个，只在所选 DMU 和公有 / 私有土地类型有效）。枪季 11 月 21–29 日接前装枪季到 12 月 9 日，弓猎 9 月 12 日–1 月 3 日。枪猎鹿季可以组队（替同组的人打）。多数县因 CWD **禁止诱饵和投喂**，打猎期间要穿 50% 橙色或荧光粉色；打到后第二天 17 点前 GameReg 登记。部落 DMU 不对非部落猎人发无角授权。",
+    "seasonsZh": "2026–27 年（全州；规则手册「2026 Deer Hunting Seasons」）：\n- **弓猎 / 十字弓**：9 月 12 日–2027 年 1 月 3 日（都市分区和延长弓猎 DMU 到 1 月 31 日）\n- **残障猎人枪猎**：10 月 3–11 日（参加的地块）\n- **青少年和残障枪猎**：10 月 10–11 日\n- **枪猎**：11 月 21–29 日（都市分区到 12 月 9 日）\n- **前装枪**：11 月 30 日–12 月 9 日\n- **全州无角鹿季**：12 月 10–13 日\n- **节日无角鹿猎**：12 月 24 日–2027 年 1 月 1 日（部分 Farmland Zone 2 县）",
+    "bagLimitZh": "- 每个**未用的**收获授权 1 头：带角鹿授权全州通用（弓猎带角鹿授权只能用弓 / 十字弓），无角授权只在所选的区、DMU 和土地类型（公有 / 私有）有效\n- 带角鹿 = 至少一只角 3 英寸以上；无角鹿季和节日猎只能打无角鹿\n- 17 岁及以下每张枪猎 / 弓猎执照另附 1 个全州通用的青少年无角授权\n- 全白（白化）鹿禁猎",
+    "tagFees": [
+      {
+        "nameZh": "枪猎鹿执照（Gun Deer License）",
+        "nameEn": "Gun Deer License",
+        "residentFee": 24,
+        "nonresidentFee": 200,
+        "noteZh": "用枪（含前装枪、气枪）打鹿；附 1 个全州通用的带角鹿收获授权，在 Farmland 区按所选 DMU 另附 1–5 个无角鹿授权（按 DMU 和公有 / 私有土地类型）。**不用抽签，随时买**。非居民首次购买（或 10 年没买过）价 **$99.75**；12 岁以下 $7；非居民 12–17 岁买 Junior Sports（$36）。枪季期间也可用弓或十字弓。",
+        "group": "tag",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "弓猎鹿执照（Archery License）",
+        "nameEn": "Archery License",
+        "residentFee": 24,
+        "nonresidentFee": 200,
+        "noteZh": "只能用弓（「A crossbow is not legal to hunt under the authority of an archery license」）；附 1 个全州弓猎带角鹿授权 + 所选 DMU 的 Farmland 无角授权。非居民首次购买价 $99.75。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "十字弓鹿执照（Crossbow License）",
+        "nameEn": "Crossbow License",
+        "residentFee": 24,
+        "nonresidentFee": 200,
+        "noteZh": "只能用十字弓（拉力 ≥100 磅）；已有弓猎执照的人加 $3 升级就能两种都用，不用再买一张。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "弓 / 十字弓升级（Archery or Crossbow Upgrade）",
+        "nameEn": "Crossbow and Archer Upgrade",
+        "residentFee": 3,
+        "nonresidentFee": 3,
+        "noteZh": "有弓猎或十字弓执照的人加买，就能两种武器都用（不另给收获授权）。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "奖励无角鹿收获授权（Bonus Antlerless）",
+        "nameEn": "Bonus Antlerless Deer Harvest Authorization",
+        "residentFee": 12,
+        "nonresidentFee": 20,
+        "noteZh": "先到先得，每人每天限买 1 个；只在所选的区、DMU 和土地类型（公有 / 私有）有效，任何季节、任何武器（按所持执照）。2026 年 8 月 17 日起分区开卖（8 月 20 日起全部区）；12 岁以下 $5。MFL / FCL / VPA 开放土地要选「公有」类型。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "deer-management-units",
+    "sources": [
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：2026 年鹿季、收获授权、登记",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=4",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：鹿诱饵规定、组队狩猎、特别狩猎、CWD 和 PFAS 健康建议、火鸡季",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=5",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：用狗、醒目服装、受保护物种、License Fees 价格表、猎人教育",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=1",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Deer hunting（奖励无角授权 8 月 17 日起、都市分区）",
+        "url": "https://dnr.wisconsin.gov/topic/hunt/deer",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Antlerless deer harvest authorization availability 2026（奖励无角授权发售日程、部落 DMU）",
+        "url": "https://dnr.wisconsin.gov/permits/bonusavailability.html",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Deer Season Structure and Management Zones（2026 年各 DMU 随执照附带的 Farmland 无角授权、节日猎和延长弓猎县）",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations/DeerSeasonStructureAndManagementZones",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Nonresident licenses（非居民价格表、首次购买价、军人和学生）",
+        "url": "https://dnr.wisconsin.gov/GoWild/nonresident.html",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Baiting and feeding regulations（按县禁令，地图日期 2026-12-01）",
+        "url": "https://dnr.wisconsin.gov/topic/hunt/bait",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Chronic wasting disease",
+        "url": "https://dnr.wisconsin.gov/topic/wildlifehabitat/cwd",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Carcass movement, processing and disposal（外州鹿科胴体入境规定）",
+        "url": "https://dnr.wisconsin.gov/topic/wildlifehabitat/carcass",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "wild-turkey",
+    "status": "open",
+    "access": [
+      "draw",
+      "otc"
+    ],
+    "summaryZh": "野火鸡全州 7 个区都有。**春季按区 × 时段抽收获授权**（$3，每年 12 月 10 日截止，12 月下旬抽签）：法定优先类别里**所有居民类别排在非居民前面**，非居民没中照样加 1 分；抽签后剩下的授权 3 月中按区先到先得（非居民 $15，每人每天 1 个；2026 年 6 区没有剩余）。抽中或买剩余授权后都要买春季执照（非居民 $65）和火鸡印花（$5.25）。**秋季 2018 年起不抽签**：执照 $65 含 1 个指定区授权，可再买奖励授权；2026 年秋季初步收获 3,315 只（1–7 区：467、886、666、613、218、293、172，2026-12-15 更新）。只准霰弹枪（含前装霰弹枪）、弓、十字弓；不能用电子叫声、活的或电子诱子、诱饵；狗只在秋季可用。",
+    "seasonsZh": "2027 年春季（规则手册 Turkey Season Dates）：\n- **青少年**：4 月 17–18 日（15 岁及以下）\n- 时段 **A** 4 月 21–27 日、**B** 4 月 28 日–5 月 4 日、**C** 5 月 5–11 日、**D** 5 月 12–18 日、**E** 5 月 19–25 日、**F** 5 月 26 日–6 月 1 日\n- 州立公园只开到离 5 月 3 日最近的星期二\n2026 年秋季：\n- **全州**：9 月 12 日–2027 年 1 月 3 日",
+    "bagLimitZh": "- 春季：每个授权 1 只有胡须或公火鸡，只在所写的区和时段有效\n- 秋季：每个授权 1 只任意性别、年龄\n- 每人每季通过抽签只能拿 1 个授权；剩余 / 奖励授权每人每天限买 1 个",
+    "tagFees": [
+      {
+        "nameZh": "春季火鸡抽签申请（Spring Turkey Application）",
+        "nameEn": "Spring Turkey Application",
+        "residentFee": 3,
+        "nonresidentFee": 3,
+        "noteZh": "每年 4 月 1 日–12 月 10 日申请下一年春季：2 个「区 + 时段」志愿 + 1 个「任何时段都行」的区；没中签得 1 分；想只攒分就不要填第三志愿（DNR：「if a hunter desires to obtain a preference point for the future, they should not submit a third choice」）。申请费不退。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "春季火鸡执照（Spring Turkey License）",
+        "nameEn": "Spring Turkey License",
+        "residentFee": 15,
+        "nonresidentFee": 65,
+        "noteZh": "抽中收获授权后买；买剩余（奖励）授权时也要买这张执照和印花。非居民首次购买价 $32.75；12 岁以下 $7。",
+        "group": "tag",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "野火鸡印花（Wild Turkey Stamp）",
+        "nameEn": "Wild Turkey Stamp",
+        "residentFee": 5.25,
+        "nonresidentFee": 5.25,
+        "noteZh": "春季和秋季打火鸡都要，一年一张（两季通用）；12 岁以下 $4.50。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "火鸡奖励收获授权（Bonus Harvest Authorization）",
+        "nameEn": "Turkey Bonus Harvest Authorization",
+        "residentFee": 10,
+        "nonresidentFee": 15,
+        "noteZh": "春季：抽签后剩下的授权按区、时段先到先得，每人每天 1 个（2026 年 3 月 16–20 日按区、3 月 21 日起全部区，2027 年日期待公布）。秋季：2026 年 8 月 15 日起卖。12 岁以下 $5。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "秋季火鸡执照（含 1 个收获授权）",
+        "nameEn": "Fall Turkey License & Harvest Authorization",
+        "residentFee": 15,
+        "nonresidentFee": 65,
+        "noteZh": "**2018 年起秋季不抽签**，直接买；附 1 个指定区的收获授权。非居民首次购买价 $32.75。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "turkey-zones",
+    "sources": [
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：鹿诱饵规定、组队狩猎、特别狩猎、CWD 和 PFAS 健康建议、火鸡季",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=5",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：火鸡分区、登记、规定、春季抽签；熊季",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=6",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：用狗、醒目服装、受保护物种、License Fees 价格表、猎人教育",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=1",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Turkey hunting（春季抽签、优先类别 FAQ、2026 秋季初步收获、THAP / VPA）",
+        "url": "https://dnr.wisconsin.gov/topic/hunt/turkey",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR 新闻稿 2026-11-24：Deadlines Approaching For 2027 Bear And Turkey Harvest Authorization Applications（2026 熊执照和申请人数、2027 熊季、春季火鸡 12 月下旬抽签）",
+        "url": "https://dnr.wisconsin.gov/newsroom/release/132341",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Spring turkey bonus harvest authorization availability（2026 年剩余授权发售日程）",
+        "url": "https://dnr.wisconsin.gov/permits/springturkey.html",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Fall turkey bonus harvest authorizations",
+        "url": "https://dnr.wisconsin.gov/permits/fallturkey.html",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wis. Stat. s. 29.164 Wild turkey hunting（春季火鸡优先类别、积分、3 年规则）",
+        "url": "https://docs.legis.wisconsin.gov/document/statutes/29.164",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wis. Admin. Code ch. NR 10 Game and Hunting（Register June 2026 No. 846：熊、短尾猫 / 渔貂 / 水獭、火鸡、尖尾松鸡、受保护和不受保护物种）",
+        "url": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/10",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Nonresident licenses（非居民价格表、首次购买价、军人和学生）",
+        "url": "https://dnr.wisconsin.gov/GoWild/nonresident.html",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "black-bear",
+    "status": "open",
+    "access": [
+      "draw",
+      "auction-raffle"
+    ],
+    "summaryZh": "黑熊在北部和中部（A–F 六个区）都可以打，Class A 执照**全靠累积优先积分抽签**：每年 12 月 10 日前报（$4.50），可以选抽签（选 1 个区）或只买 1 分；积分高的层先抽、层内随机，**「Residents and nonresidents are treated equally in the drawing」**，积分全州通用、不分区，连续 3 年不申请清零，抽中后清零。2026 年熊季全州 15,245 张执照，34,500 多人报抽签、约 106,000 人只买积分（DNR 新闻稿）。抽签 2 月上中旬（最晚 2 月 15 日），抽中后 3 月起买执照，非居民 $251。A、B、D 区可用猎犬，C、E、F 区不能；诱饵 4 月 15 日起、每处 ≤10 加仑；不能打幼熊或带幼熊的母熊（成年 = 鼻尖到尾根 42 英寸以上）。另外法律每年给 Wisconsin Bear Hunters' Association 2 张执照证书（1 张抽奖、1 张拍卖），得主可换「resident or nonresident Class A bear hunting license」。各区要几分才能抽中写在 DNR 的「2026 Bear Drawing Summary」（Widen 分享链接，本站没有读取），所以这里没有中签率。",
+    "seasonsZh": "2026 年（规则手册 Bear Season Dates）：\n- **A、B、D 区**：9 月 9–15 日（诱饵和其他方法，不用狗）→ 9 月 16 日–10 月 6 日（狗、诱饵和其他方法）→ 10 月 7–13 日（只用狗）\n- **C、E、F 区**：9 月 9 日–10 月 13 日（不准用狗）\n2027 年（DNR 2026-11-24 新闻稿）：\n- **A、B、D 区**：9 月 8–14 日（只用狗）→ 9 月 15 日–10 月 5 日（诱饵、狗和其他方法）→ 10 月 6–12 日（诱饵和其他方法，不用狗）\n- **C、E、F 区**：9 月 8 日–10 月 12 日（诱饵和其他方法，不用狗）\n- 猎熊犬训练：每年 7 月 1 日–8 月 31 日全州",
+    "bagLimitZh": "- 每张 Class A 执照 1 头；执照只在所写的区有效\n- 不能打幼熊或带幼熊的熊；不能在熊窝或垃圾场打熊\n- 第二天 17 点前登记（本县或邻县），10 月 15 日前交两颗上前臼齿",
+    "tagFees": [
+      {
+        "nameZh": "熊抽签申请 / 优先积分（Bear Application）",
+        "nameEn": "Bear Application",
+        "residentFee": 4.5,
+        "nonresidentFee": 4.5,
+        "noteZh": "每年 1 次，截止**12 月 10 日**（下一年熊季）；可以选「抽签」（要选区）或「只买 1 分」。居民和非居民同价、同一个抽签。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "Class A 熊执照（Class A Bear License）",
+        "nameEn": "Class A Bear Hunting License",
+        "residentFee": 49,
+        "nonresidentFee": 251,
+        "noteZh": "只有抽中的人能买；附纸质胴体标签，每张 1 头。12 岁以下 $7。诱熊、训练猎犬、协助持证猎人追踪不需要执照。",
+        "group": "tag",
+        "stage": "if-drawn"
+      }
+    ],
+    "zoneLayer": "bear-zones",
+    "sources": [
+      {
+        "label": "Wisconsin DNR：Bear hunting（抽签、优先积分、组队、诱饵、2026 熊季）",
+        "url": "https://dnr.wisconsin.gov/topic/hunt/bear",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR 新闻稿 2026-11-24：Deadlines Approaching For 2027 Bear And Turkey Harvest Authorization Applications（2026 熊执照和申请人数、2027 熊季、春季火鸡 12 月下旬抽签）",
+        "url": "https://dnr.wisconsin.gov/newsroom/release/132341",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：火鸡分区、登记、规定、春季抽签；熊季",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=6",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：熊执照、登记和牙齿、猎犬、诱饵；候鸟季",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=7",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：用狗、醒目服装、受保护物种、License Fees 价格表、猎人教育",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=1",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：居民资格、抽签申请截止（Permit Application Deadlines）、转让、土地主例外",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=2",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wis. Stat. s. 29.184 Bear hunting licenses（累积优先积分、只买积分、3 年规则、猎熊协会证书）",
+        "url": "https://docs.legis.wisconsin.gov/document/statutes/29.184",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wis. Admin. Code ch. NR 10 Game and Hunting（Register June 2026 No. 846：熊、短尾猫 / 渔貂 / 水獭、火鸡、尖尾松鸡、受保护和不受保护物种）",
+        "url": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/10",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Nonresident licenses（非居民价格表、首次购买价、军人和学生）",
+        "url": "https://dnr.wisconsin.gov/GoWild/nonresident.html",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Permit transfers",
+        "url": "https://dnr.wisconsin.gov/permits/permittransfers.html",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "elk",
+    "status": "limited",
+    "access": [
+      "draw"
+    ],
+    "summaryZh": "马鹿只在北区（原 Clam Lake 区）和中区（原 Black River 区）有少量狩猎，**只限居民**：州法规定执照 ≤100 张时只发给居民（Purple Heart 获得者和符合条件的军人例外），纯随机、没有积分、一生只能拿 1 张。2026 年州执照 16 张（10 张公 + 6 张无角），按单元组分配；北区配额 8 头公马鹿，欧吉布瓦部落可依条约申报其中一半。2026 年约 34,700 份申请（北区 13,970、中区 20,728）抢 16 张州执照，州猎人打到 8 头公、3 头无角（DNR 2026-12-17 新闻稿）；2025 年北区 17,737 人、中区 8,452 人申请。2027 年申请期预计 3 月 1 日–5 月 31 日（每份 $10），2027 马鹿季 10 月 16 日开始；中签后上强制课程，执照 $49。",
+    "seasonsZh": "2026 年：\n- **弓猎、十字弓、枪猎**：10 月 17 日–12 月 13 日（同一季）\n- 2027 年季节 10 月 16 日开始（DNR 新闻稿）\n- 2026 年州执照：北区 A 组（1 单元）1 公、B 组（2 单元）关闭、C 组（3–5 单元）1 公、D 组（6–7 单元）2 公；中区 E 组（8、11、14 单元）2 公 + 3 无角、F 组（10 单元）2 公、G 组（9、12、13 单元）2 公 + 3 无角",
+    "bagLimitZh": "- 每张执照 1 头（公或无角，按执照）；只在所写的单元 / 单元组有效\n- 一生只能拿 1 张威斯康星马鹿执照（含转让来的）\n- 不能用诱饵；要到现场登记",
+    "tagFees": [
+      {
+        "nameZh": "马鹿申请（公 / 无角各一份，只限居民）",
+        "nameEn": "Elk Application (bull / antlerless)",
+        "residentFee": 10,
+        "noteZh": "每份 $10（其中 $7 用于马鹿管理），可两份都报但只能接受 1 张；2027 年预计 3 月 1 日–5 月 31 日（DNR 2026-12-17 新闻稿）。**非居民不能报**，只有 Purple Heart 获得者和符合条件的军人可买 $10 的 Purple Heart / Military Elk Application。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "马鹿执照（Elk License，只限居民）",
+        "nameEn": "Elk Hunting License",
+        "residentFee": 49,
+        "noteZh": "抽中并上完 DNR 的强制马鹿猎人课程后买；一生只能拿 1 张（公或无角）。",
+        "group": "tag",
+        "stage": "if-drawn"
+      }
+    ],
+    "zoneLayer": "elk-units",
+    "residentOnly": true,
+    "sources": [
+      {
+        "label": "Wisconsin DNR：Elk hunting（2026 申请期、各单元组执照、配额、历年申请人数和收获、欧吉布瓦部落）",
+        "url": "https://dnr.wisconsin.gov/topic/hunt/elkhunting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR 新闻稿 2026-12-17：2026 Elk Hunting Season Concludes（16 张州执照、各区申请份数、收获、2027 申请期和季节）",
+        "url": "https://dnr.wisconsin.gov/newsroom/release/132946",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：马鹿季；州立公园、私有开放土地（MFL / FCL / VPA / THAP）、联邦土地、Fort McCoy、县有林、部落土地",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=12",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：用狗、醒目服装、受保护物种、License Fees 价格表、猎人教育",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=1",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wis. Stat. s. 29.182 Elk hunting（≤100 张执照只发居民、随机、一生一次）",
+        "url": "https://docs.legis.wisconsin.gov/document/statutes/29.182",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Nonresident licenses（非居民价格表、首次购买价、军人和学生）",
+        "url": "https://dnr.wisconsin.gov/GoWild/nonresident.html",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Permit transfers",
+        "url": "https://dnr.wisconsin.gov/permits/permittransfers.html",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "wild-pig",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "DNR 把野化猪（feral hogs）当作非野生动物：「The DNR does not regulate the take of non-wild animals (e.g. feral pigeons and hogs)」——规则里没有野猪的季节、限额或执照要求。在别人的地上要地主许可；枪支、道路、离建筑物 100 码等一般规定照样适用。",
+    "sources": [
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：定义、武器和弹药、道路、夜猎",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "gray-wolf",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "灰狼在威斯康星**禁猎**：2022 年 2 月 10 日起是联邦濒危物种，「Harvest and lethal depredation control are prohibited」；DNR 不收狼的申请、也不卖积分。州法（29.185）规定在联邦除名后才开季（一半随机、一半积分，居民和非居民都可报）。",
+    "sources": [
+      {
+        "label": "Wisconsin DNR：Wolf hunting（联邦濒危，不开季、不收申请）",
+        "url": "https://dnr.wisconsin.gov/topic/hunt/wolf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：用狗、醒目服装、受保护物种、License Fees 价格表、猎人教育",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=1",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wis. Stat. s. 29.185 Wolf harvesting licenses（一半随机、一半积分）",
+        "url": "https://docs.legis.wisconsin.gov/document/statutes/29.185",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "mountain-lion",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "美洲狮（cougar）在威斯康星**受保护、禁止猎取**（「Hunting protected species, such as cougar ... is prohibited」）。",
+    "sources": [
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：用狗、醒目服装、受保护物种、License Fees 价格表、猎人教育",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=1",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wis. Admin. Code ch. NR 10 Game and Hunting（Register June 2026 No. 846：熊、短尾猫 / 渔貂 / 水獭、火鸡、尖尾松鸡、受保护和不受保护物种）",
+        "url": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/10",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "moose",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "驼鹿在威斯康星**受保护、禁止猎取**（规则手册的受保护物种）。",
+    "sources": [
+      {
+        "label": "Wisconsin DNR：Wisconsin Hunting Regulations, Fall 2026-Spring 2027（网页版规则手册，DNR 称与纸质版内容相同）：用狗、醒目服装、受保护物种、License Fees 价格表、猎人教育",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations?page=1",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Wis. Admin. Code ch. NR 10 Game and Hunting（Register June 2026 No. 846：熊、短尾猫 / 渔貂 / 水獭、火鸡、尖尾松鸡、受保护和不受保护物种）",
+        "url": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/10",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "canada-lynx",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "加拿大猞猁在威斯康星**受保护、禁止猎取**（NR 10.02）。",
+    "sources": [
+      {
+        "label": "Wis. Admin. Code ch. NR 10 Game and Hunting（Register June 2026 No. 846：熊、短尾猫 / 渔貂 / 水獭、火鸡、尖尾松鸡、受保护和不受保护物种）",
+        "url": "https://docs.legis.wisconsin.gov/code/admin_code/nr/001/10",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  }
+]

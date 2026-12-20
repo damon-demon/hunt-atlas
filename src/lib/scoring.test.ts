@@ -57,6 +57,12 @@ describe('estimateDrawOdds', () => {
     expect(estimateDrawOdds(h, 9)).toBe(1);
     expect(estimateDrawOdds(h, 2)).toBeCloseTo(0.01);
   });
+  it('leaves the cutoff level unknown in a pure preference queue', () => {
+    const h: Hunt = { ...base, draw: { year: 2026, tags: 100, applicants: 300, minPointsDrawn: 2, preferenceShare: 1 } };
+    expect(estimateDrawOdds(h, 3)).toBe(1);
+    expect(estimateDrawOdds(h, 2)).toBeUndefined();
+    expect(estimateDrawOdds(h, 1)).toBe(0);
+  });
   it('clamps ratio to 1', () => {
     const h: Hunt = { ...base, draw: { year: 2026, tags: 500, applicants: 100 } };
     expect(estimateDrawOdds(h, 0)).toBe(1);

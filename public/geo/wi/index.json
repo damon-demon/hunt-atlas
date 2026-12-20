@@ -1,0 +1,1691 @@
+{
+  "mapNoteZh": "威斯康星州共 15 个地图层，全部来自威斯康星自然资源部（WI DNR）GIS 服务器上的官方图层，没有从 PDF 地图或图片描图。县界：DNR 的 72 个县界（沿五大湖岸线）。鹿管理单元（DMU，2026 年 98 个）：南部和中部农田区按县划分；北部森林区和中部森林区是按生境划的编号单元 101–126 和 201–206。有些县只有农田部分是按县的单元（DNR 叫 “<县名> Central Farmland”，例如 Burnett、Clark、Jackson），这个县的森林部分属于编号单元。DMU 104（Apostle Islands 群岛）和 105（Madeline 岛）是单独的单元；Bad River、Lac Courte Oreilles、Lac du Flambeau、Menominee、Red Cliff 五个保留地是不发非部落无角鹿许可的单元，Fort McCoy 的许可由 Fort McCoy 自己发放。DMU 104 和 116 不在 DNR 2026 年无角鹿许可表里，地图上的名称是按 GIS 编号和所在县拼出来的。城郊鹿管理小区（Metro Sub-unit，17 个县）画在所属的 DMU 里面：Milwaukee、Ozaukee、Washington、Waukesha 四个县全县都是城郊小区，Superior 城郊小区在 DMU 102 里；DNR 说明农田区的无角鹿许可在整个 DMU（含城郊小区）都有效。鹿管理区 4 个；熊管理区 A–F，A、B、D 区可以用猎犬，C、E、F 区不可以；火鸡管理区 1–7，春季和秋季相同。野鸭分区（2026 年）：Northern、Southern、Open Water 三个区，2026 年没有密西西比河野鸭区。Open Water 区是密歇根湖和 Green Bay 离大陆岸 500 英尺以外的水面，DNR 图层用一条概括的离岸线画，所以沿岸有一条宽约 1–2 千米的水面在地图上不属于任何区，实际以离岸 500 英尺为准；按 DNR 图层，Washington、Rock、Plum、Detroit、Chambers 等岛（约 77 平方千米陆地）也在 Open Water 区里。加拿大雁分区：Northern（与野鸭 Northern 区相同）、Southern、Mississippi River（密西西比河沿岸约 657 平方千米）；按 DNR 图层，这些湖中岛属于雁的 Southern 区，密歇根湖和 Green Bay 的湖面不属于任何雁分区。马鹿：14 个狩猎单元，2026 年起许可按单元组发放（北部区：A = 1，B = 2（2026 年关闭），C = 3–5，D = 6–7；中部区：E = 8、11、14，F = 10，G = 9、12、13）；马鹿管理区图层是各区单元的合并。DNR 图层里另有一个中部区多边形，只有 934 平方千米，只盖住 8–14 单元的约 21%，没有使用。披肩榛鸡分区 A、B；短尾猫、渔貂、水獭共用 Northern、Southern 两个区；棉尾兔分区 Northern、Southern。雉鸡放养地（2026 年 80 处）：DNR “Pheasant Stocking” 图层的放养地块，按地产合并，名称后括号里是所在县；DNR 小型猎物页面列出的 21 处“工作日中午停止猎雉鸡”的地产都在其中。Richard Bong 州立游憩区在 DNR 图层里标为不在地图上显示，但它是 DNR 2026 年的放养记录（计划放养数量最多），所以也画了。画出的是放养地块，不一定整块都能打猎，规则看各地产。鹿诱饵和投喂禁令县（按 2026 年 12 月 20 日 DNR 页面）：60 个县禁止；Brown、Kewaunee、Price、Rusk、Sawyer 五县 2027 年 1 月 4 日起禁止，Iron、Ashland 两县 2027 年 2 月 1 日起禁止；DNR GIS 的 “CWD Affected Counties” 图层已经过时（还列着 Burnett、Rusk、Sawyer、Washburn），没有使用。没有画的：狼管理区（2022 年起受联邦保护，没有狩猎季）、河狸和水貂/麝鼠的诱捕分区（只用于诱捕）、尖尾松鸡（没有狩猎季）、DNR 旧的 CWD 减群区。哀鸽、丘鹬、雉鸡（全州）、灰山鹑、松鼠、狐狸、郊狼、浣熊等没有分区。为了加载快做了简化：只删减多余的点，相邻区共用的边界简化后仍完全重合，分区线和县界最多偏离约 20 米，不到 1 公顷的小岛和碎块省略（雉鸡放养地保留到约 0.1 公顷）。边界以 DNR 的规定和现场标示为准。",
+  "center": [
+    44.8,
+    -89.8
+  ],
+  "zoom": 6,
+  "layers": [
+    {
+      "layer": "counties",
+      "nameZh": "县界（72 个县：按县的规则，例如灰山鹑禁猎县、诱饵和投喂禁令、按县登记的收获）",
+      "file": "counties.geojson",
+      "source": {
+        "label": "WI DNR ArcGIS server: DW_Map_Dynamic/EN_Reference_Layers_WTM_Ext MapServer, layer 4 \"County Boundaries\" (72 counties)",
+        "url": "https://dnrmaps.wi.gov/arcgis/rest/services/DW_Map_Dynamic/EN_Reference_Layers_WTM_Ext/MapServer/4",
+        "accessed": "2026-12-20"
+      },
+      "sources": [],
+      "zones": [
+        {
+          "zoneId": "adams",
+          "name": "Adams County"
+        },
+        {
+          "zoneId": "ashland",
+          "name": "Ashland County"
+        },
+        {
+          "zoneId": "barron",
+          "name": "Barron County"
+        },
+        {
+          "zoneId": "bayfield",
+          "name": "Bayfield County"
+        },
+        {
+          "zoneId": "brown",
+          "name": "Brown County"
+        },
+        {
+          "zoneId": "buffalo",
+          "name": "Buffalo County"
+        },
+        {
+          "zoneId": "burnett",
+          "name": "Burnett County"
+        },
+        {
+          "zoneId": "calumet",
+          "name": "Calumet County"
+        },
+        {
+          "zoneId": "chippewa",
+          "name": "Chippewa County"
+        },
+        {
+          "zoneId": "clark",
+          "name": "Clark County"
+        },
+        {
+          "zoneId": "columbia",
+          "name": "Columbia County"
+        },
+        {
+          "zoneId": "crawford",
+          "name": "Crawford County"
+        },
+        {
+          "zoneId": "dane",
+          "name": "Dane County"
+        },
+        {
+          "zoneId": "dodge",
+          "name": "Dodge County"
+        },
+        {
+          "zoneId": "door",
+          "name": "Door County"
+        },
+        {
+          "zoneId": "douglas",
+          "name": "Douglas County"
+        },
+        {
+          "zoneId": "dunn",
+          "name": "Dunn County"
+        },
+        {
+          "zoneId": "eau-claire",
+          "name": "Eau Claire County"
+        },
+        {
+          "zoneId": "florence",
+          "name": "Florence County"
+        },
+        {
+          "zoneId": "fond-du-lac",
+          "name": "Fond du Lac County"
+        },
+        {
+          "zoneId": "forest",
+          "name": "Forest County"
+        },
+        {
+          "zoneId": "grant",
+          "name": "Grant County"
+        },
+        {
+          "zoneId": "green",
+          "name": "Green County"
+        },
+        {
+          "zoneId": "green-lake",
+          "name": "Green Lake County"
+        },
+        {
+          "zoneId": "iowa",
+          "name": "Iowa County"
+        },
+        {
+          "zoneId": "iron",
+          "name": "Iron County"
+        },
+        {
+          "zoneId": "jackson",
+          "name": "Jackson County"
+        },
+        {
+          "zoneId": "jefferson",
+          "name": "Jefferson County"
+        },
+        {
+          "zoneId": "juneau",
+          "name": "Juneau County"
+        },
+        {
+          "zoneId": "kenosha",
+          "name": "Kenosha County"
+        },
+        {
+          "zoneId": "kewaunee",
+          "name": "Kewaunee County"
+        },
+        {
+          "zoneId": "la-crosse",
+          "name": "La Crosse County"
+        },
+        {
+          "zoneId": "lafayette",
+          "name": "Lafayette County"
+        },
+        {
+          "zoneId": "langlade",
+          "name": "Langlade County"
+        },
+        {
+          "zoneId": "lincoln",
+          "name": "Lincoln County"
+        },
+        {
+          "zoneId": "manitowoc",
+          "name": "Manitowoc County"
+        },
+        {
+          "zoneId": "marathon",
+          "name": "Marathon County"
+        },
+        {
+          "zoneId": "marinette",
+          "name": "Marinette County"
+        },
+        {
+          "zoneId": "marquette",
+          "name": "Marquette County"
+        },
+        {
+          "zoneId": "menominee",
+          "name": "Menominee County"
+        },
+        {
+          "zoneId": "milwaukee",
+          "name": "Milwaukee County"
+        },
+        {
+          "zoneId": "monroe",
+          "name": "Monroe County"
+        },
+        {
+          "zoneId": "oconto",
+          "name": "Oconto County"
+        },
+        {
+          "zoneId": "oneida",
+          "name": "Oneida County"
+        },
+        {
+          "zoneId": "outagamie",
+          "name": "Outagamie County"
+        },
+        {
+          "zoneId": "ozaukee",
+          "name": "Ozaukee County"
+        },
+        {
+          "zoneId": "pepin",
+          "name": "Pepin County"
+        },
+        {
+          "zoneId": "pierce",
+          "name": "Pierce County"
+        },
+        {
+          "zoneId": "polk",
+          "name": "Polk County"
+        },
+        {
+          "zoneId": "portage",
+          "name": "Portage County"
+        },
+        {
+          "zoneId": "price",
+          "name": "Price County"
+        },
+        {
+          "zoneId": "racine",
+          "name": "Racine County"
+        },
+        {
+          "zoneId": "richland",
+          "name": "Richland County"
+        },
+        {
+          "zoneId": "rock",
+          "name": "Rock County"
+        },
+        {
+          "zoneId": "rusk",
+          "name": "Rusk County"
+        },
+        {
+          "zoneId": "sauk",
+          "name": "Sauk County"
+        },
+        {
+          "zoneId": "sawyer",
+          "name": "Sawyer County"
+        },
+        {
+          "zoneId": "shawano",
+          "name": "Shawano County"
+        },
+        {
+          "zoneId": "sheboygan",
+          "name": "Sheboygan County"
+        },
+        {
+          "zoneId": "st-croix",
+          "name": "St. Croix County"
+        },
+        {
+          "zoneId": "taylor",
+          "name": "Taylor County"
+        },
+        {
+          "zoneId": "trempealeau",
+          "name": "Trempealeau County"
+        },
+        {
+          "zoneId": "vernon",
+          "name": "Vernon County"
+        },
+        {
+          "zoneId": "vilas",
+          "name": "Vilas County"
+        },
+        {
+          "zoneId": "walworth",
+          "name": "Walworth County"
+        },
+        {
+          "zoneId": "washburn",
+          "name": "Washburn County"
+        },
+        {
+          "zoneId": "washington",
+          "name": "Washington County"
+        },
+        {
+          "zoneId": "waukesha",
+          "name": "Waukesha County"
+        },
+        {
+          "zoneId": "waupaca",
+          "name": "Waupaca County"
+        },
+        {
+          "zoneId": "waushara",
+          "name": "Waushara County"
+        },
+        {
+          "zoneId": "winnebago",
+          "name": "Winnebago County"
+        },
+        {
+          "zoneId": "wood",
+          "name": "Wood County"
+        }
+      ]
+    },
+    {
+      "layer": "deer-management-units",
+      "nameZh": "鹿管理单元（DMU，2026 年 98 个：农田区按县，森林区按编号 101–126、201–206；无角鹿许可和季节按单元）",
+      "file": "deer-management-units.geojson",
+      "source": {
+        "label": "WI DNR ArcGIS server: WM_CWD/WM_DMU_MSU_DMZ_Ext MapServer, layer 2 \"Deer Management Units with Management Zones and Metro Subunits\" (111 polygons: DEER_MGMT_UNIT_ID, METRO_SUBUNIT_NAME, DEER_MANAGEMENT_ZONE)",
+        "url": "https://dnrmaps.wi.gov/arcgis/rest/services/WM_CWD/WM_DMU_MSU_DMZ_Ext/MapServer/2",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "WI DNR, Deer Hunting (\"Deer Management Units (DMUs) mirror county boundaries in the Central and Southern Farmland zones and are habitat-based in the Northern and Central Forest zones. Metropolitan subunits, islands of the Apostle Islands National Lakeshore and Madeline Island in Ashland County or being within the exterior boundaries of the Bad River, Lac Courte Oreilles, Lac du Flambeau, Menominee and Red Cliff Reservations have separate boundaries.\"; 2026 metro sub-unit table)",
+          "url": "https://dnr.wisconsin.gov/topic/hunt/deer",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "WI DNR, Antlerless deer harvest authorization availability 2026 (\"Tribal deer management units (Lac Courte Oreilles, Red Cliff, Bad River, Lac du Flambeau and Menominee) are non-quota units and are not open to non-tribal antlerless harvest. ... Ft McCoy permits are issued directly through Ft McCoy and not the DNR\")",
+          "url": "https://dnr.wisconsin.gov/Permits/bonusavailability.html",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "WI DNR, Permit Availability table embedded in the bonus availability page (County/DMU names, e.g. \"DMU 101 (DOUGLAS)\", \"BURNETT CENTRAL FARMLAND\", \"BROWN COUNTY METRO SUB-UNIT\"; live counts, read 2026-12-20)",
+          "url": "https://apps.dnr.wi.gov/gowildpermits/PermitAvailability.aspx?s=1",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "WI DNR ArcGIS server: WM_CWD/WM_DMU_WTM_Ext MapServer, layer 2 \"Deer Management Units\" (98 polygons; used to check the dissolved units)",
+          "url": "https://dnrmaps.wi.gov/arcgis/rest/services/WM_CWD/WM_DMU_WTM_Ext/MapServer/2",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "101",
+          "name": "DMU 101 (Douglas) – Northern Forest Zone"
+        },
+        {
+          "zoneId": "102",
+          "name": "DMU 102 (Bayfield Douglas) – Northern Forest Zone"
+        },
+        {
+          "zoneId": "103",
+          "name": "DMU 103 (Bayfield) – Northern Forest Zone"
+        },
+        {
+          "zoneId": "104",
+          "name": "DMU 104 (Apostle Islands) – Northern Forest Zone"
+        },
+        {
+          "zoneId": "105",
+          "name": "DMU 105 (Madeline Island) – Northern Forest Zone"
+        },
+        {
+          "zoneId": "106",
+          "name": "DMU 106 (Ashland Bayfield) – Northern Forest Zone"
+        },
+        {
+          "zoneId": "107",
+          "name": "DMU 107 (Bayfield Burnett Douglas Sawyer Washburn) – Northern Forest Zone"
+        },
+        {
+          "zoneId": "108",
+          "name": "DMU 108 (Burnett Polk Washburn) – Northern Forest Zone"
+        },
+        {
+          "zoneId": "109",
+          "name": "DMU 109 (Rusk Sawyer Washburn) – Northern Forest Zone"
+        },
+        {
+          "zoneId": "110",
+          "name": "DMU 110 (Chippewa Rusk Taylor) – Northern Forest Zone"
+        },
+        {
+          "zoneId": "111",
+          "name": "DMU 111 (Rusk Sawyer) – Northern Forest Zone"
+        },
+        {
+          "zoneId": "112",
+          "name": "DMU 112 (Price Rusk Sawyer) – Northern Forest Zone"
+        },
+        {
+          "zoneId": "113",
+          "name": "DMU 113 (Ashland Bayfield Price Sawyer) – Northern Forest Zone"
+        },
+        {
+          "zoneId": "114",
+          "name": "DMU 114 (Taylor) – Northern Forest Zone"
+        },
+        {
+          "zoneId": "115",
+          "name": "DMU 115 (Price Rusk Sawyer Taylor) – Northern Forest Zone"
+        },
+        {
+          "zoneId": "116",
+          "name": "DMU 116 (Lincoln Oneida Price Vilas) – Northern Forest Zone"
+        },
+        {
+          "zoneId": "117",
+          "name": "DMU 117 (Ashland Iron Oneida Price Vilas) – Northern Forest Zone"
+        },
+        {
+          "zoneId": "118",
+          "name": "DMU 118 (Ashland Iron) – Northern Forest Zone"
+        },
+        {
+          "zoneId": "119",
+          "name": "DMU 119 (Langlade Lincoln Price Oneida Taylor) – Northern Forest Zone"
+        },
+        {
+          "zoneId": "120",
+          "name": "DMU 120 (Forest Langlade Lincoln Oneida Vilas) – Northern Forest Zone"
+        },
+        {
+          "zoneId": "121",
+          "name": "DMU 121 (Lincoln Oneida Vilas) – Northern Forest Zone"
+        },
+        {
+          "zoneId": "122",
+          "name": "DMU 122 (Forest Vilas) – Northern Forest Zone"
+        },
+        {
+          "zoneId": "123",
+          "name": "DMU 123 (Forest Langlade Lincoln Oneida) – Northern Forest Zone"
+        },
+        {
+          "zoneId": "124",
+          "name": "DMU 124 (Florence Forest Oneida Vilas) – Northern Forest Zone"
+        },
+        {
+          "zoneId": "125",
+          "name": "DMU 125 (Florence Forest Marinette) – Northern Forest Zone"
+        },
+        {
+          "zoneId": "126",
+          "name": "DMU 126 (Forest Langlade Marinette Oconto) – Northern Forest Zone"
+        },
+        {
+          "zoneId": "201",
+          "name": "DMU 201 (Eau Claire Central Forest) – Central Forest Zone"
+        },
+        {
+          "zoneId": "202",
+          "name": "DMU 202 (Clark Central Forest) – Central Forest Zone"
+        },
+        {
+          "zoneId": "203",
+          "name": "DMU 203 (Jackson Central Forest) – Central Forest Zone"
+        },
+        {
+          "zoneId": "204",
+          "name": "DMU 204 (Wood Central Forest) – Central Forest Zone"
+        },
+        {
+          "zoneId": "205",
+          "name": "DMU 205 (Monroe Central Forest) – Central Forest Zone"
+        },
+        {
+          "zoneId": "206",
+          "name": "DMU 206 (Juneau Central Forest) – Central Forest Zone"
+        },
+        {
+          "zoneId": "adams",
+          "name": "Adams – Central Farmland Zone"
+        },
+        {
+          "zoneId": "bad-river-reservation",
+          "name": "Bad River Reservation (non-quota tribal unit) – Northern Forest Zone"
+        },
+        {
+          "zoneId": "barron",
+          "name": "Barron – Central Farmland Zone"
+        },
+        {
+          "zoneId": "brown",
+          "name": "Brown – Central Farmland Zone"
+        },
+        {
+          "zoneId": "buffalo",
+          "name": "Buffalo – Central Farmland Zone"
+        },
+        {
+          "zoneId": "burnett",
+          "name": "Burnett Central Farmland – Central Farmland Zone"
+        },
+        {
+          "zoneId": "calumet",
+          "name": "Calumet – Central Farmland Zone"
+        },
+        {
+          "zoneId": "chippewa",
+          "name": "Chippewa Central Farmland – Central Farmland Zone"
+        },
+        {
+          "zoneId": "clark",
+          "name": "Clark Central Farmland – Central Farmland Zone"
+        },
+        {
+          "zoneId": "columbia",
+          "name": "Columbia – Southern Farmland Zone"
+        },
+        {
+          "zoneId": "crawford",
+          "name": "Crawford – Southern Farmland Zone"
+        },
+        {
+          "zoneId": "dane",
+          "name": "Dane – Southern Farmland Zone"
+        },
+        {
+          "zoneId": "dodge",
+          "name": "Dodge – Southern Farmland Zone"
+        },
+        {
+          "zoneId": "door",
+          "name": "Door – Central Farmland Zone"
+        },
+        {
+          "zoneId": "dunn",
+          "name": "Dunn – Central Farmland Zone"
+        },
+        {
+          "zoneId": "eau-claire",
+          "name": "Eau Claire Central Farmland – Central Farmland Zone"
+        },
+        {
+          "zoneId": "fond-du-lac",
+          "name": "Fond du Lac – Central Farmland Zone"
+        },
+        {
+          "zoneId": "fort-mccoy",
+          "name": "Fort McCoy (permits through Fort McCoy) – Central Farmland Zone"
+        },
+        {
+          "zoneId": "grant",
+          "name": "Grant – Southern Farmland Zone"
+        },
+        {
+          "zoneId": "green",
+          "name": "Green – Southern Farmland Zone"
+        },
+        {
+          "zoneId": "green-lake",
+          "name": "Green Lake – Central Farmland Zone"
+        },
+        {
+          "zoneId": "iowa",
+          "name": "Iowa – Southern Farmland Zone"
+        },
+        {
+          "zoneId": "jackson",
+          "name": "Jackson Central Farmland – Central Farmland Zone"
+        },
+        {
+          "zoneId": "jefferson",
+          "name": "Jefferson – Southern Farmland Zone"
+        },
+        {
+          "zoneId": "juneau",
+          "name": "Juneau Central Farmland – Central Farmland Zone"
+        },
+        {
+          "zoneId": "kenosha",
+          "name": "Kenosha – Southern Farmland Zone"
+        },
+        {
+          "zoneId": "kewaunee",
+          "name": "Kewaunee – Central Farmland Zone"
+        },
+        {
+          "zoneId": "la-crosse",
+          "name": "La Crosse – Central Farmland Zone"
+        },
+        {
+          "zoneId": "lac-courte-oreilles-reservation",
+          "name": "Lac Courte Oreilles Reservation (non-quota tribal unit) – Northern Forest Zone"
+        },
+        {
+          "zoneId": "lac-du-flambeau-reservation",
+          "name": "Lac du Flambeau Reservation (non-quota tribal unit) – Northern Forest Zone"
+        },
+        {
+          "zoneId": "lafayette",
+          "name": "Lafayette – Southern Farmland Zone"
+        },
+        {
+          "zoneId": "langlade",
+          "name": "Langlade Central Farmland – Central Farmland Zone"
+        },
+        {
+          "zoneId": "lincoln",
+          "name": "Lincoln Central Farmland – Central Farmland Zone"
+        },
+        {
+          "zoneId": "manitowoc",
+          "name": "Manitowoc – Central Farmland Zone"
+        },
+        {
+          "zoneId": "marathon",
+          "name": "Marathon – Central Farmland Zone"
+        },
+        {
+          "zoneId": "marinette",
+          "name": "Marinette Central Farmland – Central Farmland Zone"
+        },
+        {
+          "zoneId": "marquette",
+          "name": "Marquette – Central Farmland Zone"
+        },
+        {
+          "zoneId": "menominee-reservation",
+          "name": "Menominee Reservation (non-quota tribal unit) – Central Farmland Zone"
+        },
+        {
+          "zoneId": "milwaukee",
+          "name": "Milwaukee – Southern Farmland Zone"
+        },
+        {
+          "zoneId": "monroe",
+          "name": "Monroe Central Farmland – Central Farmland Zone"
+        },
+        {
+          "zoneId": "oconto",
+          "name": "Oconto Central Farmland – Central Farmland Zone"
+        },
+        {
+          "zoneId": "outagamie",
+          "name": "Outagamie – Central Farmland Zone"
+        },
+        {
+          "zoneId": "ozaukee",
+          "name": "Ozaukee – Southern Farmland Zone"
+        },
+        {
+          "zoneId": "pepin",
+          "name": "Pepin – Central Farmland Zone"
+        },
+        {
+          "zoneId": "pierce",
+          "name": "Pierce – Central Farmland Zone"
+        },
+        {
+          "zoneId": "polk",
+          "name": "Polk Central Farmland – Central Farmland Zone"
+        },
+        {
+          "zoneId": "portage",
+          "name": "Portage – Central Farmland Zone"
+        },
+        {
+          "zoneId": "racine",
+          "name": "Racine – Southern Farmland Zone"
+        },
+        {
+          "zoneId": "red-cliff-reservation",
+          "name": "Red Cliff Reservation (non-quota tribal unit) – Northern Forest Zone"
+        },
+        {
+          "zoneId": "richland",
+          "name": "Richland – Southern Farmland Zone"
+        },
+        {
+          "zoneId": "rock",
+          "name": "Rock – Southern Farmland Zone"
+        },
+        {
+          "zoneId": "sauk",
+          "name": "Sauk – Southern Farmland Zone"
+        },
+        {
+          "zoneId": "shawano",
+          "name": "Shawano – Central Farmland Zone"
+        },
+        {
+          "zoneId": "sheboygan",
+          "name": "Sheboygan – Central Farmland Zone"
+        },
+        {
+          "zoneId": "st-croix",
+          "name": "St. Croix – Central Farmland Zone"
+        },
+        {
+          "zoneId": "taylor",
+          "name": "Taylor Central Farmland – Central Farmland Zone"
+        },
+        {
+          "zoneId": "trempealeau",
+          "name": "Trempealeau – Central Farmland Zone"
+        },
+        {
+          "zoneId": "vernon",
+          "name": "Vernon – Southern Farmland Zone"
+        },
+        {
+          "zoneId": "walworth",
+          "name": "Walworth – Southern Farmland Zone"
+        },
+        {
+          "zoneId": "washburn",
+          "name": "Washburn Central Farmland – Central Farmland Zone"
+        },
+        {
+          "zoneId": "washington",
+          "name": "Washington – Southern Farmland Zone"
+        },
+        {
+          "zoneId": "waukesha",
+          "name": "Waukesha – Southern Farmland Zone"
+        },
+        {
+          "zoneId": "waupaca",
+          "name": "Waupaca – Central Farmland Zone"
+        },
+        {
+          "zoneId": "waushara",
+          "name": "Waushara – Central Farmland Zone"
+        },
+        {
+          "zoneId": "winnebago",
+          "name": "Winnebago – Central Farmland Zone"
+        },
+        {
+          "zoneId": "wood",
+          "name": "Wood Central Farmland – Central Farmland Zone"
+        }
+      ]
+    },
+    {
+      "layer": "metro-subunits",
+      "nameZh": "城郊鹿管理小区（Metro Sub-unit，17 个县的城郊部分：城郊无角鹿许可、延长到 1 月 31 日的射弓季）",
+      "file": "metro-subunits.geojson",
+      "source": {
+        "label": "WI DNR ArcGIS server: WM_CWD/WM_DMU_MSU_DMZ_Ext MapServer, layer 2 \"Deer Management Units with Management Zones and Metro Subunits\" (111 polygons: DEER_MGMT_UNIT_ID, METRO_SUBUNIT_NAME, DEER_MANAGEMENT_ZONE)",
+        "url": "https://dnrmaps.wi.gov/arcgis/rest/services/WM_CWD/WM_DMU_MSU_DMZ_Ext/MapServer/2",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "WI DNR, Deer Hunting (\"Deer Management Units (DMUs) mirror county boundaries in the Central and Southern Farmland zones and are habitat-based in the Northern and Central Forest zones. Metropolitan subunits, islands of the Apostle Islands National Lakeshore and Madeline Island in Ashland County or being within the exterior boundaries of the Bad River, Lac Courte Oreilles, Lac du Flambeau, Menominee and Red Cliff Reservations have separate boundaries.\"; 2026 metro sub-unit table)",
+          "url": "https://dnr.wisconsin.gov/topic/hunt/deer",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "WI DNR, Permit Availability table embedded in the bonus availability page (County/DMU names, e.g. \"DMU 101 (DOUGLAS)\", \"BURNETT CENTRAL FARMLAND\", \"BROWN COUNTY METRO SUB-UNIT\"; live counts, read 2026-12-20)",
+          "url": "https://apps.dnr.wi.gov/gowildpermits/PermitAvailability.aspx?s=1",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "brown-metro",
+          "name": "Brown County Metro Sub-unit"
+        },
+        {
+          "zoneId": "chippewa-metro",
+          "name": "Chippewa County Metro Sub-unit"
+        },
+        {
+          "zoneId": "dane-metro",
+          "name": "Dane County Metro Sub-unit"
+        },
+        {
+          "zoneId": "douglas-metro",
+          "name": "Douglas County Superior Metro Sub-unit"
+        },
+        {
+          "zoneId": "eau-claire-metro",
+          "name": "Eau Claire County Metro Sub-unit"
+        },
+        {
+          "zoneId": "kenosha-metro",
+          "name": "Kenosha County Metro Sub-unit"
+        },
+        {
+          "zoneId": "la-crosse-metro",
+          "name": "La Crosse County Metro Sub-unit"
+        },
+        {
+          "zoneId": "manitowoc-metro",
+          "name": "Manitowoc County Metro Sub-unit"
+        },
+        {
+          "zoneId": "milwaukee-metro",
+          "name": "Milwaukee County Metro Sub-unit"
+        },
+        {
+          "zoneId": "ozaukee-metro",
+          "name": "Ozaukee County Metro Sub-unit"
+        },
+        {
+          "zoneId": "pierce-metro",
+          "name": "Pierce County Metro Sub-unit"
+        },
+        {
+          "zoneId": "racine-metro",
+          "name": "Racine County Metro Sub-unit"
+        },
+        {
+          "zoneId": "rock-metro",
+          "name": "Rock County Metro Sub-unit"
+        },
+        {
+          "zoneId": "sheboygan-metro",
+          "name": "Sheboygan County Metro Sub-unit"
+        },
+        {
+          "zoneId": "st-croix-metro",
+          "name": "St. Croix County Metro Sub-unit"
+        },
+        {
+          "zoneId": "washington-metro",
+          "name": "Washington County Metro Sub-unit"
+        },
+        {
+          "zoneId": "waukesha-metro",
+          "name": "Waukesha County Metro Sub-unit"
+        }
+      ]
+    },
+    {
+      "layer": "deer-zones",
+      "nameZh": "鹿管理区（Northern Forest、Central Forest、Central Farmland、Southern Farmland）",
+      "file": "deer-zones.geojson",
+      "source": {
+        "label": "WI DNR ArcGIS server: WM_CWD/WM_DEER_MANAGEMENT_ZONES_WTM_Ext MapServer, layer 0 \"Deer Management Zones\" (\"Four Wisconsin Deer Management Zones\")",
+        "url": "https://dnrmaps.wi.gov/arcgis/rest/services/WM_CWD/WM_DEER_MANAGEMENT_ZONES_WTM_Ext/MapServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "WI DNR, Deer Hunting (\"Deer Management Units (DMUs) mirror county boundaries in the Central and Southern Farmland zones and are habitat-based in the Northern and Central Forest zones. Metropolitan subunits, islands of the Apostle Islands National Lakeshore and Madeline Island in Ashland County or being within the exterior boundaries of the Bad River, Lac Courte Oreilles, Lac du Flambeau, Menominee and Red Cliff Reservations have separate boundaries.\"; 2026 metro sub-unit table)",
+          "url": "https://dnr.wisconsin.gov/topic/hunt/deer",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "central-farmland",
+          "name": "Central Farmland Zone"
+        },
+        {
+          "zoneId": "central-forest",
+          "name": "Central Forest Zone"
+        },
+        {
+          "zoneId": "northern-forest",
+          "name": "Northern Forest Zone"
+        },
+        {
+          "zoneId": "southern-farmland",
+          "name": "Southern Farmland Zone"
+        }
+      ]
+    },
+    {
+      "layer": "bear-zones",
+      "nameZh": "熊管理区（Zone A–F；A、B、D 区可用猎犬，C、E、F 区不可）",
+      "file": "bear-zones.geojson",
+      "source": {
+        "label": "WI DNR ArcGIS server: WM_SPECIES_MGMT_ZONES/WM_BEAR_MGMT_ZONES_WTM_Ext MapServer, layer 0 \"Bear Management Zones\" (zones A-F; HOUNDS allowed / prohibited)",
+        "url": "https://dnrmaps.wi.gov/arcgis2/rest/services/WM_SPECIES_MGMT_ZONES/WM_BEAR_MGMT_ZONES_WTM_Ext/MapServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "WI DNR, Bear Hunting (\"Bear hunting in Wisconsin is divided into six management zones. Bear hunting licenses are zone-specific\"; \"Zones A, B, D: where dogs are permitted\"; \"Zones C, E, F: where dogs are not permitted\")",
+          "url": "https://dnr.wisconsin.gov/topic/hunt/bear",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "a",
+          "name": "Bear Management Zone A (dogs allowed)"
+        },
+        {
+          "zoneId": "b",
+          "name": "Bear Management Zone B (dogs allowed)"
+        },
+        {
+          "zoneId": "c",
+          "name": "Bear Management Zone C (no dogs)"
+        },
+        {
+          "zoneId": "d",
+          "name": "Bear Management Zone D (dogs allowed)"
+        },
+        {
+          "zoneId": "e",
+          "name": "Bear Management Zone E (no dogs)"
+        },
+        {
+          "zoneId": "f",
+          "name": "Bear Management Zone F (no dogs)"
+        }
+      ]
+    },
+    {
+      "layer": "turkey-zones",
+      "nameZh": "火鸡管理区（Zone 1–7，春季和秋季相同）",
+      "file": "turkey-zones.geojson",
+      "source": {
+        "label": "WI DNR ArcGIS server: WM_SPECIES_MGMT_ZONES/WM_TURKEY_MGMT_ZONES_WTM_Ext MapServer, layer 0 \"Turkey Management Zones\" (63 polygons, TURKEY_MGMT_UNIT_ID 1-7)",
+        "url": "https://dnrmaps.wi.gov/arcgis2/rest/services/WM_SPECIES_MGMT_ZONES/WM_TURKEY_MGMT_ZONES_WTM_Ext/MapServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "WI DNR, Turkey Hunting (\"Turkey hunting in Wisconsin is divided into seven management zones\"; \"Are the spring zones the same as the fall hunting zones? Yes.\")",
+          "url": "https://dnr.wisconsin.gov/topic/hunt/turkey",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Turkey Management Zone 1"
+        },
+        {
+          "zoneId": "2",
+          "name": "Turkey Management Zone 2"
+        },
+        {
+          "zoneId": "3",
+          "name": "Turkey Management Zone 3"
+        },
+        {
+          "zoneId": "4",
+          "name": "Turkey Management Zone 4"
+        },
+        {
+          "zoneId": "5",
+          "name": "Turkey Management Zone 5"
+        },
+        {
+          "zoneId": "6",
+          "name": "Turkey Management Zone 6"
+        },
+        {
+          "zoneId": "7",
+          "name": "Turkey Management Zone 7"
+        }
+      ]
+    },
+    {
+      "layer": "waterfowl-zones",
+      "nameZh": "野鸭和骨顶鸡分区（Northern、Southern、Open Water；2026 年没有密西西比河野鸭区）",
+      "file": "waterfowl-zones.geojson",
+      "source": {
+        "label": "WI DNR ArcGIS server: WM_SPECIES_MGMT_ZONES/WM_DUCK_COOT_MGMT_ZONES_WTM_Ext MapServer, layer 0 \"Duck and Coot Management Zones\" (\"The Open Water Zone in this layer is shown by a generalized line offshore. The actual Open Water Zone consists of waters greater than 500 feet from the mainland shore of Lake Michigan and Green Bay\")",
+        "url": "https://dnrmaps.wi.gov/arcgis2/rest/services/WM_SPECIES_MGMT_ZONES/WM_DUCK_COOT_MGMT_ZONES_WTM_Ext/MapServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "WI DNR, Waterfowl Hunting (2026 season dates: Northern, Southern and Open Water Duck Zones; Northern, Southern and Mississippi River Goose Zones)",
+          "url": "https://dnr.wisconsin.gov/topic/hunt/waterfowl",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "northern",
+          "name": "Northern Duck Zone"
+        },
+        {
+          "zoneId": "open-water",
+          "name": "Open Water Duck Zone (Lake Michigan and Green Bay more than 500 feet from the mainland shore; DNR generalized offshore line)"
+        },
+        {
+          "zoneId": "southern",
+          "name": "Southern Duck Zone"
+        }
+      ]
+    },
+    {
+      "layer": "goose-zones",
+      "nameZh": "加拿大雁分区（Northern、Southern、Mississippi River）",
+      "file": "goose-zones.geojson",
+      "source": {
+        "label": "WI DNR ArcGIS server: WM_SPECIES_MGMT_ZONES/WM_GOOSE_MGMT_ZONES_WTM_Ext MapServer, layer 0 \"Goose Management Zones\"",
+        "url": "https://dnrmaps.wi.gov/arcgis2/rest/services/WM_SPECIES_MGMT_ZONES/WM_GOOSE_MGMT_ZONES_WTM_Ext/MapServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "WI DNR, Waterfowl Hunting (2026 season dates: Northern, Southern and Open Water Duck Zones; Northern, Southern and Mississippi River Goose Zones)",
+          "url": "https://dnr.wisconsin.gov/topic/hunt/waterfowl",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "mississippi-river",
+          "name": "Mississippi River Goose Zone"
+        },
+        {
+          "zoneId": "northern",
+          "name": "Northern Goose Zone"
+        },
+        {
+          "zoneId": "southern",
+          "name": "Southern Goose Zone"
+        }
+      ]
+    },
+    {
+      "layer": "elk-zones",
+      "nameZh": "马鹿管理区（Northern Elk Management Zone、Central Elk Management Zone）",
+      "file": "elk-zones.geojson",
+      "source": {
+        "label": "WI DNR ArcGIS server: WM_SPECIES_MGMT_ZONES/WM_ELK_MGMT_ZONES_WTM_Ext MapServer, layer 0 \"Elk Management Zones\" (\"elk management zones and zone names and units and unit names within Wisconsin, as of 2026\"; UNIT_NAME, GROUP_NAME, ZONE)",
+        "url": "https://dnrmaps.wi.gov/arcgis2/rest/services/WM_SPECIES_MGMT_ZONES/WM_ELK_MGMT_ZONES_WTM_Ext/MapServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "WI DNR, Elk Hunting (\"New in 2026, quotas have been assigned to hunting units or groups of units within each elk management zone\"; Unit Group A (Unit 1), B (Unit 2) CLOSED, C (Units 3, 4, and 5), D (Units 6 and 7); E (Units 8, 11, and 14), F (Unit 10), G (Units 9, 12, and 13))",
+          "url": "https://dnr.wisconsin.gov/topic/hunt/elkhunting",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "central",
+          "name": "Central Elk Management Zone (hunting units 8-14)"
+        },
+        {
+          "zoneId": "northern",
+          "name": "Northern Elk Management Zone (hunting units 1-7)"
+        }
+      ]
+    },
+    {
+      "layer": "elk-units",
+      "nameZh": "马鹿狩猎单元（Unit 1–14；2026 年起许可按单元组 A–G 发放）",
+      "file": "elk-units.geojson",
+      "source": {
+        "label": "WI DNR ArcGIS server: WM_SPECIES_MGMT_ZONES/WM_ELK_MGMT_ZONES_WTM_Ext MapServer, layer 0 \"Elk Management Zones\" (\"elk management zones and zone names and units and unit names within Wisconsin, as of 2026\"; UNIT_NAME, GROUP_NAME, ZONE)",
+        "url": "https://dnrmaps.wi.gov/arcgis2/rest/services/WM_SPECIES_MGMT_ZONES/WM_ELK_MGMT_ZONES_WTM_Ext/MapServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "WI DNR, Elk Hunting (\"New in 2026, quotas have been assigned to hunting units or groups of units within each elk management zone\"; Unit Group A (Unit 1), B (Unit 2) CLOSED, C (Units 3, 4, and 5), D (Units 6 and 7); E (Units 8, 11, and 14), F (Unit 10), G (Units 9, 12, and 13))",
+          "url": "https://dnr.wisconsin.gov/topic/hunt/elkhunting",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Elk Hunting Unit 1 (Northern Elk Management Zone; 2026 Unit Group A)"
+        },
+        {
+          "zoneId": "2",
+          "name": "Elk Hunting Unit 2 (Northern Elk Management Zone; 2026 Unit Group B)"
+        },
+        {
+          "zoneId": "3",
+          "name": "Elk Hunting Unit 3 (Northern Elk Management Zone; 2026 Unit Group C)"
+        },
+        {
+          "zoneId": "4",
+          "name": "Elk Hunting Unit 4 (Northern Elk Management Zone; 2026 Unit Group C)"
+        },
+        {
+          "zoneId": "5",
+          "name": "Elk Hunting Unit 5 (Northern Elk Management Zone; 2026 Unit Group C)"
+        },
+        {
+          "zoneId": "6",
+          "name": "Elk Hunting Unit 6 (Northern Elk Management Zone; 2026 Unit Group D)"
+        },
+        {
+          "zoneId": "7",
+          "name": "Elk Hunting Unit 7 (Northern Elk Management Zone; 2026 Unit Group D)"
+        },
+        {
+          "zoneId": "8",
+          "name": "Elk Hunting Unit 8 (Central Elk Management Zone; 2026 Unit Group E)"
+        },
+        {
+          "zoneId": "9",
+          "name": "Elk Hunting Unit 9 (Central Elk Management Zone; 2026 Unit Group G)"
+        },
+        {
+          "zoneId": "10",
+          "name": "Elk Hunting Unit 10 (Central Elk Management Zone; 2026 Unit Group F)"
+        },
+        {
+          "zoneId": "11",
+          "name": "Elk Hunting Unit 11 (Central Elk Management Zone; 2026 Unit Group E)"
+        },
+        {
+          "zoneId": "12",
+          "name": "Elk Hunting Unit 12 (Central Elk Management Zone; 2026 Unit Group G)"
+        },
+        {
+          "zoneId": "13",
+          "name": "Elk Hunting Unit 13 (Central Elk Management Zone; 2026 Unit Group G)"
+        },
+        {
+          "zoneId": "14",
+          "name": "Elk Hunting Unit 14 (Central Elk Management Zone; 2026 Unit Group E)"
+        }
+      ]
+    },
+    {
+      "layer": "ruffed-grouse-zones",
+      "nameZh": "披肩榛鸡分区（Zone A、Zone B）",
+      "file": "ruffed-grouse-zones.geojson",
+      "source": {
+        "label": "WI DNR ArcGIS server: WM_SPECIES_MGMT_ZONES/WM_RUFFED_GROUSE_MGMT_ZONES_WTM_Ext MapServer, layer 0 \"Ruffed Grouse Management Zones\"",
+        "url": "https://dnrmaps.wi.gov/arcgis2/rest/services/WM_SPECIES_MGMT_ZONES/WM_RUFFED_GROUSE_MGMT_ZONES_WTM_Ext/MapServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "WI DNR, Small Game Hunting (2026 seasons: ruffed grouse Zone A / Zone B; cottontail rabbit Northern Zone / Southern Zone)",
+          "url": "https://dnr.wisconsin.gov/topic/hunt/smgame",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "a",
+          "name": "Ruffed Grouse Zone A"
+        },
+        {
+          "zoneId": "b",
+          "name": "Ruffed Grouse Zone B"
+        }
+      ]
+    },
+    {
+      "layer": "furbearer-zones",
+      "nameZh": "短尾猫、渔貂、水獭分区（Northern、Southern，三种共用）",
+      "file": "furbearer-zones.geojson",
+      "source": {
+        "label": "WI DNR ArcGIS server: WM_SPECIES_MGMT_ZONES/WM_BOBCAT_FISHER_OTTER_MGMT_ZONES_WTM_Ext MapServer, layer 0 \"Bobcat, Fisher, and Otter Management Zones\"",
+        "url": "https://dnrmaps.wi.gov/arcgis2/rest/services/WM_SPECIES_MGMT_ZONES/WM_BOBCAT_FISHER_OTTER_MGMT_ZONES_WTM_Ext/MapServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "WI DNR, Trapping season dates and application deadlines (2026: bobcat \"North and South zones, Period 1 / Period 2\"; fisher \"North and South Zones\"; otter \"North zone\" / \"South zone\")",
+          "url": "https://dnr.wisconsin.gov/topic/trap/dates.html",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "WI DNR, Small Game Hunting (2026 seasons: ruffed grouse Zone A / Zone B; cottontail rabbit Northern Zone / Southern Zone)",
+          "url": "https://dnr.wisconsin.gov/topic/hunt/smgame",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "northern",
+          "name": "Northern Zone (bobcat, fisher, otter)"
+        },
+        {
+          "zoneId": "southern",
+          "name": "Southern Zone (bobcat, fisher, otter)"
+        }
+      ]
+    },
+    {
+      "layer": "rabbit-zones",
+      "nameZh": "棉尾兔分区（Northern、Southern）",
+      "file": "rabbit-zones.geojson",
+      "source": {
+        "label": "WI DNR ArcGIS server: WM_SPECIES_MGMT_ZONES/WM_COTTONTAIL_RABBIT_MGMT_ZONES_WTM_Ext MapServer, layer 0 \"Cottontail Rabbit Management Zones\"",
+        "url": "https://dnrmaps.wi.gov/arcgis2/rest/services/WM_SPECIES_MGMT_ZONES/WM_COTTONTAIL_RABBIT_MGMT_ZONES_WTM_Ext/MapServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "WI DNR, Small Game Hunting (2026 seasons: ruffed grouse Zone A / Zone B; cottontail rabbit Northern Zone / Southern Zone)",
+          "url": "https://dnr.wisconsin.gov/topic/hunt/smgame",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "northern",
+          "name": "Northern Cottontail Rabbit Zone"
+        },
+        {
+          "zoneId": "southern",
+          "name": "Southern Cottontail Rabbit Zone"
+        }
+      ]
+    },
+    {
+      "layer": "pheasant-stocked-properties",
+      "nameZh": "雉鸡放养的公共猎地（2026 年 DNR 放养雉鸡的州有地和合作地块）",
+      "file": "pheasant-stocked-properties.geojson",
+      "source": {
+        "label": "WI DNR ArcGIS server: WM_LMS/WM_Upland_Game_Birds_Ext MapServer, layer 1 \"Pheasant Stocking\" (217 polygons, STOCKING_YEAR 2026, PROP_NAME; the polygons with MAP_VISIBLE_FLAG = Y)",
+        "url": "https://dnrmaps.wi.gov/arcgis/rest/services/WM_LMS/WM_Upland_Game_Birds_Ext/MapServer/1",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "WI DNR, Small Game Hunting (2026 seasons: ruffed grouse Zone A / Zone B; cottontail rabbit Northern Zone / Southern Zone)",
+          "url": "https://dnr.wisconsin.gov/topic/hunt/smgame",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "adell-wildlife-area",
+          "name": "Adell Wildlife Area (Sheboygan)"
+        },
+        {
+          "zoneId": "albany-wildlife-area",
+          "name": "Albany Wildlife Area (Green)"
+        },
+        {
+          "zoneId": "allenton-wildlife-area",
+          "name": "Allenton Wildlife Area (Washington)"
+        },
+        {
+          "zoneId": "avon-bottoms-wildlife-area",
+          "name": "Avon Bottoms Wildlife Area (Rock)"
+        },
+        {
+          "zoneId": "bad-fish-creek-wildlife-area",
+          "name": "Bad Fish Creek Wildlife Area (Dane)"
+        },
+        {
+          "zoneId": "blackhawk-lake-recreational-area",
+          "name": "Blackhawk Lake Recreational Area (Iowa)"
+        },
+        {
+          "zoneId": "borst-valley-wildlife-area",
+          "name": "Borst Valley Wildlife Area (Trempealeau)"
+        },
+        {
+          "zoneId": "brillion-wildlife-area",
+          "name": "Brillion Wildlife Area (Calumet)"
+        },
+        {
+          "zoneId": "brooklyn-wildlife-area",
+          "name": "Brooklyn Wildlife Area (Dane, Green)"
+        },
+        {
+          "zoneId": "cd-buzz-besadny-fish-and-wildlife-area",
+          "name": "C.D. (Buzz) Besadny Fish and Wildlife Area (Kewaunee)"
+        },
+        {
+          "zoneId": "chimney-rock-wildlife-area",
+          "name": "Chimney Rock Wildlife Area (Trempealeau)"
+        },
+        {
+          "zoneId": "county-farm-maple-hills-recreation-area",
+          "name": "County Farm - Maple Hills Recreation Area (Shawano)"
+        },
+        {
+          "zoneId": "deansville-wildlife-area",
+          "name": "Deansville Wildlife Area (Dane)"
+        },
+        {
+          "zoneId": "dorn-creek-fishery-area",
+          "name": "Dorn Creek Fishery Area (Dane)"
+        },
+        {
+          "zoneId": "dunnville-wildlife-area",
+          "name": "Dunnville Wildlife Area (Dunn)"
+        },
+        {
+          "zoneId": "eldorado-wildlife-area",
+          "name": "Eldorado Wildlife Area (Fond du Lac)"
+        },
+        {
+          "zoneId": "evansville-wildlife-area",
+          "name": "Evansville Wildlife Area (Rock)"
+        },
+        {
+          "zoneId": "extensive-wildlife-habitat-walworth-10049",
+          "name": "Extensive Wildlife Habitat (Walworth; DNR property 10049)"
+        },
+        {
+          "zoneId": "extensive-wildlife-habitat-walworth-10107",
+          "name": "Extensive Wildlife Habitat (Walworth; DNR property 10107)"
+        },
+        {
+          "zoneId": "footville-wildlife-area",
+          "name": "Footville Wildlife Area (Rock)"
+        },
+        {
+          "zoneId": "french-creek-wildlife-area",
+          "name": "French Creek Wildlife Area (Columbia, Marquette)"
+        },
+        {
+          "zoneId": "gardner-swamp-wildlife-area",
+          "name": "Gardner Swamp Wildlife Area (Door)"
+        },
+        {
+          "zoneId": "glacial-habitat-restoration-columbia-dodge",
+          "name": "Glacial Habitat Restoration (Columbia, Dodge)"
+        },
+        {
+          "zoneId": "glacial-habitat-restoration-dodge-fond-du-lac-winnebago",
+          "name": "Glacial Habitat Restoration (Dodge, Fond du Lac, Winnebago)"
+        },
+        {
+          "zoneId": "goose-lake-wildlife-area",
+          "name": "Goose Lake Wildlife Area (Dane)"
+        },
+        {
+          "zoneId": "grand-river-marsh-wildlife-area",
+          "name": "Grand River Marsh Wildlife Area (Green Lake)"
+        },
+        {
+          "zoneId": "grassy-lake-wildlife-area",
+          "name": "Grassy Lake Wildlife Area (Columbia)"
+        },
+        {
+          "zoneId": "holland-wildlife-area",
+          "name": "Holland Wildlife Area (Brown)"
+        },
+        {
+          "zoneId": "honey-creek-wildlife-area",
+          "name": "Honey Creek Wildlife Area (Racine)"
+        },
+        {
+          "zoneId": "hook-lake-grass-lake-wildlife-and-natural-area",
+          "name": "Hook Lake/Grass Lake Wildlife and Natural Area (Dane)"
+        },
+        {
+          "zoneId": "horicon-wildlife-area",
+          "name": "Horicon Wildlife Area (Dodge)"
+        },
+        {
+          "zoneId": "jackson-marsh-wildlife-area",
+          "name": "Jackson Marsh Wildlife Area (Washington)"
+        },
+        {
+          "zoneId": "jefferson-marsh-state-wildlife-and-natural-area",
+          "name": "Jefferson Marsh State Wildlife and Natural Area (Jefferson)"
+        },
+        {
+          "zoneId": "kettle-moraine-state-forest-northern-unit-iansr",
+          "name": "Kettle Moraine State Forest-Northern Unit-IANSR (Fond du Lac, Sheboygan)"
+        },
+        {
+          "zoneId": "kettle-moraine-state-forest-southern-unit",
+          "name": "Kettle Moraine State Forest-Southern Unit (Jefferson, Walworth, Waukesha)"
+        },
+        {
+          "zoneId": "kickapoo-valley-reserve-state-natural-area",
+          "name": "Kickapoo Valley Reserve State Natural Area (Vernon)"
+        },
+        {
+          "zoneId": "kickapoo-wildlife-area",
+          "name": "Kickapoo Wildlife Area (Crawford)"
+        },
+        {
+          "zoneId": "killsnake-wildlife-area",
+          "name": "Killsnake Wildlife Area (Calumet, Manitowoc)"
+        },
+        {
+          "zoneId": "lake-mills-wildlife-area",
+          "name": "Lake Mills Wildlife Area (Jefferson)"
+        },
+        {
+          "zoneId": "lakes-coulee-wildlife-area",
+          "name": "Lakes Coulee Wildlife Area (Trempealeau)"
+        },
+        {
+          "zoneId": "lima-marsh-storrs-lake-wildlife-area",
+          "name": "Lima Marsh - Storrs Lake Wildlife Area (Rock)"
+        },
+        {
+          "zoneId": "lodi-marsh-wildlife-area",
+          "name": "Lodi Marsh Wildlife Area (Dane)"
+        },
+        {
+          "zoneId": "lower-wisconsin-state-riverway-grant",
+          "name": "Lower Wisconsin State Riverway (Grant)"
+        },
+        {
+          "zoneId": "lower-wisconsin-state-riverway-iowa",
+          "name": "Lower Wisconsin State Riverway (Iowa)"
+        },
+        {
+          "zoneId": "lower-wisconsin-state-riverway-richland",
+          "name": "Lower Wisconsin State Riverway (Richland)"
+        },
+        {
+          "zoneId": "lower-wolf-river-bottomlands-natural-resource-area",
+          "name": "Lower Wolf River Bottomlands Natural Resource Area (Shawano)"
+        },
+        {
+          "zoneId": "mazomanie-wildlife-area",
+          "name": "Mazomanie Wildlife Area (Dane)"
+        },
+        {
+          "zoneId": "mcmillan-wildlife-area",
+          "name": "McMillan Wildlife Area (Marathon)"
+        },
+        {
+          "zoneId": "mud-lake-wildlife-area-columbia",
+          "name": "Mud Lake Wildlife Area-Columbia (Columbia)"
+        },
+        {
+          "zoneId": "mud-lake-wildlife-area-dodge",
+          "name": "Mud Lake Wildlife Area-Dodge (Dodge)"
+        },
+        {
+          "zoneId": "mullet-creek-wildlife-area",
+          "name": "Mullet Creek Wildlife Area (Fond du Lac)"
+        },
+        {
+          "zoneId": "navarino-wildlife-area",
+          "name": "Navarino Wildlife Area (Shawano)"
+        },
+        {
+          "zoneId": "new-munster-wildlife-area",
+          "name": "New Munster Wildlife Area (Kenosha)"
+        },
+        {
+          "zoneId": "nichols-creek-wildlife-area",
+          "name": "Nichols Creek Wildlife Area (Sheboygan)"
+        },
+        {
+          "zoneId": "paradise-marsh-wildlife-area",
+          "name": "Paradise Marsh Wildlife Area (Columbia)"
+        },
+        {
+          "zoneId": "paradise-valley-wildlife-area",
+          "name": "Paradise Valley Wildlife Area (Waukesha)"
+        },
+        {
+          "zoneId": "peter-helland-wildlife-area",
+          "name": "Peter Helland Wildlife Area (Columbia)"
+        },
+        {
+          "zoneId": "pine-island-wildlife-area",
+          "name": "Pine Island Wildlife Area (Columbia, Sauk)"
+        },
+        {
+          "zoneId": "princes-point-wildlife-area",
+          "name": "Princes Point Wildlife Area (Jefferson)"
+        },
+        {
+          "zoneId": "richard-bong-recreation-area",
+          "name": "Richard Bong Recreation Area (Kenosha)"
+        },
+        {
+          "zoneId": "rome-pond-wildlife-area",
+          "name": "Rome Pond Wildlife Area (Jefferson)"
+        },
+        {
+          "zoneId": "sauk-prairie-recreation-area",
+          "name": "Sauk Prairie Recreation Area (Sauk)"
+        },
+        {
+          "zoneId": "scattered-wildlife-chippewa",
+          "name": "Scattered Wildlife (Chippewa)"
+        },
+        {
+          "zoneId": "scattered-wildlife-jackson",
+          "name": "Scattered Wildlife (Jackson)"
+        },
+        {
+          "zoneId": "shaw-marsh-wildlife-area",
+          "name": "Shaw Marsh Wildlife Area (Dodge)"
+        },
+        {
+          "zoneId": "sheboygan-marsh-wildlife-area",
+          "name": "Sheboygan Marsh Wildlife Area (Sheboygan)"
+        },
+        {
+          "zoneId": "south-beaver-creek-wildlife-area",
+          "name": "South Beaver Creek Wildlife Area (Jackson)"
+        },
+        {
+          "zoneId": "statewide-habitat-areas",
+          "name": "Statewide Habitat Areas (Racine)"
+        },
+        {
+          "zoneId": "statewide-wildlife-habitat",
+          "name": "Statewide Wildlife Habitat (Dodge)"
+        },
+        {
+          "zoneId": "stream-bank-protection-fee-program-jackson-monroe",
+          "name": "Stream Bank Protection Fee Program (Jackson, Monroe)"
+        },
+        {
+          "zoneId": "stream-bank-protection-fee-program-racine-walworth",
+          "name": "Stream Bank Protection Fee Program (Racine, Walworth)"
+        },
+        {
+          "zoneId": "theresa-wildlife-area",
+          "name": "Theresa Wildlife Area (Dodge, Washington)"
+        },
+        {
+          "zoneId": "tichigan-wildlife-area",
+          "name": "Tichigan Wildlife Area (Racine)"
+        },
+        {
+          "zoneId": "tom-lawin-wildlife-area",
+          "name": "Tom Lawin Wildlife Area (Chippewa)"
+        },
+        {
+          "zoneId": "tri-creek-watershed",
+          "name": "Tri-Creek Watershed (Monroe)"
+        },
+        {
+          "zoneId": "vernon-wildlife-area",
+          "name": "Vernon Wildlife Area (Waukesha)"
+        },
+        {
+          "zoneId": "waterloo-wildlife-area",
+          "name": "Waterloo Wildlife Area (Dodge, Jefferson)"
+        },
+        {
+          "zoneId": "white-river-marsh-wildlife-area",
+          "name": "White River Marsh Wildlife Area (Green Lake)"
+        },
+        {
+          "zoneId": "willow-creek-fishery-area",
+          "name": "Willow Creek Fishery Area (Richland)"
+        },
+        {
+          "zoneId": "yellowstone-wildlife-area",
+          "name": "Yellowstone Wildlife Area (Lafayette)"
+        }
+      ]
+    },
+    {
+      "layer": "cwd-counties",
+      "nameZh": "鹿诱饵和投喂禁令县（因 CWD；2026 年 12 月 20 日的状态和已公布的 2027 年新增禁令）",
+      "file": "cwd-counties.geojson",
+      "source": {
+        "label": "WI DNR, Baiting and feeding regulations (\"A new baiting and feeding ban for Taylor County started Dec. 1, 2026 ... Brown, Price, Rusk, Sawyer and Kewaunee counties will have new baiting and feeding bans go into place on Jan. 4, 2027 ... Iron and Ashland counties also will start baiting and feeding bans on Feb. 1. Additionally, Washburn County had its baiting and feeding ban removed on Nov. 9.\"; allowed: \"Ashland, Bayfield, Burnett, Door, Douglas, Brown, Iron, Kewaunee, Price, Rusk, Sawyer and Washburn Counties\")",
+        "url": "https://dnr.wisconsin.gov/topic/hunt/bait.html",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "WI DNR ArcGIS server: DW_Map_Dynamic/EN_Reference_Layers_WTM_Ext MapServer, layer 4 \"County Boundaries\" (72 counties)",
+          "url": "https://dnrmaps.wi.gov/arcgis/rest/services/DW_Map_Dynamic/EN_Reference_Layers_WTM_Ext/MapServer/4",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "WI DNR ArcGIS server: WM_CWD/WM_CWD_WTM_Ext MapServer, layer 7 \"CWD Affected Counties\" (\"match the counties that are prohibited from baiting and feeding\"; 64 county codes - not current, only compared)",
+          "url": "https://dnrmaps.wi.gov/arcgis/rest/services/WM_CWD/WM_CWD_WTM_Ext/MapServer/7",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "ban",
+          "name": "Deer baiting and feeding banned (60 counties, as of Dec. 20, 2026)"
+        },
+        {
+          "zoneId": "ban-2027-01-04",
+          "name": "Deer baiting and feeding ban starts Jan. 4, 2027 (Brown, Kewaunee, Price, Rusk, Sawyer)"
+        },
+        {
+          "zoneId": "ban-2027-02-01",
+          "name": "Deer baiting and feeding ban starts Feb. 1, 2027 (Ashland, Iron)"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "wolf-zones",
+      "nameZh": "狼管理区（Zone 1–6 及子区）",
+      "source": {
+        "label": "WI DNR ArcGIS server: WM_SPECIES_MGMT_ZONES/WM_WOLF_MGMT_ZONES_WTM_Ext MapServer, layer 0 \"Wolf Management Zones\"",
+        "url": "https://dnrmaps.wi.gov/arcgis2/rest/services/WM_SPECIES_MGMT_ZONES/WM_WOLF_MGMT_ZONES_WTM_Ext/MapServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "WI DNR, Wolf Hunting (\"Following a federal court ruling on Feb. 10, 2022, gray wolves are listed as an endangered species ... Harvest and lethal depredation control are prohibited.\"; \"Because there is no wolf harvest season at this time, no applications will be accepted\")",
+          "url": "https://dnr.wisconsin.gov/topic/hunt/wolf",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "no wolf season: wolves are federally listed since the Feb. 10, 2022 court ruling and \"no applications will be accepted\" (DNR wolf page) - not drawn"
+        }
+      ]
+    },
+    {
+      "layer": "beaver-zones",
+      "nameZh": "河狸诱捕分区（Zone A–D）",
+      "source": {
+        "label": "WI DNR ArcGIS server: WM_SPECIES_MGMT_ZONES/WM_BEAVER_MGMT_ZONES_WTM_Ext MapServer, layer 0 \"Beaver Management Zones\"",
+        "url": "https://dnrmaps.wi.gov/arcgis2/rest/services/WM_SPECIES_MGMT_ZONES/WM_BEAVER_MGMT_ZONES_WTM_Ext/MapServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "WI DNR, Trapping season dates and application deadlines (2026: bobcat \"North and South zones, Period 1 / Period 2\"; fisher \"North and South Zones\"; otter \"North zone\" / \"South zone\")",
+          "url": "https://dnr.wisconsin.gov/topic/trap/dates.html",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "beaver zones A-D are trapping-only seasons; no hunt uses them - not drawn"
+        }
+      ]
+    },
+    {
+      "layer": "mink-muskrat-zones",
+      "nameZh": "水貂和麝鼠诱捕分区（Northern、Central、Southern、Mississippi River）",
+      "source": {
+        "label": "WI DNR ArcGIS server: WM_SPECIES_MGMT_ZONES/WM_MINK_MUSKRAT_MGMT_ZONES_WTM_Ext MapServer, layer 0 \"Mink and Muskrat Management Zones\"",
+        "url": "https://dnrmaps.wi.gov/arcgis2/rest/services/WM_SPECIES_MGMT_ZONES/WM_MINK_MUSKRAT_MGMT_ZONES_WTM_Ext/MapServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "WI DNR, Trapping season dates and application deadlines (2026: bobcat \"North and South zones, Period 1 / Period 2\"; fisher \"North and South Zones\"; otter \"North zone\" / \"South zone\")",
+          "url": "https://dnr.wisconsin.gov/topic/trap/dates.html",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "mink / muskrat zones are trapping-only seasons; no hunt uses them - not drawn"
+        }
+      ]
+    },
+    {
+      "layer": "sharp-tailed-grouse",
+      "nameZh": "尖尾松鸡狩猎区",
+      "source": {
+        "label": "WI DNR, 2026-2027 Online Hunting Regulations, Small Game - Upland Birds table (\"Sharp-tailed grouse | ... | Zone-specific permits | *No season in 2026\")",
+        "url": "https://dnr.wisconsin.gov/topic/Hunt/regulations/OnlineHuntingRegulations",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "WI DNR, Hunting season dates (2026 seasons: \"Sharp-tailed grouse / Zone-specific permits / No Season 2026\")",
+          "url": "https://dnr.wisconsin.gov/topic/hunt/dates.html",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "no season (2026-2027 online hunting regulations, upland birds table: \"Sharp-tailed grouse ... Zone-specific permits ... *No season in 2026\") - not drawn"
+        }
+      ]
+    },
+    {
+      "layer": "cwd-herd-reduction-zone",
+      "nameZh": "DNR 旧的 CWD 减群区（Herd Reduction Zone）",
+      "source": {
+        "label": "WI DNR ArcGIS server: WM_CWD/WM_CWD_WTM_Ext MapServer, layer 0 \"Herd Reduction Zone\" (\"Border of the current chronic wasting disease management zone\")",
+        "url": "https://dnrmaps.wi.gov/arcgis/rest/services/WM_CWD/WM_CWD_WTM_Ext/MapServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "WI DNR, Baiting and feeding regulations (\"A new baiting and feeding ban for Taylor County started Dec. 1, 2026 ... Brown, Price, Rusk, Sawyer and Kewaunee counties will have new baiting and feeding bans go into place on Jan. 4, 2027 ... Iron and Ashland counties also will start baiting and feeding bans on Feb. 1. Additionally, Washburn County had its baiting and feeding ban removed on Nov. 9.\"; allowed: \"Ashland, Bayfield, Burnett, Door, Douglas, Brown, Iron, Kewaunee, Price, Rusk, Sawyer and Washburn Counties\")",
+          "url": "https://dnr.wisconsin.gov/topic/hunt/bait.html",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "old CWD management zone outline; no 2026 season, permit or rule uses it (CWD rules are by county: cwd-counties) - not drawn"
+        }
+      ]
+    }
+  ]
+}
