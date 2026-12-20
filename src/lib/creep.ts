@@ -35,6 +35,15 @@ function prefFraction(above: number, atLevel: number, tags: number): number {
  */
 export const SQUARED_OFFSET = 1;
 const sqWeight = (p: number) => (p + SQUARED_OFFSET) ** 2;
+/** Montana: 1 + P², P counting the point bought with this application; held −1 = applied without buying one (weight 1). */
+const onePlusSq = (p: number) => 1 + (p + 1) ** 2;
+const weightOf = (d: DrawStats) => (d.weightFormula === 'one-plus-squared' ? onePlusSq : sqWeight);
+/** Applicants missing from the point table (Montana: didn't buy a point) still hold one chance. */
+function weightedRows(d: DrawStats, rows: { points: number; applicants: number }[]) {
+  if (d.weightFormula !== 'one-plus-squared' || d.applicants === undefined) return rows;
+  const rest = d.applicants - rows.reduce((s, r) => s + r.applicants, 0);
+  return rest > 0 ? [...rows, { points: -1, applicants: rest }] : rows;
+}
 /** Bonus draw random round: one draw number for the application plus one per point, lowest counts (Utah R657-62-8(5)). */
 const linWeight = (p: number) => p + 1;
 
@@ -71,7 +80,10 @@ function cachedLambda(d: DrawStats, solve: () => number): number {
 function outcome(d: DrawStats, p: number): { pref: number; odds: number } | undefined {
   if (!usable(d)) return undefined;
   const rows = rowsOf(d);
-  if (d.weighting === 'squared-points') return { pref: 0, odds: oddsAt(cachedLambda(d, () => solveLambda(rows, d.tags!, sqWeight)), sqWeight(p)) };
+  if (d.weighting === 'squared-points') {
+    const w = weightOf(d);
+    return { pref: 0, odds: oddsAt(cachedLambda(d, () => solveLambda(weightedRows(d, rows), d.tags!, w)), w(p)) };
+  }
   if (d.weighting === 'points') return undefined; // formula unknown: no per-level model
   const total = rows.reduce((s, r) => s + r.applicants, 0);
   const pointsTags = d.tags! * (d.preferenceShare ?? 1);
@@ -98,9 +110,23 @@ function outcome(d: DrawStats, p: number): { pref: number; odds: number } | unde
     return { pref, odds: clamp01(rr + (1 - rr) * pref) };
   }
   const pref = prefFraction(above, atLevel, pointsTags);
+  if (d.randomPool === 'no-points') return { pref, odds: pref }; // point holders never enter the random share
   const remaining = total - Math.min(pointsTags, total);
   const rr = remaining > 0 ? Math.min(1, randomTags / remaining) : 0;
   return { pref, odds: clamp01(pref + (1 - pref) * rr) };
+}
+
+/**
+ * Montana-style random share among applicants who hold and buy no points (randomPool 'no-points'): their realized rate,
+ * or the share's tags over their number. Undefined for other draws.
+ */
+export function noPointsOdds(d: DrawStats): number | undefined {
+  if (d.randomPool !== 'no-points' || d.tags === undefined || d.applicants === undefined) return undefined;
+  const rows = rowsOf(d);
+  const n = d.applicants - rows.reduce((s, r) => s + r.applicants, 0);
+  if (n <= 0) return undefined;
+  if (d.drawn !== undefined && rows.every((r) => r.drawn !== undefined)) return clamp01((d.drawn - rows.reduce((s, r) => s + r.drawn!, 0)) / n);
+  return clamp01((d.tags * (1 - (d.preferenceShare ?? 1))) / n);
 }
 
 /** Chance that a first-choice applicant at `p` points draws, from the applicant distribution alone. */
@@ -123,7 +149,7 @@ export function rateAt(d: DrawStats, p: number): number | undefined {
   if (d.order !== 'random-first' && !d.weighting && level?.drawn !== undefined) {
     const pointsTags = d.tags! * (d.preferenceShare ?? 1);
     const remaining = total - Math.min(pointsTags, total);
-    const rr = remaining > 0 ? Math.min(1, (d.tags! - pointsTags) / remaining) : 0;
+    const rr = d.randomPool === 'no-points' ? 0 : remaining > 0 ? Math.min(1, (d.tags! - pointsTags) / remaining) : 0;
     const pref = level.drawn / level.applicants;
     return clamp01(pref + (1 - pref) * rr);
   }
@@ -203,6 +229,8 @@ export function projectNext(d: DrawStats, m: CreepModel): DrawStats {
     randomWeight: d.randomWeight,
     pool: d.pool,
     weighting: d.weighting,
+    weightFormula: d.weightFormula,
+    randomPool: d.randomPool,
     byPoints,
     applicants: byPoints.reduce((s, r) => s + r.applicants, 0),
   };

@@ -1,0 +1,2669 @@
+{
+  "mapNoteZh": "猎区是蒙大拿鱼类、野生动物和公园局（FWP）的狩猎区（Hunting District，HD），用 FWP 法规里印的三位数号码表示，许可和特许证号码就是「区号-两位类型号」，例如马鹿特许证 270-50 在 270 区。每个物种有自己的一套区：骡鹿、白尾鹿和马鹿共用一套鹿和马鹿狩猎区，叉角羚、驼鹿、大角羊、雪羊、野牛各有一套，同一个号码在不同物种里是不同的地方；黑熊按黑熊管理单元（BMU），美洲狮按美洲狮管理单元（LMU），灰狼按 FWP 的 7 个大区（Region 1–7）再加 Yellowstone 国家公园北边的 313、316 两个灰狼管理单元（WMU，配额单独计算，不算在 Region 3 里）。火鸡的一般许可春季全州有效、秋季 Region 4 以外有效，各大区的火鸡许可（199、299、499、599、699、799）只在各自的区域有效，这些区域互相重叠。只在区内一部分有效的许可（例如「Rye Creek 以北」「国家森林以外」「Yellowstone 河以北」或某个 WMA），地图一般画整个区，少数画 FWP 发布的局部猎区（portion）边界，具体限制见每个猎号的说明。印第安保留地（Blackfeet、Flathead、Fort Belknap、Fort Peck、Rocky Boy's、Crow、Northern Cheyenne）、Glacier 和 Yellowstone 国家公园、Sun River Game Preserve 不属于任何狩猎区，地图上是空白；2026 年关闭的区也照样画出。边界来自 FWP 官方 GIS 的 2026–2027 年猎区图层，为了加载快做了简化：只删减了多余的点，相邻猎区共用的边界简化后仍完全重合，没有挪动边界（鹿和马鹿、美洲狮的区与原图最多差约 65 米，其他物种最多约 44 米，小区按比例更精细）。FWP 声明 GIS 仅供参考，以委员会通过的狩猎区法定边界描述（Hunting District Legal Descriptions）和法规为准。",
+  "layers": [
+    {
+      "layer": "deer-elk-districts",
+      "nameZh": "鹿和马鹿狩猎区（Deer & Elk Hunting District，骡鹿、白尾鹿、马鹿共用）",
+      "file": "deer-elk-districts.geojson",
+      "source": {
+        "label": "Montana Fish, Wildlife & Parks (FWP) GIS: \"Deer and Elk Hunting Districts (2026 and 2027 Seasons)\", ArcGIS Online item d148ae5ae2374132b53b438b6c03264f",
+        "url": "https://services3.arcgis.com/Cdxz8r11hT0MGzg1/arcgis/rest/services/ADMBND_HD_DEERELKLION/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "FWP GIS: \"Deer and Elk Hunting Districts (2026 and 2027 Seasons)\" (ArcGIS Online item d148ae5ae2374132b53b438b6c03264f)",
+          "url": "https://www.arcgis.com/home/item.html?id=d148ae5ae2374132b53b438b6c03264f",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "FWP: 2026/2027 Hunting District Legal Descriptions (adopted by the Fish & Wildlife Commission Dec. 4, 2025)",
+          "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-2027-legal-descriptions-finalfor-web.pdf",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "100",
+          "name": "North Kootenai"
+        },
+        {
+          "zoneId": "101",
+          "name": "Eureka"
+        },
+        {
+          "zoneId": "103",
+          "name": "South Salish"
+        },
+        {
+          "zoneId": "104",
+          "name": "Cabinets"
+        },
+        {
+          "zoneId": "110",
+          "name": "North Fork"
+        },
+        {
+          "zoneId": "120",
+          "name": "Blacktail"
+        },
+        {
+          "zoneId": "121",
+          "name": "West Clark Fork"
+        },
+        {
+          "zoneId": "122",
+          "name": "Thompson River"
+        },
+        {
+          "zoneId": "123",
+          "name": "Clark Mountain"
+        },
+        {
+          "zoneId": "124",
+          "name": "Arvilla"
+        },
+        {
+          "zoneId": "130",
+          "name": "Swan"
+        },
+        {
+          "zoneId": "140",
+          "name": "Lower South Fork"
+        },
+        {
+          "zoneId": "141",
+          "name": "Lower Middle Fork"
+        },
+        {
+          "zoneId": "150",
+          "name": "Upper South Fork"
+        },
+        {
+          "zoneId": "170",
+          "name": "Flathead River"
+        },
+        {
+          "zoneId": "200",
+          "name": "North St. Regis"
+        },
+        {
+          "zoneId": "201",
+          "name": "Missoula - Ninemile - North Superior"
+        },
+        {
+          "zoneId": "202",
+          "name": "South Superior"
+        },
+        {
+          "zoneId": "204",
+          "name": "North Sapphire"
+        },
+        {
+          "zoneId": "210",
+          "name": "John Long Range"
+        },
+        {
+          "zoneId": "211",
+          "name": "Upper Rock Creek-Georgetown Lake"
+        },
+        {
+          "zoneId": "212",
+          "name": "West Flint Range"
+        },
+        {
+          "zoneId": "213",
+          "name": "East Flint Range"
+        },
+        {
+          "zoneId": "214",
+          "name": "Mill Creek-Storm Lake"
+        },
+        {
+          "zoneId": "215",
+          "name": "East Deer Lodge"
+        },
+        {
+          "zoneId": "216",
+          "name": "West Rock Creek-Quigg Peak"
+        },
+        {
+          "zoneId": "217",
+          "name": "Northwest Flint Range"
+        },
+        {
+          "zoneId": "240",
+          "name": "West Bitterroot"
+        },
+        {
+          "zoneId": "250",
+          "name": "West Fork Bitterroot"
+        },
+        {
+          "zoneId": "260",
+          "name": "Bitterroot - Clark Fork Archery District"
+        },
+        {
+          "zoneId": "261",
+          "name": "East Bitterroot"
+        },
+        {
+          "zoneId": "262",
+          "name": "Bitterroot Farmlands"
+        },
+        {
+          "zoneId": "270",
+          "name": "East Fork Bitterroot"
+        },
+        {
+          "zoneId": "280",
+          "name": "North Blackfoot"
+        },
+        {
+          "zoneId": "281",
+          "name": "Upper Blackfoot"
+        },
+        {
+          "zoneId": "282",
+          "name": "Blackfoot-Clearwater WMA"
+        },
+        {
+          "zoneId": "284",
+          "name": "Lincoln Archery District"
+        },
+        {
+          "zoneId": "285",
+          "name": "Monture"
+        },
+        {
+          "zoneId": "290",
+          "name": "Helmville-Ovando Archery District"
+        },
+        {
+          "zoneId": "291",
+          "name": "East Garnet Range"
+        },
+        {
+          "zoneId": "292",
+          "name": "West Garnet Range"
+        },
+        {
+          "zoneId": "293",
+          "name": "South Lincoln-Nevada Creek"
+        },
+        {
+          "zoneId": "298",
+          "name": "Ovando-Helmville"
+        },
+        {
+          "zoneId": "301",
+          "name": "Hyalite-Portal"
+        },
+        {
+          "zoneId": "302",
+          "name": "Tendoys"
+        },
+        {
+          "zoneId": "303",
+          "name": "Lima Peaks-Nicholia"
+        },
+        {
+          "zoneId": "304",
+          "name": "Spanish Peaks"
+        },
+        {
+          "zoneId": "309",
+          "name": "Gallatin Valley Weapons Restriction Area"
+        },
+        {
+          "zoneId": "310",
+          "name": "Upper Gallatin"
+        },
+        {
+          "zoneId": "311",
+          "name": "Lower Madison"
+        },
+        {
+          "zoneId": "312",
+          "name": "West Bridger"
+        },
+        {
+          "zoneId": "313",
+          "name": "Gardiner"
+        },
+        {
+          "zoneId": "314",
+          "name": "Upper Yellowstone West"
+        },
+        {
+          "zoneId": "315",
+          "name": "West Slope Crazy Mountains"
+        },
+        {
+          "zoneId": "316",
+          "name": "Absaroka"
+        },
+        {
+          "zoneId": "317",
+          "name": "Upper Yellowstone East"
+        },
+        {
+          "zoneId": "318",
+          "name": "Butte-Basin"
+        },
+        {
+          "zoneId": "319",
+          "name": "Fleecer-High Rye"
+        },
+        {
+          "zoneId": "320",
+          "name": "Tobacco Root Mountains"
+        },
+        {
+          "zoneId": "321",
+          "name": "West Big Hole-Mussigbrod"
+        },
+        {
+          "zoneId": "322",
+          "name": "Ruby Mountains"
+        },
+        {
+          "zoneId": "323",
+          "name": "Gravelly-Centennial"
+        },
+        {
+          "zoneId": "324",
+          "name": "Blacktail Mountains"
+        },
+        {
+          "zoneId": "329",
+          "name": "Big Hole Divide-Horse Prairie"
+        },
+        {
+          "zoneId": "331",
+          "name": "Pioneer Mountains-East Big Hole"
+        },
+        {
+          "zoneId": "335",
+          "name": "Helena-South"
+        },
+        {
+          "zoneId": "339",
+          "name": "Sieben-Sleeping Giant"
+        },
+        {
+          "zoneId": "340",
+          "name": "Highlands"
+        },
+        {
+          "zoneId": "343",
+          "name": "Helena-North"
+        },
+        {
+          "zoneId": "350",
+          "name": "Whitetail-Bull Mountains"
+        },
+        {
+          "zoneId": "360",
+          "name": "Madison Range"
+        },
+        {
+          "zoneId": "361",
+          "name": "Hebgen-Upper Madison"
+        },
+        {
+          "zoneId": "370",
+          "name": "Bull Mountains"
+        },
+        {
+          "zoneId": "380",
+          "name": "Radersburg"
+        },
+        {
+          "zoneId": "388",
+          "name": "Tenmile-Prickly Pear Valley"
+        },
+        {
+          "zoneId": "390",
+          "name": "Sixteenmile Creek"
+        },
+        {
+          "zoneId": "391",
+          "name": "Dry Creek-Avalanche"
+        },
+        {
+          "zoneId": "392",
+          "name": "Avalanche-Gates of the Mountains"
+        },
+        {
+          "zoneId": "393",
+          "name": "East Bridger"
+        },
+        {
+          "zoneId": "400",
+          "name": "Lower Marias River"
+        },
+        {
+          "zoneId": "401",
+          "name": "Sweet Grass Hills"
+        },
+        {
+          "zoneId": "403",
+          "name": "Cut Bank"
+        },
+        {
+          "zoneId": "404",
+          "name": "Lower Teton River"
+        },
+        {
+          "zoneId": "405",
+          "name": "Carter"
+        },
+        {
+          "zoneId": "406",
+          "name": "Upper Marias-Dupuyer"
+        },
+        {
+          "zoneId": "410",
+          "name": "Missouri River Breaks"
+        },
+        {
+          "zoneId": "411",
+          "name": "Snowy Mountains"
+        },
+        {
+          "zoneId": "412",
+          "name": "Judith and Moccasin Mountains"
+        },
+        {
+          "zoneId": "413",
+          "name": "Northwest Little Belt Mountains"
+        },
+        {
+          "zoneId": "415",
+          "name": "Summit-North Fork Birch Creek"
+        },
+        {
+          "zoneId": "416",
+          "name": "Southwest Little Belt Mountains"
+        },
+        {
+          "zoneId": "417",
+          "name": "Armells Creek"
+        },
+        {
+          "zoneId": "418",
+          "name": "South Judith Basin"
+        },
+        {
+          "zoneId": "419",
+          "name": "Stanford"
+        },
+        {
+          "zoneId": "420",
+          "name": "Judith River WMA-Sage Creek"
+        },
+        {
+          "zoneId": "421",
+          "name": "Birdtail Hills-South Dearborn"
+        },
+        {
+          "zoneId": "422",
+          "name": "North Dearborn"
+        },
+        {
+          "zoneId": "424",
+          "name": "Benchmark"
+        },
+        {
+          "zoneId": "425",
+          "name": "Sun River WMA"
+        },
+        {
+          "zoneId": "426",
+          "name": "Winifred"
+        },
+        {
+          "zoneId": "432",
+          "name": "Otter Creek"
+        },
+        {
+          "zoneId": "441",
+          "name": "North Fork Birch Creek-Teton"
+        },
+        {
+          "zoneId": "442",
+          "name": "Sun River"
+        },
+        {
+          "zoneId": "444",
+          "name": "Lower Sun River"
+        },
+        {
+          "zoneId": "445",
+          "name": "Hound Creek"
+        },
+        {
+          "zoneId": "446",
+          "name": "Northeast Big Belt Mountains"
+        },
+        {
+          "zoneId": "447",
+          "name": "Belt-Square Butte"
+        },
+        {
+          "zoneId": "448",
+          "name": "North Judith Basin-Central Little Belts"
+        },
+        {
+          "zoneId": "450",
+          "name": "Choteau"
+        },
+        {
+          "zoneId": "451",
+          "name": "Southeast Big Belt Mountains"
+        },
+        {
+          "zoneId": "452",
+          "name": "Castle Mountains"
+        },
+        {
+          "zoneId": "455",
+          "name": "Beartooth WMA"
+        },
+        {
+          "zoneId": "471",
+          "name": "Geraldine"
+        },
+        {
+          "zoneId": "502",
+          "name": "Crow Line"
+        },
+        {
+          "zoneId": "515",
+          "name": "Painted Robe"
+        },
+        {
+          "zoneId": "525",
+          "name": "Beartooth-Absaroka"
+        },
+        {
+          "zoneId": "535",
+          "name": "Southern Snowy Mountains"
+        },
+        {
+          "zoneId": "540",
+          "name": "Southeast Little Belt Mountains"
+        },
+        {
+          "zoneId": "555",
+          "name": "Pryor Mountains-Cottonwood Triangle"
+        },
+        {
+          "zoneId": "565",
+          "name": "Upper Boulder"
+        },
+        {
+          "zoneId": "575",
+          "name": "Absarokee"
+        },
+        {
+          "zoneId": "580",
+          "name": "East Slope Crazy Mountains"
+        },
+        {
+          "zoneId": "590",
+          "name": "Bull Mountains-Pine Ridge"
+        },
+        {
+          "zoneId": "600",
+          "name": "North Hill-Blaine"
+        },
+        {
+          "zoneId": "620",
+          "name": "South Phillips"
+        },
+        {
+          "zoneId": "621",
+          "name": "Upper Missouri Breaks-West"
+        },
+        {
+          "zoneId": "622",
+          "name": "Middle Missouri Breaks"
+        },
+        {
+          "zoneId": "630",
+          "name": "South Valley"
+        },
+        {
+          "zoneId": "640",
+          "name": "Northeast Montana"
+        },
+        {
+          "zoneId": "650",
+          "name": "McCone-Richland"
+        },
+        {
+          "zoneId": "652",
+          "name": "McCone-Garfield"
+        },
+        {
+          "zoneId": "670",
+          "name": "North Phillips-Valley"
+        },
+        {
+          "zoneId": "690",
+          "name": "South Hill-Blaine-Chouteau"
+        },
+        {
+          "zoneId": "700",
+          "name": "Missouri Breaks-Prairie"
+        },
+        {
+          "zoneId": "701",
+          "name": "Sagebrush Prairie"
+        },
+        {
+          "zoneId": "702",
+          "name": "Yellowstone Pine Hills"
+        },
+        {
+          "zoneId": "703",
+          "name": "Grassland-Agriculture"
+        },
+        {
+          "zoneId": "704",
+          "name": "Powder Pine Hills"
+        },
+        {
+          "zoneId": "705",
+          "name": "Prairie/Pines-Juniper Breaks"
+        }
+      ]
+    },
+    {
+      "layer": "antelope-districts",
+      "nameZh": "叉角羚狩猎区（Antelope Hunting District）",
+      "file": "antelope-districts.geojson",
+      "source": {
+        "label": "Montana Fish, Wildlife & Parks (FWP) GIS: \"Antelope Hunting Districts (2026 and 2027 Seasons)\", ArcGIS Online item 1a35c4bbdfdc411ca8758f45d861b583",
+        "url": "https://services3.arcgis.com/Cdxz8r11hT0MGzg1/arcgis/rest/services/ADMBND_HD_ANTELOPE/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "FWP GIS: \"Antelope Hunting Districts (2026 and 2027 Seasons)\" (ArcGIS Online item 1a35c4bbdfdc411ca8758f45d861b583)",
+          "url": "https://www.arcgis.com/home/item.html?id=1a35c4bbdfdc411ca8758f45d861b583",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "FWP: 2026/2027 Hunting District Legal Descriptions (adopted by the Fish & Wildlife Commission Dec. 4, 2025)",
+          "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-2027-legal-descriptions-finalfor-web.pdf",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "215",
+          "name": "East Deer Lodge"
+        },
+        {
+          "zoneId": "291",
+          "name": "East Garnet Range"
+        },
+        {
+          "zoneId": "300",
+          "name": "Medicine Lodge-Upper Horse Prairie"
+        },
+        {
+          "zoneId": "301",
+          "name": "Lima Peaks"
+        },
+        {
+          "zoneId": "310",
+          "name": "Pioneers"
+        },
+        {
+          "zoneId": "311",
+          "name": "Lower Gallatin-Madison-Horseshoe Hills"
+        },
+        {
+          "zoneId": "313",
+          "name": "Upper Yellowstone"
+        },
+        {
+          "zoneId": "317",
+          "name": "West Boulder"
+        },
+        {
+          "zoneId": "318",
+          "name": "Big Hole"
+        },
+        {
+          "zoneId": "319",
+          "name": "Fleecer-High Rye"
+        },
+        {
+          "zoneId": "320",
+          "name": "West Tobacco Roots"
+        },
+        {
+          "zoneId": "322",
+          "name": "Sweetwater - Centennial"
+        },
+        {
+          "zoneId": "329",
+          "name": "Horse Prairie North"
+        },
+        {
+          "zoneId": "338",
+          "name": "Shields River North"
+        },
+        {
+          "zoneId": "339",
+          "name": "Shields River South"
+        },
+        {
+          "zoneId": "340",
+          "name": "Highlands"
+        },
+        {
+          "zoneId": "350",
+          "name": "Whitetail"
+        },
+        {
+          "zoneId": "360",
+          "name": "Madison"
+        },
+        {
+          "zoneId": "370",
+          "name": "Boulder Valley"
+        },
+        {
+          "zoneId": "371",
+          "name": "Radersburg"
+        },
+        {
+          "zoneId": "380",
+          "name": "Winston Flats"
+        },
+        {
+          "zoneId": "381",
+          "name": "Hilger Valley-Silver City"
+        },
+        {
+          "zoneId": "388",
+          "name": "Ten Mile-Prickley Pear Valley"
+        },
+        {
+          "zoneId": "390",
+          "name": "South Belts"
+        },
+        {
+          "zoneId": "401",
+          "name": "Sweetgrass Hills"
+        },
+        {
+          "zoneId": "404",
+          "name": "Teton-Marias"
+        },
+        {
+          "zoneId": "413",
+          "name": "Sand Coulee"
+        },
+        {
+          "zoneId": "420",
+          "name": "South Fergus"
+        },
+        {
+          "zoneId": "430",
+          "name": "North Little Belt"
+        },
+        {
+          "zoneId": "440",
+          "name": "Birdtail Hills"
+        },
+        {
+          "zoneId": "441",
+          "name": "North Fork Birch Creek-Teton"
+        },
+        {
+          "zoneId": "444",
+          "name": "Teton-Highway 200"
+        },
+        {
+          "zoneId": "450",
+          "name": "Hound Creek"
+        },
+        {
+          "zoneId": "455",
+          "name": "Ming Bar"
+        },
+        {
+          "zoneId": "471",
+          "name": "Highwoods-Denton"
+        },
+        {
+          "zoneId": "480",
+          "name": "Judiths & Moccasins"
+        },
+        {
+          "zoneId": "481",
+          "name": "Petroleum"
+        },
+        {
+          "zoneId": "485",
+          "name": "North Fergus"
+        },
+        {
+          "zoneId": "490",
+          "name": "West Meagher"
+        },
+        {
+          "zoneId": "506",
+          "name": "Big Timber"
+        },
+        {
+          "zoneId": "516",
+          "name": "East Wheatland - Willow Creek"
+        },
+        {
+          "zoneId": "526",
+          "name": "Hardin"
+        },
+        {
+          "zoneId": "536",
+          "name": "Flatwillow-Willow Creek"
+        },
+        {
+          "zoneId": "546",
+          "name": "West Wheatland"
+        },
+        {
+          "zoneId": "556",
+          "name": "Stillwater - Rock Creek"
+        },
+        {
+          "zoneId": "576",
+          "name": "Fish Creek-Big Coulee-Molt-Broadview-Billings"
+        },
+        {
+          "zoneId": "586",
+          "name": "Two Dot"
+        },
+        {
+          "zoneId": "596",
+          "name": "Bull Mountains"
+        },
+        {
+          "zoneId": "600",
+          "name": "North Hill-Blaine"
+        },
+        {
+          "zoneId": "620",
+          "name": "South Phillips"
+        },
+        {
+          "zoneId": "630",
+          "name": "South Valley"
+        },
+        {
+          "zoneId": "640",
+          "name": "Northeast Montana"
+        },
+        {
+          "zoneId": "650",
+          "name": "McCone-Richland"
+        },
+        {
+          "zoneId": "670",
+          "name": "North Phillips-Valley"
+        },
+        {
+          "zoneId": "690",
+          "name": "South Hill-Blaine-North Chouteau"
+        },
+        {
+          "zoneId": "700",
+          "name": "Missouri Breaks-Prairie"
+        },
+        {
+          "zoneId": "701",
+          "name": "Sagebrush Prairie"
+        },
+        {
+          "zoneId": "702",
+          "name": "Yellowstone Pine Hills"
+        },
+        {
+          "zoneId": "703",
+          "name": "Grassland-Agriculture"
+        },
+        {
+          "zoneId": "704",
+          "name": "Powder Pine Hills"
+        },
+        {
+          "zoneId": "705",
+          "name": "Prairie/Pines-Juniper Breaks"
+        }
+      ]
+    },
+    {
+      "layer": "moose-districts",
+      "nameZh": "驼鹿狩猎区（Moose Hunting District）",
+      "file": "moose-districts.geojson",
+      "source": {
+        "label": "Montana Fish, Wildlife & Parks (FWP) GIS: \"Moose Hunting Districts (2026 and 2027 Seasons)\", ArcGIS Online item 8a0803c2bd694d0b9188ac8649291819",
+        "url": "https://services3.arcgis.com/Cdxz8r11hT0MGzg1/arcgis/rest/services/ADMBND_HD_MOOSE/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "FWP GIS: \"Moose Hunting Districts (2026 and 2027 Seasons)\" (ArcGIS Online item 8a0803c2bd694d0b9188ac8649291819)",
+          "url": "https://www.arcgis.com/home/item.html?id=8a0803c2bd694d0b9188ac8649291819",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "FWP: 2026/2027 Hunting District Legal Descriptions (adopted by the Fish & Wildlife Commission Dec. 4, 2025)",
+          "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-2027-legal-descriptions-finalfor-web.pdf",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "100",
+          "name": "West Yaak"
+        },
+        {
+          "zoneId": "101",
+          "name": "Purcell"
+        },
+        {
+          "zoneId": "102",
+          "name": "Eureka"
+        },
+        {
+          "zoneId": "103",
+          "name": "Ten Lakes"
+        },
+        {
+          "zoneId": "104",
+          "name": "West Cabinet Mountains"
+        },
+        {
+          "zoneId": "105",
+          "name": "East Cabinet Mountains"
+        },
+        {
+          "zoneId": "106",
+          "name": "Fisher River"
+        },
+        {
+          "zoneId": "110",
+          "name": "North Fork"
+        },
+        {
+          "zoneId": "111",
+          "name": "Tally Lake"
+        },
+        {
+          "zoneId": "112",
+          "name": "Blacktail"
+        },
+        {
+          "zoneId": "121",
+          "name": "West Clark Fork"
+        },
+        {
+          "zoneId": "122",
+          "name": "Thompson River"
+        },
+        {
+          "zoneId": "125",
+          "name": "Black Peak"
+        },
+        {
+          "zoneId": "126",
+          "name": "CC Divide"
+        },
+        {
+          "zoneId": "140",
+          "name": "Lower South Fork"
+        },
+        {
+          "zoneId": "141",
+          "name": "Middle Fork"
+        },
+        {
+          "zoneId": "150",
+          "name": "Upper South Fork"
+        },
+        {
+          "zoneId": "210",
+          "name": "Lower Rock Creek-Schwartz Creek"
+        },
+        {
+          "zoneId": "211",
+          "name": "Upper Rock Creek"
+        },
+        {
+          "zoneId": "213",
+          "name": "Flint Creek Range"
+        },
+        {
+          "zoneId": "214",
+          "name": "Mill Creek-Georgetown Lake"
+        },
+        {
+          "zoneId": "215",
+          "name": "East Deer Lodge"
+        },
+        {
+          "zoneId": "220",
+          "name": "South Superior"
+        },
+        {
+          "zoneId": "230",
+          "name": "Lolo-Fish Creek"
+        },
+        {
+          "zoneId": "240",
+          "name": "West Bitterroot"
+        },
+        {
+          "zoneId": "261",
+          "name": "East Bitterroot"
+        },
+        {
+          "zoneId": "270",
+          "name": "East Fork Bitterroot"
+        },
+        {
+          "zoneId": "280",
+          "name": "North Blackfoot"
+        },
+        {
+          "zoneId": "285",
+          "name": "Lower Blackfoot"
+        },
+        {
+          "zoneId": "292",
+          "name": "West Garnet"
+        },
+        {
+          "zoneId": "293",
+          "name": "Upper Blackfoot"
+        },
+        {
+          "zoneId": "300",
+          "name": "Medicine Lodge-Lima Peaks"
+        },
+        {
+          "zoneId": "301",
+          "name": "Horse Prairie"
+        },
+        {
+          "zoneId": "302",
+          "name": "East Big Hole"
+        },
+        {
+          "zoneId": "303",
+          "name": "Crazy Mountains"
+        },
+        {
+          "zoneId": "310",
+          "name": "Upper Gallatin"
+        },
+        {
+          "zoneId": "311",
+          "name": "Spanish Peaks"
+        },
+        {
+          "zoneId": "312",
+          "name": "Bridger"
+        },
+        {
+          "zoneId": "313",
+          "name": "Hyalite-Portal"
+        },
+        {
+          "zoneId": "314",
+          "name": "Upper Yellowstone-West"
+        },
+        {
+          "zoneId": "319",
+          "name": "Fleecer"
+        },
+        {
+          "zoneId": "320",
+          "name": "Tobacco Roots"
+        },
+        {
+          "zoneId": "322",
+          "name": "Upper Stillwater"
+        },
+        {
+          "zoneId": "323",
+          "name": "South Big Hole"
+        },
+        {
+          "zoneId": "324",
+          "name": "Wise River-Grasshop"
+        },
+        {
+          "zoneId": "325",
+          "name": "Seymour-Deep Creek"
+        },
+        {
+          "zoneId": "326",
+          "name": "North Fork Big Hole"
+        },
+        {
+          "zoneId": "327",
+          "name": "Ruby Creek-Yank Swamp"
+        },
+        {
+          "zoneId": "329",
+          "name": "Upper Yellowstone East"
+        },
+        {
+          "zoneId": "330",
+          "name": "Gravelly-Ruby"
+        },
+        {
+          "zoneId": "332",
+          "name": "Blacktail"
+        },
+        {
+          "zoneId": "334",
+          "name": "Red Rock-Odell"
+        },
+        {
+          "zoneId": "335",
+          "name": "Helena-South"
+        },
+        {
+          "zoneId": "340",
+          "name": "Highlands"
+        },
+        {
+          "zoneId": "341",
+          "name": "High Rye"
+        },
+        {
+          "zoneId": "343",
+          "name": "Helena-North"
+        },
+        {
+          "zoneId": "350",
+          "name": "Whitetail-Bull Mountains"
+        },
+        {
+          "zoneId": "360",
+          "name": "East Madison"
+        },
+        {
+          "zoneId": "361",
+          "name": "Hebgen-Upper Madison"
+        },
+        {
+          "zoneId": "380",
+          "name": "Radersburg"
+        },
+        {
+          "zoneId": "382",
+          "name": "Butte-Basin"
+        },
+        {
+          "zoneId": "390",
+          "name": "West Big Belt Mountains"
+        },
+        {
+          "zoneId": "401",
+          "name": "Sweetgrass Hills"
+        },
+        {
+          "zoneId": "415",
+          "name": "Summit-North Fork Birch Creek"
+        },
+        {
+          "zoneId": "422",
+          "name": "S. Rocky Mountain Front"
+        },
+        {
+          "zoneId": "441",
+          "name": "N. Rocky Mountain Front"
+        },
+        {
+          "zoneId": "447",
+          "name": "Highwood Mountains"
+        },
+        {
+          "zoneId": "494",
+          "name": "East Big Belt-West Little Belt Mountains"
+        },
+        {
+          "zoneId": "496",
+          "name": "East Little Belt-Castles-Snowy Mountains"
+        },
+        {
+          "zoneId": "513",
+          "name": "Fishtail-Fiddler Creek-Stillwater"
+        },
+        {
+          "zoneId": "514",
+          "name": "Rock Creek"
+        },
+        {
+          "zoneId": "516",
+          "name": "Boulder"
+        },
+        {
+          "zoneId": "600",
+          "name": "Hi-Line"
+        },
+        {
+          "zoneId": "700",
+          "name": "Region 7"
+        }
+      ]
+    },
+    {
+      "layer": "sheep-districts",
+      "nameZh": "大角羊狩猎区（Bighorn Sheep Hunting District）",
+      "file": "sheep-districts.geojson",
+      "source": {
+        "label": "Montana Fish, Wildlife & Parks (FWP) GIS: \"Bighorn Sheep Hunting Districts (2026 and 2027 Seasons)\", ArcGIS Online item 1903388828974d68a38247db93759e52",
+        "url": "https://services3.arcgis.com/Cdxz8r11hT0MGzg1/arcgis/rest/services/ADMBND_HD_SHEEP/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "FWP GIS: \"Bighorn Sheep Hunting Districts (2026 and 2027 Seasons)\" (ArcGIS Online item 1903388828974d68a38247db93759e52)",
+          "url": "https://www.arcgis.com/home/item.html?id=1903388828974d68a38247db93759e52",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "FWP: 2026/2027 Hunting District Legal Descriptions (adopted by the Fish & Wildlife Commission Dec. 4, 2025)",
+          "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-2027-legal-descriptions-finalfor-web.pdf",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "100",
+          "name": "Kootenai Falls"
+        },
+        {
+          "zoneId": "101",
+          "name": "Ural-Tweed"
+        },
+        {
+          "zoneId": "102",
+          "name": "Galton Range"
+        },
+        {
+          "zoneId": "121",
+          "name": "North Clark Fork"
+        },
+        {
+          "zoneId": "122",
+          "name": "Clark Fork Cut-Off"
+        },
+        {
+          "zoneId": "123",
+          "name": "Cabinet Mountains"
+        },
+        {
+          "zoneId": "124",
+          "name": "Paradise"
+        },
+        {
+          "zoneId": "203",
+          "name": "Grave Creek Range"
+        },
+        {
+          "zoneId": "210",
+          "name": "John Long Range"
+        },
+        {
+          "zoneId": "214",
+          "name": "South Flint Range"
+        },
+        {
+          "zoneId": "250",
+          "name": "West Fork Bitterroot"
+        },
+        {
+          "zoneId": "261",
+          "name": "Skalkaho"
+        },
+        {
+          "zoneId": "270",
+          "name": "East Fork Bitterroot"
+        },
+        {
+          "zoneId": "300",
+          "name": "Gallatin-Yellowstone"
+        },
+        {
+          "zoneId": "301",
+          "name": "Spanish Peaks"
+        },
+        {
+          "zoneId": "302",
+          "name": "Hilgards"
+        },
+        {
+          "zoneId": "303",
+          "name": "South Absaroka"
+        },
+        {
+          "zoneId": "304",
+          "name": "Hyalite"
+        },
+        {
+          "zoneId": "305",
+          "name": "South Yellowstone"
+        },
+        {
+          "zoneId": "330",
+          "name": "Greenhorn Mountains"
+        },
+        {
+          "zoneId": "340",
+          "name": "Highland"
+        },
+        {
+          "zoneId": "380",
+          "name": "Radersburg"
+        },
+        {
+          "zoneId": "381",
+          "name": "Sleeping Giant"
+        },
+        {
+          "zoneId": "421",
+          "name": "Deep Creek"
+        },
+        {
+          "zoneId": "422",
+          "name": "Castle Reef"
+        },
+        {
+          "zoneId": "423",
+          "name": "Gibson Lake North"
+        },
+        {
+          "zoneId": "424",
+          "name": "Ford Creek"
+        },
+        {
+          "zoneId": "441",
+          "name": "North Fork Birch Creek-Teton"
+        },
+        {
+          "zoneId": "455",
+          "name": "Beartooth WMA-Gates of the Mountains Wilderness Area"
+        },
+        {
+          "zoneId": "482",
+          "name": "Fergus"
+        },
+        {
+          "zoneId": "500",
+          "name": "Boulder"
+        },
+        {
+          "zoneId": "501",
+          "name": "Beartooth Mountains"
+        },
+        {
+          "zoneId": "502",
+          "name": "Hellroaring"
+        },
+        {
+          "zoneId": "503",
+          "name": "Pryor Mountains"
+        },
+        {
+          "zoneId": "620",
+          "name": "Little Rockies"
+        },
+        {
+          "zoneId": "622",
+          "name": "Middle Missouri Breaks"
+        },
+        {
+          "zoneId": "680",
+          "name": "Chouteau-Blaine-Phillips"
+        }
+      ]
+    },
+    {
+      "layer": "goat-districts",
+      "nameZh": "雪羊狩猎区（Mountain Goat Hunting District）",
+      "file": "goat-districts.geojson",
+      "source": {
+        "label": "Montana Fish, Wildlife & Parks (FWP) GIS: \"Mountain Goat Hunting Districts (2026 and 2027 Seasons)\", ArcGIS Online item 4ca7724705e34edfa0bd23396909d369",
+        "url": "https://services3.arcgis.com/Cdxz8r11hT0MGzg1/arcgis/rest/services/ADMBND_HD_GOAT/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "FWP GIS: \"Mountain Goat Hunting Districts (2026 and 2027 Seasons)\" (ArcGIS Online item 4ca7724705e34edfa0bd23396909d369)",
+          "url": "https://www.arcgis.com/home/item.html?id=4ca7724705e34edfa0bd23396909d369",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "FWP: 2026/2027 Hunting District Legal Descriptions (adopted by the Fish & Wildlife Commission Dec. 4, 2025)",
+          "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-2027-legal-descriptions-finalfor-web.pdf",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "100",
+          "name": "Cabinet Mountains"
+        },
+        {
+          "zoneId": "101",
+          "name": "West Cabinet Mountains"
+        },
+        {
+          "zoneId": "131",
+          "name": "Mission Mountains"
+        },
+        {
+          "zoneId": "132",
+          "name": "Swan-Salmon"
+        },
+        {
+          "zoneId": "133",
+          "name": "Swan-Clearwater"
+        },
+        {
+          "zoneId": "134",
+          "name": "Swan-Bunker"
+        },
+        {
+          "zoneId": "140",
+          "name": "Great Northern"
+        },
+        {
+          "zoneId": "141",
+          "name": "Lower Middle Fork"
+        },
+        {
+          "zoneId": "142",
+          "name": "Upper Middle Fork"
+        },
+        {
+          "zoneId": "150",
+          "name": "Continental Divide"
+        },
+        {
+          "zoneId": "151",
+          "name": "Danaher"
+        },
+        {
+          "zoneId": "240",
+          "name": "West Bitterroot"
+        },
+        {
+          "zoneId": "312",
+          "name": "Pioneer"
+        },
+        {
+          "zoneId": "313",
+          "name": "Crazy Mountains"
+        },
+        {
+          "zoneId": "314",
+          "name": "Gallatin Range"
+        },
+        {
+          "zoneId": "316",
+          "name": "Cooke City"
+        },
+        {
+          "zoneId": "320",
+          "name": "Tobacco Root Mountains"
+        },
+        {
+          "zoneId": "323",
+          "name": "South Absaroka"
+        },
+        {
+          "zoneId": "324",
+          "name": "Spanish Peaks"
+        },
+        {
+          "zoneId": "325",
+          "name": "Jack Creek-Indian Creek"
+        },
+        {
+          "zoneId": "326",
+          "name": "Taylor-Hilgards"
+        },
+        {
+          "zoneId": "329",
+          "name": "Hellroaring-Slough Creek"
+        },
+        {
+          "zoneId": "330",
+          "name": "North Absaroka"
+        },
+        {
+          "zoneId": "331",
+          "name": "Snowcrest Mountains"
+        },
+        {
+          "zoneId": "350",
+          "name": "North Big Belt Mountains"
+        },
+        {
+          "zoneId": "361",
+          "name": "Hebgen-Upper Madison"
+        },
+        {
+          "zoneId": "362",
+          "name": "Cabin Creek"
+        },
+        {
+          "zoneId": "393",
+          "name": "Bridgers"
+        },
+        {
+          "zoneId": "415",
+          "name": "Birch Creek"
+        },
+        {
+          "zoneId": "442",
+          "name": "South Teton"
+        },
+        {
+          "zoneId": "447",
+          "name": "Square Butte"
+        },
+        {
+          "zoneId": "453",
+          "name": "South Big Belt Mountains"
+        },
+        {
+          "zoneId": "514",
+          "name": "Line Creek"
+        },
+        {
+          "zoneId": "517",
+          "name": "Rock Creek"
+        },
+        {
+          "zoneId": "518",
+          "name": "Froze-to-Death"
+        },
+        {
+          "zoneId": "519",
+          "name": "Fishtail"
+        },
+        {
+          "zoneId": "521",
+          "name": "Two Sisters"
+        }
+      ]
+    },
+    {
+      "layer": "bison-districts",
+      "nameZh": "野牛狩猎区（Bison Hunting District）",
+      "file": "bison-districts.geojson",
+      "source": {
+        "label": "Montana Fish, Wildlife & Parks (FWP) GIS: \"Bison Hunting Districts (2026 and 2027 Seasons)\", ArcGIS Online item 787f82f4fb434338acc39a7a8d4483c7",
+        "url": "https://services3.arcgis.com/Cdxz8r11hT0MGzg1/arcgis/rest/services/ADMBND_HD_BISON/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "FWP GIS: \"Bison Hunting Districts (2026 and 2027 Seasons)\" (ArcGIS Online item 787f82f4fb434338acc39a7a8d4483c7)",
+          "url": "https://www.arcgis.com/home/item.html?id=787f82f4fb434338acc39a7a8d4483c7",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "FWP: 2026/2027 Hunting District Legal Descriptions (adopted by the Fish & Wildlife Commission Dec. 4, 2025)",
+          "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-2027-legal-descriptions-finalfor-web.pdf",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "385",
+          "name": "Gardiner"
+        },
+        {
+          "zoneId": "395",
+          "name": "Madison"
+        }
+      ]
+    },
+    {
+      "layer": "bear-units",
+      "nameZh": "黑熊管理单元（Black Bear Management Unit，BMU）",
+      "file": "bear-units.geojson",
+      "source": {
+        "label": "Montana Fish, Wildlife & Parks (FWP) GIS: \"Black Bear Hunting Districts (2026 and 2027 Seasons)\", ArcGIS Online item 36c34df6f02249169bad33f2e4e54b56",
+        "url": "https://services3.arcgis.com/Cdxz8r11hT0MGzg1/arcgis/rest/services/ADMBND_HD_BLACKBEAR/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "FWP GIS: \"Black Bear Hunting Districts (2026 and 2027 Seasons)\" (ArcGIS Online item 36c34df6f02249169bad33f2e4e54b56)",
+          "url": "https://www.arcgis.com/home/item.html?id=36c34df6f02249169bad33f2e4e54b56",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "FWP: 2026/2027 Hunting District Legal Descriptions (adopted by the Fish & Wildlife Commission Dec. 4, 2025)",
+          "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-2027-legal-descriptions-finalfor-web.pdf",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "100",
+          "name": "North Kootenai"
+        },
+        {
+          "zoneId": "101",
+          "name": "Eureka"
+        },
+        {
+          "zoneId": "103",
+          "name": "East Fisher-Pleasant Valley-Tally Lake"
+        },
+        {
+          "zoneId": "104",
+          "name": "Cabinet Mountains"
+        },
+        {
+          "zoneId": "110",
+          "name": "North Fork"
+        },
+        {
+          "zoneId": "120",
+          "name": "Blacktail"
+        },
+        {
+          "zoneId": "121",
+          "name": "West Clark Fork"
+        },
+        {
+          "zoneId": "122",
+          "name": "Thompson River"
+        },
+        {
+          "zoneId": "123",
+          "name": "Clark Mountain"
+        },
+        {
+          "zoneId": "130",
+          "name": "Swan"
+        },
+        {
+          "zoneId": "140",
+          "name": "Lower South Fork"
+        },
+        {
+          "zoneId": "141",
+          "name": "Lower Middle Fork"
+        },
+        {
+          "zoneId": "150",
+          "name": "Upper South Fork"
+        },
+        {
+          "zoneId": "170",
+          "name": "Flathead River"
+        },
+        {
+          "zoneId": "200",
+          "name": "Middle Clark Fork"
+        },
+        {
+          "zoneId": "216",
+          "name": "Sapphire-Flint Creek"
+        },
+        {
+          "zoneId": "240",
+          "name": "West Bitterroot"
+        },
+        {
+          "zoneId": "280",
+          "name": "Upper Blackfoot"
+        },
+        {
+          "zoneId": "290",
+          "name": "Lower Blackfoot-Garnet Range"
+        },
+        {
+          "zoneId": "300",
+          "name": "Helena-North"
+        },
+        {
+          "zoneId": "301",
+          "name": "Helena-South"
+        },
+        {
+          "zoneId": "309",
+          "name": "Gallatin Valley Weapons Restriction Area"
+        },
+        {
+          "zoneId": "316",
+          "name": "Big Hole"
+        },
+        {
+          "zoneId": "317",
+          "name": "Ruby-Centennial"
+        },
+        {
+          "zoneId": "319",
+          "name": "Bridger - West Big Belt Mountains"
+        },
+        {
+          "zoneId": "341",
+          "name": "Madison-Yellowstone-Gallatin"
+        },
+        {
+          "zoneId": "411",
+          "name": "North Snowy Mountains"
+        },
+        {
+          "zoneId": "420",
+          "name": "Little Belts/Castle/Highwoods Mountains"
+        },
+        {
+          "zoneId": "440",
+          "name": "Eastern Big Belt Mountains"
+        },
+        {
+          "zoneId": "450",
+          "name": "Rocky Mountain East Front"
+        },
+        {
+          "zoneId": "510",
+          "name": "Pryor Mountain"
+        },
+        {
+          "zoneId": "520",
+          "name": "Beartooth Face"
+        },
+        {
+          "zoneId": "580",
+          "name": "Crazy Mountain"
+        },
+        {
+          "zoneId": "600",
+          "name": "Region 6"
+        },
+        {
+          "zoneId": "700",
+          "name": "Region 7"
+        }
+      ]
+    },
+    {
+      "layer": "lion-units",
+      "nameZh": "美洲狮管理单元（Lion Management Unit，LMU）",
+      "file": "lion-units.geojson",
+      "source": {
+        "label": "Montana Fish, Wildlife & Parks (FWP) GIS: \"Mountain Lion Management Units (2026 and 2027 Seasons)\", ArcGIS Online item 4a03bbb3b2634f40baf4b2fd0704570c",
+        "url": "https://services3.arcgis.com/Cdxz8r11hT0MGzg1/arcgis/rest/services/ADMBND_HD_LION_MANAGEUNITS/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "FWP GIS: \"Mountain Lion Management Units (2026 and 2027 Seasons)\" (ArcGIS Online item 4a03bbb3b2634f40baf4b2fd0704570c)",
+          "url": "https://www.arcgis.com/home/item.html?id=4a03bbb3b2634f40baf4b2fd0704570c",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "FWP: 2026/2027 Hunting District Legal Descriptions (adopted by the Fish & Wildlife Commission Dec. 4, 2025)",
+          "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-2027-legal-descriptions-finalfor-web.pdf",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "100",
+          "name": "North Kootenai"
+        },
+        {
+          "zoneId": "101",
+          "name": "Eureka"
+        },
+        {
+          "zoneId": "102",
+          "name": "Tally Lake"
+        },
+        {
+          "zoneId": "103",
+          "name": "East Fisher-Pleasant Valley"
+        },
+        {
+          "zoneId": "104",
+          "name": "Cabinets"
+        },
+        {
+          "zoneId": "109",
+          "name": "Ten Lakes"
+        },
+        {
+          "zoneId": "110",
+          "name": "North Fork"
+        },
+        {
+          "zoneId": "120",
+          "name": "Blacktail"
+        },
+        {
+          "zoneId": "121",
+          "name": "West Clark Fork"
+        },
+        {
+          "zoneId": "122",
+          "name": "Thompson River"
+        },
+        {
+          "zoneId": "123",
+          "name": "Clark Mountain"
+        },
+        {
+          "zoneId": "124",
+          "name": "Arvilla"
+        },
+        {
+          "zoneId": "130",
+          "name": "Swan"
+        },
+        {
+          "zoneId": "140",
+          "name": "Lower South Fork"
+        },
+        {
+          "zoneId": "141",
+          "name": "Lower Middle Fork"
+        },
+        {
+          "zoneId": "150",
+          "name": "Upper South Fork"
+        },
+        {
+          "zoneId": "170",
+          "name": "Flathead River"
+        },
+        {
+          "zoneId": "201",
+          "name": "Ninemile-North Superior"
+        },
+        {
+          "zoneId": "202",
+          "name": "South Superior"
+        },
+        {
+          "zoneId": "204",
+          "name": "North Sapphire"
+        },
+        {
+          "zoneId": "210",
+          "name": "John Long Range"
+        },
+        {
+          "zoneId": "211",
+          "name": "Upper Rock Creek-Georgetown Lake"
+        },
+        {
+          "zoneId": "213",
+          "name": "East Flint Range"
+        },
+        {
+          "zoneId": "214",
+          "name": "Mill Creek-Storm Lake"
+        },
+        {
+          "zoneId": "215",
+          "name": "East Deer Lodge"
+        },
+        {
+          "zoneId": "240",
+          "name": "West Bitterroot"
+        },
+        {
+          "zoneId": "250",
+          "name": "West Fork Bitterroot"
+        },
+        {
+          "zoneId": "270",
+          "name": "East Fork Bitterroot"
+        },
+        {
+          "zoneId": "280",
+          "name": "North Blackfoot"
+        },
+        {
+          "zoneId": "282",
+          "name": "Blackfoot-Clearwater WMA"
+        },
+        {
+          "zoneId": "285",
+          "name": "Monture"
+        },
+        {
+          "zoneId": "290",
+          "name": "Helmville-Ovando-Avon"
+        },
+        {
+          "zoneId": "299",
+          "name": "Missoula Special Management Area"
+        },
+        {
+          "zoneId": "301",
+          "name": "Hyalite-Portal"
+        },
+        {
+          "zoneId": "302",
+          "name": "Tendoys"
+        },
+        {
+          "zoneId": "304",
+          "name": "Madison Mountain Range"
+        },
+        {
+          "zoneId": "305",
+          "name": "Spanish Peaks portion"
+        },
+        {
+          "zoneId": "309",
+          "name": "Gallatin Valley Weapons Restriction Area"
+        },
+        {
+          "zoneId": "312",
+          "name": "West Bridger"
+        },
+        {
+          "zoneId": "313",
+          "name": "Gardiner-Absaroka"
+        },
+        {
+          "zoneId": "314",
+          "name": "Upper Yellowstone West"
+        },
+        {
+          "zoneId": "315",
+          "name": "West Slope Crazy Mountains"
+        },
+        {
+          "zoneId": "317",
+          "name": "Upper Yellowstone East"
+        },
+        {
+          "zoneId": "318",
+          "name": "Butte-Basin"
+        },
+        {
+          "zoneId": "319",
+          "name": "Fleecer-High Rye"
+        },
+        {
+          "zoneId": "320",
+          "name": "Tobacco Root Mountains"
+        },
+        {
+          "zoneId": "321",
+          "name": "West Big Hole-Mussigbrod"
+        },
+        {
+          "zoneId": "322",
+          "name": "Ruby-Red Rock"
+        },
+        {
+          "zoneId": "331",
+          "name": "Pioneer Mountains-East Big Hole"
+        },
+        {
+          "zoneId": "339",
+          "name": "Sieben-Sleeping Giant"
+        },
+        {
+          "zoneId": "340",
+          "name": "Highlands"
+        },
+        {
+          "zoneId": "350",
+          "name": "Whitetail"
+        },
+        {
+          "zoneId": "380",
+          "name": "Radersburg"
+        },
+        {
+          "zoneId": "391",
+          "name": "Dry Creek-Avalanche"
+        },
+        {
+          "zoneId": "404",
+          "name": "Lower Teton River"
+        },
+        {
+          "zoneId": "410",
+          "name": "Missouri River Breaks"
+        },
+        {
+          "zoneId": "411",
+          "name": "Snowy Mountains"
+        },
+        {
+          "zoneId": "413",
+          "name": "Northwest Little Belt Mountains"
+        },
+        {
+          "zoneId": "416",
+          "name": "Southwest Little Belt - Castle Mountains"
+        },
+        {
+          "zoneId": "421",
+          "name": "Birdtail Hills-South Dearborn"
+        },
+        {
+          "zoneId": "422",
+          "name": "North Dearborn - Sun River"
+        },
+        {
+          "zoneId": "441",
+          "name": "North Fork Birch Creek-Teton"
+        },
+        {
+          "zoneId": "445",
+          "name": "Hound Creek - East Big Belt Mountains"
+        },
+        {
+          "zoneId": "447",
+          "name": "Highwoods"
+        },
+        {
+          "zoneId": "448",
+          "name": "Northeast Little Belt Mountains"
+        },
+        {
+          "zoneId": "502",
+          "name": "Musselshell-Mid-Yellowstone"
+        },
+        {
+          "zoneId": "525",
+          "name": "Pryor-Beartooth-Absaroka"
+        },
+        {
+          "zoneId": "540",
+          "name": "Southeast Little Belt Mountains"
+        },
+        {
+          "zoneId": "580",
+          "name": "East Slope Crazy Mountains"
+        },
+        {
+          "zoneId": "600",
+          "name": "North Hill-Blaine"
+        },
+        {
+          "zoneId": "620",
+          "name": "South Phillips and Valley"
+        },
+        {
+          "zoneId": "621",
+          "name": "Upper Missouri Breaks-West"
+        },
+        {
+          "zoneId": "680",
+          "name": "Chouteau-Blaine"
+        },
+        {
+          "zoneId": "690",
+          "name": "Hill-Blaine-Chouteau"
+        },
+        {
+          "zoneId": "700",
+          "name": "Region 7"
+        }
+      ]
+    },
+    {
+      "layer": "wolf-units",
+      "nameZh": "灰狼管理区（FWP 大区 Region 1–7 + 灰狼管理单元 WMU 313、316）",
+      "file": "wolf-units.geojson",
+      "source": {
+        "label": "Montana Fish, Wildlife & Parks (FWP) GIS: \"Wolf Regions and Management Units (2026 Season)\", ArcGIS Online item f2b9be818b73400d81ef616e54d48c20",
+        "url": "https://services3.arcgis.com/Cdxz8r11hT0MGzg1/arcgis/rest/services/ADMBND_HD_WOLF_MANAGEUNITS/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "FWP GIS: \"Wolf Regions and Management Units (2026 Season)\" (ArcGIS Online item f2b9be818b73400d81ef616e54d48c20)",
+          "url": "https://www.arcgis.com/home/item.html?id=f2b9be818b73400d81ef616e54d48c20",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "FWP: 2026/2027 Hunting District Legal Descriptions (adopted by the Fish & Wildlife Commission Dec. 4, 2025)",
+          "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-2027-legal-descriptions-finalfor-web.pdf",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Region 1"
+        },
+        {
+          "zoneId": "2",
+          "name": "Region 2"
+        },
+        {
+          "zoneId": "3",
+          "name": "Region 3"
+        },
+        {
+          "zoneId": "313",
+          "name": "WMU 313"
+        },
+        {
+          "zoneId": "316",
+          "name": "WMU 316"
+        },
+        {
+          "zoneId": "4",
+          "name": "Region 4"
+        },
+        {
+          "zoneId": "5",
+          "name": "Region 5"
+        },
+        {
+          "zoneId": "6",
+          "name": "Region 6"
+        },
+        {
+          "zoneId": "7",
+          "name": "Region 7"
+        }
+      ]
+    },
+    {
+      "layer": "turkey-areas",
+      "nameZh": "火鸡猎区（一般火鸡许可的春季 / 秋季有效区 + 各大区火鸡许可区，互相重叠）",
+      "file": "turkey-areas.geojson",
+      "source": {
+        "label": "Montana Fish, Wildlife & Parks (FWP) GIS: \"Turkey Hunting Districts (2026 and 2027 Seasons)\", ArcGIS Online item a063d01c1b8d4a79a594348dd04e3245",
+        "url": "https://services3.arcgis.com/Cdxz8r11hT0MGzg1/arcgis/rest/services/ADMBND_HD_TURKEY/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "FWP GIS: \"Turkey Hunting Districts (2026 and 2027 Seasons)\" (ArcGIS Online item a063d01c1b8d4a79a594348dd04e3245)",
+          "url": "https://www.arcgis.com/home/item.html?id=a063d01c1b8d4a79a594348dd04e3245",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "FWP: 2026/2027 Hunting District Legal Descriptions (adopted by the Fish & Wildlife Commission Dec. 4, 2025)",
+          "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-2027-legal-descriptions-finalfor-web.pdf",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "199",
+          "name": "Regional Turkey Area 1"
+        },
+        {
+          "zoneId": "299",
+          "name": "Regional Turkey Area 2 - Missoula and Ravalli Counties"
+        },
+        {
+          "zoneId": "299-02",
+          "name": "Regional Turkey Area 2 - Mineral, Missoula and Ravalli Counties"
+        },
+        {
+          "zoneId": "499",
+          "name": "Regional Turkey Area 4 - Fergus and Petroleum Counties"
+        },
+        {
+          "zoneId": "599",
+          "name": "Regional Turkey Area 5"
+        },
+        {
+          "zoneId": "699",
+          "name": "Regional Turkey Area 6"
+        },
+        {
+          "zoneId": "799",
+          "name": "Regional Turkey Area 7"
+        },
+        {
+          "zoneId": "fall-general",
+          "name": "Fall General"
+        },
+        {
+          "zoneId": "spring-general",
+          "name": "Spring General"
+        }
+      ]
+    },
+    {
+      "layer": "elk-portions",
+      "nameZh": "马鹿许可的局部猎区（Elk Hunting District Portion）",
+      "file": "elk-portions.geojson",
+      "source": {
+        "label": "Montana Fish, Wildlife & Parks (FWP) GIS: \"Elk Hunting District Portions (2026 and 2027 Seasons)\", ArcGIS Online item d5e5c706ea9d49eeb30c67e1b2fe5eef",
+        "url": "https://services3.arcgis.com/Cdxz8r11hT0MGzg1/arcgis/rest/services/ADMBND_HD_ELK_PORTIONS/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "FWP GIS: \"Elk Hunting District Portions (2026 and 2027 Seasons)\" (ArcGIS Online item d5e5c706ea9d49eeb30c67e1b2fe5eef)",
+          "url": "https://www.arcgis.com/home/item.html?id=d5e5c706ea9d49eeb30c67e1b2fe5eef",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "FWP: 2026/2027 Hunting District Legal Descriptions (adopted by the Fish & Wildlife Commission Dec. 4, 2025)",
+          "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-2027-legal-descriptions-finalfor-web.pdf",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "101-north-tobacco",
+          "name": "Portion of HD 101 North Tobacco"
+        },
+        {
+          "zoneId": "170-north-of-lake-blaine-road-and-west-of-hwy-35",
+          "name": "Portion of HD 170 North of Lake Blaine Road and West of HWY 35"
+        },
+        {
+          "zoneId": "200-mullan-gulch-area",
+          "name": "Portion of HD 200 Mullan Gulch Area"
+        },
+        {
+          "zoneId": "202-between-trout-creek-and-quartz-creek",
+          "name": "Portion of HD 202 Between Trout Creek and Quartz Creek"
+        },
+        {
+          "zoneId": "204-eight-mile-turah",
+          "name": "Portion of HD 204 Eight Mile-Turah"
+        },
+        {
+          "zoneId": "210-north",
+          "name": "Portion of HD 210 North"
+        },
+        {
+          "zoneId": "210-south",
+          "name": "Portion of HD 210 South"
+        },
+        {
+          "zoneId": "213-prison-ranch-archery-only-area",
+          "name": "Portion of HD 213 Prison Ranch Archery Only Area"
+        },
+        {
+          "zoneId": "215-east-of-browns-gulch",
+          "name": "Portion of HD 215 East of Brown’s Gulch"
+        },
+        {
+          "zoneId": "240-outside-of-the-national-forest-boundary",
+          "name": "Portion of HD 240 Outside of the National Forest Boundary"
+        },
+        {
+          "zoneId": "270-north-of-rye-creek",
+          "name": "Portion of HD 270 North of Rye Creek"
+        },
+        {
+          "zoneId": "270-south-of-rye-creek",
+          "name": "Portion of HD 270 South of Rye Creek"
+        },
+        {
+          "zoneId": "292-within-the-blackfoot-watershed",
+          "name": "Portion of HD 292 within the Blackfoot watershed"
+        },
+        {
+          "zoneId": "293-south",
+          "name": "Portion of HD 293 South"
+        },
+        {
+          "zoneId": "310-gallatin-special-management-area",
+          "name": "Portion of HD 310 Gallatin Special Management Area"
+        },
+        {
+          "zoneId": "313-deckard-flats-to-trail-creek",
+          "name": "Deckard Flats to Trail Creek"
+        },
+        {
+          "zoneId": "313-north-of-dome-mountain-wma",
+          "name": "Portion of HD 313 North of Dome Mountain WMA"
+        },
+        {
+          "zoneId": "314-north-of-rock-creek",
+          "name": "Portion of HD 314 North of Rock Creek"
+        },
+        {
+          "zoneId": "314-south-of-rock-creek",
+          "name": "Portion of HD 314 South of Rock Creek"
+        },
+        {
+          "zoneId": "323-wall-creek-wma-and-adjacent-land-as-posted",
+          "name": "Portion of HD 323 Wall Creek WMA and adjacent land as posted"
+        },
+        {
+          "zoneId": "388-outside-weapons-restriction-area",
+          "name": "Portion of HD 388 Outside Weapons Restriction Area"
+        },
+        {
+          "zoneId": "388-weapons-restriction-area",
+          "name": "Portion of HD 388 Weapons Restriction Area"
+        },
+        {
+          "zoneId": "391-south-of-duck-creek",
+          "name": "Portion of HD 391 South of Duck Creek"
+        },
+        {
+          "zoneId": "410-south-of-crooked-creek-sacagawea-river",
+          "name": "Portion of HD 410 South of Crooked Creek (Sacagawea River)"
+        },
+        {
+          "zoneId": "417-south-of-d-y-trail-and-knox-ridge-road",
+          "name": "Portion of HD 417 South of D-Y Trail and Knox Ridge Road"
+        },
+        {
+          "zoneId": "425-outside-the-sun-river-wma",
+          "name": "Portion of HD 425 outside the Sun River WMA"
+        },
+        {
+          "zoneId": "441-bob-marshall-wilderness",
+          "name": "Portion of HD 441 Bob Marshall Wilderness"
+        },
+        {
+          "zoneId": "701-south-of-hwy-12-and-west-of-sumatra-hysham-roads",
+          "name": "Portion of HD 701 south of Hwy 12 and west of Sumatra-Hysham roads"
+        }
+      ]
+    },
+    {
+      "layer": "mule-deer-portions",
+      "nameZh": "骡鹿许可的局部猎区（Mule Deer Portion）",
+      "file": "mule-deer-portions.geojson",
+      "source": {
+        "label": "Montana Fish, Wildlife & Parks (FWP) GIS: \"Mule Deer Portions (2026 and 2027 Seasons)\", ArcGIS Online item 35468a33c194468fbec82076d3ea41d1",
+        "url": "https://services3.arcgis.com/Cdxz8r11hT0MGzg1/arcgis/rest/services/ADMBND_HD_MULEDEER_PORTIONS/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "FWP GIS: \"Mule Deer Portions (2026 and 2027 Seasons)\" (ArcGIS Online item 35468a33c194468fbec82076d3ea41d1)",
+          "url": "https://www.arcgis.com/home/item.html?id=35468a33c194468fbec82076d3ea41d1",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "FWP: 2026/2027 Hunting District Legal Descriptions (adopted by the Fish & Wildlife Commission Dec. 4, 2025)",
+          "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-2027-legal-descriptions-finalfor-web.pdf",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "103-north-fisher",
+          "name": "Portion of HD 103 North Fisher"
+        },
+        {
+          "zoneId": "130-mission-mtns-wilderness-portion-of-flathead-natl-forest",
+          "name": "Portion of HD 130 Mission Mtns Wilderness portion of Flathead Natl Forest"
+        },
+        {
+          "zoneId": "210-outside-national-forest-boundary",
+          "name": "Portion of HD 210 outside National Forest boundary"
+        },
+        {
+          "zoneId": "213-outside-of-the-national-forest-boundary",
+          "name": "Portion of HD 213 Outside of the National Forest Boundary"
+        },
+        {
+          "zoneId": "240-inside-wilderness-boundary",
+          "name": "Portion of HD 240 Inside Wilderness Boundary"
+        },
+        {
+          "zoneId": "261-outside-of-the-national-forest-boundary",
+          "name": "Portion of HD 261 Outside of the National Forest Boundary"
+        },
+        {
+          "zoneId": "310-gallatin-special-management-area",
+          "name": "Gallatin Special Management Area"
+        },
+        {
+          "zoneId": "312-east-of-springhill-rocky-mtn-road",
+          "name": "Portion of HD 312 East of Springhill/Rocky Mtn Road"
+        },
+        {
+          "zoneId": "312-west-of-springhill-rocky-mtn-road",
+          "name": "Portion of HD 312 West of Springhill/Rocky Mtn Road"
+        },
+        {
+          "zoneId": "388-outside-weapons-restriction-area",
+          "name": "Portion of HD 388 Outside Weapons Restriction Area"
+        },
+        {
+          "zoneId": "388-weapons-restriction-area",
+          "name": "Portion of HD 388 Weapons Restriction Area"
+        },
+        {
+          "zoneId": "441-within-the-national-forest-boundary",
+          "name": "Portion of HD 441 within the National Forest Boundary"
+        }
+      ]
+    },
+    {
+      "layer": "whitetail-portions",
+      "nameZh": "白尾鹿许可的局部猎区（White-tailed Deer Portion）",
+      "file": "whitetail-portions.geojson",
+      "source": {
+        "label": "Montana Fish, Wildlife & Parks (FWP) GIS: \"White-tailed Deer Portions (2026 and 2027 Seasons)\", ArcGIS Online item 31ad98a4b33e424a9841b9bba63e2409",
+        "url": "https://services3.arcgis.com/Cdxz8r11hT0MGzg1/arcgis/rest/services/ADMBND_HD_WTDEER_PORTIONS/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "FWP GIS: \"White-tailed Deer Portions (2026 and 2027 Seasons)\" (ArcGIS Online item 31ad98a4b33e424a9841b9bba63e2409)",
+          "url": "https://www.arcgis.com/home/item.html?id=31ad98a4b33e424a9841b9bba63e2409",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "FWP: 2026/2027 Hunting District Legal Descriptions (adopted by the Fish & Wildlife Commission Dec. 4, 2025)",
+          "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-2027-legal-descriptions-finalfor-web.pdf",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "100-within-the-libby-cwd-management-zone",
+          "name": "Portion of HD 100 within the Libby CWD Management Zone"
+        },
+        {
+          "zoneId": "103-within-the-libby-cwd-management-zone",
+          "name": "Portion of HD 103 within the Libby CWD Management Zone"
+        },
+        {
+          "zoneId": "104-within-the-libby-cwd-management-zone",
+          "name": "Portion of HD 104 within the Libby CWD Management Zone"
+        },
+        {
+          "zoneId": "170-within-the-kalispell-cwd-management-zone",
+          "name": "Portion of HD 170 within the Kalispell CWD Management Zone"
+        },
+        {
+          "zoneId": "201-east-of-hwy-93",
+          "name": "Portion of HD 201 east of Hwy 93"
+        },
+        {
+          "zoneId": "210-outside-national-forest-boundary",
+          "name": "Portion of HD 210 outside National Forest boundary"
+        },
+        {
+          "zoneId": "213-outside-of-the-national-forest-boundary",
+          "name": "Portion of HD 213 Outside of the National Forest Boundary"
+        },
+        {
+          "zoneId": "213-prison-ranch-archery-only-area",
+          "name": "Portion of HD 213 Prison Ranch Archery Only Area"
+        },
+        {
+          "zoneId": "292-within-the-blackfoot-watershed",
+          "name": "Portion of HD 292 within the Blackfoot watershed"
+        },
+        {
+          "zoneId": "310-gallatin-special-management-area",
+          "name": "Gallatin Special Management Area"
+        },
+        {
+          "zoneId": "380-canyon-ferry-wildlife-management-area",
+          "name": "Portion of HD 380 Canyon Ferry Wildlife Management Area"
+        },
+        {
+          "zoneId": "388-lake-helena-wildlife-management-area",
+          "name": "Portion of HD 388 Lake Helena Wildlife Management Area"
+        },
+        {
+          "zoneId": "388-outside-weapons-restriction-area",
+          "name": "Portion of HD 388 Outside Weapons Restriction Area"
+        },
+        {
+          "zoneId": "388-weapons-restriction-area",
+          "name": "Portion of HD 388 Weapons Restriction Area"
+        },
+        {
+          "zoneId": "391-canyon-ferry-wildlife-management-area",
+          "name": "Portion of HD 391 Canyon Ferry Wildlife Management Area"
+        },
+        {
+          "zoneId": "413-great-falls",
+          "name": "Great Falls Portion of HD 413"
+        }
+      ]
+    },
+    {
+      "layer": "antelope-portions",
+      "nameZh": "叉角羚许可的局部猎区（Antelope Portion）",
+      "file": "antelope-portions.geojson",
+      "source": {
+        "label": "Montana Fish, Wildlife & Parks (FWP) GIS: \"Antelope Portions (2026 and 2027 Seasons)\", ArcGIS Online item 674e0e7058bb4f75825b51dd5f3692b3",
+        "url": "https://services3.arcgis.com/Cdxz8r11hT0MGzg1/arcgis/rest/services/ADMBND_HD_ANTELOPE_PORTIONS/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "FWP GIS: \"Antelope Portions (2026 and 2027 Seasons)\" (ArcGIS Online item 674e0e7058bb4f75825b51dd5f3692b3)",
+          "url": "https://www.arcgis.com/home/item.html?id=674e0e7058bb4f75825b51dd5f3692b3",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "FWP: 2026/2027 Hunting District Legal Descriptions (adopted by the Fish & Wildlife Commission Dec. 4, 2025)",
+          "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-2027-legal-descriptions-finalfor-web.pdf",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "701-north-of-the-yellowstone-river",
+          "name": "Portion of HD 701 North of the Yellowstone River"
+        },
+        {
+          "zoneId": "701-south-of-the-yellowstone-river",
+          "name": "Portion of HD 701 South of the Yellowstone River"
+        },
+        {
+          "zoneId": "703-north-of-the-yellowstone-river",
+          "name": "Portion of HD 703 North of the Yellowstone River"
+        },
+        {
+          "zoneId": "703-south-of-the-yellowstone-river",
+          "name": "Portion of HD 703 South of the Yellowstone River"
+        }
+      ]
+    },
+    {
+      "layer": "moose-portions",
+      "nameZh": "驼鹿禁猎局部（Moose Portion：Cooke City 禁猎区）",
+      "file": "moose-portions.geojson",
+      "source": {
+        "label": "Montana Fish, Wildlife & Parks (FWP) GIS: \"Moose Portions (2026 and 2027 Seasons)\", ArcGIS Online item bb4a25a5ce7b4c7da04f660743ac6674",
+        "url": "https://services3.arcgis.com/Cdxz8r11hT0MGzg1/arcgis/rest/services/ADMBND_HD_MOOSE_PORTIONS/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "FWP GIS: \"Moose Portions (2026 and 2027 Seasons)\" (ArcGIS Online item bb4a25a5ce7b4c7da04f660743ac6674)",
+          "url": "https://www.arcgis.com/home/item.html?id=bb4a25a5ce7b4c7da04f660743ac6674",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "FWP: 2026/2027 Hunting District Legal Descriptions (adopted by the Fish & Wildlife Commission Dec. 4, 2025)",
+          "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-2027-legal-descriptions-finalfor-web.pdf",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "322-cooke-city-moose-closure",
+          "name": "Cooke City Moose Closure"
+        }
+      ]
+    },
+    {
+      "layer": "sheep-portions",
+      "nameZh": "大角羊许可的局部猎区（Bighorn Sheep Portion）",
+      "file": "sheep-portions.geojson",
+      "source": {
+        "label": "Montana Fish, Wildlife & Parks (FWP) GIS: \"Bighorn Sheep Portions (2026 and 2027 Seasons)\", ArcGIS Online item 06a3bb107ad94e67bdadec5ff9370abe",
+        "url": "https://services3.arcgis.com/Cdxz8r11hT0MGzg1/arcgis/rest/services/ADMBND_HD_SHEEP_PORTIONS/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "FWP GIS: \"Bighorn Sheep Portions (2026 and 2027 Seasons)\" (ArcGIS Online item 06a3bb107ad94e67bdadec5ff9370abe)",
+          "url": "https://www.arcgis.com/home/item.html?id=06a3bb107ad94e67bdadec5ff9370abe",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "FWP: 2026/2027 Hunting District Legal Descriptions (adopted by the Fish & Wildlife Commission Dec. 4, 2025)",
+          "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-2027-legal-descriptions-finalfor-web.pdf",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "680-east-of-stafford-ferry-lloyd-rd",
+          "name": "Portion of HD 680 East of Stafford Ferry (Lloyd) Rd"
+        },
+        {
+          "zoneId": "680-west-of-stafford-ferry-lloyd-rd",
+          "name": "Portion of HD 680 West of Stafford Ferry (Lloyd) Rd"
+        }
+      ]
+    },
+    {
+      "layer": "bison-portions",
+      "nameZh": "野牛许可的局部猎区和禁猎区（Bison Hunting District Portion）",
+      "file": "bison-portions.geojson",
+      "source": {
+        "label": "Montana Fish, Wildlife & Parks (FWP) GIS: \"Bison Hunting District Portions (2026 and 2027 Seasons)\", ArcGIS Online item 0b2f2c362386442eb3419882c78930d2",
+        "url": "https://services3.arcgis.com/Cdxz8r11hT0MGzg1/arcgis/rest/services/ADMBND_HD_BISON_PORTIONS/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "FWP GIS: \"Bison Hunting District Portions (2026 and 2027 Seasons)\" (ArcGIS Online item 0b2f2c362386442eb3419882c78930d2)",
+          "url": "https://www.arcgis.com/home/item.html?id=0b2f2c362386442eb3419882c78930d2",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "FWP: 2026/2027 Hunting District Legal Descriptions (adopted by the Fish & Wildlife Commission Dec. 4, 2025)",
+          "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-2027-legal-descriptions-finalfor-web.pdf",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "385-absaroka-beartooth",
+          "name": "Portion of HD 385 Absaroka Beartooth"
+        },
+        {
+          "zoneId": "385-gardiner-basin",
+          "name": "Portion of HD 385 Gardiner Basin"
+        },
+        {
+          "zoneId": "385-hunting-closure",
+          "name": "HD 385 Hunting Closure"
+        },
+        {
+          "zoneId": "395-city-of-west-yellowstone-closure",
+          "name": "City of West Yellowstone Closure"
+        },
+        {
+          "zoneId": "395-gallatin-special-management-area",
+          "name": "Gallatin Special Management Area"
+        },
+        {
+          "zoneId": "395-gallatin-watershed",
+          "name": "Portion of HD 395 Gallatin Watershed"
+        },
+        {
+          "zoneId": "395-horse-butte-eagle-closure",
+          "name": "Horse Butte Eagle Closure"
+        },
+        {
+          "zoneId": "395-madison-watershed",
+          "name": "Portion of HD 395 Madison Watershed"
+        },
+        {
+          "zoneId": "395-west-yellowstone-airport-closure",
+          "name": "West Yellowstone Airport Closure"
+        }
+      ]
+    },
+    {
+      "layer": "bear-portions",
+      "nameZh": "黑熊局部猎区（Black Bear Management Unit Portion）",
+      "file": "bear-portions.geojson",
+      "source": {
+        "label": "Montana Fish, Wildlife & Parks (FWP) GIS: \"Black Bear Hunting District Portions (2026 and 2027 Seasons)\", ArcGIS Online item a49d8dfb3efa4022a5f48a8c096a7df5",
+        "url": "https://services3.arcgis.com/Cdxz8r11hT0MGzg1/arcgis/rest/services/ADMBND_HD_BLACKBEAR_PORTIONS/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "FWP GIS: \"Black Bear Hunting District Portions (2026 and 2027 Seasons)\" (ArcGIS Online item a49d8dfb3efa4022a5f48a8c096a7df5)",
+          "url": "https://www.arcgis.com/home/item.html?id=a49d8dfb3efa4022a5f48a8c096a7df5",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "FWP: 2026/2027 Hunting District Legal Descriptions (adopted by the Fish & Wildlife Commission Dec. 4, 2025)",
+          "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-2027-legal-descriptions-finalfor-web.pdf",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "200-west",
+          "name": "Portion of BMU 200 west"
+        },
+        {
+          "zoneId": "216-south",
+          "name": "Portion of BMU 216 south"
+        },
+        {
+          "zoneId": "240-south",
+          "name": "Portion of BMU 240 south"
+        },
+        {
+          "zoneId": "300-east-of-i-15",
+          "name": "Portion of BMU 300 east of I-15"
+        },
+        {
+          "zoneId": "301-east-of-i-15-and-hwy-69",
+          "name": "Portion of BMU 301 east of I-15 and Hwy 69"
+        },
+        {
+          "zoneId": "341-gallatin-special-management-area",
+          "name": "Gallatin Special Management Area"
+        },
+        {
+          "zoneId": "440-inside-deer-and-elk-hunting-district-446",
+          "name": "Portion of BMU 440 inside deer and elk hunting district 446"
+        },
+        {
+          "zoneId": "510-east-of-hwy-310",
+          "name": "Portion of BMU 510 east of Hwy 310"
+        }
+      ]
+    }
+  ]
+}

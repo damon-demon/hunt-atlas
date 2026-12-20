@@ -303,7 +303,7 @@ export function CreepPanel({ hunt, points, residency, pool }: Props) {
       <p className="chart-sub">
         {model.kind === 'fit' ? (
           <>
-            模型：没抽中的人每年 +1 分{weighted ? '，抽签权重 =（积分 + 1）²' : ''}
+            模型：没抽中的人每年 +1 分{weighted ? (d.weightFormula === 'one-plus-squared' ? '，抽签机会数 = 1 +（积分 + 1）²（含申请时买的 1 分）' : '，抽签权重 =（积分 + 1）²') : ''}
             {d.randomWeight && d.preferenceShare !== undefined
               ? `，${d.preferenceShare > 0 ? `约 ${Math.round(d.preferenceShare * 100)}% 名额按积分从高到低发，其余` : '名额全部'}随机抽，每人有“积分 + 1”个抽签号、取最小的一个`
               : ''}

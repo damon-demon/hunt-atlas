@@ -1,5 +1,5 @@
 import type { DrawStats, Hunt } from '../types';
-import { levelOdds, rateAt } from './creep';
+import { levelOdds, noPointsOdds, rateAt } from './creep';
 
 export type Residency = 'resident' | 'nonresident';
 
@@ -67,6 +67,8 @@ export function estimateDrawOdds(hunt: Hunt, points: number | undefined, residen
   }
   if (d.weighting === 'squared-points') {
     // Weighted lottery: last year's official rate at your level when published, else the model; without levels, the average.
+    // A known formula (Montana) uses the model: one level's realized count in a small drawing is one roll of the dice.
+    if (d.weightFormula && rows.length > 0 && d.tags !== undefined) return levelOdds(d, p);
     const level = rows.find((r) => r.points === p);
     if (level?.drawn !== undefined) return clamp01(level.drawn / level.applicants);
     if (rows.length > 0 && d.tags !== undefined) return levelOdds(d, p);
@@ -76,7 +78,12 @@ export function estimateDrawOdds(hunt: Hunt, points: number | undefined, residen
     return undefined;
   }
 
-  if (rows.length > 0 && d.tags !== undefined && total > 0) return rateAt(d, p);
+  if (rows.length > 0 && d.tags !== undefined && total > 0) {
+    const r = rateAt(d, p);
+    // Montana combination licenses: with no points, applying without buying one enters the 25% random share instead.
+    const free = p <= 0 ? noPointsOdds(d) : undefined;
+    return free !== undefined ? Math.max(free, r ?? 0) : r;
+  }
 
   // Legacy: official drawn-per-level table without tag counts.
   if (rows.length > 0 && rows.every((r) => r.drawn !== undefined)) {

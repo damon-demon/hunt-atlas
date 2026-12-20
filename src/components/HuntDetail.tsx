@@ -2,6 +2,7 @@ import type { Business, DrawStats, Hunt } from '../types';
 import { accessFor, pointsMatter, SHRINK_K, type ScoredHunt } from '../lib/scoring';
 import { accessZh, huntLabel, isLongLabel, num, pct, scoreColor, weaponZh } from '../lib/format';
 import { plannerActions, usePlanner } from '../lib/planner';
+import { noPointsOdds, rateAt } from '../lib/creep';
 import { PointsChart } from './PointsChart';
 import { CreepPanel } from './CreepPanel';
 import { LotteryPanel } from './LotteryPanel';
@@ -93,12 +94,18 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, pool, 
                     ? `${d.year} 年${who} ${num(d.applicants)} 人首选申请，没有人中签`
                 : weighted
                   ? (d.byPoints?.length ?? 0) > 0 && d.weighting === 'squared-points'
-                    ? `积分平方加权抽签 · 按你的 ${points ?? 0} 分 · ${d.year} 年数据`
+                    ? d.weightFormula === 'one-plus-squared'
+                      ? `积分平方加权抽签（申请时再买 1 分，机会数 = 1 + 分数²）· 按你现有的 ${points ?? 0} 分 · 用 ${d.year} 年各积分档申请人数推算`
+                      : `积分平方加权抽签 · 按你的 ${points ?? 0} 分 · ${d.year} 年数据`
                     : (d.byPoints?.length ?? 0) > 0
                       ? `积分加权抽签 · 按你的 ${points ?? 0} 分 · ${d.year} 年这一积分档的实际中签率`
                       : `按积分加权的随机抽签 · 没公布各积分档数据，这是所有申请人的平均中签率（积分少的人更低）· ${counts}`
                   : !usesPoints
                     ? `随机抽签，不看积分 · 单次申请的中签率 · ${counts}`
+                    : d.randomPool === 'no-points'
+                      ? (points ?? 0) <= 0
+                        ? `75% 按偏好分、25% 只在没有分也不买分的人里随机抽 · ${d.year} 年：不买分 ${pct(noPointsOdds(d), 1)}；买分进 0 分档 ${pct(rateAt(d, 0), 1)}，下一年有 1 分时 ${pct(rateAt(d, 1), 1)}`
+                        : `偏好分抽签 · 按你的 ${points} 分 · ${d.year} 年这一档的中签率（有分的人不进 25% 随机池）`
                     : d.randomWeight
                       ? `奖励积分抽签 · 按你的 ${points ?? 0} 分 · 用 ${d.year} 年各积分档申请人数按 DWR 规则推算（积分轮 + 随机轮）`
                       : `按你的 ${points ?? 0} 分 · ${d.year} 年数据${d.minPointsDrawn !== undefined ? ` · 最低中签 ${d.minPointsDrawn} 分` : ''}`}
@@ -131,7 +138,7 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, pool, 
       </div>
 
       {d?.byPoints && d.byPoints.length > 0 && <PointsChart draw={d} myPoints={points} />}
-      {d && access === 'draw' && pointsMatter(h) && pointsDraw && d.weighting !== 'points' && <CreepPanel hunt={h} points={points ?? 0} residency={s.residency} pool={pool} />}
+      {d && access === 'draw' && pointsMatter(h) && pointsDraw && d.weighting !== 'points' && !d.randomPool && <CreepPanel hunt={h} points={points ?? 0} residency={s.residency} pool={pool} />}
       {d && access === 'draw' && !usesPoints && d.preferenceShare === undefined && <LotteryPanel hunt={h} residency={s.residency} />}
       {d?.noteZh && <p className="note">{d.noteZh}</p>}
       {h.harvest?.noteZh && <p className="note">{h.harvest.noteZh}</p>}

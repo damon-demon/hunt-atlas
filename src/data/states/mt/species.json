@@ -1,0 +1,1448 @@
+[
+  {
+    "speciesId": "elk",
+    "status": "open",
+    "access": [
+      "draw",
+      "otc",
+      "landowner",
+      "auction-raffle"
+    ],
+    "summaryZh": "**非居民**：一般马鹿执照只能通过 **Big Game 组合执照**（$1,312，鹿 + 马鹿）或 **Elk 组合执照**（$1,112）抽签拿到（2026 年 4 月 1 日截止，全州 17,000 张）：75% 按偏好积分，25% 只在没有积分、申请时也不买分的人中随机。2026 年 Big Game / Elk 组合执照 29,892 人申请、16,863 人中签：没有积分、申请时不买分的人随机中 53.6%；已有 1 分的人 75.8%、已有 1.2 分以上全中，第一次申请就买分的人全部落空。抽中后一般执照在所有开放一般季的狩猎区有效；限量区另抽**马鹿特许证**（$9、不退，奖励积分 1 + 分²，非居民最多每区 10%），申请特许证须持有或同时申请组合执照。无角 **Elk B**（抽签 $275 / 剩余直接买 $270）只要保育和基础执照。**居民**一般马鹿执照 $20 直接买，特许证和 Elk B 抽签。每人每年最多 3 张马鹿执照（其中 1 张一般执照）。2027 年申请日期未公布。",
+    "seasonsZh": "2026 年（多数狩猎区；每个区和每个号码的日期以 DEA 法规各区表格为准）：\n- **射箭季**：9 月 5 日–10 月 18 日（须射箭执照）\n- **一般季**：10 月 24 日–11 月 29 日（部分区的骡鹿公鹿等机会更短，例如 10 月 31 日起）\n- **后山区 150、280、316**：射箭 9 月 5–14 日（316 区没有射箭季），一般季 9 月 15 日–11 月 29 日\n- **Heritage 前装枪季**：很多区 12 月 12–20 日，只限传统前装枪（至少 .45 口径、散装黑火药、火帽 / 燧发、不能装瞄准镜）\n- **肩季（shoulder season）**：部分区在一般季前后另开无角季，见各区规定\n- 马鹿特许证、Elk B 的季节和有效范围按各自号码定；持 either-sex 或 brow-tined bull / antlerless 特许证的人，特许证有效期内只能在该区打有角马鹿",
+    "bagLimitZh": "- 一般马鹿执照 1 头；可打的种类按区定（很多区是 brow-tined bull，即眉叉公马鹿），以法规各区表为准\n- 每年最多 3 张马鹿执照，其中最多 1 张一般马鹿执照（剩余或肩季 Elk B 也算）\n- 头部和脊柱须留在猎杀地或加工后丢进 II 类填埋场（CWD 规定）",
+    "tagFees": [
+      {
+        "nameZh": "保育执照（Conservation License）",
+        "nameEn": "Conservation License",
+        "residentFee": 8,
+        "nonresidentFee": 10,
+        "noteZh": "居民 $8（12–17 岁和 62 岁以上 $4）、非居民 $10，不退。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "基础狩猎执照费（Base Hunting License）",
+        "nameEn": "Base Hunting License",
+        "residentFee": 10,
+        "nonresidentFee": 50,
+        "noteZh": "每个执照年第一次买或申请狩猎执照时收一次，不退。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "非居民 Big Game Combination（鹿 + 马鹿组合执照）",
+        "nameEn": "Nonresident Big Game Combination License",
+        "nonresidentFee": 1312,
+        "noteZh": "鹿 + 马鹿 + 高地鸟 + 钓鱼；抽签，申请时预付、没中退回；8 月 1 日前退回退 80%。",
+        "group": "license",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "非居民 Elk Combination（马鹿组合执照）",
+        "nameEn": "Nonresident Elk Combination License",
+        "nonresidentFee": 1112,
+        "noteZh": "马鹿 + 高地鸟 + 钓鱼；和 Big Game 同一个 17,000 张的抽签。",
+        "group": "license",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民组合执照偏好积分（preference point）",
+        "nameEn": "Nonresident Combination License Preference Point",
+        "nonresidentFee": 100,
+        "noteZh": "非居民组合执照偏好积分，最多 3 分；第一次申请时买分就不能进随机组。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "居民一般马鹿执照（General Elk License）",
+        "nameEn": "Resident General Elk License",
+        "residentFee": 20,
+        "noteZh": "居民直接买（青少年 / 62 岁以上 $10）。",
+        "group": "tag",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "马鹿特许证（Elk Permit）",
+        "nameEn": "Elk Permit",
+        "residentFee": 9,
+        "nonresidentFee": 9,
+        "noteZh": "抽签 4 月 1 日截止，不退款；须和一般马鹿执照一起用。",
+        "group": "tag",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "Elk B 执照（无角马鹿，抽签价）",
+        "nameEn": "Elk B License",
+        "residentFee": 25,
+        "nonresidentFee": 275,
+        "noteZh": "无角马鹿；抽签 6 月 1 日（含申请费），剩余的 6 月 15 日起直接买 $20 / $270。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "nameZh": "抽签申请费（每份申请）",
+        "nameEn": "Application Fee",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "每份申请 $5，不退；抽签价已含。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "奖励积分（bonus point，随申请买）",
+        "nameEn": "Bonus Point",
+        "residentFee": 2,
+        "nonresidentFee": 20,
+        "noteZh": "随申请买：居民 $2 / 非居民 $20；不申请的年份 7 月 1 日–9 月 30 日单买 $15 / $25。机会 = 1 + 分²。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "射箭执照（Bow and Arrow License）",
+        "nameEn": "Bow and Arrow License",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "射箭专属季须有；要有弓猎教育证书或以前的弓猎执照。",
+        "group": "other",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "水生入侵物种预防通行证（AISPP）",
+        "nameEn": "Aquatic Invasive Species Prevention Pass",
+        "residentFee": 2,
+        "nonresidentFee": 7.5,
+        "noteZh": "组合执照含钓鱼，须另买。",
+        "group": "other",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "deer-elk-districts",
+    "sources": [
+      {
+        "label": "FWP 2026 Deer, Elk & Antelope Hunting Regulations（重要日期 p.11、执照和费用 p.12–13、组队与抽签 p.14、非居民 10% p.15、马鹿 / 鹿执照上限 p.15–16、积分和土地主优先 p.17、退款 p.18、青少年 / 学徒 p.19、法规 p.21–27（胴体处理 p.23、橙色衣物 / 保留地 p.24、掠食动物与非狩猎物种 p.26）、限制区与公共土地 p.28–31、积分示意 p.45、非居民须知 p.46）",
+        "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-dea-regulations-final-with-low-resolution-maps-for-web.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP Corrections to the 2026 Printed Deer, Elk, and Pronghorn Regulations and Legal Descriptions",
+        "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/corrections-to-the-2026-printed-dea-regulations-and-legal-descriptions.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Nonresident License Fees（非居民执照价格表）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/nonresident-licenses/fees",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Resident License Fees（居民执照价格表）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/resident-licenses/fees",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Bonus and Preference Points（平方公式、积分费、非居民组合执照 75 / 25）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/bonus-points",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP 2026 NR Combination Preference Point Statistics（2026 年非居民组合执照按积分的申请和中签数）",
+        "url": "https://myfwp.mt.gov/getRepositoryFile?objectID=116132",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Surplus Licenses（剩余许可登记 6 月 15 日–7 月 15 日、每人执照上限）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/surplus-licenses",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：License Refunds（非居民组合执照任何理由退款 80% / 50%、死亡 / 医疗）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/refunds",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Landowner Preference and Sponsors（土地主优先、土地主担保鹿组合执照）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/landowner-preference-sponsor",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Nonresident Combination License Priority Pool for Montana Landowners",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/nonresident-licenses/combination-license-priority-pool",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Nonresident Native and Come Home to Hunt Licenses",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/nonresident-licenses/native-come-home-to-hunt-licenses",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP 2026 Moose, Sheep, Goat & Bison Hunting Regulations（费用与日期 p.7–9、非居民 10% / 积分 p.10–11、驼鹿 p.28–31、大角羊 p.32–37、雪羊 p.38–41、野牛 p.42–44）",
+        "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-msgb-final-for-web.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "mule-deer",
+    "status": "open",
+    "access": [
+      "draw",
+      "otc",
+      "landowner",
+      "auction-raffle"
+    ],
+    "summaryZh": "**非居民**：一般鹿执照包含在 **Deer 组合执照**（$760）或 **Big Game 组合执照**（$1,312，鹿 + 马鹿）里，只能抽签（2026 年 4 月 1 日截止）：75% 按偏好积分，25% 只在没有积分、申请时也不买分的人中随机。2026 年 Deer 组合执照 13,213 人申请、8,226 人中签：不买分的人随机中 51.0%；已有 0 分、申请时买分的人 20.9%、已有 0.2 分以上全中。另有土地主担保鹿组合执照（$760，只能在担保土地主的自有土地上打鹿）、Come Home to Hunt 和 Native 半价组合。限量机会要另抽**鹿特许证**（$5，奖励积分 1 + 分²，非居民最多每区 10%，须持有或同时申请组合执照）。无角 **Deer B**（抽签 $80 / 剩余直接买 $75）：非居民没有组合执照最多 1 张，有组合执照最多 2 张。**居民**一般鹿执照 $16 直接买。2026 年起很多骡鹿 Deer B 执照只在私人土地有效，居民每年最多 3 张鹿执照（以前 8 张）；不少区的骡鹿公鹿只能凭鹿特许证打。2027 年申请日期未公布。",
+    "seasonsZh": "2026 年（多数狩猎区；每个区和每个号码的日期以 DEA 法规各区表格为准）：\n- **射箭季**：9 月 5 日–10 月 18 日（须射箭执照）\n- **一般季**：10 月 24 日–11 月 29 日（部分区的骡鹿公鹿等机会更短，例如 10 月 31 日起）\n- **后山区 150、280、316**：射箭 9 月 5–14 日（316 区没有射箭季），一般季 9 月 15 日–11 月 29 日\n- **Heritage 前装枪季**：很多区 12 月 12–20 日，只限传统前装枪（至少 .45 口径、散装黑火药、火帽 / 燧发、不能装瞄准镜）\n- **肩季（shoulder season）**：部分区在一般季前后另开无角季，见各区规定\n- **青少年 2 天鹿季**：10 月 15–16 日（只限鹿，按一般季规定）\n- 鹿特许证、Deer B 的季节和有效范围按各自号码定",
+    "bagLimitZh": "- 一般鹿执照 1 头，可打的种类和性别按区\n- 很多区一般鹿执照对骡鹿只能打有角公鹿（antlered buck），部分区骡鹿公鹿要凭特许证\n- 居民每年最多 3 张鹿执照（1 张一般 + 2 张 B，或 3 张 B）；非居民持组合执照可再有 2 张 Deer B，没有组合执照最多 1 张\n- 头部和脊柱须留在猎杀地或加工后丢进 II 类填埋场（CWD 规定）",
+    "tagFees": [
+      {
+        "nameZh": "保育执照（Conservation License）",
+        "nameEn": "Conservation License",
+        "residentFee": 8,
+        "nonresidentFee": 10,
+        "noteZh": "居民 $8（12–17 岁和 62 岁以上 $4）、非居民 $10，不退。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "基础狩猎执照费（Base Hunting License）",
+        "nameEn": "Base Hunting License",
+        "residentFee": 10,
+        "nonresidentFee": 50,
+        "noteZh": "每个执照年第一次买或申请狩猎执照时收一次，不退。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "非居民 Deer Combination（鹿组合执照）",
+        "nameEn": "Nonresident Deer Combination License",
+        "nonresidentFee": 760,
+        "noteZh": "鹿 + 高地鸟 + 钓鱼；抽签，申请时预付、没中退回；8 月 1 日前退回退 80%。",
+        "group": "license",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "非居民 Big Game Combination（鹿 + 马鹿组合执照）",
+        "nameEn": "Nonresident Big Game Combination License",
+        "nonresidentFee": 1312,
+        "noteZh": "想同时打马鹿就报这个（和 Elk 组合同一个 17,000 张的抽签）；每年只能报 1 种组合执照。",
+        "group": "license",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民组合执照偏好积分（preference point）",
+        "nameEn": "Nonresident Combination License Preference Point",
+        "nonresidentFee": 100,
+        "noteZh": "非居民组合执照偏好积分，最多 3 分；第一次申请时买分就不能进随机组。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "居民一般鹿执照（General Deer License）",
+        "nameEn": "Resident General Deer License",
+        "residentFee": 16,
+        "noteZh": "居民直接买（青少年 / 62 岁以上 $8）。",
+        "group": "tag",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "鹿特许证（Deer Permit）",
+        "nameEn": "Deer Permit",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "抽签 4 月 1 日截止，价格就是申请费；须和一般鹿执照一起用。",
+        "group": "tag",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "Deer B 执照（无角鹿，抽签价）",
+        "nameEn": "Deer B License",
+        "residentFee": 15,
+        "nonresidentFee": 80,
+        "noteZh": "无角鹿；抽签 6 月 1 日（含申请费），剩余的 6 月 15 日起直接买 $10 / $75。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民土地主担保鹿组合执照（Landowner Sponsored Deer Combination）",
+        "nameEn": "Nonresident Landowner Sponsored Deer Combination License",
+        "nonresidentFee": 760,
+        "noteZh": "只在担保土地主的自有土地有效。",
+        "group": "license",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "nameZh": "抽签申请费（每份申请）",
+        "nameEn": "Application Fee",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "每份申请 $5，不退；抽签价已含。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "奖励积分（bonus point，随申请买）",
+        "nameEn": "Bonus Point",
+        "residentFee": 2,
+        "nonresidentFee": 20,
+        "noteZh": "随申请买：居民 $2 / 非居民 $20；不申请的年份 7 月 1 日–9 月 30 日单买 $15 / $25。机会 = 1 + 分²。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "射箭执照（Bow and Arrow License）",
+        "nameEn": "Bow and Arrow License",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "射箭专属季须有；要有弓猎教育证书或以前的弓猎执照。",
+        "group": "other",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "水生入侵物种预防通行证（AISPP）",
+        "nameEn": "Aquatic Invasive Species Prevention Pass",
+        "residentFee": 2,
+        "nonresidentFee": 7.5,
+        "noteZh": "组合执照含钓鱼，须另买。",
+        "group": "other",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "deer-elk-districts",
+    "sources": [
+      {
+        "label": "FWP 2026 Deer, Elk & Antelope Hunting Regulations（重要日期 p.11、执照和费用 p.12–13、组队与抽签 p.14、非居民 10% p.15、马鹿 / 鹿执照上限 p.15–16、积分和土地主优先 p.17、退款 p.18、青少年 / 学徒 p.19、法规 p.21–27（胴体处理 p.23、橙色衣物 / 保留地 p.24、掠食动物与非狩猎物种 p.26）、限制区与公共土地 p.28–31、积分示意 p.45、非居民须知 p.46）",
+        "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-dea-regulations-final-with-low-resolution-maps-for-web.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP Corrections to the 2026 Printed Deer, Elk, and Pronghorn Regulations and Legal Descriptions",
+        "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/corrections-to-the-2026-printed-dea-regulations-and-legal-descriptions.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Nonresident License Fees（非居民执照价格表）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/nonresident-licenses/fees",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Resident License Fees（居民执照价格表）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/resident-licenses/fees",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Bonus and Preference Points（平方公式、积分费、非居民组合执照 75 / 25）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/bonus-points",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP 2026 NR Combination Preference Point Statistics（2026 年非居民组合执照按积分的申请和中签数）",
+        "url": "https://myfwp.mt.gov/getRepositoryFile?objectID=116132",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Surplus Licenses（剩余许可登记 6 月 15 日–7 月 15 日、每人执照上限）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/surplus-licenses",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：License Refunds（非居民组合执照任何理由退款 80% / 50%、死亡 / 医疗）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/refunds",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Landowner Preference and Sponsors（土地主优先、土地主担保鹿组合执照）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/landowner-preference-sponsor",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Nonresident Native and Come Home to Hunt Licenses",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/nonresident-licenses/native-come-home-to-hunt-licenses",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "whitetail-deer",
+    "status": "open",
+    "access": [
+      "draw",
+      "otc",
+      "landowner",
+      "auction-raffle"
+    ],
+    "summaryZh": "**非居民**：一般鹿执照包含在 **Deer 组合执照**（$760）或 **Big Game 组合执照**（$1,312，鹿 + 马鹿）里，只能抽签（2026 年 4 月 1 日截止）：75% 按偏好积分，25% 只在没有积分、申请时也不买分的人中随机。2026 年 Deer 组合执照 13,213 人申请、8,226 人中签：不买分的人随机中 51.0%；已有 0 分、申请时买分的人 20.9%、已有 0.2 分以上全中。另有土地主担保鹿组合执照（$760，只能在担保土地主的自有土地上打鹿）、Come Home to Hunt 和 Native 半价组合。限量机会要另抽**鹿特许证**（$5，奖励积分 1 + 分²，非居民最多每区 10%，须持有或同时申请组合执照）。无角 **Deer B**（抽签 $80 / 剩余直接买 $75）：非居民没有组合执照最多 1 张，有组合执照最多 2 张。**居民**一般鹿执照 $16 直接买。白尾鹿的机会比骡鹿多：一般鹿执照多数区可打白尾鹿（部分区不分性别），白尾鹿 Deer B 按区发（例如 260-01 无角白尾鹿 B「Hunters may purchase up to three ... per hunter」）。2027 年申请日期未公布。",
+    "seasonsZh": "2026 年（多数狩猎区；每个区和每个号码的日期以 DEA 法规各区表格为准）：\n- **射箭季**：9 月 5 日–10 月 18 日（须射箭执照）\n- **一般季**：10 月 24 日–11 月 29 日（部分区的骡鹿公鹿等机会更短，例如 10 月 31 日起）\n- **后山区 150、280、316**：射箭 9 月 5–14 日（316 区没有射箭季），一般季 9 月 15 日–11 月 29 日\n- **Heritage 前装枪季**：很多区 12 月 12–20 日，只限传统前装枪（至少 .45 口径、散装黑火药、火帽 / 燧发、不能装瞄准镜）\n- **肩季（shoulder season）**：部分区在一般季前后另开无角季，见各区规定\n- **青少年 2 天鹿季**：10 月 15–16 日（只限鹿，按一般季规定）\n- 鹿特许证、Deer B 的季节和有效范围按各自号码定",
+    "bagLimitZh": "- 一般鹿执照 1 头，可打的种类和性别按区\n- 一般鹿执照可打的白尾鹿性别按区（有的区 either-sex、有的只能打公鹿）\n- 居民每年最多 3 张鹿执照（1 张一般 + 2 张 B，或 3 张 B）；非居民持组合执照可再有 2 张 Deer B，没有组合执照最多 1 张\n- 头部和脊柱须留在猎杀地或加工后丢进 II 类填埋场（CWD 规定）",
+    "tagFees": [
+      {
+        "nameZh": "保育执照（Conservation License）",
+        "nameEn": "Conservation License",
+        "residentFee": 8,
+        "nonresidentFee": 10,
+        "noteZh": "居民 $8（12–17 岁和 62 岁以上 $4）、非居民 $10，不退。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "基础狩猎执照费（Base Hunting License）",
+        "nameEn": "Base Hunting License",
+        "residentFee": 10,
+        "nonresidentFee": 50,
+        "noteZh": "每个执照年第一次买或申请狩猎执照时收一次，不退。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "非居民 Deer Combination（鹿组合执照）",
+        "nameEn": "Nonresident Deer Combination License",
+        "nonresidentFee": 760,
+        "noteZh": "鹿 + 高地鸟 + 钓鱼；抽签，申请时预付、没中退回；8 月 1 日前退回退 80%。",
+        "group": "license",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "非居民 Big Game Combination（鹿 + 马鹿组合执照）",
+        "nameEn": "Nonresident Big Game Combination License",
+        "nonresidentFee": 1312,
+        "noteZh": "想同时打马鹿就报这个（和 Elk 组合同一个 17,000 张的抽签）；每年只能报 1 种组合执照。",
+        "group": "license",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民组合执照偏好积分（preference point）",
+        "nameEn": "Nonresident Combination License Preference Point",
+        "nonresidentFee": 100,
+        "noteZh": "非居民组合执照偏好积分，最多 3 分；第一次申请时买分就不能进随机组。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "居民一般鹿执照（General Deer License）",
+        "nameEn": "Resident General Deer License",
+        "residentFee": 16,
+        "noteZh": "居民直接买（青少年 / 62 岁以上 $8）。",
+        "group": "tag",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "鹿特许证（Deer Permit）",
+        "nameEn": "Deer Permit",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "抽签 4 月 1 日截止，价格就是申请费；须和一般鹿执照一起用。",
+        "group": "tag",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "Deer B 执照（无角鹿，抽签价）",
+        "nameEn": "Deer B License",
+        "residentFee": 15,
+        "nonresidentFee": 80,
+        "noteZh": "无角鹿；抽签 6 月 1 日（含申请费），剩余的 6 月 15 日起直接买 $10 / $75。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民土地主担保鹿组合执照（Landowner Sponsored Deer Combination）",
+        "nameEn": "Nonresident Landowner Sponsored Deer Combination License",
+        "nonresidentFee": 760,
+        "noteZh": "只在担保土地主的自有土地有效。",
+        "group": "license",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "nameZh": "抽签申请费（每份申请）",
+        "nameEn": "Application Fee",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "每份申请 $5，不退；抽签价已含。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "奖励积分（bonus point，随申请买）",
+        "nameEn": "Bonus Point",
+        "residentFee": 2,
+        "nonresidentFee": 20,
+        "noteZh": "随申请买：居民 $2 / 非居民 $20；不申请的年份 7 月 1 日–9 月 30 日单买 $15 / $25。机会 = 1 + 分²。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "射箭执照（Bow and Arrow License）",
+        "nameEn": "Bow and Arrow License",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "射箭专属季须有；要有弓猎教育证书或以前的弓猎执照。",
+        "group": "other",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "水生入侵物种预防通行证（AISPP）",
+        "nameEn": "Aquatic Invasive Species Prevention Pass",
+        "residentFee": 2,
+        "nonresidentFee": 7.5,
+        "noteZh": "组合执照含钓鱼，须另买。",
+        "group": "other",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "deer-elk-districts",
+    "sources": [
+      {
+        "label": "FWP 2026 Deer, Elk & Antelope Hunting Regulations（重要日期 p.11、执照和费用 p.12–13、组队与抽签 p.14、非居民 10% p.15、马鹿 / 鹿执照上限 p.15–16、积分和土地主优先 p.17、退款 p.18、青少年 / 学徒 p.19、法规 p.21–27（胴体处理 p.23、橙色衣物 / 保留地 p.24、掠食动物与非狩猎物种 p.26）、限制区与公共土地 p.28–31、积分示意 p.45、非居民须知 p.46）",
+        "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-dea-regulations-final-with-low-resolution-maps-for-web.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP Corrections to the 2026 Printed Deer, Elk, and Pronghorn Regulations and Legal Descriptions",
+        "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/corrections-to-the-2026-printed-dea-regulations-and-legal-descriptions.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Nonresident License Fees（非居民执照价格表）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/nonresident-licenses/fees",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Resident License Fees（居民执照价格表）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/resident-licenses/fees",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Bonus and Preference Points（平方公式、积分费、非居民组合执照 75 / 25）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/bonus-points",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP 2026 NR Combination Preference Point Statistics（2026 年非居民组合执照按积分的申请和中签数）",
+        "url": "https://myfwp.mt.gov/getRepositoryFile?objectID=116132",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Surplus Licenses（剩余许可登记 6 月 15 日–7 月 15 日、每人执照上限）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/surplus-licenses",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：License Refunds（非居民组合执照任何理由退款 80% / 50%、死亡 / 医疗）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/refunds",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Landowner Preference and Sponsors（土地主优先、土地主担保鹿组合执照）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/landowner-preference-sponsor",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Nonresident Native and Come Home to Hunt Licenses",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/nonresident-licenses/native-come-home-to-hunt-licenses",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "pronghorn",
+    "status": "open",
+    "access": [
+      "draw",
+      "landowner",
+      "auction-raffle"
+    ],
+    "summaryZh": "叉角羚没有一般季，全部抽签（2026 年 6 月 1 日截止、8 月初出结果）：叉角羚执照（不分性别或按号码）、叉角羚 B（母羚 / 幼羚）和 900 / 399 系列射箭叉角羚（须是第一也是唯一志愿）各是一个奖励积分池，机会 = 1 + 分²。**非居民** $205（含 $5 申请费），最多拿每区配额的 10%，不需要组合执照；叉角羚 B 第一张 $200、之后 $50。**居民** $19。土地主优先最多 15%。2027 年申请日期未公布。",
+    "seasonsZh": "2026 年（多数狩猎区）：\n- **900 系列射箭叉角羚**：8 月 15 日–11 月 8 日（只限射箭；一般季期间也须穿橙色）\n- **射箭季**：9 月 5 日–10 月 9 日（持叉角羚执照 + 射箭执照）\n- **一般季**：10 月 10 日–11 月 8 日\n- 各号码有效范围（例如 Region 7 按 Yellowstone 河南北划分）见 DEA 法规叉角羚表",
+    "bagLimitZh": "- 每张执照 1 头；叉角羚 B 只能打母羚或幼羚\n- 900 / 399 射箭叉角羚不分性别",
+    "tagFees": [
+      {
+        "nameZh": "保育执照（Conservation License）",
+        "nameEn": "Conservation License",
+        "residentFee": 8,
+        "nonresidentFee": 10,
+        "noteZh": "居民 $8（12–17 岁和 62 岁以上 $4）、非居民 $10，不退。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "基础狩猎执照费（Base Hunting License）",
+        "nameEn": "Base Hunting License",
+        "residentFee": 10,
+        "nonresidentFee": 50,
+        "noteZh": "每个执照年第一次买或申请狩猎执照时收一次，不退。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "叉角羚执照（抽签价，含申请费）",
+        "nameEn": "Antelope License",
+        "residentFee": 19,
+        "nonresidentFee": 205,
+        "noteZh": "抽签 6 月 1 日；居民 $14、非居民 $200，另加 $5 申请费；叉角羚 B 非居民第一张 $200、之后 $50。",
+        "group": "tag",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "奖励积分（bonus point，随申请买）",
+        "nameEn": "Bonus Point",
+        "residentFee": 2,
+        "nonresidentFee": 20,
+        "noteZh": "随申请买：居民 $2 / 非居民 $20；不申请的年份 7 月 1 日–9 月 30 日单买 $15 / $25。机会 = 1 + 分²。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "射箭执照（Bow and Arrow License）",
+        "nameEn": "Bow and Arrow License",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "射箭专属季须有；要有弓猎教育证书或以前的弓猎执照。",
+        "group": "other",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "antelope-districts",
+    "sources": [
+      {
+        "label": "FWP 2026 Deer, Elk & Antelope Hunting Regulations（重要日期 p.11、执照和费用 p.12–13、组队与抽签 p.14、非居民 10% p.15、马鹿 / 鹿执照上限 p.15–16、积分和土地主优先 p.17、退款 p.18、青少年 / 学徒 p.19、法规 p.21–27（胴体处理 p.23、橙色衣物 / 保留地 p.24、掠食动物与非狩猎物种 p.26）、限制区与公共土地 p.28–31、积分示意 p.45、非居民须知 p.46）",
+        "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-dea-regulations-final-with-low-resolution-maps-for-web.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP Corrections to the 2026 Printed Deer, Elk, and Pronghorn Regulations and Legal Descriptions",
+        "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/corrections-to-the-2026-printed-dea-regulations-and-legal-descriptions.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Nonresident License Fees（非居民执照价格表）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/nonresident-licenses/fees",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Resident License Fees（居民执照价格表）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/resident-licenses/fees",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Bonus and Preference Points（平方公式、积分费、非居民组合执照 75 / 25）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/bonus-points",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Applications, Drawings, and Bonus Points（2026 年各物种申请期和抽签时间）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/application-drawing-dates",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "moose",
+    "status": "open",
+    "access": [
+      "draw",
+      "auction-raffle"
+    ],
+    "summaryZh": "驼鹿只能抽签（2026 年 5 月 1 日截止、5 月中出结果），奖励积分（驼鹿一个池，2001 年开始，2026 年抽签时最高计 26 分，即申请前最多已有 25 分），机会 = 1 + 分²。抽中后 **7 年**不能再申请驼鹿。**非居民**执照 $1,250、申请费 $50（居民 $125 / $10），申请时只付申请费、抽中后 8 月 1 日前买执照；非居民最多拿一个大区配额的 10%：名额不足 10 张的区按大区合计，开放给非居民的区每年轮换（法规表里打 * 的才能报）。SuperTag 抽奖也能中驼鹿执照（不受 7 年限制）。",
+    "seasonsZh": "2026 年（多数狩猎区）：\n- **射箭季**：9 月 5–14 日（2026 年新加到多数驼鹿区；须射箭执照）\n- **一般季**：9 月 15 日–11 月 29 日\n- 每个号码（antlered bull / antlerless / either-sex）的日期和有效范围见 MSGB 法规驼鹿表；Cooke City 一带有禁猎区",
+    "bagLimitZh": "- 每张执照 1 头，性别按号码\n- 抽中后 7 年不能再申请驼鹿",
+    "tagFees": [
+      {
+        "nameZh": "保育执照（Conservation License）",
+        "nameEn": "Conservation License",
+        "residentFee": 8,
+        "nonresidentFee": 10,
+        "noteZh": "居民 $8（12–17 岁和 62 岁以上 $4）、非居民 $10，不退。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "基础狩猎执照费（Base Hunting License）",
+        "nameEn": "Base Hunting License",
+        "residentFee": 10,
+        "nonresidentFee": 50,
+        "noteZh": "每个执照年第一次买或申请狩猎执照时收一次，不退。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "驼鹿 / 大角羊 / 雪羊 / 野牛申请费",
+        "nameEn": "Moose, Sheep, Goat & Bison Application Fee",
+        "residentFee": 10,
+        "nonresidentFee": 50,
+        "noteZh": "申请时只付这笔（不退）；抽中后 8 月 1 日前买执照。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "驼鹿 / 大角羊 / 雪羊 / 野牛执照",
+        "nameEn": "Moose, Bighorn Sheep, Mountain Goat & Bison License",
+        "residentFee": 125,
+        "nonresidentFee": 1250,
+        "noteZh": "抽中后 8 月 1 日前买，否则名额给下一位。",
+        "group": "tag",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "奖励积分（bonus point，随申请买）",
+        "nameEn": "Bonus Point",
+        "residentFee": 2,
+        "nonresidentFee": 20,
+        "noteZh": "随申请买居民 $2 / 非居民 $20；不申请时 7 月 1 日–9 月 30 日单买，非居民驼鹿 $75。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "射箭执照（Bow and Arrow License）",
+        "nameEn": "Bow and Arrow License",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "射箭专属季须有；要有弓猎教育证书或以前的弓猎执照。",
+        "group": "other",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "moose-districts",
+    "sources": [
+      {
+        "label": "FWP 2026 Moose, Sheep, Goat & Bison Hunting Regulations（费用与日期 p.7–9、非居民 10% / 积分 p.10–11、驼鹿 p.28–31、大角羊 p.32–37、雪羊 p.38–41、野牛 p.42–44）",
+        "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-msgb-final-for-web.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP Corrections to the 2026 Printed Moose, Sheep, Goat and Bison Regulations",
+        "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/corrections-to-the-2026-printed-msgb-regulations.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Nonresident License Fees（非居民执照价格表）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/nonresident-licenses/fees",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Resident License Fees（居民执照价格表）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/resident-licenses/fees",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Bonus and Preference Points（平方公式、积分费、非居民组合执照 75 / 25）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/bonus-points",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP Bonus Points FAQ（PDF；各积分池起始年份、5²+1 示例）",
+        "url": "https://fwp.mt.gov/binaries/content/assets/fwp/buyandapply/hunting/bonus-points-faq--final-updated.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Applications, Drawings, and Bonus Points（2026 年各物种申请期和抽签时间）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/application-drawing-dates",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "rocky-mountain-bighorn-sheep",
+    "status": "open",
+    "access": [
+      "draw",
+      "auction-raffle"
+    ],
+    "summaryZh": "大角羊分**限量**（公羊或母羊，奖励积分，机会 = 1 + 分²，只能报 1 个区，母羊可作第二志愿）和**不限量**（300、303、500、501、502 区，不用积分，2026 年起也须在 5 月 1 日前通过抽签申请、不再柜台直接卖；配额达到后 24 小时关季）。抽中限量公羊执照，或在不限量区打到公羊，**7 年**不能再申请公羊；限量母羊不受限。**非居民**执照 $1,250、申请费 $50（居民 $125 / $10），最多拿一个大区配额的 10%，开放给非居民的区每年轮换。2026 年大角羊抽签时积分最高计 26 分（含当年买的 1 分）。",
+    "seasonsZh": "2026 年：\n- **射箭季**：只在限量区，9 月 5–14 日（一般季开始前；须射箭执照）\n- **一般季**：9 月 15 日–11 月 29 日（按区）\n- **不限量区**（300、303、500、501、502）：按区配额 24 小时通知关季，可能开季几天就关；执照不退、不能换区",
+    "bagLimitZh": "- 每张执照 1 只，按号码打公羊（部分区要求 3/4 卷角的「legal ram」）或母羊\n- 公羊 72 小时内须把完整的头和皮送 FWP 检查、打永久标记；不限量区 24 小时内报告",
+    "tagFees": [
+      {
+        "nameZh": "保育执照（Conservation License）",
+        "nameEn": "Conservation License",
+        "residentFee": 8,
+        "nonresidentFee": 10,
+        "noteZh": "居民 $8（12–17 岁和 62 岁以上 $4）、非居民 $10，不退。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "基础狩猎执照费（Base Hunting License）",
+        "nameEn": "Base Hunting License",
+        "residentFee": 10,
+        "nonresidentFee": 50,
+        "noteZh": "每个执照年第一次买或申请狩猎执照时收一次，不退。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "驼鹿 / 大角羊 / 雪羊 / 野牛申请费",
+        "nameEn": "Moose, Sheep, Goat & Bison Application Fee",
+        "residentFee": 10,
+        "nonresidentFee": 50,
+        "noteZh": "申请时只付这笔（不退）；抽中后 8 月 1 日前买执照。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "驼鹿 / 大角羊 / 雪羊 / 野牛执照",
+        "nameEn": "Moose, Bighorn Sheep, Mountain Goat & Bison License",
+        "residentFee": 125,
+        "nonresidentFee": 1250,
+        "noteZh": "抽中后 8 月 1 日前买，否则名额给下一位。",
+        "group": "tag",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "奖励积分（bonus point，随申请买）",
+        "nameEn": "Bonus Point",
+        "residentFee": 2,
+        "nonresidentFee": 20,
+        "noteZh": "限量公羊 / 母羊同一个积分池；随申请买 $2 / $20，不申请时单买非居民 $75；不限量区没有积分。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "射箭执照（Bow and Arrow License）",
+        "nameEn": "Bow and Arrow License",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "射箭专属季须有；要有弓猎教育证书或以前的弓猎执照。",
+        "group": "other",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "sheep-districts",
+    "sources": [
+      {
+        "label": "FWP 2026 Moose, Sheep, Goat & Bison Hunting Regulations（费用与日期 p.7–9、非居民 10% / 积分 p.10–11、驼鹿 p.28–31、大角羊 p.32–37、雪羊 p.38–41、野牛 p.42–44）",
+        "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-msgb-final-for-web.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP Corrections to the 2026 Printed Moose, Sheep, Goat and Bison Regulations",
+        "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/corrections-to-the-2026-printed-msgb-regulations.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Nonresident License Fees（非居民执照价格表）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/nonresident-licenses/fees",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Resident License Fees（居民执照价格表）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/resident-licenses/fees",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Bonus and Preference Points（平方公式、积分费、非居民组合执照 75 / 25）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/bonus-points",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP Bonus Points FAQ（PDF；各积分池起始年份、5²+1 示例）",
+        "url": "https://fwp.mt.gov/binaries/content/assets/fwp/buyandapply/hunting/bonus-points-faq--final-updated.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Applications, Drawings, and Bonus Points（2026 年各物种申请期和抽签时间）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/application-drawing-dates",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "mountain-goat",
+    "status": "open",
+    "access": [
+      "draw",
+      "auction-raffle"
+    ],
+    "summaryZh": "雪羊只能抽签（2026 年 5 月 1 日截止），奖励积分（2001 年开始，2026 年抽签时最高计 26 分，即申请前最多已有 25 分），机会 = 1 + 分²；抽中后 **7 年**不能再申请雪羊。**非居民**执照 $1,250、申请费 $50（居民 $125 / $10），最多拿一个大区配额的 10%，开放给非居民的区每年轮换。",
+    "seasonsZh": "2026 年：\n- **射箭季**：9 月 5–14 日（2026 年新加到多数雪羊区）\n- **一般季**：9 月 15 日–11 月 29 日（按区）",
+    "bagLimitZh": "- 每张执照 1 只；Region 1、2、4 不能打带幼崽的母羊，也不能打有幼崽的羊群里的母羊\n- 10 天内把带角的头（或带角的头骨上部）送 FWP 检查",
+    "tagFees": [
+      {
+        "nameZh": "保育执照（Conservation License）",
+        "nameEn": "Conservation License",
+        "residentFee": 8,
+        "nonresidentFee": 10,
+        "noteZh": "居民 $8（12–17 岁和 62 岁以上 $4）、非居民 $10，不退。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "基础狩猎执照费（Base Hunting License）",
+        "nameEn": "Base Hunting License",
+        "residentFee": 10,
+        "nonresidentFee": 50,
+        "noteZh": "每个执照年第一次买或申请狩猎执照时收一次，不退。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "驼鹿 / 大角羊 / 雪羊 / 野牛申请费",
+        "nameEn": "Moose, Sheep, Goat & Bison Application Fee",
+        "residentFee": 10,
+        "nonresidentFee": 50,
+        "noteZh": "申请时只付这笔（不退）；抽中后 8 月 1 日前买执照。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "驼鹿 / 大角羊 / 雪羊 / 野牛执照",
+        "nameEn": "Moose, Bighorn Sheep, Mountain Goat & Bison License",
+        "residentFee": 125,
+        "nonresidentFee": 1250,
+        "noteZh": "抽中后 8 月 1 日前买，否则名额给下一位。",
+        "group": "tag",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "奖励积分（bonus point，随申请买）",
+        "nameEn": "Bonus Point",
+        "residentFee": 2,
+        "nonresidentFee": 20,
+        "noteZh": "随申请买 $2 / $20；不申请时单买，非居民雪羊 $75。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "射箭执照（Bow and Arrow License）",
+        "nameEn": "Bow and Arrow License",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "射箭专属季须有；要有弓猎教育证书或以前的弓猎执照。",
+        "group": "other",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "goat-districts",
+    "sources": [
+      {
+        "label": "FWP 2026 Moose, Sheep, Goat & Bison Hunting Regulations（费用与日期 p.7–9、非居民 10% / 积分 p.10–11、驼鹿 p.28–31、大角羊 p.32–37、雪羊 p.38–41、野牛 p.42–44）",
+        "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-msgb-final-for-web.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP Corrections to the 2026 Printed Moose, Sheep, Goat and Bison Regulations",
+        "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/corrections-to-the-2026-printed-msgb-regulations.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Nonresident License Fees（非居民执照价格表）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/nonresident-licenses/fees",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Resident License Fees（居民执照价格表）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/resident-licenses/fees",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Bonus and Preference Points（平方公式、积分费、非居民组合执照 75 / 25）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/bonus-points",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP Bonus Points FAQ（PDF；各积分池起始年份、5²+1 示例）",
+        "url": "https://fwp.mt.gov/binaries/content/assets/fwp/buyandapply/hunting/bonus-points-faq--final-updated.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Applications, Drawings, and Bonus Points（2026 年各物种申请期和抽签时间）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/application-drawing-dates",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "bison",
+    "status": "limited",
+    "access": [
+      "draw",
+      "auction-raffle"
+    ],
+    "summaryZh": "野牛猎只针对走出 Yellowstone 国家公园的迁徙野牛，纯随机抽签、**没有积分**（2026 年 5 月 1 日截止）；每人只能持有 1 张野牛执照。2026 年 70 张：385-20 Gardiner Basin 40、385-21 Absaroka Beartooth（荒野后山）5、395-20 West Yellowstone 25；**非居民** 1,813 人申请、6 人中（385-21 不发非居民），居民 18,483 人申请、64 人中。执照非居民 $1,250、申请费 $50。另有野牛名单（hunt roster，6 月 15 日–7 月 15 日登记），按野牛迁徙情况发母牛 / 小牛执照（最多 200 张）。",
+    "seasonsZh": "2026 年：\n- **385-20 Gardiner Basin、395-20 West Yellowstone**：11 月 15 日–2 月 28 日\n- **385-21 Absaroka Beartooth**：9 月 15 日–11 月 14 日和 11 月 15 日–2 月 28 日\n- 野牛是否出现取决于迁徙和天气（「Bison presence is not guaranteed」）；Gallatin 流域部分的 395 区关闭",
+    "bagLimitZh": "- 每张执照 1 头（either-sex 或名单上的母牛 / 小牛）\n- 48 小时内电话报告；只能步行或骑马，离部分公路 100 码内禁猎；射箭须先上射箭培训",
+    "tagFees": [
+      {
+        "nameZh": "保育执照（Conservation License）",
+        "nameEn": "Conservation License",
+        "residentFee": 8,
+        "nonresidentFee": 10,
+        "noteZh": "居民 $8（12–17 岁和 62 岁以上 $4）、非居民 $10，不退。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "基础狩猎执照费（Base Hunting License）",
+        "nameEn": "Base Hunting License",
+        "residentFee": 10,
+        "nonresidentFee": 50,
+        "noteZh": "每个执照年第一次买或申请狩猎执照时收一次，不退。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "驼鹿 / 大角羊 / 雪羊 / 野牛申请费",
+        "nameEn": "Moose, Sheep, Goat & Bison Application Fee",
+        "residentFee": 10,
+        "nonresidentFee": 50,
+        "noteZh": "申请时只付这笔（不退）；抽中后 8 月 1 日前买执照。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "驼鹿 / 大角羊 / 雪羊 / 野牛执照",
+        "nameEn": "Moose, Bighorn Sheep, Mountain Goat & Bison License",
+        "residentFee": 125,
+        "nonresidentFee": 1250,
+        "noteZh": "抽中后 8 月 1 日前买，否则名额给下一位。",
+        "group": "tag",
+        "stage": "if-drawn"
+      }
+    ],
+    "zoneLayer": "bison-districts",
+    "sources": [
+      {
+        "label": "FWP 2026 Moose, Sheep, Goat & Bison Hunting Regulations（费用与日期 p.7–9、非居民 10% / 积分 p.10–11、驼鹿 p.28–31、大角羊 p.32–37、雪羊 p.38–41、野牛 p.42–44）",
+        "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-msgb-final-for-web.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP Corrections to the 2026 Printed Moose, Sheep, Goat and Bison Regulations",
+        "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/corrections-to-the-2026-printed-msgb-regulations.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Nonresident License Fees（非居民执照价格表）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/nonresident-licenses/fees",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Applications, Drawings, and Bonus Points（2026 年各物种申请期和抽签时间）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/application-drawing-dates",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Hunt Roster（农作物损害猎和管理猎名单，6 月 15 日–7 月 15 日登记）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/hunt-roster",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Montana Code Annotated 87-2-730 Special wild buffalo license -- regulation",
+        "url": "https://mca.legmt.gov/bills/mca/title_0870/chapter_0020/part_0070/section_0300/0870-0020-0070-0300.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MyFWP Drawing Statistics（按执照 / 许可、居民身份、志愿和积分列出的抽签报告）",
+        "url": "https://myfwp.mt.gov/fwpPub/drawingStatistics",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "black-bear",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "黑熊执照直接买（**非居民** $350、居民 $19），每人每年 1 张，春季和秋季通用；第一次买的人须先通过免费的 FWP 黑熊辨识测试。部分 BMU 另须抽签的**黑熊特许证**（$5，4 月 1 日截止，奖励积分）。有配额的 BMU 达到配额后关季。非居民用猎犬须另抽非居民猎犬执照（$250，春季 4 月 1 日截止），跟持证向导打猎或在自有 640 英亩以上土地的非居民土地主除外。灰熊受保护，不能打。",
+    "seasonsZh": "2026 年（多数 BMU）：\n- **春季**：4 月 15 日–6 月 15 日（部分 BMU 在 5 月 31 日后若春季母熊比例超过 37% 会提前关）\n- **秋季射箭季**：9 月 5–14 日\n- **秋季一般季**：9 月 15 日–11 月 29 日\n- 春季猎犬只在部分 BMU 允许，有灰熊的区禁止用猎犬",
+    "bagLimitZh": "- 每年 1 头；不能打不满 1 岁的幼崽和带幼崽的母熊\n- 禁止用诱饵；48 小时内报告，10 天内交牙齿",
+    "tagFees": [
+      {
+        "nameZh": "保育执照（Conservation License）",
+        "nameEn": "Conservation License",
+        "residentFee": 8,
+        "nonresidentFee": 10,
+        "noteZh": "居民 $8（12–17 岁和 62 岁以上 $4）、非居民 $10，不退。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "基础狩猎执照费（Base Hunting License）",
+        "nameEn": "Base Hunting License",
+        "residentFee": 10,
+        "nonresidentFee": 50,
+        "noteZh": "每个执照年第一次买或申请狩猎执照时收一次，不退。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "黑熊执照（Black Bear License）",
+        "nameEn": "Black Bear License",
+        "residentFee": 19,
+        "nonresidentFee": 350,
+        "noteZh": "直接买；第一次买先过黑熊辨识测试。",
+        "group": "tag",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "黑熊特许证（Black Bear Permit）",
+        "nameEn": "Black Bear Permit",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "部分 BMU 须有；抽签 4 月 1 日截止，有奖励积分；须先有黑熊执照。",
+        "group": "tag",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民猎犬执照（Nonresident Hound License）",
+        "nameEn": "Nonresident Hound License",
+        "nonresidentFee": 250,
+        "noteZh": "非居民用猎犬须有；春季黑熊 4 月 1 日截止。",
+        "group": "other",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "nameZh": "射箭执照（Bow and Arrow License）",
+        "nameEn": "Bow and Arrow License",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "射箭专属季须有；要有弓猎教育证书或以前的弓猎执照。",
+        "group": "other",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "bear-units",
+    "sources": [
+      {
+        "label": "FWP 2026 Black Bear Hunting Regulations（执照与猎犬 p.2–3、黑熊规定 p.4、BMU 季节与配额表 p.9–12）",
+        "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-black-bear-final-for-web.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP Corrections to the 2026 Printed Black Bear Regulations",
+        "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/corrections-to-the-2026-printed-black-bear-regulations.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Nonresident License Fees（非居民执照价格表）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/nonresident-licenses/fees",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Resident License Fees（居民执照价格表）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/resident-licenses/fees",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Bonus and Preference Points（平方公式、积分费、非居民组合执照 75 / 25）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/bonus-points",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Applications, Drawings, and Bonus Points（2026 年各物种申请期和抽签时间）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/application-drawing-dates",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "mountain-lion",
+    "status": "open",
+    "access": [
+      "otc",
+      "otc-quota",
+      "draw"
+    ],
+    "summaryZh": "美洲狮执照（**非居民** $320、居民 $19）每人每年 1 张：一般（restricted / unlimited）直接买，部分 LMU 的限量执照抽签（2026 年 6 月 30 日–7 月 22 日，奖励积分）。射箭季和秋季不能用猎犬；冬季可用猎犬，按 LMU 公 / 母配额 24 小时通知关季。非居民用猎犬须另抽非居民猎犬执照（$250，2026 年 7 月 1 日–8 月 1 日），跟持证向导打猎的除外。12 小时内报告，10 天内送皮和头骨检查。",
+    "seasonsZh": "2026–27 年：\n- **射箭季**（不能用狗）：2026 年 9 月 5 日–10 月 18 日\n- **秋季**（不能用狗）：10 月 24 日–11 月 29 日\n- **冬季**：2026 年 12 月 1 日–2027 年 5 月 25 日（配额达到时关；4 月 14 日以后在有灰熊的地区不能用猎犬）\n- 居民猎犬训练季：12 月 2 日–4 月 14 日",
+    "bagLimitZh": "- 每年 1 头；不能打有斑点的幼狮和带斑点幼崽的母狮\n- 皮和头不能丢在野外（美洲狮不算「适合食用」的猎物）",
+    "tagFees": [
+      {
+        "nameZh": "保育执照（Conservation License）",
+        "nameEn": "Conservation License",
+        "residentFee": 8,
+        "nonresidentFee": 10,
+        "noteZh": "居民 $8（12–17 岁和 62 岁以上 $4）、非居民 $10，不退。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "基础狩猎执照费（Base Hunting License）",
+        "nameEn": "Base Hunting License",
+        "residentFee": 10,
+        "nonresidentFee": 50,
+        "noteZh": "每个执照年第一次买或申请狩猎执照时收一次，不退。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "美洲狮执照（Mountain Lion License）",
+        "nameEn": "Mountain Lion License",
+        "residentFee": 19,
+        "nonresidentFee": 320,
+        "noteZh": "一般执照直接买；限量执照抽签。",
+        "group": "tag",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民猎犬执照（Nonresident Hound License）",
+        "nameEn": "Nonresident Hound License",
+        "nonresidentFee": 250,
+        "noteZh": "非居民用猎犬须有；美洲狮 2026 年 7 月 1 日–8 月 1 日申请。",
+        "group": "other",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "nameZh": "射箭执照（Bow and Arrow License）",
+        "nameEn": "Bow and Arrow License",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "射箭专属季须有；要有弓猎教育证书或以前的弓猎执照。",
+        "group": "other",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "lion-units",
+    "sources": [
+      {
+        "label": "FWP 2026 Mountain Lion Hunting Regulations（执照、季节、报告、LMU 配额表）",
+        "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-lion-final-for-web.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Nonresident License Fees（非居民执照价格表）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/nonresident-licenses/fees",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Resident License Fees（居民执照价格表）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/resident-licenses/fees",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Applications, Drawings, and Bonus Points（2026 年各物种申请期和抽签时间）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/application-drawing-dates",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "gray-wolf",
+    "status": "open",
+    "access": [
+      "otc-quota"
+    ],
+    "summaryZh": "灰狼执照直接买（**非居民** $50，买了组合执照后的第一张 $25；居民 $12 / $10），每人最多 10 张、10 只（Region 3 最多 5 只）。射箭季 9 月 5–14 日，一般季 9 月 15 日–2027 年 3 月 15 日；按 7 个大区和 Yellowstone 北边的 313、316 管理单元配额关季（24 小时通知）。私人土地可夜间用灯光 / 夜视 / 热成像猎狼，公共土地只能白天；可以用诱饵。诱捕须有灰狼诱捕认证。",
+    "seasonsZh": "2026–27 年：\n- **射箭季**：9 月 5–14 日\n- **一般季**：9 月 15 日–2027 年 3 月 15 日\n- **诱捕季**：联邦法院令划定范围内 1 月 1 日–2 月 15 日，范围外 11 月 30 日–3 月 15 日\n- 2026 年配额：Region 1 131、Region 2 92、Region 3 33、Region 4 28、Region 5 6、Region 6 4、Region 7 4，313 和 316 各 1",
+    "bagLimitZh": "- 狩猎最多 10 只（Region 3 最多 5 只），诱捕另可 10 只\n- 24 小时内报告，10 天内送皮和头骨取样",
+    "tagFees": [
+      {
+        "nameZh": "保育执照（Conservation License）",
+        "nameEn": "Conservation License",
+        "residentFee": 8,
+        "nonresidentFee": 10,
+        "noteZh": "居民 $8（12–17 岁和 62 岁以上 $4）、非居民 $10，不退。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "基础狩猎执照费（Base Hunting License）",
+        "nameEn": "Base Hunting License",
+        "residentFee": 10,
+        "nonresidentFee": 50,
+        "noteZh": "每个执照年第一次买或申请狩猎执照时收一次，不退。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "灰狼执照（Wolf License）",
+        "nameEn": "Wolf License",
+        "residentFee": 12,
+        "nonresidentFee": 50,
+        "noteZh": "直接买，2027 年 2 月 28 日前；最多 10 张。",
+        "group": "tag",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "射箭执照（Bow and Arrow License）",
+        "nameEn": "Bow and Arrow License",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "射箭专属季须有；要有弓猎教育证书或以前的弓猎执照。",
+        "group": "other",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "诱捕执照（Trapping License）",
+        "nameEn": "Trapping License",
+        "residentFee": 20,
+        "nonresidentFee": 250,
+        "noteZh": "诱捕灰狼须有诱捕执照和灰狼诱捕认证；非居民 $250（只限对等州）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "wolf-units",
+    "sources": [
+      {
+        "label": "FWP 2026 Wolf and Furbearer Hunting and Trapping Regulations（执照表 p.2–3、毛皮动物季节表 p.3、掠食动物与非狩猎物种 p.7、灰狼 p.17–19、各物种 p.19–21）",
+        "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-wolf-and-furbearer-final-for-web.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Nonresident License Fees（非居民执照价格表）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/nonresident-licenses/fees",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Resident License Fees（居民执照价格表）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/resident-licenses/fees",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "wild-turkey",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "火鸡执照直接买，不用抽签：**一般火鸡执照**春季全州有效（只打公火鸡、只能用霰弹枪或弓），秋季 Region 4 以外有效（不分性别）；各大区另有火鸡执照（199、299、499、599、699、799 系列），也直接买、只在各自区域有效。每人每年最多 17 张。**非居民**有高地鸟或组合执照时 $57.50，否则 $115；居民 $6.50（须先有高地鸟执照）。非居民在公共土地和狩猎通道项目土地晚 10 天开始。Region 1 的火鸡多在私人土地。",
+    "seasonsZh": "2026 年：\n- **春季**：居民 4 月 15 日–5 月 31 日；非居民在公共 / 通道项目土地 4 月 25 日–5 月 31 日（只打公火鸡）\n- **秋季**：居民 9 月 1 日–2027 年 1 月 1 日；非居民在公共 / 通道项目土地 9 月 11 日起\n- 大区火鸡执照：199-00 / 199-01（Region 1 部分县，不在 Flathead 保留地）、299-00 / 299-01 / 299-02（Missoula、Ravalli、Mineral 县）、499-00（Fergus、Petroleum 县 Region 4 部分，秋季）、599-00、699-00、799-00 / 799-01（799-01 只在私人土地）",
+    "bagLimitZh": "- 每张执照 1 只；春季只打公火鸡，秋季按执照（不分性别或只打母 / 无须火鸡）\n- 每人每年最多 17 张火鸡执照",
+    "tagFees": [
+      {
+        "nameZh": "保育执照（Conservation License）",
+        "nameEn": "Conservation License",
+        "residentFee": 8,
+        "nonresidentFee": 10,
+        "noteZh": "居民 $8（12–17 岁和 62 岁以上 $4）、非居民 $10，不退。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "基础狩猎执照费（Base Hunting License）",
+        "nameEn": "Base Hunting License",
+        "residentFee": 10,
+        "nonresidentFee": 50,
+        "noteZh": "每个执照年第一次买或申请狩猎执照时收一次，不退。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "火鸡执照（Turkey License）",
+        "nameEn": "Turkey License",
+        "residentFee": 6.5,
+        "nonresidentFee": 115,
+        "noteZh": "直接买；非居民有高地鸟或组合执照 $57.50，否则 $115。",
+        "group": "tag",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "高地鸟执照（Upland Game Bird License）",
+        "nameEn": "Upland Game Bird License",
+        "residentFee": 10,
+        "nonresidentFee": 127,
+        "noteZh": "居民买火鸡执照前须有；非居民组合执照已含。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "turkey-areas",
+    "sources": [
+      {
+        "label": "FWP 2026 Upland Game Bird Regulations（执照表 p.2–3、火鸡执照上限、季节表 p.9–10、雉鸡 p.10、火鸡表）",
+        "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-upgbrd-final-for-web.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Nonresident License Fees（非居民执照价格表）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/nonresident-licenses/fees",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP：Resident License Fees（居民执照价格表）",
+        "url": "https://fwp.mt.gov/buyandapply/hunting-licenses/resident-licenses/fees",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "brown-bear",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "灰熊在蒙大拿受联邦《濒危物种法》保护，没有猎季。西部和中西部大部分地区（黑熊法规地图标出的范围以外也可能）都会遇到灰熊；黑熊执照第一次买前须通过黑熊辨识测试，有灰熊的 BMU 禁止用猎犬猎黑熊，美洲狮 4 月 14 日以后在灰熊栖息地不能用猎犬。灰熊的皮、头和标本不能买卖（联邦法律另有规定的除外）。",
+    "sources": [
+      {
+        "label": "FWP 2026 Black Bear Hunting Regulations（执照与猎犬 p.2–3、黑熊规定 p.4、BMU 季节与配额表 p.9–12）",
+        "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-black-bear-final-for-web.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP 2026 Mountain Lion Hunting Regulations（执照、季节、报告、LMU 配额表）",
+        "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-lion-final-for-web.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "FWP 2026 Wolf and Furbearer Hunting and Trapping Regulations（执照表 p.2–3、毛皮动物季节表 p.3、掠食动物与非狩猎物种 p.7、灰狼 p.17–19、各物种 p.19–21）",
+        "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-wolf-and-furbearer-final-for-web.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "caribou",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "北美驯鹿在蒙大拿法律上是大型猎物，但没有猎季：2026 年 DEA 法规重要日期表「Caribou ... No Season」。",
+    "sources": [
+      {
+        "label": "FWP 2026 Deer, Elk & Antelope Hunting Regulations（重要日期 p.11、执照和费用 p.12–13、组队与抽签 p.14、非居民 10% p.15、马鹿 / 鹿执照上限 p.15–16、积分和土地主优先 p.17、退款 p.18、青少年 / 学徒 p.19、法规 p.21–27（胴体处理 p.23、橙色衣物 / 保留地 p.24、掠食动物与非狩猎物种 p.26）、限制区与公共土地 p.28–31、积分示意 p.45、非居民须知 p.46）",
+        "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-dea-regulations-final-with-low-resolution-maps-for-web.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  }
+]

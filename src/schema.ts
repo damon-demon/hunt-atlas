@@ -41,6 +41,8 @@ const drawStats = z
     randomWeight: z.literal('points+1').optional(),
     pool: z.enum(['all', 'resident', 'nonresident']).optional(),
     weighting: z.enum(['squared-points', 'points']).optional(),
+    weightFormula: z.literal('one-plus-squared').optional(),
+    randomPool: z.literal('no-points').optional(),
     noteZh: z.string().optional(),
   })
   .strict();

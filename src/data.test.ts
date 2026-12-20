@@ -83,8 +83,11 @@ describe('referential integrity', () => {
       if (h.accessNonresident === 'draw' && !h.drawNonresident) bad.push(`${h.id}: nonresident draw without drawNonresident`);
       if (h.draw?.pool === 'nonresident') bad.push(`${h.id}: nonresident numbers belong in drawNonresident`);
       if (h.residentOnly && (h.drawNonresident || h.nonresidentQuota || h.nonresidentGuideRequired || h.accessNonresident)) bad.push(`${h.id}: residentOnly hunt has nonresident fields`);
-      for (const d of [h.draw, h.drawNonresident])
+      for (const d of [h.draw, h.drawNonresident]) {
         if (d?.weighting && (d.preferenceShare !== undefined || d.order !== undefined || d.randomWeight)) bad.push(`${h.id}: weighted draw with preference settings`);
+        if (d?.weightFormula && d.weighting !== 'squared-points') bad.push(`${h.id}: weightFormula needs weighting 'squared-points'`);
+        if (d?.randomPool && (d.preferenceShare === undefined || d.order === 'random-first' || d.weighting)) bad.push(`${h.id}: randomPool needs a points-first preference draw`);
+      }
       for (const d of [h.draw, h.drawNonresident])
         if (d?.randomWeight && (d.preferenceShare === undefined || d.order === 'random-first')) bad.push(`${h.id}: bonus draw needs preferenceShare and a points-first order`);
       // Outside CA every species shares one unit map, so draws must name their point pool.

@@ -187,6 +187,50 @@ describe('squared-points lottery', () => {
   it('everyone draws when tags cover the applicants', () => {
     expect(estimateDrawOdds({ ...h, draw: { ...h.draw!, tags: 5000 } }, 0)).toBe(1);
   });
+  it("Montana's 1 + P² (P counts this year's point): 3 held points vs 0 is 17:2, non-buyers weigh 1 and share the tags", () => {
+    const mt = (byPoints: { points: number; applicants: number; drawn?: number }[], applicants: number, tags: number): Hunt => ({
+      ...h,
+      state: 'MT',
+      draw: { year: 2026, tags, applicants, weighting: 'squared-points', weightFormula: 'one-plus-squared', byPoints },
+    });
+    const thin = mt([{ points: 0, applicants: 100000 }, { points: 3, applicants: 1 }], 100001, 1);
+    expect(estimateDrawOdds(thin, 3)! / estimateDrawOdds(thin, 0)!).toBeCloseTo(17 / 2, 1);
+    // 1,000 listed buyers + 500 who didn't buy a point (weight 1): the buyers' expected winners fall short of the tags.
+    const d = mt([{ points: 0, applicants: 900 }, { points: 4, applicants: 100 }], 1500, 60).draw!;
+    const buyers = d.byPoints!.reduce((s, r) => s + r.applicants * levelOdds(d, r.points)!, 0);
+    expect(buyers).toBeLessThan(60);
+    expect(buyers + 500 * levelOdds(d, -1)!).toBeCloseTo(60, 3);
+    // A known formula uses the model, not one level's realized count.
+    const official = mt([{ points: 0, applicants: 463, drawn: 0 }], 463, 2);
+    expect(estimateDrawOdds(official, 0)).toBeGreaterThan(0);
+  });
+});
+
+describe('Montana combination licenses: the 25% random share only goes to applicants without points', () => {
+  // 2026 Deer Combination (FWP): held 0.2–2 points all drew; held 0 and bought a point: 760 of 3,637; no point and no purchase: ~51%.
+  const draw = {
+    year: 2026,
+    pool: 'nonresident' as const,
+    applicants: 13213,
+    tags: 8226,
+    drawn: 8226,
+    preferenceShare: 0.75,
+    order: 'points-first' as const,
+    randomPool: 'no-points' as const,
+    byPoints: [
+      { points: 0.2, applicants: 5410, drawn: 5410 },
+      { points: 0, applicants: 3637, drawn: 760 },
+    ],
+  };
+  const h: Hunt = { ...base, state: 'MT', pointPool: 'nr-combo', access: 'otc', accessNonresident: 'draw', drawNonresident: draw };
+  it('with no points, applying without buying one (the random share) beats the 0-point level', () => {
+    expect(estimateDrawOdds(h, 0, 'nonresident')).toBeCloseTo(2056 / 4166, 3);
+  });
+  it('point holders get the points round only — no random second chance', () => {
+    const noFree: Hunt = { ...h, drawNonresident: { ...draw, byPoints: [{ points: 1, applicants: 9000, drawn: 4000 }, { points: 0, applicants: 3000, drawn: 170 }] } };
+    expect(estimateDrawOdds(noFree, 1, 'nonresident')).toBeCloseTo(4000 / 9000, 6);
+    expect(estimateDrawOdds(h, 1, 'nonresident')).toBe(1);
+  });
 });
 
 describe('small-sample success', () => {

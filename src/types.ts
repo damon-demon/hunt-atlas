@@ -202,6 +202,19 @@ export interface DrawStats {
    * published in a source we can use (WA: WAC 220-412-080 only says "weighted point selection system") — average odds only.
    */
   weighting?: 'squared-points' | 'points';
+  /**
+   * With 'squared-points', the agency's exact formula when it differs from (points + 1)².
+   * 'one-plus-squared': weight = 1 + (points held + 1)² — Montana: "3² = 9 + original application", counting the point bought
+   * with this application. Applicants who didn't buy a point (in `applicants` but not in `byPoints`) weigh 1.
+   */
+  weightFormula?: 'one-plus-squared';
+  /**
+   * Who the random share (1 − preferenceShare) is drawn among. Default: everyone the points round left.
+   * 'no-points': only applicants outside the point table — Montana's nonresident combination licenses give 25% "to applicants
+   * who have not purchased any preference points" (MCA 87-2-115); anyone holding or buying points gets the points round only.
+   * Those applicants are in `applicants`/`drawn`/`tags` but not in `byPoints`.
+   */
+  randomPool?: 'no-points';
   noteZh?: string;
 }
 
