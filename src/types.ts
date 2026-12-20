@@ -232,6 +232,11 @@ export interface DrawStats {
    * (Iowa nonresident turkey, Minnesota prairie chicken): the odds shown are tags ÷ applicants, lower at few points.
    */
   pointsUnpublished?: boolean;
+  /**
+   * The agency publishes only the odds, as "1 in N" for this pool, not the counts behind them (Kentucky elk: "1/159").
+   * Used for a pure lottery when `applicants` is missing.
+   */
+  oneIn?: number;
   noteZh?: string;
 }
 

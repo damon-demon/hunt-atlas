@@ -100,6 +100,8 @@ export function estimateDrawOdds(hunt: Hunt, points: number | undefined, residen
   // Pure lottery with an official drawn count: that pool's realized rate. Where residents and nonresidents share one
   // drawing (only a cap on nonresidents, e.g. Idaho), `tags` is the hunt's total and would overstate a pool's odds.
   if (d.preferenceShare === undefined && d.drawn !== undefined && d.applicants) return clamp01(d.drawn / d.applicants);
+  // Pure lottery where the agency prints only "1 in N" for the pool (Kentucky elk).
+  if (d.preferenceShare === undefined && d.oneIn !== undefined && !d.applicants) return clamp01(1 / d.oneIn);
   if (d.tags !== undefined && d.applicants) {
     const randomTags = d.preferenceShare !== undefined ? d.tags * (1 - d.preferenceShare) : d.tags;
     return clamp01(randomTags / d.applicants);

@@ -8,16 +8,16 @@ import { Inline } from './Markdown';
 const LINE = '#2A6FB0';
 const RECENT = 3; // years averaged for the "if you keep applying" estimate
 
-/** A pool's realized odds that year: drawn ÷ applicants where published, else tags ÷ applicants. */
+/** A pool's realized odds that year: drawn ÷ applicants where published, else tags ÷ applicants, else the agency's "1 in N". */
 function rateOf(d: DrawStats): number | undefined {
-  if (!d.applicants) return undefined;
+  if (!d.applicants) return d.oneIn !== undefined ? Math.min(1, 1 / d.oneIn) : undefined;
   if (d.drawn !== undefined) return Math.min(1, d.drawn / d.applicants);
   if (d.tags !== undefined) return Math.min(1, d.tags / d.applicants);
   return undefined;
 }
 
-const NICE = [0.02, 0.05, 0.1, 0.2, 0.25, 0.5, 1];
-const fmt = (r: number) => pct(r, r > 0 && r < 0.1 ? 1 : 0);
+const NICE = [0.002, 0.005, 0.01, 0.02, 0.05, 0.1, 0.2, 0.25, 0.5, 1];
+const fmt = (r: number) => pct(r, r > 0 && r < 0.01 ? 2 : r > 0 && r < 0.1 ? 1 : 0);
 
 interface Props {
   hunt: Hunt;
@@ -49,6 +49,9 @@ export function LotteryPanel({ hunt, residency }: Props) {
   const p = recent.reduce((s, x) => s + x.r, 0) / recent.length;
   const within = (n: number) => 1 - (1 - p) ** n;
   const first = rows[0];
+  // Kentucky elk: only "1/N" is published, no counts.
+  const ratioOnly = rows.every((x) => !x.d.applicants && x.d.oneIn !== undefined);
+  const oneIn = (d: DrawStats) => `1/${num(d.oneIn)}`;
 
   // ---- chart geometry
   const W = 780;
@@ -68,8 +71,14 @@ export function LotteryPanel({ hunt, residency }: Props) {
     <section className="creep" aria-labelledby="lottery-h">
       <h3 id="lottery-h">历年抽签{who && `（${who}）`}</h3>
       <p className="creep-lede">
-        {cur.d.year} 年{who}申请 {num(cur.d.applicants)} {weighted ? "份" : "人"}
-        {cur.d.drawn !== undefined ? `，抽中 ${num(cur.d.drawn)} 人` : ''}，中签率 <b>{fmt(cur.r)}</b>
+        {ratioOnly ? (
+          <>{cur.d.year} 年{who}官方中签率 <b>{oneIn(cur.d)}</b>（{fmt(cur.r)}）</>
+        ) : (
+          <>
+            {cur.d.year} 年{who}申请 {num(cur.d.applicants)} {weighted ? "份" : "人"}
+            {cur.d.drawn !== undefined ? `，抽中 ${num(cur.d.drawn)} 人` : ''}，中签率 <b>{fmt(cur.r)}</b>
+          </>
+        )}
         {first.d.year < cur.d.year ? `（${first.d.year} 年 ${fmt(first.r)}）` : ''}。
         {weighted ? '按积分加权（没中的人每年多一次机会），没有公布各积分档数据，这是每份申请的平均中签率' : pref ? '偏好积分抽签（分高先中），没有公布各积分档数据，这是所有申请人的平均中签率' : '纯抽签、不攒分'}；按近 {recent.length} 年平均 {fmt(p)} 每年都申请{weighted || pref ? '（不计积分增加的好处）' : ''}：3 年内至少抽中一次{' '}
         <b>{pct(within(3), 0)}</b> · 5 年内 <b>{pct(within(5), 0)}</b> · 10 年内 <b>{pct(within(10), 0)}</b>
@@ -80,7 +89,7 @@ export function LotteryPanel({ hunt, residency }: Props) {
           {yTicks.map((t) => (
             <g key={t}>
               <line x1={pad.l} x2={W - pad.r} y1={sy(t)} y2={sy(t)} className="grid" />
-              <text x={pad.l - 6} y={sy(t) + 4} textAnchor="end" className="axis">{pct(t, t > 0 && t < 0.1 ? 1 : 0)}</text>
+              <text x={pad.l - 6} y={sy(t) + 4} textAnchor="end" className="axis">{fmt(t)}</text>
             </g>
           ))}
           {xTicks.map((y) => (
@@ -97,7 +106,7 @@ export function LotteryPanel({ hunt, residency }: Props) {
         {h && (
           <div className="chart-tip" style={{ left: `${(sx(h.d.year) / W) * 100}%` }}>
             <b>{h.d.year}</b>
-            <span>{who}申请 {num(h.d.applicants)}{h.d.drawn !== undefined ? ` · 抽中 ${num(h.d.drawn)}` : ''}</span>
+            {ratioOnly ? <span>官方 {oneIn(h.d)}</span> : <span>{who}申请 {num(h.d.applicants)}{h.d.drawn !== undefined ? ` · 抽中 ${num(h.d.drawn)}` : ''}</span>}
             {h.d.tags !== undefined && <span>名额 {num(h.d.tags)}</span>}
             <span>中签率 {fmt(h.r)}</span>
           </div>
@@ -105,7 +114,7 @@ export function LotteryPanel({ hunt, residency }: Props) {
       </div>
 
       <p className="chart-sub">
-        {weighted ? `中签率 = 当年名额 ÷ ${who}申请数（官方抽签统计）。` : `中签率 = 当年${who}抽中人数 ÷ ${who}申请人数（官方抽签结果）。`}“至少抽中一次”假设名额和申请人数保持近 {recent.length} 年的水平，只是参考。
+        {ratioOnly ? `中签率 = 官方每年公布的${who}「1/N」（没有公布申请人数）。` : weighted ? `中签率 = 当年名额 ÷ ${who}申请数（官方抽签统计）。` : `中签率 = 当年${who}抽中人数 ÷ ${who}申请人数（官方抽签结果）。`}“至少抽中一次”假设名额和申请人数保持近 {recent.length} 年的水平，只是参考。
         {hist.get(hunt.id)?.noteZh ? <> <Inline text={hist.get(hunt.id)!.noteZh!} /></> : ''}
       </p>
 
@@ -123,7 +132,7 @@ export function LotteryPanel({ hunt, residency }: Props) {
                   <td className="n">{x.d.tags !== undefined ? num(x.d.tags) : '—'}</td>
                   <td className="n">{num(x.d.applicants)}</td>
                   <td className="n">{x.d.drawn !== undefined ? num(x.d.drawn) : '—'}</td>
-                  <td className="n">{fmt(x.r)}</td>
+                  <td className="n">{ratioOnly ? `${oneIn(x.d)}（${fmt(x.r)}）` : fmt(x.r)}</td>
                 </tr>
               ))}
             </tbody>

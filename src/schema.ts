@@ -46,6 +46,7 @@ const drawStats = z
     tierCarry: z.boolean().optional(),
     randomPool: z.literal('no-points').optional(),
     pointsUnpublished: z.boolean().optional(),
+    oneIn: z.number().min(1).optional(),
     noteZh: z.string().optional(),
   })
   .strict();

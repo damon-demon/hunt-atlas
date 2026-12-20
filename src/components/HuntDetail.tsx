@@ -39,6 +39,8 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, pool, 
   const sharedTags = h.draw?.tags !== undefined && h.draw.tags === h.drawNonresident?.tags;
   const counts = !d
     ? ''
+    : d.oneIn !== undefined && !d.applicants
+      ? `${d.year} 年官方公布的${split ? who : ''}中签率 1/${num(d.oneIn)}（只公布了比例，没公布申请人数）`
     : split && d.drawn !== undefined && d.preferenceShare === undefined
       ? `${d.year} 年${who} ${num(d.applicants)} 份申请、抽中 ${num(d.drawn)} 人${d.tags !== undefined ? (sharedTags ? `（全狩猎 ${num(d.tags)} 个名额）` : `（本池 ${num(d.tags)} 张）`) : ''}`
       : `${d.year} 年${d.applicants !== undefined ? ` ${num(d.applicants)} 份申请` : ''}${d.tags !== undefined ? `、${num(d.tags)} 个名额` : ''}`;

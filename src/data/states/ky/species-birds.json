@@ -1,0 +1,1409 @@
+[
+  {
+    "speciesId": "ducks",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "野鸭**直接买执照就能打**：非居民年度狩猎执照 $169.12（或 1 天 $26.43、7 天 $68.71）+ 候鸟 / 水禽许可 $15.86 + 联邦印花 $25 + 免费 HIP。全州一个鸭区，11 月 26–29 日和 12 月 7 日–1 月 31 日，每天 6 只；只能用无毒弹、最多 3 发。Ballard WMA 和 Sloughs WMA 的水禽日要报 9 月的配额猎（$3，高分先抽，居民非居民都能报），也有现场候补抽签；Boatwright WMA 每周网上抽签。",
+    "seasonsZh": "2026–27 年（全州一个区）：\n- **早季水鸭和林鸳鸯**：9 月 19–23 日\n- **鸭、骨顶、秋沙鸭**：11 月 26–29 日、12 月 7 日–2027 年 1 月 31 日\n- **青少年**：11 月 21 日、2027 年 2 月 13 日；**军人 / 退伍军人**：11 月 22 日、2 月 14 日\n- 狩猎时间：日出前半小时到日落（部分 WMA 到下午 2 点）",
+    "bagLimitZh": "- 每天 6 只：绿头鸭最多 4（母 2）、林鸳鸯 3、美洲潜鸭 2、针尾鸭 3、北美黑鸭 2、帆背潜鸭 2；斑背潜鸭 11 月 26–29 日和 12 月 7–17 日 1 只、12 月 18 日–1 月 31 日 2 只\n- 早季每天 6 只（林鸳鸯最多 2）\n- 秋沙鸭每天 5 只（棕胁秋沙鸭最多 2）；骨顶每天 15 只\n- 持有量为日限额的 3 倍",
+    "tagFees": [
+      {
+        "nameZh": "年度狩猎执照（Annual Hunting）",
+        "nameEn": "Annual Hunting License",
+        "residentFee": 28.54,
+        "nonresidentFee": 169.12,
+        "noteZh": "所有狩猎的基础执照（含免费射击场许可，购买时勾选登记）；**打鹿、马鹿、火鸡、熊必须是年度执照**，再加对应的许可（permit）——1 天 / 7 天执照「not valid for deer, elk, turkey or bear」。执照年度 3 月 1 日–次年 2 月最后一天。12–15 岁买青少年执照；12 岁以下免执照和许可（马鹿抽签申请除外）。在肯塔基有土地的非居民也要买非居民执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "1 天狩猎执照（1-Day Hunting）",
+        "nameEn": "1-Day Hunting License",
+        "residentFee": 7.4,
+        "nonresidentFee": 26.43,
+        "noteZh": "只在执照上的那一天有效；可打小型猎物、毛皮动物、候鸟和水禽（另加许可和印花），**不能用于鹿、马鹿、火鸡、熊**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 7 天狩猎执照（7-Day Hunting）",
+        "nameEn": "Nonresident 7-Day Hunting License",
+        "nonresidentFee": 68.71,
+        "noteZh": "只卖非居民；用途同 1 天执照（不能用于鹿、马鹿、火鸡、熊）。打沙丘鹤要在申请时（9 月 30 日前）就持有有效的肯塔基狩猎执照。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "肯塔基候鸟 / 水禽许可（Kentucky Migratory Bird/Waterfowl Permit）",
+        "nameEn": "Kentucky Migratory Bird/Waterfowl Permit",
+        "residentFee": 15.86,
+        "nonresidentFee": 15.86,
+        "noteZh": "打鸽、丘鹬、沙锥、秧鸡、水鸡、沙丘鹤和所有水禽都要（另加狩猎执照和 HIP）；**打乌鸦不用**；15 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "16 岁以上打鸭、雁、骨顶、秋沙鸭要（KDFWR 价格页还写了秧鸡和水鸡，规则手册的执照表只列水禽）；fw.ky.gov 可买电子印花（E-stamp），邮局卖实体印花。光雁保护令期间也要。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟调查（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Survey",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：打候鸟前在 fw.ky.gov 的 My Profile 填（不到 5 分钟），确认号码写在狩猎执照或候鸟许可上；乌鸦不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "配额猎申请费（Quota Hunt Application）",
+        "nameEn": "Quota Hunt Application Fee",
+        "residentFee": 3,
+        "nonresidentFee": 3,
+        "noteZh": "「The non-refundable application fee is $3 per hunter for each hunt」：鹿、雉鸡、水禽配额猎和沙丘鹤许可，每年 9 月 1–30 日网上申请；居民和非居民都能报（鹿配额猎每个池非居民最多 10%）。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "Ballard WMA 1 天水禽许可（1-Day Ballard Waterfowl Permit）",
+        "nameEn": "1-Day Ballard Waterfowl Permit",
+        "residentFee": 15.86,
+        "nonresidentFee": 15.86,
+        "noteZh": "Ballard WMA 的每个同行者都要在网上先买（检查站不再收钱；配额猎页面写「$15」，价格表是 $15.86）。",
+        "group": "access",
+        "stage": "if-drawn",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "KDFWR：2026-27 Kentucky Hunting Guide for Migratory Birds and Waterfowl（2026 年 9 月–2027 年 3 月；鸽、秧鸡、丘鹬、沙锥、水鸡、沙丘鹤、乌鸦、水禽季节和限额、光雁保护令、鸽配额猎、公共地水禽规定）",
+        "url": "https://fw.ky.gov/Hunt/Documents/waterfowlguide.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "KDFWR：Waterfowl Hunting（季节、公共地水禽）",
+        "url": "https://fw.ky.gov/Hunt/Pages/Waterfowl-Hunting.aspx",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "KDFWR：Migratory Bird Hunting（HIP、候鸟许可、沙丘鹤）",
+        "url": "https://fw.ky.gov/Hunt/Pages/Migratory-Bird-Hunting.aspx",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "KDFWR：License and Permit Fees（居民 / 非居民价格，2026 年 1 月按 CPI 调整；Sportsman’s License 不含的项目；联邦印花说明；Special Agency Fundraising 许可）",
+        "url": "https://fw.ky.gov/Licenses/Pages/Fees.aspx",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "KDFWR：Waterfowl Quota Hunts（Ballard、Sloughs WMA 配额猎、Doug Travis 行动不便猎人掩体、养鱼场导师猎）",
+        "url": "https://fw.ky.gov/Hunt/Pages/Waterfowl-Quota-Hunts.aspx",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "KDFWR：Quota Hunts（鹿、雉鸡、水禽、沙丘鹤配额猎；9 月 1–30 日申请；「Any resident or nonresident may apply」；优先积分；「2026-27 Deer Quota Hunt Choices」表）",
+        "url": "https://fw.ky.gov/Hunt/Pages/Quota-Hunts.aspx",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "301 KAR 2:222 Waterfowl hunting requirements on public lands（水禽配额猎和积分）",
+        "url": "https://apps.legislature.ky.gov/law/kar/titles/301/002/222/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-coot",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "美洲骨顶和鸭同季，每天 15 只；执照同鸭（狩猎执照 + 候鸟 / 水禽许可 + 联邦印花 + HIP）。",
+    "seasonsZh": "同鸭季：11 月 26–29 日、12 月 7 日–2027 年 1 月 31 日",
+    "bagLimitZh": "- 每天 15 只，持有 45 只",
+    "tagFees": [
+      {
+        "nameZh": "年度狩猎执照（Annual Hunting）",
+        "nameEn": "Annual Hunting License",
+        "residentFee": 28.54,
+        "nonresidentFee": 169.12,
+        "noteZh": "所有狩猎的基础执照（含免费射击场许可，购买时勾选登记）；**打鹿、马鹿、火鸡、熊必须是年度执照**，再加对应的许可（permit）——1 天 / 7 天执照「not valid for deer, elk, turkey or bear」。执照年度 3 月 1 日–次年 2 月最后一天。12–15 岁买青少年执照；12 岁以下免执照和许可（马鹿抽签申请除外）。在肯塔基有土地的非居民也要买非居民执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "1 天狩猎执照（1-Day Hunting）",
+        "nameEn": "1-Day Hunting License",
+        "residentFee": 7.4,
+        "nonresidentFee": 26.43,
+        "noteZh": "只在执照上的那一天有效；可打小型猎物、毛皮动物、候鸟和水禽（另加许可和印花），**不能用于鹿、马鹿、火鸡、熊**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 7 天狩猎执照（7-Day Hunting）",
+        "nameEn": "Nonresident 7-Day Hunting License",
+        "nonresidentFee": 68.71,
+        "noteZh": "只卖非居民；用途同 1 天执照（不能用于鹿、马鹿、火鸡、熊）。打沙丘鹤要在申请时（9 月 30 日前）就持有有效的肯塔基狩猎执照。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "肯塔基候鸟 / 水禽许可（Kentucky Migratory Bird/Waterfowl Permit）",
+        "nameEn": "Kentucky Migratory Bird/Waterfowl Permit",
+        "residentFee": 15.86,
+        "nonresidentFee": 15.86,
+        "noteZh": "打鸽、丘鹬、沙锥、秧鸡、水鸡、沙丘鹤和所有水禽都要（另加狩猎执照和 HIP）；**打乌鸦不用**；15 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "16 岁以上打鸭、雁、骨顶、秋沙鸭要（KDFWR 价格页还写了秧鸡和水鸡，规则手册的执照表只列水禽）；fw.ky.gov 可买电子印花（E-stamp），邮局卖实体印花。光雁保护令期间也要。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟调查（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Survey",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：打候鸟前在 fw.ky.gov 的 My Profile 填（不到 5 分钟），确认号码写在狩猎执照或候鸟许可上；乌鸦不用。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "KDFWR：2026-27 Kentucky Hunting Guide for Migratory Birds and Waterfowl（2026 年 9 月–2027 年 3 月；鸽、秧鸡、丘鹬、沙锥、水鸡、沙丘鹤、乌鸦、水禽季节和限额、光雁保护令、鸽配额猎、公共地水禽规定）",
+        "url": "https://fw.ky.gov/Hunt/Documents/waterfowlguide.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "KDFWR：Waterfowl Hunting（季节、公共地水禽）",
+        "url": "https://fw.ky.gov/Hunt/Pages/Waterfowl-Hunting.aspx",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "KDFWR：Migratory Bird Hunting（HIP、候鸟许可、沙丘鹤）",
+        "url": "https://fw.ky.gov/Hunt/Pages/Migratory-Bird-Hunting.aspx",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "KDFWR：License and Permit Fees（居民 / 非居民价格，2026 年 1 月按 CPI 调整；Sportsman’s License 不含的项目；联邦印花说明；Special Agency Fundraising 许可）",
+        "url": "https://fw.ky.gov/Licenses/Pages/Fees.aspx",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "geese",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "加拿大雁、白额雁**直接买执照就能打**（执照同鸭）。九月加拿大雁季分 Western / Eastern 两区（各 15 天，每天 5 只）；常规雁季 11 月 26 日–2 月 15 日全州，每天合计 5 只（加拿大雁 3、白额雁 2、黑雁 1）。Ballard 和 Sloughs WMA 的配额猎也能打雁。",
+    "seasonsZh": "2026–27 年：\n- **九月加拿大雁**：Western Zone 9 月 1–15 日、Eastern Zone 9 月 16–30 日（每天 5 只）\n- **加拿大雁 / 小美洲雁、白额雁、黑雁**：11 月 26 日–2027 年 2 月 15 日（全州）\n- 青少年 11 月 21 日、2 月 13 日；军人 / 退伍军人 11 月 22 日、2 月 14 日",
+    "bagLimitZh": "- 九月季：每天 5 只，持有 15 只\n- 常规季：每天合计 5 只（加拿大 / 小美洲雁最多 3、白额雁 2、黑雁 1），持有为 3 倍",
+    "tagFees": [
+      {
+        "nameZh": "年度狩猎执照（Annual Hunting）",
+        "nameEn": "Annual Hunting License",
+        "residentFee": 28.54,
+        "nonresidentFee": 169.12,
+        "noteZh": "所有狩猎的基础执照（含免费射击场许可，购买时勾选登记）；**打鹿、马鹿、火鸡、熊必须是年度执照**，再加对应的许可（permit）——1 天 / 7 天执照「not valid for deer, elk, turkey or bear」。执照年度 3 月 1 日–次年 2 月最后一天。12–15 岁买青少年执照；12 岁以下免执照和许可（马鹿抽签申请除外）。在肯塔基有土地的非居民也要买非居民执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "1 天狩猎执照（1-Day Hunting）",
+        "nameEn": "1-Day Hunting License",
+        "residentFee": 7.4,
+        "nonresidentFee": 26.43,
+        "noteZh": "只在执照上的那一天有效；可打小型猎物、毛皮动物、候鸟和水禽（另加许可和印花），**不能用于鹿、马鹿、火鸡、熊**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 7 天狩猎执照（7-Day Hunting）",
+        "nameEn": "Nonresident 7-Day Hunting License",
+        "nonresidentFee": 68.71,
+        "noteZh": "只卖非居民；用途同 1 天执照（不能用于鹿、马鹿、火鸡、熊）。打沙丘鹤要在申请时（9 月 30 日前）就持有有效的肯塔基狩猎执照。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "肯塔基候鸟 / 水禽许可（Kentucky Migratory Bird/Waterfowl Permit）",
+        "nameEn": "Kentucky Migratory Bird/Waterfowl Permit",
+        "residentFee": 15.86,
+        "nonresidentFee": 15.86,
+        "noteZh": "打鸽、丘鹬、沙锥、秧鸡、水鸡、沙丘鹤和所有水禽都要（另加狩猎执照和 HIP）；**打乌鸦不用**；15 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "16 岁以上打鸭、雁、骨顶、秋沙鸭要（KDFWR 价格页还写了秧鸡和水鸡，规则手册的执照表只列水禽）；fw.ky.gov 可买电子印花（E-stamp），邮局卖实体印花。光雁保护令期间也要。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟调查（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Survey",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：打候鸟前在 fw.ky.gov 的 My Profile 填（不到 5 分钟），确认号码写在狩猎执照或候鸟许可上；乌鸦不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "配额猎申请费（Quota Hunt Application）",
+        "nameEn": "Quota Hunt Application Fee",
+        "residentFee": 3,
+        "nonresidentFee": 3,
+        "noteZh": "「The non-refundable application fee is $3 per hunter for each hunt」：鹿、雉鸡、水禽配额猎和沙丘鹤许可，每年 9 月 1–30 日网上申请；居民和非居民都能报（鹿配额猎每个池非居民最多 10%）。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "KDFWR：2026-27 Kentucky Hunting Guide for Migratory Birds and Waterfowl（2026 年 9 月–2027 年 3 月；鸽、秧鸡、丘鹬、沙锥、水鸡、沙丘鹤、乌鸦、水禽季节和限额、光雁保护令、鸽配额猎、公共地水禽规定）",
+        "url": "https://fw.ky.gov/Hunt/Documents/waterfowlguide.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "KDFWR：Waterfowl Hunting（季节、公共地水禽）",
+        "url": "https://fw.ky.gov/Hunt/Pages/Waterfowl-Hunting.aspx",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "KDFWR：Migratory Bird Hunting（HIP、候鸟许可、沙丘鹤）",
+        "url": "https://fw.ky.gov/Hunt/Pages/Migratory-Bird-Hunting.aspx",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "KDFWR：License and Permit Fees（居民 / 非居民价格，2026 年 1 月按 CPI 调整；Sportsman’s License 不含的项目；联邦印花说明；Special Agency Fundraising 许可）",
+        "url": "https://fw.ky.gov/Licenses/Pages/Fees.aspx",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "KDFWR：Quota Hunts（鹿、雉鸡、水禽、沙丘鹤配额猎；9 月 1–30 日申请；「Any resident or nonresident may apply」；优先积分；「2026-27 Deer Quota Hunt Choices」表）",
+        "url": "https://fw.ky.gov/Hunt/Pages/Quota-Hunts.aspx",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "brant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "黑雁和加拿大雁、白额雁同季、合计限额，每天最多 1 只；肯塔基少见。",
+    "seasonsZh": "同常规雁季：2026 年 11 月 26 日–2027 年 2 月 15 日",
+    "bagLimitZh": "- 每天 1 只（计入每天 5 只雁的合计）",
+    "tagFees": [
+      {
+        "nameZh": "年度狩猎执照（Annual Hunting）",
+        "nameEn": "Annual Hunting License",
+        "residentFee": 28.54,
+        "nonresidentFee": 169.12,
+        "noteZh": "所有狩猎的基础执照（含免费射击场许可，购买时勾选登记）；**打鹿、马鹿、火鸡、熊必须是年度执照**，再加对应的许可（permit）——1 天 / 7 天执照「not valid for deer, elk, turkey or bear」。执照年度 3 月 1 日–次年 2 月最后一天。12–15 岁买青少年执照；12 岁以下免执照和许可（马鹿抽签申请除外）。在肯塔基有土地的非居民也要买非居民执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "1 天狩猎执照（1-Day Hunting）",
+        "nameEn": "1-Day Hunting License",
+        "residentFee": 7.4,
+        "nonresidentFee": 26.43,
+        "noteZh": "只在执照上的那一天有效；可打小型猎物、毛皮动物、候鸟和水禽（另加许可和印花），**不能用于鹿、马鹿、火鸡、熊**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 7 天狩猎执照（7-Day Hunting）",
+        "nameEn": "Nonresident 7-Day Hunting License",
+        "nonresidentFee": 68.71,
+        "noteZh": "只卖非居民；用途同 1 天执照（不能用于鹿、马鹿、火鸡、熊）。打沙丘鹤要在申请时（9 月 30 日前）就持有有效的肯塔基狩猎执照。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "肯塔基候鸟 / 水禽许可（Kentucky Migratory Bird/Waterfowl Permit）",
+        "nameEn": "Kentucky Migratory Bird/Waterfowl Permit",
+        "residentFee": 15.86,
+        "nonresidentFee": 15.86,
+        "noteZh": "打鸽、丘鹬、沙锥、秧鸡、水鸡、沙丘鹤和所有水禽都要（另加狩猎执照和 HIP）；**打乌鸦不用**；15 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "16 岁以上打鸭、雁、骨顶、秋沙鸭要（KDFWR 价格页还写了秧鸡和水鸡，规则手册的执照表只列水禽）；fw.ky.gov 可买电子印花（E-stamp），邮局卖实体印花。光雁保护令期间也要。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟调查（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Survey",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：打候鸟前在 fw.ky.gov 的 My Profile 填（不到 5 分钟），确认号码写在狩猎执照或候鸟许可上；乌鸦不用。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "KDFWR：2026-27 Kentucky Hunting Guide for Migratory Birds and Waterfowl（2026 年 9 月–2027 年 3 月；鸽、秧鸡、丘鹬、沙锥、水鸡、沙丘鹤、乌鸦、水禽季节和限额、光雁保护令、鸽配额猎、公共地水禽规定）",
+        "url": "https://fw.ky.gov/Hunt/Documents/waterfowlguide.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "KDFWR：Waterfowl Hunting（季节、公共地水禽）",
+        "url": "https://fw.ky.gov/Hunt/Pages/Waterfowl-Hunting.aspx",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "KDFWR：Migratory Bird Hunting（HIP、候鸟许可、沙丘鹤）",
+        "url": "https://fw.ky.gov/Hunt/Pages/Migratory-Bird-Hunting.aspx",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "KDFWR：License and Permit Fees（居民 / 非居民价格，2026 年 1 月按 CPI 调整；Sportsman’s License 不含的项目；联邦印花说明；Special Agency Fundraising 许可）",
+        "url": "https://fw.ky.gov/Licenses/Pages/Fees.aspx",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "snow-goose",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "雪雁（含细嘴雁）常规季 11 月 26 日–2 月 15 日每天 20 只；**光雁保护令** 2027 年 2 月 16 日–3 月 31 日不限量（免费许可 + 狩猎执照 + 候鸟许可 + 联邦印花），可用电子鸟笛、霰弹枪不用加塞、猎到日落后半小时，4 月 10 日前回报。",
+    "seasonsZh": "- **常规季**：2026 年 11 月 26 日–2027 年 2 月 15 日\n- **光雁保护令**：2027 年 2 月 16 日–3 月 31 日",
+    "bagLimitZh": "- 常规季每天 20 只（雪雁、细嘴雁合计），持有 60 只\n- 保护令期间不限",
+    "tagFees": [
+      {
+        "nameZh": "年度狩猎执照（Annual Hunting）",
+        "nameEn": "Annual Hunting License",
+        "residentFee": 28.54,
+        "nonresidentFee": 169.12,
+        "noteZh": "所有狩猎的基础执照（含免费射击场许可，购买时勾选登记）；**打鹿、马鹿、火鸡、熊必须是年度执照**，再加对应的许可（permit）——1 天 / 7 天执照「not valid for deer, elk, turkey or bear」。执照年度 3 月 1 日–次年 2 月最后一天。12–15 岁买青少年执照；12 岁以下免执照和许可（马鹿抽签申请除外）。在肯塔基有土地的非居民也要买非居民执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "1 天狩猎执照（1-Day Hunting）",
+        "nameEn": "1-Day Hunting License",
+        "residentFee": 7.4,
+        "nonresidentFee": 26.43,
+        "noteZh": "只在执照上的那一天有效；可打小型猎物、毛皮动物、候鸟和水禽（另加许可和印花），**不能用于鹿、马鹿、火鸡、熊**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 7 天狩猎执照（7-Day Hunting）",
+        "nameEn": "Nonresident 7-Day Hunting License",
+        "nonresidentFee": 68.71,
+        "noteZh": "只卖非居民；用途同 1 天执照（不能用于鹿、马鹿、火鸡、熊）。打沙丘鹤要在申请时（9 月 30 日前）就持有有效的肯塔基狩猎执照。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "肯塔基候鸟 / 水禽许可（Kentucky Migratory Bird/Waterfowl Permit）",
+        "nameEn": "Kentucky Migratory Bird/Waterfowl Permit",
+        "residentFee": 15.86,
+        "nonresidentFee": 15.86,
+        "noteZh": "打鸽、丘鹬、沙锥、秧鸡、水鸡、沙丘鹤和所有水禽都要（另加狩猎执照和 HIP）；**打乌鸦不用**；15 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "16 岁以上打鸭、雁、骨顶、秋沙鸭要（KDFWR 价格页还写了秧鸡和水鸡，规则手册的执照表只列水禽）；fw.ky.gov 可买电子印花（E-stamp），邮局卖实体印花。光雁保护令期间也要。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟调查（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Survey",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：打候鸟前在 fw.ky.gov 的 My Profile 填（不到 5 分钟），确认号码写在狩猎执照或候鸟许可上；乌鸦不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "光雁保护令许可（Snow Goose Conservation Order Permit）",
+        "nameEn": "Light Goose Conservation Order Permit",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费，猎前在 fw.ky.gov 申领；2027 年 2 月 16 日–3 月 31 日用，另要狩猎执照、候鸟 / 水禽许可和联邦印花；2027 年 4 月 10 日前回报。",
+        "group": "access",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "KDFWR：2026-27 Kentucky Hunting Guide for Migratory Birds and Waterfowl（2026 年 9 月–2027 年 3 月；鸽、秧鸡、丘鹬、沙锥、水鸡、沙丘鹤、乌鸦、水禽季节和限额、光雁保护令、鸽配额猎、公共地水禽规定）",
+        "url": "https://fw.ky.gov/Hunt/Documents/waterfowlguide.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "KDFWR：Waterfowl Hunting（季节、公共地水禽）",
+        "url": "https://fw.ky.gov/Hunt/Pages/Waterfowl-Hunting.aspx",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "KDFWR：Migratory Bird Hunting（HIP、候鸟许可、沙丘鹤）",
+        "url": "https://fw.ky.gov/Hunt/Pages/Migratory-Bird-Hunting.aspx",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "KDFWR：License and Permit Fees（居民 / 非居民价格，2026 年 1 月按 CPI 调整；Sportsman’s License 不含的项目；联邦印花说明；Special Agency Fundraising 许可）",
+        "url": "https://fw.ky.gov/Licenses/Pages/Fees.aspx",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "rosss-goose",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "细嘴雁和雪雁同季、合计限额（每天 20 只）；光雁保护令期间不限量。",
+    "seasonsZh": "- **常规季**：2026 年 11 月 26 日–2027 年 2 月 15 日\n- **光雁保护令**：2027 年 2 月 16 日–3 月 31 日",
+    "bagLimitZh": "- 和雪雁合计每天 20 只，持有 60 只\n- 保护令期间不限",
+    "tagFees": [
+      {
+        "nameZh": "年度狩猎执照（Annual Hunting）",
+        "nameEn": "Annual Hunting License",
+        "residentFee": 28.54,
+        "nonresidentFee": 169.12,
+        "noteZh": "所有狩猎的基础执照（含免费射击场许可，购买时勾选登记）；**打鹿、马鹿、火鸡、熊必须是年度执照**，再加对应的许可（permit）——1 天 / 7 天执照「not valid for deer, elk, turkey or bear」。执照年度 3 月 1 日–次年 2 月最后一天。12–15 岁买青少年执照；12 岁以下免执照和许可（马鹿抽签申请除外）。在肯塔基有土地的非居民也要买非居民执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "1 天狩猎执照（1-Day Hunting）",
+        "nameEn": "1-Day Hunting License",
+        "residentFee": 7.4,
+        "nonresidentFee": 26.43,
+        "noteZh": "只在执照上的那一天有效；可打小型猎物、毛皮动物、候鸟和水禽（另加许可和印花），**不能用于鹿、马鹿、火鸡、熊**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 7 天狩猎执照（7-Day Hunting）",
+        "nameEn": "Nonresident 7-Day Hunting License",
+        "nonresidentFee": 68.71,
+        "noteZh": "只卖非居民；用途同 1 天执照（不能用于鹿、马鹿、火鸡、熊）。打沙丘鹤要在申请时（9 月 30 日前）就持有有效的肯塔基狩猎执照。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "肯塔基候鸟 / 水禽许可（Kentucky Migratory Bird/Waterfowl Permit）",
+        "nameEn": "Kentucky Migratory Bird/Waterfowl Permit",
+        "residentFee": 15.86,
+        "nonresidentFee": 15.86,
+        "noteZh": "打鸽、丘鹬、沙锥、秧鸡、水鸡、沙丘鹤和所有水禽都要（另加狩猎执照和 HIP）；**打乌鸦不用**；15 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "16 岁以上打鸭、雁、骨顶、秋沙鸭要（KDFWR 价格页还写了秧鸡和水鸡，规则手册的执照表只列水禽）；fw.ky.gov 可买电子印花（E-stamp），邮局卖实体印花。光雁保护令期间也要。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟调查（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Survey",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：打候鸟前在 fw.ky.gov 的 My Profile 填（不到 5 分钟），确认号码写在狩猎执照或候鸟许可上；乌鸦不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "光雁保护令许可（Snow Goose Conservation Order Permit）",
+        "nameEn": "Light Goose Conservation Order Permit",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费，猎前在 fw.ky.gov 申领；2027 年 2 月 16 日–3 月 31 日用，另要狩猎执照、候鸟 / 水禽许可和联邦印花；2027 年 4 月 10 日前回报。",
+        "group": "access",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "KDFWR：2026-27 Kentucky Hunting Guide for Migratory Birds and Waterfowl（2026 年 9 月–2027 年 3 月；鸽、秧鸡、丘鹬、沙锥、水鸡、沙丘鹤、乌鸦、水禽季节和限额、光雁保护令、鸽配额猎、公共地水禽规定）",
+        "url": "https://fw.ky.gov/Hunt/Documents/waterfowlguide.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "KDFWR：Waterfowl Hunting（季节、公共地水禽）",
+        "url": "https://fw.ky.gov/Hunt/Pages/Waterfowl-Hunting.aspx",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "KDFWR：Migratory Bird Hunting（HIP、候鸟许可、沙丘鹤）",
+        "url": "https://fw.ky.gov/Hunt/Pages/Migratory-Bird-Hunting.aspx",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "KDFWR：License and Permit Fees（居民 / 非居民价格，2026 年 1 月按 CPI 调整；Sportsman’s License 不含的项目；联邦印花说明；Special Agency Fundraising 许可）",
+        "url": "https://fw.ky.gov/Licenses/Pages/Fees.aspx",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "mourning-dove",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "哀鸽**直接买执照就能打**：狩猎执照（年度、1 天或 7 天）+ 候鸟 / 水禽许可 $15.86 + HIP；三段季节，每天 15 只。9 月 1 日私有地 11 点才开始；部门租的私人鸽田 9 月 2–4 日关闭休息。Big Rivers WMA 和 Kentucky River WMA Roberts Tract 9 月 1 日、5 日的配额鸽猎要 8 月报名（不记分）。",
+    "seasonsZh": "2026–27 年：\n- 9 月 1 日–10 月 26 日\n- 11 月 26 日–12 月 6 日\n- 12 月 19 日–2027 年 1 月 10 日\n- 2027 年鸽配额猎约 8 月 2–20 日报名（按法规推算）",
+    "bagLimitZh": "- 每天 15 只（哀鸽和白翅哀鸽合计），持有 45 只",
+    "tagFees": [
+      {
+        "nameZh": "年度狩猎执照（Annual Hunting）",
+        "nameEn": "Annual Hunting License",
+        "residentFee": 28.54,
+        "nonresidentFee": 169.12,
+        "noteZh": "所有狩猎的基础执照（含免费射击场许可，购买时勾选登记）；**打鹿、马鹿、火鸡、熊必须是年度执照**，再加对应的许可（permit）——1 天 / 7 天执照「not valid for deer, elk, turkey or bear」。执照年度 3 月 1 日–次年 2 月最后一天。12–15 岁买青少年执照；12 岁以下免执照和许可（马鹿抽签申请除外）。在肯塔基有土地的非居民也要买非居民执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "1 天狩猎执照（1-Day Hunting）",
+        "nameEn": "1-Day Hunting License",
+        "residentFee": 7.4,
+        "nonresidentFee": 26.43,
+        "noteZh": "只在执照上的那一天有效；可打小型猎物、毛皮动物、候鸟和水禽（另加许可和印花），**不能用于鹿、马鹿、火鸡、熊**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 7 天狩猎执照（7-Day Hunting）",
+        "nameEn": "Nonresident 7-Day Hunting License",
+        "nonresidentFee": 68.71,
+        "noteZh": "只卖非居民；用途同 1 天执照（不能用于鹿、马鹿、火鸡、熊）。打沙丘鹤要在申请时（9 月 30 日前）就持有有效的肯塔基狩猎执照。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "肯塔基候鸟 / 水禽许可（Kentucky Migratory Bird/Waterfowl Permit）",
+        "nameEn": "Kentucky Migratory Bird/Waterfowl Permit",
+        "residentFee": 15.86,
+        "nonresidentFee": 15.86,
+        "noteZh": "打鸽、丘鹬、沙锥、秧鸡、水鸡、沙丘鹤和所有水禽都要（另加狩猎执照和 HIP）；**打乌鸦不用**；15 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟调查（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Survey",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：打候鸟前在 fw.ky.gov 的 My Profile 填（不到 5 分钟），确认号码写在狩猎执照或候鸟许可上；乌鸦不用。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "KDFWR：2026-27 Kentucky Hunting Guide for Migratory Birds and Waterfowl（2026 年 9 月–2027 年 3 月；鸽、秧鸡、丘鹬、沙锥、水鸡、沙丘鹤、乌鸦、水禽季节和限额、光雁保护令、鸽配额猎、公共地水禽规定）",
+        "url": "https://fw.ky.gov/Hunt/Documents/waterfowlguide.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "KDFWR：Migratory Bird Hunting（HIP、候鸟许可、沙丘鹤）",
+        "url": "https://fw.ky.gov/Hunt/Pages/Migratory-Bird-Hunting.aspx",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "301 KAR 2:225 Dove, wood duck, teal, and other migratory game bird hunting（鸽配额猎申请期规则）",
+        "url": "https://apps.legislature.ky.gov/law/kar/titles/301/002/225/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "KDFWR：License and Permit Fees（居民 / 非居民价格，2026 年 1 月按 CPI 调整；Sportsman’s License 不含的项目；联邦印花说明；Special Agency Fundraising 许可）",
+        "url": "https://fw.ky.gov/Licenses/Pages/Fees.aspx",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "white-winged-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "白翅哀鸽和哀鸽同季、合计每天 15 只；执照同哀鸽。",
+    "seasonsZh": "同哀鸽季",
+    "bagLimitZh": "- 和哀鸽合计每天 15 只",
+    "tagFees": [
+      {
+        "nameZh": "年度狩猎执照（Annual Hunting）",
+        "nameEn": "Annual Hunting License",
+        "residentFee": 28.54,
+        "nonresidentFee": 169.12,
+        "noteZh": "所有狩猎的基础执照（含免费射击场许可，购买时勾选登记）；**打鹿、马鹿、火鸡、熊必须是年度执照**，再加对应的许可（permit）——1 天 / 7 天执照「not valid for deer, elk, turkey or bear」。执照年度 3 月 1 日–次年 2 月最后一天。12–15 岁买青少年执照；12 岁以下免执照和许可（马鹿抽签申请除外）。在肯塔基有土地的非居民也要买非居民执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "1 天狩猎执照（1-Day Hunting）",
+        "nameEn": "1-Day Hunting License",
+        "residentFee": 7.4,
+        "nonresidentFee": 26.43,
+        "noteZh": "只在执照上的那一天有效；可打小型猎物、毛皮动物、候鸟和水禽（另加许可和印花），**不能用于鹿、马鹿、火鸡、熊**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 7 天狩猎执照（7-Day Hunting）",
+        "nameEn": "Nonresident 7-Day Hunting License",
+        "nonresidentFee": 68.71,
+        "noteZh": "只卖非居民；用途同 1 天执照（不能用于鹿、马鹿、火鸡、熊）。打沙丘鹤要在申请时（9 月 30 日前）就持有有效的肯塔基狩猎执照。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "肯塔基候鸟 / 水禽许可（Kentucky Migratory Bird/Waterfowl Permit）",
+        "nameEn": "Kentucky Migratory Bird/Waterfowl Permit",
+        "residentFee": 15.86,
+        "nonresidentFee": 15.86,
+        "noteZh": "打鸽、丘鹬、沙锥、秧鸡、水鸡、沙丘鹤和所有水禽都要（另加狩猎执照和 HIP）；**打乌鸦不用**；15 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟调查（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Survey",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：打候鸟前在 fw.ky.gov 的 My Profile 填（不到 5 分钟），确认号码写在狩猎执照或候鸟许可上；乌鸦不用。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "KDFWR：2026-27 Kentucky Hunting Guide for Migratory Birds and Waterfowl（2026 年 9 月–2027 年 3 月；鸽、秧鸡、丘鹬、沙锥、水鸡、沙丘鹤、乌鸦、水禽季节和限额、光雁保护令、鸽配额猎、公共地水禽规定）",
+        "url": "https://fw.ky.gov/Hunt/Documents/waterfowlguide.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "eurasian-collared-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "「There is no limit on Eurasian doves」——灰斑鸠不限量（运输时留头或翅膀以便辨认）；指南只在鸽类一节说明，没有单列季节，本站按鸽季列出；执照同哀鸽。",
+    "seasonsZh": "按鸽季（9 月 1 日–10 月 26 日、11 月 26 日–12 月 6 日、12 月 19 日–2027 年 1 月 10 日）",
+    "bagLimitZh": "- 不限",
+    "tagFees": [
+      {
+        "nameZh": "年度狩猎执照（Annual Hunting）",
+        "nameEn": "Annual Hunting License",
+        "residentFee": 28.54,
+        "nonresidentFee": 169.12,
+        "noteZh": "所有狩猎的基础执照（含免费射击场许可，购买时勾选登记）；**打鹿、马鹿、火鸡、熊必须是年度执照**，再加对应的许可（permit）——1 天 / 7 天执照「not valid for deer, elk, turkey or bear」。执照年度 3 月 1 日–次年 2 月最后一天。12–15 岁买青少年执照；12 岁以下免执照和许可（马鹿抽签申请除外）。在肯塔基有土地的非居民也要买非居民执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "1 天狩猎执照（1-Day Hunting）",
+        "nameEn": "1-Day Hunting License",
+        "residentFee": 7.4,
+        "nonresidentFee": 26.43,
+        "noteZh": "只在执照上的那一天有效；可打小型猎物、毛皮动物、候鸟和水禽（另加许可和印花），**不能用于鹿、马鹿、火鸡、熊**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 7 天狩猎执照（7-Day Hunting）",
+        "nameEn": "Nonresident 7-Day Hunting License",
+        "nonresidentFee": 68.71,
+        "noteZh": "只卖非居民；用途同 1 天执照（不能用于鹿、马鹿、火鸡、熊）。打沙丘鹤要在申请时（9 月 30 日前）就持有有效的肯塔基狩猎执照。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "肯塔基候鸟 / 水禽许可（Kentucky Migratory Bird/Waterfowl Permit）",
+        "nameEn": "Kentucky Migratory Bird/Waterfowl Permit",
+        "residentFee": 15.86,
+        "nonresidentFee": 15.86,
+        "noteZh": "打鸽、丘鹬、沙锥、秧鸡、水鸡、沙丘鹤和所有水禽都要（另加狩猎执照和 HIP）；**打乌鸦不用**；15 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟调查（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Survey",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：打候鸟前在 fw.ky.gov 的 My Profile 填（不到 5 分钟），确认号码写在狩猎执照或候鸟许可上；乌鸦不用。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "KDFWR：2026-27 Kentucky Hunting Guide for Migratory Birds and Waterfowl（2026 年 9 月–2027 年 3 月；鸽、秧鸡、丘鹬、沙锥、水鸡、沙丘鹤、乌鸦、水禽季节和限额、光雁保护令、鸽配额猎、公共地水禽规定）",
+        "url": "https://fw.ky.gov/Hunt/Documents/waterfowlguide.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-woodcock",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "小丘鹬两段季节，每天 3 只；狩猎执照 + 候鸟 / 水禽许可 + HIP。Ballard WMA、Miller Welch-Central Kentucky WMA 不准打丘鹬。",
+    "seasonsZh": "2026 年：10 月 24 日–11 月 13 日、11 月 16 日–12 月 9 日",
+    "bagLimitZh": "- 每天 3 只，持有 9 只",
+    "tagFees": [
+      {
+        "nameZh": "年度狩猎执照（Annual Hunting）",
+        "nameEn": "Annual Hunting License",
+        "residentFee": 28.54,
+        "nonresidentFee": 169.12,
+        "noteZh": "所有狩猎的基础执照（含免费射击场许可，购买时勾选登记）；**打鹿、马鹿、火鸡、熊必须是年度执照**，再加对应的许可（permit）——1 天 / 7 天执照「not valid for deer, elk, turkey or bear」。执照年度 3 月 1 日–次年 2 月最后一天。12–15 岁买青少年执照；12 岁以下免执照和许可（马鹿抽签申请除外）。在肯塔基有土地的非居民也要买非居民执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "1 天狩猎执照（1-Day Hunting）",
+        "nameEn": "1-Day Hunting License",
+        "residentFee": 7.4,
+        "nonresidentFee": 26.43,
+        "noteZh": "只在执照上的那一天有效；可打小型猎物、毛皮动物、候鸟和水禽（另加许可和印花），**不能用于鹿、马鹿、火鸡、熊**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 7 天狩猎执照（7-Day Hunting）",
+        "nameEn": "Nonresident 7-Day Hunting License",
+        "nonresidentFee": 68.71,
+        "noteZh": "只卖非居民；用途同 1 天执照（不能用于鹿、马鹿、火鸡、熊）。打沙丘鹤要在申请时（9 月 30 日前）就持有有效的肯塔基狩猎执照。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "肯塔基候鸟 / 水禽许可（Kentucky Migratory Bird/Waterfowl Permit）",
+        "nameEn": "Kentucky Migratory Bird/Waterfowl Permit",
+        "residentFee": 15.86,
+        "nonresidentFee": 15.86,
+        "noteZh": "打鸽、丘鹬、沙锥、秧鸡、水鸡、沙丘鹤和所有水禽都要（另加狩猎执照和 HIP）；**打乌鸦不用**；15 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟调查（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Survey",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：打候鸟前在 fw.ky.gov 的 My Profile 填（不到 5 分钟），确认号码写在狩猎执照或候鸟许可上；乌鸦不用。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "KDFWR：2026-27 Kentucky Hunting Guide for Migratory Birds and Waterfowl（2026 年 9 月–2027 年 3 月；鸽、秧鸡、丘鹬、沙锥、水鸡、沙丘鹤、乌鸦、水禽季节和限额、光雁保护令、鸽配额猎、公共地水禽规定）",
+        "url": "https://fw.ky.gov/Hunt/Documents/waterfowlguide.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "wilsons-snipe",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "威氏沙锥两段季节，每天 8 只；执照同丘鹬。",
+    "seasonsZh": "2026–27 年：9 月 16 日–10 月 25 日、11 月 26 日–2027 年 1 月 31 日",
+    "bagLimitZh": "- 每天 8 只，持有 24 只",
+    "tagFees": [
+      {
+        "nameZh": "年度狩猎执照（Annual Hunting）",
+        "nameEn": "Annual Hunting License",
+        "residentFee": 28.54,
+        "nonresidentFee": 169.12,
+        "noteZh": "所有狩猎的基础执照（含免费射击场许可，购买时勾选登记）；**打鹿、马鹿、火鸡、熊必须是年度执照**，再加对应的许可（permit）——1 天 / 7 天执照「not valid for deer, elk, turkey or bear」。执照年度 3 月 1 日–次年 2 月最后一天。12–15 岁买青少年执照；12 岁以下免执照和许可（马鹿抽签申请除外）。在肯塔基有土地的非居民也要买非居民执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "1 天狩猎执照（1-Day Hunting）",
+        "nameEn": "1-Day Hunting License",
+        "residentFee": 7.4,
+        "nonresidentFee": 26.43,
+        "noteZh": "只在执照上的那一天有效；可打小型猎物、毛皮动物、候鸟和水禽（另加许可和印花），**不能用于鹿、马鹿、火鸡、熊**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 7 天狩猎执照（7-Day Hunting）",
+        "nameEn": "Nonresident 7-Day Hunting License",
+        "nonresidentFee": 68.71,
+        "noteZh": "只卖非居民；用途同 1 天执照（不能用于鹿、马鹿、火鸡、熊）。打沙丘鹤要在申请时（9 月 30 日前）就持有有效的肯塔基狩猎执照。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "肯塔基候鸟 / 水禽许可（Kentucky Migratory Bird/Waterfowl Permit）",
+        "nameEn": "Kentucky Migratory Bird/Waterfowl Permit",
+        "residentFee": 15.86,
+        "nonresidentFee": 15.86,
+        "noteZh": "打鸽、丘鹬、沙锥、秧鸡、水鸡、沙丘鹤和所有水禽都要（另加狩猎执照和 HIP）；**打乌鸦不用**；15 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟调查（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Survey",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：打候鸟前在 fw.ky.gov 的 My Profile 填（不到 5 分钟），确认号码写在狩猎执照或候鸟许可上；乌鸦不用。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "KDFWR：2026-27 Kentucky Hunting Guide for Migratory Birds and Waterfowl（2026 年 9 月–2027 年 3 月；鸽、秧鸡、丘鹬、沙锥、水鸡、沙丘鹤、乌鸦、水禽季节和限额、光雁保护令、鸽配额猎、公共地水禽规定）",
+        "url": "https://fw.ky.gov/Hunt/Documents/waterfowlguide.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "rails",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "弗吉尼亚秧鸡和索拉秧鸡合计每天 25 只；**king rail 受保护不能打**。执照同丘鹬。",
+    "seasonsZh": "2026 年：9 月 1 日–11 月 9 日",
+    "bagLimitZh": "- 弗吉尼亚秧鸡和索拉秧鸡合计每天 25 只，持有 75 只",
+    "tagFees": [
+      {
+        "nameZh": "年度狩猎执照（Annual Hunting）",
+        "nameEn": "Annual Hunting License",
+        "residentFee": 28.54,
+        "nonresidentFee": 169.12,
+        "noteZh": "所有狩猎的基础执照（含免费射击场许可，购买时勾选登记）；**打鹿、马鹿、火鸡、熊必须是年度执照**，再加对应的许可（permit）——1 天 / 7 天执照「not valid for deer, elk, turkey or bear」。执照年度 3 月 1 日–次年 2 月最后一天。12–15 岁买青少年执照；12 岁以下免执照和许可（马鹿抽签申请除外）。在肯塔基有土地的非居民也要买非居民执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "1 天狩猎执照（1-Day Hunting）",
+        "nameEn": "1-Day Hunting License",
+        "residentFee": 7.4,
+        "nonresidentFee": 26.43,
+        "noteZh": "只在执照上的那一天有效；可打小型猎物、毛皮动物、候鸟和水禽（另加许可和印花），**不能用于鹿、马鹿、火鸡、熊**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 7 天狩猎执照（7-Day Hunting）",
+        "nameEn": "Nonresident 7-Day Hunting License",
+        "nonresidentFee": 68.71,
+        "noteZh": "只卖非居民；用途同 1 天执照（不能用于鹿、马鹿、火鸡、熊）。打沙丘鹤要在申请时（9 月 30 日前）就持有有效的肯塔基狩猎执照。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "肯塔基候鸟 / 水禽许可（Kentucky Migratory Bird/Waterfowl Permit）",
+        "nameEn": "Kentucky Migratory Bird/Waterfowl Permit",
+        "residentFee": 15.86,
+        "nonresidentFee": 15.86,
+        "noteZh": "打鸽、丘鹬、沙锥、秧鸡、水鸡、沙丘鹤和所有水禽都要（另加狩猎执照和 HIP）；**打乌鸦不用**；15 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟调查（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Survey",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：打候鸟前在 fw.ky.gov 的 My Profile 填（不到 5 分钟），确认号码写在狩猎执照或候鸟许可上；乌鸦不用。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "KDFWR：2026-27 Kentucky Hunting Guide for Migratory Birds and Waterfowl（2026 年 9 月–2027 年 3 月；鸽、秧鸡、丘鹬、沙锥、水鸡、沙丘鹤、乌鸦、水禽季节和限额、光雁保护令、鸽配额猎、公共地水禽规定）",
+        "url": "https://fw.ky.gov/Hunt/Documents/waterfowlguide.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "gallinules",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "美洲黑水鸡和紫青水鸡同季，合计每天 3 只；执照同丘鹬（KDFWR 价格页写 16 岁以上打水鸡也要联邦印花）。",
+    "seasonsZh": "2026 年：9 月 1 日–11 月 9 日",
+    "bagLimitZh": "- 美洲黑水鸡和紫青水鸡合计每天 3 只，持有 9 只",
+    "tagFees": [
+      {
+        "nameZh": "年度狩猎执照（Annual Hunting）",
+        "nameEn": "Annual Hunting License",
+        "residentFee": 28.54,
+        "nonresidentFee": 169.12,
+        "noteZh": "所有狩猎的基础执照（含免费射击场许可，购买时勾选登记）；**打鹿、马鹿、火鸡、熊必须是年度执照**，再加对应的许可（permit）——1 天 / 7 天执照「not valid for deer, elk, turkey or bear」。执照年度 3 月 1 日–次年 2 月最后一天。12–15 岁买青少年执照；12 岁以下免执照和许可（马鹿抽签申请除外）。在肯塔基有土地的非居民也要买非居民执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "1 天狩猎执照（1-Day Hunting）",
+        "nameEn": "1-Day Hunting License",
+        "residentFee": 7.4,
+        "nonresidentFee": 26.43,
+        "noteZh": "只在执照上的那一天有效；可打小型猎物、毛皮动物、候鸟和水禽（另加许可和印花），**不能用于鹿、马鹿、火鸡、熊**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 7 天狩猎执照（7-Day Hunting）",
+        "nameEn": "Nonresident 7-Day Hunting License",
+        "nonresidentFee": 68.71,
+        "noteZh": "只卖非居民；用途同 1 天执照（不能用于鹿、马鹿、火鸡、熊）。打沙丘鹤要在申请时（9 月 30 日前）就持有有效的肯塔基狩猎执照。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "肯塔基候鸟 / 水禽许可（Kentucky Migratory Bird/Waterfowl Permit）",
+        "nameEn": "Kentucky Migratory Bird/Waterfowl Permit",
+        "residentFee": 15.86,
+        "nonresidentFee": 15.86,
+        "noteZh": "打鸽、丘鹬、沙锥、秧鸡、水鸡、沙丘鹤和所有水禽都要（另加狩猎执照和 HIP）；**打乌鸦不用**；15 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟调查（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Survey",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：打候鸟前在 fw.ky.gov 的 My Profile 填（不到 5 分钟），确认号码写在狩猎执照或候鸟许可上；乌鸦不用。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "KDFWR：2026-27 Kentucky Hunting Guide for Migratory Birds and Waterfowl（2026 年 9 月–2027 年 3 月；鸽、秧鸡、丘鹬、沙锥、水鸡、沙丘鹤、乌鸦、水禽季节和限额、光雁保护令、鸽配额猎、公共地水禽规定）",
+        "url": "https://fw.ky.gov/Hunt/Documents/waterfowlguide.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "KDFWR：License and Permit Fees（居民 / 非居民价格，2026 年 1 月按 CPI 调整；Sportsman’s License 不含的项目；联邦印花说明；Special Agency Fundraising 许可）",
+        "url": "https://fw.ky.gov/Licenses/Pages/Fees.aspx",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "sandhill-crane",
+    "status": "limited",
+    "access": [
+      "draw"
+    ],
+    "summaryZh": "沙丘鹤要**抽许可**：每年 9 月 1–30 日网上报，$3，纯随机排序（没有积分），每人最多 3 张、每张 1 只；**申请时就要有肯塔基狩猎执照**（非居民先买 $169.12 年度或 7 天 / 1 天执照）。抽中后通过网上鸟种辨认考试，打到当天登记；只能用无毒弹；Green River Lake 和 Barren River Lake 部分保护区不能打鹤。猎季结束 14 天内交调查。",
+    "seasonsZh": "2026–27 年：12 月 7 日–2027 年 1 月 31 日",
+    "bagLimitZh": "- 每天 2 只；整季 = 抽中的许可数（最多 3）",
+    "tagFees": [
+      {
+        "nameZh": "年度狩猎执照（Annual Hunting）",
+        "nameEn": "Annual Hunting License",
+        "residentFee": 28.54,
+        "nonresidentFee": 169.12,
+        "noteZh": "所有狩猎的基础执照（含免费射击场许可，购买时勾选登记）；**打鹿、马鹿、火鸡、熊必须是年度执照**，再加对应的许可（permit）——1 天 / 7 天执照「not valid for deer, elk, turkey or bear」。执照年度 3 月 1 日–次年 2 月最后一天。12–15 岁买青少年执照；12 岁以下免执照和许可（马鹿抽签申请除外）。在肯塔基有土地的非居民也要买非居民执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "1 天狩猎执照（1-Day Hunting）",
+        "nameEn": "1-Day Hunting License",
+        "residentFee": 7.4,
+        "nonresidentFee": 26.43,
+        "noteZh": "只在执照上的那一天有效；可打小型猎物、毛皮动物、候鸟和水禽（另加许可和印花），**不能用于鹿、马鹿、火鸡、熊**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 7 天狩猎执照（7-Day Hunting）",
+        "nameEn": "Nonresident 7-Day Hunting License",
+        "nonresidentFee": 68.71,
+        "noteZh": "只卖非居民；用途同 1 天执照（不能用于鹿、马鹿、火鸡、熊）。打沙丘鹤要在申请时（9 月 30 日前）就持有有效的肯塔基狩猎执照。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "肯塔基候鸟 / 水禽许可（Kentucky Migratory Bird/Waterfowl Permit）",
+        "nameEn": "Kentucky Migratory Bird/Waterfowl Permit",
+        "residentFee": 15.86,
+        "nonresidentFee": 15.86,
+        "noteZh": "打鸽、丘鹬、沙锥、秧鸡、水鸡、沙丘鹤和所有水禽都要（另加狩猎执照和 HIP）；**打乌鸦不用**；15 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟调查（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Survey",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：打候鸟前在 fw.ky.gov 的 My Profile 填（不到 5 分钟），确认号码写在狩猎执照或候鸟许可上；乌鸦不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "配额猎申请费（Quota Hunt Application）",
+        "nameEn": "Quota Hunt Application Fee",
+        "residentFee": 3,
+        "nonresidentFee": 3,
+        "noteZh": "「The non-refundable application fee is $3 per hunter for each hunt」：鹿、雉鸡、水禽配额猎和沙丘鹤许可，每年 9 月 1–30 日网上申请；居民和非居民都能报（鹿配额猎每个池非居民最多 10%）。",
+        "group": "application",
+        "stage": "apply"
+      }
+    ],
+    "sources": [
+      {
+        "label": "KDFWR：2026-27 Kentucky Hunting Guide for Migratory Birds and Waterfowl（2026 年 9 月–2027 年 3 月；鸽、秧鸡、丘鹬、沙锥、水鸡、沙丘鹤、乌鸦、水禽季节和限额、光雁保护令、鸽配额猎、公共地水禽规定）",
+        "url": "https://fw.ky.gov/Hunt/Documents/waterfowlguide.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "KDFWR：Quota Hunts（鹿、雉鸡、水禽、沙丘鹤配额猎；9 月 1–30 日申请；「Any resident or nonresident may apply」；优先积分；「2026-27 Deer Quota Hunt Choices」表）",
+        "url": "https://fw.ky.gov/Hunt/Pages/Quota-Hunts.aspx",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "301 KAR 2:228 Sandhill crane hunting requirements（随机排序抽签、每人最多 3 张）",
+        "url": "https://apps.legislature.ky.gov/law/kar/titles/301/002/228/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-crow",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "短嘴鸦两段季节、不限量；只要狩猎执照（不用候鸟许可和 HIP），可以用电子鸟笛。",
+    "seasonsZh": "2026–27 年：9 月 1 日–11 月 7 日、2027 年 1 月 4 日–2 月 28 日",
+    "bagLimitZh": "- 不限",
+    "tagFees": [
+      {
+        "nameZh": "年度狩猎执照（Annual Hunting）",
+        "nameEn": "Annual Hunting License",
+        "residentFee": 28.54,
+        "nonresidentFee": 169.12,
+        "noteZh": "所有狩猎的基础执照（含免费射击场许可，购买时勾选登记）；**打鹿、马鹿、火鸡、熊必须是年度执照**，再加对应的许可（permit）——1 天 / 7 天执照「not valid for deer, elk, turkey or bear」。执照年度 3 月 1 日–次年 2 月最后一天。12–15 岁买青少年执照；12 岁以下免执照和许可（马鹿抽签申请除外）。在肯塔基有土地的非居民也要买非居民执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "1 天狩猎执照（1-Day Hunting）",
+        "nameEn": "1-Day Hunting License",
+        "residentFee": 7.4,
+        "nonresidentFee": 26.43,
+        "noteZh": "只在执照上的那一天有效；可打小型猎物、毛皮动物、候鸟和水禽（另加许可和印花），**不能用于鹿、马鹿、火鸡、熊**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 7 天狩猎执照（7-Day Hunting）",
+        "nameEn": "Nonresident 7-Day Hunting License",
+        "nonresidentFee": 68.71,
+        "noteZh": "只卖非居民；用途同 1 天执照（不能用于鹿、马鹿、火鸡、熊）。打沙丘鹤要在申请时（9 月 30 日前）就持有有效的肯塔基狩猎执照。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "KDFWR：2026-27 Kentucky Hunting Guide for Migratory Birds and Waterfowl（2026 年 9 月–2027 年 3 月；鸽、秧鸡、丘鹬、沙锥、水鸡、沙丘鹤、乌鸦、水禽季节和限额、光雁保护令、鸽配额猎、公共地水禽规定）",
+        "url": "https://fw.ky.gov/Hunt/Documents/waterfowlguide.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "KDFWR：2026-27 Kentucky Hunting & Trapping Guide（Regulations Summary，2026 年 8 月–2027 年 3 月，封面 Updated December 2026，含 2026-11-05 生效的季中补充；执照价格表、居民定义、猎人教育、鹿 / 马鹿 / 熊 / 秋季火鸡 / 小型猎物 / 毛皮动物季节、CWD、公共猎区、配额猎）",
+        "url": "https://fw.ky.gov/Hunt/Documents/huntingguideentire.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "ring-necked-pheasant",
+    "status": "limited",
+    "access": [
+      "draw"
+    ],
+    "summaryZh": "肯塔基没有野生雉鸡种群，只有 3 个 WMA（Green River Lake、Clay、Yellowbank）的**放养雉鸡配额猎**：每年 9 月 1–30 日报（$3，按优先积分，最多 5 人组队），抽中后不管去不去都要买 $26.43 的雉鸡配额许可；每个地点 3 天 + 清场日，9 a.m.–4 p.m.，每天 2 只（清场日 3 只），要穿橙色，可带狗。私人射猎场另有射猎场执照（$5.29）。",
+    "seasonsZh": "- Green River Lake WMA：11 月第三个周五起 3 天（2026 年 11 月 20–22 日，清场日 23 日）\n- Clay WMA、Yellowbank WMA：12 月第一个周五起 3 天（2026 年 12 月 4–6 日，清场日 7 日）",
+    "bagLimitZh": "- 配额猎每天 2 只（公母不限），清场日 3 只",
+    "tagFees": [
+      {
+        "nameZh": "年度狩猎执照（Annual Hunting）",
+        "nameEn": "Annual Hunting License",
+        "residentFee": 28.54,
+        "nonresidentFee": 169.12,
+        "noteZh": "所有狩猎的基础执照（含免费射击场许可，购买时勾选登记）；**打鹿、马鹿、火鸡、熊必须是年度执照**，再加对应的许可（permit）——1 天 / 7 天执照「not valid for deer, elk, turkey or bear」。执照年度 3 月 1 日–次年 2 月最后一天。12–15 岁买青少年执照；12 岁以下免执照和许可（马鹿抽签申请除外）。在肯塔基有土地的非居民也要买非居民执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "配额猎申请费（Quota Hunt Application）",
+        "nameEn": "Quota Hunt Application Fee",
+        "residentFee": 3,
+        "nonresidentFee": 3,
+        "noteZh": "「The non-refundable application fee is $3 per hunter for each hunt」：鹿、雉鸡、水禽配额猎和沙丘鹤许可，每年 9 月 1–30 日网上申请；居民和非居民都能报（鹿配额猎每个池非居民最多 10%）。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "雉鸡配额猎许可（Pheasant Quota Hunt Permit）",
+        "nameEn": "Pheasant Quota Hunt Permit",
+        "residentFee": 26.43,
+        "nonresidentFee": 26.43,
+        "noteZh": "抽中后必须买（「regardless of attendance」），打猎时随身带；另加狩猎执照。",
+        "group": "access",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "射猎场狩猎执照（Shooting Preserve Hunting）",
+        "nameEn": "Shooting Preserve Hunting License",
+        "residentFee": 5.29,
+        "nonresidentFee": 5.29,
+        "noteZh": "只在购买时指定的那一个私人射猎场、当年执照年度有效（规则手册写「available online at fw.ky.gov only」，价格页写「Only available at permitted captive wildlife facilities」）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "KDFWR：Quota Hunts（鹿、雉鸡、水禽、沙丘鹤配额猎；9 月 1–30 日申请；「Any resident or nonresident may apply」；优先积分；「2026-27 Deer Quota Hunt Choices」表）",
+        "url": "https://fw.ky.gov/Hunt/Pages/Quota-Hunts.aspx",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "301 KAR 2:049 Small game and furbearer hunting and trapping on public areas（雉鸡配额猎和积分）",
+        "url": "https://apps.legislature.ky.gov/law/kar/titles/301/002/049/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "KDFWR：2026-27 Kentucky Hunting & Trapping Guide（Regulations Summary，2026 年 8 月–2027 年 3 月，封面 Updated December 2026，含 2026-11-05 生效的季中补充；执照价格表、居民定义、猎人教育、鹿 / 马鹿 / 熊 / 秋季火鸡 / 小型猎物 / 毛皮动物季节、CWD、公共猎区、配额猎）",
+        "url": "https://fw.ky.gov/Hunt/Documents/huntingguideentire.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "KDFWR：License and Permit Fees（居民 / 非居民价格，2026 年 1 月按 CPI 调整；Sportsman’s License 不含的项目；联邦印花说明；Special Agency Fundraising 许可）",
+        "url": "https://fw.ky.gov/Licenses/Pages/Fees.aspx",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "bobwhite-quail",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "山齿鹑分 Eastern / Western 两区（和兔同区），每天 8 只；只要狩猎执照（年度、1 天或 7 天）。现代枪鹿季开头两天（11 月 14–15 日）全州关闭。",
+    "seasonsZh": "2026–27 年：\n- **Eastern Zone**：11 月 1–13 日、11 月 16 日–2027 年 1 月 31 日\n- **Western Zone**：11 月 16 日–2027 年 2 月 10 日",
+    "bagLimitZh": "- 每天 8 只，持有 16 只",
+    "tagFees": [
+      {
+        "nameZh": "年度狩猎执照（Annual Hunting）",
+        "nameEn": "Annual Hunting License",
+        "residentFee": 28.54,
+        "nonresidentFee": 169.12,
+        "noteZh": "所有狩猎的基础执照（含免费射击场许可，购买时勾选登记）；**打鹿、马鹿、火鸡、熊必须是年度执照**，再加对应的许可（permit）——1 天 / 7 天执照「not valid for deer, elk, turkey or bear」。执照年度 3 月 1 日–次年 2 月最后一天。12–15 岁买青少年执照；12 岁以下免执照和许可（马鹿抽签申请除外）。在肯塔基有土地的非居民也要买非居民执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "1 天狩猎执照（1-Day Hunting）",
+        "nameEn": "1-Day Hunting License",
+        "residentFee": 7.4,
+        "nonresidentFee": 26.43,
+        "noteZh": "只在执照上的那一天有效；可打小型猎物、毛皮动物、候鸟和水禽（另加许可和印花），**不能用于鹿、马鹿、火鸡、熊**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 7 天狩猎执照（7-Day Hunting）",
+        "nameEn": "Nonresident 7-Day Hunting License",
+        "nonresidentFee": 68.71,
+        "noteZh": "只卖非居民；用途同 1 天执照（不能用于鹿、马鹿、火鸡、熊）。打沙丘鹤要在申请时（9 月 30 日前）就持有有效的肯塔基狩猎执照。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "small-game-zones",
+    "sources": [
+      {
+        "label": "KDFWR：2026-27 Kentucky Hunting & Trapping Guide（Regulations Summary，2026 年 8 月–2027 年 3 月，封面 Updated December 2026，含 2026-11-05 生效的季中补充；执照价格表、居民定义、猎人教育、鹿 / 马鹿 / 熊 / 秋季火鸡 / 小型猎物 / 毛皮动物季节、CWD、公共猎区、配额猎）",
+        "url": "https://fw.ky.gov/Hunt/Documents/huntingguideentire.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "ruffed-grouse",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "披肩榛鸡只在东部 53 县的 Grouse Zone 开放，每天 4 只；只要狩猎执照。",
+    "seasonsZh": "2026–27 年（Grouse Zone）：11 月 1–13 日、11 月 16 日–2027 年 2 月 28 日",
+    "bagLimitZh": "- 每天 4 只，持有 8 只",
+    "tagFees": [
+      {
+        "nameZh": "年度狩猎执照（Annual Hunting）",
+        "nameEn": "Annual Hunting License",
+        "residentFee": 28.54,
+        "nonresidentFee": 169.12,
+        "noteZh": "所有狩猎的基础执照（含免费射击场许可，购买时勾选登记）；**打鹿、马鹿、火鸡、熊必须是年度执照**，再加对应的许可（permit）——1 天 / 7 天执照「not valid for deer, elk, turkey or bear」。执照年度 3 月 1 日–次年 2 月最后一天。12–15 岁买青少年执照；12 岁以下免执照和许可（马鹿抽签申请除外）。在肯塔基有土地的非居民也要买非居民执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "1 天狩猎执照（1-Day Hunting）",
+        "nameEn": "1-Day Hunting License",
+        "residentFee": 7.4,
+        "nonresidentFee": 26.43,
+        "noteZh": "只在执照上的那一天有效；可打小型猎物、毛皮动物、候鸟和水禽（另加许可和印花），**不能用于鹿、马鹿、火鸡、熊**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 7 天狩猎执照（7-Day Hunting）",
+        "nameEn": "Nonresident 7-Day Hunting License",
+        "nonresidentFee": 68.71,
+        "noteZh": "只卖非居民；用途同 1 天执照（不能用于鹿、马鹿、火鸡、熊）。打沙丘鹤要在申请时（9 月 30 日前）就持有有效的肯塔基狩猎执照。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "grouse-zone",
+    "sources": [
+      {
+        "label": "KDFWR：2026-27 Kentucky Hunting & Trapping Guide（Regulations Summary，2026 年 8 月–2027 年 3 月，封面 Updated December 2026，含 2026-11-05 生效的季中补充；执照价格表、居民定义、猎人教育、鹿 / 马鹿 / 熊 / 秋季火鸡 / 小型猎物 / 毛皮动物季节、CWD、公共猎区、配额猎）",
+        "url": "https://fw.ky.gov/Hunt/Documents/huntingguideentire.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "301 KAR 2:122 Seasons, methods, and limits for small game（春季松鼠：5 月第三个周六–6 月第三个周日）",
+        "url": "https://apps.legislature.ky.gov/law/kar/titles/301/002/122/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  }
+]

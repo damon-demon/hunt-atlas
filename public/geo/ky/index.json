@@ -1,0 +1,1494 @@
+{
+  "mapNoteZh": "肯塔基州共 11 个地图层，全部来自肯塔基鱼类和野生动物资源部（KDFWR）ArcGIS Online 上的官方 GIS 数据，没有从 PDF 地图或图片描图。县界：120 个县（KDFWR 县界图层）。按县划分的分区都是把 KDFWR 县界按官方县名单合并而成，边界和县界完全重合：鹿分区 Zone 1–4（2026–27 年，KDFWR 鹿分区图层，与州法规 301 KAR 2:172 的县名单一致；比 2025–26 年有 30 个县改了区）；熊分区 Zone 1–3（KDFWR 熊分区图层，与 KDFWR 熊狩猎页面和 301 KAR 2:300 一致；其余 73 个县没有熊季，没有画）；马鹿区（16 个县的马鹿恢复区，区内是抽签的限额马鹿狩猎）和区外（其余 104 个县，有 Out-of-Zone 马鹿许可的猎人按鹿季规定打马鹿）；九月加拿大雁 Western / Eastern 分区（301 KAR 2:225：Hardin、Nelson、Washington、Marion、Taylor、Adair、Cumberland 这 7 个县及其以西为 Western，Bullitt 县归 Eastern；其他野鸭、雁、鹤等水禽季节全州统一）；兔和鹌鹑 Western / Eastern 分区（Western = 第 1、2 野生动物区共 29 个县，301 KAR 2:122 和 4:010）；披肩榛鸡区（53 个县，301 KAR 2:122；KDFWR 指南另说 12 月 Pennyrile 州立森林、Tradewater WMA 和 Fort Knox 也可以猎披肩榛鸡）；鹿慢性消耗病（CWD）监测区（26 个县，KDFWR 监测区县图层，与鹿狩猎页面的县名单一致）。马鹿狩猎单元 Unit 1–7 直接用 KDFWR 的马鹿狩猎单元图层（7 个单元合起来就是 16 县马鹿区；Unit 1 不开放马鹿狩猎，中签者在 Unit 2–7 里抽单元）。公共狩猎地：KDFWR 公共狩猎区图层的全部 136 处——102 个野生动物管理区（WMA）、5 个狩猎准入区、9 个有限额猎的州立公园和州立度假公园、6 个州立森林、11 处国家森林、国家野生动物保护区、国家休闲区和军事保留地（Fort Knox、Fort Campbell、Blue Grass Army Depot 等）和 3 处其他公共狩猎地（Zilpo、Twin Knobs 露营地、Otter Creek 户外休闲区），另加有水禽限额猎的 Minor Clark 和 Pfeiffer 两个鱼类孵化场；画的是整个区域边界，区内的禁猎区、只限步行区和保护区以 KDFWR 规定和现场标示为准。Cave Run Lake 禁猎雁区用的是 KDFWR 的禁止猎雁图层（法规用 KY 801、1274、36、211、US 60 和 KY 826 围成的区块描述），区内丹尼尔·布恩国家森林的土地和水面禁止猎雁。没有画：Ballard Zone（Ballard 县西北部的水禽规则区，法规只用道路和城市边界描述，KDFWR 没有 GIS 图层）、Laurel River Lake 的禁猎雁区（按现场标示）、Lincoln 县私人合作鸽场，以及马鹿 Regulated Area 私人合作地块（在第二轮单元抽签里分配；KDFWR 只公布各地块每年的收获数，不公布许可和猎人数）。为了加载快做了简化：只删减多余的点，相邻县和分区共用的边界简化后仍完全重合，边界最多偏离约 36 米；公共狩猎地里不到约 0.1 公顷的零星小块和不到约 0.4 公顷的小洞省略，沿湖岸的狭长地块形状略有变化。边界以 KDFWR 的规定和现场标示为准。",
+  "center": [
+    37.8,
+    -85.7
+  ],
+  "zoom": 7,
+  "layers": [
+    {
+      "layer": "counties",
+      "nameZh": "县界（120 个县：按县的规则、CWD 监测区县、私人合作鸽场等）",
+      "file": "counties.geojson",
+      "source": {
+        "label": "KDFWR ArcGIS Online, \"County Boundary Polygons\" (120 counties, last edited 2026-06-10; the county layer of the KDFWR \"Elk Hunting Areas Web Map\")",
+        "url": "https://services5.arcgis.com/RMHPuOW5MJ6iyTV6/arcgis/rest/services/County_Boundary_Polygons/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "KDFWR \"Elk Hunting Areas Web Map\" (item e02a0f51834a48858b83a65f98215210; used by the \"Elk Hunting Areas Experience\" app cde2a87ea6cc4430a312f80bda897de7 linked from ElkHuntingInfo.aspx)",
+          "url": "https://www.arcgis.com/sharing/rest/content/items/e02a0f51834a48858b83a65f98215210/data?f=json",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "adair",
+          "name": "Adair County"
+        },
+        {
+          "zoneId": "allen",
+          "name": "Allen County"
+        },
+        {
+          "zoneId": "anderson",
+          "name": "Anderson County"
+        },
+        {
+          "zoneId": "ballard",
+          "name": "Ballard County"
+        },
+        {
+          "zoneId": "barren",
+          "name": "Barren County"
+        },
+        {
+          "zoneId": "bath",
+          "name": "Bath County"
+        },
+        {
+          "zoneId": "bell",
+          "name": "Bell County"
+        },
+        {
+          "zoneId": "boone",
+          "name": "Boone County"
+        },
+        {
+          "zoneId": "bourbon",
+          "name": "Bourbon County"
+        },
+        {
+          "zoneId": "boyd",
+          "name": "Boyd County"
+        },
+        {
+          "zoneId": "boyle",
+          "name": "Boyle County"
+        },
+        {
+          "zoneId": "bracken",
+          "name": "Bracken County"
+        },
+        {
+          "zoneId": "breathitt",
+          "name": "Breathitt County"
+        },
+        {
+          "zoneId": "breckinridge",
+          "name": "Breckinridge County"
+        },
+        {
+          "zoneId": "bullitt",
+          "name": "Bullitt County"
+        },
+        {
+          "zoneId": "butler",
+          "name": "Butler County"
+        },
+        {
+          "zoneId": "caldwell",
+          "name": "Caldwell County"
+        },
+        {
+          "zoneId": "calloway",
+          "name": "Calloway County"
+        },
+        {
+          "zoneId": "campbell",
+          "name": "Campbell County"
+        },
+        {
+          "zoneId": "carlisle",
+          "name": "Carlisle County"
+        },
+        {
+          "zoneId": "carroll",
+          "name": "Carroll County"
+        },
+        {
+          "zoneId": "carter",
+          "name": "Carter County"
+        },
+        {
+          "zoneId": "casey",
+          "name": "Casey County"
+        },
+        {
+          "zoneId": "christian",
+          "name": "Christian County"
+        },
+        {
+          "zoneId": "clark",
+          "name": "Clark County"
+        },
+        {
+          "zoneId": "clay",
+          "name": "Clay County"
+        },
+        {
+          "zoneId": "clinton",
+          "name": "Clinton County"
+        },
+        {
+          "zoneId": "crittenden",
+          "name": "Crittenden County"
+        },
+        {
+          "zoneId": "cumberland",
+          "name": "Cumberland County"
+        },
+        {
+          "zoneId": "daviess",
+          "name": "Daviess County"
+        },
+        {
+          "zoneId": "edmonson",
+          "name": "Edmonson County"
+        },
+        {
+          "zoneId": "elliott",
+          "name": "Elliott County"
+        },
+        {
+          "zoneId": "estill",
+          "name": "Estill County"
+        },
+        {
+          "zoneId": "fayette",
+          "name": "Fayette County"
+        },
+        {
+          "zoneId": "fleming",
+          "name": "Fleming County"
+        },
+        {
+          "zoneId": "floyd",
+          "name": "Floyd County"
+        },
+        {
+          "zoneId": "franklin",
+          "name": "Franklin County"
+        },
+        {
+          "zoneId": "fulton",
+          "name": "Fulton County"
+        },
+        {
+          "zoneId": "gallatin",
+          "name": "Gallatin County"
+        },
+        {
+          "zoneId": "garrard",
+          "name": "Garrard County"
+        },
+        {
+          "zoneId": "grant",
+          "name": "Grant County"
+        },
+        {
+          "zoneId": "graves",
+          "name": "Graves County"
+        },
+        {
+          "zoneId": "grayson",
+          "name": "Grayson County"
+        },
+        {
+          "zoneId": "green",
+          "name": "Green County"
+        },
+        {
+          "zoneId": "greenup",
+          "name": "Greenup County"
+        },
+        {
+          "zoneId": "hancock",
+          "name": "Hancock County"
+        },
+        {
+          "zoneId": "hardin",
+          "name": "Hardin County"
+        },
+        {
+          "zoneId": "harlan",
+          "name": "Harlan County"
+        },
+        {
+          "zoneId": "harrison",
+          "name": "Harrison County"
+        },
+        {
+          "zoneId": "hart",
+          "name": "Hart County"
+        },
+        {
+          "zoneId": "henderson",
+          "name": "Henderson County"
+        },
+        {
+          "zoneId": "henry",
+          "name": "Henry County"
+        },
+        {
+          "zoneId": "hickman",
+          "name": "Hickman County"
+        },
+        {
+          "zoneId": "hopkins",
+          "name": "Hopkins County"
+        },
+        {
+          "zoneId": "jackson",
+          "name": "Jackson County"
+        },
+        {
+          "zoneId": "jefferson",
+          "name": "Jefferson County"
+        },
+        {
+          "zoneId": "jessamine",
+          "name": "Jessamine County"
+        },
+        {
+          "zoneId": "johnson",
+          "name": "Johnson County"
+        },
+        {
+          "zoneId": "kenton",
+          "name": "Kenton County"
+        },
+        {
+          "zoneId": "knott",
+          "name": "Knott County"
+        },
+        {
+          "zoneId": "knox",
+          "name": "Knox County"
+        },
+        {
+          "zoneId": "larue",
+          "name": "Larue County"
+        },
+        {
+          "zoneId": "laurel",
+          "name": "Laurel County"
+        },
+        {
+          "zoneId": "lawrence",
+          "name": "Lawrence County"
+        },
+        {
+          "zoneId": "lee",
+          "name": "Lee County"
+        },
+        {
+          "zoneId": "leslie",
+          "name": "Leslie County"
+        },
+        {
+          "zoneId": "letcher",
+          "name": "Letcher County"
+        },
+        {
+          "zoneId": "lewis",
+          "name": "Lewis County"
+        },
+        {
+          "zoneId": "lincoln",
+          "name": "Lincoln County"
+        },
+        {
+          "zoneId": "livingston",
+          "name": "Livingston County"
+        },
+        {
+          "zoneId": "logan",
+          "name": "Logan County"
+        },
+        {
+          "zoneId": "lyon",
+          "name": "Lyon County"
+        },
+        {
+          "zoneId": "madison",
+          "name": "Madison County"
+        },
+        {
+          "zoneId": "magoffin",
+          "name": "Magoffin County"
+        },
+        {
+          "zoneId": "marion",
+          "name": "Marion County"
+        },
+        {
+          "zoneId": "marshall",
+          "name": "Marshall County"
+        },
+        {
+          "zoneId": "martin",
+          "name": "Martin County"
+        },
+        {
+          "zoneId": "mason",
+          "name": "Mason County"
+        },
+        {
+          "zoneId": "mccracken",
+          "name": "McCracken County"
+        },
+        {
+          "zoneId": "mccreary",
+          "name": "McCreary County"
+        },
+        {
+          "zoneId": "mclean",
+          "name": "McLean County"
+        },
+        {
+          "zoneId": "meade",
+          "name": "Meade County"
+        },
+        {
+          "zoneId": "menifee",
+          "name": "Menifee County"
+        },
+        {
+          "zoneId": "mercer",
+          "name": "Mercer County"
+        },
+        {
+          "zoneId": "metcalfe",
+          "name": "Metcalfe County"
+        },
+        {
+          "zoneId": "monroe",
+          "name": "Monroe County"
+        },
+        {
+          "zoneId": "montgomery",
+          "name": "Montgomery County"
+        },
+        {
+          "zoneId": "morgan",
+          "name": "Morgan County"
+        },
+        {
+          "zoneId": "muhlenberg",
+          "name": "Muhlenberg County"
+        },
+        {
+          "zoneId": "nelson",
+          "name": "Nelson County"
+        },
+        {
+          "zoneId": "nicholas",
+          "name": "Nicholas County"
+        },
+        {
+          "zoneId": "ohio",
+          "name": "Ohio County"
+        },
+        {
+          "zoneId": "oldham",
+          "name": "Oldham County"
+        },
+        {
+          "zoneId": "owen",
+          "name": "Owen County"
+        },
+        {
+          "zoneId": "owsley",
+          "name": "Owsley County"
+        },
+        {
+          "zoneId": "pendleton",
+          "name": "Pendleton County"
+        },
+        {
+          "zoneId": "perry",
+          "name": "Perry County"
+        },
+        {
+          "zoneId": "pike",
+          "name": "Pike County"
+        },
+        {
+          "zoneId": "powell",
+          "name": "Powell County"
+        },
+        {
+          "zoneId": "pulaski",
+          "name": "Pulaski County"
+        },
+        {
+          "zoneId": "robertson",
+          "name": "Robertson County"
+        },
+        {
+          "zoneId": "rockcastle",
+          "name": "Rockcastle County"
+        },
+        {
+          "zoneId": "rowan",
+          "name": "Rowan County"
+        },
+        {
+          "zoneId": "russell",
+          "name": "Russell County"
+        },
+        {
+          "zoneId": "scott",
+          "name": "Scott County"
+        },
+        {
+          "zoneId": "shelby",
+          "name": "Shelby County"
+        },
+        {
+          "zoneId": "simpson",
+          "name": "Simpson County"
+        },
+        {
+          "zoneId": "spencer",
+          "name": "Spencer County"
+        },
+        {
+          "zoneId": "taylor",
+          "name": "Taylor County"
+        },
+        {
+          "zoneId": "todd",
+          "name": "Todd County"
+        },
+        {
+          "zoneId": "trigg",
+          "name": "Trigg County"
+        },
+        {
+          "zoneId": "trimble",
+          "name": "Trimble County"
+        },
+        {
+          "zoneId": "union",
+          "name": "Union County"
+        },
+        {
+          "zoneId": "warren",
+          "name": "Warren County"
+        },
+        {
+          "zoneId": "washington",
+          "name": "Washington County"
+        },
+        {
+          "zoneId": "wayne",
+          "name": "Wayne County"
+        },
+        {
+          "zoneId": "webster",
+          "name": "Webster County"
+        },
+        {
+          "zoneId": "whitley",
+          "name": "Whitley County"
+        },
+        {
+          "zoneId": "wolfe",
+          "name": "Wolfe County"
+        },
+        {
+          "zoneId": "woodford",
+          "name": "Woodford County"
+        }
+      ]
+    },
+    {
+      "layer": "deer-zones",
+      "nameZh": "鹿分区（Zone 1–4，2026–27 年，按县划分；各区的无角鹿限额不同）",
+      "file": "deer-zones.geojson",
+      "source": {
+        "label": "KDFWR ArcGIS Online, \"Deer Zones\" / Annual_Deer_Mgt_Zones (layer \"Current Years Deer Zone\", 120 counties, field CurrentZone = DZ202627, last edited 2026-09-10)",
+        "url": "https://services5.arcgis.com/RMHPuOW5MJ6iyTV6/arcgis/rest/services/Deer_Zone/FeatureServer/1",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "301 KAR 2:172, Deer hunting seasons, zones, and requirements (Section 4: \"There shall be four (4) deer hunting zones in Kentucky.\" with the county list of each zone)",
+          "url": "https://apps.legislature.ky.gov/law/kar/titles/301/002/172/",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "KDFWR, Kentucky Hunting & Trapping Guide, August 2026 - March 2027 (deer zone map, bear zones, elk zone, rabbit and quail zones, Grouse Zone)",
+          "url": "https://fw.ky.gov/Hunt/Documents/huntingguideentire.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "KDFWR ArcGIS Online, \"County Boundary Polygons\" (120 counties, last edited 2026-06-10; the county layer of the KDFWR \"Elk Hunting Areas Web Map\")",
+          "url": "https://services5.arcgis.com/RMHPuOW5MJ6iyTV6/arcgis/rest/services/County_Boundary_Polygons/FeatureServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Deer Zone 1 (68 counties)"
+        },
+        {
+          "zoneId": "2",
+          "name": "Deer Zone 2 (24 counties)"
+        },
+        {
+          "zoneId": "3",
+          "name": "Deer Zone 3 (13 counties)"
+        },
+        {
+          "zoneId": "4",
+          "name": "Deer Zone 4 (15 counties)"
+        }
+      ]
+    },
+    {
+      "layer": "bear-zones",
+      "nameZh": "熊分区（Zone 1–3，按县划分；其余县没有熊季）",
+      "file": "bear-zones.geojson",
+      "source": {
+        "label": "KDFWR ArcGIS Online, \"Bear Zone\" (KDFWR administrative boundaries by county, field BearZone 1 / 2 / 3 / No, last edited 2026-09-10)",
+        "url": "https://services5.arcgis.com/RMHPuOW5MJ6iyTV6/arcgis/rest/services/Bear_Zone/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "KDFWR, Black Bear Hunting (2026 seasons by Bear Zone One, Two and Three with \"Counties in Zone: ...\")",
+          "url": "https://fw.ky.gov/Hunt/Pages/Bear-Hunting.aspx",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "301 KAR 2:300, Black bear seasons and requirements (\"Bear Zone 1\" means Bell, Harlan, Letcher, and McCreary Counties; Zones 2 and 3 by county)",
+          "url": "https://apps.legislature.ky.gov/law/kar/titles/301/002/300/",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "KDFWR ArcGIS Online, \"County Boundary Polygons\" (120 counties, last edited 2026-06-10; the county layer of the KDFWR \"Elk Hunting Areas Web Map\")",
+          "url": "https://services5.arcgis.com/RMHPuOW5MJ6iyTV6/arcgis/rest/services/County_Boundary_Polygons/FeatureServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Bear Zone 1 (Bell, Harlan, Letcher and McCreary counties)"
+        },
+        {
+          "zoneId": "2",
+          "name": "Bear Zone 2 (41 counties)"
+        },
+        {
+          "zoneId": "3",
+          "name": "Bear Zone 3 (Clinton and Wayne counties)"
+        }
+      ]
+    },
+    {
+      "layer": "elk-hunting-units",
+      "nameZh": "马鹿狩猎单元（Elk Hunting Unit 1–7；Unit 1 不开放马鹿狩猎，中签者在 Unit 2–7 里抽单元）",
+      "file": "elk-hunting-units.geojson",
+      "source": {
+        "label": "KDFWR ArcGIS Online, \"Elk Hunting Units\" (7 units of the Elk Management Zone, Use_ = \"No Hunting\" for Unit 1, last edited 2026-02-11; layer of the KDFWR \"Elk Hunting Areas Web Map\" behind the Elk Hunting Areas Experience app)",
+        "url": "https://services5.arcgis.com/RMHPuOW5MJ6iyTV6/arcgis/rest/services/Elk_Hunting_Units/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "KDFWR \"Elk Hunting Areas Web Map\" (item e02a0f51834a48858b83a65f98215210; used by the \"Elk Hunting Areas Experience\" app cde2a87ea6cc4430a312f80bda897de7 linked from ElkHuntingInfo.aspx)",
+          "url": "https://www.arcgis.com/sharing/rest/content/items/e02a0f51834a48858b83a65f98215210/data?f=json",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "KDFWR, Elk Hunting Info (\"The Kentucky Elk Management Zone is divided into 7 Elk Hunting Units (EHU), 6 open for elk hunting.\"; Max Number of Hunters per Hunt Unit (2026) for Units 2-7)",
+          "url": "https://fw.ky.gov/Hunt/Pages/ElkHuntingInfo.aspx",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Elk Hunting Unit 1 (no elk hunting)"
+        },
+        {
+          "zoneId": "2",
+          "name": "Elk Hunting Unit 2"
+        },
+        {
+          "zoneId": "3",
+          "name": "Elk Hunting Unit 3"
+        },
+        {
+          "zoneId": "4",
+          "name": "Elk Hunting Unit 4"
+        },
+        {
+          "zoneId": "5",
+          "name": "Elk Hunting Unit 5"
+        },
+        {
+          "zoneId": "6",
+          "name": "Elk Hunting Unit 6"
+        },
+        {
+          "zoneId": "7",
+          "name": "Elk Hunting Unit 7"
+        }
+      ]
+    },
+    {
+      "layer": "elk-zones",
+      "nameZh": "马鹿区（16 个县的马鹿恢复区：抽签马鹿许可；区外：Out-of-Zone 马鹿许可，按鹿季规定打）",
+      "file": "elk-zones.geojson",
+      "source": {
+        "label": "KDFWR ArcGIS Online, \"County Boundary Polygons\" (120 counties, last edited 2026-06-10; the county layer of the KDFWR \"Elk Hunting Areas Web Map\")",
+        "url": "https://services5.arcgis.com/RMHPuOW5MJ6iyTV6/arcgis/rest/services/County_Boundary_Polygons/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "KDFWR, Elk Hunting Regulations (\"The elk zone includes the following 16 counties: Bell, Breathitt, Clay, Floyd, Harlan, Johnson, Knott, Knox, Leslie, Letcher, Magoffin, Martin, McCreary, Perry, Pike and Whitley.\"; Out-of-Zone Elk Permit)",
+          "url": "https://fw.ky.gov/Hunt/Pages/Elk-Hunting-Regs.aspx",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "301 KAR 2:132, Elk hunting seasons, permits, zones, and requirements (\"Restoration zone\" = 16 counties; \"Out-of-zone\" means all counties not included in the restoration zone.)",
+          "url": "https://apps.legislature.ky.gov/law/kar/titles/301/002/132/",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "KDFWR ArcGIS Online, \"Elk Hunting Units\" (7 units of the Elk Management Zone, Use_ = \"No Hunting\" for Unit 1, last edited 2026-02-11; layer of the KDFWR \"Elk Hunting Areas Web Map\" behind the Elk Hunting Areas Experience app)",
+          "url": "https://services5.arcgis.com/RMHPuOW5MJ6iyTV6/arcgis/rest/services/Elk_Hunting_Units/FeatureServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "elk-zone",
+          "name": "Elk Restoration Zone (16 counties)"
+        },
+        {
+          "zoneId": "out-of-zone",
+          "name": "Out of Zone (outside the elk restoration zone) (104 counties)"
+        }
+      ]
+    },
+    {
+      "layer": "wmas",
+      "nameZh": "公共狩猎地（KDFWR 公共狩猎区：野生动物管理区 WMA、狩猎准入区、州立公园、州立森林、国家森林、国家野生动物保护区、LBL、军事保留地，及两处有水禽限额猎的鱼类孵化场）",
+      "file": "wmas.geojson",
+      "source": {
+        "label": "KDFWR ArcGIS Online, public_hunting_areas_service layer 3 \"Public Hunting Areas\" (136 areas: WMAs, hunter access areas, outdoor recreation area, state parks, state forests, national forests, national wildlife refuges, LBL, military reservations; field AREANAME; last edited 2026-11-30)",
+        "url": "https://services5.arcgis.com/RMHPuOW5MJ6iyTV6/arcgis/rest/services/public_hunting_areas_service/FeatureServer/3",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "KDFWR ArcGIS Online, \"KDFWR Other properties\" layer 1 \"KDFWR boundary\" (Type = Fish Hatchery: Minor Clark Fish Hatchery, Peter W. Pfeiffer Fish Hatchery)",
+          "url": "https://services5.arcgis.com/RMHPuOW5MJ6iyTV6/arcgis/rest/services/KDFWR_Other_properties/FeatureServer/1",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "KDFWR, Quota Hunts (deer, dove, waterfowl, sandhill crane and pheasant quota hunts; \"2026-27 Deer Quota Hunt Choices\" table with the hunt areas)",
+          "url": "https://fw.ky.gov/Hunt/Pages/Quota-Hunts.aspx",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "KDFWR, Waterfowl Quota Hunts (blind drawings on Barkley Lake, Barren River Lake, Doug Travis and Green River Lake; quota hunt WMAs Ballard, Sloughs)",
+          "url": "https://fw.ky.gov/Hunt/Pages/Waterfowl-Quota-Hunts.aspx",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "asher-hunting-access-area",
+          "name": "Asher Hunting Access Area (Bell, Harlan and Knox counties)"
+        },
+        {
+          "zoneId": "ballard-wma",
+          "name": "Ballard WMA (Ballard County)"
+        },
+        {
+          "zoneId": "barren-river-lake-wma",
+          "name": "Barren River Lake WMA (Allen and Barren counties)"
+        },
+        {
+          "zoneId": "beaver-creek-wma",
+          "name": "Beaver Creek WMA (McCreary and Pulaski counties)"
+        },
+        {
+          "zoneId": "beechy-creek-wma",
+          "name": "Beechy Creek WMA (Calloway County)"
+        },
+        {
+          "zoneId": "betterment-wildlife-hunting-access-area",
+          "name": "Betterment Wildlife Hunting Access Area (5 counties)"
+        },
+        {
+          "zoneId": "big-rivers-wma-and-state-forest",
+          "name": "Big Rivers WMA and State Forest (Crittenden and Union counties)"
+        },
+        {
+          "zoneId": "big-south-fork-national-river-and-recreation-area",
+          "name": "Big South Fork National River and Recreation Area (McCreary County)"
+        },
+        {
+          "zoneId": "blackford-oaks-wma",
+          "name": "Blackford Oaks WMA (Crittenden and Webster counties)"
+        },
+        {
+          "zoneId": "blue-grass-army-depot",
+          "name": "Blue Grass Army Depot (Madison County)"
+        },
+        {
+          "zoneId": "boatwright-wma",
+          "name": "Boatwright WMA (Ballard County)"
+        },
+        {
+          "zoneId": "boone-forestlands-wma",
+          "name": "Boone Forestlands WMA (Bell, Clay, Harlan and Leslie counties)"
+        },
+        {
+          "zoneId": "buck-creek-wma",
+          "name": "Buck Creek WMA (Pulaski County)"
+        },
+        {
+          "zoneId": "buckhorn-lake-wma",
+          "name": "Buckhorn Lake WMA (Leslie and Perry counties)"
+        },
+        {
+          "zoneId": "burchell-beech-creek-wma",
+          "name": "Burchell-Beech Creek WMA (Clay County)"
+        },
+        {
+          "zoneId": "cane-creek-wma",
+          "name": "Cane Creek WMA (Laurel and Pulaski counties)"
+        },
+        {
+          "zoneId": "carr-creek-lake-wma",
+          "name": "Carr Creek Lake WMA (Knott County)"
+        },
+        {
+          "zoneId": "cedar-creek-lake-wma",
+          "name": "Cedar Creek Lake WMA (Lincoln County)"
+        },
+        {
+          "zoneId": "clarks-river-national-wildlife-refuge",
+          "name": "Clarks River National Wildlife Refuge (Graves, Marshall and McCracken counties)"
+        },
+        {
+          "zoneId": "clay-wma",
+          "name": "Clay WMA (Bath, Fleming and Nicholas counties)"
+        },
+        {
+          "zoneId": "clear-creek-wma",
+          "name": "Clear Creek WMA (Hopkins County)"
+        },
+        {
+          "zoneId": "coil-estate-wma",
+          "name": "Coil Estate WMA (Ballard and Carlisle counties)"
+        },
+        {
+          "zoneId": "continental-hunting-access-area",
+          "name": "Continental Hunting Access Area (Floyd, Letcher and Pike counties)"
+        },
+        {
+          "zoneId": "cranks-creek-wma",
+          "name": "Cranks Creek WMA (Harlan County)"
+        },
+        {
+          "zoneId": "cumberland-forest-wma",
+          "name": "Cumberland Forest WMA (5 counties)"
+        },
+        {
+          "zoneId": "curtis-gates-lloyd-wma",
+          "name": "Curtis Gates Lloyd WMA (Grant County)"
+        },
+        {
+          "zoneId": "dale-hollow-lake-state-resort-park",
+          "name": "Dale Hollow Lake State Resort Park (Clinton and Cumberland counties)"
+        },
+        {
+          "zoneId": "dale-hollow-lake-wma",
+          "name": "Dale Hollow Lake WMA (Clinton and Cumberland counties)"
+        },
+        {
+          "zoneId": "daniel-boone-national-forest",
+          "name": "Daniel Boone National Forest (26 counties)"
+        },
+        {
+          "zoneId": "decker-wma",
+          "name": "Decker WMA (Boone County)"
+        },
+        {
+          "zoneId": "dennis-gray-wma",
+          "name": "Dennis-Gray WMA (Adair County)"
+        },
+        {
+          "zoneId": "dewey-lake-wma",
+          "name": "Dewey Lake WMA (Floyd and Pike counties)"
+        },
+        {
+          "zoneId": "dix-river-wma",
+          "name": "Dix River WMA (Lincoln County)"
+        },
+        {
+          "zoneId": "doug-travis-wma",
+          "name": "Doug Travis WMA (Carlisle and Hickman counties)"
+        },
+        {
+          "zoneId": "dr-james-r-rich-wma",
+          "name": "Dr. James R. Rich WMA (Owen County)"
+        },
+        {
+          "zoneId": "dr-norman-and-martha-adair-wma",
+          "name": "Dr. Norman and Martha Adair WMA (Boone County)"
+        },
+        {
+          "zoneId": "ed-mabry-laurel-gorge-wma",
+          "name": "Ed Mabry - Laurel Gorge WMA (Elliott County)"
+        },
+        {
+          "zoneId": "elk-forest-wma",
+          "name": "Elk Forest WMA (5 counties)"
+        },
+        {
+          "zoneId": "elk-horn-coal-hunting-access-area",
+          "name": "Elk Horn Coal Hunting Access Area (Floyd, Knott, Letcher and Pike counties)"
+        },
+        {
+          "zoneId": "ferguson-creek-wma",
+          "name": "Ferguson Creek WMA (Livingston County)"
+        },
+        {
+          "zoneId": "fishtrap-lake-wma",
+          "name": "Fishtrap Lake WMA (Pike County)"
+        },
+        {
+          "zoneId": "fleming-wma",
+          "name": "Fleming WMA (Fleming County)"
+        },
+        {
+          "zoneId": "fort-campbell-military-reservation",
+          "name": "Fort Campbell Military Reservation (Christian and Trigg counties)"
+        },
+        {
+          "zoneId": "fort-knox-military-reservation",
+          "name": "Fort Knox Military Reservation (Bullitt, Hardin and Meade counties)"
+        },
+        {
+          "zoneId": "fortner-davis-wma",
+          "name": "Fortner-Davis WMA (Bell County)"
+        },
+        {
+          "zoneId": "gabbard-branch-wma",
+          "name": "Gabbard Branch WMA (Butler County)"
+        },
+        {
+          "zoneId": "grayson-lake-wma",
+          "name": "Grayson Lake WMA (Carter and Elliott counties)"
+        },
+        {
+          "zoneId": "green-river-lake-state-park",
+          "name": "Green River Lake State Park (Taylor County)"
+        },
+        {
+          "zoneId": "green-river-lake-wma",
+          "name": "Green River Lake WMA (Adair and Taylor counties)"
+        },
+        {
+          "zoneId": "green-river-state-forest",
+          "name": "Green River State Forest (Henderson County)"
+        },
+        {
+          "zoneId": "greenbo-lake-state-resort-park",
+          "name": "Greenbo Lake State Resort Park (Greenup County)"
+        },
+        {
+          "zoneId": "griffith-woods-wma",
+          "name": "Griffith Woods WMA (Harrison County)"
+        },
+        {
+          "zoneId": "harris-dickerson-wma",
+          "name": "Harris-Dickerson WMA (Hopkins and Muhlenberg counties)"
+        },
+        {
+          "zoneId": "hensley-pine-mountain-wma",
+          "name": "Hensley-Pine Mountain WMA (Harlan and Letcher counties)"
+        },
+        {
+          "zoneId": "hidden-valley-training-area",
+          "name": "Hidden Valley Training Area (Clark and Powell counties)"
+        },
+        {
+          "zoneId": "higginson-henry-wma",
+          "name": "Higginson-Henry WMA (Union County)"
+        },
+        {
+          "zoneId": "horse-mill-branch-wma",
+          "name": "Horse Mill Branch WMA (Morgan County)"
+        },
+        {
+          "zoneId": "hoskins-wma",
+          "name": "Hoskins WMA (Harlan and Leslie counties)"
+        },
+        {
+          "zoneId": "jefferson-national-forest",
+          "name": "Jefferson National Forest (Letcher and Pike counties)"
+        },
+        {
+          "zoneId": "jenny-wiley-state-resort-park",
+          "name": "Jenny Wiley State Resort Park (Floyd County)"
+        },
+        {
+          "zoneId": "john-a-kleber-wma",
+          "name": "John A. Kleber WMA (Franklin, Owen and Scott counties)"
+        },
+        {
+          "zoneId": "john-c-williams-wma",
+          "name": "John C. Williams WMA (Hardin and Nelson counties)"
+        },
+        {
+          "zoneId": "jones-keeney-wma",
+          "name": "Jones-Keeney WMA (Caldwell County)"
+        },
+        {
+          "zoneId": "kaler-bottoms-wma",
+          "name": "Kaler Bottoms WMA (Graves County)"
+        },
+        {
+          "zoneId": "kenlake-state-resort-park",
+          "name": "Kenlake State Resort Park (Calloway and Marshall counties)"
+        },
+        {
+          "zoneId": "kentenia-state-forest",
+          "name": "Kentenia State Forest (Harlan County)"
+        },
+        {
+          "zoneId": "kentucky-lake-wma",
+          "name": "Kentucky Lake WMA (Calloway and Marshall counties)"
+        },
+        {
+          "zoneId": "kentucky-ridge-forest-wma",
+          "name": "Kentucky Ridge Forest WMA (Bell County)"
+        },
+        {
+          "zoneId": "kentucky-ridge-state-forest",
+          "name": "Kentucky Ridge State Forest (Bell County)"
+        },
+        {
+          "zoneId": "kentucky-river-wma",
+          "name": "Kentucky River WMA (Henry and Owen counties)"
+        },
+        {
+          "zoneId": "kincaid-lake-state-park",
+          "name": "Kincaid Lake State Park (Pendleton County)"
+        },
+        {
+          "zoneId": "knobs-state-forest",
+          "name": "Knobs State Forest (Bullitt County)"
+        },
+        {
+          "zoneId": "knobs-state-forest-and-wma",
+          "name": "Knobs State Forest and WMA (Bullitt County)"
+        },
+        {
+          "zoneId": "l-b-davison-wma",
+          "name": "L. B. Davison WMA (Ohio County)"
+        },
+        {
+          "zoneId": "lake-barkley-state-resort-park",
+          "name": "Lake Barkley State Resort Park (Trigg County)"
+        },
+        {
+          "zoneId": "lake-barkley-wma",
+          "name": "Lake Barkley WMA (Lyon and Trigg counties)"
+        },
+        {
+          "zoneId": "lake-cumberland-wma",
+          "name": "Lake Cumberland WMA (5 counties)"
+        },
+        {
+          "zoneId": "land-between-the-lakes-national-recreation-area",
+          "name": "Land Between The Lakes National Recreation Area (Lyon and Trigg counties)"
+        },
+        {
+          "zoneId": "lee-k-nelson-wma",
+          "name": "Lee K. Nelson WMA (Webster County)"
+        },
+        {
+          "zoneId": "legacy-wma",
+          "name": "Legacy WMA (Floyd, Martin and Pike counties)"
+        },
+        {
+          "zoneId": "little-sexton-creek-wma",
+          "name": "Little Sexton Creek WMA (Clay, Jackson and Owsley counties)"
+        },
+        {
+          "zoneId": "livingston-county-wma-and-state-natural-area",
+          "name": "Livingston County WMA and State Natural Area (Livingston County)"
+        },
+        {
+          "zoneId": "marion-county-wma-and-state-forest",
+          "name": "Marion County WMA and State Forest (Marion County)"
+        },
+        {
+          "zoneId": "marrowbone-state-forest-and-wma",
+          "name": "Marrowbone State Forest and WMA (Cumberland and Metcalfe counties)"
+        },
+        {
+          "zoneId": "martins-fork-lake-wma",
+          "name": "Martins Fork Lake WMA (Harlan County)"
+        },
+        {
+          "zoneId": "martins-fork-wma-and-state-natural-area",
+          "name": "Martins Fork WMA and State Natural Area (Harlan County)"
+        },
+        {
+          "zoneId": "meadow-creek-wma",
+          "name": "Meadow Creek WMA (Wayne County)"
+        },
+        {
+          "zoneId": "mill-creek-wma",
+          "name": "Mill Creek WMA (Jackson County)"
+        },
+        {
+          "zoneId": "miller-welch-central-kentucky-wma",
+          "name": "Miller Welch-Central Kentucky WMA (Madison County)"
+        },
+        {
+          "zoneId": "minor-clark-fish-hatchery",
+          "name": "Minor Clark Fish Hatchery (Rowan County)"
+        },
+        {
+          "zoneId": "mud-camp-creek-wma",
+          "name": "Mud Camp Creek WMA (Cumberland County)"
+        },
+        {
+          "zoneId": "mullins-wma",
+          "name": "Mullins WMA (Grant and Kenton counties)"
+        },
+        {
+          "zoneId": "nolin-river-lake-wma",
+          "name": "Nolin River Lake WMA (Edmonson, Grayson and Hart counties)"
+        },
+        {
+          "zoneId": "obion-creek-wma",
+          "name": "Obion Creek WMA (Carlisle, Fulton and Hickman counties)"
+        },
+        {
+          "zoneId": "ohio-river-islands-national-wildlife-refuge",
+          "name": "Ohio River Islands National Wildlife Refuge (Lewis County)"
+        },
+        {
+          "zoneId": "ohio-river-islands-wma",
+          "name": "Ohio River Islands WMA (Livingston County)"
+        },
+        {
+          "zoneId": "old-trace-creek-wma",
+          "name": "Old Trace Creek WMA (Lewis County)"
+        },
+        {
+          "zoneId": "otter-creek-outdoor-recreation-area",
+          "name": "Otter Creek Outdoor Recreation Area (Meade County)"
+        },
+        {
+          "zoneId": "paintsville-lake-wma",
+          "name": "Paintsville Lake WMA (Johnson and Morgan counties)"
+        },
+        {
+          "zoneId": "paul-van-booven-wma",
+          "name": "Paul Van Booven WMA (Breathitt and Perry counties)"
+        },
+        {
+          "zoneId": "peabody-wma",
+          "name": "Peabody WMA (Hopkins, Muhlenberg and Ohio counties)"
+        },
+        {
+          "zoneId": "pennyrile-state-forest",
+          "name": "Pennyrile State Forest (Caldwell and Christian counties)"
+        },
+        {
+          "zoneId": "peter-w-pfeiffer-fish-hatchery",
+          "name": "Peter W. Pfeiffer Fish Hatchery (Franklin County)"
+        },
+        {
+          "zoneId": "ping-sinking-valley-wma",
+          "name": "Ping-Sinking Valley WMA (Pulaski County)"
+        },
+        {
+          "zoneId": "pioneer-weapons-wma",
+          "name": "Pioneer Weapons WMA (Bath and Menifee counties)"
+        },
+        {
+          "zoneId": "pocahontas-wma",
+          "name": "Pocahontas WMA (5 counties)"
+        },
+        {
+          "zoneId": "r-f-tarter-wma",
+          "name": "R. F. Tarter WMA (Adair and Russell counties)"
+        },
+        {
+          "zoneId": "redbird-wma",
+          "name": "Redbird WMA (Clay and Leslie counties)"
+        },
+        {
+          "zoneId": "reelfoot-national-wildlife-refuge",
+          "name": "Reelfoot National Wildlife Refuge (Fulton County)"
+        },
+        {
+          "zoneId": "rh-group-wma",
+          "name": "RH Group WMA (7 counties)"
+        },
+        {
+          "zoneId": "robinson-forest-wma",
+          "name": "Robinson Forest WMA (Breathitt and Perry counties)"
+        },
+        {
+          "zoneId": "rockcastle-river-wma",
+          "name": "Rockcastle River WMA (Pulaski County)"
+        },
+        {
+          "zoneId": "rolling-fork-wma",
+          "name": "Rolling Fork WMA (Larue and Nelson counties)"
+        },
+        {
+          "zoneId": "ross-creek-wma",
+          "name": "Ross Creek WMA (Estill and Lee counties)"
+        },
+        {
+          "zoneId": "rough-river-lake-wma",
+          "name": "Rough River Lake WMA (Breckinridge, Grayson and Hardin counties)"
+        },
+        {
+          "zoneId": "shillalah-creek-wma",
+          "name": "Shillalah Creek WMA (Bell and Harlan counties)"
+        },
+        {
+          "zoneId": "simon-kenton-wma",
+          "name": "Simon Kenton WMA (Mason County)"
+        },
+        {
+          "zoneId": "sloughs-wma",
+          "name": "Sloughs WMA (Henderson and Union counties)"
+        },
+        {
+          "zoneId": "south-shore-wma",
+          "name": "South Shore WMA (Greenup County)"
+        },
+        {
+          "zoneId": "stephens-creek-wma",
+          "name": "Stephens Creek WMA (Gallatin County)"
+        },
+        {
+          "zoneId": "stone-mountain-wma-and-state-natural-area",
+          "name": "Stone Mountain WMA and State Natural Area (Harlan County)"
+        },
+        {
+          "zoneId": "sunny-brook-wma",
+          "name": "Sunny Brook WMA (Rowan County)"
+        },
+        {
+          "zoneId": "t-n-sullivan-wma",
+          "name": "T. N. Sullivan WMA (Franklin County)"
+        },
+        {
+          "zoneId": "taylorsville-lake-state-park",
+          "name": "Taylorsville Lake State Park (Spencer County)"
+        },
+        {
+          "zoneId": "taylorsville-lake-wma",
+          "name": "Taylorsville Lake WMA (Anderson, Nelson and Spencer counties)"
+        },
+        {
+          "zoneId": "tradewater-wma",
+          "name": "Tradewater WMA (Christian and Hopkins counties)"
+        },
+        {
+          "zoneId": "twin-eagle-wma",
+          "name": "Twin Eagle WMA (Owen County)"
+        },
+        {
+          "zoneId": "twin-knobs-campground",
+          "name": "Twin Knobs Campground (Rowan County)"
+        },
+        {
+          "zoneId": "tygarts-state-forest",
+          "name": "Tygarts State Forest (Carter County)"
+        },
+        {
+          "zoneId": "university-of-the-cumberlands-wma",
+          "name": "University of the Cumberlands WMA (McCreary and Whitley counties)"
+        },
+        {
+          "zoneId": "veterans-memorial-wma",
+          "name": "Veterans Memorial WMA (Scott County)"
+        },
+        {
+          "zoneId": "wells-hunting-access-area",
+          "name": "Wells Hunting Access Area (Breathitt, Knott, Leslie and Perry counties)"
+        },
+        {
+          "zoneId": "west-kentucky-wma",
+          "name": "West Kentucky WMA (McCracken County)"
+        },
+        {
+          "zoneId": "winford-wma",
+          "name": "Winford WMA (Ballard and Carlisle counties)"
+        },
+        {
+          "zoneId": "yatesville-lake-state-park-and-lawrence-county-recreation-area",
+          "name": "Yatesville Lake State Park and Lawrence County Recreation Area (Lawrence County)"
+        },
+        {
+          "zoneId": "yatesville-lake-wma",
+          "name": "Yatesville Lake WMA (Lawrence County)"
+        },
+        {
+          "zoneId": "yellowbank-wma",
+          "name": "Yellowbank WMA (Breckinridge County)"
+        },
+        {
+          "zoneId": "zilpo-campground",
+          "name": "Zilpo Campground (Bath County)"
+        }
+      ]
+    },
+    {
+      "layer": "waterfowl-zones",
+      "nameZh": "九月加拿大雁分区（Western、Eastern；其他水禽季节全州统一）",
+      "file": "waterfowl-zones.geojson",
+      "source": {
+        "label": "KDFWR ArcGIS Online, \"County Boundary Polygons\" (120 counties, last edited 2026-06-10; the county layer of the KDFWR \"Elk Hunting Areas Web Map\")",
+        "url": "https://services5.arcgis.com/RMHPuOW5MJ6iyTV6/arcgis/rest/services/County_Boundary_Polygons/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "301 KAR 2:225, Dove, wood duck, teal, and other migratory game bird hunting (September Goose Hunting Zones: \"The Western goose zone shall include all counties west of and including Hardin, Nelson, Washington, Marion, Taylor, Adair, and Cumberland counties. The Eastern goose zone shall include Bullitt County in its entirety and all other counties not included in the Western goose zone.\")",
+          "url": "https://apps.legislature.ky.gov/law/kar/titles/301/002/225/",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "KDFWR, Waterfowl Hunting (2026-27 seasons; September Canada Goose Eastern / Western Zone; Cave Run Lake Goose Closure Area; Ballard Zone Boundary)",
+          "url": "https://fw.ky.gov/Hunt/Pages/Waterfowl-Hunting.aspx",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "KDFWR, Kentucky Hunting Guide for Migratory Birds and Waterfowl, September 2026 - March 2027 (Waterfowl Zones, p. 9: \"Western Zone: Sept. 1-15, blue shaded counties. Eastern Zone: Sept. 16-30, all other counties.\")",
+          "url": "https://fw.ky.gov/Hunt/Documents/waterfowlguide.pdf",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "eastern",
+          "name": "Eastern Goose Zone (September Canada goose season) (74 counties)"
+        },
+        {
+          "zoneId": "western",
+          "name": "Western Goose Zone (September Canada goose season) (46 counties)"
+        }
+      ]
+    },
+    {
+      "layer": "goose-closure-areas",
+      "nameZh": "禁猎雁区（Cave Run Lake：区内国家森林土地和水面禁止猎雁）",
+      "file": "goose-closure-areas.geojson",
+      "source": {
+        "label": "KDFWR ArcGIS Online, \"No Goose Hunting Permitted\" (\"This defines the boundary of the no goose hunting areas, within the Northeast goose zone. ... produced from description\"; 2 polygons around Cave Run Lake, last edited 2026-03-12)",
+        "url": "https://services5.arcgis.com/RMHPuOW5MJ6iyTV6/arcgis/rest/services/No_Goose_Hunting_Permitted/FeatureServer/2",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "301 KAR 2:221, Waterfowl seasons and limits (no goose hunting on \"Cave Run Lake and the public land inside the boundary formed by Highways 801, 1274, 36, 211, US 60, and Highway 826\"; Ballard Zone)",
+          "url": "https://apps.legislature.ky.gov/law/kar/titles/301/002/221/",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "KDFWR, Waterfowl Hunting (2026-27 seasons; September Canada Goose Eastern / Western Zone; Cave Run Lake Goose Closure Area; Ballard Zone Boundary)",
+          "url": "https://fw.ky.gov/Hunt/Pages/Waterfowl-Hunting.aspx",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "cave-run-lake",
+          "name": "Cave Run Lake goose closure area (no goose hunting on Daniel Boone National Forest land and water inside KY 801, KY 1274, KY 36, KY 211, US 60 and KY 826)"
+        }
+      ]
+    },
+    {
+      "layer": "small-game-zones",
+      "nameZh": "兔和鹌鹑分区（Western、Eastern，按野生动物区 District 划分）",
+      "file": "small-game-zones.geojson",
+      "source": {
+        "label": "KDFWR ArcGIS Online, \"County Boundary Polygons\" (120 counties, last edited 2026-06-10; the county layer of the KDFWR \"Elk Hunting Areas Web Map\")",
+        "url": "https://services5.arcgis.com/RMHPuOW5MJ6iyTV6/arcgis/rest/services/County_Boundary_Polygons/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "301 KAR 2:122, Seasons, methods, and limits for small game (\"Eastern Zone\" = the third through the ninth wildlife districts, \"Western Zone\" = the first and second wildlife districts; \"Grouse Zone\" = 53 counties)",
+          "url": "https://apps.legislature.ky.gov/law/kar/titles/301/002/122/",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "301 KAR 4:010, Wildlife districts (counties of Districts I-IX)",
+          "url": "https://apps.legislature.ky.gov/law/kar/titles/301/004/010/",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "KDFWR, Kentucky Hunting & Trapping Guide, August 2026 - March 2027 (deer zone map, bear zones, elk zone, rabbit and quail zones, Grouse Zone)",
+          "url": "https://fw.ky.gov/Hunt/Documents/huntingguideentire.pdf",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "eastern",
+          "name": "Eastern Zone (rabbit and quail; wildlife districts III-IX) (91 counties)"
+        },
+        {
+          "zoneId": "western",
+          "name": "Western Zone (rabbit and quail; wildlife districts I and II) (29 counties)"
+        }
+      ]
+    },
+    {
+      "layer": "grouse-zone",
+      "nameZh": "披肩榛鸡区（Grouse Zone，53 个县；区外没有披肩榛鸡季）",
+      "file": "grouse-zone.geojson",
+      "source": {
+        "label": "KDFWR ArcGIS Online, \"County Boundary Polygons\" (120 counties, last edited 2026-06-10; the county layer of the KDFWR \"Elk Hunting Areas Web Map\")",
+        "url": "https://services5.arcgis.com/RMHPuOW5MJ6iyTV6/arcgis/rest/services/County_Boundary_Polygons/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "301 KAR 2:122, Seasons, methods, and limits for small game (\"Eastern Zone\" = the third through the ninth wildlife districts, \"Western Zone\" = the first and second wildlife districts; \"Grouse Zone\" = 53 counties)",
+          "url": "https://apps.legislature.ky.gov/law/kar/titles/301/002/122/",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "KDFWR, Kentucky Hunting & Trapping Guide, August 2026 - March 2027 (deer zone map, bear zones, elk zone, rabbit and quail zones, Grouse Zone)",
+          "url": "https://fw.ky.gov/Hunt/Documents/huntingguideentire.pdf",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "grouse-zone",
+          "name": "Grouse Zone (ruffed grouse) (53 counties)"
+        }
+      ]
+    },
+    {
+      "layer": "cwd-zone",
+      "nameZh": "鹿慢性消耗病（CWD）监测区（26 个县）",
+      "file": "cwd-zone.geojson",
+      "source": {
+        "label": "KDFWR ArcGIS Online, \"SZ_Counties_View\" (CWD Surveillance Zone counties, 26 counties with SZ = Yes, last edited 2026-12-20)",
+        "url": "https://services5.arcgis.com/RMHPuOW5MJ6iyTV6/arcgis/rest/services/SZ_Counties_View/FeatureServer/13",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "KDFWR, Deer Hunting (2026-27 seasons; \"A Chronic Wasting Disease (CWD) Surveillance Zone is in effect for the following counties: Ballard, Breckinridge, ... Webster and Whitley counties.\")",
+          "url": "https://fw.ky.gov/Hunt/Pages/Deer.aspx",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "KDFWR ArcGIS Online, \"County Boundary Polygons\" (120 counties, last edited 2026-06-10; the county layer of the KDFWR \"Elk Hunting Areas Web Map\")",
+          "url": "https://services5.arcgis.com/RMHPuOW5MJ6iyTV6/arcgis/rest/services/County_Boundary_Polygons/FeatureServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "surveillance-zone",
+          "name": "CWD Surveillance Zone (26 counties)"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "goose-closure-areas",
+      "nameZh": "禁猎雁区和 Ballard Zone（没有 GIS 边界的）",
+      "source": {
+        "label": "301 KAR 2:221, Waterfowl seasons and limits (no goose hunting on \"Cave Run Lake and the public land inside the boundary formed by Highways 801, 1274, 36, 211, US 60, and Highway 826\"; Ballard Zone)",
+        "url": "https://apps.legislature.ky.gov/law/kar/titles/301/002/221/",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "KDFWR, Waterfowl Hunting (2026-27 seasons; September Canada Goose Eastern / Western Zone; Cave Run Lake Goose Closure Area; Ballard Zone Boundary)",
+          "url": "https://fw.ky.gov/Hunt/Pages/Waterfowl-Hunting.aspx",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "KDFWR, Kentucky Hunting Guide for Migratory Birds and Waterfowl, September 2026 - March 2027 (Waterfowl Zones, p. 9: \"Western Zone: Sept. 1-15, blue shaded counties. Eastern Zone: Sept. 16-30, all other counties.\")",
+          "url": "https://fw.ky.gov/Hunt/Documents/waterfowlguide.pdf",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "ballard-zone",
+          "reason": "Ballard Zone (blinds at least 100 yards apart and 50 yards from a property line, one uncased or loaded shotgun per blind; public land closed in the September Canada goose season) is defined only in text: \"The Ballard Zone includes the portion of Ballard County north and west of: The Ballard-McCracken County line to State Road 358; State Road 358 to US 60; US 60 to the city limits of Wickliffe; and The city limits of Wickliffe to the center of the Mississippi River.\" (301 KAR 2:221); no KDFWR GIS layer. Ballard WMA and Boatwright WMA lie in it: use `counties` [\"ballard\"] or the `wmas` ids"
+        },
+        {
+          "zoneId": "laurel-river-lake",
+          "reason": "\"A person shall not hunt light or dark geese in: (a) The areas of Laurel River Lake as posted by sign\" (301 KAR 2:221); posted areas only, no GIS layer"
+        }
+      ]
+    },
+    {
+      "layer": "wmas",
+      "nameZh": "公共狩猎地（没有 GIS 边界的）",
+      "source": {
+        "label": "KDFWR, Quota Hunts (deer, dove, waterfowl, sandhill crane and pheasant quota hunts; \"2026-27 Deer Quota Hunt Choices\" table with the hunt areas)",
+        "url": "https://fw.ky.gov/Hunt/Pages/Quota-Hunts.aspx",
+        "accessed": "2026-12-20"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "lincoln-county-cooperator-dove-field",
+          "reason": "youth/mentor dove quota hunt \"at a private land cooperator field in Lincoln County\" (Quota Hunts page); private land, no location published: use `counties` [\"lincoln\"]"
+        }
+      ]
+    },
+    {
+      "layer": "elk-regulated-areas",
+      "nameZh": "马鹿 Regulated Area（私人合作地块）",
+      "source": {
+        "label": "KDFWR, Elk Hunting Info (\"The Kentucky Elk Management Zone is divided into 7 Elk Hunting Units (EHU), 6 open for elk hunting.\"; Max Number of Hunters per Hunt Unit (2026) for Units 2-7)",
+        "url": "https://fw.ky.gov/Hunt/Pages/ElkHuntingInfo.aspx",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "301 KAR 2:132, Elk hunting seasons, permits, zones, and requirements (\"Restoration zone\" = 16 counties; \"Out-of-zone\" means all counties not included in the restoration zone.)",
+          "url": "https://apps.legislature.ky.gov/law/kar/titles/301/002/132/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "\"Regulated Areas (RA) are privately owned properties that KDFWR has agreed with the landowner (via the voucher-cooperator or landowner-cooperator programs) to allow limited public access for elk hunting.\" Drawn hunters choose a unit and / or a Regulated Area in the second (unit) drawing (\"All drawn elk hunters and Commission permit holders can apply for a specific Elk Hunting Unit and/or Regulated Area in a secondary drawing\"); KDFWR publishes harvest per Regulated Area by year (\"Regulated Area Harvest, 2018 to 2026\") but no permits or hunters per area, so elk hunts use `elk-hunting-units`. Not drawn (private tracts; KDFWR layer Elk_Regulated_Areas exists)"
+        }
+      ]
+    }
+  ]
+}

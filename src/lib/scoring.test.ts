@@ -69,6 +69,17 @@ describe('estimateDrawOdds', () => {
     expect(estimateDrawOdds(h, 6)).toBeUndefined();
     expect(estimateDrawOdds(h, 5)).toBe(0);
   });
+  it('uses published 1-in-N odds per pool when no counts are published', () => {
+    const h: Hunt = {
+      ...base,
+      draw: { year: 2025, tags: 140, oneIn: 159, pool: 'resident' },
+      drawNonresident: { year: 2025, oneIn: 1487, pool: 'nonresident' },
+    };
+    expect(estimateDrawOdds(h, 0, 'resident')).toBeCloseTo(1 / 159);
+    expect(estimateDrawOdds(h, 0, 'nonresident')).toBeCloseTo(1 / 1487);
+    // Real counts win over the ratio.
+    expect(estimateDrawOdds({ ...h, draw: { year: 2025, applicants: 200, drawn: 2, oneIn: 159 } }, 0)).toBeCloseTo(0.01);
+  });
   it('clamps ratio to 1', () => {
     const h: Hunt = { ...base, draw: { year: 2026, tags: 500, applicants: 100 } };
     expect(estimateDrawOdds(h, 0)).toBe(1);
