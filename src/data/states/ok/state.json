@@ -1,0 +1,1087 @@
+{
+  "code": "OK",
+  "nameZh": "俄克拉何马州",
+  "nameEn": "Oklahoma",
+  "agency": {
+    "name": "Oklahoma Department of Wildlife Conservation",
+    "url": "https://www.wildlifedepartment.com"
+  },
+  "licenseYear": "2026-27",
+  "center": [
+    35.4,
+    -98.7
+  ],
+  "zoom": 7,
+  "mapNoteZh": "俄克拉荷马州的地图层按俄克拉荷马野生动物保护局（ODWC）2026–2027 年狩猎规定画出：私人土地马鹿分区（Panhandle、Northwest、Special Northwest、Northeast、Southeast、Special Southeast、Southwest、Special Southwest 共 8 个区，主要以 I-40、I-35 两条州际公路和县界划分；Special Southwest 和 Special Southeast 按 ODWC 的分区图从所在大区中划出）、黑熊开放区、叉角羚开放区、秋季火鸡枪猎开放县、雉鸡开放区、沙丘鹤开放区（I-35 以西）、野鸭分区（Panhandle 三县、Zone 1、Zone 2），以及定额抽签猎区（每个 ODWC 抽签地点一个区）。整县的部分用美国人口普查局 TIGER/Line 2025 的县界拼出；规定里沿公路划的界线（例如“I-40 以北”“州道 51 以北”）用 TIGER 的公路线把县切开。野鸭 Zone 1 和 Zone 2 的分界线按美国鱼类及野生动物管理局（USFWS）2025–26 年度联邦狩猎框架里的文字描述画；2026–27 年度这两个区的日期相同。定额抽签猎区共画了 46 个地点，边界来自 ODWC 公开的野生动物管理区（WMA）边界、USFWS 国家野生动物保护区边界、美国陆军工程兵团塔尔萨区公开的土地边界和狩猎区边界，以及美国地质调查局 PAD-US 4.1（陆军弹药厂、国民警卫队训练营、州立公园、自然保护协会保护地）；Cimarron 县和 Texas 县的叉角羚抽签画的是整个县。Kaw、Keystone/Heyburn、Oologah、Skiatook、Tenkiller、Waurika 这几个水库的抽签地点画的是工程兵团在该水库的全部土地（包括湖面和租给 ODWC 作 WMA 的部分），ODWC 没有公布具体在其中哪一块打猎。几个地点会互相重叠，例如 Canton WRP 在 Canton WMA 里面。没有画的：无角鹿分区（1–10 区）——ODWC 只用地图图片给出分区线，没有文字描述，也没有公开的分区数据；定额抽签地点里有 13 个没有画：Beaver River WMA 的 McFarland Unit、Beckham 县的一处私人土地（青少年私人土地鹿猎）、Camp Gruber Cantonment（训练营的营区部分）、Cherokee GMA、Copan COE Parks（Copan 水库的工程兵团公园）、Four Canyon Preserve、Oka'Yanahli Preserve、Okmulgee GMA、Salt Plains NWR 的 Wilderness Area、Sequoyah NWR 的 Refuge Islands（保护区岛屿）、Texoma COE (Burns Run)、Texoma COE (Lakeside)、USDA Grazinglands R.L.（El Reno 的农业部草地研究站）。这些地点是 WMA 或保护区里的一部分、工程兵团的某几个公园、私人土地或其他没有公开边界的地方，宁可不画也不用近似边界代替，具体范围以 ODWC 的抽签说明为准。春季火鸡、秋季射弓火鸡、鹌鹑、雁类和九月小水鸭全州开放，没有分区图层；ODWC 拥有或管理的土地不开放马鹿季，只有定额抽签中签者可在许可上指定的地点和日期猎马鹿。",
+  "licenses": [
+    {
+      "id": "hunting-license",
+      "nameZh": "狩猎执照（Annual Hunting License）",
+      "nameEn": "Annual Hunting License",
+      "residentFee": 36,
+      "nonresidentFee": 209,
+      "noteZh": "18 岁以上打猎都要有（打野猪、在自己地上打猎的居民土地主等例外），**从购买日起 365 天有效**。居民 $36；**非居民 $209**——非居民打鹿、马鹿、叉角羚、熊、火鸡、鹌鹑和水禽**只能用这张年票**，再加对应物种执照（「As an adult nonresident you must have a Nonresident Annual Hunting License to hunt big game, turkey, quail, or waterfowl in addition to a species/season specific license」）。居民另有组合执照（钓鱼 + 狩猎）$53、3 年组合 $121。**非居民土地主没有任何执照豁免。**",
+      "group": "license",
+      "stage": "always",
+      "required": true
+    },
+    {
+      "id": "nr-5-day-hunting",
+      "nameZh": "非居民 5 天狩猎执照（Nonresident 5-Day Hunting）",
+      "nameEn": "Nonresident 5-Day Hunting License",
+      "nonresidentFee": 75,
+      "noteZh": "自选 5 天有效，**不能打大型猎物、水禽、火鸡和鹌鹑**（「Not valid for big game, waterfowl, turkey or quail」）；可以打松鼠、兔、草原犬鼠、郊狼和毛皮动物、雉鸡、鸽等候鸟（另加 HIP）。也可以拿它**申请 controlled hunt**（申请资格只要求当年有任何俄克拉何马狩猎执照），但抽中鹿、马鹿、叉角羚、火鸡后真正去打要换成非居民年票。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "cottontail-rabbit",
+        "swamp-rabbit",
+        "jackrabbit",
+        "tree-squirrel",
+        "prairie-dog",
+        "coyote",
+        "bobcat",
+        "gray-fox",
+        "red-fox",
+        "american-badger",
+        "mink",
+        "muskrat",
+        "opossum",
+        "river-otter",
+        "weasel",
+        "beaver",
+        "nutria",
+        "raccoon",
+        "skunk",
+        "ring-necked-pheasant",
+        "mourning-dove",
+        "white-winged-dove",
+        "eurasian-collared-dove",
+        "american-woodcock",
+        "wilsons-snipe",
+        "rails",
+        "gallinules",
+        "american-crow",
+        "wild-pig",
+        "rattlesnakes",
+        "prairie-rattlesnake",
+        "timber-rattlesnake",
+        "western-diamondback-rattlesnake",
+        "western-massasauga"
+      ],
+      "optional": true
+    },
+    {
+      "id": "youth-super",
+      "nameZh": "青少年狩猎执照（Youth Annual Super Hunting License）",
+      "nameEn": "Youth Annual Super Hunting License",
+      "residentFee": 26,
+      "nonresidentFee": 151,
+      "noteZh": "17 岁以下打鹿、火鸡、水禽、马鹿、熊、叉角羚、射猎毛皮动物或诱捕用它，**已含这些物种的执照**，365 天有效（跨两个鹿季也不影响各自限额）；非居民另有 5 天版 $76。17 岁以下打其他物种（郊狼、松鼠、兔、鹌鹑、雉鸡等）不用狩猎执照。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "mule-deer",
+        "elk",
+        "pronghorn",
+        "black-bear",
+        "wild-turkey",
+        "coyote",
+        "bobcat",
+        "gray-fox",
+        "red-fox",
+        "american-badger",
+        "mink",
+        "muskrat",
+        "opossum",
+        "river-otter",
+        "weasel",
+        "beaver",
+        "nutria",
+        "raccoon",
+        "skunk",
+        "ducks",
+        "geese",
+        "canada-goose",
+        "cackling-goose",
+        "greater-white-fronted-goose",
+        "snow-goose",
+        "rosss-goose"
+      ],
+      "optional": true
+    },
+    {
+      "id": "deer-archery",
+      "nameZh": "鹿弓猎执照（Deer Archery）",
+      "nameEn": "Deer Archery License",
+      "residentFee": 36,
+      "nonresidentFee": 501,
+      "noteZh": "直接买、不限量，**含整季限额**（全年鹿合计最多 6 头、其中有角最多 2 头）；10 月 1 日–1 月 15 日有效。**非居民 $501**，另须非居民年票；**开季后才买的非居民鹿执照要等两个日历日才生效**。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "mule-deer"
+      ]
+    },
+    {
+      "id": "deer-muzzleloader",
+      "nameZh": "鹿前装枪执照（Deer Muzzleloader）",
+      "nameEn": "Deer Muzzleloader License",
+      "residentFee": 36,
+      "nonresidentFee": 501,
+      "noteZh": "直接买，只在前装枪季（2026 年 10 月 24 日–11 月 1 日）有效，含该季限额 4 头（有角最多 1 头、无角按分区）。非居民 $501，开季后才买要等两天。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "mule-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "deer-gun",
+      "nameZh": "鹿枪猎执照（Deer Gun）",
+      "nameEn": "Deer Gun License",
+      "residentFee": 36,
+      "nonresidentFee": 501,
+      "noteZh": "直接买，只在枪猎季（2026 年 11 月 21 日–12 月 6 日）有效，含该季限额 4 头（有角最多 1 头、无角按分区）。节日无角鹿枪猎季（12 月 18–31 日，另 2 头无角、不计入 6 头）要哪张执照 ODWC 没写明：法规只说要「Deer License for that particular season」，价格表也没有单列节日无角执照，去打之前向 ODWC 确认。非居民 $501，开季后才买要等两天。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "mule-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "elk",
+      "nameZh": "马鹿执照（Elk，每头一张）",
+      "nameEn": "Elk License",
+      "residentFee": 51,
+      "nonresidentFee": 506,
+      "noteZh": "**每打一头要一张**（「required for each elk hunted」），1 月 1 日–12 月 31 日有效。私人土地马鹿季直接买（要土地主书面许可、各区有收获配额）；抽中 controlled hunt 马鹿也收这张（中签自动扣款）。非居民 $506，另须非居民年票。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "elk"
+      ]
+    },
+    {
+      "id": "antelope",
+      "nameZh": "叉角羚执照（Antelope，每头一张）",
+      "nameEn": "Antelope License",
+      "residentFee": 51,
+      "nonresidentFee": 506,
+      "noteZh": "每打一头要一张。弓猎（10 月 1–14 日，只在 Cimarron 县和 Texas 县 SH-136 以西，要土地主书面许可）直接买；**枪猎只能靠 controlled hunt 或土地主抽签**，中签后收这张。非居民 $506，另须非居民年票。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "pronghorn"
+      ]
+    },
+    {
+      "id": "bear",
+      "nameZh": "黑熊执照（Bear，弓猎或前装枪）",
+      "nameEn": "Bear License",
+      "residentFee": 101,
+      "nonresidentFee": 506,
+      "noteZh": "直接买，**必须在该季第一天之前买**（「No bear archery licenses will be sold on or after the first day for the archery season」），没用的弓猎熊执照可以继续用在前装枪季。整季合计 1 头。非居民 $506，另须非居民年票。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "black-bear"
+      ]
+    },
+    {
+      "id": "turkey",
+      "nameZh": "火鸡执照（Turkey，春季或秋季各一张）",
+      "nameEn": "Turkey License",
+      "residentFee": 20,
+      "nonresidentFee": 40,
+      "noteZh": "春季、秋季各要一张（「Turkey (Spring or Fall)」），1 月 1 日–12 月 31 日有效，每季 1 只公火鸡。非居民 $40，另须非居民年票；**非居民在 WMA 上打火鸡还要非居民猎鸟许可（$100）**。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "wild-turkey"
+      ]
+    },
+    {
+      "id": "ch-application",
+      "nameZh": "Controlled hunt 申请费",
+      "nameEn": "Controlled Hunts Application Fee",
+      "residentFee": 10,
+      "nonresidentFee": 50,
+      "noteZh": "**每人每年一次**，报几个类别都一样（「This fee is paid only once per person per year regardless of the number of categories entered」）；含标准志愿数（马鹿 3、叉角羚 3、鹿 5、残障鹿 3、青少年鹿 3、春季火鸡 3、青少年火鸡 3）和「只买积分」选项；不退。居民 $10 / **非居民 $50**（ODWC 费用页和 2026 年 4 月文章）；但申请步骤页仍写「A $10 application fee」，费用页的中签收费表又把非居民 $50 列成「Permit Fee」——以申请系统显示为准。申请前要先有当年有效的俄克拉何马狩猎执照。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "whitetail-deer",
+        "mule-deer",
+        "elk",
+        "pronghorn",
+        "wild-turkey"
+      ],
+      "optional": true
+    },
+    {
+      "id": "ch-extra-point",
+      "nameZh": "加买 1 分（Additional Preference Point）",
+      "nameEn": "Additional Preference Point",
+      "residentFee": 10,
+      "nonresidentFee": 50,
+      "noteZh": "申请时每个类别可多买 1 分（居民 $10 / 非居民 $50），没中就一年带走 2 分（「Applicants who spend $10 (for residents) or $50 (for nonresidents) for the extra preference point will carry forward two preference points to next year in the event they are not drawn this year」）。2024 年只限马鹿和叉角羚，2025 年起所有类别。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "whitetail-deer",
+        "mule-deer",
+        "elk",
+        "pronghorn",
+        "wild-turkey"
+      ],
+      "optional": true
+    },
+    {
+      "id": "ch-pointguard",
+      "nameZh": "PointGuard 积分保险",
+      "nameEn": "PointGuard",
+      "residentFee": 10,
+      "nonresidentFee": 50,
+      "noteZh": "每个类别可买（居民 $10 / 非居民 $50）：抽中后去不了，在猎期前一天午夜前申请，积分和终身一次资格都保留。组队时各人自己决定买不买。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "whitetail-deer",
+        "mule-deer",
+        "elk",
+        "pronghorn",
+        "wild-turkey"
+      ],
+      "optional": true
+    },
+    {
+      "id": "ch-extra-choice",
+      "nameZh": "加买志愿（Extra Hunt Choice）",
+      "nameEn": "Extra Hunt Choice",
+      "residentFee": 3,
+      "nonresidentFee": 3,
+      "noteZh": "用完标准志愿后每多报一个猎号 $3，不限个数，但同一个猎号只能选一次。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "whitetail-deer",
+        "mule-deer",
+        "elk",
+        "pronghorn",
+        "wild-turkey"
+      ],
+      "optional": true
+    },
+    {
+      "id": "ch-bonus-deer",
+      "nameZh": "Controlled hunt 奖励鹿执照（Bonus Deer License）",
+      "nameEn": "Bonus Deer License (controlled hunts)",
+      "residentFee": 36,
+      "nonresidentFee": 501,
+      "noteZh": "抽中鹿 controlled hunt 才收（自动扣款）；controlled hunt 打的鹿**不计入**全年 6 头限额。终身执照持有人和 17 岁以下（青少年执照已含）不用付。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "whitetail-deer",
+        "mule-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "ch-bonus-turkey",
+      "nameZh": "Controlled hunt 奖励火鸡执照（Bonus Turkey License）",
+      "nameEn": "Bonus Turkey License (controlled hunts)",
+      "residentFee": 20,
+      "nonresidentFee": 20,
+      "noteZh": "抽中春季火鸡 controlled hunt 才收，居民和非居民都是 $20；打的火鸡不计入春季 1 只的限额。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "optional": true
+    },
+    {
+      "id": "federal-user-fee",
+      "nameZh": "联邦用地费（Federal User Fee，controlled hunt）",
+      "nameEn": "Federal User Fee",
+      "noteZh": "只在部分联邦土地上的 controlled hunt 中签后收、居民非居民一样、不退、没有豁免（「THERE ARE NO EXEMPTIONS」）：Wichita Mountains NWR 马鹿 $50、鹿 $20；McAlester AAP 鹿 / 火鸡 $40；Deep Fork、Little River NWR 鹿 / 火鸡 $20；Salt Plains、Sequoyah、Tishomingo、Washita NWR 鹿 $20（Washita 青少年免）。",
+      "group": "access",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "whitetail-deer",
+        "mule-deer",
+        "elk",
+        "wild-turkey"
+      ],
+      "optional": true
+    },
+    {
+      "id": "nr-game-bird-permit",
+      "nameZh": "非居民猎鸟许可（Nonresident Game Bird Permit）",
+      "nameEn": "Nonresident Game Bird Permit",
+      "nonresidentFee": 100,
+      "noteZh": "**非居民（不论年龄）在 WMA（含 GMA、PHA、WRP、WDU、WMU）上打猎鸟要有**（「Any nonresident, regardless of age, hunting game birds on a WMA … must possess a game bird permit」），365 天有效，火鸡在内。有 Land Access Permit 进 OLAP 地块的不用再买；以前是居民、持居民终身执照的免。",
+      "group": "access",
+      "stage": "buy",
+      "speciesIds": [
+        "wild-turkey",
+        "bobwhite-quail",
+        "scaled-quail",
+        "ring-necked-pheasant"
+      ],
+      "optional": true
+    },
+    {
+      "id": "land-access-permit",
+      "nameZh": "土地准入许可（Land Access Permit）",
+      "nameEn": "Land Access Permit",
+      "residentFee": 100,
+      "nonresidentFee": 200,
+      "noteZh": "进 Honobia Creek、Three Rivers WMA 和所有 OLAP（私人土地开放计划）地块打猎、钓鱼要有，1 月 1 日–12 月 31 日有效。居民 18–63 岁要买；**非居民任何年龄都要、没有豁免**（$200）。Herron Family WMA 只对居民开放。",
+      "group": "access",
+      "stage": "buy",
+      "optional": true
+    },
+    {
+      "id": "conservation-passport",
+      "nameZh": "野生动物保护通行证（Wildlife Conservation Passport）",
+      "nameEn": "Wildlife Conservation Passport",
+      "residentFee": 46,
+      "nonresidentFee": 239,
+      "noteZh": "只给**不打猎也不钓鱼**、进 ODWC 土地观鸟或摄影的人用；持有效狩猎或钓鱼执照的人不用。年票居民 $46 / 非居民 $239，3 天 $26 / $51。",
+      "group": "other",
+      "stage": "buy",
+      "optional": true
+    },
+    {
+      "id": "ok-waterfowl-license",
+      "nameZh": "俄克拉何马水禽执照（Oklahoma Waterfowl License，州水禽印花）",
+      "nameEn": "Oklahoma Waterfowl License",
+      "residentFee": 21,
+      "nonresidentFee": 31,
+      "noteZh": "18 岁以上打鸭、秋沙鸭、雁要有（7 月 1 日–次年 6 月 30 日）；居民 65 岁以上和在自己地上打的居民土地主免。17 岁以下用青少年执照代替。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "canada-goose",
+        "cackling-goose",
+        "greater-white-fronted-goose",
+        "snow-goose",
+        "rosss-goose"
+      ]
+    },
+    {
+      "id": "federal-duck-stamp",
+      "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+      "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+      "residentFee": 29,
+      "nonresidentFee": 29,
+      "noteZh": "16 岁以上打鸭、秋沙鸭、雁要有（7 月 1 日–次年 6 月 30 日），ODWC 代售 $29；居民和非居民 15 岁以下免。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "canada-goose",
+        "cackling-goose",
+        "greater-white-fronted-goose",
+        "snow-goose",
+        "rosss-goose"
+      ]
+    },
+    {
+      "id": "hip",
+      "nameZh": "候鸟收获信息登记（HIP）",
+      "nameEn": "Harvest Information Program Permit",
+      "residentFee": 0,
+      "nonresidentFee": 0,
+      "noteZh": "64 岁以下打任何候鸟都要（网上免费，代售点 $3；7 月 1 日–次年 6 月 30 日），终身执照持有人也要；17 岁以下只打鸽等、不打水禽的免。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "canada-goose",
+        "cackling-goose",
+        "greater-white-fronted-goose",
+        "snow-goose",
+        "rosss-goose",
+        "american-coot",
+        "sandhill-crane",
+        "mourning-dove",
+        "white-winged-dove",
+        "eurasian-collared-dove",
+        "american-woodcock",
+        "wilsons-snipe",
+        "rails",
+        "sora",
+        "virginia-rail",
+        "gallinules",
+        "common-gallinule",
+        "purple-gallinule"
+      ]
+    },
+    {
+      "id": "sandhill-crane-permit",
+      "nameZh": "沙丘鹤许可（Sandhill Crane Permit）",
+      "nameEn": "Sandhill Crane Permit",
+      "residentFee": 0,
+      "nonresidentFee": 0,
+      "noteZh": "打沙丘鹤不论年龄、居民与否都要（网上免费，代售点 $3）。只在 I-35 以西开放。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "sandhill-crane"
+      ]
+    },
+    {
+      "id": "rattlesnake-permit",
+      "nameZh": "5 天响尾蛇许可（5-Day Rattlesnake Permit）",
+      "nameEn": "5-Day Rattlesnake Permit",
+      "residentFee": 5,
+      "nonresidentFee": 5,
+      "noteZh": "18 岁以上在**有组织的响尾蛇狩猎活动或节庆**上捕蛇用；有狩猎执照的人不用。平时捕响尾蛇用狩猎执照。",
+      "group": "other",
+      "stage": "buy",
+      "speciesIds": [
+        "rattlesnakes",
+        "prairie-rattlesnake",
+        "timber-rattlesnake",
+        "western-diamondback-rattlesnake",
+        "western-massasauga"
+      ],
+      "optional": true
+    },
+    {
+      "id": "arrow-rifle-permit",
+      "nameZh": "气动箭枪许可（Arrow Rifle Permit）",
+      "nameEn": "Arrow Rifle Permit",
+      "residentFee": 20,
+      "nonresidentFee": 20,
+      "noteZh": "用气动箭枪打猎一次性 $20、终身有效；箭枪只能在步枪季用。",
+      "group": "other",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "mule-deer",
+        "elk",
+        "pronghorn"
+      ],
+      "optional": true
+    },
+    {
+      "id": "fishing-license",
+      "nameZh": "钓鱼执照（打牛蛙、水龟用）",
+      "nameEn": "Fishing License",
+      "residentFee": 31,
+      "nonresidentFee": 81,
+      "noteZh": "牛蛙和水生龟按钓鱼执照管（用枪打要狩猎执照）：居民年票 $31（1 日 $11），**非居民年票 $81（1 日 $26）**，365 天有效；18 岁以下不用。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "american-bullfrog",
+        "common-snapping-turtle",
+        "spiny-softshell-turtle",
+        "smooth-softshell-turtle"
+      ],
+      "optional": true
+    }
+  ],
+  "feesNoteZh": "价格来自 ODWC「License Options & Fees」页和 2026-27 年钓鱼与狩猎法规（2026-12-19 查），网上买每笔另收 $3 手续费。除注明的以外执照都是 1 月 1 日–12 月 31 日有效；**狩猎执照（居民 $36 / 非居民 $209）从购买日起 365 天有效**。**非居民最低花费**：鹿 = 非居民年票 $209 + 每个季一张 $501 的鹿执照（弓猎、前装枪、枪猎各一张）；马鹿、叉角羚、熊 = $209 + 每头 / 每季 $506；火鸡 = $209 + $40（WMA 上另加 $100 猎鸟许可）。非居民 5 天执照（$75）不能打大型猎物、火鸡、鹌鹑和水禽。Controlled hunt：申请费居民 $10 / 非居民 $50（每人每年一次），中签后才自动扣奖励执照费（非居民鹿 $501、马鹿 / 叉角羚 $506、火鸡 $20）和联邦用地费。",
+  "pointSystem": {
+    "type": "bonus",
+    "summaryZh": "俄克拉何马的 controlled hunts（WMA、国家野生动物保护区、军事和工兵团土地上的定额抽签）用 ODWC 所说的「优先积分」，实际是**加权随机**：每 1 分「acts like an extra application」，**机会 = 积分 + 1**，不按分排队。7 个类别（马鹿、叉角羚、鹿、残障鹿、青少年鹿、春季火鸡、青少年火鸡）各记各的分；没中 +1 分，可加买 1 分（居民 $10 / 非居民 $50）；中签清零，5 年不申请清零。**马鹿和叉角羚终身一次**，每年一半名额先给 20 分以上的人。居民和非居民同一个抽签、无上限；申请费居民 $10 / 非居民 $50。鹿、火鸡、私人土地马鹿、熊的一般季都是直接买执照。",
+    "headlineZh": "加权随机（机会 = 积分 + 1）；7 个类别各自记分；马鹿 / 叉角羚终身一次、半数名额给 20 分以上；居民非居民同池；2027 年申请日期未公布（2026 年 4/1–5/20）。",
+    "explainZh": "**Controlled hunts（定额抽签狩猎）和优先积分（ODWC「Preference Point System」页）**\n- **是加权随机，不是按分排队**：「Oklahoma's preference point system is not a true preference system (one in which people with the most preference points get drawn first). Instead, our system makes it more likely that people with the most points will get drawn, but there is still a chance that hunters with no points can get drawn before someone who has accumulated several points.」\n- **公式（原文）**：「Each preference point you have earned by not drawing a hunt in a certain category acts like an extra application the next time that you apply for that same category. For example, if you have not been drawn five straight times in the deer category, you will have five more chances than a first-time applicant.」——**机会 = 积分 + 1**（线性），0 分 1 份、5 分 6 份、20 分 21 份。\n- **7 个类别各记各的分**：马鹿（Category 1）、叉角羚（2）、鹿（3）、行动不便 / 机动车许可持有人鹿（4）、青少年鹿（5，含私人土地青少年鹿）、春季火鸡（6）、青少年春季火鸡（7）。猎号第一位就是类别号（例如 1020 是马鹿、6040 是春季火鸡）。「Preference points are not transferable from one hunter to another, or from one category to another.」\n- **怎么得分**：报了某类别没抽中，该类别 +1 分（「If you are not selected for a hunt in a certain category, you receive a preference point for that category」）；申请时还可**加买 1 分**（居民 $10 / 非居民 $50，2025 年起所有类别），或选「**只买积分**」（Preference Point Only，不进抽签、只拿 1 分，含在 $10 申请费里）。每类别每年最多买 1 分。\n- **保留和清零**：「Hunters do not have to apply every year to keep their preference points. However, if you do not apply for five years in a row, the computer will clear your file and all preference points will be forfeited.」积分没有上限。**抽中就清零**（只清该类别）：「Once you are selected for a hunt category, you lose all of your preference points in that category, regardless of whether you participate in the hunt」，除非买了 **PointGuard**（居民 $10 / 非居民 $50，猎期前一天午夜前申请，积分和终身一次资格都保留）。\n- **组队**：只有鹿、残障鹿（最多 4 人）和春季火鸡（最多 2 人，McAlester AAP 必须两人、Deep Fork 只能单人）可以组队，马鹿只有徒步（walk-in）猎号可以 2 人；叉角羚、青少年鹿、青少年火鸡只能单人。「For group applications, the preference points of each hunter in the group will be averaged」——例：0、2、3、3 分四人组队按 2 分算；没中每人各 +1 分；组里有人中签，全组一起去。\n- **大型猎物按顺序抽**：「Big-game hunts are progressively drawn. Elk hunts are drawn first, followed by antelope, then deer.」抽中马鹿就不会再被抽中叉角羚和鹿（这两个类别照样 +1 分），抽中叉角羚就不会再抽中鹿；类别 4–7 各自独立，可以和一个大型猎物同时中。\n- **马鹿、叉角羚终身一次 + 20 分以上半数名额**：「Since elk and antelope hunts are once-in-a-lifetime hunts, successful applicants are never again eligible to apply for those categories.」「For these once-in-a-lifetime hunt categories, an initial drawing for half of all hunt permits will be taken from the pool of only those applicants having 20 or more preference points. The remaining half of all hunt permits will be drawn from the pool of everyone who applied (excluding hunt winners from the initial drawing).」ODWC 没写「一半」是按每个猎号还是整个类别算、单个名额怎么分。\n\n**非居民**\n- 居民和非居民**同一个抽签**，ODWC 没有写非居民名额上限或单独的非居民池（「Any resident or nonresident who possesses one of the following licenses or exemptions may apply」）。区别只在钱：申请费、加买积分、PointGuard 非居民都是 $50；中签后非居民鹿奖励执照 $501、马鹿 / 叉角羚 $506。\n- 申请资格：当年有效的俄克拉何马狩猎执照（非居民年票、财年票或 **5 天执照**都算，抽不中不退），「Nonresidents do not need to purchase a nonresident deer license to apply for a deer hunt」。真正去打鹿、马鹿、叉角羚、火鸡要非居民年票。\n\n**统计表怎么看**（ODWC Outdoor Oklahoma Journal「Winning Odds」文章，按猎号列）\n- 每个猎号：Hunt #、地点和许可类型、猎具、开始和结束日期、**Applicants**（申请数）、**Permits**（名额）、**Draw Ratio**（= 申请数 ÷ 名额）。\n- 申请数**把第一到最后一个志愿都算进去**（例如鹿：「Total applicants (includes first, second, third, fourth and fifth choice preferences): 69,199」），所以名额 ÷ 申请数是每份申请的平均机会，不是第一志愿的机会；ODWC 不公布按积分分的申请人数。\n- 2025-26 合计：139,757 份申请、5,106 个名额（约 27.4 份中 1 个）；鹿 69,199 / 3,708、青少年鹿 4,173 / 812、残障鹿 342 / 114、马鹿 37,906 / 306、叉角羚 13,501 / 40、春季火鸡 13,342 / 101、青少年火鸡 1,294 / 25。\n\n**申请期**\n- 2026 年：**4 月 1 日–5 月 20 日**网上申请（GoOutdoorsOklahoma.com），6 月抽签，「Email notifications will start going out after June 10」；中签自动从存的卡里扣费。\n- **2027 年日期 ODWC 还没公布**（2026-12-19 查）；法规写「The application period for controlled hunts generally opens in early April」，往年都是 4 月初开、5 月中旬截止。\n- 土地主叉角羚抽签另行申请（2026 年 3 月 9–30 日，只限 Cimarron、Texas 县 160 英亩以上的土地所有者或经营者，不用积分）。",
+    "rows": [
+      {
+        "speciesZh": "马鹿（Category 1，猎号 1xxx）",
+        "speciesIds": [
+          "elk"
+        ],
+        "choices": "最多 3 个志愿，可加买（$3 / 个）；单人申请，Wichita Mountains NWR 徒步猎号可 2 人组队。2026-27 年 13 个猎号、373 个名额（Wichita Mountains NWR 公 / 母 / 任意性别，Cookson WMA、Gruber CGTC / Cherokee WMA）",
+        "firstRoundZh": "大型猎物里**最先抽**；先从 **20 分以上**的申请人里抽走一半名额，再从所有人（扣除已中的）里抽另一半；池内机会 = 积分 + 1",
+        "splitZh": "2025-26：37,906 份申请 / 306 个名额（约 124 份中 1 个）。Wichita Mountains NWR 公马鹿（1020）8,668 份抢 40 个；母马鹿徒步猎号最好抽（1051：462 份 / 45 个）；Cookson WMA 任意性别 3,807 份抢 1 个",
+        "nonresidentZh": "和居民同一个抽签、不设上限；非居民申请费 $50，中签马鹿执照 $506，Wichita 另收 $50 联邦用地费。Wichita Mountains NWR 要 18 岁以上",
+        "resetZh": "**终身一次**：中签后再也不能报马鹿类别（买了 PointGuard 且没去的除外）；没中 +1 分，5 年都不申请才清零"
+      },
+      {
+        "speciesZh": "叉角羚（Category 2，猎号 2xxx）",
+        "speciesIds": [
+          "pronghorn"
+        ],
+        "choices": "最多 3 个志愿；**只能单人**。2026-27 年 4 个猎号、40 个名额：Cimarron 县任意性别 10 / 母 15，Texas 县任意性别 5 / 母 10（9 月 3–6 日任意性别、9 月 7–16 日只限母羚）",
+        "firstRoundZh": "马鹿之后抽；同样先从 20 分以上的人里抽走一半名额，再从所有人里抽另一半",
+        "splitZh": "2025-26：13,501 份申请 / 40 个名额（约 338 份中 1 个）；任意性别 Cimarron 5,985 份抢 10 个、Texas 5,483 份抢 5 个，母羚 Texas 770 / 10、Cimarron 1,263 / 15",
+        "nonresidentZh": "同一个抽签；非居民中签叉角羚执照 $506。另有土地主抽签（只限当地土地主）和弓猎（直接买、要土地主书面许可）",
+        "resetZh": "**终身一次**（土地主许可不算）；没中 +1 分"
+      },
+      {
+        "speciesZh": "鹿（Category 3，猎号 3xxx）",
+        "speciesIds": [
+          "whitetail-deer",
+          "mule-deer"
+        ],
+        "choices": "所有鹿猎号合计最多 **5 个志愿**，可加买；**最多 4 人组队**（积分取平均）。2026-27 年 79 个猎号、3,754 个名额（WMA、国家野生动物保护区、陆军弹药厂、工兵团湖区等，弓猎 / 前装枪 / 枪猎）",
+        "firstRoundZh": "马鹿、叉角羚之后抽（已中马鹿或叉角羚的人不会再中鹿）；池内机会 = 积分 + 1",
+        "splitZh": "2025-26：69,199 份申请 / 3,708 个名额（约 18.7 份中 1 个）。最难的是 Wichita Mountains 有角鹿枪猎（3340：8,067 份 / 30 个）、Beaver River WMA 任意性别（2 个名额、约 450–520 份）、Four Canyon Preserve 和 Salt Plains NWR Wilderness Area；无角鹿猎号好抽（例如 Cookson WMA 前装枪无角 3062：45 份 / 23 个）",
+        "nonresidentZh": "同一个抽签；申请时不用先买非居民鹿执照，中签自动扣 $501 奖励鹿执照（和联邦用地费）；controlled hunt 打的鹿不计入全年 6 头限额",
+        "resetZh": "中签就清零（不管去没去，买了 PointGuard 除外）；没中 +1 分；5 年都不申请才清零"
+      },
+      {
+        "speciesZh": "行动不便 / 机动车许可持有人鹿（Category 4，猎号 4xxx）",
+        "speciesIds": [
+          "whitetail-deer",
+          "mule-deer"
+        ],
+        "choices": "最多 3 个志愿；最多 4 人组队；申请时要填 ODWC 机动车许可（Motor Vehicle Permit）或非步行许可（Non-Ambulatory Permit）的代码和号码。2026-27 年 13 个猎号、114 个名额",
+        "firstRoundZh": "独立抽签，可以和一个大型猎物同时中；池内机会 = 积分 + 1",
+        "splitZh": "2025-26：342 份申请 / 114 个名额（约 3 份中 1 个）；Cherokee GMA（4001）50 份 / 40 个最好抽，Salt Plains NWR 每期只有 1 个名额（10–24 份）",
+        "nonresidentZh": "ODWC 的申请资格列表只写了居民非步行许可（Resident Nonambulatory），非居民能否报这个类别 ODWC 没写明",
+        "resetZh": "同鹿（中签清零，没中 +1 分）"
+      },
+      {
+        "speciesZh": "青少年鹿（Category 5，猎号 5xxx；私人土地青少年鹿 8xxx）",
+        "speciesIds": [
+          "whitetail-deer",
+          "mule-deer"
+        ],
+        "choices": "最多 3 个志愿；**只能单人**；猎期第一天 15 岁以下（用学徒执照申请的要由 21 岁以上、有猎人教育证的不打猎成人陪同）。私人土地青少年猎号（2026-27 年 Beckham 县 4 个 × 5 个名额）12–17 岁、申请前要完成猎人教育。2026-27 年 43 + 4 个猎号、822 + 20 个名额",
+        "firstRoundZh": "独立抽签；池内机会 = 积分 + 1",
+        "splitZh": "2025-26：4,173 份申请 / 812 个名额（约 5.1 份中 1 个），有的猎号名额比申请还多（Cross Timbers WMA 无角 5025：16 份 / 30 个）",
+        "nonresidentZh": "非居民青少年也能报（非居民青少年执照已含鹿执照）",
+        "resetZh": "同鹿；过了年龄积分就用不上（不能转到别的类别）"
+      },
+      {
+        "speciesZh": "春季火鸡（Category 6，猎号 6xxx）",
+        "speciesIds": [
+          "wild-turkey"
+        ],
+        "choices": "最多 3 个志愿；最多 2 人组队（McAlester AAP 必须两人一组，Deep Fork 只能单人）。2026-27 年 10 个猎号、101 个名额",
+        "firstRoundZh": "独立抽签；池内机会 = 积分 + 1",
+        "splitZh": "2026 年春（2025 年抽签）：13,342 份申请 / 101 个名额（约 132 份中 1 个）；最好抽的 Little River NWR（6040）1,113 份 / 20 个，Tishomingo NWR 1,670 份 / 3 个",
+        "nonresidentZh": "同一个抽签；中签奖励火鸡执照居民和非居民都是 $20",
+        "resetZh": "同鹿"
+      },
+      {
+        "speciesZh": "青少年春季火鸡（Category 7，猎号 7xxx）",
+        "speciesIds": [
+          "wild-turkey"
+        ],
+        "choices": "最多 3 个志愿；只能单人；猎期第一天 15 岁以下、要成人陪同。2026-27 年 8 个猎号、37 个名额",
+        "firstRoundZh": "独立抽签；池内机会 = 积分 + 1",
+        "splitZh": "2026 年春：1,294 份申请 / 25 个名额（约 52 份中 1 个）；Deep Fork NWR（7020）259 份 / 10 个最好抽",
+        "nonresidentZh": "非居民青少年也能报",
+        "resetZh": "同鹿"
+      },
+      {
+        "speciesZh": "土地主叉角羚（Landowner Antelope）",
+        "speciesIds": [
+          "pronghorn"
+        ],
+        "choices": "每份申请至少 160 英亩、在 Cimarron 和 / 或 Texas 县，只能由土地所有者或经营者申请（租猎场的和雇工不算），不能拆地多报；联邦土地（Rita Blanca）不算",
+        "firstRoundZh": "单独的土地主抽签（2026 年 3 月 9–30 日申请，4 月初出结果）；ODWC 没提积分",
+        "splitZh": "任意性别许可只能在申请的土地上用，没用掉的可以在该县只限母羚季用；母羚许可全县有效（要土地主许可）",
+        "nonresidentZh": "「Permits may be transferred one time only」——中签土地主可以转让一次（任意性别 8 月 20 日前、母羚 11 月 14 日前办），这是非居民拿到叉角羚枪猎许可的另一条路；受让人照样要买叉角羚执照",
+        "resetZh": "「Landowner permits are not once in a lifetime」"
+      }
+    ],
+    "keyPointsZh": [
+      "**一般季不用抽签**：鹿（弓猎、前装枪、枪猎）、火鸡、黑熊、私人土地马鹿和弓猎叉角羚都是直接买执照；非居民要非居民年票 $209 + 物种执照（鹿每季 $501、马鹿 / 叉角羚 / 熊 $506、火鸡 $40）。",
+      "**非居民鹿执照要提前买**：开季当天或之后买的要等两个日历日才生效（「two-calendar-day waiting period」）；开季前一天以前买的没有等待期。",
+      "**非居民进 WMA 要签到**：名单上的 WMA 和钓鱼区，非居民（任何年龄、含终身执照持有人）每次进出都要在 Go Outdoors Oklahoma 签到、签退，免费、不限次数。",
+      "**Controlled hunts 是加权随机**：机会 = 积分 + 1；申请费居民 $10 / 非居民 $50（每人每年一次），可加买 1 分、买 PointGuard（各 $10 / $50）、加志愿 $3 / 个。",
+      "**马鹿、叉角羚终身一次**：中签后不能再报；每年一半名额先从 20 分以上的人里抽。Wichita 公马鹿 2025-26 年 8,668 份申请抢 40 个，叉角羚 13,501 份抢 40 个。",
+      "**统计里的申请数包含所有志愿**：名额 ÷ 申请数是每份申请的平均机会，不是第一志愿的机会。",
+      "**2027 年 controlled hunt 申请日期还没公布**：往年 4 月初开、5 月 20 日左右截止，6 月中旬出结果。"
+    ]
+  },
+  "deadlines": [
+    {
+      "id": "ok-2026-holiday-antlerless-close",
+      "titleZh": "节日无角鹿 / 马鹿枪猎季结束；2026 年历年执照到期",
+      "date": "2026-12-31",
+      "speciesIds": [
+        "whitetail-deer",
+        "mule-deer",
+        "elk",
+        "pronghorn",
+        "wild-turkey"
+      ],
+      "noteZh": "节日无角鹿枪猎季 12 月 18–31 日（另 2 头无角，不计入 6 头）；节日无角马鹿枪猎同期（只在开放区）。马鹿、叉角羚、火鸡执照是 1 月 1 日–12 月 31 日有效：**2027 年 1 月打马鹿、叉角羚、秋季火鸡要有 2027 年的执照**（「must possess … for the current calendar year」），1 月没用掉的可以留到 2027 年秋季；狩猎执照本身是购买起 365 天。",
+      "url": "https://www.wildlifedepartment.com/hunting/seasons"
+    },
+    {
+      "id": "ok-2027-archery-close",
+      "titleZh": "鹿、马鹿弓猎季和秋季火鸡弓猎季结束；只限母羚的叉角羚土地主季结束",
+      "date": "2027-01-15",
+      "speciesIds": [
+        "whitetail-deer",
+        "mule-deer",
+        "elk",
+        "wild-turkey",
+        "pronghorn"
+      ],
+      "noteZh": "鹿弓猎、马鹿弓猎、秋季火鸡弓猎都是 2026 年 10 月 1 日–2027 年 1 月 15 日；1 月 1–15 日打的鹿计入 2026 年限额。叉角羚枪猎（只限母羚、土地主许可）2026 年 11 月 28 日–2027 年 1 月 15 日。",
+      "url": "https://www.wildlifedepartment.com/hunting/seasons"
+    },
+    {
+      "id": "ok-2027-sw-elk-close",
+      "titleZh": "马鹿特别西南区追加无角枪猎季结束",
+      "date": "2027-01-31",
+      "speciesIds": [
+        "elk"
+      ],
+      "noteZh": "Caddo、Comanche、Kiowa 三县私人土地：2026 年 11 月 21 日–12 月 6 日和 2027 年 1 月 1–31 日只限无角马鹿；1 月打要有 2027 年的马鹿执照，1 月打的计入 2026 年限额。",
+      "url": "https://www.wildlifedepartment.com/Magazine/2026/2026-27%20Oklahoma%20Fishing%20and%20Hunting%20Regulations.pdf"
+    },
+    {
+      "id": "ok-2027-pheasant-duck-close",
+      "titleZh": "雉鸡季、1 / 2 区野鸭季结束",
+      "date": "2027-01-31",
+      "speciesIds": [
+        "ring-necked-pheasant",
+        "ducks",
+        "american-coot"
+      ],
+      "noteZh": "雉鸡 2026 年 12 月 1 日–2027 年 1 月 31 日；野鸭、秋沙鸭、骨顶 1 / 2 区 11 月 14 日–12 月 6 日和 12 月 12 日–1 月 31 日，Panhandle 10 月 10 日–1 月 13 日。",
+      "url": "https://www.wildlifedepartment.com/hunting/seasons"
+    },
+    {
+      "id": "ok-2027-geese-close",
+      "titleZh": "暗色雁、浅色雁常规季结束",
+      "date": "2027-02-14",
+      "speciesIds": [
+        "geese",
+        "canada-goose",
+        "cackling-goose",
+        "snow-goose",
+        "rosss-goose"
+      ],
+      "noteZh": "11 月 7 日–12 月 6 日和 12 月 12 日–2 月 14 日；白额雁到 2 月 7 日；浅色雁保护令季（COLGS）到 3 月 30 日：ODWC 季节页写 2 月 15 日开始，法规册写 2 月 13 日（和常规季到 2 月 14 日重叠，2 月 15 日更说得通），以 ODWC 最新公告为准。",
+      "url": "https://www.wildlifedepartment.com/hunting/seasons"
+    },
+    {
+      "id": "ok-2027-quail-close",
+      "titleZh": "鹌鹑季结束",
+      "date": "2027-02-15",
+      "speciesIds": [
+        "bobwhite-quail",
+        "scaled-quail"
+      ],
+      "noteZh": "2026 年 11 月 14 日–2027 年 2 月 15 日全州；非居民 5 天执照不能打鹌鹑；部分 WMA 1 月 31 日后不对非居民开放。",
+      "url": "https://www.wildlifedepartment.com/hunting/seasons"
+    },
+    {
+      "id": "ok-2027-furbearer-close",
+      "titleZh": "毛皮动物季和松鼠季结束",
+      "date": "2027-02-28",
+      "speciesIds": [
+        "bobcat",
+        "american-badger",
+        "gray-fox",
+        "red-fox",
+        "mink",
+        "muskrat",
+        "opossum",
+        "river-otter",
+        "weasel",
+        "tree-squirrel"
+      ],
+      "noteZh": "短尾猫、獾、灰狐、赤狐、水貂、麝鼠、负鼠、水獭、鼬 2026 年 12 月 1 日–2027 年 2 月 28 日；季后 10 个工作日内处理或申报皮张；短尾猫和水獭皮 3 月 12 日以后不再挂出口标签。松鼠 2026 年 5 月 15 日–2027 年 2 月 28 日。",
+      "url": "https://www.wildlifedepartment.com/hunting/seasons"
+    },
+    {
+      "id": "ok-2027-rattlesnake-open",
+      "titleZh": "响尾蛇季开始",
+      "date": "2027-03-01",
+      "speciesIds": [
+        "rattlesnakes",
+        "prairie-rattlesnake",
+        "timber-rattlesnake",
+        "western-diamondback-rattlesnake",
+        "western-massasauga"
+      ],
+      "noteZh": "3 月 1 日–6 月 30 日，草原响尾蛇、西部菱斑响尾蛇、森林响尾蛇和马萨索加响尾蛇不限数量；要狩猎执照（有组织活动上可用 $5 的 5 天响尾蛇许可）。",
+      "url": "https://www.wildlifedepartment.com/Magazine/2026/2026-27%20Oklahoma%20Fishing%20and%20Hunting%20Regulations.pdf"
+    },
+    {
+      "id": "ok-2027-rabbit-close",
+      "titleZh": "兔季结束",
+      "date": "2027-03-15",
+      "speciesIds": [
+        "cottontail-rabbit",
+        "swamp-rabbit",
+        "jackrabbit"
+      ],
+      "noteZh": "2026 年 10 月 1 日–2027 年 3 月 15 日；棉尾兔每日 10、沼泽兔每日 3、长耳大野兔每日 3（Cimarron、Texas、Beaver 县 10），I-35 以东不开放长耳大野兔。",
+      "url": "https://www.wildlifedepartment.com/hunting/seasons"
+    },
+    {
+      "id": "ok-2027-youth-spring-turkey",
+      "titleZh": "2027 青少年春季火鸡",
+      "date": "2027-04-10",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "4 月 10–11 日全州，17 岁以下、成人陪同（成人不能带猎具）；打的计入春季 1 只限额。",
+      "url": "https://www.wildlifedepartment.com/hunting/seasons"
+    },
+    {
+      "id": "ok-2027-spring-turkey-open",
+      "titleZh": "2027 春季火鸡季开始",
+      "date": "2027-04-16",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "4 月 16 日–5 月 16 日全州，1 只有胡须的火鸡，只能用霰弹枪（不大于 BB 号）或弓；非居民要非居民年票 + 春季火鸡执照（WMA 上再加猎鸟许可）。",
+      "url": "https://www.wildlifedepartment.com/hunting/seasons"
+    },
+    {
+      "id": "ok-2027-spring-turkey-close",
+      "titleZh": "2027 春季火鸡季结束",
+      "date": "2027-05-16",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "4 月 16 日–5 月 16 日。",
+      "url": "https://www.wildlifedepartment.com/hunting/seasons"
+    },
+    {
+      "id": "ok-2026-controlled-hunts",
+      "titleZh": "2026 controlled hunt 申请截止（已过）",
+      "date": "2026-05-20",
+      "speciesIds": [
+        "whitetail-deer",
+        "mule-deer",
+        "elk",
+        "pronghorn",
+        "wild-turkey"
+      ],
+      "noteZh": "2026 年 4 月 1 日–5 月 20 日网上申请（马鹿、叉角羚、鹿、残障鹿、青少年鹿、春季火鸡、青少年火鸡），6 月 10 日后邮件出结果。**2027 年日期未公布**，ODWC：「generally opens in early April」。",
+      "url": "https://www.wildlifedepartment.com/hunting/controlledhunts"
+    },
+    {
+      "id": "ok-2026-landowner-antelope",
+      "titleZh": "2026 土地主叉角羚抽签截止（已过）",
+      "date": "2026-03-30",
+      "speciesIds": [
+        "pronghorn"
+      ],
+      "noteZh": "3 月 9–30 日，4 月初出结果；任意性别许可转让 / 认领 8 月 20 日前，母羚 11 月 14 日前。2027 年日期未公布。",
+      "url": "https://www.wildlifedepartment.com/hunting/controlledhunts/landowner-antelope"
+    },
+    {
+      "id": "ok-2026-bear-license",
+      "titleZh": "2026 熊执照购买截止（已过）",
+      "date": "2026-09-30",
+      "speciesIds": [
+        "black-bear"
+      ],
+      "noteZh": "弓猎熊执照必须在弓猎季第一天（10 月 1 日）之前买，前装枪熊执照在 10 月 24 日之前买；当天和之后不卖。",
+      "url": "https://www.wildlifedepartment.com/Magazine/2026/2026-27%20Oklahoma%20Fishing%20and%20Hunting%20Regulations.pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "nonresident-licenses",
+      "titleZh": "非居民打什么要买什么",
+      "essential": true,
+      "summaryZh": "非居民打大型猎物、火鸡、鹌鹑、水禽都要非居民年票（$209）再加物种执照：鹿每季 $501、马鹿 / 叉角羚每头 $506、熊 $506、火鸡 $40；5 天执照（$75）只能打小型猎物、毛皮动物、雉鸡和鸽等。",
+      "bodyZh": "ODWC 执照要求表（2026-27 法规第 7 页）和价格表：\n- **鹿**：非居民年票 $209 + 非居民鹿执照，**弓猎、前装枪、枪猎各一张、各 $501**（每张含该季限额）。「The adult nonresident 5-day hunting license is not valid for hunting deer.」\n- **马鹿**：年票 + 非居民马鹿执照 $506（**每打一头一张**）；私人土地马鹿季直接买，要土地主书面许可。\n- **叉角羚**：年票 + 非居民叉角羚执照 $506（每头一张）；弓猎直接买，枪猎只能抽签。\n- **黑熊**：年票 + 非居民熊执照 $506，**必须在该季开始前买**。\n- **火鸡**：年票 + 火鸡执照 $40（春季、秋季各一张）；**在 WMA 上打还要非居民猎鸟许可 $100**。\n- **鹌鹑、水禽**：只能用年票（加 HIP；水禽再加州水禽执照 $31 和联邦候鸟印花 $29）；雉鸡、鸽、沙锥等可用 5 天执照。非居民在 WMA 上打任何猎鸟都要 $100 猎鸟许可。\n- **5 天执照**（$75，自选 5 天）：「Not valid for big game, waterfowl, turkey or quail」——松鼠、兔、草原犬鼠、郊狼和毛皮动物（射猎和诱捕）、雉鸡、鸽等可以用。\n- **17 岁以下**：非居民青少年年票 $151（或 5 天 $76）已含鹿、火鸡、马鹿、熊、叉角羚执照。\n- **非居民土地主**：「There are no license or permit exemptions for nonresident landowners.」在俄克拉何马有地但不住的人算非居民。\n- **准入许可**：Honobia Creek、Three Rivers WMA 和所有 OLAP 地块，非居民不论年龄都要 Land Access Permit（$200）；**Herron Family WMA 只对居民开放**。",
+      "url": "https://www.wildlifedepartment.com/licensing/regs/license-fees"
+    },
+    {
+      "id": "nonresident-deer-wait",
+      "titleZh": "非居民鹿执照：开季后买要等两天",
+      "essential": true,
+      "summaryZh": "非居民鹿执照在对应鹿季开始当天或之后买，要等两个日历日才生效；开季前一天以前买的没有等待期。",
+      "bodyZh": "2026-27 法规：「Nonresident deer hunting licenses are subject to a mandatory two-calendar-day waiting period from the date of purchase before they become valid for hunting or assisting others. This waiting period does not apply to licenses purchased prior to the opening day of the specific deer season, or to nonresidents participating in Department-exempted special hunts. The exact valid dates are printed directly on the license for verification.」\n- ODWC 的例子：9 月 30 日晚 11:59 买非居民鹿弓猎执照，10 月 1 日开季早上就能打；10 月 1 日零点以后买，要到 **10 月 3 日**才生效。\n- 原因（ODWC 2026 年 9 月）：2024-25 年 34% 的非居民鹿执照是在登记猎物前一小时内才买的。无证打猎最低罚款 $2,000 或 10 天以上拘留（或两者并罚）、赔偿最高 $5,000，并吊销在全美 50 个州的狩猎和钓鱼资格。\n- 三个鹿季（弓猎 10 月 1 日、前装枪 10 月 24 日、枪猎 11 月 21 日）各自算开季日；**计划去打就提前买**。不只是打到才要执照，「hunters must possess a valid, active deer license in order to hunt」。",
+      "url": "https://www.wildlifedepartment.com/outdoorok/ooj/oklahoma-nonresident-hunters-must-obtain-deer-licenses-advance"
+    },
+    {
+      "id": "nonresident-check-in",
+      "titleZh": "非居民进公共猎区要签到、签退",
+      "essential": true,
+      "summaryZh": "2025 年新规：非居民进 ODWC 名单上的 WMA 和钓鱼区（约 100 处）每次都要在 Go Outdoors Oklahoma 签到、离开时签退，免费、不限次数；居民只在 OLAP 限制准入地块签到。",
+      "bodyZh": "ODWC「Public Check-In」：「The Oklahoma Wildlife Conservation Commission adopted new rules in 2025 that require nonresidents accessing certain Oklahoma public hunting and fishing areas to check in and check out of the area … There is no additional cost … There is no limit to the number of check-ins.」\n- **谁要签到**：「All nonresidents accessing the above list of areas are required to check in; this includes nonresidents of any age and nonresidents who are lifetime license holders.」唯一例外是只沿县道穿过。居民和非居民进 OLAP 限制准入地块都要签到。\n- **哪些地方**：东南（Atoka、Honobia Creek、McGee Creek、Pushmataha、Three Rivers 等）、西南（Cross Timbers、Fort Cobb 等）、东北（Cherokee、Cookson、Spavinaw、Fort Gibson 等）、西北（Beaver River、Canton、Black Kettle、Rita Blanca 等）的大多数 WMA 和部门湖泊，完整名单见 ODWC 签到页。\n- **怎么做**：Go Outdoors Oklahoma 网站或 App →「WMA & OLAP Check-in」→ 选地区 → 填日期、目的 → 提交；离开后回来点「Sign out」。一次只能签到一个地区，换地区要先签退。手机信号差的地方可以**提前几天签到**。",
+      "url": "https://www.wildlifedepartment.com/check-in"
+    },
+    {
+      "id": "controlled-hunts",
+      "titleZh": "Controlled hunts 怎么报",
+      "essential": true,
+      "summaryZh": "每年 4 月初到 5 月中旬在 GoOutdoorsOklahoma.com 网上申请；先买当年有效的狩猎执照；每人每个类别只能交一份申请；申请费居民 $10 / 非居民 $50；中签自动扣奖励执照费和联邦用地费。",
+      "bodyZh": "- **什么是 controlled hunt**：鹿、马鹿、叉角羚、火鸡的定额抽签，「They are held in areas where unrestricted public hunting would pose safety concerns or where overharvest might occur」——WMA、国家野生动物保护区（Wichita Mountains、Salt Plains、Deep Fork、Sequoyah、Tishomingo、Little River、Washita）、McAlester 陆军弹药厂、Camp Gruber、工兵团湖区和保护区，平时不开放这些物种。2026-27 年 174 个猎号。\n- **先买执照**：「all applicants (residents and non-residents) must possess a valid Oklahoma hunting license for the current calendar year of the drawing」——非居民年票、财年票或 5 天执照都行，抽不中不退。\n- **每类别一份申请**，类别内可报多个猎号（马鹿 3、叉角羚 3、鹿 5、残障鹿 3、青少年鹿 3、春季火鸡 3、青少年火鸡 3），每个猎号只能选一次，超出的 $3 / 个。组队时**只能由一个人填**，同一个人被填两次会被取消资格。\n- **年龄**：最低 14 岁（青少年类别 15 岁以下；McAlester AAP、Salt Plains NWR、USDA Grazinglands 12 岁；**Wichita Mountains NWR 18 岁**）。马鹿、叉角羚中签者猎前必须完成猎人教育。\n- **费用**：申请费居民 $10 / 非居民 $50（每人每年一次，含「只买积分」）；可选加买 1 分、PointGuard（各 $10 / $50）。**中签后**自动扣：居民奖励鹿执照 $36、火鸡 $20、马鹿 / 叉角羚 $51；**非居民 $501 / $20 / $506 / $506**，费用页另列非居民「Permit Fee」$50；联邦土地另收 $20–$50。不退款，没到场的名额不补。\n- **出结果**：6 月 10 日后发邮件；在账户「Controlled Hunt Applications & Awards」里看文件、打印猎区说明和地图，许可证邮寄。\n- controlled hunt 许可只能用在指定猎区和日期，一般季执照不能用在 controlled hunt；controlled hunt 打的鹿、马鹿、火鸡不计入一般季限额，**叉角羚计入**（「Antelope taken through controlled hunts or landowner permit are not bonus」）。",
+      "url": "https://www.wildlifedepartment.com/hunting/controlledhunts/need-to-know"
+    },
+    {
+      "id": "application-dates",
+      "titleZh": "申请时间（2027 年未公布）",
+      "summaryZh": "Controlled hunts 2026 年 4 月 1 日–5 月 20 日、6 月 10 日后出结果；2027 年 ODWC 只说「generally opens in early April」。土地主叉角羚 2026 年 3 月 9–30 日。",
+      "bodyZh": "- **Controlled hunts**：2025 年和 2026 年都是 4 月 1 日–5 月 20 日，抽签在 6 月。**2027 年日期在 2026-12-19 还没公布**。\n- **土地主叉角羚**：2026 年 3 月 9–30 日，4 月初出结果。\n- 其余（鹿、火鸡、熊、私人土地马鹿、弓猎叉角羚、小型猎物、毛皮动物）都不用申请，直接买执照；但**熊执照必须在开季前买**，**非居民鹿执照开季后买要等两天**。",
+      "url": "https://www.wildlifedepartment.com/hunting/controlledhunts"
+    },
+    {
+      "id": "once-in-a-lifetime",
+      "titleZh": "马鹿、叉角羚终身一次和 20 分以上名额",
+      "summaryZh": "Controlled hunt 的马鹿和叉角羚中签后终身不能再报；每年一半名额先从该类别 20 分以上的人里抽。",
+      "bodyZh": "- 「Since elk and antelope hunts are once-in-a-lifetime hunts, successful applicants are never again eligible to apply for those categories.」中签不去也算用掉，除非买了 PointGuard 并在猎期前申请。\n- 「an initial drawing for half of all hunt permits will be taken from the pool of only those applicants having 20 or more preference points. The remaining half of all hunt permits will be drawn from the pool of everyone who applied (excluding hunt winners from the initial drawing).」\n- 积分每年最多 +2（没中 1 分 + 加买 1 分），所以从 0 分起至少要 10 年才进 20 分池。\n- 不受终身限制的路：私人土地马鹿季（直接买执照、要土地主许可、各区有配额）；弓猎叉角羚（直接买）；土地主叉角羚许可（「Landowner permits are not once in a lifetime」）。",
+      "url": "https://www.wildlifedepartment.com/hunting/controlledhunts/need-to-know"
+    },
+    {
+      "id": "elk-private-land",
+      "titleZh": "马鹿：私人土地季、分区配额和土地主书面许可",
+      "summaryZh": "马鹿在私人土地上直接买执照打（每头一张），要土地主书面许可、各区收获配额满即关闭；ODWC 土地只开放 controlled hunt。",
+      "bodyZh": "- **季节（只在开放区的私人土地）**：弓猎 2026 年 10 月 1 日–2027 年 1 月 15 日；青少年枪猎 10 月 16–18 日；前装枪 10 月 24 日–11 月 1 日；枪猎 11 月 21 日–12 月 6 日；节日无角枪猎 12 月 18–31 日。全年合计 2 头（按区）。\n- **分区和配额**：Panhandle（Beaver、Cimarron、Texas 县）每人 2 头（其一须无角）、配额 80（有角最多 60）；Special Northwest（Woodward、Dewey、Ellis 县和 Roger Mills 县北部）1 头、配额 8（有角最多 3）；Northwest 1 头、8；Northeast 1 头、20；Southeast 1 头、5；Special Southeast（Carter、Murray 县 I-35 以东）1 头、8（有角最多 5）；Southwest 1 头、30。**Special Southwest（Caddo、Comanche、Kiowa 县）**另有季节：弓猎 10 月 1–7 日和 12 月 12–16 日、枪猎 10 月 8–14 日和 12 月 17–20 日、青少年 10 月 16–18 日、追加无角枪猎 11 月 21 日–12 月 6 日和 2027 年 1 月 1–31 日，前装枪关闭；每人 2 头（其一须无角），**不设配额**，合法公马鹿要一侧至少 5 个叉。\n- 「Before hunting, all hunters must check the Wildlife Department's website … to ensure the quota has not been met for the zone in which they will be hunting. Once the zone quota has been met, the season is closed.」\n- 「All elk hunters must possess written permission from the landowner or, where appropriate, the lessee (tenant). Permission must be carried on the person while hunting elk.」\n- 「Elk hunting is closed on all Department owned or managed lands, except for controlled elk hunt permittees」；OLAP 地块也禁止打马鹿。\n- 2025-26 年全州收获 844 头马鹿，多数在 Special Southwest Zone。",
+      "url": "https://www.wildlifedepartment.com/Magazine/2026/2026-27%20Oklahoma%20Fishing%20and%20Hunting%20Regulations.pdf"
+    },
+    {
+      "id": "pronghorn",
+      "titleZh": "叉角羚：只在 Panhandle 西部",
+      "summaryZh": "叉角羚只在 Cimarron 县和 Texas 县 SH-136 以西开放；弓猎 10 月 1–14 日直接买执照，枪猎只能靠 controlled hunt 或土地主抽签；都要土地主书面许可。",
+      "bodyZh": "- 弓猎：10 月 1–14 日，执照直接买（每头一张），「Archery antelope are not bonus and count toward the combined season limit」。\n- 枪猎（只能抽签）：9 月 3–6 日任意性别、9 月 7–16 日只限母羚（controlled hunt），2026 年 11 月 28 日–2027 年 1 月 15 日只限母羚（土地主许可）。\n- 全年合计 2 头，公羚最多 1 头；**有黑色颊斑的才算公羚**，没有的一律算母羚（母羚也可能有角）。\n- 「All antelope hunters must possess written permission from the landowner or, where appropriate, the lessee (tenant).」\n- 2025-26 年 Panhandle 共收获 80 头。",
+      "url": "https://www.wildlifedepartment.com/Magazine/2026/2026-27%20Oklahoma%20Fishing%20and%20Hunting%20Regulations.pdf"
+    },
+    {
+      "id": "bear",
+      "titleZh": "黑熊：东南部、季前买执照",
+      "summaryZh": "黑熊只在东南部开放（弓猎 10 月 1–18 日、前装枪 10 月 24 日–11 月 1 日），全季 1 头；执照必须在季前买；2026 年起没有配额。",
+      "bodyZh": "- **开放区**：Choctaw、Haskell、Latimer、Le Flore、McCurtain、Pushmataha 县；McIntosh、Muskogee、Sequoyah 县 I-40 以南；Atoka、Bryan、McIntosh、Pittsburg 县 US-69 以东。\n- **禁止**：WMA 上投饵、打幼熊或带幼熊的母熊、打戴项圈的熊、追冬眠的熊、用狗追熊。私人土地可以投饵。\n- 「As of June 2026 there is no quota for Bear Muzzleloader season.」\n- 打到后要立即挂上姓名和客户号，并**打电话给 ODWC 指定人员**亲自送检，送检前头和性器官要连在皮上。\n- 2025 年共收获 54 头（弓猎 49、前装枪 5），成功的猎人里有 10 位外州人（德州 7 等）。",
+      "url": "https://www.wildlifedepartment.com/Magazine/2026/2026-27%20Oklahoma%20Fishing%20and%20Hunting%20Regulations.pdf"
+    },
+    {
+      "id": "deer-seasons",
+      "titleZh": "鹿：季节、合计限额和无角鹿分区",
+      "summaryZh": "弓猎 10/1–1/15、青少年枪猎 10/16–18、前装枪 10/24–11/1、枪猎 11/21–12/6、节日无角 12/18–31；全年合计 6 头（有角最多 2 头），各季无角数量按 10 个分区；任何季都不能打无角骡鹿。",
+      "bodyZh": "- **合计限额**：「Six: no more than two may be antlered」（弓猎、青少年枪猎、前装枪、枪猎合计）；controlled hunt 和节日无角季打的不计入。有角鹿 = 任一侧鹿角露出毛发线 3 英寸以上。\n- **各季**：弓猎 6 头（有角最多 2）；青少年枪猎（17 岁以下、成人陪同）2 头（有角最多 1）；前装枪、枪猎各 4 头（有角最多 1），无角数量：1 区 1 头、2 / 7 / 8 区 4 头、3 / 4 / 5 / 6 / 9 区 2 头、10 区 1 头；节日无角枪猎 2 头。\n- **1 区前装枪无角鹿说法不一**：法规册（第 36–37 页）和 ODWC 鹿季网页的季节条都写前装枪「Zone 1: One Antlerless」，但同一网页的 1 区说明写「Zone 1 is closed to antlerless muzzleloader harvest」。去 1 区用前装枪打无角鹿之前向 ODWC 确认。\n- **节日无角枪猎（12 月 18–31 日）要哪张执照** ODWC 没写明（法规只说要该季的鹿执照，价格表没有单列），去打之前确认。\n- **骡鹿**：「Harvest of antlerless mule deer is prohibited」（各季）；骡鹿主要在西部几县，2025-26 年共收获 294 头。\n- 公共猎区的季节和限额可能和全州不同，见各 WMA 规定。\n- 2025-26 年全州鹿收获 133,791 头（史上第二），弓猎 39,084、前装枪 15,636、三个枪猎季合计 79,071；无角占 45%。",
+      "url": "https://www.wildlifedepartment.com/Magazine/2026/2026-27%20Oklahoma%20Fishing%20and%20Hunting%20Regulations.pdf"
+    },
+    {
+      "id": "hunter-education",
+      "titleZh": "猎人教育和学徒执照",
+      "summaryZh": "30 岁以下必须有猎人教育证（外州证书 ODWC 可承认），没有的可以买「学徒」执照、由 18 岁以上有证的人陪同（大型猎物要在一臂之内）。31 岁以上和军人免。",
+      "bodyZh": "- 「Anyone 30 years of age or younger who is not Hunter Education certified must hunt as an apprentice」；「A certificate issued by another state or country and approved by the Wildlife Department may be accepted.」\n- 陪同人 18 岁以上、有猎人教育证或豁免；大型猎物（鹿、马鹿、熊、叉角羚）「within arm's lengths of the apprentice hunter」，小型猎物（含火鸡）在视线内、正常说话能听见。\n- Controlled hunt：马鹿、叉角羚可以用学徒执照申请，但去打之前要拿到证；鹿、残障鹿、春季火鸡用学徒执照的要和一位 21 岁以上、有证的持证猎人组队申请。",
+      "url": "https://www.wildlifedepartment.com/Magazine/2026/2026-27%20Oklahoma%20Fishing%20and%20Hunting%20Regulations.pdf"
+    },
+    {
+      "id": "youth-days",
+      "titleZh": "青少年专门猎期（17 岁以下）",
+      "summaryZh": "青少年鹿枪猎（10 月 16–18 日）和青少年 / 退伍军人 / 现役军人水禽日的「青少年」都是 17 岁以下；陪同成人 18 岁以上，不能一起用枪打。",
+      "bodyZh": "- **青少年鹿枪猎**：10 月 16–18 日，「17 years old and younger」，要有 18 岁以上、持当年狩猎执照的成人陪同；陪同成人不能用枪打（有执照可以弓猎），可同时打 1 只火鸡（计入秋季 1 只）。青少年马鹿枪猎同期。\n- **青少年、退伍军人和现役军人水禽日**：Panhandle 2026 年 10 月 3 日和 2027 年 1 月 30 日，1 / 2 区 2026 年 11 月 7 日和 2027 年 2 月 6 日。法规册：「Youth hunters must be 17 or younger」；ODWC 新规页：「the definition of youth has changed from 15 to 17 years of age」——如果别的 ODWC 页面还写 15 岁，那是旧说法。陪同成人 18 岁以上、有猎人教育证或豁免，不能打鸭（本人是退伍或现役军人除外）。\n- 青少年春季火鸡（2027 年 4 月 10–11 日）和 controlled hunt 青少年类别（猎期第一天 15 岁以下）的年龄要求不同，以各自规定为准。",
+      "url": "https://www.wildlifedepartment.com/hunting/regs/regulation-changes"
+    },
+    {
+      "id": "hunter-orange",
+      "titleZh": "荧光橙衣物",
+      "summaryZh": "用枪（前装枪或枪）打叉角羚、熊、鹿、马鹿要戴橙色帽子并穿橙色上衣，合计至少 400 平方英寸；这些枪季期间其他猎人（含弓猎、诱捕）也要有橙色帽子或上衣。",
+      "bodyZh": "- 「All hunters participating in any antelope, bear, deer or elk season using a firearm (muzzleloader or gun) must wear both a head covering and an outer garment above the waistline, both totaling at least 400 square inches of hunter orange」；迷彩橙可以。\n- 弓猎鹿、马鹿等的猎人在任何枪季开放区（包括不开放枪猎的公共土地）要穿戴橙色帽子或上衣之一。\n- 其他猎人和诱捕者在这些枪季期间也要（打水禽、乌鸦、鹤、鸽和夜间猎毛皮动物的除外）。私人土地同样适用。",
+      "url": "https://www.wildlifedepartment.com/Magazine/2026/2026-27%20Oklahoma%20Fishing%20and%20Hunting%20Regulations.pdf"
+    },
+    {
+      "id": "tagging-echeck",
+      "titleZh": "现场标签和 E-Check 登记",
+      "summaryZh": "打到鹿、马鹿、叉角羚、火鸡、熊立即挂上写有姓名、客户号、日期时间的现场标签；离开猎区 24 小时内用 E-Check 网上或 App 登记（熊要送检）。",
+      "bodyZh": "- 现场标签可以是任何东西，只要写明姓名、客户号、猎获日期和时间，一直跟着胴体直到登记。\n- 「All deer, elk, antelope, and turkey must be checked within 24 hours of leaving the hunt area prior to processing the carcass」——GoOutdoorsOklahoma.com、Go Outdoors Oklahoma App 或 ODWC 工作人员；拿到的确认号要跟着胴体到最终目的地或加工 / 冷藏点。鹿和马鹿可以分成四块登记，但性器官要自然连着、头要随行。\n- 火鸡要留一条腿带脚或胡须作为性别证据；带胡须的母火鸡胡须不能剪。熊要由猎人本人交 ODWC 人员送检。",
+      "url": "https://www.wildlifedepartment.com/Magazine/2026/2026-27%20Oklahoma%20Fishing%20and%20Hunting%20Regulations.pdf"
+    },
+    {
+      "id": "cwd-carcass",
+      "titleZh": "CWD：外州鹿科胴体不能带入；监测区内要先分割",
+      "summaryZh": "任何外州的鹿、马鹿胴体都不能带进俄克拉何马，只能带去骨肉、无脊柱的四分体、清理干净的头骨和角、牙、皮和成品标本；在 Cimarron、Texas、Woodward、McCurtain 县的 CWD 监测区内打的鹿和马鹿要在区内分割好才能带出。",
+      "bodyZh": "- 「No person shall import, transport, or possess any cervid carcass or part of a cervid carcass from outside the boundaries of Oklahoma.」例外：鹿角或连干净头骨板的角、清理干净的头骨；不含脊髓组织的四分体或去掉所有脊柱的肉；清理干净的牙；成品标本；皮或鞣制品；送往合法登记标本师的整只猎物。**从加州开车经过别的州时也要遵守每个经过州的规定。**\n- 选择性监测区（SSA）：「hunters who harvest deer or elk within the boundaries of an SSA must process those animals before leaving the SSA」，区内有自愿检测冰柜点。2026 年 9 月和 11 月 Texas 县又发现阳性鹿，Texas 县 SSA 扩大。\n- 胴体不能丢在水里或离住宅、公路 1/4 英里内不掩埋。",
+      "url": "https://www.wildlifedepartment.com/hunting/resources/deer/cwd"
+    },
+    {
+      "id": "public-lands",
+      "titleZh": "WMA 等公共土地规则",
+      "summaryZh": "ODWC 土地上禁止投饵、禁止携带夜视和热成像设备、禁止无人机；水禽保护区部分（WRP）10 月 15 日–1 月 31 日关闭；controlled hunt 期间猎区只对中签者开放；各 WMA 季节可能和全州不同。",
+      "bodyZh": "- 俄克拉何马约 95% 是私人土地，ODWC 公共土地超过 150 万英亩、约占全州土地的 4%，2025-26 年却出了全州 6.7% 的鹿。\n- **投饵**：ODWC 管理的土地（含工兵团土地）禁止投饵或在饵上打猎；盐块、矿物块和商业气味剂可以，含谷物的不行。\n- **设备**：「No person shall use or possess a night-vision device or a thermal imaging device; or takeoff, operate from, or land any unmanned aerial vehicle (Drone) on ODWC-owned or managed lands.」\n- **WRP（水禽保护区部分）**：「Areas closed to all public use and access from Oct. 15 - Jan. 31, except for controlled hunt permittees on days of their hunt」，只能用无毒弹（Canton、Hackberry Flat、Hugo、McClellan-Kerr、Red Slough、Wister 等湖区）。\n- **Controlled hunt 期间**：「no person is allowed in a controlled hunt area during specified dates and times without a controlled hunt permit」。\n- **露营**：同一 WMA 连续最多 16 天、30 天内最多 21 天；营地无人超过 48 小时不行。只能用不伤树的便携树架，猎期结束 14 天内拆走。\n- **准入许可**：Honobia Creek、Three Rivers WMA 和 OLAP 地块要 Land Access Permit（非居民 $200、不论年龄）；**Herron Family WMA「The area is open to residents only」**。\n- 国家野生动物保护区、陆军弹药厂等联邦土地另有自己的规定，多数只开放 controlled hunt。",
+      "url": "https://www.wildlifedepartment.com/Magazine/2026/2026-27%20Oklahoma%20Fishing%20and%20Hunting%20Regulations.pdf"
+    },
+    {
+      "id": "olap",
+      "titleZh": "OLAP（俄克拉何马私人土地开放计划）",
+      "summaryZh": "ODWC 租下的私人土地开放徒步打猎、钓鱼；非居民不论年龄都要 Land Access Permit（$200），不用再买猎鸟许可；禁止打马鹿、禁止投饵、禁止车辆和过夜。",
+      "bodyZh": "- 「Residents 18-63, and nonresidents any age, including lifetime license holders, are required to have a Land Access Permit to access all OLAP properties. Nonresidents do not need a game bird permit in addition to the Land Access Permit.」\n- 只能步行（不能骑马、开车、骑自行车）；开放时间日出前 2 小时到日落后 1 小时；季节和限额同全州；鹌鹑、雉鸡下午 4:30 收枪，春季火鸡晚上 7 点收枪；**禁止打马鹿**；禁止投饵、喝酒、过夜和明火。\n- 有些地块是「Limited Access」，要另外的免费每日许可并签到（居民和非居民都要）；有的只限弓和霰弹枪（不能用独头弹）。",
+      "url": "https://www.wildlifedepartment.com/Magazine/2026/2026-27%20Oklahoma%20Fishing%20and%20Hunting%20Regulations.pdf"
+    },
+    {
+      "id": "landowner-permission",
+      "titleZh": "土地主许可",
+      "summaryZh": "进入有标示、有人住或用于农牧林业的土地必须先得到许可；马鹿、叉角羚必须带书面许可；许可最长一年有效。",
+      "bodyZh": "- 「Hunters/Trappers must obtain permission to enter any posted or occupied land or land primarily devoted to farming, ranching or forestry purposes.」「Consent is not valid for more than one year, unless the owner, lessee, or occupant specifically grants consent for a specified period of time.」\n- 马鹿、叉角羚：必须随身带土地主或承租人的**书面**许可，只能在有许可的土地上打。\n- 禁止从公共道路、公路（含路权范围）和铁路路权上或跨越射击。",
+      "url": "https://www.wildlifedepartment.com/Magazine/2026/2026-27%20Oklahoma%20Fishing%20and%20Hunting%20Regulations.pdf"
+    },
+    {
+      "id": "hogs-predators-night",
+      "titleZh": "野猪、郊狼和夜猎",
+      "summaryZh": "私人土地上打野猪不用执照（大型猎物枪季期间用大口径枪要有该季执照），全年白天经许可可打；夜间只有土地主或书面指定人凭夜猎豁免可以打；一般人禁止用灯夜猎鹿和其他野生动物。",
+      "bodyZh": "- **野猪（私人土地）**：「Feral hogs may be taken year-round on private land during daylight hours with permission」；夜间只能由持契土地主或其书面指定人凭 Go Outdoors Oklahoma 的夜猎豁免打（鹿枪季期间要先通知猎区执法官）；方法不限。大型猎物枪季期间用独头弹或大于 .22 边缘发火的枪打野猪，要有该季执照。\n- **野猪（ODWC 土地）**：要狩猎执照；只能在开放中的猎季内用 ODWC 允许的方法，鹿季和火鸡季期间只能用该季的方法、时间和猎具；Hackberry Flat、Kaw、Sandy Sanders、Waurika WMA 全年禁止；不能活体带出。\n- **郊狼**：全年、不限数量，**禁止在天黑到天亮之间用人工光源或视觉猎犬**；17 岁以下打郊狼免执照。\n- **农业有害动物控制**：持俄克拉何马税务委员会农业豁免的土地主、农业承租人或其书面指定人，除鹿枪季外可以昼夜控制郊狼和野猪，可用头灯、热成像、夜视和车载探照灯。\n- 「No person may … kill any deer, feral animal or other wildlife … by the use of a vehicle-mounted spotlight or other powerful light at night」；带猎犬夜猎毛皮动物时可带 .22 边缘发火枪和随身灯。",
+      "url": "https://www.wildlifedepartment.com/Magazine/2026/2026-27%20Oklahoma%20Fishing%20and%20Hunting%20Regulations.pdf"
+    },
+    {
+      "id": "furbearers",
+      "titleZh": "毛皮动物：季节、限额和标签",
+      "summaryZh": "河狸、海狸鼠、浣熊、条纹臭鼬全年不限；短尾猫、獾、灰狐、赤狐、水貂、麝鼠、负鼠、水獭、鼬 12 月 1 日–2 月 28 日；短尾猫和水獭皮要挂 ODWC 永久标签。非居民用年票或 5 天执照即可。",
+      "bodyZh": "- 限额：短尾猫每执照季 20 只；灰狐和赤狐合计每日 2（赤狐最多 1）、每季 6（赤狐最多 2）；水獭每季 6；獾、水貂、麝鼠、负鼠、鼬不限。\n- **全年关闭**：迅狐（swift fox）、斑臭鼬（spotted skunk）、环尾猫（ringtail）。\n- 执照：居民狩猎执照；**非居民年票或非居民 5 天执照**（17 岁以下射猎毛皮动物或诱捕要青少年执照）。\n- 短尾猫、水獭皮在季后 10 个工作日后要持有、出售或带出州，必须先挂永久出口标签（找执法官、生物学家或指定标签点，3 月 12 日以后不再挂）。\n- 诱捕：合法夹具限定尺寸，2026 年起可用钢索套（WMA 上禁止）；每 24 小时巡一次；夹子要有主人姓名或客户号。",
+      "url": "https://www.wildlifedepartment.com/Magazine/2026/2026-27%20Oklahoma%20Fishing%20and%20Hunting%20Regulations.pdf"
+    },
+    {
+      "id": "reptiles-amphibians",
+      "titleZh": "响尾蛇、龟和牛蛙",
+      "summaryZh": "响尾蛇 3 月 1 日–6 月 30 日不限数量（狩猎执照）；其他爬行动物全年、每种每日 6 只（关闭名单除外）；水龟和牛蛙用钓鱼执照（用枪要狩猎执照），龟每种每日 6 只、牛蛙每日 15 只。",
+      "bodyZh": "- **响尾蛇**：草原响尾蛇、西部菱斑响尾蛇、森林响尾蛇、马萨索加响尾蛇 3 月 1 日–6 月 30 日不限数量；禁止往蛇洞灌任何有毒或石油类物质。\n- **全年关闭**：德州角蜥、美洲短吻鳄、西部鸡龟、北方地图龟、拟鳄龟（alligator snapping turtle）等 12 种。\n- **水龟**：钓鱼执照（用枪要狩猎执照），每种每日 6 只、持有 6 只；联邦水库禁止射龟；陆龟不能出售，水龟买卖要商业执照。\n- **牛蛙**：钓鱼执照可用钩线、鱼叉、弓箭等（不能用枪），用枪要狩猎执照；每日 / 持有 15 只；不能出售或运出州；Wichita Mountains NWR 禁止。",
+      "url": "https://www.wildlifedepartment.com/Magazine/2026/2026-27%20Oklahoma%20Fishing%20and%20Hunting%20Regulations.pdf"
+    },
+    {
+      "id": "prohibited-species",
+      "titleZh": "不开放的物种",
+      "summaryZh": "美洲狮没有狩猎季（只能在危及家畜或人身时打，并在 24 小时内上交）；迅狐、斑臭鼬、环尾猫全年关闭；美洲短吻鳄不能捕也不能持有。",
+      "bodyZh": "- 「There is no hunting season on mountain lions. However, mountain lions can be taken year-round when committing or about to commit depredation on any domesticated animal or when deemed an immediate safety hazard.」打死后要立刻通知执法官，24 小时内把胴体和皮交给 ODWC。\n- 迅狐、斑臭鼬、环尾猫全年关闭（「Statewide: closed year-round」）。\n- 「It is unlawful to possess an American alligator.」\n- 德州角蜥、西部鸡龟、北方地图龟、拟鳄龟等 12 种爬行动物全年关闭。",
+      "url": "https://www.wildlifedepartment.com/Magazine/2026/2026-27%20Oklahoma%20Fishing%20and%20Hunting%20Regulations.pdf"
+    },
+    {
+      "id": "residency",
+      "titleZh": "居民资格",
+      "summaryZh": "持有某州有效驾照就算该州居民；用俄克拉何马驾照证明居民身份要发证满 60 天；在俄克拉何马有地但不住的人算非居民。",
+      "bodyZh": "- 「Any person holding a valid driver's license is considered a resident of the state that issued the license.」用俄克拉何马驾照作唯一证明要发证至少 60 天（终身执照 6 个月）；水电账单不能当证明。\n- 「A nonresident is any individual who is a resident of another state or who has resided in Oklahoma for a period of less than 60 days」；拿了别州的居民狩猎、钓鱼执照或驾照，俄克拉何马居民身份就终止（现役军人除外）。\n- 驻俄克拉何马的现役军人及同住家属可以按居民买年度执照。",
+      "url": "https://www.wildlifedepartment.com/Magazine/2026/2026-27%20Oklahoma%20Fishing%20and%20Hunting%20Regulations.pdf"
+    },
+    {
+      "id": "nonresident-tips",
+      "titleZh": "给非居民（加州）的提示",
+      "summaryZh": "最现实的是一般季：私人土地鹿（弓猎 10 月、枪猎 11 月底）、东南部黑熊、春季火鸡；controlled hunt 每年 $50 报一次、积攒积分；马鹿、叉角羚终身一次、很难抽。",
+      "bodyZh": "- **先算钱**：鹿 = 年票 $209 + 每个季 $501；如果同一年弓猎和枪猎都去，要 $209 + $1,002。熊、马鹿、叉角羚每张 $506。\n- **鹿执照提前买**（开季前一天以前），否则等两天。\n- **公共土地**：去名单上的 WMA 每次签到、签退；WMA 上打火鸡、鹌鹑等猎鸟还要 $100 猎鸟许可；OLAP 和 Honobia Creek、Three Rivers 要 $200 准入许可；Herron Family WMA 进不去。\n- **Controlled hunts**：每年 4 月初到 5 月中旬报一次（$50 + 一张当年有效的狩猎执照，5 天执照 $75 也行），鹿和春季火鸡类别可以多报志愿；没中每年 +1 分，想快点攒分可以每类别加买 1 分（$50）。青少年鹿和残障鹿名额最宽松。\n- **私人土地马鹿**（例如 Special Southwest Zone 的 Caddo、Comanche、Kiowa 县）不用抽签，但要找到给书面许可的土地主。",
+      "url": "https://www.wildlifedepartment.com/licensing/regs/license-fees"
+    }
+  ],
+  "sources": [
+    {
+      "label": "ODWC：Preference Point System（积分＝多一份申请、没中 +1 分、中签清零、5 年不申请清零、组队取平均、大型猎物按马鹿→叉角羚→鹿顺序抽）",
+      "url": "https://www.wildlifedepartment.com/hunting/controlledhunts/prefpt",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "ODWC：Controlled Hunts – What Do I Need to Know Before Applying?（7 个类别、每类志愿数、组队、年龄、PointGuard、只买积分、加买积分、马鹿 / 叉角羚 20 分以上半数名额、居民和非居民申请资格）",
+      "url": "https://www.wildlifedepartment.com/hunting/controlledhunts/need-to-know",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "ODWC：How To Apply For Controlled Hunts（2026-27 猎号清单、申请步骤、$10 申请费）",
+      "url": "https://www.wildlifedepartment.com/hunting/controlledhunts/step-by-step",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "ODWC：Controlled Hunts – What does it Cost?（申请费居民 $10 / 非居民 $50；中签后的奖励执照费和联邦用地费）",
+      "url": "https://www.wildlifedepartment.com/hunting/controlledhunts/cost",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "ODWC：Controlled Hunts – I Have Applied. What Now?（6 月 10 日后邮件通知、中签自动扣费、没中得 1 分）",
+      "url": "https://www.wildlifedepartment.com/hunting/controlledhunts/post-application",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "ODWC：Landowner Antelope（土地主叉角羚抽签：2026 年 3 月 9–30 日申请、160 英亩、可转让一次、不算终身一次）",
+      "url": "https://www.wildlifedepartment.com/hunting/controlledhunts/landowner-antelope",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "ODWC：Controlled Hunts（申请期 2026 年 4 月 1 日–5 月 20 日；非居民公共区域签到和鹿执照 48 小时等待提示；2025 年收获结果）",
+      "url": "https://www.wildlifedepartment.com/hunting/controlledhunts",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "ODWC Outdoor Oklahoma Journal「Increase Your Winning Odds for Controlled Hunts」（2026 年 4 月：2025-26 每个猎号的申请数、名额、比例和各类别合计）",
+      "url": "https://www.wildlifedepartment.com/outdoorok/ooj/increase-your-winning-odds-controlled-hunts",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "ODWC Outdoor Oklahoma Journal「Controlled Hunts: Yet More Ways to Up Your Odds」（2025 年 3 月：加买积分扩大到所有类别、2024-25 合计）",
+      "url": "https://www.wildlifedepartment.com/outdoorok/ooj/controlled-hunts-yet-more-ways-your-odds",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "ODWC 2025 Controlled Hunts Results（CSV：每个 controlled hunt 的猎人数和有角 / 无角收获）",
+      "url": "https://www.wildlifedepartment.com/sites/default/files/2026-04/2025%20Controlled%20Hunts%20Results.csv",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "ODWC：License Options & Fees（2026 年各执照价格和有效期）",
+      "url": "https://www.wildlifedepartment.com/licensing/regs/license-fees",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "ODWC 2026-2027 Oklahoma Fishing & Hunting Regulations（PDF：居民资格、执照要求表、价格、各季日期和限额、马鹿分区配额、熊开放县、火鸡、小型猎物、野猪、毛皮动物、爬行动物、公共猎区规则、OLAP）",
+      "url": "https://www.wildlifedepartment.com/Magazine/2026/2026-27%20Oklahoma%20Fishing%20and%20Hunting%20Regulations.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "ODWC：Hunting Seasons（2026-27 各季日期，含 2027 年春季火鸡）",
+      "url": "https://www.wildlifedepartment.com/hunting/seasons",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "ODWC：Deer Big Game Season（2026-27 鹿季日期、限额、无角鹿分区和各区无角日）",
+      "url": "https://www.wildlifedepartment.com/hunting/regs/deer-big-game-season",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "ODWC：Regulation Changes（2026-27 新规：WMA 禁热成像 / 夜视、无人机、熊前装枪取消配额、非居民鹿执照两天等待、马鹿分区、钢索套）",
+      "url": "https://www.wildlifedepartment.com/hunting/regs/regulation-changes",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "ODWC：Public Check-In（非居民进入指定 WMA 和钓鱼区要签到、签退，名单）",
+      "url": "https://www.wildlifedepartment.com/check-in",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "ODWC Outdoor Oklahoma Journal「Oklahoma Nonresident Hunters Must Obtain Deer Licenses in Advance」（2026 年 9 月：非居民鹿执照开季后购买等两天）",
+      "url": "https://www.wildlifedepartment.com/outdoorok/ooj/oklahoma-nonresident-hunters-must-obtain-deer-licenses-advance",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "ODWC Outdoor Oklahoma Journal「2025-26 Big Game Harvest Report」（鹿、骡鹿、马鹿、叉角羚、黑熊收获）",
+      "url": "https://www.wildlifedepartment.com/outdoorok/ooj/2025-26-big-game-harvest-report",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "ODWC：Chronic Wasting Disease（CWD 时间线、外州鹿科胴体进口限制）",
+      "url": "https://www.wildlifedepartment.com/hunting/resources/deer/cwd",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "ODWC：Turkey Regulations（饵料 100 码、禁活诱饵和录音鸣叫、禁止用手机当电子鸣叫器、现场标签、禁止打栖木上的火鸡、有胡须即算 tom、非居民 5 天执照不能打火鸡）",
+      "url": "https://www.wildlifedepartment.com/hunting/regs/turkey-regulations",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "ODWC：Elk Hunting（野生马鹿群分布）",
+      "url": "https://www.wildlifedepartment.com/hunting/resources/elk",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "ODWC：Black Bear Hunting（黑熊从阿肯色州放归种群扩散回东部）",
+      "url": "https://www.wildlifedepartment.com/hunting/resources/bear",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "ODWC：Licensing（执照购买入口和执照类型）",
+      "url": "https://www.wildlifedepartment.com/licensing",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "verifiedAt": "2026-12-19"
+}

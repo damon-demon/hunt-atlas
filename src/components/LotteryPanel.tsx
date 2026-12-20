@@ -31,14 +31,18 @@ export function LotteryPanel({ hunt, residency }: Props) {
   if (!hist || !hist.has(hunt.id)) return null;
   // Pure lotteries only, judged on your own drawing (Wyoming residents draw at random where nonresidents use points).
   const series = seriesFor(hunt, hist, residency);
-  if (series.some((x) => x.preferenceShare !== undefined || x.byPoints?.length || x.weighting)) return null;
+  // Also weighted draws with no per-point table (Oklahoma, Washington): only the yearly average per application is known.
+  if (series.some((x) => x.preferenceShare !== undefined || x.byPoints?.length || (x.weighting && x.weighting !== 'points'))) return null;
+  const weighted = series.some((x) => x.weighting === 'points');
   const rows = series
     .map((d) => ({ d, r: rateOf(d) }))
     .filter((x): x is { d: DrawStats; r: number } => x.r !== undefined)
     .sort((a, b) => a.d.year - b.d.year);
   if (rows.length < 2) return null;
 
-  const who = residency === 'nonresident' ? '外州' : '本州';
+  // One drawing for everyone (no separate nonresident pool): the counts are all applicants.
+  const shared = !hunt.drawNonresident && hunt.draw?.pool === undefined;
+  const who = shared ? '' : residency === 'nonresident' ? '外州' : '本州';
   const cur = rows[rows.length - 1];
   const recent = rows.slice(-RECENT);
   const p = recent.reduce((s, x) => s + x.r, 0) / recent.length;
@@ -61,11 +65,12 @@ export function LotteryPanel({ hunt, residency }: Props) {
 
   return (
     <section className="creep" aria-labelledby="lottery-h">
-      <h3 id="lottery-h">历年抽签（{who}）</h3>
+      <h3 id="lottery-h">历年抽签{who && `（${who}）`}</h3>
       <p className="creep-lede">
-        {cur.d.year} 年{who}申请 {num(cur.d.applicants)} 人
+        {cur.d.year} 年{who}申请 {num(cur.d.applicants)} {weighted ? "份" : "人"}
         {cur.d.drawn !== undefined ? `，抽中 ${num(cur.d.drawn)} 人` : ''}，中签率 <b>{fmt(cur.r)}</b>
-        {first.d.year < cur.d.year ? `（${first.d.year} 年 ${fmt(first.r)}）` : ''}。纯抽签、不攒分；按近 {recent.length} 年平均 {fmt(p)} 每年都申请：3 年内至少抽中一次{' '}
+        {first.d.year < cur.d.year ? `（${first.d.year} 年 ${fmt(first.r)}）` : ''}。
+        {weighted ? '按积分加权（没中的人每年多一次机会），没有公布各积分档数据，这是每份申请的平均中签率' : '纯抽签、不攒分'}；按近 {recent.length} 年平均 {fmt(p)} 每年都申请{weighted ? '（不计积分增加的好处）' : ''}：3 年内至少抽中一次{' '}
         <b>{pct(within(3), 0)}</b> · 5 年内 <b>{pct(within(5), 0)}</b> · 10 年内 <b>{pct(within(10), 0)}</b>
       </p>
 
@@ -99,7 +104,7 @@ export function LotteryPanel({ hunt, residency }: Props) {
       </div>
 
       <p className="chart-sub">
-        中签率 = 当年{who}抽中人数 ÷ {who}申请人数（官方抽签结果）。“至少抽中一次”假设名额和申请人数保持近 {recent.length} 年的水平，只是参考。
+        {weighted ? `中签率 = 当年名额 ÷ ${who}申请数（官方抽签统计）。` : `中签率 = 当年${who}抽中人数 ÷ ${who}申请人数（官方抽签结果）。`}“至少抽中一次”假设名额和申请人数保持近 {recent.length} 年的水平，只是参考。
         {hist.get(hunt.id)?.noteZh ? <> <Inline text={hist.get(hunt.id)!.noteZh!} /></> : ''}
       </p>
 

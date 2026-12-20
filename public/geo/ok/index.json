@@ -1,0 +1,647 @@
+{
+  "mapNoteZh": "俄克拉荷马州的地图层按俄克拉荷马野生动物保护局（ODWC）2026–2027 年狩猎规定画出：私人土地马鹿分区（Panhandle、Northwest、Special Northwest、Northeast、Southeast、Special Southeast、Southwest、Special Southwest 共 8 个区，主要以 I-40、I-35 两条州际公路和县界划分；Special Southwest 和 Special Southeast 按 ODWC 的分区图从所在大区中划出）、黑熊开放区、叉角羚开放区、秋季火鸡枪猎开放县、雉鸡开放区、沙丘鹤开放区（I-35 以西）、野鸭分区（Panhandle 三县、Zone 1、Zone 2），以及定额抽签猎区（每个 ODWC 抽签地点一个区）。整县的部分用美国人口普查局 TIGER/Line 2025 的县界拼出；规定里沿公路划的界线（例如“I-40 以北”“州道 51 以北”）用 TIGER 的公路线把县切开。野鸭 Zone 1 和 Zone 2 的分界线按美国鱼类及野生动物管理局（USFWS）2025–26 年度联邦狩猎框架里的文字描述画；2026–27 年度这两个区的日期相同。定额抽签猎区共画了 46 个地点，边界来自 ODWC 公开的野生动物管理区（WMA）边界、USFWS 国家野生动物保护区边界、美国陆军工程兵团塔尔萨区公开的土地边界和狩猎区边界，以及美国地质调查局 PAD-US 4.1（陆军弹药厂、国民警卫队训练营、州立公园、自然保护协会保护地）；Cimarron 县和 Texas 县的叉角羚抽签画的是整个县。Kaw、Keystone/Heyburn、Oologah、Skiatook、Tenkiller、Waurika 这几个水库的抽签地点画的是工程兵团在该水库的全部土地（包括湖面和租给 ODWC 作 WMA 的部分），ODWC 没有公布具体在其中哪一块打猎。几个地点会互相重叠，例如 Canton WRP 在 Canton WMA 里面。没有画的：无角鹿分区（1–10 区）——ODWC 只用地图图片给出分区线，没有文字描述，也没有公开的分区数据；定额抽签地点里有 13 个没有画：Beaver River WMA 的 McFarland Unit、Beckham 县的一处私人土地（青少年私人土地鹿猎）、Camp Gruber Cantonment（训练营的营区部分）、Cherokee GMA、Copan COE Parks（Copan 水库的工程兵团公园）、Four Canyon Preserve、Oka'Yanahli Preserve、Okmulgee GMA、Salt Plains NWR 的 Wilderness Area、Sequoyah NWR 的 Refuge Islands（保护区岛屿）、Texoma COE (Burns Run)、Texoma COE (Lakeside)、USDA Grazinglands R.L.（El Reno 的农业部草地研究站）。这些地点是 WMA 或保护区里的一部分、工程兵团的某几个公园、私人土地或其他没有公开边界的地方，宁可不画也不用近似边界代替，具体范围以 ODWC 的抽签说明为准。春季火鸡、秋季射弓火鸡、鹌鹑、雁类和九月小水鸭全州开放，没有分区图层；ODWC 拥有或管理的土地不开放马鹿季，只有定额抽签中签者可在许可上指定的地点和日期猎马鹿。",
+  "center": [
+    35.4,
+    -98.7
+  ],
+  "zoom": 7,
+  "layers": [
+    {
+      "layer": "elk-zones",
+      "nameZh": "私人土地马鹿分区（Elk Zones for Private Lands，全州马鹿季）",
+      "file": "elk-zones.geojson",
+      "source": {
+        "label": "2026-2027 Oklahoma Fishing & Hunting Regulations (ODWC), p. 38 \"Elk\" open zones, special zones; p. 39 map \"Elk Zones for Private Lands\" and quotas",
+        "url": "https://www.wildlifedepartment.com/Magazine/2026/2026-27%20Oklahoma%20Fishing%20and%20Hunting%20Regulations.pdf",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau TIGER/Line Shapefiles 2025, Oklahoma: county subdivisions (dissolved to counties); edges, faces and feature names of the counties split by a road",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "panhandle",
+          "name": "Panhandle Zone – all private lands in Beaver, Cimarron and Texas counties"
+        },
+        {
+          "zoneId": "northwest",
+          "name": "Northwest Zone – private lands north of Interstate 40 and west of Interstate 35, excluding the Panhandle Zone counties and the Special Northwest Zone"
+        },
+        {
+          "zoneId": "special-northwest",
+          "name": "Special Northwest Zone – private lands in Woodward, Dewey and Ellis counties and the part of Roger Mills County north of State Highways 33 and 47"
+        },
+        {
+          "zoneId": "northeast",
+          "name": "Northeast Zone – private lands north of Interstate 40 and east of Interstate 35"
+        },
+        {
+          "zoneId": "southeast",
+          "name": "Southeast Zone – private lands south of Interstate 40 and east of Interstate 35"
+        },
+        {
+          "zoneId": "special-southeast",
+          "name": "Special Southeast Zone – private lands east of Interstate 35 in Carter and Murray counties"
+        },
+        {
+          "zoneId": "southwest",
+          "name": "Southwest Zone – private lands south of Interstate 40 and west of Interstate 35, excluding the Special Southwest Zone counties"
+        },
+        {
+          "zoneId": "special-southwest",
+          "name": "Special Southwest Zone – private lands in Caddo, Comanche and Kiowa counties"
+        }
+      ],
+      "method": "Whole counties from TIGER county subdivisions; counties crossed by Interstate 40 or 35 (and Roger Mills County, split along State Highway 33, U.S. 283 and State Highway 47) cut along the TIGER road edges of those routes. The Special Southwest and Special Southeast zones are drawn out of their parent zones as on ODWC's zone map."
+    },
+    {
+      "layer": "bear-area",
+      "nameZh": "黑熊开放区（Bear Archery & Muzzleloader Open Area）",
+      "file": "bear-area.geojson",
+      "source": {
+        "label": "2026-2027 Oklahoma Fishing & Hunting Regulations (ODWC), p. 41 \"Bear\" season dates & open areas",
+        "url": "https://www.wildlifedepartment.com/Magazine/2026/2026-27%20Oklahoma%20Fishing%20and%20Hunting%20Regulations.pdf",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau TIGER/Line Shapefiles 2025, Oklahoma: county subdivisions (dissolved to counties); edges, faces and feature names of the counties split by a road",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "open",
+          "name": "Bear open area – Choctaw, Haskell, Latimer, Le Flore, McCurtain and Pushmataha counties; McIntosh, Muskogee and Sequoyah counties south of Interstate 40; Atoka, Bryan, McIntosh and Pittsburg counties east of U.S. Highway 69"
+        }
+      ],
+      "method": "Six whole counties plus the parts of McIntosh, Muskogee and Sequoyah counties south of Interstate 40 and of Atoka, Bryan, McIntosh and Pittsburg counties east of U.S. 69, cut along the TIGER road edges."
+    },
+    {
+      "layer": "pronghorn-area",
+      "nameZh": "叉角羚开放区（Antelope Open Area）",
+      "file": "pronghorn-area.geojson",
+      "source": {
+        "label": "2026-2027 Oklahoma Fishing & Hunting Regulations (ODWC), p. 40 \"Antelope\" open areas",
+        "url": "https://www.wildlifedepartment.com/Magazine/2026/2026-27%20Oklahoma%20Fishing%20and%20Hunting%20Regulations.pdf",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau TIGER/Line Shapefiles 2025, Oklahoma: county subdivisions (dissolved to counties); edges, faces and feature names of the counties split by a road",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "open",
+          "name": "Antelope open area – Cimarron County and Texas County west of State Highway 136"
+        }
+      ],
+      "method": "Cimarron County plus Texas County west of State Highway 136 (TIGER road edges)."
+    },
+    {
+      "layer": "fall-turkey-gun-area",
+      "nameZh": "秋季火鸡枪猎开放县（Fall Turkey Gun Open Counties）",
+      "file": "fall-turkey-gun-area.geojson",
+      "source": {
+        "label": "2026-2027 Oklahoma Fishing & Hunting Regulations (ODWC), p. 42 \"Fall Turkey\" season dates & limits",
+        "url": "https://www.wildlifedepartment.com/Magazine/2026/2026-27%20Oklahoma%20Fishing%20and%20Hunting%20Regulations.pdf",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau TIGER/Line Shapefiles 2025, Oklahoma: county subdivisions (dissolved to counties); edges, faces and feature names of the counties split by a road",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "open",
+          "name": "Fall turkey gun open area – all counties except Atoka, Choctaw, Coal, Delaware, Latimer, Le Flore, Mayes, McCurtain, Ottawa, Pittsburg, Pushmataha, Rogers and Tulsa"
+        }
+      ],
+      "method": "All counties except the 13 closed counties (TIGER county subdivisions)."
+    },
+    {
+      "layer": "pheasant-area",
+      "nameZh": "雉鸡开放区（Pheasant Open Area）",
+      "file": "pheasant-area.geojson",
+      "source": {
+        "label": "2026-2027 Oklahoma Fishing & Hunting Regulations (ODWC), p. 43 \"Pheasant\" dates & open areas",
+        "url": "https://www.wildlifedepartment.com/Magazine/2026/2026-27%20Oklahoma%20Fishing%20and%20Hunting%20Regulations.pdf",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau TIGER/Line Shapefiles 2025, Oklahoma: county subdivisions (dissolved to counties); edges, faces and feature names of the counties split by a road",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "open",
+          "name": "Pheasant open area – Alfalfa, Beaver, Cimarron, Garfield, Grant, Harper, Kay, Major, Noble, Osage, Texas, Woods and Woodward counties; Blaine, Dewey, Ellis, Kingfisher and Logan counties north of State Highway 51"
+        }
+      ],
+      "method": "13 whole counties plus Blaine, Dewey, Ellis, Kingfisher and Logan counties north of State Highway 51 (TIGER road edges)."
+    },
+    {
+      "layer": "duck-zones",
+      "nameZh": "野鸭分区（Duck Zones：Panhandle、Zone 1、Zone 2）",
+      "file": "duck-zones.geojson",
+      "source": {
+        "label": "2026-2027 Oklahoma Fishing & Hunting Regulations (ODWC), p. 47 \"Ducks, Mergansers and Coots\" dates & open areas",
+        "url": "https://www.wildlifedepartment.com/Magazine/2026/2026-27%20Oklahoma%20Fishing%20and%20Hunting%20Regulations.pdf",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "USFWS, Migratory Bird Hunting; Final 2025-26 Frameworks for Migratory Bird Hunting Regulations (Federal Register 2025-15703, Aug. 18, 2025), Area, Unit and Zone Descriptions: Oklahoma, ducks (Low Plains Zones 1 and 2) and sandhill cranes",
+          "url": "https://www.federalregister.gov/documents/2025/08/18/2025-15703/migratory-bird-hunting-final-2025-26-frameworks-for-migratory-bird-hunting-regulations",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "U.S. Census Bureau TIGER/Line Shapefiles 2025, Oklahoma: county subdivisions (dissolved to counties); edges, faces and feature names of the counties split by a road",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "panhandle",
+          "name": "Panhandle counties (High Plains Mallard Management Unit) – Cimarron, Texas and Beaver counties"
+        },
+        {
+          "zoneId": "zone-1",
+          "name": "Zone 1"
+        },
+        {
+          "zoneId": "zone-2",
+          "name": "Zone 2"
+        }
+      ],
+      "method": "Panhandle = Beaver, Cimarron and Texas counties; Zone 1 / Zone 2 split along the USFWS zone line (State Highways 33, 47, 18, 51 and 132, U.S. 183, 177 and 412, Interstates 40 and 35) traced on TIGER road edges."
+    },
+    {
+      "layer": "crane-area",
+      "nameZh": "沙丘鹤开放区（Sandhill Crane：I-35 以西）",
+      "file": "crane-area.geojson",
+      "source": {
+        "label": "2026-2027 Oklahoma Fishing & Hunting Regulations (ODWC), p. 48 \"Sandhill Cranes\" dates & open areas",
+        "url": "https://www.wildlifedepartment.com/Magazine/2026/2026-27%20Oklahoma%20Fishing%20and%20Hunting%20Regulations.pdf",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "USFWS, Migratory Bird Hunting; Final 2025-26 Frameworks for Migratory Bird Hunting Regulations (Federal Register 2025-15703, Aug. 18, 2025), Area, Unit and Zone Descriptions: Oklahoma, ducks (Low Plains Zones 1 and 2) and sandhill cranes",
+          "url": "https://www.federalregister.gov/documents/2025/08/18/2025-15703/migratory-bird-hunting-final-2025-26-frameworks-for-migratory-bird-hunting-regulations",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "U.S. Census Bureau TIGER/Line Shapefiles 2025, Oklahoma: county subdivisions (dissolved to counties); edges, faces and feature names of the counties split by a road",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "open",
+          "name": "Sandhill crane open area – west of Interstate 35"
+        }
+      ],
+      "method": "The part of Oklahoma west of Interstate 35 (TIGER counties cut along the I-35 road edges)."
+    },
+    {
+      "layer": "controlled-hunt-areas",
+      "nameZh": "定额抽签猎区（Controlled Hunt Areas，按 ODWC 抽签地点）",
+      "file": "controlled-hunt-areas.geojson",
+      "source": {
+        "label": "ODWC, Controlled Hunts step by step: 2026 controlled hunt categories and hunt list",
+        "url": "https://www.wildlifedepartment.com/hunting/controlledhunts/step-by-step",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "ODWC hosted layer \"Public_WMA_Boundaries\" (snapshot of the WMA boundaries dataset, Dec. 16, 2026)",
+          "url": "https://services1.arcgis.com/jRf8jjFwxedITdFe/arcgis/rest/services/Public_WMA_Boundaries/FeatureServer/1",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "USFWS National Wildlife Refuge System boundaries (National Realty Boundaries)",
+          "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/National_Wildlife_Refuge_System_Boundaries/FeatureServer/0",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "U.S. Army Corps of Engineers, Tulsa District: civil works fee boundaries (SiteAreaFee)",
+          "url": "https://services8.arcgis.com/GvI5dZtQIoT0Fznq/arcgis/rest/services/SiteAreaFee/FeatureServer/1",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "U.S. Army Corps of Engineers, Tulsa District: Hunting Areas (SWT) Public View",
+          "url": "https://services8.arcgis.com/GvI5dZtQIoT0Fznq/arcgis/rest/services/HuntingAreas_SWT_PublicView/FeatureServer/0",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "USGS Protected Areas Database of the United States (PAD-US) 4.1, public feature service",
+          "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "U.S. Census Bureau TIGER/Line Shapefiles 2025, Oklahoma: county subdivisions (dissolved to counties); edges, faces and feature names of the counties split by a road",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "arbuckle-springs-wma",
+          "name": "Arbuckle Springs WMA"
+        },
+        {
+          "zoneId": "atoka-wma",
+          "name": "Atoka WMA"
+        },
+        {
+          "zoneId": "beaver-river-wma",
+          "name": "Beaver River WMA"
+        },
+        {
+          "zoneId": "candy-creek-wma",
+          "name": "Candy Creek WMA"
+        },
+        {
+          "zoneId": "canton-wma",
+          "name": "Canton WMA"
+        },
+        {
+          "zoneId": "canton-wrp",
+          "name": "Canton WRP"
+        },
+        {
+          "zoneId": "cimarron-county",
+          "name": "Cimarron County"
+        },
+        {
+          "zoneId": "cookson-wma",
+          "name": "Cookson WMA"
+        },
+        {
+          "zoneId": "cross-timbers-wma",
+          "name": "Cross Timbers WMA"
+        },
+        {
+          "zoneId": "deep-fork-nwr",
+          "name": "Deep Fork NWR"
+        },
+        {
+          "zoneId": "eufaula-coe-brooken-cove-pua",
+          "name": "Eufaula COE - Brooken Cove PUA"
+        },
+        {
+          "zoneId": "eufaula-coe-gaines-creek-pua",
+          "name": "Eufaula COE - Gaines Creek PUA"
+        },
+        {
+          "zoneId": "fort-cobb-wma-and-sp",
+          "name": "Ft. Cobb WMA and SP"
+        },
+        {
+          "zoneId": "fort-gibson-wrp",
+          "name": "Ft. Gibson WRP"
+        },
+        {
+          "zoneId": "grady-county-wma",
+          "name": "Grady County WMA"
+        },
+        {
+          "zoneId": "gruber-cgtc-cherokee-wma",
+          "name": "Gruber CGTC/Cherokee WMA"
+        },
+        {
+          "zoneId": "hugo-lake-coe-kiamichi-park",
+          "name": "Hugo Lake COE (Kiamichi Park)"
+        },
+        {
+          "zoneId": "hugo-wma",
+          "name": "Hugo WMA"
+        },
+        {
+          "zoneId": "james-collins-wma",
+          "name": "James Collins WMA"
+        },
+        {
+          "zoneId": "kaw-lake-coe",
+          "name": "Kaw Lake COE"
+        },
+        {
+          "zoneId": "keystone-heyburn-coe",
+          "name": "Keystone/Heyburn COE"
+        },
+        {
+          "zoneId": "lexington-wma",
+          "name": "Lexington WMA"
+        },
+        {
+          "zoneId": "little-river-nwr",
+          "name": "Little River NWR"
+        },
+        {
+          "zoneId": "mcalester-aap",
+          "name": "McAlester AAP"
+        },
+        {
+          "zoneId": "mccurtain-county-wa",
+          "name": "McCurtain Co. WA"
+        },
+        {
+          "zoneId": "mcgee-creek-wma",
+          "name": "McGee Creek WMA"
+        },
+        {
+          "zoneId": "neosho-wma",
+          "name": "Neosho WMA"
+        },
+        {
+          "zoneId": "oologah-lake-coe",
+          "name": "Oologah Lake COE"
+        },
+        {
+          "zoneId": "osage-western-wall-wma",
+          "name": "Osage-Western Wall WMA"
+        },
+        {
+          "zoneId": "pine-creek-wma",
+          "name": "Pine Creek WMA"
+        },
+        {
+          "zoneId": "pontotoc-ridge-preserve",
+          "name": "Pontotoc Ridge Preserve"
+        },
+        {
+          "zoneId": "pushmataha-wma",
+          "name": "Pushmataha WMA"
+        },
+        {
+          "zoneId": "salt-plains-nwr",
+          "name": "Salt Plains NWR"
+        },
+        {
+          "zoneId": "salt-plains-state-park",
+          "name": "Salt Plains State Park"
+        },
+        {
+          "zoneId": "sandhills-wma",
+          "name": "Sandhills WMA"
+        },
+        {
+          "zoneId": "sans-bois-wma",
+          "name": "Sans Bois WMA"
+        },
+        {
+          "zoneId": "sequoyah-nwr",
+          "name": "Sequoyah NWR"
+        },
+        {
+          "zoneId": "sequoyah-resort-park",
+          "name": "Sequoyah Resort Park"
+        },
+        {
+          "zoneId": "skiatook-coe",
+          "name": "Skiatook COE"
+        },
+        {
+          "zoneId": "spavinaw-gma",
+          "name": "Spavinaw GMA"
+        },
+        {
+          "zoneId": "tenkiller-coe",
+          "name": "Tenkiller COE"
+        },
+        {
+          "zoneId": "texas-county",
+          "name": "Texas County"
+        },
+        {
+          "zoneId": "tishomingo-nwr",
+          "name": "Tishomingo NWR"
+        },
+        {
+          "zoneId": "washita-nwr",
+          "name": "Washita NWR"
+        },
+        {
+          "zoneId": "waurika-lake-coe",
+          "name": "Waurika Lake COE"
+        },
+        {
+          "zoneId": "wichita-mountains-nwr",
+          "name": "Wichita Mts. NWR"
+        }
+      ],
+      "method": "One feature per ODWC controlled-hunt location (zoneId = slug of the location as ODWC prints it). Geometry from the ODWC WMA layer, USFWS refuge boundaries, USACE Tulsa District fee and hunting-area boundaries, PAD-US 4.1 and TIGER counties; features may overlap where ODWC's locations overlap.",
+      "zoneNotes": [
+        {
+          "zoneId": "canton-wrp",
+          "note": "USACE Tulsa District hunting-area polygon \"Canton WRP\" (waterfowl refuge portion of Canton WMA, inside the Canton WMA feature)"
+        },
+        {
+          "zoneId": "cimarron-county",
+          "note": "whole county (TIGER)"
+        },
+        {
+          "zoneId": "eufaula-coe-brooken-cove-pua",
+          "note": "USACE Tulsa District hunting-area polygon \"Brooken Cove\" (Eufaula Lake; the Corps notes the area is closed from the 4th weekend of November through the 2nd weekend of December)"
+        },
+        {
+          "zoneId": "eufaula-coe-gaines-creek-pua",
+          "note": "USACE Tulsa District hunting-area polygon \"Gaines Creek\" (Eufaula Lake; the Corps notes the area is closed from the 3rd Friday of October through the 1st weekend of November)"
+        },
+        {
+          "zoneId": "fort-cobb-wma-and-sp",
+          "note": "ODWC Fort Cobb WMA plus PAD-US Fort Cobb State Park"
+        },
+        {
+          "zoneId": "fort-gibson-wrp",
+          "note": "USACE Tulsa District hunting-area polygon \"Fort Gibson WRP\""
+        },
+        {
+          "zoneId": "gruber-cgtc-cherokee-wma",
+          "note": "PAD-US \"National Guard Camp Gruber\" plus ODWC Cherokee WMA"
+        },
+        {
+          "zoneId": "hugo-lake-coe-kiamichi-park",
+          "note": "USACE Tulsa District hunting-area polygon \"Kiamichi Park\" (Hugo Lake)"
+        },
+        {
+          "zoneId": "hugo-wma",
+          "note": "the three ODWC Hugo WMA polygons"
+        },
+        {
+          "zoneId": "kaw-lake-coe",
+          "note": "whole Corps of Engineers fee property of the lake project (USACE Tulsa District fee boundary): includes the lake surface and land leased to ODWC as a WMA; ODWC does not publish which part of the Corps land the hunt uses; clipped to Oklahoma (the project reaches into Kansas)"
+        },
+        {
+          "zoneId": "keystone-heyburn-coe",
+          "note": "whole Corps of Engineers fee property of the lake project (USACE Tulsa District fee boundary): includes the lake surface and land leased to ODWC as a WMA; ODWC does not publish which part of the Corps land the hunt uses (Keystone Lake and Heyburn Lake projects)"
+        },
+        {
+          "zoneId": "mcalester-aap",
+          "note": "PAD-US McAlester Army Ammunition Plant"
+        },
+        {
+          "zoneId": "oologah-lake-coe",
+          "note": "whole Corps of Engineers fee property of the lake project (USACE Tulsa District fee boundary): includes the lake surface and land leased to ODWC as a WMA; ODWC does not publish which part of the Corps land the hunt uses"
+        },
+        {
+          "zoneId": "pontotoc-ridge-preserve",
+          "note": "PAD-US \"Pontotoc Ridge\" Nature Conservancy units; one small piece about 45 km away is left out"
+        },
+        {
+          "zoneId": "salt-plains-state-park",
+          "note": "PAD-US Great Salt Plains State Park"
+        },
+        {
+          "zoneId": "sequoyah-resort-park",
+          "note": "PAD-US \"Western Hills Guest Ranch / Sequoyah State Resort\" park"
+        },
+        {
+          "zoneId": "skiatook-coe",
+          "note": "whole Corps of Engineers fee property of the lake project (USACE Tulsa District fee boundary): includes the lake surface and land leased to ODWC as a WMA; ODWC does not publish which part of the Corps land the hunt uses"
+        },
+        {
+          "zoneId": "spavinaw-gma",
+          "note": "PAD-US \"Spavinaw Game Management Area\""
+        },
+        {
+          "zoneId": "tenkiller-coe",
+          "note": "whole Corps of Engineers fee property of the lake project (USACE Tulsa District fee boundary): includes the lake surface and land leased to ODWC as a WMA; ODWC does not publish which part of the Corps land the hunt uses"
+        },
+        {
+          "zoneId": "texas-county",
+          "note": "whole county (TIGER)"
+        },
+        {
+          "zoneId": "waurika-lake-coe",
+          "note": "whole Corps of Engineers fee property of the lake project (USACE Tulsa District fee boundary): includes the lake surface and land leased to ODWC as a WMA; ODWC does not publish which part of the Corps land the hunt uses"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "beaver-river-wma-mcfarland-unit",
+          "reason": "McFarland Unit of Beaver River WMA: the open WMA boundary layers (ODWC, PAD-US) have only the whole WMA, no unit line"
+        },
+        {
+          "zoneId": "beckham-county-private-land",
+          "reason": "a private property in Beckham County (youth private-lands hunt): no open boundary, and the whole county would be wrong"
+        },
+        {
+          "zoneId": "camp-gruber-cantonment",
+          "reason": "the cantonment (garrison) area of Camp Gruber: no open boundary separates it from the rest of the training center"
+        },
+        {
+          "zoneId": "cherokee-gma",
+          "reason": "Cherokee Game Management Area: the open layers have only the whole Cherokee WMA (GMA and public hunting area together)"
+        },
+        {
+          "zoneId": "copan-coe-parks",
+          "reason": "Corps of Engineers parks at Copan Lake: ODWC does not name the parks, and the USACE layers have the whole project or individual hunting areas, not \"the parks\""
+        },
+        {
+          "zoneId": "four-canyon-preserve",
+          "reason": "Nature Conservancy preserve: not in PAD-US 4.1 under this name, no other open boundary"
+        },
+        {
+          "zoneId": "oka-yanahli-preserve",
+          "reason": "Nature Conservancy preserve: not in PAD-US 4.1 under this name, no other open boundary"
+        },
+        {
+          "zoneId": "okmulgee-gma",
+          "reason": "Okmulgee Game Management Area: the open layers have the whole Okmulgee WMA (ODWC) and its public hunting area (PAD-US) from different sources, not the GMA line"
+        },
+        {
+          "zoneId": "salt-plains-nwr-wilderness-area",
+          "reason": "the refuge's \"Wilderness Area\" hunt unit: no open boundary (not a designated wilderness in the USFWS wilderness layer)"
+        },
+        {
+          "zoneId": "sequoyah-nwr-refuge-islands",
+          "reason": "islands of Sequoyah NWR: no open boundary of the island hunt unit"
+        },
+        {
+          "zoneId": "texoma-coe-burns-run",
+          "reason": "Burns Run (Corps park) at Lake Texoma: the USACE hunting-area layer has only a \"West Portion of Burns Run\" archery area, and ODWC does not say the hunt is limited to it"
+        },
+        {
+          "zoneId": "texoma-coe-lakeside",
+          "reason": "Lakeside (Corps park) at Lake Texoma: the USACE hunting-area layer has only a \"Lakeside West\" area, and ODWC does not say the hunt is limited to it"
+        },
+        {
+          "zoneId": "usda-grazinglands-rl",
+          "reason": "USDA-ARS Grazinglands Research Laboratory (El Reno): PAD-US 4.1 has no unit under this name"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "antlerless-deer-zones",
+      "nameZh": "无角鹿分区（Antlerless Deer Zones，1–10 区）",
+      "source": {
+        "label": "2026-2027 Oklahoma Fishing & Hunting Regulations (ODWC), pp. 36-37 \"Antlerless Deer Zones\" (map and limits)",
+        "url": "https://www.wildlifedepartment.com/Magazine/2026/2026-27%20Oklahoma%20Fishing%20and%20Hunting%20Regulations.pdf",
+        "accessed": "2026-12-19"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "1",
+          "reason": "ODWC publishes the antlerless deer zone lines only as a map image (no written description, and its zone map service lists no layers to a plain request)"
+        },
+        {
+          "zoneId": "2",
+          "reason": "ODWC publishes the antlerless deer zone lines only as a map image (no written description, and its zone map service lists no layers to a plain request)"
+        },
+        {
+          "zoneId": "3",
+          "reason": "ODWC publishes the antlerless deer zone lines only as a map image (no written description, and its zone map service lists no layers to a plain request)"
+        },
+        {
+          "zoneId": "4",
+          "reason": "ODWC publishes the antlerless deer zone lines only as a map image (no written description, and its zone map service lists no layers to a plain request)"
+        },
+        {
+          "zoneId": "5",
+          "reason": "ODWC publishes the antlerless deer zone lines only as a map image (no written description, and its zone map service lists no layers to a plain request)"
+        },
+        {
+          "zoneId": "6",
+          "reason": "ODWC publishes the antlerless deer zone lines only as a map image (no written description, and its zone map service lists no layers to a plain request)"
+        },
+        {
+          "zoneId": "7",
+          "reason": "ODWC publishes the antlerless deer zone lines only as a map image (no written description, and its zone map service lists no layers to a plain request)"
+        },
+        {
+          "zoneId": "8",
+          "reason": "ODWC publishes the antlerless deer zone lines only as a map image (no written description, and its zone map service lists no layers to a plain request)"
+        },
+        {
+          "zoneId": "9",
+          "reason": "ODWC publishes the antlerless deer zone lines only as a map image (no written description, and its zone map service lists no layers to a plain request)"
+        },
+        {
+          "zoneId": "10",
+          "reason": "ODWC publishes the antlerless deer zone lines only as a map image (no written description, and its zone map service lists no layers to a plain request)"
+        }
+      ]
+    }
+  ]
+}

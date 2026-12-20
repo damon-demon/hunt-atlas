@@ -144,7 +144,7 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, pool, 
 
       {d?.byPoints && d.byPoints.length > 0 && <PointsChart draw={d} myPoints={points} />}
       {d && access === 'draw' && pointsMatter(h) && pointsDraw && d.weighting !== 'points' && !d.randomPool && <CreepPanel hunt={h} points={points ?? 0} residency={s.residency} pool={pool} />}
-      {d && access === 'draw' && !usesPoints && d.preferenceShare === undefined && <LotteryPanel hunt={h} residency={s.residency} />}
+      {d && access === 'draw' && (!usesPoints || (d.weighting === 'points' && !pointsDraw)) && d.preferenceShare === undefined && <LotteryPanel hunt={h} residency={s.residency} />}
       {d?.noteZh && <p className="note"><Inline text={d.noteZh} /></p>}
       {h.harvest?.noteZh && <p className="note"><Inline text={h.harvest.noteZh} /></p>}
       {h.publicLandZh && (
