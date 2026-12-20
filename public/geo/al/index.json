@@ -1,0 +1,835 @@
+{
+  "mapNoteZh": "阿拉巴马州共 7 个地图层。县界：67 个县，用美国人口普查局 TIGER/Line 2025 数据（与下面画分区线用的道路、河流和水体是同一套数据，所以分区边界和县界完全吻合），县名按阿拉巴马州保护和自然资源部（ADCNR）的县界图层。野生动物管理区：ADCNR GIS（conservationgis.alabama.gov）2026–27 年 WMA 图层的全部 42 个多边形——WMA、社区狩猎区（CHA），以及 ADCNR 单独画出的地块和保护区（Jackson County WMA 的 Crow Creek、Crow Creek Refuge、Raccoon Creek、Mud Creek、North Sauty Refuge 和 Coon Gulf，Mobile-Tensaw Delta / W. L. Holland 地图上的 Jacinto Port 和 Tom Roush 地块，Lowndes 地图上的 Dutch Bend 地块，Cahaba River 和 Key Cave 两个国家野生动物保护区）；画的是整个区域边界，区内的禁猎区、安全区等以 ADCNR WMA 地图和现场标示为准。特别机会区：ADCNR GIS 的 15 个 SOA（ADCNR 的 13 个 SOA 和 Oak Mountain、Frank Jackson 两个州立公园 SOA）。鹿分区 Zone A–E 和 CWD 管理区（CMZ）、CWD 高风险区（HRZ）和缓冲区（BZ）、火鸡分区 Zone 1–3、短吻鳄管理区（AMA）ADCNR 只发布文字边界和图片地图，没有 GIS 数据；这里按 ADCNR 2026–27 年鹿季、火鸡季和 2026 年短吻鳄季页面的文字，沿 TIGER/Line 的道路、河流、湖岸和县界画出，没有从 PDF 地图或图片描图。需要判断的几处：鹿 Zone C 文字里的 \"US Hwy. 69\" 按 AL 69 画（阿拉巴马没有 US 69），I-59 转 US 11 取伯明翰 Roebuck 的第一个交汇点；Sipsey Fork 那一段就是 Winston / Walker 和 Walker / Cullman 县界，所以 Walker 县没有 Zone C 的土地；TIGER 在 Guntersville Lake 里没有河道中线，湖面整个归 Zone C，Marshall 县湖西北侧的陆地归 Zone A；Zone A 和 E 之间按 Zone E 的文字走 AL 21 → AL 9（Piedmont）→ US 278；I-85 的 Exit 60 是 AL 51，往南约 0.9 公里接 AL 169。CWD 高风险区在 Franklin 县的部分与 ADCNR CWD 分区网页地图的多边形相差约 1%。火鸡 Zone 2 的 Cullman 县部分 = Lewis Smith Lake、Cullman County Road 437 以北和 I-65 以西（County Road 437 的尽头离湖湾 22 米，用直线连上）。短吻鳄：Lake Eufaula 区 = 阿拉巴马一侧 Walter F. George 水库及支流湖湾的水面（大坝到 Phenix City 13th Street 桥，约 70 平方公里；查塔胡奇河主河道属佐治亚州），Southeast 区 = 8 个县去掉这片水面；Marengo 县取 AL 28 西南侧；West Central 区不含的 Choctaw 国家野生动物保护区和 Lake Eufaula 区不含的 Eufaula 国家野生动物保护区没有从地图上挖掉。水禽、鸽子和小型猎物季节全州统一，没有分区图层。没有画：国家森林 Ranger District（火鸡季 Bankhead 和其余 Ranger District 日期不同）、Swan Creek Dewatering Unit 的狩猎点、SOA 里 300–400 英亩的狩猎单元，以及鹿季可以带狗猎鹿的县内部分区域。为了加载快做了简化：只删减多余的点，相邻县和分区共用的边界简化后仍完全重合，边界最多偏离约 30 米；公共狩猎地里不到约 0.1 公顷的零星小块和小洞省略。边界以 ADCNR 的规定和现场标示为准。",
+  "center": [
+    32.75,
+    -86.7
+  ],
+  "zoom": 7,
+  "layers": [
+    {
+      "layer": "counties",
+      "nameZh": "县界（67 个县：按县的规则、火鸡分区县名单等）",
+      "file": "counties.geojson",
+      "source": {
+        "label": "U.S. Census Bureau, TIGER/Line 2025 county subdivisions of Alabama (tl_2025_01_cousub, dissolved to the 67 counties)",
+        "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUSUB/tl_2025_01_cousub.zip",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "ADCNR GIS (conservationgis.alabama.gov), AlabamaCounties layer 0 (67 counties; county names by FIPS code)",
+          "url": "https://conservationgis.alabama.gov/adcnrweb/rest/services/AlabamaCounties/MapServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "autauga",
+          "name": "Autauga County"
+        },
+        {
+          "zoneId": "baldwin",
+          "name": "Baldwin County"
+        },
+        {
+          "zoneId": "barbour",
+          "name": "Barbour County"
+        },
+        {
+          "zoneId": "bibb",
+          "name": "Bibb County"
+        },
+        {
+          "zoneId": "blount",
+          "name": "Blount County"
+        },
+        {
+          "zoneId": "bullock",
+          "name": "Bullock County"
+        },
+        {
+          "zoneId": "butler",
+          "name": "Butler County"
+        },
+        {
+          "zoneId": "calhoun",
+          "name": "Calhoun County"
+        },
+        {
+          "zoneId": "chambers",
+          "name": "Chambers County"
+        },
+        {
+          "zoneId": "cherokee",
+          "name": "Cherokee County"
+        },
+        {
+          "zoneId": "chilton",
+          "name": "Chilton County"
+        },
+        {
+          "zoneId": "choctaw",
+          "name": "Choctaw County"
+        },
+        {
+          "zoneId": "clarke",
+          "name": "Clarke County"
+        },
+        {
+          "zoneId": "clay",
+          "name": "Clay County"
+        },
+        {
+          "zoneId": "cleburne",
+          "name": "Cleburne County"
+        },
+        {
+          "zoneId": "coffee",
+          "name": "Coffee County"
+        },
+        {
+          "zoneId": "colbert",
+          "name": "Colbert County"
+        },
+        {
+          "zoneId": "conecuh",
+          "name": "Conecuh County"
+        },
+        {
+          "zoneId": "coosa",
+          "name": "Coosa County"
+        },
+        {
+          "zoneId": "covington",
+          "name": "Covington County"
+        },
+        {
+          "zoneId": "crenshaw",
+          "name": "Crenshaw County"
+        },
+        {
+          "zoneId": "cullman",
+          "name": "Cullman County"
+        },
+        {
+          "zoneId": "dale",
+          "name": "Dale County"
+        },
+        {
+          "zoneId": "dallas",
+          "name": "Dallas County"
+        },
+        {
+          "zoneId": "dekalb",
+          "name": "DeKalb County"
+        },
+        {
+          "zoneId": "elmore",
+          "name": "Elmore County"
+        },
+        {
+          "zoneId": "escambia",
+          "name": "Escambia County"
+        },
+        {
+          "zoneId": "etowah",
+          "name": "Etowah County"
+        },
+        {
+          "zoneId": "fayette",
+          "name": "Fayette County"
+        },
+        {
+          "zoneId": "franklin",
+          "name": "Franklin County"
+        },
+        {
+          "zoneId": "geneva",
+          "name": "Geneva County"
+        },
+        {
+          "zoneId": "greene",
+          "name": "Greene County"
+        },
+        {
+          "zoneId": "hale",
+          "name": "Hale County"
+        },
+        {
+          "zoneId": "henry",
+          "name": "Henry County"
+        },
+        {
+          "zoneId": "houston",
+          "name": "Houston County"
+        },
+        {
+          "zoneId": "jackson",
+          "name": "Jackson County"
+        },
+        {
+          "zoneId": "jefferson",
+          "name": "Jefferson County"
+        },
+        {
+          "zoneId": "lamar",
+          "name": "Lamar County"
+        },
+        {
+          "zoneId": "lauderdale",
+          "name": "Lauderdale County"
+        },
+        {
+          "zoneId": "lawrence",
+          "name": "Lawrence County"
+        },
+        {
+          "zoneId": "lee",
+          "name": "Lee County"
+        },
+        {
+          "zoneId": "limestone",
+          "name": "Limestone County"
+        },
+        {
+          "zoneId": "lowndes",
+          "name": "Lowndes County"
+        },
+        {
+          "zoneId": "macon",
+          "name": "Macon County"
+        },
+        {
+          "zoneId": "madison",
+          "name": "Madison County"
+        },
+        {
+          "zoneId": "marengo",
+          "name": "Marengo County"
+        },
+        {
+          "zoneId": "marion",
+          "name": "Marion County"
+        },
+        {
+          "zoneId": "marshall",
+          "name": "Marshall County"
+        },
+        {
+          "zoneId": "mobile",
+          "name": "Mobile County"
+        },
+        {
+          "zoneId": "monroe",
+          "name": "Monroe County"
+        },
+        {
+          "zoneId": "montgomery",
+          "name": "Montgomery County"
+        },
+        {
+          "zoneId": "morgan",
+          "name": "Morgan County"
+        },
+        {
+          "zoneId": "perry",
+          "name": "Perry County"
+        },
+        {
+          "zoneId": "pickens",
+          "name": "Pickens County"
+        },
+        {
+          "zoneId": "pike",
+          "name": "Pike County"
+        },
+        {
+          "zoneId": "randolph",
+          "name": "Randolph County"
+        },
+        {
+          "zoneId": "russell",
+          "name": "Russell County"
+        },
+        {
+          "zoneId": "shelby",
+          "name": "Shelby County"
+        },
+        {
+          "zoneId": "st-clair",
+          "name": "St. Clair County"
+        },
+        {
+          "zoneId": "sumter",
+          "name": "Sumter County"
+        },
+        {
+          "zoneId": "talladega",
+          "name": "Talladega County"
+        },
+        {
+          "zoneId": "tallapoosa",
+          "name": "Tallapoosa County"
+        },
+        {
+          "zoneId": "tuscaloosa",
+          "name": "Tuscaloosa County"
+        },
+        {
+          "zoneId": "walker",
+          "name": "Walker County"
+        },
+        {
+          "zoneId": "washington",
+          "name": "Washington County"
+        },
+        {
+          "zoneId": "wilcox",
+          "name": "Wilcox County"
+        },
+        {
+          "zoneId": "winston",
+          "name": "Winston County"
+        }
+      ]
+    },
+    {
+      "layer": "deer-zones",
+      "nameZh": "鹿分区（Zone A–E 和 CWD 管理区 CMZ，2026–27 年；各区枪猎日期和无角鹿日期不同）",
+      "file": "deer-zones.geojson",
+      "source": {
+        "label": "ADCNR, 2026-2027 Deer Season (Zones A, B, C, D, E and the CWD Management Zone with their boundary descriptions and dates; \"Chronic Wasting Disease (CWD) Management Zone (see map): The CWD Management Zone (CMZ) includes all of Lauderdale and Colbert Counties and a portion of Franklin County.\" with the High-Risk Zone and Buffer Zone boundaries)",
+        "url": "https://www.outdooralabama.com/seasons-and-bag-limits/deer-season",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 edges, faces and feature names of the counties a zone line crosses (tl_2025_01ccc_edges / _faces / _featnames: roads, rivers, lake shores, county lines)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/EDGES/",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 area water (tl_2025_01ccc_areawater: Walter F. George Reservoir, Lewis Smith Lake, Guntersville Lake)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/AREAWATER/",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 county subdivisions of Alabama (tl_2025_01_cousub, dissolved to the 67 counties)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUSUB/tl_2025_01_cousub.zip",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "a",
+          "name": "Deer Zone A"
+        },
+        {
+          "zoneId": "b",
+          "name": "Deer Zone B (south or west of the US 80 - Alabama River - I-65 - I-85 - ... - US 231 line)"
+        },
+        {
+          "zoneId": "c",
+          "name": "Deer Zone C (parts of Blount, Cullman, Etowah, Jefferson, Lawrence, Marion, Morgan, Marshall, St. Clair, Walker and Winston counties)"
+        },
+        {
+          "zoneId": "d",
+          "name": "Deer Zone D (parts of Cullman, Lawrence, Morgan and Winston counties)"
+        },
+        {
+          "zoneId": "e",
+          "name": "Deer Zone E (parts of Barbour and Russell counties east of US 431, and of Calhoun, Cherokee and Cleburne counties east of AL 21 / AL 9 and between I-20 and US 278)"
+        },
+        {
+          "zoneId": "cmz",
+          "name": "CWD Management Zone (Lauderdale and Colbert counties and Franklin County)"
+        }
+      ]
+    },
+    {
+      "layer": "cwd-zones",
+      "nameZh": "CWD（鹿慢性消耗病）管理区：高风险区 HRZ 和缓冲区 BZ（尸体运输、采样等规定）",
+      "file": "cwd-zones.geojson",
+      "source": {
+        "label": "ADCNR, 2026-2027 Deer Season (Zones A, B, C, D, E and the CWD Management Zone with their boundary descriptions and dates; \"Chronic Wasting Disease (CWD) Management Zone (see map): The CWD Management Zone (CMZ) includes all of Lauderdale and Colbert Counties and a portion of Franklin County.\" with the High-Risk Zone and Buffer Zone boundaries)",
+        "url": "https://www.outdooralabama.com/seasons-and-bag-limits/deer-season",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "ADCNR, CWD Zone Map (outdooralabama.com/cwd/cwd-zone-map: embedded Google My Maps \"Alabama CWD Management Zone\", map description \"NOTE: CWD Zone Map Updated December 23, 2024\", with a \"2026-2027 CWD Sample Drop-off Locations\" layer; its KML export was used only to check the traced zone line)",
+          "url": "https://www.outdooralabama.com/cwd/cwd-zone-map",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 edges, faces and feature names of the counties a zone line crosses (tl_2025_01ccc_edges / _faces / _featnames: roads, rivers, lake shores, county lines)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/EDGES/",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 county subdivisions of Alabama (tl_2025_01_cousub, dissolved to the 67 counties)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUSUB/tl_2025_01_cousub.zip",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "high-risk-zone",
+          "name": "CWD High-Risk Zone (Lauderdale and Colbert counties; Franklin County north of AL 24 and west of US 43)"
+        },
+        {
+          "zoneId": "buffer-zone",
+          "name": "CWD Buffer Zone (Franklin County south of AL 24 or east of US 43)"
+        }
+      ]
+    },
+    {
+      "layer": "turkey-zones",
+      "nameZh": "火鸡分区（Zone 1–3，2026–27 年按县划分，Cullman 县分两部分；Zone 3 有秋季）",
+      "file": "turkey-zones.geojson",
+      "source": {
+        "label": "ADCNR, 2026-2027 Turkey Season (Zone 1, 2 and 3 county lists; Zone 2 includes \"Cullman (north of Lewis Smith Lake and north of Cullman County Road 437 and west of Interstate 65)\")",
+        "url": "https://www.outdooralabama.com/seasons-and-bag-limits/turkey-season",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 edges, faces and feature names of the counties a zone line crosses (tl_2025_01ccc_edges / _faces / _featnames: roads, rivers, lake shores, county lines)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/EDGES/",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 area water (tl_2025_01ccc_areawater: Walter F. George Reservoir, Lewis Smith Lake, Guntersville Lake)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/AREAWATER/",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 county subdivisions of Alabama (tl_2025_01_cousub, dissolved to the 67 counties)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUSUB/tl_2025_01_cousub.zip",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Turkey Zone 1 (53 counties and Cullman County outside its Zone 2 part)"
+        },
+        {
+          "zoneId": "2",
+          "name": "Turkey Zone 2 (Colbert, Franklin, Lauderdale, Lawrence, Limestone, Madison, Morgan and Winston counties; Cullman County north of Lewis Smith Lake and County Road 437 and west of I-65)"
+        },
+        {
+          "zoneId": "3",
+          "name": "Turkey Zone 3 (Clarke, Clay, Covington, Monroe, Randolph and Talladega counties; fall season)"
+        }
+      ]
+    },
+    {
+      "layer": "wmas",
+      "nameZh": "野生动物管理区（ADCNR WMA、社区狩猎区 CHA 和单独画出的地块、保护区）",
+      "file": "wmas.geojson",
+      "source": {
+        "label": "ADCNR GIS (conservationgis.alabama.gov), WildlifeManagementAreas layer 0 (42 polygons, MapYear = \"2026-27\", field Name, links to the 2026-27 WMA map PDFs)",
+        "url": "https://conservationgis.alabama.gov/adcnrweb/rest/services/WildlifeManagementAreas/MapServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "ADCNR, Wildlife Management Areas (list of the 2026-27 WMAs and Community Hunting Areas with their maps; Jackson County WMA = Crow Creek, Crow Creek Refuge, Raccoon Creek, Mud Creek and North Sauty Refuge)",
+          "url": "https://www.outdooralabama.com/hunting/wildlife-management-areas",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "autauga-wma",
+          "name": "Charles D. Kelley Autauga County Wildlife Management Area"
+        },
+        {
+          "zoneId": "barbour-wma",
+          "name": "Barbour Wildlife Management Area"
+        },
+        {
+          "zoneId": "black-warrior-wma",
+          "name": "Black Warrior Wildlife Management Area"
+        },
+        {
+          "zoneId": "blue-spring-wma",
+          "name": "Blue Spring Wildlife Management Area"
+        },
+        {
+          "zoneId": "boggy-hollow-wma",
+          "name": "Boggy Hollow Wildlife Management Area"
+        },
+        {
+          "zoneId": "cahaba-river-nwr",
+          "name": "Cahaba River National Wildlife Refuge (on the William R. Ireland, Sr.-Cahaba River WMA map)"
+        },
+        {
+          "zoneId": "cahaba-river-wma",
+          "name": "William R. Ireland, Sr. - Cahaba River WMA"
+        },
+        {
+          "zoneId": "choccolocco-wma",
+          "name": "Choccolocco Wildlife Management Area"
+        },
+        {
+          "zoneId": "coon-gulf-tract",
+          "name": "Coon Gulf Tract (on the Jackson County WMA map)"
+        },
+        {
+          "zoneId": "coosa-wma",
+          "name": "Coosa Wildlife Management Area"
+        },
+        {
+          "zoneId": "crow-creek-management-area",
+          "name": "Crow Creek Management Area (Jackson County WMA)"
+        },
+        {
+          "zoneId": "crow-creek-refuge",
+          "name": "Crow Creek Refuge (Jackson County WMA)"
+        },
+        {
+          "zoneId": "david-k-nelson-wma",
+          "name": "David K. Nelson (Demopolis) Wildlife Management Area"
+        },
+        {
+          "zoneId": "dutch-bend-tract",
+          "name": "Dutch Bend Tract (on the Lowndes WMA map)"
+        },
+        {
+          "zoneId": "freedom-hills-wma",
+          "name": "Freedom Hills Wildlife Management Area"
+        },
+        {
+          "zoneId": "geneva-state-forest-wma",
+          "name": "Geneva State Forest Wildlife Management Area"
+        },
+        {
+          "zoneId": "grand-bay-savanna-wma",
+          "name": "Grand Bay Savanna Wildlife Management Area"
+        },
+        {
+          "zoneId": "hollins-wma",
+          "name": "Hollins Wildlife Management Area"
+        },
+        {
+          "zoneId": "jacinto-port-tract",
+          "name": "Jacinto Port Tract (on the Mobile-Tensaw Delta / W. L. Holland WMA map)"
+        },
+        {
+          "zoneId": "james-d-martin-skyline-wma",
+          "name": "James D. Martin - Skyline Wildlife Management Area"
+        },
+        {
+          "zoneId": "key-cave-nwr",
+          "name": "Key Cave National Wildlife Refuge (on the Seven Mile Island WMA map)"
+        },
+        {
+          "zoneId": "lauderdale-wma",
+          "name": "Lauderdale Wildlife Management Area"
+        },
+        {
+          "zoneId": "little-river-wma",
+          "name": "Little River Wildlife Management Area"
+        },
+        {
+          "zoneId": "lowndes-wma",
+          "name": "Lowndes Wildlife Management Area"
+        },
+        {
+          "zoneId": "mallard-fox-creek-wma",
+          "name": "Mallard-Fox Creek Wildlife Management Area"
+        },
+        {
+          "zoneId": "martin-cha",
+          "name": "Martin Community Hunting Area"
+        },
+        {
+          "zoneId": "mobile-tensaw-delta-wma",
+          "name": "Mobile-Tensaw Delta Wildlife Management Area"
+        },
+        {
+          "zoneId": "mud-creek-management-area",
+          "name": "Mud Creek Management Area (Jackson County WMA)"
+        },
+        {
+          "zoneId": "mulberry-fork-wma",
+          "name": "Mulberry Fork Wildlife Management Area"
+        },
+        {
+          "zoneId": "north-sauty-refuge",
+          "name": "North Sauty Refuge (Jackson County WMA)"
+        },
+        {
+          "zoneId": "oakmulgee-wma",
+          "name": "Oakmulgee Wildlife Management Area"
+        },
+        {
+          "zoneId": "perdido-river-wma",
+          "name": "Perdido River Wildlife Management Area"
+        },
+        {
+          "zoneId": "raccoon-creek-management-area",
+          "name": "Raccoon Creek Management Area (Jackson County WMA)"
+        },
+        {
+          "zoneId": "red-hills-wma",
+          "name": "Red Hills Wildlife Management Area"
+        },
+        {
+          "zoneId": "riverton-cha",
+          "name": "Riverton Community Hunting Area"
+        },
+        {
+          "zoneId": "sam-r-murphy-wma",
+          "name": "Sam R. Murphy Wildlife Management Area"
+        },
+        {
+          "zoneId": "seven-mile-island-wma",
+          "name": "Seven Mile Island Wildlife Management Area"
+        },
+        {
+          "zoneId": "swan-creek-wma",
+          "name": "Swan Creek Wildlife Management Area"
+        },
+        {
+          "zoneId": "tom-roush-tract",
+          "name": "Tom Roush Tract (on the Mobile-Tensaw Delta / W. L. Holland WMA map)"
+        },
+        {
+          "zoneId": "upper-delta-wma",
+          "name": "Upper Delta Wildlife Management Area"
+        },
+        {
+          "zoneId": "w-l-holland-wma",
+          "name": "W. L. Holland Wildlife Management Area"
+        },
+        {
+          "zoneId": "yates-lake-wma",
+          "name": "Forever Wild Gothard - AWF Yates Lake WMA"
+        }
+      ]
+    },
+    {
+      "layer": "soas",
+      "nameZh": "特别机会区（SOA：限额抽签狩猎地，含 Oak Mountain 和 Frank Jackson 两个州立公园 SOA）",
+      "file": "soas.geojson",
+      "source": {
+        "label": "ADCNR GIS (conservationgis.alabama.gov), SpecialOpportunityAreas layer 0 (15 polygons: the 13 SOAs and the Oak Mountain and Frank Jackson State Park SOAs, field Name)",
+        "url": "https://conservationgis.alabama.gov/adcnrweb/rest/services/SpecialOpportunityAreas/MapServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "ADCNR, Special Opportunity Areas (2026-27 SOA hunts; registration Sept. 1-14 on the ADCNR application site)",
+          "url": "https://www.outdooralabama.com/hunting/special-opportunity-areas",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Alabama State Parks, Oak Mountain State Park SPSOA Deer Management Hunts",
+          "url": "https://www.alapark.com/parks/oak-mountain-state-park/spsoa-deer-management-hunts",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Alabama State Parks, Frank Jackson State Park SPSOA Deer Management Hunts",
+          "url": "https://www.alapark.com/parks/frank-jackson-state-park/spsoa-deer-management-hunts",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "blackwater-river-soa",
+          "name": "Blackwater River Special Opportunity Area"
+        },
+        {
+          "zoneId": "cedar-creek-soa",
+          "name": "Cedar Creek Special Opportunity Area"
+        },
+        {
+          "zoneId": "chalk-hill-soa",
+          "name": "Chalk Hill Special Opportunity Area"
+        },
+        {
+          "zoneId": "choctaw-nwr-soa",
+          "name": "Choctaw NWR Special Opportunity Area"
+        },
+        {
+          "zoneId": "crow-creek-soa",
+          "name": "Crow Creek Special Opportunity Area"
+        },
+        {
+          "zoneId": "frank-jackson-state-park-soa",
+          "name": "Frank Jackson State Park Special Opportunity Area"
+        },
+        {
+          "zoneId": "fred-t-stimpson-soa",
+          "name": "Fred T. Stimpson Special Opportunity Area"
+        },
+        {
+          "zoneId": "little-river-state-forest-soa",
+          "name": "Little River State Forest Special Opportunity Area"
+        },
+        {
+          "zoneId": "oak-mountain-state-park-soa",
+          "name": "Oak Mountain State Park Special Opportunity Area"
+        },
+        {
+          "zoneId": "portland-landing-soa",
+          "name": "Portland Landing Special Opportunity Area"
+        },
+        {
+          "zoneId": "prairie-glades-soa",
+          "name": "Prairie Glades Special Opportunity Area"
+        },
+        {
+          "zoneId": "shelby-soa",
+          "name": "Shelby Special Opportunity Area"
+        },
+        {
+          "zoneId": "thigpen-hill-soa",
+          "name": "Thigpen Hill Special Opportunity Area"
+        },
+        {
+          "zoneId": "uchee-creek-soa",
+          "name": "Uchee Creek Special Opportunity Area"
+        },
+        {
+          "zoneId": "upper-state-soa",
+          "name": "Upper State Special Opportunity Area"
+        }
+      ]
+    },
+    {
+      "layer": "alligator-management-areas",
+      "nameZh": "短吻鳄管理区（AMA：Southwest、Coastal、Southeast、West Central、Lake Eufaula 五个区，抽签许可）",
+      "file": "alligator-management-areas.geojson",
+      "source": {
+        "label": "ADCNR, Alligator Season (\"Alligator Management Areas (AMAs) in Alabama in accordance with Sections 9-11-300, 301, Code of Alabama 1975\", LOCATIONS of the Southwest, Coastal, Southeast, West Central and Lake Eufaula Management Areas)",
+        "url": "https://www.outdooralabama.com/seasons-and-bag-limits/alligator-season",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 edges, faces and feature names of the counties a zone line crosses (tl_2025_01ccc_edges / _faces / _featnames: roads, rivers, lake shores, county lines)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/EDGES/",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 area water (tl_2025_01ccc_areawater: Walter F. George Reservoir, Lewis Smith Lake, Guntersville Lake)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/AREAWATER/",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 county subdivisions of Alabama (tl_2025_01_cousub, dissolved to the 67 counties)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUSUB/tl_2025_01_cousub.zip",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "southwest",
+          "name": "Southwest Alligator Management Area (Baldwin and Mobile counties north of I-10; Washington County; Choctaw, Clarke and Monroe counties south of US 84)"
+        },
+        {
+          "zoneId": "coastal",
+          "name": "Coastal Alligator Management Area (Baldwin and Mobile counties south of I-10)"
+        },
+        {
+          "zoneId": "southeast",
+          "name": "Southeast Alligator Management Area (Barbour, Coffee, Covington, Dale, Geneva, Henry, Houston and Russell counties, without the public waters of Lake Eufaula)"
+        },
+        {
+          "zoneId": "west-central",
+          "name": "West Central Alligator Management Area (Choctaw, Clarke and Monroe counties north of US 84; Marengo County south-west of AL 28; Wilcox and Dallas counties; Choctaw National Wildlife Refuge excluded, not cut out on this map)"
+        },
+        {
+          "zoneId": "lake-eufaula",
+          "name": "Lake Eufaula Alligator Management Area (public Alabama waters of Walter F. George Reservoir and its arms; Eufaula National Wildlife Refuge excluded, not cut out on this map)"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "national-forest-ranger-districts",
+      "nameZh": "国家森林 Ranger District（火鸡季按 Ranger District 分两组日期）",
+      "source": {
+        "label": "ADCNR, 2026-2027 Turkey Season (Zone 1, 2 and 3 county lists; Zone 2 includes \"Cullman (north of Lewis Smith Lake and north of Cullman County Road 437 and west of Interstate 65)\")",
+        "url": "https://www.outdooralabama.com/seasons-and-bag-limits/turkey-season",
+        "accessed": "2026-12-20"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "bankhead-ranger-district",
+          "reason": "turkey season \"Bankhead Ranger District; WMAs - Lauderdale, Freedom Hills, Black Warrior, Coon Gulf, Riverton CHA and Martin CHA\" (spring season March 27 - May 3, 2027, daylight to 1 p.m.). No ADCNR GIS layer; USFS national forest / ranger district data were not used in round 1. The WMAs of that list are drawn: use `wmas` [\"lauderdale-wma\", \"freedom-hills-wma\", \"black-warrior-wma\", \"coon-gulf-tract\", \"riverton-cha\", \"martin-cha\"]; the rest of the district: no zoneIds"
+        },
+        {
+          "zoneId": "other-ranger-districts",
+          "reason": "\"REMAINDER OF NATIONAL FORESTS DISTRICTS (Talladega Ranger District, Shoal Creek Ranger District, Oakmulgee Ranger District, Tuskegee Ranger District and Conecuh Ranger District) and WMAs THAT ALLOW TURKEY HUNTING\" (spring March 20 - May 3, 2027, daylight to 1 p.m.). No ADCNR GIS layer; not drawn (WMAs: `wmas` ids)"
+        }
+      ]
+    },
+    {
+      "layer": "wmas",
+      "nameZh": "Swan Creek Dewatering Unit 的狩猎点",
+      "source": {
+        "label": "ADCNR, Swan Creek Dewatering Unit Limited Quota Hunt (\"14 walk-in hunters, 26 boat-in hunters, and alternates will be selected for each weekend of the season\"; assigned hunt locations inside the dewatering unit)",
+        "url": "https://www.outdooralabama.com/special-opportunity-areas/swan-creek-dewatering-unit-limited-quota-hunt",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "ADCNR, Special Opportunity Areas (2026-27 SOA hunts; registration Sept. 1-14 on the ADCNR application site)",
+          "url": "https://www.outdooralabama.com/hunting/special-opportunity-areas",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "swan-creek-dewatering-unit",
+          "reason": "limited quota duck hunt in the Swan Creek Dewatering Unit (\"14 walk-in hunters, 26 boat-in hunters, and alternates will be selected for each weekend of the season\"; hunt locations assigned by drawing); the unit and its hunt locations have no GIS layer: use `wmas` [\"swan-creek-wma\"]"
+        }
+      ]
+    },
+    {
+      "layer": "soa-hunt-units",
+      "nameZh": "SOA 狩猎单元（300–400 英亩）",
+      "source": {
+        "label": "ADCNR, Special Opportunity Areas (2026-27 SOA hunts; registration Sept. 1-14 on the ADCNR application site)",
+        "url": "https://www.outdooralabama.com/hunting/special-opportunity-areas",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "ADCNR GIS (conservationgis.alabama.gov), SpecialOpportunityAreas layer 0 (15 polygons: the 13 SOAs and the Oak Mountain and Frank Jackson State Park SOAs, field Name)",
+          "url": "https://conservationgis.alabama.gov/adcnrweb/rest/services/SpecialOpportunityAreas/MapServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "\"eleven SOAs offer a limited number of slots for a successful permit holder and guest(s) to hunt a dedicated 300-400 acre unit for a 2-4 day hunt\"; the unit maps are PDFs (\"… SOA Unit Map\") and the ADCNR SOA GIS layer has one polygon per SOA: use the `soas` id of the SOA"
+        }
+      ]
+    },
+    {
+      "layer": "deer-dog-hunting-areas",
+      "nameZh": "可以带狗猎鹿的县内部分区域",
+      "source": {
+        "label": "ADCNR, 2026-2027 Deer Season (Zones A, B, C, D, E and the CWD Management Zone with their boundary descriptions and dates; \"Chronic Wasting Disease (CWD) Management Zone (see map): The CWD Management Zone (CMZ) includes all of Lauderdale and Colbert Counties and a portion of Franklin County.\" with the High-Risk Zone and Buffer Zone boundaries)",
+        "url": "https://www.outdooralabama.com/seasons-and-bag-limits/deer-season",
+        "accessed": "2026-12-20"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "dog deer hunting \"where allowed\" is listed by county, with parts of counties described by roads (e.g. \"CHOCTAW (that area south of AL Hwy. 10 and west of AL Hwy. 17 …)\", \"PICKENS (north of US Hwy. 82)\"), plus the Piney Woods / Ivory Mountain no-dog area; these parts are not drawn: use `counties` for whole counties, no zoneIds for the parts"
+        }
+      ]
+    }
+  ]
+}

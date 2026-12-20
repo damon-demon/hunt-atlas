@@ -242,6 +242,9 @@ export function SpeciesStatePage() {
                   )}
                 </fieldset>
               )}
+              {!scored.some((x) => x.score !== undefined) && scored.length > 0 && (
+                <p className="hint">这里的狩猎数据不够（官方多半没公布中签率和成功率），算不出综合分；在下面的“全部狩猎”表里挑。</p>
+              )}
               <ol className="top-list" aria-label="综合分最高的狩猎">
                 {[...scored]
                   .filter((x) => x.score !== undefined)
