@@ -762,7 +762,7 @@ main {
 .ss-summary .sources {
   grid-column: 1 / -1;
 }
-/* Long fee lists (WA: license + permit + raffle lines) get two columns' width instead of one tall strip. */
+/* Long fee lists (WA: license + permit + raffle lines) or long fee notes get two columns' width instead of one tall strip. */
 @media (min-width: 900px) {
   .ss-summary .ss-fees.wide {
     grid-column: span 2;

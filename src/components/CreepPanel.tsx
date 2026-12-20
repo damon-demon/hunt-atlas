@@ -12,13 +12,13 @@ const YEARS = 10;
 type Forecast = { kind: 'fit'; m: CreepModel } | { kind: 'drift'; m: DriftModel; trend: Residency };
 
 /** States where the applicant-flow model lost to simpler methods in backtests: they use the pool's cutoff drift. */
-const DRIFT_STATES = new Set(['OR', 'UT', 'WY']);
+const DRIFT_STATES = new Set(['OR', 'UT', 'WY', 'GA']);
 /**
  * Whose cutoff trend a nonresident forecast follows, by state (backtested): Oregon's nonresident tables are small and
  * noisy, so the hunt's resident trend; Utah's nonresident cutoffs rise faster than residents', and the nonresident
  * pool's average change is unbiased (2019–2024 origins, 1–3 years ahead: −0.2 to +0.1 points vs −0.6 to −1.3).
  */
-const NR_TREND: Record<string, 'resident' | 'pool'> = { OR: 'resident', UT: 'pool', WY: 'pool' };
+const NR_TREND: Record<string, 'resident' | 'pool'> = { OR: 'resident', UT: 'pool', WY: 'pool', GA: 'resident' }; // GA: one shared drawing
 
 /**
  * Weighted draws where holding this year's field fixed (only your points rise) beat the applicant-flow model 1–3 drawings
@@ -93,7 +93,7 @@ const deerError = extend(DEER_MAE);
  * Rebuild: python3 -I hunt-work/tools/creep-eval/final.py <repo> (resident) and nr_eval.py <repo> (nonresident).
  */
 type Mae = [number, number, number];
-type MaeTable = Record<string, Partial<Record<Residency, Partial<Record<'all' | 'cut1-4' | 'cut5', Mae>>>>>;
+type MaeTable = Record<string, Partial<Record<Residency, Partial<Record<'all' | 'cut0' | 'cut1-4' | 'cut5', Mae>>>>>;
 const OR_DRIFT_MAE: MaeTable = {
   bear: { nonresident: { all: [0.34, 0.45, 0.53], 'cut1-4': [0.32, 0.44, 0.51] }, resident: { all: [0.23, 0.32, 0.36], 'cut1-4': [0.19, 0.27, 0.3] } },
   deer: {
@@ -153,7 +153,32 @@ const WY_DRIFT_MAE: MaeTable = {
   // Nonresident sheep: 16 / 15 / 7 cases (errors 0.1–0.5) are too few to trust, so it uses the all-pool figure.
   'bighorn-sheep': { resident: { all: [1.25, 0.77, 1.88] }, nonresident: { all: [1.2, 1.5, 1.6] } },
 };
-const DRIFT_MAE: Record<string, MaeTable> = { OR: OR_DRIFT_MAE, UT: UT_DRIFT_MAE, WY: WY_DRIFT_MAE };
+/**
+ * Georgia drift backtest (WRD Lottery Odds Reports 2014–2026: each hunt's Random Draw Point; origins 2016–2025; the
+ * hunt's own trend shrunk toward its point category at similar cutoffs, fitted only on years up to the origin). One
+ * drawing for residents and nonresidents, so both use the same rows. `cut0` = everyone at 0 points still had a chance.
+ * Rebuild: python3 -I hunt-work/tools/ga-creep/backtest.py <repo> (variants.py compares static / pool / level drift).
+ */
+const both = (t: Partial<Record<'all' | 'cut0' | 'cut1-4' | 'cut5', Mae>>) => ({ resident: t, nonresident: t });
+const GA_DRIFT_MAE: MaeTable = {
+  '*': both({ all: [0.52, 0.7, 0.77], cut0: [0.29, 0.43, 0.5], 'cut1-4': [0.61, 0.82, 0.97], cut5: [0.98, 1.23, 1.22] }),
+  'ga-alligator': both({ all: [0.4, 0.57, 0.59], 'cut1-4': [0.41, 0.58, 0.58], cut5: [0.38, 0.54, 0.61] }),
+  'ga-deer': both({ all: [0.28, 0.37, 0.48], cut0: [0.15, 0.24, 0.29], 'cut1-4': [0.48, 0.59, 0.8], cut5: [0.98, 1.23, 1.22] }),
+  'ga-dog-deer': both({ all: [0.33, 0.33, 0.21], cut5: [0.4, 0.41, 0.41] }),
+  'ga-dove': both({ all: [0.37, 0.52, 0.57], cut0: [0.33, 0.53, 0.64], 'cut1-4': [0.38, 0.51, 0.53] }),
+  'ga-quail': both({ all: [0.5, 0.68, 0.75], cut0: [0.5, 0.76, 0.85], 'cut1-4': [0.5, 0.64, 0.69] }),
+  'ga-state-park-deer': both({ all: [0.37, 0.58, 0.7], 'cut1-4': [0.36, 0.57, 0.7], cut5: [0.98, 1.23, 1.22] }),
+  'ga-turkey': both({ all: [0.29, 0.4, 0.47], cut0: [0.15, 0.19, 0.23], 'cut1-4': [0.4, 0.6, 0.72], cut5: [0.98, 1.23, 1.22] }),
+  'ga-waterfowl': both({ all: [1.06, 1.51, 1.81], cut0: [0.75, 1.04, 1.18], 'cut1-4': [1.17, 1.64, 2.25], cut5: [1.13, 1.68, 1.72] }),
+  'ga-youth-deer': both({ all: [0.39, 0.53, 0.59], cut0: [0.27, 0.4, 0.5] }),
+  'ga-youth-dove': both({ all: [0.12, 0.14, 0.15], cut0: [0.07, 0.09, 0.12] }),
+  'ga-youth-quail': both({ all: [0.5, 0.73, 0.49], cut0: [0.24, 0.56, 0.19] }),
+  'ga-youth-turkey': both({ all: [0.7, 0.87, 1.01], cut0: [0.37, 0.45, 0.48], 'cut1-4': [0.98, 1.31, 1.61], cut5: [0.98, 1.23, 1.22] }),
+  'ga-youth-waterfowl': both({ all: [1.55, 1.74, 1.63], 'cut1-4': [1.2, 1.6, 1.71], cut5: [1.55, 1.74, 1.63] }),
+};
+/** Mean signed error 1–3 drawings ahead (projected − actual cutoff) where it isn't near zero, by state and point pool. */
+const DRIFT_BIAS: Record<string, Record<string, Mae>> = { GA: { '*': [-0.08, -0.19, -0.28], 'ga-alligator': [0.03, 0.09, 0.1], 'ga-deer': [0, 0.02, -0.03], 'ga-dog-deer': [0.13, 0.13, -0.07], 'ga-dove': [-0.08, -0.12, -0.2], 'ga-quail': [-0.06, -0.16, -0.3], 'ga-state-park-deer': [-0.07, -0.26, -0.15], 'ga-turkey': [-0.07, -0.15, -0.24], 'ga-waterfowl': [-0.47, -0.94, -1.21], 'ga-youth-deer': [0.06, 0.14, 0.37], 'ga-youth-dove': [-0.01, -0.01, -0.05], 'ga-youth-quail': [0.07, -0.06, -0.11], 'ga-youth-turkey': [0, -0.04, 0.06], 'ga-youth-waterfowl': [0.11, -0.2, -0.67] } };
+const DRIFT_MAE: Record<string, MaeTable> = { OR: OR_DRIFT_MAE, UT: UT_DRIFT_MAE, WY: WY_DRIFT_MAE, GA: GA_DRIFT_MAE };
 /** Per-state wording for the drift explanation: where the past cutoffs come from, the backtest, and why not the flow model. */
 const DRIFT_TEXT: Record<string, { cutoff: string; backtest: string; whyNotFlow: string }> = {
   OR: {
@@ -165,6 +190,11 @@ const DRIFT_TEXT: Record<string, { cutoff: string; backtest: string; whyNotFlow:
     cutoff: '历年分数线为积分轮最低中签分（按 DWR 公布的各积分档申请人数和名额，依规则推算）。',
     backtest: '2017–2026 年 DWR 抽签结果',
     whyNotFlow: '加州用的“申请人流动”模型在犹他系统性低估分数线（1 年后约低 1 分，3 年后约低 2 分），所以这里不用。',
+  },
+  GA: {
+    cutoff: '历年分数线为 WRD 报告的 Random Draw Point（第一志愿押这个分数的人随机抽一部分，押得更高的全中），本站的积分 = 你押的分。',
+    backtest: '2014–2026 年 WRD Lottery Odds Reports',
+    whyNotFlow: 'WRD 只公布分数线那一档的人数，不公布其他各积分档，“申请人流动”模型没法用。',
   },
   WY: {
     cutoff: '历年分数线为积分轮最低中签分（按 WGFD 报告各积分档申请人数和积分轮名额）。',
@@ -205,7 +235,7 @@ function errorFor(h: Hunt, f: Forecast, residency: Residency): ((k: number) => n
   const t = table && ((h.pointPool && table[h.pointPool]?.[residency]) || table['*']?.[residency]);
   const d = drawFor(h, residency);
   const c = d && observedCutoff(d);
-  const g = c === undefined ? undefined : c >= 5 ? 'cut5' : c >= 1 ? 'cut1-4' : undefined;
+  const g = c === undefined ? undefined : c >= 5 ? 'cut5' : c >= 1 ? 'cut1-4' : 'cut0';
   const mae = t && ((g && t[g]) || t.all);
   return mae ? extend(mae) : undefined;
 }
@@ -246,6 +276,15 @@ export function CreepPanel({ hunt, points, residency, pool }: Props) {
     .map((x) => ({ year: x.year, cutoff: histCutoff(x) }))
     .filter((x): x is { year: number; cutoff: number } => x.cutoff !== undefined);
   const err = errorFor(hunt, model, residency);
+  // One shared table for both residencies (Georgia): no 本州 / 外州 labels in the method text.
+  const shared = !hunt.drawNonresident && d.pool === undefined && hunt.state === 'GA';
+  const whoTrend = shared ? '' : residency === 'nonresident' ? '外州' : '本州';
+  const bias = hunt.pointPool ? DRIFT_BIAS[hunt.state]?.[hunt.pointPool] ?? DRIFT_BIAS[hunt.state]?.['*'] : undefined;
+  const lean = !bias || Math.abs(bias[2]) < 0.2
+    ? '基本不偏高也不偏低'
+    : bias[2] < 0
+      ? `3 年后平均偏低约 ${(-bias[2]).toFixed(1)} 分（分数线实际涨得更快，预测偏乐观）`
+      : `3 年后平均偏高约 ${bias[2].toFixed(1)} 分（预测偏保守）`;
   const proj = model.kind === 'fit' ? projectYears(d, model.m, points, YEARS) : projectYearsDrift(d, model.m, points, YEARS, err);
   const next = proj[0];
   const within = (n: number) => proj[Math.min(n, proj.length) - 1]?.cumulative ?? 0;
@@ -378,14 +417,14 @@ export function CreepPanel({ hunt, points, residency, pool }: Props) {
         ) : (
           <>
             方法：
-            {model.trend === 'resident' && residency === 'nonresident' && '外州和本州在同一抽签里按积分排队，外州样本小、走势太吵，所以用这个狩猎本州分数线的走势：'}
+            {!shared && model.trend === 'resident' && residency === 'nonresident' && '外州和本州在同一抽签里按积分排队，外州样本小、走势太吵，所以用这个狩猎本州分数线的走势：'}
             {model.m.method === 'own+level'
-              ? `这个狩猎自己 ${model.m.ownPairs} 组相邻年份的${model.trend === 'resident' ? '本州' : ''}分数线变化，向同一积分池里分数线相近的狩猎（${model.m.poolPairs} 组）拉近`
-              : `同一积分池 ${model.m.hunts} 个狩猎、${model.m.poolPairs} 组相邻年份的${residency === 'nonresident' ? '外州' : '本州'}分数线平均变化`}
+              ? `这个狩猎自己 ${model.m.ownPairs} 组相邻年份的${shared ? '' : model.trend === 'resident' ? '本州' : ''}分数线变化，向同一积分池里分数线相近的狩猎（${model.m.poolPairs} 组）拉近`
+              : `同一积分池 ${model.m.hunts} 个狩猎、${model.m.poolPairs} 组相邻年份的${whoTrend}分数线平均变化`}
             ，预计每年 {model.m.perYear >= 0 ? '+' : ''}
-            {model.m.perYear.toFixed(2)} 分；把 {d.year} 年{residency === 'nonresident' ? '外州' : '本州'}各积分档的中签率整体每年平移这么多，{err ? '中签概率已按回测误差打了折扣，' : ''}名额和规则按 {d.year} 年不变。{DRIFT_TEXT[hunt.state]?.cutoff}
+            {model.m.perYear.toFixed(2)} 分；把 {d.year} 年{whoTrend}各积分档的中签率整体每年平移这么多，{err ? '中签概率已按回测误差打了折扣，' : ''}名额和规则按 {d.year} 年不变。{DRIFT_TEXT[hunt.state]?.cutoff}
             {err && DRIFT_TEXT[hunt.state]
-              ? ` 回测（${DRIFT_TEXT[hunt.state].backtest}，${residency === 'nonresident' ? '外州' : '本州'}）：预测 1 年后平均误差约 ${err(1).toFixed(1)} 分，3 年后约 ${err(3).toFixed(1)} 分，基本不偏高也不偏低。${DRIFT_TEXT[hunt.state].whyNotFlow}`
+              ? ` 回测（${DRIFT_TEXT[hunt.state].backtest}${whoTrend ? `，${whoTrend}` : ''}）：预测 1 年后平均误差约 ${err(1).toFixed(1)} 分，3 年后约 ${err(3).toFixed(1)} 分，${lean}。${DRIFT_TEXT[hunt.state].whyNotFlow}`
               : ''}
           </>
         )}

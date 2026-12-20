@@ -1,0 +1,530 @@
+[
+  {
+    "speciesId": "whitetail-deer",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "白尾鹿遍布全州，**不用标签、不抽签**：非居民买年度狩猎执照 $100 + Big Game License $225（合计 **$325**，或 $400 的 Sportsman’s），短期去买一日执照（$20 + $130，每多一天 +$14），再领免费的 Harvest Record。私有地弓猎 2026 年 9 月 12 日起、枪猎 10 月 17 日–2027 年 1 月 10 日，全季 12 头（最多 2 头带角，其中 1 头要 4 点或外展 15 英寸）；母鹿只能在各县的公母日打（WRD 按县分 6 种颜色）。私有地经地主书面许可可以在诱饵旁打；公共地禁止诱饵。WMA（100 多处）上的鹿猎要 sign-in；21 处 WMA 和 11 个州立公园有**配额猎**（6 月 1 日–9 月 1 日报名，按优先积分押分，2026 年多数押 0–3 分就稳中，居民和非居民同池）。打到后 24 小时内 Game Check；CWD 管理区现在是 Atkinson、Berrien、Lanier、Lowndes、Coffee、Cook 六个县。",
+    "seasonsZh": "2026–27 年（私有地；WMA、州立公园、联邦地按各自的日期）：\n- **弓猎**：2026 年 9 月 12 日–10 月 9 日；29 个延长弓猎县（Baker、Barrow、Bibb、Chatham、Cherokee、Clarke、Cobb、Columbia、DeKalb、Forsyth、Fulton、Gwinnett、Hall、Henry、Richmond、Thomas 等）到 2027 年 1 月 31 日\n- **原始武器和青少年专用枪猎**：10 月 10–16 日\n- **枪猎**：10 月 17 日–2027 年 1 月 10 日（Magenta 色的西南部县到 1 月 15 日，1 月 16–31 日再开弓猎）\n- **公母日**：WRD 按县把私有地分成 Yellow、Cyan、Orange、Green、Magenta、Gray 六种颜色——Yellow 枪季只有 11 月 28–29 日和 1 月 1 日能打母鹿；Cyan 11 月 6–12 日和 1 月 1 日；Orange 11 月 6–12 日、11 月 20–26 日、12 月 28 日–1 月 10 日；Green 和 Magenta 枪季全程公母不限（另有 10 月 3–4 日的无角鹿枪猎）；Gray（只准弓猎的县）9 月 12 日–1 月 31 日\n- **只准弓猎的县**：Clayton、Cobb、DeKalb、Fulton（GA 92 以北）；Baker、Calhoun、Decatur、Early、Grady、Miller、Mitchell、Seminole、Thomas 县弓猎前两周只限公鹿\n- **带狗猎鹿**：只在指定县、DNR 许可的地块（10 月 17 日或 11 月 26 日 / 12 月 5 日起，到 1 月 10 日或 15 日）\n- **国家森林**（Chattahoochee、Oconee）：多数只限公鹿；Chattahoochee 国家森林 I-75 以东不准打无角鹿",
+    "bagLimitZh": "- 全季 **12 头**：最多 10 头无角、2 头带角，其中 1 头带角鹿一边至少 4 个 ≥1 英寸的点或外展至少 15 英寸\n- Hancock、Harris、Meriwether、Montgomery、Randolph、Talbot、Troup 县：两头带角鹿都要 4 点或外展 15 英寸；Dooly、Macon 县：带角鹿外展至少 15 英寸\n- WMA 奖励鹿猎（bonus）：最多 2 头（有角规的 WMA 最多 1 头带角），不记入猎获记录，当天送检查站\n- CWD 检测阳性的鹿不计入限额",
+    "tagFees": [
+      {
+        "nameZh": "大型猎物执照（Big Game License）",
+        "nameEn": "Big Game License (Annual)",
+        "residentFee": 25,
+        "nonresidentFee": 225,
+        "noteZh": "「Big Game License is required, in addition to a valid Hunting License, for hunting bear, deer, or turkey」；16 岁以下、Sportsman’s / 终身执照持有者不用另买。非居民年度狩猎执照 $100 + Big Game $225 = **$325**，比非居民 Sportsman’s（$400）便宜，但不含钓鱼和免费的候鸟执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "猎获记录（Harvest Record）",
+        "nameEn": "Harvest Record",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费，「required for any person who hunts alligator, bear, deer or turkey, regardless of age」；「Annual (Mar. - Feb.)」，3 月 1 日起领下一季的。打到后搬动前先记在猎获记录上（Go Outdoors GA app、网上或电话），24 小时内 Game Check。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民一日狩猎执照（Hunting License, One-Day）",
+        "nameEn": "Nonresident One-Day Hunting License",
+        "nonresidentFee": 20,
+        "noteZh": "非居民 $20 一天，「+ Additional Day」每多一天 $6，「days can be added for up to 11 consecutive days」。居民的一日版要买 Combo（$5，每多一天 $1）。「Hunter education is not required to purchase an Apprentice Hunting License or short-term license」——没有猎人教育证书也能买。打鹿、熊、火鸡另加一日 Big Game License。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "一日大型猎物执照（Big Game License, One-Day）",
+        "nameEn": "Big Game License (One-Day)",
+        "residentFee": 10,
+        "nonresidentFee": 130,
+        "noteZh": "居民 $10、非居民 $130 一天，每多一天居民 $2、非居民 $8（最多连续 11 天）。非居民打 3 天鹿：一日狩猎 $20 + $6×2 + 一日 Big Game $130 + $8×2 = $178。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "Sportsman’s License（狩猎 + 大型猎物 + 钓鱼 + 鳟鱼）",
+        "nameEn": "Sportsman’s License (Annual)",
+        "residentFee": 65,
+        "nonresidentFee": 400,
+        "noteZh": "「Sportsman’s License includes Hunting, Big Game, Fishing and Trout Licenses」，还能免费领 GA Waterfowl & Migratory Bird License；联邦印花和 Harvest Record 照样要另领。一日版居民 $25、非居民 $170，每多一天 $3 / $20。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "州立公园猎鹿费（State Park Hunt Fee）",
+        "nameEn": "State Park Quota Hunt Fee",
+        "residentFee": 30,
+        "nonresidentFee": 30,
+        "noteZh": "州立公园鹿配额猎抽中后到场交：「a $30 nonrefundable, nontransferable hunt fee and a Park Pass is required」（Park Pass 一处写明 $5）。",
+        "group": "access",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "nameZh": "佐治亚公共土地通行证（Georgia Lands Pass）",
+        "nameEn": "Georgia Lands Pass",
+        "residentFee": 30,
+        "nonresidentFee": 60,
+        "noteZh": "16 岁以上进入要求执照的 WMA 或公共钓鱼区（PFA）要有「a valid GA license that allows hunting or fishing」或 Lands Pass——**持佐治亚狩猎执照的猎人不用另买**，只给不打猎也不钓鱼的同行者。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "deer-zones",
+    "sources": [
+      {
+        "label": "规则手册：Big Game Seasons, Dates & Limits（2026-27 鹿、熊、2027 春季火鸡）",
+        "url": "https://www.eregulations.com/georgia/hunting/big-game-seasons-dates-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Deer Seasons and Either-Sex Days（私有地按县分颜色的公母日、延长弓猎县）",
+        "url": "https://www.eregulations.com/georgia/hunting/deer-seasons-and-either-sex-days",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Deer Hunting Regulations（只准弓猎的县、角规县、限额、Game Check、运输）",
+        "url": "https://www.eregulations.com/georgia/hunting/deer-hunting-regulations",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Dog-Deer Seasons（带狗猎鹿的县、季节和许可）",
+        "url": "https://www.eregulations.com/georgia/hunting/dog-deer-seasons",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Licenses, Permits & Passes（2026-27 居民 / 非居民执照价格；手续费 $3 网上和代理点、$5 电话）",
+        "url": "https://www.eregulations.com/georgia/hunting/licenses-permits-passes",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Hunting Licenses（猎人教育、年龄、各类执照要求、Big Game License、Harvest Record、水禽和候鸟执照、联邦印花）",
+        "url": "https://www.eregulations.com/georgia/hunting/hunting-licenses",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "WRD：Quota Hunts（积分怎么得、押分、第一 / 二 / 三志愿、组队、每年的报名时间表、2026 年中签几率报告）",
+        "url": "https://georgiawildlife.com/hunting/quota",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Quota Hunts（优先积分、报名截止、组队规则、2026-27 各配额猎名额和日期）",
+        "url": "https://www.eregulations.com/georgia/hunting/quota-hunts",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：State Park Hunting Opportunities（州立公园猎鹿：$30 hunt fee 和 Park Pass）",
+        "url": "https://www.eregulations.com/georgia/hunting/state-park-hunting-opportunities",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Public Hunting Opportunities（WMA 通用规定：Lands Pass、sign-in、奖励鹿猎、各物种在 WMA 的规定）",
+        "url": "https://www.eregulations.com/georgia/hunting/public-hunting-opportunities",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Hunting Information（合法武器、Georgia Game Check、橙色衣物、狩猎时间）",
+        "url": "https://www.eregulations.com/georgia/hunting/hunting-information",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Chronic Wasting Disease（CWD 管理区、胴体处理、外州鹿入境）",
+        "url": "https://www.eregulations.com/georgia/hunting/chronic-wasting-disease",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "WRD：Chronic Wasting Disease（2026 年 11 月 13 日更新：Coffee、Cook 县加入 CWD 管理区）",
+        "url": "https://georgiawildlife.com/cwd",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "black-bear",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "佐治亚约有 4,100 头黑熊（WRD），分在北部山区、中部 Ocmulgee 河一带和东南部 Okefenokee 周边三个熊区。**不抽签**：执照同鹿（非居民狩猎执照 $100 + Big Game $225 + 免费 Harvest Record）。北部熊区随鹿季开放（弓猎 9 月 12 日起、枪猎到 1 月 10 日）；Central 区只有 12 月 19 日一天；Southern 区 9–10 月 4 个周四到周六的枪猎，可以带狗。全季 2 头，Central 和 Southern 区合计最多 1 头；不准打带幼崽的母熊或 75 磅以下的熊，不准用诱饵。打到后 24 小时内 Game Check，并按熊区送去挂标签。带狗猎熊配额猎在 Chattahoochee、Chestatee WMA（8 月 1–15 日报名，15 队，参加的人积分清零）。注意：规则手册写北部熊区包括 Walton 县，WRD 熊页的 38 县名单没有 Walton——以规则手册为准。",
+    "seasonsZh": "2026–27 年：\n- **北部熊区**（Carroll、Fulton、DeKalb、Gwinnett、Walton、Barrow、Jackson、Madison、Hart 及以北各县）：弓猎 9 月 12 日–10 月 9 日；原始武器和青少年专用枪猎 10 月 10–16 日；枪猎 10 月 17 日–2027 年 1 月 10 日；带狗只在 Chattahoochee、Chestatee WMA 配额猎（10 月 3–11 日）\n- **Central 熊区**（Bibb、Bleckley、Houston、Twiggs）：只有 12 月 19 日枪猎一天；当天母熊少于 6 头就在 1 月再开一天；WMA 上不准打熊，不准带狗\n- **Southern 熊区**（Brantley、Camden、Charlton、Clinch、Echols、Lanier、Lowndes、Ware）：枪猎 9 月 17–19 日、24–26 日、10 月 1–3 日、8–10 日；可以带狗（Lanier、Lowndes 县除外）\n- WMA 按各自日期（很多是和鹿 hunt 同时的 sign-in 或配额猎）",
+    "bagLimitZh": "- 全季 2 头，其中最多 1 头可以来自 Central 或 Southern 熊区\n- 不准打带幼崽的母熊和 75 磅以下的熊；不准在诱饵旁打熊\n- 带狗猎熊配额猎：每队合计 5 头、每人最多 2 头",
+    "tagFees": [
+      {
+        "nameZh": "大型猎物执照（Big Game License）",
+        "nameEn": "Big Game License (Annual)",
+        "residentFee": 25,
+        "nonresidentFee": 225,
+        "noteZh": "「Big Game License is required, in addition to a valid Hunting License, for hunting bear, deer, or turkey」；16 岁以下、Sportsman’s / 终身执照持有者不用另买。非居民年度狩猎执照 $100 + Big Game $225 = **$325**，比非居民 Sportsman’s（$400）便宜，但不含钓鱼和免费的候鸟执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "猎获记录（Harvest Record）",
+        "nameEn": "Harvest Record",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费，「required for any person who hunts alligator, bear, deer or turkey, regardless of age」；「Annual (Mar. - Feb.)」，3 月 1 日起领下一季的。打到后搬动前先记在猎获记录上（Go Outdoors GA app、网上或电话），24 小时内 Game Check。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民一日狩猎执照（Hunting License, One-Day）",
+        "nameEn": "Nonresident One-Day Hunting License",
+        "nonresidentFee": 20,
+        "noteZh": "非居民 $20 一天，「+ Additional Day」每多一天 $6，「days can be added for up to 11 consecutive days」。居民的一日版要买 Combo（$5，每多一天 $1）。「Hunter education is not required to purchase an Apprentice Hunting License or short-term license」——没有猎人教育证书也能买。打鹿、熊、火鸡另加一日 Big Game License。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "一日大型猎物执照（Big Game License, One-Day）",
+        "nameEn": "Big Game License (One-Day)",
+        "residentFee": 10,
+        "nonresidentFee": 130,
+        "noteZh": "居民 $10、非居民 $130 一天，每多一天居民 $2、非居民 $8（最多连续 11 天）。非居民打 3 天鹿：一日狩猎 $20 + $6×2 + 一日 Big Game $130 + $8×2 = $178。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "Sportsman’s License（狩猎 + 大型猎物 + 钓鱼 + 鳟鱼）",
+        "nameEn": "Sportsman’s License (Annual)",
+        "residentFee": 65,
+        "nonresidentFee": 400,
+        "noteZh": "「Sportsman’s License includes Hunting, Big Game, Fishing and Trout Licenses」，还能免费领 GA Waterfowl & Migratory Bird License；联邦印花和 Harvest Record 照样要另领。一日版居民 $25、非居民 $170，每多一天 $3 / $20。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "bear-zones",
+    "sources": [
+      {
+        "label": "规则手册：Big Game Seasons, Dates & Limits（2026-27 鹿、熊、2027 春季火鸡）",
+        "url": "https://www.eregulations.com/georgia/hunting/big-game-seasons-dates-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Bear, Turkey, Feral Hog, Alligator & Small Game（熊区和检查、火鸡限额、野猪、短吻鳄报名）",
+        "url": "https://www.eregulations.com/georgia/hunting/bear-turkey-feral-hog-alligator-small-game",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "WRD：Black Bear Resources（三个熊区、检查和挂标签、Central 区第二个猎日）",
+        "url": "https://georgiawildlife.com/bear-info",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "WRD：Dog-Bear Quota Hunt Information（2026 年 Chattahoochee、Chestatee WMA 带狗猎熊，15 队、8 月 1–15 日报名）",
+        "url": "https://georgiawildlife.com/dog-bear-quota-hunt-information",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Quota Hunts（优先积分、报名截止、组队规则、2026-27 各配额猎名额和日期）",
+        "url": "https://www.eregulations.com/georgia/hunting/quota-hunts",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Licenses, Permits & Passes（2026-27 居民 / 非居民执照价格；手续费 $3 网上和代理点、$5 电话）",
+        "url": "https://www.eregulations.com/georgia/hunting/licenses-permits-passes",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Hunting Licenses（猎人教育、年龄、各类执照要求、Big Game License、Harvest Record、水禽和候鸟执照、联邦印花）",
+        "url": "https://www.eregulations.com/georgia/hunting/hunting-licenses",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Hunting Information（合法武器、Georgia Game Check、橙色衣物、狩猎时间）",
+        "url": "https://www.eregulations.com/georgia/hunting/hunting-information",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "wild-turkey",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "东部野火鸡遍布全州，**只有春季、不用标签**：执照同鹿（非居民狩猎执照 $100 + Big Game $225 + 免费 Harvest Record，或一日版）。2027 年私有地 3 月 27 日–5 月 15 日，WMA / VPA / 国家森林 4 月 3 日–5 月 15 日，3 月 20–21 日是青少年和行动不便人士的特别季；只打公火鸡，每天 1 只、全季 2 只，每处公共地每人 1 只。36 处 WMA / 州立公园有**火鸡配额猎**（2027 年 4–5 月，每处 2–100 人），**现在可以报名，2027 年 2 月 15 日截止**，最多 3 人一组，按优先积分押分，居民和非居民同池。打火鸡不用穿橙色；用 2 号或更小的霰弹、前装枪、≥.30 气枪或气弓；24 小时内 Game Check。",
+    "seasonsZh": "2027 年春季（没有秋季火鸡季）：\n- **特别季**（只限 16 岁以下青少年和行动不便人士，私有地）：3 月 20–21 日\n- **私有地**：3 月 27 日–5 月 15 日\n- **WMA、VPA、国家森林**：4 月 3 日–5 月 15 日（WMA 要 sign-in，部分 WMA 只有配额猎，每处日期不同）",
+    "bagLimitZh": "- 每天 1 只公火鸡，全季 2 只（含特别季）\n- WMA、VPA、国家森林：每处每人 1 只",
+    "tagFees": [
+      {
+        "nameZh": "大型猎物执照（Big Game License）",
+        "nameEn": "Big Game License (Annual)",
+        "residentFee": 25,
+        "nonresidentFee": 225,
+        "noteZh": "「Big Game License is required, in addition to a valid Hunting License, for hunting bear, deer, or turkey」；16 岁以下、Sportsman’s / 终身执照持有者不用另买。非居民年度狩猎执照 $100 + Big Game $225 = **$325**，比非居民 Sportsman’s（$400）便宜，但不含钓鱼和免费的候鸟执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "猎获记录（Harvest Record）",
+        "nameEn": "Harvest Record",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费，「required for any person who hunts alligator, bear, deer or turkey, regardless of age」；「Annual (Mar. - Feb.)」，3 月 1 日起领下一季的。打到后搬动前先记在猎获记录上（Go Outdoors GA app、网上或电话），24 小时内 Game Check。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民一日狩猎执照（Hunting License, One-Day）",
+        "nameEn": "Nonresident One-Day Hunting License",
+        "nonresidentFee": 20,
+        "noteZh": "非居民 $20 一天，「+ Additional Day」每多一天 $6，「days can be added for up to 11 consecutive days」。居民的一日版要买 Combo（$5，每多一天 $1）。「Hunter education is not required to purchase an Apprentice Hunting License or short-term license」——没有猎人教育证书也能买。打鹿、熊、火鸡另加一日 Big Game License。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "一日大型猎物执照（Big Game License, One-Day）",
+        "nameEn": "Big Game License (One-Day)",
+        "residentFee": 10,
+        "nonresidentFee": 130,
+        "noteZh": "居民 $10、非居民 $130 一天，每多一天居民 $2、非居民 $8（最多连续 11 天）。非居民打 3 天鹿：一日狩猎 $20 + $6×2 + 一日 Big Game $130 + $8×2 = $178。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "Sportsman’s License（狩猎 + 大型猎物 + 钓鱼 + 鳟鱼）",
+        "nameEn": "Sportsman’s License (Annual)",
+        "residentFee": 65,
+        "nonresidentFee": 400,
+        "noteZh": "「Sportsman’s License includes Hunting, Big Game, Fishing and Trout Licenses」，还能免费领 GA Waterfowl & Migratory Bird License；联邦印花和 Harvest Record 照样要另领。一日版居民 $25、非居民 $170，每多一天 $3 / $20。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "佐治亚公共土地通行证（Georgia Lands Pass）",
+        "nameEn": "Georgia Lands Pass",
+        "residentFee": 30,
+        "nonresidentFee": 60,
+        "noteZh": "16 岁以上进入要求执照的 WMA 或公共钓鱼区（PFA）要有「a valid GA license that allows hunting or fishing」或 Lands Pass——**持佐治亚狩猎执照的猎人不用另买**，只给不打猎也不钓鱼的同行者。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Big Game Seasons, Dates & Limits（2026-27 鹿、熊、2027 春季火鸡）",
+        "url": "https://www.eregulations.com/georgia/hunting/big-game-seasons-dates-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Bear, Turkey, Feral Hog, Alligator & Small Game（熊区和检查、火鸡限额、野猪、短吻鳄报名）",
+        "url": "https://www.eregulations.com/georgia/hunting/bear-turkey-feral-hog-alligator-small-game",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Quota Hunts（优先积分、报名截止、组队规则、2026-27 各配额猎名额和日期）",
+        "url": "https://www.eregulations.com/georgia/hunting/quota-hunts",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "WRD：Quota Hunts（积分怎么得、押分、第一 / 二 / 三志愿、组队、每年的报名时间表、2026 年中签几率报告）",
+        "url": "https://georgiawildlife.com/hunting/quota",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Licenses, Permits & Passes（2026-27 居民 / 非居民执照价格；手续费 $3 网上和代理点、$5 电话）",
+        "url": "https://www.eregulations.com/georgia/hunting/licenses-permits-passes",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Hunting Licenses（猎人教育、年龄、各类执照要求、Big Game License、Harvest Record、水禽和候鸟执照、联邦印花）",
+        "url": "https://www.eregulations.com/georgia/hunting/hunting-licenses",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Hunting Information（合法武器、Georgia Game Check、橙色衣物、狩猎时间）",
+        "url": "https://www.eregulations.com/georgia/hunting/hunting-information",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Public Hunting Opportunities（WMA 通用规定：Lands Pass、sign-in、奖励鹿猎、各物种在 WMA 的规定）",
+        "url": "https://www.eregulations.com/georgia/hunting/public-hunting-opportunities",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "wild-pig",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "野猪（feral hog）全州都有，**全年、不限量**：非居民只要非居民狩猎执照（年度 $100 或一日 $20）。私有地可以夜里用灯打、经地主书面许可可以在诱饵旁打，也能用无人机找（按 27-3-24）；WMA 和国家森林上只能在开放的鹿 / 火鸡 / 小型猎物季用那个季节的武器打，不准夜猎和诱饵，鹿和熊枪季要穿橙色；5 月 16–31 日很多 WMA 有野猪 / 郊狼季。另有野猪配额猎（6 月 1 日–10 月 15 日报名）。活野猪没有佐治亚农业部许可不能运输或放生，违者罚 $1,500–5,000。",
+    "seasonsZh": "- **私有地**：全年，白天晚上都能打\n- **WMA / 国家森林**：WMA 开放打猎时（用该季的合法武器），不准夜猎；5 月 16–31 日 WMA 野猪 / 郊狼季（任何合法武器）\n- **野猪配额猎**：抽中的人按 WMA 日期",
+    "bagLimitZh": "- 不限量",
+    "tagFees": [
+      {
+        "nameZh": "非居民一日狩猎执照（Hunting License, One-Day）",
+        "nameEn": "Nonresident One-Day Hunting License",
+        "nonresidentFee": 20,
+        "noteZh": "非居民 $20 一天，「+ Additional Day」每多一天 $6，「days can be added for up to 11 consecutive days」。居民的一日版要买 Combo（$5，每多一天 $1）。「Hunter education is not required to purchase an Apprentice Hunting License or short-term license」——没有猎人教育证书也能买。打鹿、熊、火鸡另加一日 Big Game License。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "佐治亚公共土地通行证（Georgia Lands Pass）",
+        "nameEn": "Georgia Lands Pass",
+        "residentFee": 30,
+        "nonresidentFee": 60,
+        "noteZh": "16 岁以上进入要求执照的 WMA 或公共钓鱼区（PFA）要有「a valid GA license that allows hunting or fishing」或 Lands Pass——**持佐治亚狩猎执照的猎人不用另买**，只给不打猎也不钓鱼的同行者。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Bear, Turkey, Feral Hog, Alligator & Small Game（熊区和检查、火鸡限额、野猪、短吻鳄报名）",
+        "url": "https://www.eregulations.com/georgia/hunting/bear-turkey-feral-hog-alligator-small-game",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "WRD：Non-Native & Invasive Species（野猪、郊狼、河狸、犰狳、土拨鼠的规定；非狩猎野生动物例外清单）",
+        "url": "https://georgiawildlife.com/non-native-and-invasive-species-info",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Public Hunting Opportunities（WMA 通用规定：Lands Pass、sign-in、奖励鹿猎、各物种在 WMA 的规定）",
+        "url": "https://www.eregulations.com/georgia/hunting/public-hunting-opportunities",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Definitions（诱饵、居民、大型猎物的定义）",
+        "url": "https://www.eregulations.com/georgia/hunting/definitions",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "WRD：Quota Hunts（积分怎么得、押分、第一 / 二 / 三志愿、组队、每年的报名时间表、2026 年中签几率报告）",
+        "url": "https://georgiawildlife.com/hunting/quota",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Licenses, Permits & Passes（2026-27 居民 / 非居民执照价格；手续费 $3 网上和代理点、$5 电话）",
+        "url": "https://www.eregulations.com/georgia/hunting/licenses-permits-passes",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-alligator",
+    "status": "limited",
+    "access": [
+      "draw"
+    ],
+    "summaryZh": "短吻鳄**只能抽签**：11 个区（Zone 01–09、01A Lake Walter F. George、08A Fort Stewart），每年 6 月 1 日–7 月 15 日在 GoOutdoorsGeorgia.com 报名，最多 3 个区志愿、最多 3 人一组（每人押同样的分）。**非居民能报**，和居民同池；抽中后买非居民配额短吻鳄许可 **$250**（另要狩猎执照和 Harvest Record，同船 16 岁以上的人都要狩猎执照）。2026 年 14,889 名第一志愿申请人、10 个区选 1,099 人，要押 **5–9 分**才稳中（Zone 01 / 01A 要 9 分）——基本要攒 4–8 年的分。季节 8 月中旬到 10 月初，白天晚上都能猎；每张许可 1 条，至少 48 英寸（Zone 1A 至少 96 英寸）；24 小时内 Game Check、挂 CITES 标签。Zone 08A 另向 Fort Stewart 报名，Zone 01A 要 USACE 许可。",
+    "seasonsZh": "2026 年：8 月 14 日（周五）日落–10 月 5 日（周一）日出，白天和晚上都能猎；2027 年的季节 WRD 还没公布",
+    "bagLimitZh": "- 每张许可 1 条\n- Zone 1–9 至少 48 英寸（吻端到尾尖）；Zone 1A（Lake Walter F. George）至少 96 英寸",
+    "tagFees": [
+      {
+        "nameZh": "配额短吻鳄收获许可（Quota Alligator Harvest Permit）",
+        "nameEn": "Quota Alligator Harvest Permit",
+        "residentFee": 75,
+        "nonresidentFee": 250,
+        "noteZh": "只有在短吻鳄配额抽签中被选中才能买：居民 $75，**非居民 $250**；每张许可 1 条，「Permits are only valid for the management zone and harvest period indicated」。居民终身 / 残障 / 荣誉 / 居民青少年 Sportsman’s 持有者免费；非居民青少年 Sportsman’s 不含它。同船 16 岁以上的人都要狩猎执照。",
+        "group": "tag",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "猎获记录（Harvest Record）",
+        "nameEn": "Harvest Record",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费，「required for any person who hunts alligator, bear, deer or turkey, regardless of age」；「Annual (Mar. - Feb.)」，3 月 1 日起领下一季的。打到后搬动前先记在猎获记录上（Go Outdoors GA app、网上或电话），24 小时内 Game Check。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民一日狩猎执照（Hunting License, One-Day）",
+        "nameEn": "Nonresident One-Day Hunting License",
+        "nonresidentFee": 20,
+        "noteZh": "非居民 $20 一天，「+ Additional Day」每多一天 $6，「days can be added for up to 11 consecutive days」。居民的一日版要买 Combo（$5，每多一天 $1）。「Hunter education is not required to purchase an Apprentice Hunting License or short-term license」——没有猎人教育证书也能买。打鹿、熊、火鸡另加一日 Big Game License。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "alligator-zones",
+    "sources": [
+      {
+        "label": "WRD：Alligator Hunting Season & Regulations（2026 年季节、11 个区、限额、执照、猎法、组队和积分、CITES 标签）",
+        "url": "https://georgiawildlife.com/hunting/alligator",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "WRD：2026 Alligator Quota Lottery Odds Report（各区申请人数、选中人数、Assured Win Points、Random Draw Point）",
+        "url": "https://georgiawildlife.com/sites/default/files/wrd/pdf/quota/2026%20Alligator%20Quota%20Lottery%20Odds%20Report.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Bear, Turkey, Feral Hog, Alligator & Small Game（熊区和检查、火鸡限额、野猪、短吻鳄报名）",
+        "url": "https://www.eregulations.com/georgia/hunting/bear-turkey-feral-hog-alligator-small-game",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Small Game & Trapping Seasons, Dates & Limits（2026-27 小型猎物和诱捕季）",
+        "url": "https://www.eregulations.com/georgia/hunting/small-game-trapping-seasons-dates-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "WRD：Quota Hunts（积分怎么得、押分、第一 / 二 / 三志愿、组队、每年的报名时间表、2026 年中签几率报告）",
+        "url": "https://georgiawildlife.com/hunting/quota",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Licenses, Permits & Passes（2026-27 居民 / 非居民执照价格；手续费 $3 网上和代理点、$5 电话）",
+        "url": "https://www.eregulations.com/georgia/hunting/licenses-permits-passes",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Hunting Licenses（猎人教育、年龄、各类执照要求、Big Game License、Harvest Record、水禽和候鸟执照、联邦印花）",
+        "url": "https://www.eregulations.com/georgia/hunting/hunting-licenses",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "elk",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "佐治亚没有马鹿猎季：「Free-ranging elk should be reported to your local Game Management Region Office and may not be harvested without written permission from DNR」。高围栏里饲养的马鹿等「farmed deer」也不准为娱乐或运动射杀。",
+    "sources": [
+      {
+        "label": "规则手册：Hunting Information（合法武器、Georgia Game Check、橙色衣物、狩猎时间）",
+        "url": "https://www.eregulations.com/georgia/hunting/hunting-information",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Unlawful Activities（无人机、私闯、车上打猎等）",
+        "url": "https://www.eregulations.com/georgia/hunting/unlawful-activities",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  }
+]

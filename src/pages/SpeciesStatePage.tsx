@@ -139,7 +139,7 @@ export function SpeciesStatePage() {
             </div>
           )}
           {ss.tagFees && ss.tagFees.length > 0 && (
-            <div className={ss.tagFees.length > 3 ? 'ss-fees wide' : 'ss-fees'}>
+            <div className={ss.tagFees.length > 3 || ss.tagFees.reduce((n, f) => n + (f.noteZh?.length ?? 0), 0) > 300 ? 'ss-fees wide' : 'ss-fees'}>
               <h2>标签与费用</h2>
               <table className="fees">
                 <thead><tr><th>项目</th><th className="n">居民</th><th className="n">外州</th></tr></thead>

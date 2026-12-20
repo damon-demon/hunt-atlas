@@ -35,6 +35,8 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, pool, 
     !!x && (x.weighting === 'squared-points' || (x.byPoints?.length ?? 0) > 0 || x.minPointsDrawn !== undefined || x.preferenceShare !== undefined);
   const pointsDraw = !!d && (byPointsDraw(d) || (!d.applicants && [h.draw, h.drawNonresident].some(byPointsDraw)));
   const usesPoints = !!d && (weighted || pointsDraw);
+  // Only the cutoff level is published, with its own drawn share (Georgia's "Random Draw Point"): one bar says nothing.
+  const cut = d && !d.tags && d.byPoints?.length === 1 && d.byPoints[0].points === d.minPointsDrawn && d.byPoints[0].drawn !== undefined ? d.byPoints[0] : undefined;
   // Shared drawing with a nonresident cap (Idaho): both pools carry the hunt's total; elsewhere tags are the pool's own licenses.
   const sharedTags = h.draw?.tags !== undefined && h.draw.tags === h.drawNonresident?.tags;
   const counts = !d
@@ -121,6 +123,10 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, pool, 
                       ? d.preferenceShare === 0
                         ? `加权随机抽签（机会数 = 积分 + 1）· 按你的 ${points ?? 0} 分 · 用 ${d.year} 年各积分档申请人数推算`
                         : `奖励积分抽签 · 按你的 ${points ?? 0} 分 · 用 ${d.year} 年各积分档申请人数按 DWR 规则推算（积分轮 + 随机轮）`
+                      : cut
+                        ? cut.drawn === cut.applicants && cut.points === 0
+                          ? `按你的 ${points ?? 0} 分 · ${d.year} 年第一志愿的人全部中签`
+                          : `按你的 ${points ?? 0} 分 · ${d.year} 年：${cut.points + 1} 分及以上全中，正好 ${cut.points} 分的 ${num(cut.applicants)} 人中了 ${num(cut.drawn!)} 人${cut.points > 0 ? '，更少的没中' : ''}`
                       : `按你的 ${points ?? 0} 分 · ${d.year} 年数据${d.minPointsDrawn !== undefined ? ` · 最低中签 ${d.minPointsDrawn} 分` : ''}`}
           </span>
         </div>
@@ -150,7 +156,7 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, pool, 
         </div>
       </div>
 
-      {d?.byPoints && d.byPoints.length > 0 && <PointsChart draw={d} myPoints={points} />}
+      {d?.byPoints && d.byPoints.length > 0 && !cut && <PointsChart draw={d} myPoints={points} />}
       {d && access === 'draw' && pointsMatter(h) && pointsDraw && d.weighting !== 'points' && !d.randomPool && <CreepPanel hunt={h} points={points ?? 0} residency={s.residency} pool={pool} />}
       {d && access === 'draw' && (!usesPoints || (d.weighting === 'points' && !pointsDraw)) && d.preferenceShare === undefined && <LotteryPanel hunt={h} residency={s.residency} />}
       {d?.noteZh && <p className="note"><Inline text={d.noteZh} /></p>}

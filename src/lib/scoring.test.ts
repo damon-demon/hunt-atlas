@@ -69,6 +69,13 @@ describe('estimateDrawOdds', () => {
     expect(estimateDrawOdds(h, 6)).toBeUndefined();
     expect(estimateDrawOdds(h, 5)).toBe(0);
   });
+  it('reads a published cutoff level with its own drawn share', () => {
+    // Georgia: Random Draw Point 2 (54 first-choice applicants wagered 2, 28 drawn); 3+ assured.
+    const h: Hunt = { ...base, draw: { year: 2026, applicants: 177, minPointsDrawn: 2, preferenceShare: 1, byPoints: [{ points: 2, applicants: 54, drawn: 28 }] } };
+    expect(estimateDrawOdds(h, 3)).toBe(1);
+    expect(estimateDrawOdds(h, 2)).toBeCloseTo(28 / 54);
+    expect(estimateDrawOdds(h, 1)).toBe(0);
+  });
   it('uses published 1-in-N odds per pool when no counts are published', () => {
     const h: Hunt = {
       ...base,

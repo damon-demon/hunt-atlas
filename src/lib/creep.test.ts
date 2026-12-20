@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { DrawStats } from '../types';
-import { cutoffPoints, fitCreep, fitDrift, levelOdds, projectNext, projectYears, projectYearsDrift, rateAt } from './creep';
+import { cutoffPoints, fitCreep, fitDrift, levelOdds, projectNext, projectYears, projectYearsDrift, publishedLevelRate, rateAt } from './creep';
 
 const stats = (year: number, rows: [number, number][], tags: number, extra: Partial<DrawStats> = {}): DrawStats => ({
   year,
@@ -153,6 +153,23 @@ describe('drift projection (Oregon)', () => {
     expect(near[0].odds).toBeGreaterThan(rateAt(cur, 2)!);
     const path = projectYearsDrift(cur, m, 2, 4, () => 1.5);
     for (let i = 1; i < path.length; i++) expect(path[i].cumulative).toBeGreaterThanOrEqual(path[i - 1].cumulative);
+  });
+});
+
+describe('drift on a published cutoff only (Georgia: Random Draw Point row, no tag counts)', () => {
+  const ga: DrawStats = { year: 2026, applicants: 177, minPointsDrawn: 1, preferenceShare: 1, byPoints: [{ points: 1, applicants: 54, drawn: 28 }] };
+  const m = { perYear: 0, method: 'own+level' as const, ownPairs: 9, poolPairs: 100, hunts: 40 };
+
+  it('reads odds below, at and above the cutoff from the published row', () => {
+    expect(publishedLevelRate(ga, 0)).toBe(0);
+    expect(publishedLevelRate(ga, 1)).toBeCloseTo(28 / 54, 6);
+    expect(publishedLevelRate(ga, 2)).toBe(1);
+  });
+
+  it('projects your rising points past a flat cutoff', () => {
+    const p = projectYearsDrift(ga, m, 0, 3);
+    expect(p.map((r) => r.odds)).toEqual([0, 28 / 54, 1]);
+    expect(p[2].cumulative).toBe(1);
   });
 });
 

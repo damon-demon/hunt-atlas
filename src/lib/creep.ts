@@ -215,6 +215,20 @@ export function rateAt(d: DrawStats, p: number): number | undefined {
   return levelOdds(d, p);
 }
 
+/**
+ * Odds from an official drawn-per-level table without tag counts (Georgia publishes only its cutoff level, the
+ * "Random Draw Point"): nobody below the published cutoff drew, everyone above the top published level did.
+ */
+export function publishedLevelRate(d: DrawStats, p: number): number | undefined {
+  const rows = rowsOf(d).reverse();
+  if (rows.length === 0 || !rows.every((r) => r.drawn !== undefined)) return undefined;
+  if (d.minPointsDrawn !== undefined && p < d.minPointsDrawn) return 0;
+  if (p > rows[rows.length - 1].points) return 1;
+  let row = rows[0];
+  for (const r of rows) if (r.points <= p) row = r;
+  return clamp01(row.drawn! / row.applicants);
+}
+
 /** Lowest point level that receives any points-round tag (CDFW-style "minimum points drawn"). */
 export function cutoffPoints(d: DrawStats): number | undefined {
   if (!usable(d)) return undefined;
@@ -381,8 +395,9 @@ function rateBetween(d: DrawStats, q: number): number {
   const x = Math.max(0, q);
   const lo = Math.floor(x);
   const t = x - lo;
-  const a = rateAt(d, lo) ?? 0;
-  return t === 0 ? a : a * (1 - t) + (rateAt(d, lo + 1) ?? a) * t;
+  const at = (q: number) => rateAt(d, q) ?? (d.tags === undefined ? publishedLevelRate(d, q) : undefined);
+  const a = at(lo) ?? 0;
+  return t === 0 ? a : a * (1 - t) + (at(lo + 1) ?? a) * t;
 }
 
 // 5-point Gauss–Hermite rule for a standard normal (nodes, weights).

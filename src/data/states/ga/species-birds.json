@@ -1,0 +1,810 @@
+[
+  {
+    "speciesId": "ducks",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "野鸭**直接买执照就能打**：非居民狩猎执照（年度 $100 或一日 $20 + 每天 $6）+ 佐治亚水禽和候鸟执照 $5 + 联邦印花（佐治亚手册没印价格）。全州一个鸭区，2026-27 年 11 月 21–29 日（感恩节前后 9 天）和 12 月 12 日–2027 年 1 月 31 日，每天 6 只（绿头鸭 2、针尾鸭 1、斑背潜鸭 1、林鸳鸯 3 等）；早季水鸭 9 月 12–20 日。不能持有铅弹，最多 3 发。WMA 上一般每天都能打；Altamaha（Butler、Champney）、B. F. Grant、Oconee、Rum Creek、West Point（Glovers Creek）的**管理水塘只限配额猎**（6 月 1 日–10 月 15 日报名，不能组队，中签者带 2 人，居民和非居民同池）。Allatoona、Lanier、Walter F. George 等湖有离岸设施 300–600 英尺的禁猎距离。",
+    "seasonsZh": "2026–27 年（全州一个鸭区）：\n- **水鸭（teal）**：9 月 12–20 日\n- **鸭、秋沙鸭**：11 月 21–29 日、12 月 12 日–2027 年 1 月 31 日\n- **青少年 / 现役军人 / 退伍军人日**：11 月 14–15 日\n- **鹰猎**：9 月 5–27 日、10 月 10–25 日、11 月 14–15 日、11 月 21 日–12 月 6 日、12 月 12 日–1 月 31 日\n- 日出前半小时到日落；WMA 管理水塘只限配额猎，中午收枪",
+    "bagLimitZh": "- 每天 6 只，其中海鸭最多 4 只\n- 按种：绿头鸭 2（母 1）、林鸳鸯 3、帆背潜鸭 2、美洲潜鸭 2、北美黑鸭或北美斑鸭 1、针尾鸭 1、斑背潜鸭 1、茶色树鸭 1\n- 秋沙鸭每天 5 只；水鸭季每天 6 只\n- 斑脸海番鸭（harlequin）关闭\n- 持有量为日限额的 3 倍",
+    "tagFees": [
+      {
+        "nameZh": "佐治亚水禽和候鸟执照（GA Waterfowl & Migratory Bird License）",
+        "nameEn": "GA Waterfowl and Migratory Bird License",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "16 岁以上打鸽、鸭、雁、丘鹬、沙锥、骨顶、秧鸡、索拉秧鸡、水鸡都要；「Annual (Mar. - Feb.)」。持 Sportsman’s License 的人免费领。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "「required for all waterfowl hunters 16 years of age or older」；在 GoOutdoorsGeorgia.com 买的电子印花「valid when purchased and between July 1st and June 30th of the following year」，实体印花之后寄来；也可以在邮局、1-800-STAMP24 或 usps.com 买。**佐治亚 2026-27 规则手册没有印价格**；肯塔基 2026-27 水禽指南印的是 $25，阿拉巴马 2026-27 水禽指南印的是 $30，两者矛盾——以 USFWS / 邮局实际售价为准。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民一日狩猎执照（Hunting License, One-Day）",
+        "nameEn": "Nonresident One-Day Hunting License",
+        "nonresidentFee": 20,
+        "noteZh": "非居民 $20 一天，「+ Additional Day」每多一天 $6，「days can be added for up to 11 consecutive days」。居民的一日版要买 Combo（$5，每多一天 $1）。「Hunter education is not required to purchase an Apprentice Hunting License or short-term license」——没有猎人教育证书也能买。打鹿、熊、火鸡另加一日 Big Game License。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Migratory Birds Seasons（2026-27 候鸟季节和限额、水禽和候鸟执照、联邦印花、青少年 / 军人日）",
+        "url": "https://www.eregulations.com/georgia/hunting/migratory-birds-seasons",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Hunting Licenses（猎人教育、年龄、各类执照要求、Big Game License、Harvest Record、水禽和候鸟执照、联邦印花）",
+        "url": "https://www.eregulations.com/georgia/hunting/hunting-licenses",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Licenses, Permits & Passes（2026-27 居民 / 非居民执照价格；手续费 $3 网上和代理点、$5 电话）",
+        "url": "https://www.eregulations.com/georgia/hunting/licenses-permits-passes",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "WRD：Migratory Birds Information & Resources（水禽季结构、湖泊的特别规定）",
+        "url": "https://georgiawildlife.com/migratory-bird-info",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Public Hunting Opportunities（WMA 通用规定：Lands Pass、sign-in、奖励鹿猎、各物种在 WMA 的规定）",
+        "url": "https://www.eregulations.com/georgia/hunting/public-hunting-opportunities",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "USFWS：Federal Duck Stamp（16 岁以上打水禽要有当年的联邦印花或电子印花，7 月 1 日–次年 6 月 30 日有效）",
+        "url": "https://www.fws.gov/program/federal-duck-stamp",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Quota Hunts（优先积分、报名截止、组队规则、2026-27 各配额猎名额和日期）",
+        "url": "https://www.eregulations.com/georgia/hunting/quota-hunts",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "WRD：Quota Hunts（积分怎么得、押分、第一 / 二 / 三志愿、组队、每年的报名时间表、2026 年中签几率报告）",
+        "url": "https://georgiawildlife.com/hunting/quota",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "sea-ducks",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "海番鸭（黑、斑头、白翅）、绒鸭和长尾鸭和鸭同季（11 月 21–29 日、12 月 12 日–1 月 31 日），算在每天 6 只鸭里、最多 4 只海鸭；每种每天 3 只，绒鸭最多 1 只母的。斑脸海番鸭（harlequin）关闭。执照和印花同鸭。",
+    "seasonsZh": "2026–27 年（全州一个鸭区）：\n- **水鸭（teal）**：9 月 12–20 日\n- **鸭、秋沙鸭**：11 月 21–29 日、12 月 12 日–2027 年 1 月 31 日\n- **青少年 / 现役军人 / 退伍军人日**：11 月 14–15 日\n- **鹰猎**：9 月 5–27 日、10 月 10–25 日、11 月 14–15 日、11 月 21 日–12 月 6 日、12 月 12 日–1 月 31 日\n- 日出前半小时到日落；WMA 管理水塘只限配额猎，中午收枪",
+    "bagLimitZh": "- 每天最多 4 只海鸭（算在 6 只鸭里）\n- 海番鸭 3、长尾鸭 3、绒鸭 3（母 1）",
+    "tagFees": [
+      {
+        "nameZh": "佐治亚水禽和候鸟执照（GA Waterfowl & Migratory Bird License）",
+        "nameEn": "GA Waterfowl and Migratory Bird License",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "16 岁以上打鸽、鸭、雁、丘鹬、沙锥、骨顶、秧鸡、索拉秧鸡、水鸡都要；「Annual (Mar. - Feb.)」。持 Sportsman’s License 的人免费领。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "「required for all waterfowl hunters 16 years of age or older」；在 GoOutdoorsGeorgia.com 买的电子印花「valid when purchased and between July 1st and June 30th of the following year」，实体印花之后寄来；也可以在邮局、1-800-STAMP24 或 usps.com 买。**佐治亚 2026-27 规则手册没有印价格**；肯塔基 2026-27 水禽指南印的是 $25，阿拉巴马 2026-27 水禽指南印的是 $30，两者矛盾——以 USFWS / 邮局实际售价为准。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民一日狩猎执照（Hunting License, One-Day）",
+        "nameEn": "Nonresident One-Day Hunting License",
+        "nonresidentFee": 20,
+        "noteZh": "非居民 $20 一天，「+ Additional Day」每多一天 $6，「days can be added for up to 11 consecutive days」。居民的一日版要买 Combo（$5，每多一天 $1）。「Hunter education is not required to purchase an Apprentice Hunting License or short-term license」——没有猎人教育证书也能买。打鹿、熊、火鸡另加一日 Big Game License。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Migratory Birds Seasons（2026-27 候鸟季节和限额、水禽和候鸟执照、联邦印花、青少年 / 军人日）",
+        "url": "https://www.eregulations.com/georgia/hunting/migratory-birds-seasons",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Hunting Licenses（猎人教育、年龄、各类执照要求、Big Game License、Harvest Record、水禽和候鸟执照、联邦印花）",
+        "url": "https://www.eregulations.com/georgia/hunting/hunting-licenses",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "harlequin-duck",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "2026-27 年候鸟表：「Harlequin — Closed」，佐治亚不能打斑脸海番鸭。",
+    "sources": [
+      {
+        "label": "规则手册：Migratory Birds Seasons（2026-27 候鸟季节和限额、水禽和候鸟执照、联邦印花、青少年 / 军人日）",
+        "url": "https://www.eregulations.com/georgia/hunting/migratory-birds-seasons",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-coot",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "美洲骨顶和鸭同季（11 月 21–29 日、12 月 12 日–2027 年 1 月 31 日），每天 15 只；要狩猎执照 + 水禽和候鸟执照（$5），打水禽时再加联邦印花。",
+    "seasonsZh": "2026–27 年：11 月 21–29 日、12 月 12 日–2027 年 1 月 31 日；鹰猎另有日期",
+    "bagLimitZh": "- 每天 15 只\n- 持有量为日限额的 3 倍",
+    "tagFees": [
+      {
+        "nameZh": "佐治亚水禽和候鸟执照（GA Waterfowl & Migratory Bird License）",
+        "nameEn": "GA Waterfowl and Migratory Bird License",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "16 岁以上打鸽、鸭、雁、丘鹬、沙锥、骨顶、秧鸡、索拉秧鸡、水鸡都要；「Annual (Mar. - Feb.)」。持 Sportsman’s License 的人免费领。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "「required for all waterfowl hunters 16 years of age or older」；在 GoOutdoorsGeorgia.com 买的电子印花「valid when purchased and between July 1st and June 30th of the following year」，实体印花之后寄来；也可以在邮局、1-800-STAMP24 或 usps.com 买。**佐治亚 2026-27 规则手册没有印价格**；肯塔基 2026-27 水禽指南印的是 $25，阿拉巴马 2026-27 水禽指南印的是 $30，两者矛盾——以 USFWS / 邮局实际售价为准。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民一日狩猎执照（Hunting License, One-Day）",
+        "nameEn": "Nonresident One-Day Hunting License",
+        "nonresidentFee": 20,
+        "noteZh": "非居民 $20 一天，「+ Additional Day」每多一天 $6，「days can be added for up to 11 consecutive days」。居民的一日版要买 Combo（$5，每多一天 $1）。「Hunter education is not required to purchase an Apprentice Hunting License or short-term license」——没有猎人教育证书也能买。打鹿、熊、火鸡另加一日 Big Game License。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Migratory Birds Seasons（2026-27 候鸟季节和限额、水禽和候鸟执照、联邦印花、青少年 / 军人日）",
+        "url": "https://www.eregulations.com/georgia/hunting/migratory-birds-seasons",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Hunting Licenses（猎人教育、年龄、各类执照要求、Big Game License、Harvest Record、水禽和候鸟执照、联邦印花）",
+        "url": "https://www.eregulations.com/georgia/hunting/hunting-licenses",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Licenses, Permits & Passes（2026-27 居民 / 非居民执照价格；手续费 $3 网上和代理点、$5 电话）",
+        "url": "https://www.eregulations.com/georgia/hunting/licenses-permits-passes",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "WRD：Migratory Birds Information & Resources（水禽季结构、湖泊的特别规定）",
+        "url": "https://georgiawildlife.com/migratory-bird-info",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Public Hunting Opportunities（WMA 通用规定：Lands Pass、sign-in、奖励鹿猎、各物种在 WMA 的规定）",
+        "url": "https://www.eregulations.com/georgia/hunting/public-hunting-opportunities",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "USFWS：Federal Duck Stamp（16 岁以上打水禽要有当年的联邦印花或电子印花，7 月 1 日–次年 6 月 30 日有效）",
+        "url": "https://www.fws.gov/program/federal-duck-stamp",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "geese",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "加拿大雁 2026-27 年分 4 段（9 月 5–27 日、10 月 10–25 日、11 月 21–29 日、12 月 12 日–1 月 31 日），每天 5 只；雪雁和白额雁 10 月 10–25 日、11 月 21–29 日、12 月 12 日–1 月 31 日，每天 5 只；黑雁关闭。执照和印花同鸭；WMA 开放小型猎物时可以打雁（管理水塘和鸽场除外，水塘上只限抽中的人）。",
+    "seasonsZh": "2026–27 年：\n- **加拿大雁**：9 月 5–27 日、10 月 10–25 日、11 月 21–29 日、12 月 12 日–2027 年 1 月 31 日\n- **雪雁和白额雁**：10 月 10–25 日、11 月 21–29 日、12 月 12 日–1 月 31 日\n- **黑雁（brant）**：关闭\n- 青少年 / 军人日：11 月 14–15 日",
+    "bagLimitZh": "- 加拿大雁每天 5 只（「5 per day, combined」）\n- 雪雁和白额雁每天 5 只\n- 持有量为日限额的 3 倍",
+    "tagFees": [
+      {
+        "nameZh": "佐治亚水禽和候鸟执照（GA Waterfowl & Migratory Bird License）",
+        "nameEn": "GA Waterfowl and Migratory Bird License",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "16 岁以上打鸽、鸭、雁、丘鹬、沙锥、骨顶、秧鸡、索拉秧鸡、水鸡都要；「Annual (Mar. - Feb.)」。持 Sportsman’s License 的人免费领。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "「required for all waterfowl hunters 16 years of age or older」；在 GoOutdoorsGeorgia.com 买的电子印花「valid when purchased and between July 1st and June 30th of the following year」，实体印花之后寄来；也可以在邮局、1-800-STAMP24 或 usps.com 买。**佐治亚 2026-27 规则手册没有印价格**；肯塔基 2026-27 水禽指南印的是 $25，阿拉巴马 2026-27 水禽指南印的是 $30，两者矛盾——以 USFWS / 邮局实际售价为准。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民一日狩猎执照（Hunting License, One-Day）",
+        "nameEn": "Nonresident One-Day Hunting License",
+        "nonresidentFee": 20,
+        "noteZh": "非居民 $20 一天，「+ Additional Day」每多一天 $6，「days can be added for up to 11 consecutive days」。居民的一日版要买 Combo（$5，每多一天 $1）。「Hunter education is not required to purchase an Apprentice Hunting License or short-term license」——没有猎人教育证书也能买。打鹿、熊、火鸡另加一日 Big Game License。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Migratory Birds Seasons（2026-27 候鸟季节和限额、水禽和候鸟执照、联邦印花、青少年 / 军人日）",
+        "url": "https://www.eregulations.com/georgia/hunting/migratory-birds-seasons",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Hunting Licenses（猎人教育、年龄、各类执照要求、Big Game License、Harvest Record、水禽和候鸟执照、联邦印花）",
+        "url": "https://www.eregulations.com/georgia/hunting/hunting-licenses",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Licenses, Permits & Passes（2026-27 居民 / 非居民执照价格；手续费 $3 网上和代理点、$5 电话）",
+        "url": "https://www.eregulations.com/georgia/hunting/licenses-permits-passes",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "WRD：Migratory Birds Information & Resources（水禽季结构、湖泊的特别规定）",
+        "url": "https://georgiawildlife.com/migratory-bird-info",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Public Hunting Opportunities（WMA 通用规定：Lands Pass、sign-in、奖励鹿猎、各物种在 WMA 的规定）",
+        "url": "https://www.eregulations.com/georgia/hunting/public-hunting-opportunities",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "USFWS：Federal Duck Stamp（16 岁以上打水禽要有当年的联邦印花或电子印花，7 月 1 日–次年 6 月 30 日有效）",
+        "url": "https://www.fws.gov/program/federal-duck-stamp",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "snow-goose",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "雪雁和白额雁同一行：10 月 10–25 日、11 月 21–29 日、12 月 12 日–2027 年 1 月 31 日，每天 5 只；佐治亚 2026-27 手册没有提到春季浅色雁保护令（conservation order）。执照和印花同鸭。",
+    "seasonsZh": "2026–27 年：\n- **加拿大雁**：9 月 5–27 日、10 月 10–25 日、11 月 21–29 日、12 月 12 日–2027 年 1 月 31 日\n- **雪雁和白额雁**：10 月 10–25 日、11 月 21–29 日、12 月 12 日–1 月 31 日\n- **黑雁（brant）**：关闭\n- 青少年 / 军人日：11 月 14–15 日",
+    "bagLimitZh": "- 加拿大雁每天 5 只（「5 per day, combined」）\n- 雪雁和白额雁每天 5 只\n- 持有量为日限额的 3 倍",
+    "tagFees": [
+      {
+        "nameZh": "佐治亚水禽和候鸟执照（GA Waterfowl & Migratory Bird License）",
+        "nameEn": "GA Waterfowl and Migratory Bird License",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "16 岁以上打鸽、鸭、雁、丘鹬、沙锥、骨顶、秧鸡、索拉秧鸡、水鸡都要；「Annual (Mar. - Feb.)」。持 Sportsman’s License 的人免费领。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "「required for all waterfowl hunters 16 years of age or older」；在 GoOutdoorsGeorgia.com 买的电子印花「valid when purchased and between July 1st and June 30th of the following year」，实体印花之后寄来；也可以在邮局、1-800-STAMP24 或 usps.com 买。**佐治亚 2026-27 规则手册没有印价格**；肯塔基 2026-27 水禽指南印的是 $25，阿拉巴马 2026-27 水禽指南印的是 $30，两者矛盾——以 USFWS / 邮局实际售价为准。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民一日狩猎执照（Hunting License, One-Day）",
+        "nameEn": "Nonresident One-Day Hunting License",
+        "nonresidentFee": 20,
+        "noteZh": "非居民 $20 一天，「+ Additional Day」每多一天 $6，「days can be added for up to 11 consecutive days」。居民的一日版要买 Combo（$5，每多一天 $1）。「Hunter education is not required to purchase an Apprentice Hunting License or short-term license」——没有猎人教育证书也能买。打鹿、熊、火鸡另加一日 Big Game License。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Migratory Birds Seasons（2026-27 候鸟季节和限额、水禽和候鸟执照、联邦印花、青少年 / 军人日）",
+        "url": "https://www.eregulations.com/georgia/hunting/migratory-birds-seasons",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Hunting Licenses（猎人教育、年龄、各类执照要求、Big Game License、Harvest Record、水禽和候鸟执照、联邦印花）",
+        "url": "https://www.eregulations.com/georgia/hunting/hunting-licenses",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "greater-white-fronted-goose",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "白额雁和雪雁同季：10 月 10–25 日、11 月 21–29 日、12 月 12 日–2027 年 1 月 31 日，每天 5 只。执照和印花同鸭。",
+    "seasonsZh": "2026–27 年：\n- **加拿大雁**：9 月 5–27 日、10 月 10–25 日、11 月 21–29 日、12 月 12 日–2027 年 1 月 31 日\n- **雪雁和白额雁**：10 月 10–25 日、11 月 21–29 日、12 月 12 日–1 月 31 日\n- **黑雁（brant）**：关闭\n- 青少年 / 军人日：11 月 14–15 日",
+    "bagLimitZh": "- 加拿大雁每天 5 只（「5 per day, combined」）\n- 雪雁和白额雁每天 5 只\n- 持有量为日限额的 3 倍",
+    "tagFees": [
+      {
+        "nameZh": "佐治亚水禽和候鸟执照（GA Waterfowl & Migratory Bird License）",
+        "nameEn": "GA Waterfowl and Migratory Bird License",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "16 岁以上打鸽、鸭、雁、丘鹬、沙锥、骨顶、秧鸡、索拉秧鸡、水鸡都要；「Annual (Mar. - Feb.)」。持 Sportsman’s License 的人免费领。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "「required for all waterfowl hunters 16 years of age or older」；在 GoOutdoorsGeorgia.com 买的电子印花「valid when purchased and between July 1st and June 30th of the following year」，实体印花之后寄来；也可以在邮局、1-800-STAMP24 或 usps.com 买。**佐治亚 2026-27 规则手册没有印价格**；肯塔基 2026-27 水禽指南印的是 $25，阿拉巴马 2026-27 水禽指南印的是 $30，两者矛盾——以 USFWS / 邮局实际售价为准。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民一日狩猎执照（Hunting License, One-Day）",
+        "nameEn": "Nonresident One-Day Hunting License",
+        "nonresidentFee": 20,
+        "noteZh": "非居民 $20 一天，「+ Additional Day」每多一天 $6，「days can be added for up to 11 consecutive days」。居民的一日版要买 Combo（$5，每多一天 $1）。「Hunter education is not required to purchase an Apprentice Hunting License or short-term license」——没有猎人教育证书也能买。打鹿、熊、火鸡另加一日 Big Game License。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Migratory Birds Seasons（2026-27 候鸟季节和限额、水禽和候鸟执照、联邦印花、青少年 / 军人日）",
+        "url": "https://www.eregulations.com/georgia/hunting/migratory-birds-seasons",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Hunting Licenses（猎人教育、年龄、各类执照要求、Big Game License、Harvest Record、水禽和候鸟执照、联邦印花）",
+        "url": "https://www.eregulations.com/georgia/hunting/hunting-licenses",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "brant",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "2026-27 年候鸟表：「Brant — Closed」，佐治亚不能打黑雁。",
+    "sources": [
+      {
+        "label": "规则手册：Migratory Birds Seasons（2026-27 候鸟季节和限额、水禽和候鸟执照、联邦印花、青少年 / 军人日）",
+        "url": "https://www.eregulations.com/georgia/hunting/migratory-birds-seasons",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "mourning-dove",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "哀鸽**直接买执照就能打**：非居民狩猎执照（年度 $100 或一日 $20）+ 水禽和候鸟执照 $5。2026-27 年三段：9 月 5 日–10 月 11 日、11 月 21–29 日、12 月 19 日–2027 年 1 月 31 日，每天 15 只。开猎日不能在日出前 1 小时以前进 WMA 管理鸽场。17 处 WMA / VPA / PFA 鸽场是**配额猎**（6 月 1 日–8 月 15 日报名，最多 5 人一组，每场 20–200 人），另有青少年鸽配额猎；居民和非居民同池。",
+    "seasonsZh": "2026–27 年（全州）：\n- 9 月 5 日–10 月 11 日\n- 11 月 21–29 日\n- 12 月 19 日–2027 年 1 月 31 日\n- 日出前半小时到日落\n- **WMA 鸽场配额猎**（抽中者）：2026 年 17 处，都在 9 月 5 日开猎日，London Farms VPA、McGraw Ford、Rum Creek 还有 9 月 12 日",
+    "bagLimitZh": "- 每天 15 只\n- 持有量为日限额的 3 倍",
+    "tagFees": [
+      {
+        "nameZh": "佐治亚水禽和候鸟执照（GA Waterfowl & Migratory Bird License）",
+        "nameEn": "GA Waterfowl and Migratory Bird License",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "16 岁以上打鸽、鸭、雁、丘鹬、沙锥、骨顶、秧鸡、索拉秧鸡、水鸡都要；「Annual (Mar. - Feb.)」。持 Sportsman’s License 的人免费领。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民一日狩猎执照（Hunting License, One-Day）",
+        "nameEn": "Nonresident One-Day Hunting License",
+        "nonresidentFee": 20,
+        "noteZh": "非居民 $20 一天，「+ Additional Day」每多一天 $6，「days can be added for up to 11 consecutive days」。居民的一日版要买 Combo（$5，每多一天 $1）。「Hunter education is not required to purchase an Apprentice Hunting License or short-term license」——没有猎人教育证书也能买。打鹿、熊、火鸡另加一日 Big Game License。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Migratory Birds Seasons（2026-27 候鸟季节和限额、水禽和候鸟执照、联邦印花、青少年 / 军人日）",
+        "url": "https://www.eregulations.com/georgia/hunting/migratory-birds-seasons",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Dove & Specialty Hunts（2026 年鸽场配额猎、特殊人群猎）",
+        "url": "https://www.eregulations.com/georgia/hunting/dove-specialty-hunts",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Public Hunting Opportunities（WMA 通用规定：Lands Pass、sign-in、奖励鹿猎、各物种在 WMA 的规定）",
+        "url": "https://www.eregulations.com/georgia/hunting/public-hunting-opportunities",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Quota Hunts（优先积分、报名截止、组队规则、2026-27 各配额猎名额和日期）",
+        "url": "https://www.eregulations.com/georgia/hunting/quota-hunts",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Hunting Licenses（猎人教育、年龄、各类执照要求、Big Game License、Harvest Record、水禽和候鸟执照、联邦印花）",
+        "url": "https://www.eregulations.com/georgia/hunting/hunting-licenses",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "white-winged-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "佐治亚 2026-27 候鸟表只列「Mourning Doves」（三段季、每天 15 只），**没有单独列白翅哀鸽**，WRD 也没有为它公布别的季节或限额；在鸽季打到前先向 WRD 确认（706-557-3333）。执照同哀鸽（狩猎执照 + 水禽和候鸟执照）。",
+    "tagFees": [
+      {
+        "nameZh": "佐治亚水禽和候鸟执照（GA Waterfowl & Migratory Bird License）",
+        "nameEn": "GA Waterfowl and Migratory Bird License",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "16 岁以上打鸽、鸭、雁、丘鹬、沙锥、骨顶、秧鸡、索拉秧鸡、水鸡都要；「Annual (Mar. - Feb.)」。持 Sportsman’s License 的人免费领。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民一日狩猎执照（Hunting License, One-Day）",
+        "nameEn": "Nonresident One-Day Hunting License",
+        "nonresidentFee": 20,
+        "noteZh": "非居民 $20 一天，「+ Additional Day」每多一天 $6，「days can be added for up to 11 consecutive days」。居民的一日版要买 Combo（$5，每多一天 $1）。「Hunter education is not required to purchase an Apprentice Hunting License or short-term license」——没有猎人教育证书也能买。打鹿、熊、火鸡另加一日 Big Game License。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Migratory Birds Seasons（2026-27 候鸟季节和限额、水禽和候鸟执照、联邦印花、青少年 / 军人日）",
+        "url": "https://www.eregulations.com/georgia/hunting/migratory-birds-seasons",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "eurasian-collared-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "灰斑鸠是外来种：「Eurasian Collared Doves — May be taken at any time; no limit」。带上狩猎执照；鸽季时注意和哀鸽（每天 15 只）区分。",
+    "seasonsZh": "- 全年",
+    "bagLimitZh": "- 不限量",
+    "tagFees": [
+      {
+        "nameZh": "非居民一日狩猎执照（Hunting License, One-Day）",
+        "nameEn": "Nonresident One-Day Hunting License",
+        "nonresidentFee": 20,
+        "noteZh": "非居民 $20 一天，「+ Additional Day」每多一天 $6，「days can be added for up to 11 consecutive days」。居民的一日版要买 Combo（$5，每多一天 $1）。「Hunter education is not required to purchase an Apprentice Hunting License or short-term license」——没有猎人教育证书也能买。打鹿、熊、火鸡另加一日 Big Game License。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Migratory Birds Seasons（2026-27 候鸟季节和限额、水禽和候鸟执照、联邦印花、青少年 / 军人日）",
+        "url": "https://www.eregulations.com/georgia/hunting/migratory-birds-seasons",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-woodcock",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "丘鹬 2026 年 12 月 5 日–2027 年 1 月 18 日，每天 3 只；狩猎执照 + 水禽和候鸟执照 $5（不用联邦印花）。",
+    "seasonsZh": "2026–27 年：12 月 5 日–2027 年 1 月 18 日",
+    "bagLimitZh": "- 每天 3 只",
+    "tagFees": [
+      {
+        "nameZh": "佐治亚水禽和候鸟执照（GA Waterfowl & Migratory Bird License）",
+        "nameEn": "GA Waterfowl and Migratory Bird License",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "16 岁以上打鸽、鸭、雁、丘鹬、沙锥、骨顶、秧鸡、索拉秧鸡、水鸡都要；「Annual (Mar. - Feb.)」。持 Sportsman’s License 的人免费领。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民一日狩猎执照（Hunting License, One-Day）",
+        "nameEn": "Nonresident One-Day Hunting License",
+        "nonresidentFee": 20,
+        "noteZh": "非居民 $20 一天，「+ Additional Day」每多一天 $6，「days can be added for up to 11 consecutive days」。居民的一日版要买 Combo（$5，每多一天 $1）。「Hunter education is not required to purchase an Apprentice Hunting License or short-term license」——没有猎人教育证书也能买。打鹿、熊、火鸡另加一日 Big Game License。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Migratory Birds Seasons（2026-27 候鸟季节和限额、水禽和候鸟执照、联邦印花、青少年 / 军人日）",
+        "url": "https://www.eregulations.com/georgia/hunting/migratory-birds-seasons",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Hunting Licenses（猎人教育、年龄、各类执照要求、Big Game License、Harvest Record、水禽和候鸟执照、联邦印花）",
+        "url": "https://www.eregulations.com/georgia/hunting/hunting-licenses",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "wilsons-snipe",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "威氏沙锥 2026 年 11 月 15 日–2027 年 2 月 28 日，每天 8 只；狩猎执照 + 水禽和候鸟执照 $5。",
+    "seasonsZh": "2026–27 年：11 月 15 日–2027 年 2 月 28 日",
+    "bagLimitZh": "- 每天 8 只",
+    "tagFees": [
+      {
+        "nameZh": "佐治亚水禽和候鸟执照（GA Waterfowl & Migratory Bird License）",
+        "nameEn": "GA Waterfowl and Migratory Bird License",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "16 岁以上打鸽、鸭、雁、丘鹬、沙锥、骨顶、秧鸡、索拉秧鸡、水鸡都要；「Annual (Mar. - Feb.)」。持 Sportsman’s License 的人免费领。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民一日狩猎执照（Hunting License, One-Day）",
+        "nameEn": "Nonresident One-Day Hunting License",
+        "nonresidentFee": 20,
+        "noteZh": "非居民 $20 一天，「+ Additional Day」每多一天 $6，「days can be added for up to 11 consecutive days」。居民的一日版要买 Combo（$5，每多一天 $1）。「Hunter education is not required to purchase an Apprentice Hunting License or short-term license」——没有猎人教育证书也能买。打鹿、熊、火鸡另加一日 Big Game License。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Migratory Birds Seasons（2026-27 候鸟季节和限额、水禽和候鸟执照、联邦印花、青少年 / 军人日）",
+        "url": "https://www.eregulations.com/georgia/hunting/migratory-birds-seasons",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Hunting Licenses（猎人教育、年龄、各类执照要求、Big Game License、Harvest Record、水禽和候鸟执照、联邦印花）",
+        "url": "https://www.eregulations.com/georgia/hunting/hunting-licenses",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "rails",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "秧鸡 2026 年 9 月 11–14 日和 9 月 26 日–11 月 30 日：王秧鸡和长嘴秧鸡（marsh hen）合计每天 15 只，索拉秧鸡和弗吉尼亚秧鸡合计每天 25 只；狩猎执照 + 水禽和候鸟执照 $5。",
+    "seasonsZh": "2026–27 年：\n- 9 月 11–14 日\n- 9 月 26 日–11 月 30 日\n- 鹰猎另有日期（每天 3 只）",
+    "bagLimitZh": "- 王秧鸡 + 长嘴秧鸡每天 15 只\n- 索拉秧鸡 + 弗吉尼亚秧鸡每天 25 只\n- 持有量为日限额的 3 倍",
+    "tagFees": [
+      {
+        "nameZh": "佐治亚水禽和候鸟执照（GA Waterfowl & Migratory Bird License）",
+        "nameEn": "GA Waterfowl and Migratory Bird License",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "16 岁以上打鸽、鸭、雁、丘鹬、沙锥、骨顶、秧鸡、索拉秧鸡、水鸡都要；「Annual (Mar. - Feb.)」。持 Sportsman’s License 的人免费领。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民一日狩猎执照（Hunting License, One-Day）",
+        "nameEn": "Nonresident One-Day Hunting License",
+        "nonresidentFee": 20,
+        "noteZh": "非居民 $20 一天，「+ Additional Day」每多一天 $6，「days can be added for up to 11 consecutive days」。居民的一日版要买 Combo（$5，每多一天 $1）。「Hunter education is not required to purchase an Apprentice Hunting License or short-term license」——没有猎人教育证书也能买。打鹿、熊、火鸡另加一日 Big Game License。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Migratory Birds Seasons（2026-27 候鸟季节和限额、水禽和候鸟执照、联邦印花、青少年 / 军人日）",
+        "url": "https://www.eregulations.com/georgia/hunting/migratory-birds-seasons",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Hunting Licenses（猎人教育、年龄、各类执照要求、Big Game License、Harvest Record、水禽和候鸟执照、联邦印花）",
+        "url": "https://www.eregulations.com/georgia/hunting/hunting-licenses",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "gallinules",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "水鸡（紫青水鸡、美洲黑水鸡）和鸭同季：2026 年 11 月 21–29 日、12 月 12 日–2027 年 1 月 31 日，每天 15 只；狩猎执照 + 水禽和候鸟执照 $5。",
+    "seasonsZh": "2026–27 年：11 月 21–29 日、12 月 12 日–2027 年 1 月 31 日",
+    "bagLimitZh": "- 每天 15 只",
+    "tagFees": [
+      {
+        "nameZh": "佐治亚水禽和候鸟执照（GA Waterfowl & Migratory Bird License）",
+        "nameEn": "GA Waterfowl and Migratory Bird License",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "16 岁以上打鸽、鸭、雁、丘鹬、沙锥、骨顶、秧鸡、索拉秧鸡、水鸡都要；「Annual (Mar. - Feb.)」。持 Sportsman’s License 的人免费领。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民一日狩猎执照（Hunting License, One-Day）",
+        "nameEn": "Nonresident One-Day Hunting License",
+        "nonresidentFee": 20,
+        "noteZh": "非居民 $20 一天，「+ Additional Day」每多一天 $6，「days can be added for up to 11 consecutive days」。居民的一日版要买 Combo（$5，每多一天 $1）。「Hunter education is not required to purchase an Apprentice Hunting License or short-term license」——没有猎人教育证书也能买。打鹿、熊、火鸡另加一日 Big Game License。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Migratory Birds Seasons（2026-27 候鸟季节和限额、水禽和候鸟执照、联邦印花、青少年 / 军人日）",
+        "url": "https://www.eregulations.com/georgia/hunting/migratory-birds-seasons",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Hunting Licenses（猎人教育、年龄、各类执照要求、Big Game License、Harvest Record、水禽和候鸟执照、联邦印花）",
+        "url": "https://www.eregulations.com/georgia/hunting/hunting-licenses",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-crow",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "乌鸦 2026 年 11 月 7 日–2027 年 2 月 28 日，不限量，可以用电子诱鸟器；「Crows may be taken outside of these dates only when causing agricultural damage」。狩猎执照就行。",
+    "seasonsZh": "2026–27 年：11 月 7 日–2027 年 2 月 28 日",
+    "bagLimitZh": "- 不限量",
+    "tagFees": [
+      {
+        "nameZh": "非居民一日狩猎执照（Hunting License, One-Day）",
+        "nameEn": "Nonresident One-Day Hunting License",
+        "nonresidentFee": 20,
+        "noteZh": "非居民 $20 一天，「+ Additional Day」每多一天 $6，「days can be added for up to 11 consecutive days」。居民的一日版要买 Combo（$5，每多一天 $1）。「Hunter education is not required to purchase an Apprentice Hunting License or short-term license」——没有猎人教育证书也能买。打鹿、熊、火鸡另加一日 Big Game License。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Migratory Birds Seasons（2026-27 候鸟季节和限额、水禽和候鸟执照、联邦印花、青少年 / 军人日）",
+        "url": "https://www.eregulations.com/georgia/hunting/migratory-birds-seasons",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "bobwhite-quail",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "山齿鹑 2026 年 11 月 14 日–2027 年 2 月 28 日，每天 12 只；WMA、VPA 和国家森林每天 3 只。狩猎执照就行（非居民 $100 年度或 $20 一天）；持照狩猎场里的人工鹌鹑 10 月 1 日–3 月 31 日可以打（$12 两年的狩猎场执照，已有狩猎执照不用）。7 处 WMA（Albany Nursery、Chickasawhatchee、Di-Lane、J. L. Lester、Joe Kurz、River Creek、Silver Lake）有**鹌鹑配额猎**（9 月 1 日–10 月 15 日报名，中签者带 2 人），另有青少年鹌鹑。",
+    "seasonsZh": "2026–27 年：11 月 14 日–2027 年 2 月 28 日；鹰猎 10 月 1 日–3 月 15 日",
+    "bagLimitZh": "- 每天 12 只\n- WMA、VPA、国家森林每天 3 只",
+    "tagFees": [
+      {
+        "nameZh": "非居民一日狩猎执照（Hunting License, One-Day）",
+        "nameEn": "Nonresident One-Day Hunting License",
+        "nonresidentFee": 20,
+        "noteZh": "非居民 $20 一天，「+ Additional Day」每多一天 $6，「days can be added for up to 11 consecutive days」。居民的一日版要买 Combo（$5，每多一天 $1）。「Hunter education is not required to purchase an Apprentice Hunting License or short-term license」——没有猎人教育证书也能买。打鹿、熊、火鸡另加一日 Big Game License。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "狩猎场执照（Shooting Preserve License）",
+        "nameEn": "Shooting Preserve License (Two-Year)",
+        "residentFee": 12,
+        "nonresidentFee": 12,
+        "noteZh": "两年 $12（终身 $75），只能在持照狩猎场打人工繁育的禽类；已有佐治亚狩猎执照的人不用另买。狩猎场里的人工山齿鹑 10 月 1 日–3 月 31 日可以打。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Small Game & Trapping Seasons, Dates & Limits（2026-27 小型猎物和诱捕季）",
+        "url": "https://www.eregulations.com/georgia/hunting/small-game-trapping-seasons-dates-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Public Hunting Opportunities（WMA 通用规定：Lands Pass、sign-in、奖励鹿猎、各物种在 WMA 的规定）",
+        "url": "https://www.eregulations.com/georgia/hunting/public-hunting-opportunities",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Quota Hunts（优先积分、报名截止、组队规则、2026-27 各配额猎名额和日期）",
+        "url": "https://www.eregulations.com/georgia/hunting/quota-hunts",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则手册：Hunting Licenses（猎人教育、年龄、各类执照要求、Big Game License、Harvest Record、水禽和候鸟执照、联邦印花）",
+        "url": "https://www.eregulations.com/georgia/hunting/hunting-licenses",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "ruffed-grouse",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "披肩榛鸡只在北部山区：2026 年 10 月 15 日–2027 年 2 月 28 日，每天 3 只；狩猎执照就行。",
+    "seasonsZh": "2026–27 年：10 月 15 日–2027 年 2 月 28 日；鹰猎 10 月 1 日–3 月 15 日",
+    "bagLimitZh": "- 每天 3 只",
+    "tagFees": [
+      {
+        "nameZh": "非居民一日狩猎执照（Hunting License, One-Day）",
+        "nameEn": "Nonresident One-Day Hunting License",
+        "nonresidentFee": 20,
+        "noteZh": "非居民 $20 一天，「+ Additional Day」每多一天 $6，「days can be added for up to 11 consecutive days」。居民的一日版要买 Combo（$5，每多一天 $1）。「Hunter education is not required to purchase an Apprentice Hunting License or short-term license」——没有猎人教育证书也能买。打鹿、熊、火鸡另加一日 Big Game License。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则手册：Small Game & Trapping Seasons, Dates & Limits（2026-27 小型猎物和诱捕季）",
+        "url": "https://www.eregulations.com/georgia/hunting/small-game-trapping-seasons-dates-limits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  }
+]

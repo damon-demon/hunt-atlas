@@ -1,0 +1,1730 @@
+{
+  "mapNoteZh": "佐治亚州共 6 个地图层，边界来自佐治亚州自然资源部野生动物资源处（GA DNR WRD）ArcGIS Online 上的官方 GIS 数据，只有 WRD 用文字描述的两条线（Fulton 县的 GA 92 公路和短吻鳄 Zone 1A 的水面）用美国人口普查局 TIGER/Line 2025 公开数据画；没有从 PDF 地图或图片描图。县界：159 个县（WRD 的县分区图层）。按县划分的分区都是把 WRD 县界按县合并而成，边界和县界完全重合：鹿季节区是 2026–27 年规定里私人土地两性鹿日期的六个颜色区——Yellow（Rabun、Towns）、Cyan（Fannin、Union）、Orange（北部 9 个县）、Magenta（西南部 9 个县）、Gray（Clayton、Cobb、DeKalb 和 Fulton 县 GA 92 公路以北，只准弓猎）和 Green（其余 133 个县和 Fulton 县 GA 92 以南），各县颜色与 WRD 图层和规定的颜色地图一致；规定写明“Fulton（GA 92 以北）不准用枪猎鹿”，Fulton 县用 TIGER/Line 的 GA 92 公路线切开。熊分区：Northern（39 个县，按规定含 Walton 县）、Central（4 个县）、Southern（8 个县），与 2026–27 年规定一致；其余 108 个县没有熊季，没有画。短吻鳄分区：Zone 1–9 按县划分，与 WRD 短吻鳄页面的县名单一致，只有 Laurens 县不同——WRD 的两个 GIS 图层都把 Laurens 县划在 Zone 5，页面 Zone 5 的县名单里没有它，地图按 GIS 画在 Zone 5；Zone 1A 是 Walter F. George 水库佐治亚一侧的水面（大坝以北、GA 39 以西、Omaha 的 GA 39 桥以南），用 TIGER/Line 的水面数据画，并从 Zone 1 扣除；水库里 Eufaula 国家野生动物保护区的禁猎水面和 Zone 8 里 Ossabaw 岛自然遗产保护区内不开放的 Bradley River、Cane Patch、Rush Creek 一带都没有扣除；Zone 8A（Fort Stewart 军事基地，直接向基地申请）没有画。CWD（鹿慢性消耗病）管理区：Atkinson、Berrien、Lanier、Lowndes、Coffee、Cook 六个县——WRD 2026 年 11 月 13 日公布新增 Coffee 和 Cook 两县，2026–27 年规定手册印的还是前四个县。公共狩猎地：WRD 公共狩猎地边界图层，按 2026–27 年规定的条目一区一块，共 167 块——132 个野生动物管理区（WMA）、7 个公共钓鱼区（PFA）、10 个自愿开放区（VPA）、15 个州立公园和 Cordele 鱼类孵化场、Perry 鸽场、Upatoi 自然区；规定里分开列出的地块单独成块（如 Townsend WMA 的 Buck Island Tract、Altamaha WMA 的水禽管理区和 Buffalo Swamp 等地块、West Point WMA 的 Dixie Creek 和 Glovers Creek 区）。画的是整个区域边界，区内的禁猎区、只限弓猎区和保护区以规定和现场标示为准；WRD 说明这些边界不应视为法定边界。没有画：Oconee WMA 的 Dan Denton 水禽区和 Rock Hawk Trails & Effigy、Redlands WMA 的 Watsons Springs 区、Rogers 州立监狱农场鸽场、Indian Ford Farm 鸽场、Altamaha 水禽管理区里 Butler Island 和 Champney Island 的水禽抽签猎点、Camden 县私人土地青少年猎点（WRD 都没有边界）、Appling 县鸽场 VPA（今年不开放）；国家野生动物保护区、国家森林里 WMA 以外的部分、Fort Eisenhower 和 Fort Stewart 等军事基地、陆军工程兵团水库；带狗猎鹿县里按公路和河流划分的县内部分区域、Forsyth 县 GA 20 以南（只准用霰弹枪和前装枪）和 Jekyll 岛（不准用枪猎鹿）。野鸭、雁、鸽子等候鸟季节全州统一，不分区。为了加载快做了简化：只删减多余的点，相邻县和分区共用的边界简化后仍完全重合，边界最多偏离约 36 米（县界图层；短吻鳄分区约 22 米，其他图层约 16 米）；公共狩猎地里很小的零星小块和小洞省略。边界以 WRD 的规定和现场标示为准。",
+  "center": [
+    32.68,
+    -83.25
+  ],
+  "zoom": 7,
+  "layers": [
+    {
+      "layer": "counties",
+      "nameZh": "县界（159 个县：按县的规则，如延长弓猎季县、带狗猎鹿县、鹿角限制县等）",
+      "file": "counties.geojson",
+      "source": {
+        "label": "GA DNR WRD ArcGIS Online, \"GA County Zones\" (GM_regions, \"Georgia county with bear and alligator zones\": 159 counties with fields Deer_Zone, Bear_Zone, GatorZone; item updated 2026-08-04)",
+        "url": "https://services6.arcgis.com/9QlSLDqa0P1cHLhu/arcgis/rest/services/GA_County_zones/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Georgia Hunting & Fishing Regulations 2026-27 (eRegulations), Deer Seasons and Either-Sex Days (\"Reference the tables below to see your area's Either-Sex deer hunting opportunities on private land.\" - tables Yellow, Cyan, Orange, Green, Magenta and Gray, with the \"Georgia Deer Seasons and Either-Sex Days Map\"; Extended Archery Season counties)",
+          "url": "https://www.eregulations.com/georgia/hunting/deer-seasons-and-either-sex-days",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Georgia Hunting & Fishing Regulations 2026-27 (eRegulations), Dog-Deer Seasons (counties and county parts where deer may be hunted with dogs by permit)",
+          "url": "https://www.eregulations.com/georgia/hunting/dog-deer-seasons",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "appling",
+          "name": "Appling County"
+        },
+        {
+          "zoneId": "atkinson",
+          "name": "Atkinson County"
+        },
+        {
+          "zoneId": "bacon",
+          "name": "Bacon County"
+        },
+        {
+          "zoneId": "baker",
+          "name": "Baker County"
+        },
+        {
+          "zoneId": "baldwin",
+          "name": "Baldwin County"
+        },
+        {
+          "zoneId": "banks",
+          "name": "Banks County"
+        },
+        {
+          "zoneId": "barrow",
+          "name": "Barrow County"
+        },
+        {
+          "zoneId": "bartow",
+          "name": "Bartow County"
+        },
+        {
+          "zoneId": "ben-hill",
+          "name": "Ben Hill County"
+        },
+        {
+          "zoneId": "berrien",
+          "name": "Berrien County"
+        },
+        {
+          "zoneId": "bibb",
+          "name": "Bibb County"
+        },
+        {
+          "zoneId": "bleckley",
+          "name": "Bleckley County"
+        },
+        {
+          "zoneId": "brantley",
+          "name": "Brantley County"
+        },
+        {
+          "zoneId": "brooks",
+          "name": "Brooks County"
+        },
+        {
+          "zoneId": "bryan",
+          "name": "Bryan County"
+        },
+        {
+          "zoneId": "bulloch",
+          "name": "Bulloch County"
+        },
+        {
+          "zoneId": "burke",
+          "name": "Burke County"
+        },
+        {
+          "zoneId": "butts",
+          "name": "Butts County"
+        },
+        {
+          "zoneId": "calhoun",
+          "name": "Calhoun County"
+        },
+        {
+          "zoneId": "camden",
+          "name": "Camden County"
+        },
+        {
+          "zoneId": "candler",
+          "name": "Candler County"
+        },
+        {
+          "zoneId": "carroll",
+          "name": "Carroll County"
+        },
+        {
+          "zoneId": "catoosa",
+          "name": "Catoosa County"
+        },
+        {
+          "zoneId": "charlton",
+          "name": "Charlton County"
+        },
+        {
+          "zoneId": "chatham",
+          "name": "Chatham County"
+        },
+        {
+          "zoneId": "chattahoochee",
+          "name": "Chattahoochee County"
+        },
+        {
+          "zoneId": "chattooga",
+          "name": "Chattooga County"
+        },
+        {
+          "zoneId": "cherokee",
+          "name": "Cherokee County"
+        },
+        {
+          "zoneId": "clarke",
+          "name": "Clarke County"
+        },
+        {
+          "zoneId": "clay",
+          "name": "Clay County"
+        },
+        {
+          "zoneId": "clayton",
+          "name": "Clayton County"
+        },
+        {
+          "zoneId": "clinch",
+          "name": "Clinch County"
+        },
+        {
+          "zoneId": "cobb",
+          "name": "Cobb County"
+        },
+        {
+          "zoneId": "coffee",
+          "name": "Coffee County"
+        },
+        {
+          "zoneId": "colquitt",
+          "name": "Colquitt County"
+        },
+        {
+          "zoneId": "columbia",
+          "name": "Columbia County"
+        },
+        {
+          "zoneId": "cook",
+          "name": "Cook County"
+        },
+        {
+          "zoneId": "coweta",
+          "name": "Coweta County"
+        },
+        {
+          "zoneId": "crawford",
+          "name": "Crawford County"
+        },
+        {
+          "zoneId": "crisp",
+          "name": "Crisp County"
+        },
+        {
+          "zoneId": "dade",
+          "name": "Dade County"
+        },
+        {
+          "zoneId": "dawson",
+          "name": "Dawson County"
+        },
+        {
+          "zoneId": "decatur",
+          "name": "Decatur County"
+        },
+        {
+          "zoneId": "dekalb",
+          "name": "DeKalb County"
+        },
+        {
+          "zoneId": "dodge",
+          "name": "Dodge County"
+        },
+        {
+          "zoneId": "dooly",
+          "name": "Dooly County"
+        },
+        {
+          "zoneId": "dougherty",
+          "name": "Dougherty County"
+        },
+        {
+          "zoneId": "douglas",
+          "name": "Douglas County"
+        },
+        {
+          "zoneId": "early",
+          "name": "Early County"
+        },
+        {
+          "zoneId": "echols",
+          "name": "Echols County"
+        },
+        {
+          "zoneId": "effingham",
+          "name": "Effingham County"
+        },
+        {
+          "zoneId": "elbert",
+          "name": "Elbert County"
+        },
+        {
+          "zoneId": "emanuel",
+          "name": "Emanuel County"
+        },
+        {
+          "zoneId": "evans",
+          "name": "Evans County"
+        },
+        {
+          "zoneId": "fannin",
+          "name": "Fannin County"
+        },
+        {
+          "zoneId": "fayette",
+          "name": "Fayette County"
+        },
+        {
+          "zoneId": "floyd",
+          "name": "Floyd County"
+        },
+        {
+          "zoneId": "forsyth",
+          "name": "Forsyth County"
+        },
+        {
+          "zoneId": "franklin",
+          "name": "Franklin County"
+        },
+        {
+          "zoneId": "fulton",
+          "name": "Fulton County"
+        },
+        {
+          "zoneId": "gilmer",
+          "name": "Gilmer County"
+        },
+        {
+          "zoneId": "glascock",
+          "name": "Glascock County"
+        },
+        {
+          "zoneId": "glynn",
+          "name": "Glynn County"
+        },
+        {
+          "zoneId": "gordon",
+          "name": "Gordon County"
+        },
+        {
+          "zoneId": "grady",
+          "name": "Grady County"
+        },
+        {
+          "zoneId": "greene",
+          "name": "Greene County"
+        },
+        {
+          "zoneId": "gwinnett",
+          "name": "Gwinnett County"
+        },
+        {
+          "zoneId": "habersham",
+          "name": "Habersham County"
+        },
+        {
+          "zoneId": "hall",
+          "name": "Hall County"
+        },
+        {
+          "zoneId": "hancock",
+          "name": "Hancock County"
+        },
+        {
+          "zoneId": "haralson",
+          "name": "Haralson County"
+        },
+        {
+          "zoneId": "harris",
+          "name": "Harris County"
+        },
+        {
+          "zoneId": "hart",
+          "name": "Hart County"
+        },
+        {
+          "zoneId": "heard",
+          "name": "Heard County"
+        },
+        {
+          "zoneId": "henry",
+          "name": "Henry County"
+        },
+        {
+          "zoneId": "houston",
+          "name": "Houston County"
+        },
+        {
+          "zoneId": "irwin",
+          "name": "Irwin County"
+        },
+        {
+          "zoneId": "jackson",
+          "name": "Jackson County"
+        },
+        {
+          "zoneId": "jasper",
+          "name": "Jasper County"
+        },
+        {
+          "zoneId": "jeff-davis",
+          "name": "Jeff Davis County"
+        },
+        {
+          "zoneId": "jefferson",
+          "name": "Jefferson County"
+        },
+        {
+          "zoneId": "jenkins",
+          "name": "Jenkins County"
+        },
+        {
+          "zoneId": "johnson",
+          "name": "Johnson County"
+        },
+        {
+          "zoneId": "jones",
+          "name": "Jones County"
+        },
+        {
+          "zoneId": "lamar",
+          "name": "Lamar County"
+        },
+        {
+          "zoneId": "lanier",
+          "name": "Lanier County"
+        },
+        {
+          "zoneId": "laurens",
+          "name": "Laurens County"
+        },
+        {
+          "zoneId": "lee",
+          "name": "Lee County"
+        },
+        {
+          "zoneId": "liberty",
+          "name": "Liberty County"
+        },
+        {
+          "zoneId": "lincoln",
+          "name": "Lincoln County"
+        },
+        {
+          "zoneId": "long",
+          "name": "Long County"
+        },
+        {
+          "zoneId": "lowndes",
+          "name": "Lowndes County"
+        },
+        {
+          "zoneId": "lumpkin",
+          "name": "Lumpkin County"
+        },
+        {
+          "zoneId": "macon",
+          "name": "Macon County"
+        },
+        {
+          "zoneId": "madison",
+          "name": "Madison County"
+        },
+        {
+          "zoneId": "marion",
+          "name": "Marion County"
+        },
+        {
+          "zoneId": "mcduffie",
+          "name": "McDuffie County"
+        },
+        {
+          "zoneId": "mcintosh",
+          "name": "McIntosh County"
+        },
+        {
+          "zoneId": "meriwether",
+          "name": "Meriwether County"
+        },
+        {
+          "zoneId": "miller",
+          "name": "Miller County"
+        },
+        {
+          "zoneId": "mitchell",
+          "name": "Mitchell County"
+        },
+        {
+          "zoneId": "monroe",
+          "name": "Monroe County"
+        },
+        {
+          "zoneId": "montgomery",
+          "name": "Montgomery County"
+        },
+        {
+          "zoneId": "morgan",
+          "name": "Morgan County"
+        },
+        {
+          "zoneId": "murray",
+          "name": "Murray County"
+        },
+        {
+          "zoneId": "muscogee",
+          "name": "Muscogee County"
+        },
+        {
+          "zoneId": "newton",
+          "name": "Newton County"
+        },
+        {
+          "zoneId": "oconee",
+          "name": "Oconee County"
+        },
+        {
+          "zoneId": "oglethorpe",
+          "name": "Oglethorpe County"
+        },
+        {
+          "zoneId": "paulding",
+          "name": "Paulding County"
+        },
+        {
+          "zoneId": "peach",
+          "name": "Peach County"
+        },
+        {
+          "zoneId": "pickens",
+          "name": "Pickens County"
+        },
+        {
+          "zoneId": "pierce",
+          "name": "Pierce County"
+        },
+        {
+          "zoneId": "pike",
+          "name": "Pike County"
+        },
+        {
+          "zoneId": "polk",
+          "name": "Polk County"
+        },
+        {
+          "zoneId": "pulaski",
+          "name": "Pulaski County"
+        },
+        {
+          "zoneId": "putnam",
+          "name": "Putnam County"
+        },
+        {
+          "zoneId": "quitman",
+          "name": "Quitman County"
+        },
+        {
+          "zoneId": "rabun",
+          "name": "Rabun County"
+        },
+        {
+          "zoneId": "randolph",
+          "name": "Randolph County"
+        },
+        {
+          "zoneId": "richmond",
+          "name": "Richmond County"
+        },
+        {
+          "zoneId": "rockdale",
+          "name": "Rockdale County"
+        },
+        {
+          "zoneId": "schley",
+          "name": "Schley County"
+        },
+        {
+          "zoneId": "screven",
+          "name": "Screven County"
+        },
+        {
+          "zoneId": "seminole",
+          "name": "Seminole County"
+        },
+        {
+          "zoneId": "spalding",
+          "name": "Spalding County"
+        },
+        {
+          "zoneId": "stephens",
+          "name": "Stephens County"
+        },
+        {
+          "zoneId": "stewart",
+          "name": "Stewart County"
+        },
+        {
+          "zoneId": "sumter",
+          "name": "Sumter County"
+        },
+        {
+          "zoneId": "talbot",
+          "name": "Talbot County"
+        },
+        {
+          "zoneId": "taliaferro",
+          "name": "Taliaferro County"
+        },
+        {
+          "zoneId": "tattnall",
+          "name": "Tattnall County"
+        },
+        {
+          "zoneId": "taylor",
+          "name": "Taylor County"
+        },
+        {
+          "zoneId": "telfair",
+          "name": "Telfair County"
+        },
+        {
+          "zoneId": "terrell",
+          "name": "Terrell County"
+        },
+        {
+          "zoneId": "thomas",
+          "name": "Thomas County"
+        },
+        {
+          "zoneId": "tift",
+          "name": "Tift County"
+        },
+        {
+          "zoneId": "toombs",
+          "name": "Toombs County"
+        },
+        {
+          "zoneId": "towns",
+          "name": "Towns County"
+        },
+        {
+          "zoneId": "treutlen",
+          "name": "Treutlen County"
+        },
+        {
+          "zoneId": "troup",
+          "name": "Troup County"
+        },
+        {
+          "zoneId": "turner",
+          "name": "Turner County"
+        },
+        {
+          "zoneId": "twiggs",
+          "name": "Twiggs County"
+        },
+        {
+          "zoneId": "union",
+          "name": "Union County"
+        },
+        {
+          "zoneId": "upson",
+          "name": "Upson County"
+        },
+        {
+          "zoneId": "walker",
+          "name": "Walker County"
+        },
+        {
+          "zoneId": "walton",
+          "name": "Walton County"
+        },
+        {
+          "zoneId": "ware",
+          "name": "Ware County"
+        },
+        {
+          "zoneId": "warren",
+          "name": "Warren County"
+        },
+        {
+          "zoneId": "washington",
+          "name": "Washington County"
+        },
+        {
+          "zoneId": "wayne",
+          "name": "Wayne County"
+        },
+        {
+          "zoneId": "webster",
+          "name": "Webster County"
+        },
+        {
+          "zoneId": "wheeler",
+          "name": "Wheeler County"
+        },
+        {
+          "zoneId": "white",
+          "name": "White County"
+        },
+        {
+          "zoneId": "whitfield",
+          "name": "Whitfield County"
+        },
+        {
+          "zoneId": "wilcox",
+          "name": "Wilcox County"
+        },
+        {
+          "zoneId": "wilkes",
+          "name": "Wilkes County"
+        },
+        {
+          "zoneId": "wilkinson",
+          "name": "Wilkinson County"
+        },
+        {
+          "zoneId": "worth",
+          "name": "Worth County"
+        }
+      ]
+    },
+    {
+      "layer": "deer-zones",
+      "nameZh": "鹿季节区（2026–27 年私人土地两性鹿日期按颜色分区：Yellow、Cyan、Orange、Green、Magenta 和 Gray（只准弓猎），按县划分）",
+      "file": "deer-zones.geojson",
+      "source": {
+        "label": "GA DNR WRD ArcGIS Online, \"GA County Zones\" (GM_regions, \"Georgia county with bear and alligator zones\": 159 counties with fields Deer_Zone, Bear_Zone, GatorZone; item updated 2026-08-04)",
+        "url": "https://services6.arcgis.com/9QlSLDqa0P1cHLhu/arcgis/rest/services/GA_County_zones/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Georgia Hunting & Fishing Regulations 2026-27 (eRegulations), Deer Seasons and Either-Sex Days (\"Reference the tables below to see your area's Either-Sex deer hunting opportunities on private land.\" - tables Yellow, Cyan, Orange, Green, Magenta and Gray, with the \"Georgia Deer Seasons and Either-Sex Days Map\"; Extended Archery Season counties)",
+          "url": "https://www.eregulations.com/georgia/hunting/deer-seasons-and-either-sex-days",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "yellow",
+          "name": "Yellow either-sex area (Rabun and Towns counties)"
+        },
+        {
+          "zoneId": "cyan",
+          "name": "Cyan either-sex area (Fannin and Union counties)"
+        },
+        {
+          "zoneId": "orange",
+          "name": "Orange either-sex area (9 counties)"
+        },
+        {
+          "zoneId": "green",
+          "name": "Green either-sex area (133 counties and Fulton County south of GA 92)"
+        },
+        {
+          "zoneId": "magenta",
+          "name": "Magenta either-sex area (9 counties)"
+        },
+        {
+          "zoneId": "gray",
+          "name": "Gray area (archery only) (Clayton, Cobb and DeKalb counties and Fulton County north of GA 92)"
+        }
+      ]
+    },
+    {
+      "layer": "bear-zones",
+      "nameZh": "熊分区（Northern、Central、Southern，按县划分；其余县没有熊季）",
+      "file": "bear-zones.geojson",
+      "source": {
+        "label": "GA DNR WRD ArcGIS Online, \"GA County Zones\" (GM_regions, \"Georgia county with bear and alligator zones\": 159 counties with fields Deer_Zone, Bear_Zone, GatorZone; item updated 2026-08-04)",
+        "url": "https://services6.arcgis.com/9QlSLDqa0P1cHLhu/arcgis/rest/services/GA_County_zones/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Georgia Hunting & Fishing Regulations 2026-27 (eRegulations), Bear, Turkey, Feral Hog, Alligator & Small Game (\"Northern Bear Zone: Carroll, Fulton, DeKalb, Gwinnett, Walton, Barrow, Jackson, Madison, Hart and all counties north.\"; \"Central Bear Zone: Bibb, Bleckley, Houston, and Twiggs Counties.\"; \"Southern Bear Zone: Brantley, Camden, Charlton, Clinch, Echols, Lanier, Lowndes and Ware counties.\"; last updated August 27, 2026)",
+          "url": "https://www.eregulations.com/georgia/hunting/bear-turkey-feral-hog-alligator-small-game",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Georgia Hunting & Fishing Regulations 2026-27 (eRegulations), Big Game Seasons, Dates & Limits (bear seasons by Northern / Central / Southern Zone; deer seasons statewide)",
+          "url": "https://www.eregulations.com/georgia/hunting/big-game-seasons-dates-limits",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "northern",
+          "name": "Northern Bear Zone (39 counties)"
+        },
+        {
+          "zoneId": "central",
+          "name": "Central Bear Zone (Bibb, Bleckley, Houston and Twiggs counties)"
+        },
+        {
+          "zoneId": "southern",
+          "name": "Southern Bear Zone (8 counties)"
+        }
+      ]
+    },
+    {
+      "layer": "alligator-zones",
+      "nameZh": "短吻鳄分区（Zone 1–9 按县划分，Zone 1A = Walter F. George 水库佐治亚一侧水面；抽签许可）",
+      "file": "alligator-zones.geojson",
+      "source": {
+        "label": "GA DNR WRD ArcGIS Online, \"GA County Zones\" (GM_regions, \"Georgia county with bear and alligator zones\": 159 counties with fields Deer_Zone, Bear_Zone, GatorZone; item updated 2026-08-04)",
+        "url": "https://services6.arcgis.com/9QlSLDqa0P1cHLhu/arcgis/rest/services/GA_County_zones/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "GA DNR WRD, Alligator Hunting Season & Regulations (2026 season; \"the State is divided into 11 zones\": Zone 01 ... \"(this zone DOES NOT include zone 1A, Lake Walter F. George)\", Zone 01A \"Lake Walter F. George(Areas north of the dam, west of Hwy 39 and south of the Hwy 39 bridge at Omaha, GA side only. Hunting in the refuge is not allowed).\", Zones 02-09 by county, Zone 08A \"Fort Stewart\")",
+          "url": "https://georgiawildlife.com/hunting/alligator",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 area hydrography, edges and faces of Clay, Quitman and Stewart counties (Walter F. George Reservoir, Georgia side; GA 39)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/AREAWATER/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Alligator Zone 1 (13 counties, without Zone 1A)"
+        },
+        {
+          "zoneId": "2",
+          "name": "Alligator Zone 2 (6 counties)"
+        },
+        {
+          "zoneId": "3",
+          "name": "Alligator Zone 3 (14 counties)"
+        },
+        {
+          "zoneId": "4",
+          "name": "Alligator Zone 4 (10 counties)"
+        },
+        {
+          "zoneId": "5",
+          "name": "Alligator Zone 5 (17 counties)"
+        },
+        {
+          "zoneId": "6",
+          "name": "Alligator Zone 6 (9 counties)"
+        },
+        {
+          "zoneId": "7",
+          "name": "Alligator Zone 7 (7 counties)"
+        },
+        {
+          "zoneId": "8",
+          "name": "Alligator Zone 8 (7 counties)"
+        },
+        {
+          "zoneId": "9",
+          "name": "Alligator Zone 9 (13 counties)"
+        },
+        {
+          "zoneId": "1a",
+          "name": "Alligator Zone 1A (Lake Walter F. George, Georgia side: dam to the GA 39 Spur bridge at Omaha, west of GA 39; Clay, Quitman and Stewart counties)"
+        }
+      ]
+    },
+    {
+      "layer": "cwd-zones",
+      "nameZh": "CWD（鹿慢性消耗病）管理区（CMA：Atkinson、Berrien、Lanier、Lowndes、Coffee、Cook 六个县；Coffee 和 Cook 是 WRD 2026 年 11 月 13 日公布新增的）",
+      "file": "cwd-zones.geojson",
+      "source": {
+        "label": "GA DNR WRD ArcGIS Online, \"GA County Zones\" (GM_regions, \"Georgia county with bear and alligator zones\": 159 counties with fields Deer_Zone, Bear_Zone, GatorZone; item updated 2026-08-04)",
+        "url": "https://services6.arcgis.com/9QlSLDqa0P1cHLhu/arcgis/rest/services/GA_County_zones/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "GA DNR WRD, Chronic Wasting Disease (\"NEW INFORMATION (posted 11/13/26): ... the first detection in Coffee County and will result in both Coffee and Cook counties to be added to the CMA.\" \"The current CMA includes Atkinson, Lanier, Berrien, Lowndes, Coffee and Cook counties.\")",
+          "url": "https://georgiawildlife.com/cwd",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Georgia Hunting & Fishing Regulations 2026-27 (eRegulations), Chronic Wasting Disease (\"Current CMA: Atkinson, Berrien, Lanier and Lowndes counties (as of April 2026)\")",
+          "url": "https://www.eregulations.com/georgia/hunting/chronic-wasting-disease",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "cwd-management-area",
+          "name": "CWD Management Area (6 counties)"
+        }
+      ]
+    },
+    {
+      "layer": "wmas",
+      "nameZh": "公共狩猎地（WRD 的野生动物管理区 WMA、公共钓鱼区 PFA、自愿开放区 VPA、州立公园、自然区和鸽场，按 2026–27 年规定的条目一区一块）",
+      "file": "wmas.geojson",
+      "source": {
+        "label": "GA DNR WRD ArcGIS Online, WRD_WMA_Public layer 14 \"Boundary\" (222 polygons of WMAs, PFAs, VPAs, state parks, natural areas and hatcheries; fields PropName, Tract_Name, Public_Map; last edited 2026-12; \"Boundaries should not be considered legal.\")",
+        "url": "https://services6.arcgis.com/9QlSLDqa0P1cHLhu/arcgis/rest/services/WRD_WMA_Public/FeatureServer/14",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "GA DNR WRD ArcGIS Online, WMA_HuntingOpportunities (181 hunting areas of the \"WMA Hunting Opportunities\" app linked from georgiawildlife.com; field Crosswalk = display name)",
+          "url": "https://services6.arcgis.com/9QlSLDqa0P1cHLhu/arcgis/rest/services/WMA_HuntingOpportunities/FeatureServer/0",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Georgia Hunting & Fishing Regulations 2026-27 (eRegulations), WMA Regulations: A-C (area headings, acres)",
+          "url": "https://www.eregulations.com/georgia/hunting/wma-regulations-a-c",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Georgia Hunting & Fishing Regulations 2026-27 (eRegulations), WMA Regulations: D-H (area headings, acres)",
+          "url": "https://www.eregulations.com/georgia/hunting/wma-regulations-d-h",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Georgia Hunting & Fishing Regulations 2026-27 (eRegulations), WMA Regulations: I-P (area headings, acres)",
+          "url": "https://www.eregulations.com/georgia/hunting/wma-regulations-i-p",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Georgia Hunting & Fishing Regulations 2026-27 (eRegulations), WMA Regulations: Q-S (area headings, acres)",
+          "url": "https://www.eregulations.com/georgia/hunting/wma-regulations-q-s",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Georgia Hunting & Fishing Regulations 2026-27 (eRegulations), WMA Regulations: T-Z (area headings, acres)",
+          "url": "https://www.eregulations.com/georgia/hunting/wma-regulations-t-z",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Georgia Hunting & Fishing Regulations 2026-27 (eRegulations), State Park Hunting Opportunities (Standing Boy Creek \"Listed as \\\"Standing Boy State Park\\\"\", 1,580 acres)",
+          "url": "https://www.eregulations.com/georgia/hunting/state-park-hunting-opportunities",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Georgia Hunting & Fishing Regulations 2026-27 (eRegulations), Voluntary Public Access Opportunities (Appling County Dove Field VPA \"No hunts this year.\"; Sparks Cut Off VPA not listed in 2026)",
+          "url": "https://www.eregulations.com/georgia/hunting/voluntary-public-access-opportunities",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "GA DNR WRD, Quota Hunts (Lottery Odds Reports 2026 for WMA deer, state park deer, youth deer, the four dog-deer areas, dog-bear, alligator, waterfowl, youth waterfowl, quail, youth quail, dove, youth dove, feral hog, rabbit, youth small game; 2025 for turkey and youth turkey)",
+          "url": "https://georgiawildlife.com/hunting/quota",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "GA DNR WRD, Lottery Odds Reports (2026 deer, state park deer, youth deer, dog-deer Dixon Memorial / Paulks Pasture / Sansavilla / Townsend, dog-bear, alligator, waterfowl, youth waterfowl, quail, youth quail, dove, youth dove, feral hog, rabbit, youth small game; 2025 turkey and youth turkey): hunt location names",
+          "url": "https://georgiawildlife.com/sites/default/files/wrd/pdf/game-management/2026%20Deer%20Quota%20Lottery%20Odds%20Report.pdf",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "alapaha-river-wma",
+          "name": "Alapaha River WMA"
+        },
+        {
+          "zoneId": "albany-nursery-wma",
+          "name": "Albany Nursery WMA"
+        },
+        {
+          "zoneId": "alexander-wma",
+          "name": "Alexander WMA"
+        },
+        {
+          "zoneId": "allatoona-wma",
+          "name": "Allatoona WMA"
+        },
+        {
+          "zoneId": "alligator-creek-wma",
+          "name": "Alligator Creek WMA"
+        },
+        {
+          "zoneId": "altama-plantation-wma",
+          "name": "Altama Plantation WMA"
+        },
+        {
+          "zoneId": "altamaha-wma-buffalo-swamp-lewis-island-and-mcgowan-lake-tracts",
+          "name": "Altamaha WMA - Buffalo Swamp, Lewis Island, and McGowan Lake Tracts"
+        },
+        {
+          "zoneId": "altamaha-wma-waterfowl-management-area",
+          "name": "Altamaha WMA - Waterfowl Management Area"
+        },
+        {
+          "zoneId": "arrowhead-wma",
+          "name": "Arrowhead WMA"
+        },
+        {
+          "zoneId": "balls-ferry-state-park",
+          "name": "Balls Ferry State Park"
+        },
+        {
+          "zoneId": "bartram-forest-wma",
+          "name": "Bartram Forest WMA"
+        },
+        {
+          "zoneId": "beaverdam-wma",
+          "name": "Beaverdam WMA"
+        },
+        {
+          "zoneId": "berry-college-wma",
+          "name": "Berry College WMA"
+        },
+        {
+          "zoneId": "bf-grant-wma",
+          "name": "B.F. Grant WMA"
+        },
+        {
+          "zoneId": "big-dukes-pond-wma",
+          "name": "Big Dukes Pond WMA"
+        },
+        {
+          "zoneId": "big-hammock-wma",
+          "name": "Big Hammock WMA"
+        },
+        {
+          "zoneId": "big-lazer-creek-wma",
+          "name": "Big Lazer Creek WMA"
+        },
+        {
+          "zoneId": "blanton-creek-wma",
+          "name": "Blanton Creek WMA"
+        },
+        {
+          "zoneId": "blue-ridge-wma",
+          "name": "Blue Ridge WMA"
+        },
+        {
+          "zoneId": "broad-river-wma",
+          "name": "Broad River WMA"
+        },
+        {
+          "zoneId": "buck-shoals-wma",
+          "name": "Buck Shoals WMA"
+        },
+        {
+          "zoneId": "bullard-creek-wma",
+          "name": "Bullard Creek WMA"
+        },
+        {
+          "zoneId": "bullard-creek-wma-bell-telephone-tract",
+          "name": "Bullard Creek WMA - Bell Telephone Tract"
+        },
+        {
+          "zoneId": "bullard-creek-wma-montgomery-tract",
+          "name": "Bullard Creek WMA - Montgomery Tract"
+        },
+        {
+          "zoneId": "bullard-creek-wma-ocmulgee-tract",
+          "name": "Bullard Creek WMA - Ocmulgee Tract"
+        },
+        {
+          "zoneId": "camp-thunder-vpa",
+          "name": "Camp Thunder VPA"
+        },
+        {
+          "zoneId": "canoochee-sandhills-wma",
+          "name": "Canoochee Sandhills WMA"
+        },
+        {
+          "zoneId": "carters-lake-wma",
+          "name": "Carters Lake WMA"
+        },
+        {
+          "zoneId": "cedar-creek-wma",
+          "name": "Cedar Creek WMA"
+        },
+        {
+          "zoneId": "cedar-grove-vpa",
+          "name": "Cedar Grove VPA"
+        },
+        {
+          "zoneId": "ceylon-wma",
+          "name": "Ceylon WMA"
+        },
+        {
+          "zoneId": "chattahoochee-bend-state-park",
+          "name": "Chattahoochee Bend State Park"
+        },
+        {
+          "zoneId": "chattahoochee-fall-line-wma-almo",
+          "name": "Chattahoochee Fall Line WMA - Almo"
+        },
+        {
+          "zoneId": "chattahoochee-fall-line-wma-fort-perry",
+          "name": "Chattahoochee Fall Line WMA - Fort Perry"
+        },
+        {
+          "zoneId": "chattahoochee-fall-line-wma-fort-perry-east",
+          "name": "Chattahoochee Fall Line WMA - Fort Perry East"
+        },
+        {
+          "zoneId": "chattahoochee-fall-line-wma-hilliard",
+          "name": "Chattahoochee Fall Line WMA - Hilliard"
+        },
+        {
+          "zoneId": "chattahoochee-fall-line-wma-satellite-tracts",
+          "name": "Chattahoochee Fall Line WMA - Satellite Tracts"
+        },
+        {
+          "zoneId": "chattahoochee-fall-line-wma-vpa-tracts",
+          "name": "Chattahoochee Fall Line WMA - VPA Tracts"
+        },
+        {
+          "zoneId": "chattahoochee-wma",
+          "name": "Chattahoochee WMA"
+        },
+        {
+          "zoneId": "chestatee-wma",
+          "name": "Chestatee WMA"
+        },
+        {
+          "zoneId": "chickasawhatchee-wma",
+          "name": "Chickasawhatchee WMA"
+        },
+        {
+          "zoneId": "clarks-hill-wma-east",
+          "name": "Clarks Hill WMA - East"
+        },
+        {
+          "zoneId": "clarks-hill-wma-west",
+          "name": "Clarks Hill WMA - West"
+        },
+        {
+          "zoneId": "clayhole-swamp-wma",
+          "name": "Clayhole Swamp WMA"
+        },
+        {
+          "zoneId": "clybel-wma",
+          "name": "Clybel WMA"
+        },
+        {
+          "zoneId": "cochrans-creek-wma",
+          "name": "Cochrans Creek WMA"
+        },
+        {
+          "zoneId": "cohutta-wma",
+          "name": "Cohutta WMA"
+        },
+        {
+          "zoneId": "collins-road-vpa",
+          "name": "Collins Road VPA"
+        },
+        {
+          "zoneId": "conasauga-river-wma",
+          "name": "Conasauga River WMA"
+        },
+        {
+          "zoneId": "coopers-creek-wma",
+          "name": "Coopers Creek WMA"
+        },
+        {
+          "zoneId": "coosawattee-wma",
+          "name": "Coosawattee WMA"
+        },
+        {
+          "zoneId": "cordele-fish-hatchery",
+          "name": "Cordele Fish Hatchery"
+        },
+        {
+          "zoneId": "crockford-pigeon-mountain-wma",
+          "name": "Crockford-Pigeon Mountain WMA"
+        },
+        {
+          "zoneId": "dawson-forest-wma",
+          "name": "Dawson Forest WMA"
+        },
+        {
+          "zoneId": "di-lane-wma",
+          "name": "Di-Lane WMA"
+        },
+        {
+          "zoneId": "dixon-bay-wma",
+          "name": "Dixon Bay WMA"
+        },
+        {
+          "zoneId": "dixon-memorial-wma",
+          "name": "Dixon Memorial WMA"
+        },
+        {
+          "zoneId": "dodge-county-pfa",
+          "name": "Dodge County PFA"
+        },
+        {
+          "zoneId": "doerun-pitcherplant-bog-wma",
+          "name": "Doerun Pitcherplant Bog WMA"
+        },
+        {
+          "zoneId": "don-carter-state-park",
+          "name": "Don Carter State Park"
+        },
+        {
+          "zoneId": "dukes-creek-smithgall-woods-state-park",
+          "name": "Dukes Creek - Smithgall Woods State Park"
+        },
+        {
+          "zoneId": "dupont-tract-vpa",
+          "name": "DuPont Tract VPA"
+        },
+        {
+          "zoneId": "echeconnee-creek-wma",
+          "name": "Echeconnee Creek WMA"
+        },
+        {
+          "zoneId": "elbert-county-wma",
+          "name": "Elbert County WMA"
+        },
+        {
+          "zoneId": "elmodel-wma",
+          "name": "Elmodel WMA"
+        },
+        {
+          "zoneId": "evans-county-pfa",
+          "name": "Evans County PFA"
+        },
+        {
+          "zoneId": "fd-roosevelt-state-park",
+          "name": "F.D. Roosevelt State Park"
+        },
+        {
+          "zoneId": "featherfield-wma",
+          "name": "Featherfield WMA"
+        },
+        {
+          "zoneId": "fishing-creek-wma",
+          "name": "Fishing Creek WMA"
+        },
+        {
+          "zoneId": "flat-creek-pfa",
+          "name": "Flat Creek PFA"
+        },
+        {
+          "zoneId": "flat-tub-wma",
+          "name": "Flat Tub WMA"
+        },
+        {
+          "zoneId": "flint-river-wma",
+          "name": "Flint River WMA"
+        },
+        {
+          "zoneId": "fort-yargo-state-park",
+          "name": "Fort Yargo State Park"
+        },
+        {
+          "zoneId": "gaither-wma",
+          "name": "Gaither WMA"
+        },
+        {
+          "zoneId": "germany-creek-wma",
+          "name": "Germany Creek WMA"
+        },
+        {
+          "zoneId": "grand-bay-wma",
+          "name": "Grand Bay WMA"
+        },
+        {
+          "zoneId": "griffin-ridge-wma",
+          "name": "Griffin Ridge WMA"
+        },
+        {
+          "zoneId": "hannahatchee-wma",
+          "name": "Hannahatchee WMA"
+        },
+        {
+          "zoneId": "hard-labor-creek-state-park",
+          "name": "Hard Labor Creek State Park"
+        },
+        {
+          "zoneId": "hart-county-wma",
+          "name": "Hart County WMA"
+        },
+        {
+          "zoneId": "hiltonia-wma",
+          "name": "Hiltonia WMA"
+        },
+        {
+          "zoneId": "horse-creek-wma",
+          "name": "Horse Creek WMA"
+        },
+        {
+          "zoneId": "hugh-gillis-pfa",
+          "name": "Hugh Gillis PFA"
+        },
+        {
+          "zoneId": "jl-lester-wma",
+          "name": "J.L. Lester WMA"
+        },
+        {
+          "zoneId": "joe-kurz-wma",
+          "name": "Joe Kurz WMA"
+        },
+        {
+          "zoneId": "johns-mountain-wma",
+          "name": "Johns Mountain WMA"
+        },
+        {
+          "zoneId": "keg-creek-wma",
+          "name": "Keg Creek WMA"
+        },
+        {
+          "zoneId": "lake-russell-wma",
+          "name": "Lake Russell WMA"
+        },
+        {
+          "zoneId": "lake-seminole-wma",
+          "name": "Lake Seminole WMA"
+        },
+        {
+          "zoneId": "lake-walter-f-george-wma",
+          "name": "Lake Walter F. George WMA"
+        },
+        {
+          "zoneId": "lanahassee-wma",
+          "name": "Lanahassee WMA"
+        },
+        {
+          "zoneId": "little-ocmulgee-state-park",
+          "name": "Little Ocmulgee State Park"
+        },
+        {
+          "zoneId": "little-river-wma",
+          "name": "Little River WMA"
+        },
+        {
+          "zoneId": "little-satilla-wma",
+          "name": "Little Satilla WMA"
+        },
+        {
+          "zoneId": "lola-tract-vpa",
+          "name": "Lola Tract VPA"
+        },
+        {
+          "zoneId": "london-farms-vpa",
+          "name": "London Farms VPA"
+        },
+        {
+          "zoneId": "lower-broad-river-wma",
+          "name": "Lower Broad River WMA"
+        },
+        {
+          "zoneId": "lula-bridge-wma",
+          "name": "Lula Bridge WMA"
+        },
+        {
+          "zoneId": "mayhaw-wma",
+          "name": "Mayhaw WMA"
+        },
+        {
+          "zoneId": "mcduffie-pfa",
+          "name": "McDuffie PFA"
+        },
+        {
+          "zoneId": "mcentire-road-vpa",
+          "name": "McEntire Road VPA"
+        },
+        {
+          "zoneId": "mcgraw-ford-wma",
+          "name": "McGraw Ford WMA"
+        },
+        {
+          "zoneId": "mead-farm-wma",
+          "name": "Mead Farm WMA"
+        },
+        {
+          "zoneId": "mistletoe-state-park",
+          "name": "Mistletoe State Park"
+        },
+        {
+          "zoneId": "montezuma-bluffs-wma",
+          "name": "Montezuma Bluffs WMA"
+        },
+        {
+          "zoneId": "moody-forest-wma",
+          "name": "Moody Forest WMA"
+        },
+        {
+          "zoneId": "morgan-lake-wma",
+          "name": "Morgan Lake WMA"
+        },
+        {
+          "zoneId": "oaky-woods-wma",
+          "name": "Oaky Woods WMA"
+        },
+        {
+          "zoneId": "ocmulgee-wma",
+          "name": "Ocmulgee WMA"
+        },
+        {
+          "zoneId": "ocmulgee-wma-gum-swamp-creek",
+          "name": "Ocmulgee WMA - Gum Swamp Creek"
+        },
+        {
+          "zoneId": "oconee-wma",
+          "name": "Oconee WMA"
+        },
+        {
+          "zoneId": "ohoopee-dunes-north-wma",
+          "name": "Ohoopee Dunes North WMA"
+        },
+        {
+          "zoneId": "ohoopee-dunes-south-wma",
+          "name": "Ohoopee Dunes South WMA"
+        },
+        {
+          "zoneId": "oliver-bridge-wma",
+          "name": "Oliver Bridge WMA"
+        },
+        {
+          "zoneId": "ossabaw-island-wma",
+          "name": "Ossabaw Island WMA"
+        },
+        {
+          "zoneId": "otting-tract-wma",
+          "name": "Otting Tract WMA"
+        },
+        {
+          "zoneId": "panola-mountain-state-park",
+          "name": "Panola Mountain State Park"
+        },
+        {
+          "zoneId": "paradise-pfa",
+          "name": "Paradise PFA"
+        },
+        {
+          "zoneId": "paulding-forest-wma",
+          "name": "Paulding Forest WMA"
+        },
+        {
+          "zoneId": "paulks-pasture-wma",
+          "name": "Paulks Pasture WMA"
+        },
+        {
+          "zoneId": "penholoway-swamp-wma",
+          "name": "Penholoway Swamp WMA"
+        },
+        {
+          "zoneId": "perry-dove-field",
+          "name": "Perry Dove Field"
+        },
+        {
+          "zoneId": "phinizy-swamp-wma",
+          "name": "Phinizy Swamp WMA"
+        },
+        {
+          "zoneId": "pleasant-valley-vpa",
+          "name": "Pleasant Valley VPA"
+        },
+        {
+          "zoneId": "rayonier-corridor-lands-wma",
+          "name": "Rayonier Corridor Lands WMA"
+        },
+        {
+          "zoneId": "red-top-mountain-state-park",
+          "name": "Red Top Mountain State Park"
+        },
+        {
+          "zoneId": "redlands-wma",
+          "name": "Redlands WMA"
+        },
+        {
+          "zoneId": "reed-bingham-state-park",
+          "name": "Reed Bingham State Park"
+        },
+        {
+          "zoneId": "rich-mountain-wma",
+          "name": "Rich Mountain WMA"
+        },
+        {
+          "zoneId": "rich-mountain-wma-cartecay-tract",
+          "name": "Rich Mountain WMA - Cartecay Tract"
+        },
+        {
+          "zoneId": "richard-b-russell-state-park",
+          "name": "Richard B. Russell State Park"
+        },
+        {
+          "zoneId": "richmond-hill-wma",
+          "name": "Richmond Hill WMA"
+        },
+        {
+          "zoneId": "river-bend-wma",
+          "name": "River Bend WMA"
+        },
+        {
+          "zoneId": "river-creek-the-rolf-and-alexandra-kauka-wma",
+          "name": "River Creek, The Rolf and Alexandra Kauka WMA"
+        },
+        {
+          "zoneId": "rocky-mountain-recreation-area-and-pfa",
+          "name": "Rocky Mountain Recreation Area & PFA"
+        },
+        {
+          "zoneId": "rogers-wma",
+          "name": "Rogers WMA"
+        },
+        {
+          "zoneId": "rum-creek-wma",
+          "name": "Rum Creek WMA"
+        },
+        {
+          "zoneId": "rum-creek-wma-berry-creek-area",
+          "name": "Rum Creek WMA - Berry Creek Area"
+        },
+        {
+          "zoneId": "sandhills-wma-east",
+          "name": "Sandhills WMA - East"
+        },
+        {
+          "zoneId": "sandhills-wma-west",
+          "name": "Sandhills WMA - West"
+        },
+        {
+          "zoneId": "sansavilla-wma",
+          "name": "Sansavilla WMA"
+        },
+        {
+          "zoneId": "sapelo-island-wma",
+          "name": "Sapelo Island WMA"
+        },
+        {
+          "zoneId": "scotland-road-vpa",
+          "name": "Scotland Road VPA"
+        },
+        {
+          "zoneId": "sheffield-wma",
+          "name": "Sheffield WMA"
+        },
+        {
+          "zoneId": "silver-lake-wma",
+          "name": "Silver Lake WMA"
+        },
+        {
+          "zoneId": "soap-creek-wma",
+          "name": "Soap Creek WMA"
+        },
+        {
+          "zoneId": "spirit-creek-forest-wma",
+          "name": "Spirit Creek Forest WMA"
+        },
+        {
+          "zoneId": "sprewell-bluff-wma-east",
+          "name": "Sprewell Bluff WMA - East"
+        },
+        {
+          "zoneId": "sprewell-bluff-wma-west",
+          "name": "Sprewell Bluff WMA - West"
+        },
+        {
+          "zoneId": "standing-boy-state-park",
+          "name": "Standing Boy State Park"
+        },
+        {
+          "zoneId": "swallow-creek-wma",
+          "name": "Swallow Creek WMA"
+        },
+        {
+          "zoneId": "tallapoosa-river-wma",
+          "name": "Tallapoosa River WMA"
+        },
+        {
+          "zoneId": "tallulah-gorge-wma",
+          "name": "Tallulah Gorge WMA"
+        },
+        {
+          "zoneId": "townsend-wma-buck-island-tract",
+          "name": "Townsend WMA - Buck Island Tract"
+        },
+        {
+          "zoneId": "townsend-wma-north-south-and-pine-island-tracts",
+          "name": "Townsend WMA - North, South and Pine Island Tracts"
+        },
+        {
+          "zoneId": "treat-mountain-wma",
+          "name": "Treat Mountain WMA"
+        },
+        {
+          "zoneId": "tuckahoe-wma",
+          "name": "Tuckahoe WMA"
+        },
+        {
+          "zoneId": "tugaloo-state-park",
+          "name": "Tugaloo State Park"
+        },
+        {
+          "zoneId": "upatoi-natural-area",
+          "name": "Upatoi Natural Area"
+        },
+        {
+          "zoneId": "walton-wma",
+          "name": "Walton WMA"
+        },
+        {
+          "zoneId": "warwoman-wma",
+          "name": "Warwoman WMA"
+        },
+        {
+          "zoneId": "west-point-wma",
+          "name": "West Point WMA"
+        },
+        {
+          "zoneId": "west-point-wma-dixie-creek-area",
+          "name": "West Point WMA - Dixie Creek Area"
+        },
+        {
+          "zoneId": "west-point-wma-glovers-creek-area",
+          "name": "West Point WMA - Glovers Creek Area"
+        },
+        {
+          "zoneId": "wilson-shoals-wma",
+          "name": "Wilson Shoals WMA"
+        },
+        {
+          "zoneId": "yuchi-wma",
+          "name": "Yuchi WMA"
+        },
+        {
+          "zoneId": "zahnd-wma",
+          "name": "Zahnd WMA"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "wmas",
+      "nameZh": "公共狩猎地里没有 WRD 边界的区域和抽签猎点",
+      "source": {
+        "label": "GA DNR WRD, Quota Hunts (Lottery Odds Reports 2026 for WMA deer, state park deer, youth deer, the four dog-deer areas, dog-bear, alligator, waterfowl, youth waterfowl, quail, youth quail, dove, youth dove, feral hog, rabbit, youth small game; 2025 for turkey and youth turkey)",
+        "url": "https://georgiawildlife.com/hunting/quota",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "GA DNR WRD, Lottery Odds Reports (2026 deer, state park deer, youth deer, dog-deer Dixon Memorial / Paulks Pasture / Sansavilla / Townsend, dog-bear, alligator, waterfowl, youth waterfowl, quail, youth quail, dove, youth dove, feral hog, rabbit, youth small game; 2025 turkey and youth turkey): hunt location names",
+          "url": "https://georgiawildlife.com/sites/default/files/wrd/pdf/game-management/2026%20Deer%20Quota%20Lottery%20Odds%20Report.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Georgia Hunting & Fishing Regulations 2026-27 (eRegulations), WMA Regulations: I-P (area headings, acres)",
+          "url": "https://www.eregulations.com/georgia/hunting/wma-regulations-i-p",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Georgia Hunting & Fishing Regulations 2026-27 (eRegulations), WMA Regulations: Q-S (area headings, acres)",
+          "url": "https://www.eregulations.com/georgia/hunting/wma-regulations-q-s",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Georgia Hunting & Fishing Regulations 2026-27 (eRegulations), Voluntary Public Access Opportunities (Appling County Dove Field VPA \"No hunts this year.\"; Sparks Cut Off VPA not listed in 2026)",
+          "url": "https://www.eregulations.com/georgia/hunting/voluntary-public-access-opportunities",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "GA DNR WRD ArcGIS Online, WRD_Hunting_Points (point locations: \"Indian Ford Farms Dove Field\", \"Oconee WMA - Dan Denton Waterfowl Area\")",
+          "url": "https://services6.arcgis.com/9QlSLDqa0P1cHLhu/arcgis/rest/services/WRD_Hunting_Points/FeatureServer/0",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "GA DNR WRD ArcGIS Online, WRD_WMA_Public layer 20 \"Waterbody\" (Altamaha WMA impoundments \"Butler 1\" ... \"West Champney\"; used only to tell which Altamaha unit holds Butler Island and Champney Island)",
+          "url": "https://services6.arcgis.com/9QlSLDqa0P1cHLhu/arcgis/rest/services/WRD_WMA_Public/FeatureServer/20",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "oconee-wma-dan-denton-waterfowl-area",
+          "reason": "2026-27 regulations heading \"Oconee WMA—Dan Denton Waterfowl Area\": no WRD boundary; WRD places it at the Oconee WMA address; waterfowl quota hunts \"Oconee WMA - Dan Denton Waterfowl Area - Pond 1\" and \"- Pond 3\" (2026 Waterfowl Lottery Odds Report and 2026 Youth Waterfowl Lottery Odds Report); use `wmas` [\"oconee-wma\"]"
+        },
+        {
+          "zoneId": "oconee-wma-rock-hawk-trails-and-effigy",
+          "reason": "2026-27 regulations heading \"Oconee WMA—Rock Hawk Trails & Effigy\": no WRD boundary (430 acres; regs: \"From Eatonton: Go east 13.8 miles on GA Hwy 16 ... Lawrence Shoals Rd.\"); use `counties` [\"putnam\"]"
+        },
+        {
+          "zoneId": "redlands-wma-watsons-springs-area",
+          "reason": "2026-27 regulations heading \"Redlands WMA— Watsons Springs Area\": no WRD boundary (regs: \"From Greensboro: Take GA HWY 15 north 9 miles\"); Redlands WMA is drawn; use `wmas` [\"redlands-wma\"]"
+        },
+        {
+          "zoneId": "rogers-state-prison-farm-dove-fields",
+          "reason": "2026-27 regulations heading \"Rogers State Prison Farm Dove Fields\": no WRD boundary (538 acres; regs: \"From Reidsville: Take GA Highway 147 approximately 6.5 miles ...\"); use `counties` [\"tattnall\"]"
+        },
+        {
+          "zoneId": "indian-ford-farm-dove-fields",
+          "reason": "2026-27 regulations heading \"Indian Ford Farm Dove Fields\": only a WRD point (Indian Ford Farm Rd, Lyons), no boundary; youth dove quota hunt \"Indian Ford Farm Dove Fields, Only Hunt, Youth\" (2026 Youth Dove Lottery Odds Report); use `counties` [\"toombs\"]"
+        },
+        {
+          "zoneId": "appling-county-dove-field-vpa",
+          "reason": "2026-27 regulations heading \"Appling County Dove Field VPA\": regs 2026-27: \"No hunts this year.\" (WRD Public_Map = No); use `counties` [\"appling\"]"
+        },
+        {
+          "zoneId": "altamaha-wma-waterfowl-management-area-butler-island",
+          "reason": "Lottery Odds Report hunt \"Altamaha WMA - Waterfowl Management Area - Butler Island\": Butler Island waterfowl impoundments of the Altamaha WMA Waterfowl Management Area; no WRD boundary of the hunt area; use `wmas` [\"altamaha-wma-waterfowl-management-area\"]"
+        },
+        {
+          "zoneId": "altamaha-wma-waterfowl-management-area-champney-island",
+          "reason": "Lottery Odds Report hunt \"Altamaha WMA - Waterfowl Management Area - Champney Island\": Champney Island waterfowl impoundments of the Altamaha WMA Waterfowl Management Area; no WRD boundary of the hunt area; use `wmas` [\"altamaha-wma-waterfowl-management-area\"]"
+        },
+        {
+          "zoneId": "private-lands-youth-hunt-opportunity-camden-county",
+          "reason": "Lottery Odds Report hunt \"Private Lands Youth Hunt Opportunity - Camden County\": a private property in Camden County (\"Private Lands Youth Hunt Opportunity - Camden County, Only Hunt, morning hunt\"); no public boundary; use `counties` [\"camden\"]"
+        }
+      ]
+    },
+    {
+      "layer": "alligator-zones",
+      "nameZh": "短吻鳄 Zone 8A（Fort Stewart）和没有扣除的禁猎水面",
+      "source": {
+        "label": "GA DNR WRD, Alligator Hunting Season & Regulations (2026 season; \"the State is divided into 11 zones\": Zone 01 ... \"(this zone DOES NOT include zone 1A, Lake Walter F. George)\", Zone 01A \"Lake Walter F. George(Areas north of the dam, west of Hwy 39 and south of the Hwy 39 bridge at Omaha, GA side only. Hunting in the refuge is not allowed).\", Zones 02-09 by county, Zone 08A \"Fort Stewart\")",
+        "url": "https://georgiawildlife.com/hunting/alligator",
+        "accessed": "2026-12-20"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "8a",
+          "reason": "Zone 08A* \"Fort Stewart\": \"Hunters applying for this zone should apply directly with the Fort Stewart Fish and Wildlife Branch\" (not a WRD lottery zone; no WRD layer); not drawn"
+        },
+        {
+          "zoneId": "ossabaw-island-closed-areas",
+          "reason": "Zone 08 lists \"Chatham (excluding the Bradley River, Cane Patch and Rush Creek areas within the boundaries of Ossabaw Island Natural Heritage Preserve)\"; those areas have no WRD boundary and are not cut out of `alligator-zones` \"8\" (all of Chatham County is drawn in Zone 8)"
+        },
+        {
+          "zoneId": "eufaula-nwr-refuge-water",
+          "reason": "Zone 01A: \"Hunting in the refuge is not allowed\" (Eufaula National Wildlife Refuge water of Lake Walter F. George); not cut out of `alligator-zones` \"1a\""
+        }
+      ]
+    },
+    {
+      "layer": "federal-areas",
+      "nameZh": "联邦土地（国家野生动物保护区、国家森林里 WMA 以外的部分、军事基地、陆军工程兵团水库）",
+      "source": {
+        "label": "Georgia Hunting & Fishing Regulations 2026-27 (eRegulations), Federal Area Regulations (national wildlife refuges, national forest land outside WMAs, Fort Eisenhower, Fort Stewart, USACE lakes)",
+        "url": "https://www.eregulations.com/georgia/hunting/federal-area-regulations",
+        "accessed": "2026-12-20"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "the 19 headings of the 2026-27 Federal Area Regulations page (Banks lake NWR; Blackbeard Island NWR; Bond Swamp NWR; Chattahoochee National Forest (outside of WMAs); Cumberland Island NS; Eufaula NWR; Fort Eisenhower; Fort Stewart & Hunter Army Airfield; Harris Neck NWR; Hartwell Lake/Richard B. Russell Lake/J. Strom Thurmond Lake (Clarks Hill) (USACE); Lake Seminole/W.F. George Lake/G.W. Andrews Lake/West Point Lake/Allatoona Lake/Carters Lake (USACE); Lake Sidney Lanier (USACE); Oconee National Forest (outside of WMAs); Okefenokee - Cowhouse Unit; Okefenokee - Pocket Unit; Okefenokee NWR - Suwannee Canal Unit; Piedmont NWR; Savannah NWR; Wassaw NWR) are federal hunting areas with their own permits and rules; WRD has no boundary layer for them (no tracing). Not drawn: use `counties` or no zoneIds. WMAs on federal land (e.g. on Chattahoochee / Oconee National Forest, USACE lakes) are drawn in `wmas`"
+        }
+      ]
+    },
+    {
+      "layer": "dog-deer-areas",
+      "nameZh": "可以带狗猎鹿的县内部分区域",
+      "source": {
+        "label": "Georgia Hunting & Fishing Regulations 2026-27 (eRegulations), Dog-Deer Seasons (counties and county parts where deer may be hunted with dogs by permit)",
+        "url": "https://www.eregulations.com/georgia/hunting/dog-deer-seasons",
+        "accessed": "2026-12-20"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "Dog-Deer Seasons 2026-27 (\"Hunting deer with dogs is allowed on leased properties of at least 1,000 contiguous acres or privately-owned properties of at least 250 acres that are permitted by DNR\") are listed by county, some counties only in part by roads and rivers: \"Atkinson (south of US Hwy 82)\", \"Johnson (east of GA Hwy 15)\", \"Glynn (except Jekyll Island)\", \"Lanier (east of the Alapaha River and southeast of US Hwy 221)\", \"Pierce (southeast of US Hwy 84 and portion lying northwest of US Hwy 84 and east of Scenic Drive)\", \"Ware (south of US Hwy 82; and that portion lying north of US Hwy 82 and southeast of US Hwy 84)\", \"Washington (north of GA Hwy 24)\", \"Wayne (north of US Hwy 341 and west of Beard's Bluff Rd.; north of GA Hwy 169; and southeast of US Hwy 84)\". The county parts are not drawn: use `counties` for the whole counties. The four WMA dog-deer quota hunts (Dixon Memorial, Paulks Pasture, Sansavilla, Townsend) are drawn in `wmas`"
+        }
+      ]
+    },
+    {
+      "layer": "deer-firearms-restrictions",
+      "nameZh": "鹿枪猎限制的县内部分（Forsyth 县 GA 20 以南、Jekyll 岛）",
+      "source": {
+        "label": "Georgia Hunting & Fishing Regulations 2026-27 (eRegulations), Big Game Seasons, Dates & Limits (bear seasons by Northern / Central / Southern Zone; deer seasons statewide)",
+        "url": "https://www.eregulations.com/georgia/hunting/big-game-seasons-dates-limits",
+        "accessed": "2026-12-20"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "forsyth-south-of-ga-20",
+          "reason": "\"In the portion of Forsyth County south of GA Hwy 20 only shotguns and muzzleloaders may be used (no other firearms allowed).\" Not drawn: use `counties` [\"forsyth\"]"
+        },
+        {
+          "zoneId": "jekyll-island",
+          "reason": "\"Firearms deer hunting is not allowed in ... that portion of Glynn County lying within Jekyll Island.\" Not drawn (Glynn County is `deer-zones` \"green\"): use `counties` [\"glynn\"]. Fulton County north of GA 92 (the other part-county rule) is drawn: it is `deer-zones` \"gray\""
+        }
+      ]
+    }
+  ]
+}

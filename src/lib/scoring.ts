@@ -1,5 +1,5 @@
 import type { DrawStats, Hunt } from '../types';
-import { levelOdds, noPointsOdds, rateAt } from './creep';
+import { levelOdds, noPointsOdds, publishedLevelRate, rateAt } from './creep';
 
 export type Residency = 'resident' | 'nonresident';
 
@@ -85,13 +85,8 @@ export function estimateDrawOdds(hunt: Hunt, points: number | undefined, residen
     return free !== undefined ? Math.max(free, r ?? 0) : r;
   }
 
-  // Legacy: official drawn-per-level table without tag counts.
-  if (rows.length > 0 && rows.every((r) => r.drawn !== undefined)) {
-    if (p > rows[rows.length - 1].points) return 1;
-    let row = rows[0];
-    for (const r of rows) if (r.points <= p) row = r;
-    return clamp01(row.drawn! / row.applicants);
-  }
+  // Legacy: official drawn-per-level table without tag counts (Georgia: only the cutoff level is published).
+  if (rows.length > 0 && rows.every((r) => r.drawn !== undefined)) return publishedLevelRate(d, p);
 
   if (d.minPointsDrawn !== undefined && p > d.minPointsDrawn) return 1;
   // Pure preference queue with only the cutoff published (e.g. Wisconsin bobcat, Michigan bear): nobody below it drew,
