@@ -1,0 +1,1484 @@
+{
+  "code": "TX",
+  "nameZh": "得克萨斯州",
+  "nameEn": "Texas",
+  "agency": {
+    "name": "Texas Parks and Wildlife Department",
+    "url": "https://tpwd.texas.gov"
+  },
+  "licenseYear": "2026-27",
+  "center": [
+    31.2,
+    -99.3
+  ],
+  "zoom": 6,
+  "mapNoteZh": "得克萨斯州的地图层按得克萨斯州公园与野生动物局（TPWD）《Outdoor Annual》2026–2027 年度狩猎规定画出，共 13 层：县界（254 个县，按县规定的季节和限额以及私人土地抽签都用这一层）；野鸭分区（High Plains Mallard Management Unit、North Zone、South Zone）、雁类分区（Western Zone、Eastern Zone）、鸽类分区（North、Central、South，2026–27 年度没有 Special South Zone）、沙丘鹤分区（Zone A、B、C）；白尾鹿 North / South Zone、骡鹿三个季节区、领西猯（javelina）Northern / Southern、短吻鳄 core / non-core 县、雉鸡开放县、春季火鸡和秋季火鸡分区；以及抽签狩猎地点（每个 TPWD 公共土地抽签地点一个区）。水禽、鸽类和沙丘鹤的分区线按 TPWD 规定里的文字描述（与美国鱼类及野生动物管理局 USFWS 的联邦狩猎框架一致），沿美国人口普查局 TIGER/Line 2025 的公路线画出；其余分区用 TIGER 县界按 TPWD 每个县的规定页拼出，规定页里按公路切开的县（例如 US 90 以南、I-35 以西、US 82 以北）沿同样的公路线切开。每个县都和它的县规定页核对过。沙丘鹤 Zone C 只画开放的部分，两个禁猎区不画：一个在东部和北部（US 81、US 287、I-35W、I-35 到奥斯汀的 US 290，再沿 US 290、休斯敦 610 环路和 I-45 到加尔维斯顿），一个在 Corpus Christi 到 Port Lavaca 的海湾地区（这一段的水道用美国陆军工程兵团公开的航道中心线）。规定只说到海边为止，近海水面按线的延长线划分。有几处 TPWD 县规定页和分区文字不完全一致，地图按文字画：Falls 县县页写 Zone B，但按文字几乎全县都在禁猎区；Galveston 县 I-45 以东按文字是禁猎区；Calhoun 县县页只开放 US 87 和 SH 35 以北，按文字 Lavaca 湾和航道以东也开放。白尾鹿、火鸡等的季节以县页为准，去之前请再看一下县页。抽签狩猎地点画了 122 个，边界来自 TPWD 公开的野生动物管理区（WMA）和州立公园边界、USFWS 2026–27 年度保护区狩猎单元，以及美国地质调查局 PAD-US 4.1（州有林、国家草原、Granger 湖工程兵团土地、Potter 县的联邦土地管理局 Cross Bar 地块、Lufkin 市的 Kurth 湖）。国家野生动物保护区（NWR）画的是 USFWS 标为可以打猎的狩猎单元；Granger PHL 画的是工程兵团在 Granger 湖的全部土地（包括湖面），TPWD 没有单独公布打猎区的边界。私人土地抽签（各县的牧场等）不在这一层，用县界层。没有画的只有 Pedernales Falls SP Annex（州立公园的附属地块）：公开的州立公园边界和 PAD-US 都没有它单独的边界，宁可不画也不用近似边界代替。鹌鹑、小水鸭、秧鸡、沙锥、丘鹬、松鼠等全州同一季节，没有分区图层。",
+  "licenses": [
+    {
+      "id": "hunting-license",
+      "nameZh": "狩猎执照（居民 Resident Hunting / 非居民 Non-resident General Hunting）",
+      "nameEn": "Hunting License (Resident / Non-resident General)",
+      "residentFee": 25,
+      "nonresidentFee": 315,
+      "noteZh": "执照年度到 8 月 31 日（「All hunting licenses are valid from date of purchase until August 31」，新执照 8 月 15 日开卖）；**任何年龄**打任何鸟兽、蛙和龟都要（例外：私人土地经土地主授权打野猪、打正在祸害牲畜的郊狼、持 Trapper 执照取毛皮动物）。居民 $25（65 岁以上 Senior $7）；**非居民 General $315**——「If hunting white-tailed deer or mule deer including MLDP tags, pronghorn or bighorn sheep, this is the only valid license available to participate in those activities for non-residents」，打短吻鳄、火鸡也只能用它（5 天执照不行）。**执照上自带标签，不用另买**：白尾鹿 5 个（#6、#7 只限无角，#8–#10 有角或无角）、骡鹿 2 个（#1、#14）、火鸡 4 个（#2–#4 东区以外，#5 所有区）。弓猎专季、火鸡和鹌鹑、候鸟另要 $7 背书。",
+      "group": "license",
+      "stage": "always",
+      "required": true
+    },
+    {
+      "id": "nr-special-5-day",
+      "nameZh": "非居民 5 天小型猎物 / 外来动物执照（Non-resident Special 5-Day）",
+      "nameEn": "Non-resident Special 5-Day Small Game/Exotic Hunting License",
+      "nonresidentFee": 48,
+      "noteZh": "连续 5 天有效（日期印在执照上）：可打外来动物（蛮羊、白斑鹿、黑羚、蓝牛羚、马鹿、梅花鹿等）、除野火鸡以外的所有猎鸟、所有 nongame 动物、毛皮动物、松鼠和**西貒**；**不能打白尾鹿、骡鹿（含 MLDP 标签）、短吻鳄、叉角羚、大角羊**（「not valid for white-tailed or mule deer including MLDP tags, alligator, pronghorn, or bighorn sheep」），也不能配高地猎鸟背书打火鸡。背书照样另买。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "aoudad",
+        "axis-deer",
+        "elk",
+        "sika-deer",
+        "fallow-deer",
+        "red-deer",
+        "blackbuck",
+        "nilgai",
+        "oryx",
+        "scimitar-horned-oryx",
+        "sambar-deer",
+        "addax",
+        "barasingha",
+        "black-wildebeest",
+        "blesbok",
+        "blue-wildebeest",
+        "common-eland",
+        "dama-gazelle",
+        "exotic-hybrid-sheep",
+        "greater-kudu",
+        "himalayan-tahr",
+        "impala",
+        "lechwe",
+        "nyala",
+        "pere-davids-deer",
+        "plains-zebra",
+        "roan-antelope",
+        "rusa-deer",
+        "sable-antelope",
+        "springbok",
+        "thomsons-gazelle",
+        "water-buffalo",
+        "waterbuck",
+        "wild-pig",
+        "javelina",
+        "cottontail-rabbit",
+        "jackrabbit",
+        "tree-squirrel",
+        "southern-flying-squirrel",
+        "ground-squirrel",
+        "prairie-dog",
+        "porcupine",
+        "nine-banded-armadillo",
+        "coyote",
+        "bobcat",
+        "mountain-lion",
+        "american-badger",
+        "beaver",
+        "gray-fox",
+        "red-fox",
+        "kit-fox",
+        "swift-fox",
+        "mink",
+        "muskrat",
+        "nutria",
+        "opossum",
+        "raccoon",
+        "ringtail",
+        "river-otter",
+        "skunk",
+        "rattlesnakes",
+        "american-bullfrog",
+        "common-snapping-turtle",
+        "smooth-softshell-turtle",
+        "spiny-softshell-turtle",
+        "bobwhite-quail",
+        "scaled-quail",
+        "gambels-quail",
+        "ring-necked-pheasant",
+        "plain-chachalaca",
+        "ducks",
+        "geese",
+        "canada-goose",
+        "cackling-goose",
+        "greater-white-fronted-goose",
+        "snow-goose",
+        "rosss-goose",
+        "american-coot",
+        "sandhill-crane",
+        "mourning-dove",
+        "white-winged-dove",
+        "white-tipped-dove",
+        "american-woodcock",
+        "wilsons-snipe",
+        "rails",
+        "gallinules",
+        "eurasian-collared-dove"
+      ],
+      "optional": true
+    },
+    {
+      "id": "youth-hunting",
+      "nameZh": "青少年狩猎执照（Youth Hunting License）",
+      "nameEn": "Youth Hunting License",
+      "residentFee": 7,
+      "nonresidentFee": 7,
+      "noteZh": "居民或非居民，**购买时未满 17 岁**（非居民 17 岁以下买这张按居民算）；整个执照年度**免州背书**（弓猎、高地猎鸟、候鸟背书都不用，爬行和两栖动物背书除外），HIP 照样要。",
+      "group": "license",
+      "stage": "buy",
+      "optional": true
+    },
+    {
+      "id": "super-combo",
+      "nameZh": "居民 Super Combo 套餐",
+      "nameEn": "Super Combo License Package",
+      "residentFee": 68,
+      "noteZh": "**只限得州居民**：居民狩猎 + 钓鱼执照 + 弓猎、高地猎鸟、候鸟背书和淡水 / 海水钓鱼背书（不含联邦候鸟印花）；65 岁以上 Senior Super Combo $32。非居民没有对应套餐，终身执照也只卖给居民。",
+      "group": "license",
+      "stage": "buy",
+      "optional": true
+    },
+    {
+      "id": "archery-endorsement",
+      "nameZh": "弓猎背书（Archery Endorsement）",
+      "nameEn": "Archery Endorsement",
+      "residentFee": 7,
+      "nonresidentFee": 7,
+      "noteZh": "在弓猎专季（Archery-Only，白尾鹿和火鸡 2026 年 10 月 3 日–11 月 6 日，骡鹿到 11 月 20 / 26 日）打猎物要有；在 Collin、Dallas、Grayson、Rockwall 四县**任何时候**打鹿都要。17 岁以下免。一般季用弓不需要。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "mule-deer",
+        "wild-turkey"
+      ],
+      "optional": true
+    },
+    {
+      "id": "upland-game-bird-endorsement",
+      "nameZh": "高地猎鸟背书（Upland Game Bird Endorsement）",
+      "nameEn": "Upland Game Bird Endorsement",
+      "residentFee": 7,
+      "nonresidentFee": 7,
+      "noteZh": "打野火鸡、雉鸡、鹌鹑、小冠雉（chachalaca）要有，17 岁以下免。**不能配非居民 5 天执照打火鸡**（「May not be used to hunt wild turkey with a Non-resident Special 5-Day Small Game/Exotic Hunting License」）。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "wild-turkey",
+        "bobwhite-quail",
+        "scaled-quail",
+        "gambels-quail",
+        "ring-necked-pheasant",
+        "plain-chachalaca"
+      ]
+    },
+    {
+      "id": "migratory-game-bird-endorsement",
+      "nameZh": "候鸟背书（Texas Migratory Game Bird Endorsement）",
+      "nameEn": "Texas Migratory Game Bird Endorsement",
+      "residentFee": 7,
+      "nonresidentFee": 7,
+      "noteZh": "打任何候鸟（水禽、骨顶、秧鸡、黑水鸡、沙锥、鸽、沙丘鹤、丘鹬）都要，17 岁以下免。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "canada-goose",
+        "cackling-goose",
+        "greater-white-fronted-goose",
+        "snow-goose",
+        "rosss-goose",
+        "american-coot",
+        "sandhill-crane",
+        "mourning-dove",
+        "white-winged-dove",
+        "white-tipped-dove",
+        "american-woodcock",
+        "wilsons-snipe",
+        "rails",
+        "gallinules"
+      ]
+    },
+    {
+      "id": "federal-duck-stamp",
+      "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+      "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+      "residentFee": 25,
+      "nonresidentFee": 25,
+      "noteZh": "16 岁以上打水禽要有；TPWD 的网上系统和所有代售点卖电子印花，价格「$25 plus fulfillment」（另收寄实体印花的费用）。另要狩猎执照、HIP 和候鸟背书。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "canada-goose",
+        "cackling-goose",
+        "greater-white-fronted-goose",
+        "snow-goose",
+        "rosss-goose"
+      ]
+    },
+    {
+      "id": "hip",
+      "nameZh": "候鸟收获信息登记（HIP Certification）",
+      "nameEn": "Harvest Information Program Certification",
+      "residentFee": 0,
+      "nonresidentFee": 0,
+      "noteZh": "打候鸟都要，免费：买执照时告诉店员要 HIP，执照上会印「HIP」。**外州的 HIP 在得州无效**（「A HIP certification from another state is not valid in Texas」）；青少年执照也要加。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "canada-goose",
+        "cackling-goose",
+        "greater-white-fronted-goose",
+        "snow-goose",
+        "rosss-goose",
+        "american-coot",
+        "sandhill-crane",
+        "mourning-dove",
+        "white-winged-dove",
+        "white-tipped-dove",
+        "american-woodcock",
+        "wilsons-snipe",
+        "rails",
+        "gallinules"
+      ]
+    },
+    {
+      "id": "sandhill-crane-permit",
+      "nameZh": "联邦沙丘鹤许可（Federal Sandhill Crane Hunting Permit）",
+      "nameEn": "Federal Sandhill Crane Hunting Permit",
+      "residentFee": 0,
+      "nonresidentFee": 0,
+      "noteZh": "打沙丘鹤要有，**必须由 TPWD 发**（网上或执法办公室），免费；约 26% 的持证人会被抽中做联邦收获调查。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "sandhill-crane"
+      ]
+    },
+    {
+      "id": "reptile-amphibian-endorsement",
+      "nameZh": "爬行和两栖动物背书（Reptile and Amphibian Endorsement）",
+      "nameEn": "Reptile and Amphibian Endorsement",
+      "residentFee": 10,
+      "nonresidentFee": 10,
+      "noteZh": "只在公路路肩或公路用地未铺装部分捕捉本地爬行 / 两栖动物时要（只能非致命方式、不能带陷阱、前后要穿 144 平方英寸反光材料）；青少年执照也不免这张。",
+      "group": "other",
+      "stage": "buy",
+      "speciesIds": [
+        "rattlesnakes",
+        "american-bullfrog",
+        "common-snapping-turtle",
+        "smooth-softshell-turtle",
+        "spiny-softshell-turtle"
+      ],
+      "optional": true
+    },
+    {
+      "id": "annual-public-hunting-permit",
+      "nameZh": "年度公共狩猎许可（Annual Public Hunting Permit，APH）",
+      "nameEn": "Annual Public Hunting Permit",
+      "residentFee": 48,
+      "nonresidentFee": 48,
+      "noteZh": "进 TPWD 公共狩猎地（WMA、州立公园猎区、约 120 处租来的鸽和小型猎物区等，合计 100 多万英亩、180 多个猎区）打猎，**17 岁以上猎人和监护成人都要**，居民非居民同价，到 8 月 31 日。另要狩猎执照和背书。也是申请 E-Postcard 抽签和 USFS 鹿许可的前提（17 岁以上）。17 岁以下跟持证成人免费进。",
+      "group": "access",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "mule-deer",
+        "wild-turkey",
+        "javelina",
+        "wild-pig",
+        "american-alligator",
+        "aoudad",
+        "axis-deer",
+        "nilgai",
+        "cottontail-rabbit",
+        "jackrabbit",
+        "tree-squirrel",
+        "southern-flying-squirrel",
+        "ground-squirrel",
+        "prairie-dog",
+        "porcupine",
+        "nine-banded-armadillo",
+        "coyote",
+        "bobcat",
+        "mountain-lion",
+        "american-badger",
+        "beaver",
+        "gray-fox",
+        "red-fox",
+        "kit-fox",
+        "swift-fox",
+        "mink",
+        "muskrat",
+        "nutria",
+        "opossum",
+        "raccoon",
+        "ringtail",
+        "river-otter",
+        "skunk",
+        "ducks",
+        "geese",
+        "canada-goose",
+        "cackling-goose",
+        "greater-white-fronted-goose",
+        "snow-goose",
+        "rosss-goose",
+        "american-coot",
+        "sandhill-crane",
+        "mourning-dove",
+        "white-winged-dove",
+        "white-tipped-dove",
+        "american-woodcock",
+        "wilsons-snipe",
+        "rails",
+        "gallinules",
+        "bobwhite-quail",
+        "scaled-quail",
+        "gambels-quail",
+        "ring-necked-pheasant"
+      ],
+      "optional": true
+    },
+    {
+      "id": "regular-daily-permit",
+      "nameZh": "公共猎区日许可（Regular (Daily) Hunting Permit）",
+      "nameEn": "Regular (Daily) Hunting Permit",
+      "residentFee": 20,
+      "nonresidentFee": 20,
+      "noteZh": "部分公共猎区的小型猎物和水禽猎次，先到先得；**持 APH 或 17 岁以下免收**。",
+      "group": "access",
+      "stage": "buy",
+      "speciesIds": [
+        "cottontail-rabbit",
+        "jackrabbit",
+        "tree-squirrel",
+        "southern-flying-squirrel",
+        "ground-squirrel",
+        "prairie-dog",
+        "porcupine",
+        "nine-banded-armadillo",
+        "ducks",
+        "geese",
+        "canada-goose",
+        "cackling-goose",
+        "greater-white-fronted-goose",
+        "snow-goose",
+        "rosss-goose",
+        "american-coot",
+        "sandhill-crane",
+        "mourning-dove",
+        "white-winged-dove",
+        "white-tipped-dove",
+        "american-woodcock",
+        "wilsons-snipe",
+        "rails",
+        "gallinules"
+      ],
+      "optional": true
+    },
+    {
+      "id": "drawn-hunt-application",
+      "nameZh": "Drawn Hunts 申请费（Special Permit / 国家保护区，每位成人每份）",
+      "nameEn": "Drawn Hunt Application Fee",
+      "residentFee": 3,
+      "nonresidentFee": 3,
+      "noteZh": "**每位成人（17 岁以上）每份申请 $3**，不退；同一类别可以报多个猎区，每份都要付。青少年专场（Youth Only）的青少年和监护成人免费。E-Postcard 和 USFS 鹿许可不收申请费（但 17 岁以上要先有 APH）。网上付款另收第三方手续费（TPWD 的例子：$100 → $102.51）。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "whitetail-deer",
+        "mule-deer",
+        "pronghorn",
+        "wild-turkey",
+        "javelina",
+        "wild-pig",
+        "american-alligator",
+        "aoudad",
+        "axis-deer",
+        "blackbuck",
+        "nilgai",
+        "sika-deer",
+        "fallow-deer",
+        "elk",
+        "oryx",
+        "scimitar-horned-oryx",
+        "sambar-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "drawn-hunt-application-private-guided",
+      "nameZh": "Drawn Hunts 申请费（Private Lands / Guided 类别）",
+      "nameEn": "Drawn Hunt Application Fee (Private Lands and Guided Hunt categories)",
+      "residentFee": 10,
+      "nonresidentFee": 10,
+      "noteZh": "Private Lands（合作私人土地）和 Guided Hunt Packages（向导套餐）类别每位成人每份 $10；**这两类和 Pronghorn 中签不收许可费**（「Private Lands Hunts, Guided Hunt Packages and Pronghorn have no permit fee」）。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "whitetail-deer",
+        "mule-deer",
+        "pronghorn",
+        "wild-pig",
+        "oryx",
+        "scimitar-horned-oryx",
+        "mourning-dove",
+        "bobwhite-quail"
+      ],
+      "optional": true
+    },
+    {
+      "id": "drawn-hunt-permit-standard",
+      "nameZh": "Special Permit 许可费（标准 2–3 天猎期）",
+      "nameEn": "Special Permit Fee (standard 2-3 day hunt)",
+      "residentFee": 80,
+      "nonresidentFee": 80,
+      "noteZh": "抽中后才付，每位成人 $80（标准猎期通常第 1 天中午到第 3 天中午，短吻鳄到第 2 天中午）；17 岁以下和青少年专场的监护成人免；付了以后除非 TPWD（或保护区）取消猎次否则不退。中签后约 10 个日历日内付款 / 接受，否则名额进第二次抽签。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "whitetail-deer",
+        "mule-deer",
+        "pronghorn",
+        "wild-turkey",
+        "javelina",
+        "wild-pig",
+        "american-alligator",
+        "aoudad",
+        "axis-deer",
+        "blackbuck",
+        "nilgai",
+        "sika-deer",
+        "fallow-deer",
+        "elk",
+        "oryx",
+        "scimitar-horned-oryx",
+        "sambar-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "drawn-hunt-permit-extended",
+      "nameZh": "Special Permit 许可费（延长 4–5 天猎期）",
+      "nameEn": "Special Permit Fee (extended 4-5 day hunt)",
+      "residentFee": 130,
+      "nonresidentFee": 130,
+      "noteZh": "延长猎期（通常第 1 天中午到第 4 或第 5 天中午）每位成人 $130；2026-27 年骡鹿枪猎（Mule Deer）类别的猎次都是这一档。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "whitetail-deer",
+        "mule-deer",
+        "pronghorn",
+        "wild-turkey",
+        "javelina",
+        "wild-pig",
+        "american-alligator",
+        "aoudad",
+        "axis-deer",
+        "blackbuck",
+        "nilgai",
+        "sika-deer",
+        "fallow-deer",
+        "elk",
+        "oryx",
+        "scimitar-horned-oryx",
+        "sambar-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "big-time-texas-hunts-entry",
+      "nameZh": "Big Time Texas Hunts 抽奖券（每张）",
+      "nameEn": "Big Time Texas Hunts Entry",
+      "residentFee": 9,
+      "nonresidentFee": 9,
+      "noteZh": "网上每张 $9（每笔另收 $5 手续费）、代售点 $10，**不限张数**；17 岁以上才能买，买券**不需要得州执照**（中了去打时要有）。2026 年 10 月 15 日截止（已过），**2027 年的券 2027 年 5 月 15 日开卖**。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "whitetail-deer",
+        "mule-deer",
+        "desert-bighorn-sheep",
+        "pronghorn",
+        "nilgai",
+        "oryx",
+        "scimitar-horned-oryx",
+        "american-alligator",
+        "javelina",
+        "wild-pig"
+      ],
+      "optional": true
+    },
+    {
+      "id": "pronghorn-permit",
+      "nameZh": "叉角羚许可（Pronghorn Permit，TPWD 发给土地主）",
+      "nameEn": "Pronghorn Permit",
+      "residentFee": 0,
+      "nonresidentFee": 0,
+      "noteZh": "只能凭 TPWD 按地块发给土地主（或其代理人）的许可打，许可本身免费（「Permits are free」）；猎人要找有许可的土地主（TPWD 每年 8 月中下旬公布 Pronghorn Lease List），打到后马上填好挂上。租猎费由土地主定，TPWD 不公布。公共抽签的 Pronghorn 类别中签也不收许可费。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "pronghorn"
+      ]
+    },
+    {
+      "id": "alligator-hide-tag",
+      "nameZh": "短吻鳄 CITES 皮张标签费（非核心县）",
+      "nameEn": "Non-Core Alligator Hide Tag Fee",
+      "residentFee": 21,
+      "nonresidentFee": 21,
+      "noteZh": "在非核心县打到短吻鳄后马上挂野生动物资源文件（WRD），**72 小时内**把 Non-Core Alligator Hide Tag Report 和 $21（支票或汇票）寄到 TPWD，TPWD 寄回 CITES 标签，收到后挂在离尾尖 10 英寸以内。核心县的 CITES 标签由 TPWD 发给土地主。抽签短吻鳄猎次要出售的话 TPWD 写的是另需 $126 皮张标签。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "american-alligator"
+      ],
+      "optional": true
+    },
+    {
+      "id": "trapper-license",
+      "nameZh": "诱捕执照（Trapper’s License）",
+      "nameEn": "Trapper’s License",
+      "residentFee": 19,
+      "nonresidentFee": 315,
+      "noteZh": "为了出售而取毛皮动物（毛皮或尸体）要有，只能在商业季（多数毛皮动物 11 月 1 日–3 月 31 日、河狸 10 月 1 日–5 月 31 日、海狸鼠全年）；持这张取毛皮动物不用狩猎执照。只是休闲猎取、不卖的话用狩猎执照就够。非居民 $315。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "american-badger",
+        "beaver",
+        "gray-fox",
+        "red-fox",
+        "kit-fox",
+        "swift-fox",
+        "mink",
+        "muskrat",
+        "nutria",
+        "opossum",
+        "raccoon",
+        "ringtail",
+        "river-otter",
+        "skunk"
+      ],
+      "optional": true
+    },
+    {
+      "id": "hunter-education-deferral",
+      "nameZh": "猎人教育延期（Hunter Education Deferral）",
+      "nameEn": "Hunter Education Deferral",
+      "residentFee": 10,
+      "nonresidentFee": 10,
+      "noteZh": "17 岁以上、1971 年 9 月 2 日及以后出生又没上过猎人教育课的人可以买，**一生只能用一次**、有效到当年执照年度结束，打猎时必须有人陪同（17 岁以上、持得州执照、已通过猎人教育或豁免，在正常说话能听到的范围内）。上过任何一州的猎人教育课就不用（得州承认所有州和省的证书）。",
+      "group": "other",
+      "stage": "buy",
+      "optional": true
+    }
+  ],
+  "feesNoteZh": "价格来自 TPWD Outdoor Annual 2026-27 执照页和 Drawn Hunts 费用页（2026-12-19 查）；执照从购买日到 **2027 年 8 月 31 日**有效（8 月 15 日开卖下一年度），网上买每笔另收 $5 手续费，不退不换。**非居民最低花费**：白尾鹿、骡鹿、火鸡、短吻鳄 = 非居民 General 狩猎执照 $315（**已含 5 个白尾鹿、2 个骡鹿、4 个火鸡标签**），弓猎专季再加弓猎背书 $7，火鸡再加高地猎鸟背书 $7；只打外来动物、野猪、西貒、小型猎物和毛皮动物可以换成 5 天执照 $48（计算器默认按 $315 的年票算）。上公共猎区加 APH $48；Drawn Hunts 每份申请 $3（私人土地 / 向导套餐 $10），抽中后每位成人许可费 $80 或 $130。私人土地的租猎费、向导费由土地主和经营者定，TPWD 不公布。",
+  "pointSystem": {
+    "type": "bonus",
+    "summaryZh": "得州公共土地抽签（TPWD Drawn Hunts）用「忠诚积分」（Loyalty Points）**加权随机**：每个类别（如 Gun Deer – Either Sex、Mule Deer、Exotic）各记各的分，**提交申请就 +1 分**，同类别的所有申请带同样的分，抽签时**分数立方**——机会 = （申请前已有的分 + 1）³；中签清零，不能买分。居民和非居民**同一个池、没有名额限制**；E-Postcard 和美国林务局（USFS）鹿许可不记分、纯随机。7 月 1 日开报，按类别在 8 月 1 日–11 月 1 日分批截止（每月 1 日、15 日），截止后下一个工作日抽签。私人土地的一般季不用抽签，买执照就能打。",
+    "headlineZh": "加权随机：机会 = （积分 + 1）³；每个类别各自记分、申请就 +1、中签清零；居民非居民同池无限额；2027-28 申请日期未公布（2026 年 7 月 1 日开、8 月 1 日–11 月 1 日分批截止）。",
+    "explainZh": "**TPWD Drawn Hunts（公共土地抽签）**\n- 四大类（2026-2027 Drawn Hunt Catalog）：**Special Permit**——General（Alligator、Alligator Management、Exotic、Feral Hog、Gun Deer Antlerless/Spike、Gun Deer Either Sex、Gun Deer Management、Javelina、Mule Deer、Pronghorn、Spring Turkey）、Archery（Deer、Mule Deer）、Private Lands（Deer Antlerless/Spike、Deer Either Sex、Dove、Feral Hog、Pronghorn、Quail）、Youth Only（8 个）、Guided Hunt Packages（Exotic、Gemsbok、Scimitar-horned Oryx）；**National Wildlife Refuge Hunts**（11 个类别）；**E-Postcard Selection Hunts**（17 个类别）；**US Forest Service Deer Permits**（4 个）。猎区是 WMA、州立公园、州立自然区（SNA）、国家野生动物保护区、国家森林 / 草原和合作私人土地。\n- **谁能报**：「There are no residency restrictions; Texas, U.S. residents and non-residents can apply.」每个申请人（含青少年）都要先在 TPWD 系统里有客户账户（买过得州执照的通常已有）。\n\n**忠诚积分（Loyalty Points，原文）**\n- 「A single Loyalty Point will be accrued each season in each Category applied.」「Points are accrued at the Category level when the application is submitted. They continue to accrue until you are drawn.」——**提交申请时就加分**，第一次申请就带 1 分。\n- 同一类别的所有申请分数相同：「if you have 5 Loyalty Points in the Gun Deer — Either Sex category and submit applications at the Kerr WMA, the Chaparral WMA, and Garner SP, each application will be assigned 5 Loyalty Points. If you win the hunt at Garner SP, all of your points in the Gun Deer — Either Sex category will get reset to zero for all subsequent drawings in that category.」\n- **立方**：「Loyalty Points for each application will then be cubed for the drawing (example: 2 Loyalty Points would be 2 x 2 x 2 = 8 points for the drawing).」所以**机会 = （申请前已有的分 + 1）³**：连续没中的话，第 1 年 1 份、第 2 年 8 份、第 3 年 27 份、第 4 年 64 份、第 5 年 125 份、第 10 年 1,000 份。这是加权随机，不按分排队，新手也可能中。\n- **组队**：「the system will calculate the average number of points for everyone on the application and rounded by “standard round half up” rules and apply that number of points to the applications」——取平均、四舍五入后再立方。\n- **不能买分**：「You receive 1 loyalty point once you have applied in a category. Loyalty Points can not be purchased.」「You can only receive one loyalty point per category per season.」\n- **哪些类别记分**：「Loyalty Points are only allocated in Special Permit and National Wildlife Refuge categories」。E-Postcard 和 USFS 鹿许可：「These hunt categories do not accrue loyalty points.」Guided Exotic Hunt Package（EXX）也不给：「Loyalty Points will not be awarded due to varied availability of the species.」国家保护区那段原文没有重复立方那句，FAQ 的立方说明是通用的。\n- **清零和保留**：中签即清零（「If you are selected for a hunt, your loyalty points in that category will be reset to zero」，只清这个类别）；TPWD 取消猎次的，已付费或接受许可的人分数恢复；现场 standby「will not affect your application status or loyalty points」。TPWD 没写不申请会清零或积分过期，也**没有终身一次**的限制。\n\n**申请和费用**\n- 「Applications can be submitted beginning July 1 up until the Application Deadline for each Hunt Category.」当天公布新一年的猎次目录；截止日在每月 1 日或 15 日（当晚 11:59），「Normally, the drawings will be held the next business day after the application deadline」。中签发邮件，没中不通知。\n- 「you can apply once at each area within a category」——同一类别可以报多个猎区，但同一猎区只能一份；「Only 3 applications may be submitted for any Youth Hunt category」。每份几人看猎次（多数 1–4 人）。交了不能改、不能撤、不退费。\n- 申请费：Special Permit 每位成人每份 $3（Private Lands、Guided $10），青少年专场免费；国家保护区每份 $3；E-Postcard、USFS 免费但 17 岁以上要先有 APH（$48）。\n- 许可费（中签后、每位成人）：$80（标准 2–3 天）或 $130（延长 4–5 天），17 岁以下免；「Private Lands Hunts, Guided Hunt Packages and Pronghorn have no permit fee」。「Payment/Acceptance deadlines are normally 10 calendar days from the date of the drawing」，过期没付的名额进第二次抽签（从原来的申请人里抽，不用重报），猎期前现场还可能有 standby（免申请费，中了照付许可费）。中签人不能换人（青少年专场里不打猎的监护成人除外）。\n- 年龄：Special Permit 申请人至少 8 岁，17 岁以下要和 18 岁以上的监护成人一起报，17 岁算成人；Guided 只限成人；国家保护区至少 9 岁。\n\n**统计怎么读**\n- 每个类别页给每个猎次列「Permits Available」（今年名额）和「Last Year」三项：Applicants（去年申请人数）、Permits/Groups（去年发出的许可或组数）、Success Rate（去年成功率）。**TPWD 没说明 Applicants 是人数还是申请份数**；名额 ÷ 申请人数只是平均机会，积分高的人机会大得多、低分的人小得多。\n- 「Drawn Hunts Statistics」页有 2017-18 至 2025-26 每季的 Harvest Data CSV：每个猎次每个时段的名额、到场的中签人数、standby 人数、参与猎人（不含不打猎的人）、成功猎人数和比例、目标和非目标物种的公 / 母收获。TPWD 只公布「去年」的申请人数，没有历年申请人数序列。\n\n**Big Time Texas Hunts** 是另一套买券抽奖（不限张数、没有积分），见规则。\n\n**2027-28 年**的猎次目录和截止日 TPWD 还没公布；按往年 7 月 1 日开报，8 月 1 日起按类别分批截止。",
+    "rows": [
+      {
+        "speciesZh": "枪猎白尾鹿（Gun Deer：Either Sex GDE / Antlerless-Spike GDA / Management GDM）",
+        "speciesIds": [
+          "whitetail-deer"
+        ],
+        "choices": "三个类别各记各的分（任意性别、无角或单枝角、管理型公鹿）；同一类别每个猎区报一份、可以报多个猎区，每份带同样的分；每份 1–4 人（看猎次）。GDE 39 个猎次、去年申请人数相加 57,808；GDA 27 个猎次、去年申请人数相加 30,435；GDM 9 个猎次、去年申请人数相加 13,558",
+        "firstRoundZh": "2026 年 9 月 15 日截止，下一个工作日抽签；每份申请的机会 =（该类别积分）³，组队取平均分（四舍五入）再立方；没付费的名额进第二次抽签，再剩的猎期当天现场 standby",
+        "splitZh": "例（2026-27 名额 / 去年申请人数，TPWD 没说明是人数还是份数）：Chaparral WMA 20 个名额 / 去年 6,285 人申请；Brazos Bend SP 30 个名额 / 去年 2,382 人申请；Enchanted Rock SNA 25 个名额 / 去年 3,824 人申请；Abilene SP 8 个名额 / 去年 1,201 人申请",
+        "nonresidentZh": "**居民和非居民同一个池、没有名额限制**（「There are no residency restrictions」）；每位成人申请费 $3，中签许可费 $80（2–3 天）或 $130（4–5 天）；去打时要有效的得州狩猎执照（非居民打鹿只能用 General 执照 $315）",
+        "resetZh": "该类别中签即清零（「If you are selected for a hunt, your loyalty points in that category will be reset to zero」）；没中继续累积，TPWD 没写过期或不申请清零；没有终身一次"
+      },
+      {
+        "speciesZh": "弓猎鹿（Archery：Deer ADE / Mule Deer AMD）",
+        "speciesIds": [
+          "whitetail-deer",
+          "mule-deer"
+        ],
+        "choices": "两个类别各自记分；要弓猎背书（$7）。ADE 23 个猎次、去年申请人数相加 22,800；AMD 5 个猎次、去年申请人数相加 9,653",
+        "firstRoundZh": "2026 年 8 月 15 日截止，下一个工作日抽签；立方加权同上",
+        "splitZh": "例：Chaparral WMA 30 个名额 / 去年 2,980 人申请；Colorado Bend SP 25 个名额 / 去年 2,133 人申请；Big Bend Ranch SP 12 个名额 / 去年 2,093 人申请；Matador WMA 4 个名额 / 去年 2,276 人申请",
+        "nonresidentZh": "同池、无名额限制；$3 申请费，中签 $80 / $130（部分猎次不收）",
+        "resetZh": "中签清零，只清这个类别"
+      },
+      {
+        "speciesZh": "骡鹿枪猎（Mule Deer MDG）",
+        "speciesIds": [
+          "mule-deer"
+        ],
+        "choices": "Big Bend Ranch SP、Black Gap、Caprock Canyons、Elephant Mountain、Matador、Sierra Diablo 等 WMA 和州立公园；2026-27 年 8 个猎次，各猎次去年申请人数相加 43,084；每份 1–4 人",
+        "firstRoundZh": "2026 年 10 月 1 日截止，下一个工作日抽签；立方加权",
+        "splitZh": "**最难抽的类别之一**。例：Big Bend Ranch SP 12 个名额 / 去年 7,093 人申请；Black Gap WMA 8 个名额 / 去年 6,138 人申请；Matador WMA 8 个名额 / 去年 6,962 人申请；Elephant Mountain WMA 4 个名额 / 去年 4,680 人申请",
+        "nonresidentZh": "同池；$3 申请费，中签许可费都是 $130（4–5 天猎期）；要非居民 General 执照",
+        "resetZh": "中签清零；连续多年报才能把分滚大（第 5 年 5 分 = 125 份机会）"
+      },
+      {
+        "speciesZh": "叉角羚（Pronghorn GAE / Private Lands Pronghorn PLP）",
+        "speciesIds": [
+          "pronghorn"
+        ],
+        "choices": "GAE 只有 Rita Blanca National Grasslands 一个猎次（2026 年 10 月 3–18 日，8 个名额，每份 1–4 人）；PLP 是 Panhandle 合作牧场（Canadian River Complex 和两个县的牧场），每份 1–2 人",
+        "firstRoundZh": "2026 年 8 月 15 日截止；两个类别各自记分、立方加权",
+        "splitZh": "例：Canadian River Complex 4 个名额 / 去年 2,352 人申请；Lipscomb County Ranch 1 个名额 / 去年 1,772 人申请。GAE 页面上去年申请人数印的是「8888」，像占位数，未采用",
+        "nonresidentZh": "同池；GAE 每份 $3、PLP $10，**中签都不收许可费**；要非居民 General 执照。抽签以外只能找有 TPWD 许可的土地主",
+        "resetZh": "中签清零"
+      },
+      {
+        "speciesZh": "外来动物、野猪、西貒、春季火鸡、短吻鳄（EXO、GFH、GJE、GTS、ALE、ALM）",
+        "speciesIds": [
+          "aoudad",
+          "axis-deer",
+          "blackbuck",
+          "nilgai",
+          "sika-deer",
+          "fallow-deer",
+          "elk",
+          "wild-pig",
+          "javelina",
+          "wild-turkey",
+          "american-alligator"
+        ],
+        "choices": "各类别各自记分；Exotic 10 个猎次、去年申请人数相加 61,596；Javelina 10 个猎次、去年申请人数相加 5,744；Spring Turkey 7 个猎次、去年申请人数相加 9,575；Alligator 4 个猎次、去年申请人数相加 6,537；Feral Hog 7 个猎次、去年申请人数相加 1,965",
+        "firstRoundZh": "截止日：Alligator / Alligator Management 2026 年 8 月 1 日、Javelina 8 月 15 日、Exotic 10 月 15 日、Feral Hog 和 Spring Turkey 11 月 1 日（都已过）；立方加权",
+        "splitZh": "例：South Llano River SP 20 个名额 / 去年 12,342 人申请；Powderhorn State Park 8 个名额 / 去年 9,650 人申请；Chaparral WMA 30 个名额 / 去年 1,231 人申请；Kerr WMA 10 个名额 / 去年 1,931 人申请；Mad Island WMA 15 个名额 / 去年 1,735 人申请",
+        "nonresidentZh": "同池；$3 申请费，中签 $80 / $130；西貒、外来动物、野猪可以用非居民 5 天执照，**火鸡和短吻鳄要 General 执照**",
+        "resetZh": "中签清零"
+      },
+      {
+        "speciesZh": "合作私人土地（Private Lands：PLA、PLE、PLD、PLF、PLQ）",
+        "speciesIds": [
+          "whitetail-deer",
+          "wild-pig",
+          "mourning-dove",
+          "bobwhite-quail"
+        ],
+        "choices": "白尾鹿（无角 / 任意性别）、鸽、野猪、鹌鹑；猎次由土地主组织，**具体位置只告诉中签人**（「To protect the privacy of the cooperating landowners, area details are only sent to selected hunters」）。PLE 7 个猎次、去年申请人数相加 7,356；PLA 4 个猎次、去年申请人数相加 2,117",
+        "firstRoundZh": "截止：PL Dove 8 月 1 日、PL Deer 9 月 1 日、PL Quail 10 月 15 日、PL Feral Hog 11 月 1 日；立方加权",
+        "splitZh": "名额很少：Private Lands Either Sex 每处 2–6 个名额、去年每处 604–1,540 人申请；鸽猎（PLD）每处 30–40 个名额、去年每处 436–689 人",
+        "nonresidentZh": "同池；**每位成人 $10 申请费、中签不收许可费**",
+        "resetZh": "中签清零"
+      },
+      {
+        "speciesZh": "青少年专场（Youth Only：YAL、YEX、YFH、YDA、YDE、YDM、YJE、YTS）",
+        "speciesIds": [
+          "whitetail-deer",
+          "aoudad",
+          "wild-pig",
+          "javelina",
+          "wild-turkey",
+          "american-alligator"
+        ],
+        "choices": "青少年 8–16 岁，必须和 18 岁以上、不打猎的监护成人一起报；**每个青少年类别最多 3 份申请**。YDE 48 个猎次、去年申请人数相加 9,340",
+        "firstRoundZh": "各类别截止日不同（YDE 9 月 1 日、YDA / YDM / YJE 9 月 15 日、YEX / YFH / YTS 11 月 1 日）；立方加权",
+        "splitZh": "比成人类别好抽得多：例 Chaparral WMA 15 个名额 / 去年 827 人申请；Bastrop SP 16 个名额 / 去年 272 人申请",
+        "nonresidentZh": "同池；**青少年和监护成人都免申请费和许可费**",
+        "resetZh": "中签清零"
+      },
+      {
+        "speciesZh": "向导套餐（Guided Hunt Packages：EXX、GXX、SXX）",
+        "speciesIds": [
+          "oryx",
+          "scimitar-horned-oryx",
+          "aoudad",
+          "axis-deer"
+        ],
+        "choices": "只限成人（17 岁以上）；GXX 南非剑羚、SXX 弯角剑羚都在 Mason Mountain WMA（每份 1–2 人），EXX 外来动物在 Elephant Mountain WMA（单人）",
+        "firstRoundZh": "EXX 2026 年 8 月 1 日、GXX / SXX 11 月 1 日截止；GXX、SXX 立方加权；**EXX 不给积分**（「Loyalty Points will not be awarded due to varied availability of the species」）",
+        "splitZh": "例：南非剑羚 Mason Mountain WMA 2 个名额 / 去年 8,214 人申请；弯角剑羚 Mason Mountain WMA 2 个名额 / 去年 7,915 人申请；外来动物 Elephant Mountain WMA 1 个名额 / 去年 3,530 人申请",
+        "nonresidentZh": "同池；每位成人 $10 申请费，中签不收许可费",
+        "resetZh": "GXX、SXX 中签清零；EXX 没有分"
+      },
+      {
+        "speciesZh": "国家野生动物保护区（National Wildlife Refuge：NGE、NGA、NAD、NMD、NYD、NEX、NAE、NFH、NTS、NAL、NUG）",
+        "speciesIds": [
+          "whitetail-deer",
+          "nilgai",
+          "wild-pig",
+          "wild-turkey",
+          "american-alligator"
+        ],
+        "choices": "11 个类别，由保护区工作人员组织、按保护区规定；**打到的鹿用自己执照上的标签**（「Successful hunters will be required to use tags from their hunting license for harvested deer」）。NGE 15 个猎次、去年申请人数相加 13,996；NAD 14 个猎次、去年申请人数相加 11,685；NEX 5 个猎次、去年申请人数相加 26,337",
+        "firstRoundZh": "NAD / NUG 9 月 1 日、NGE 9 月 15 日、NGA / NYD 10 月 1 日、NEX / NAE / NMD 10 月 15 日、NAL / NFH / NTS 11 月 1 日截止；同样记忠诚积分，保护区那段原文没重复立方那句，FAQ 的立方说明是通用的",
+        "splitZh": "名额多的猎次相对好抽：例 Laguna Atascosa NWR 800 个名额 / 去年 2,352 人申请；Aransas NWR 300 个名额 / 去年 594 人申请；Laguna Atascosa NWR - Bahia Grande Unit 150 个名额 / 去年 4,371 人申请",
+        "nonresidentZh": "同池；每份 $3（青少年免），中签 $80 / $130（青少年免）；申请人至少 9 岁",
+        "resetZh": "中签清零"
+      },
+      {
+        "speciesZh": "E-Postcard Selection Hunts（17 个类别：鹿、弓猎鹿、野猪、捕食动物、鹌鹑、松鼠、水禽、火鸡等）",
+        "speciesIds": [
+          "whitetail-deer",
+          "wild-pig",
+          "coyote",
+          "tree-squirrel",
+          "ducks",
+          "wild-turkey",
+          "bobwhite-quail"
+        ],
+        "choices": "2026 年 8 月 15 日起开报，按类别 9 月 1 日–11 月 1 日截止；**17 岁以上要先买 APH**；每份多为 1–4 人",
+        "firstRoundZh": "**不记分、纯随机**（「These hunt categories do not accrue loyalty points」）",
+        "splitZh": "例：Big Lake Bottom WMA 12 个名额 / 去年 1,239 人申请；Caddo Lake WMA 8 个名额 / 去年 1,105 人申请",
+        "nonresidentZh": "同池；不收申请费和许可费，但要 APH（$48）和狩猎执照",
+        "resetZh": "没有积分"
+      },
+      {
+        "speciesZh": "美国林务局鹿许可（USFS Deer Permits：FSD、FSY、FBA、FBY）",
+        "speciesIds": [
+          "whitetail-deer"
+        ],
+        "choices": "Alabama Creek、Bannister、Caddo National Grasslands、Moore Plantation、Sam Houston National Forest 五个 WMA 一般季的无角鹿许可（Alabama Creek 另有有角鹿许可）；**每个类别只能报一份**、单人；许可邮寄",
+        "firstRoundZh": "2026 年 9 月 15 日截止；**不记分、纯随机**",
+        "splitZh": "例：Sam Houston National Forest WMA 510 个名额 / 去年 1,741 人申请；Alabama Creek WMA 65 个名额 / 去年 368 人申请",
+        "nonresidentZh": "同池；不收申请费和许可费，**17 岁以上要先买 APH**；进入要 eOSR 电子登记、收获要在 eOSR 上报",
+        "resetZh": "没有积分"
+      },
+      {
+        "speciesZh": "土地主许可（MLDP 标签、叉角羚许可、大角羊许可、核心县短吻鳄 CITES 标签）",
+        "speciesIds": [
+          "whitetail-deer",
+          "mule-deer",
+          "pronghorn",
+          "desert-bighorn-sheep",
+          "american-alligator"
+        ],
+        "choices": "不是猎人抽签：TPWD 按调查结果把许可或标签发给土地主（或其代理人），猎人向土地主租猎或买向导猎",
+        "firstRoundZh": "MLDP：Harvest Option 5 月 1 日–9 月 1 日报名、Conservation Option 4 月 2 日–6 月 15 日；叉角羚：土地主 7 月 1 日前申请，8 月中旬通知",
+        "splitZh": "叉角羚许可数按每年空中调查定（「Permit demand often exceeds the harvestable surplus」）；Panhandle 公叉角羚许可平均只用掉约 55%",
+        "nonresidentZh": "非居民用 MLDP 标签、叉角羚或大角羊许可都**只能持非居民 General 执照**（$315）",
+        "resetZh": "无积分"
+      },
+      {
+        "speciesZh": "Big Time Texas Hunts（买券抽奖，不是积分抽签）",
+        "speciesIds": [
+          "desert-bighorn-sheep",
+          "mule-deer",
+          "whitetail-deer",
+          "pronghorn",
+          "nilgai",
+          "oryx",
+          "scimitar-horned-oryx",
+          "american-alligator",
+          "javelina",
+          "wild-pig"
+        ],
+        "choices": "每张券 $9（网上）/ $10（代售点），**不限张数**；2026-27 套餐有 Texas Grand Slam（沙漠大角羊、白尾鹿、叉角羚、沙漠骡鹿）、Ultimate Mule Deer、Premium Buck、Nilgai Antelope Safari、Whitetail Bonanza（5 个中奖人）、Exotic Safari（南非剑羚或弯角剑羚）、Gator Hunt、Lone Star Javelina、Texas Wild Hog Adventure 等",
+        "firstRoundZh": "2026 年 10 月 15 日截止，截止后两周内通知中奖人，5 个工作日内认领，否则给候补",
+        "splitZh": "TPWD 不公布券数和中奖率",
+        "nonresidentZh": "不限居住地；17 岁以上买券，买券不需要执照，中了去打时要有效的得州执照；含向导、食宿和场内交通",
+        "resetZh": "没有积分；**2027 年的券 2027 年 5 月 15 日开卖**"
+      }
+    ],
+    "keyPointsZh": [
+      "**一般季不用抽签**：私人土地上的白尾鹿、骡鹿、火鸡、西貒、外来动物、野猪买执照就能打，难的是找地（土地主许可、租猎或向导）。",
+      "**非居民 General 执照 $315 已含全部鹿和火鸡标签**（白尾鹿 5、骡鹿 2、火鸡 4）；只打外来动物、西貒、野猪、小型猎物可以用 5 天执照 $48。",
+      "**公共土地两条路**：APH（$48）进 walk-in 猎区；或 Drawn Hunts 抽签（每份 $3 申请费，中签每位成人 $80 / $130）。",
+      "**积分立方、按类别算**：想打哪个类别就每年在那个类别报一份，分才涨；第 5 年 125 份机会、第 10 年 1,000 份。",
+      "**居民和非居民同池、无名额限制**，非居民没有额外劣势；E-Postcard 和 USFS 许可纯随机、17 岁以上要先买 APH。",
+      "**骡鹿抽签最难**：2026-27 年 8 个猎次，各猎次去年申请人数相加 43,084；叉角羚和沙漠大角羊基本只能靠土地主许可或 Big Time Texas Hunts。",
+      "**2027-28 年申请日期未公布**：往年 7 月 1 日开报，8 月 1 日起按类别分批截止；Big Time Texas Hunts 2027 年的券 5 月 15 日开卖。"
+    ]
+  },
+  "deadlines": [
+    {
+      "id": "tx-2027-north-deer-close",
+      "titleZh": "白尾鹿北区一般季、北区秋季火鸡结束",
+      "date": "2027-01-03",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey"
+      ],
+      "noteZh": "北区白尾鹿一般季 2026 年 11 月 7 日–2027 年 1 月 3 日；北区秋季火鸡同期。之后北区还有 1 月 4–17 日的前装枪季（90 个县）、特别晚季（只限无角和单枝角公鹿）和青少年专季。",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/white-tailed-deer"
+    },
+    {
+      "id": "tx-2027-south-deer-close",
+      "titleZh": "白尾鹿南区一般季、前装枪季、北区特别晚季结束；南区秋季火鸡结束",
+      "date": "2027-01-17",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey"
+      ],
+      "noteZh": "南区白尾鹿一般季 2026 年 11 月 7 日–2027 年 1 月 17 日；前装枪季、北区特别晚季、北区青少年专季 1 月 4–17 日。南区秋季火鸡 11 月 7 日–1 月 17 日。",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/white-tailed-deer"
+    },
+    {
+      "id": "tx-2027-south-late-close",
+      "titleZh": "白尾鹿南区特别晚季结束；野鸭季结束",
+      "date": "2027-01-31",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey",
+        "ducks",
+        "geese"
+      ],
+      "noteZh": "南区特别晚季 2027 年 1 月 18–31 日（只限无角和单枝角公鹿）；南区青少年秋季火鸡 1 月 18–31 日。野鸭三个区都到 1 月 31 日结束，东区暗色雁也到 1 月 31 日。",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/white-tailed-deer"
+    },
+    {
+      "id": "tx-2027-feb-close",
+      "titleZh": "西貒北区、鹌鹑、东德州松鼠冬季段结束；南端四县秋季火鸡结束",
+      "date": "2027-02-28",
+      "speciesIds": [
+        "javelina",
+        "bobwhite-quail",
+        "scaled-quail",
+        "gambels-quail",
+        "tree-squirrel",
+        "wild-turkey"
+      ],
+      "noteZh": "西貒北区 2026 年 10 月 1 日–2027 年 2 月 28 日（南区全年）；鹌鹑 11 月 1 日–2 月 28 日；东德州松鼠 10 月 1 日–2 月 28 日（5 月 1–31 日再开）；Brooks、Kenedy、Kleberg、Willacy 秋季火鸡到 2 月 28 日。",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/javelina"
+    },
+    {
+      "id": "tx-2027-spring-turkey-south",
+      "titleZh": "2027 南区春季火鸡开始（青少年专季 3 月 13–14 日）",
+      "date": "2027-03-20",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "南区春季 2027 年 3 月 20 日–5 月 2 日，南区青少年专季 3 月 13–14 日和 5 月 8–9 日。**全州每只火鸡都要 24 小时内上报**；禁止打无须母火鸡。",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/turkey"
+    },
+    {
+      "id": "tx-2027-alligator-noncore-open",
+      "titleZh": "非核心县短吻鳄季开始；单火鸡县春季开始",
+      "date": "2027-04-01",
+      "speciesIds": [
+        "american-alligator",
+        "wild-turkey"
+      ],
+      "noteZh": "非核心县短吻鳄 2027 年 4 月 1 日–6 月 30 日，每人每执照年度 1 条，只能在私人土地上，打到后 72 小时内寄 $21 换 CITES 标签。单火鸡县（One-Turkey Counties）春季 4 月 1–30 日，只限 1 只公火鸡。",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/alligator"
+    },
+    {
+      "id": "tx-2027-spring-turkey-north",
+      "titleZh": "2027 北区春季火鸡开始",
+      "date": "2027-04-03",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "北区春季 2027 年 4 月 3 日–5 月 16 日；北区青少年专季 3 月 27–28 日和 5 月 22–23 日。",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/turkey"
+    },
+    {
+      "id": "tx-2027-spring-turkey-east",
+      "titleZh": "2027 东区春季火鸡开始",
+      "date": "2027-04-22",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "东区 2027 年 4 月 22 日–5 月 14 日：只能用霰弹枪和合法弓具、禁止饵料；全年火鸡 4 只里东区最多 1 只。",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/turkey"
+    },
+    {
+      "id": "tx-2027-btth-open",
+      "titleZh": "Big Time Texas Hunts 2027 年抽奖券开卖",
+      "date": "2027-05-15",
+      "speciesIds": [
+        "desert-bighorn-sheep",
+        "mule-deer",
+        "whitetail-deer",
+        "pronghorn",
+        "nilgai",
+        "oryx",
+        "american-alligator"
+      ],
+      "noteZh": "「Big Time Texas Hunts entries will be available again starting May 15, 2027」；2026 年的截止日是 10 月 15 日，2027 年的截止日 TPWD 还没公布。",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/btth/"
+    },
+    {
+      "id": "tx-2027-spring-turkey-close",
+      "titleZh": "2027 北区春季火鸡结束",
+      "date": "2027-05-16",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "北区春季到 5 月 16 日（东区 5 月 14 日、南区 5 月 2 日）。",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/turkey"
+    },
+    {
+      "id": "tx-2027-drawn-open",
+      "titleZh": "2027-28 Drawn Hunts 开始申请（按往年，未公布）",
+      "date": "2027-07-01",
+      "speciesIds": [
+        "whitetail-deer",
+        "mule-deer",
+        "pronghorn",
+        "wild-turkey",
+        "javelina",
+        "wild-pig",
+        "american-alligator",
+        "aoudad",
+        "axis-deer",
+        "blackbuck",
+        "nilgai",
+        "sika-deer",
+        "fallow-deer",
+        "elk",
+        "oryx",
+        "scimitar-horned-oryx",
+        "sambar-deer"
+      ],
+      "noteZh": "「Applications can be submitted beginning July 1」，新目录同日上线；2027-28 年的具体日期 TPWD 还没公布。2026 年按类别在 8 月 1 日、8 月 15 日、9 月 1 日、9 月 15 日、10 月 1 日、10 月 15 日、11 月 1 日截止。叉角羚土地主许可也在 7 月 1 日前申请。",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/deadlines.phtml"
+    },
+    {
+      "id": "tx-2027-license-expire",
+      "titleZh": "2026-27 执照到期（2027-28 执照 8 月 15 日开卖）",
+      "date": "2027-08-31",
+      "speciesIds": [],
+      "noteZh": "「All hunting licenses are valid from date of purchase until August 31」；新年度执照 8 月 15 日开卖，9 月 1 日起生效。APH 也到 8 月 31 日。",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-licenses"
+    },
+    {
+      "id": "tx-2026-drawn-first",
+      "titleZh": "2026-27 Drawn Hunts 第一批截止（已过）",
+      "date": "2026-08-01",
+      "speciesIds": [
+        "american-alligator",
+        "mourning-dove",
+        "aoudad"
+      ],
+      "noteZh": "Alligator、Alligator Management、Guided Exotic、Private Lands Dove、Youth Alligator。8 月 15 日：Archery Deer、Archery Mule Deer、Javelina、Pronghorn、Private Lands Pronghorn。",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/deadlines.phtml"
+    },
+    {
+      "id": "tx-2026-drawn-gun-deer",
+      "titleZh": "2026-27 枪猎鹿、USFS 鹿许可截止（已过）",
+      "date": "2026-09-15",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "9 月 15 日：Gun Deer Antlerless/Spike、Either Sex、Management，NWR General Deer，Youth A/S、Management、Javelina，E-Postcard Deer / Multi-Species / Quail / Youth Deer，USFS 四个类别。9 月 1 日：NWR Archery Deer、NWR Upland、Private Lands Deer、Youth Gun Deer Either Sex 和几个 E-Postcard 类别。10 月 1 日：Mule Deer、NWR Deer A/S、NWR Youth Deer、E-Postcard Waterfowl。",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/deadlines.phtml"
+    },
+    {
+      "id": "tx-2026-btth-close",
+      "titleZh": "2026 Big Time Texas Hunts 截止（已过）",
+      "date": "2026-10-15",
+      "speciesIds": [
+        "desert-bighorn-sheep",
+        "mule-deer",
+        "whitetail-deer",
+        "pronghorn"
+      ],
+      "noteZh": "「Deadline for entering is 11:59 PM Central Standard Time (CST) the evening of October 15, 2026」；10 月 15 日也是 Exotic、Private Lands Quail、NWR Exotic / Archery Exotic / Muzzleloader 的抽签截止日。",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/btth/rules.phtml"
+    },
+    {
+      "id": "tx-2026-drawn-last",
+      "titleZh": "2026-27 Drawn Hunts 最后一批截止（已过）",
+      "date": "2026-11-01",
+      "speciesIds": [
+        "wild-pig",
+        "wild-turkey",
+        "oryx",
+        "scimitar-horned-oryx",
+        "american-alligator"
+      ],
+      "noteZh": "Feral Hog、Spring Turkey、Guided Gemsbok、Guided Scimitar-horned Oryx、Private Lands Feral Hog、NWR Alligator / Feral Hog / Spring Turkey、Youth Exotic / Feral Hog / Turkey 和几个 E-Postcard 类别。",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/deadlines.phtml"
+    }
+  ],
+  "rules": [
+    {
+      "id": "nonresident-licenses",
+      "titleZh": "非居民打什么要买什么",
+      "essential": true,
+      "summaryZh": "非居民打白尾鹿、骡鹿（含 MLDP 标签）、叉角羚、大角羊、短吻鳄、火鸡只能用非居民 General 狩猎执照（$315，已含鹿和火鸡标签）；外来动物、西貒、野猪、除火鸡外的猎鸟、小型猎物和毛皮动物可以用 5 天执照（$48）。",
+      "bodyZh": "TPWD Outdoor Annual「Hunting Licenses」2026-27：\n- **Non-resident General Hunting License（$315，item 105）**：「Valid to hunt any legal bird or animal (including deer)… If hunting white-tailed deer or mule deer including MLDP tags, pronghorn or bighorn sheep, this is the only valid license available to participate in those activities for non-residents.」短吻鳄页也写「Alligators may be taken under any resident hunting license or a non-resident general hunting license」。\n- **Non-resident Special 5-Day Small Game/Exotic（$48，item 157）**：连续 5 天；可打外来动物、除野火鸡外的所有猎鸟、nongame 动物、毛皮动物、松鼠、西貒，「not valid for white-tailed or mule deer including MLDP tags, alligator, pronghorn, or bighorn sheep」。高地猎鸟背书「May not be used to hunt wild turkey with a Non-resident Special 5-Day」。\n- **背书（居民非居民同价）**：弓猎 $7（弓猎专季；Collin、Dallas、Grayson、Rockwall 四县任何时候打鹿）、高地猎鸟 $7（火鸡、雉鸡、鹌鹑、小冠雉）、候鸟 $7；水禽另加联邦候鸟印花 $25 和 HIP（免费，**外州 HIP 无效**）；沙丘鹤另要 TPWD 发的免费联邦许可。17 岁以下（青少年执照 $7，居民非居民都能买）免州背书。\n- **公共猎区**：另加年度公共狩猎许可（APH）$48；Drawn Hunts 另付申请费和许可费。\n- 执照到 8 月 31 日，「purchase or obtain more than one license valid for the same hunting activity」违法；**终身执照、Super Combo 等套餐只卖给居民**。\n- 不要狩猎执照的例外：私人土地经土地主授权打野猪、打正在祸害牲畜的郊狼、持 Trapper 执照取毛皮动物（非居民 Trapper $315）。",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-licenses"
+    },
+    {
+      "id": "tags-on-license",
+      "titleZh": "标签在执照上：鹿 5 + 2、火鸡 4，打到马上标记",
+      "essential": true,
+      "summaryZh": "得州不卖单独的鹿 / 火鸡标签：狩猎执照上印着白尾鹿 #6–#10、骡鹿 #1、#14、火鸡 #2–#5 标签；打到后立刻剪出日期、填上牧场名和县并挂上，白尾鹿还要填执照背面的收获记录。",
+      "bodyZh": "TPWD「Tagging Deer」「Tagging Wild Turkey」：\n- **白尾鹿**：#6、#7 只限无角；#8、#9、#10 有角或无角，任何县的开放季都能用。「Be aware that if Tags #8, #9, and #10 are used on antlerless, you will no longer be allowed a buck that deer season.」\n- **骡鹿**：#1 只限 Brewster、Pecos、Terrell 三县弓猎专季的无角骡鹿；#14 任何县开放季的公骡鹿（以及这三县弓猎专季的无角）。「The mule deer tags on the hunting license are not mule deer permits」。\n- **火鸡**：#2–#4 用在限额 1 或 4 只的县（不能用在东区），#5 所有区都能用。全年火鸡合计 4 只，其中东区最多 1 只。\n- **怎么做**：打到后、开膛或移动之前，剪掉月份和日期（不能用笔涂），填好牧场名和县，立刻挂在动物身上；白尾鹿还要用墨水填执照背面的收获记录（有角限制县 13 英寸以上的公鹿要勾星号格）。骡鹿、MLDP 标签打的鹿、TPWD 抽签猎次和 Big Time Texas Hunts 打的鹿不用填收获记录。\n- **电子执照**：在 Texas Hunt & Fish App 里执行电子标签即可，执行电子标签也就完成了强制上报。只有纸质执照的人打鹿、火鸡时必须带纸质执照。\n- MLDP 牧场用土地主发的 MLDP 标签（不用执照上的）；国家保护区抽签打的鹿用自己执照上的标签。\n- 不能用别人的标签、不能一签多用、不能用错类型（例如骡鹿标签用在白尾鹿上）。头和身体分开时，执照标签跟肉走，野生动物资源文件（WRD）跟头走。",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/tagging-instructions/tagging-deer"
+    },
+    {
+      "id": "mandatory-reporting",
+      "titleZh": "强制收获上报：火鸡全州、白尾鹿 25 个县，24 小时内",
+      "essential": true,
+      "summaryZh": "所有野火鸡 24 小时内在 Texas Hunt & Fish 上报；白尾鹿在 Collin、Dallas、Grayson、Rockwall 四县有角无角都要报，另 21 个县无角鹿要报。",
+      "bodyZh": "- **火鸡**：「Mandatory harvest reporting within 24 hours of harvest is now required for all wild turkeys in all counties.」\n- **白尾鹿**（用执照标签打的，任何开放季）：「must be reported within 24 hours of harvest via the “Texas Hunt & Fish” mobile application or online version」。\n  - 有角和无角都要报：Collin、Dallas、Grayson、Rockwall。\n  - 只报无角：Austin、Bastrop、Caldwell、Colorado、Comal（I-35 以东）、De Witt、Fayette、Goliad（US 59 以北）、Gonzales、Guadalupe、Hays（I-35 以东）、Jackson（US 59 以北）、Karnes、Lavaca、Lee、Travis（I-35 以东）、Victoria（US 59 以北）、Waller、Washington、Wharton（US 59 以北）、Wilson。\n- 电子执照：执行电子标签就算上报。\n- 叉角羚：拿到许可的土地主「Harvest data submission is mandatory and due by October 31st」（经 LMA 网站，土地主负责）。USFS 猎区的鹿要在 eOSR 上报；抽签猎次按猎区要求登记。",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/white-tailed-deer"
+    },
+    {
+      "id": "private-land",
+      "titleZh": "私人土地是主体：土地主许可、租猎、MLDP",
+      "essential": true,
+      "summaryZh": "得州的一般季几乎都在私人土地上：要土地主许可（通常是付费租猎或向导猎），出租狩猎权的土地主要有 Hunting Lease License；MLDP 牧场由 TPWD 发标签给土地主，季节更长、不受全年限额。公共猎区合计约 100 万英亩。",
+      "bodyZh": "- **公共土地有限**：TPWD 公共狩猎计划「includes over a million acres located throughout Texas」（含 TPWD 自有地和从其他机构、林业公司、私人土地主租来的地）。其余猎场基本是私人土地，TPWD 没公布私人土地比例。\n- **要土地主许可**：外来动物「hunt an exotic without the landowner’s permission. (Class A misdemeanor)」；野猪、郊狼免执照的条件也是「on private property with landowner authorization」。越过地界开枪违法，除非两边都是你的或有土地主书面许可。\n- **租猎**：「Hunting Lease Licenses: Required of a landowner or landowner’s agent who leases hunting rights to another person on property they own or control for pay or other consideration. The license must be displayed on the property.」（土地主按面积买：499 英亩以下 $79、500–999 英亩 $147、1,000 英亩以上 $252）——付钱租猎时可以看这张执照是否挂在场地上。\n- **MLDP（Managed Lands Deer Program）**：土地主自愿参加 Harvest Option（5 月 1 日–9 月 1 日报名）或 Conservation Option（4 月 2 日–6 月 15 日），「able to take advantage of extended season lengths and liberalized harvest opportunities」；县页：「The landowner or designated agent are responsible for providing MLDP tags to the hunters on MLDP properties. All hunters using MLDP tags are required to possess a Resident or Non-resident General hunting license.」MLDP 牧场不受全年 5 头白尾鹿 / 2 头骡鹿的限额。\n- **叉角羚、大角羊、核心县短吻鳄**：许可或 CITES 标签都发给土地主或其代理人，猎人只能通过土地主（或少数公共抽签、Big Time Texas Hunts）。\n- **Private Lands 抽签**：TPWD 和合作土地主组织的抽签猎（$10 申请、无许可费），位置只告诉中签人。",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-licenses"
+    },
+    {
+      "id": "public-hunting-aph",
+      "titleZh": "公共猎区和年度公共狩猎许可（APH，$48）",
+      "essential": true,
+      "summaryZh": "17 岁以上在 TPWD 公共猎区打猎（含监护青少年的成人）都要 APH（$48，居民非居民同价），再加狩猎执照和背书；很多猎区要现场或电子登记（OSR / eOSR），持枪季要穿荧光橙。",
+      "bodyZh": "TPWD「Annual Public Hunting Permit」和 2026-27「What You Need to Know」：\n- APH 给：「Access to over 180 hunting areas, including wildlife management areas, state parks and approximately 120 dove and small game areas leased from private landowners」；「Youth under age 17 may access these areas for free with a permitted adult」。\n- 「All hunters age 17 and older and adult supervisors must possess an APH to hunt or supervise youth hunters.」APH 到 8 月 31 日；同时要狩猎执照和需要的背书。\n- **登记**：很多猎区要 On-Site Registration（OSR）或用 Texas Hunt & Fish App 做电子登记（eOSR）；所有 USFS 猎区必须 eOSR、鹿收获在 eOSR 上报。\n- **荧光橙**：公共猎区在允许用枪的时段，白天要穿至少 400 平方英寸荧光橙（含橙色帽子，前胸后背各至少 144 平方英寸）；打火鸡、候鸟的人等除外。私人土地的荧光橙要求本次没核实。\n- **饵料**：「Baiting is unlawful on most public property」；各猎区的合法猎物、方式和日期见地图手册（Map Booklet，2026-27 是最后一年印刷版）的 Legal Game 表。\n- **E-Postcard 抽签**（8 月 15 日起报，免费、不记分）和 **USFS 鹿许可**（免费、不记分）都要先有 APH；部分小型猎物和水禽猎区另有 $20 日许可（持 APH 免）。\n- 2025-26 年 TPWD 估计 43,334 人用过公共猎区（APH / LPU 持证人调查）。",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/annual_public_hunting/"
+    },
+    {
+      "id": "drawn-hunts",
+      "titleZh": "Drawn Hunts 怎么报",
+      "essential": true,
+      "summaryZh": "TPWD 网上抽签：7 月 1 日开报，按类别 8 月 1 日–11 月 1 日分批截止；同一类别每个猎区报一份、可报多个猎区；每位成人每份 $3（私人土地 / 向导 $10），中签后 $80 / $130 许可费、约 10 天内付；居民非居民同池。",
+      "bodyZh": "- **先建账户**：「it will be necessary for all applicants (adults and youth) to have an account in our database」；买过得州执照的通常已有客户号。组队时每个人都要先有账户，提交后不能改人。\n- **选猎次**：按类别或按猎区浏览 2026-2027 Drawn Hunt Catalog，每个猎次写明日期、限额、方式（compartment / 全区）、是否允许饵料、名额、每份人数、年龄要求和去年数据。\n- **份数**：「you can apply once at each area within a category」，可以在同一类别报多个猎区、也可以在同一猎区报不同类别；青少年类别最多 3 份。无效申请会被取消、申请费不退。\n- **费用**：申请费每位成人每份 $3（Private Lands、Guided $10；青少年专场免），不退；网上付款另收第三方手续费。中签后每位成人许可费 $80（2–3 天）/ $130（4–5 天）；Private Lands、Guided、Pronghorn 不收；17 岁以下不收。\n- **抽签后**：「Normally, the drawings will be held the next business day after the application deadline」；中签邮件通知，「Payment/Acceptance deadlines are normally 10 calendar days from the date of the drawing」。没付的名额进第二次抽签（同一批申请人里抽）；猎期前可能有现场 standby（打电话问猎区，通常第一天上午 10 点前到场）。\n- **不能换人**：中签人不能把许可给别人（青少年专场里不打猎的监护成人可以换）。TPWD 取消猎次会退许可费并恢复积分。\n- **年龄**：Special Permit 申请人至少 8 岁，17 岁以下要和 18 岁以上监护成人一起报；国家保护区至少 9 岁；Guided 只限成人。\n- 申请和付款在 TPWD 的执照 / 抽签系统里完成（drawn hunts 页的「Apply for Hunts」按钮）。",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/"
+    },
+    {
+      "id": "application-dates",
+      "titleZh": "申请时间（2027-28 年未公布）",
+      "summaryZh": "2026-27 年 7 月 1 日开报，按类别在 8 月 1 日、8 月 15 日、9 月 1 日、9 月 15 日、10 月 1 日、10 月 15 日、11 月 1 日截止（都已过）；2027-28 年的目录和日期 TPWD 还没公布。",
+      "bodyZh": "2026-27 年截止日（TPWD「Application Deadlines」）：\n- **8 月 1 日**：Alligator、Alligator Management、Guided Exotic、Private Lands Dove、Youth Alligator\n- **8 月 15 日**：Archery Deer、Archery Mule Deer、Javelina、Private Lands Pronghorn、Pronghorn\n- **9 月 1 日**：NWR Archery Deer、NWR Upland Game、Private Lands Deer（Antlerless/Spike、Either Sex）、Youth Gun Deer Either Sex、E-Postcard Archery Deer / Squirrel / Teal / Youth Archery Deer\n- **9 月 15 日**：Gun Deer（Antlerless/Spike、Either Sex、Management）、NWR General Deer、Youth Gun Deer Antlerless/Spike、Youth Management、Youth Javelina、E-Postcard Deer / Multi-Species / Quail / Youth Deer、USFS 四个类别\n- **10 月 1 日**：Mule Deer、NWR Deer Antlerless/Spike、NWR Youth Deer、E-Postcard Waterfowl\n- **10 月 15 日**：Exotic、Private Lands Quail、NWR Archery Exotic、NWR Exotic、NWR Muzzleloader Deer、E-Postcard Waterfowl/Pheasant\n- **11 月 1 日**：Feral Hog、Spring Turkey、Guided Gemsbok、Guided Scimitar-horned Oryx、Private Lands Feral Hog、NWR Alligator / Feral Hog / Spring Turkey、Youth Exotic / Feral Hog / Spring Turkey、E-Postcard Feral Hog / Hog-Predator / Furbearer-Predator / Predator / Turkey / Youth-Adult Hog / Youth-Adult Waterfowl\n- E-Postcard 从 8 月 15 日开报；截止日当晚 11:59 前都能交。\n**2027-28 年**：TPWD 还没公布；FAQ 写的是「Applications can be submitted beginning July 1」「A new online catalog of hunts will be available July 1」。",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/deadlines.phtml"
+    },
+    {
+      "id": "drawn-statistics",
+      "titleZh": "抽签统计怎么看",
+      "summaryZh": "类别页的「Last Year Applicants」是去年申请人数（TPWD 没说明是人数还是份数），名额 ÷ 申请人数是平均机会；积分立方后高分的人机会大得多。收获和成功率看 Drawn Hunts Statistics 的 Harvest Data CSV（2017-18 至 2025-26）。",
+      "bodyZh": "- **类别页**：每个猎次列「Permits Available」（今年名额，有多个时段的猎次可能是每个时段的名额）和「Last Year」三项——Applicants、Permits/Groups、Success Rate。部分猎次去年没有数据（新猎次或空白）。\n- **平均机会**：名额 ÷ 去年申请人数。因为是（积分 + 1）³ 加权，这只是平均值：积分多的人远高于平均，第一次报的人远低于平均。\n- **Harvest Data CSV**（「2012 to 2026 Hunts Harvest Data」页，CSV 有 2017-18 至 2025-26）：Season（结束年份）、Category、Area、Area Type、Period 起止日、是否取消、可猎面积、该时段名额、是否有 standby、到场的中签人数、standby 申请和入选人数、青少年人数、参与猎人数（不含不打猎的人）、成功猎人数和百分比、目标物种和非目标物种的公 / 母收获。2025-26 年的文件里没有 Private Lands、国家保护区、Guided、Pronghorn 和 USFS 猎次。\n- **没有申请历史**：TPWD 只公布「去年」申请人数，没有历年申请人数序列。",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/statistics.phtml"
+    },
+    {
+      "id": "big-time-texas-hunts",
+      "titleZh": "Big Time Texas Hunts（买券抽奖的高端猎）",
+      "summaryZh": "TPWD 的抽奖：每张券 $9（网上）/ $10，不限张数，17 岁以上就能买、不需要执照；奖品是含向导和食宿的套餐（Texas Grand Slam 含沙漠大角羊、叉角羚等）。2026 年 10 月 15 日截止，2027 年的券 5 月 15 日开卖。",
+      "bodyZh": "TPWD「Big Time Texas Hunts」和官方规则：\n- 「Must be 17 years of age or older to purchase entries. Hunt participants must be at least 8 years of age or older.」「Applicants may purchase as many entries and enter as often as they wish.」\n- 「It is not necessary to possess a Texas hunting license in order to purchase an entry … however, a winner will be required to have a valid license to hunt in Texas at the time of the hunt.」\n- 2026-27 套餐：**Texas Grand Slam**（「Hunt desert bighorn sheep, white-tailed deer, pronghorn and desert mule deer」，可带一名不打猎的同伴）、Ultimate Mule Deer（Panhandle 3–5 天）、Premium Buck（西德州）、Nilgai Antelope Safari、Whitetail Bonanza（5 个中奖人）、Exotic Safari（南非剑羚或弯角剑羚）、Gator Hunt（墨西哥湾沿岸的一个 WMA）、Lone Star Javelina、Texas Wild Hog Adventure 等；向导、食宿和场内交通都含。\n- 截止后两周内通知，中奖人 5 个工作日内认领，否则给候补；不能出售，经批准只能转给直系亲属或 8–16 岁青少年。TPWD 代付联邦税，但中奖人要按 IRS 规定申报。\n- 2026 年截止 10 月 15 日（已过）；「Big Time Texas Hunts entries will be available again starting May 15, 2027」。",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/btth/rules.phtml"
+    },
+    {
+      "id": "pronghorn",
+      "titleZh": "叉角羚：只凭土地主许可（和极少的抽签）",
+      "summaryZh": "2026 年 10 月 3–18 日，41 个县；只能凭 TPWD 发给土地主的许可打（许可免费），非居民只能用 General 执照；公共抽签只有 Rita Blanca National Grasslands（8 个名额）和 3 处 Panhandle 合作牧场。",
+      "bodyZh": "- 「The harvest of pronghorn is by permit only… Permits are issued to landowners or their agents in areas where there are huntable populations (Trans-Pecos, Permian Basin and Panhandle).」「It is the hunter’s responsibility to verify the permits are issued to the property where they are hunting.」\n- 土地主在上季结束到 7 月 1 日之间经 LMA 系统申请，许可按地块和每年空中调查结果分配，8 月中旬通知；「Permits are free」。猎人通过 TPWD 的 Pronghorn Lease List（8 月中下旬更新）找有许可的土地主。\n- Panhandle 公叉角羚许可「On average, permit usage for buck pronghorn in the Panhandle is about 55%」。\n- 公共抽签：Pronghorn（GAE，Rita Blanca National Grasslands，8 个名额）和 Private Lands Pronghorn（PLP），8 月 15 日截止，中签不收许可费。Big Time Texas Hunts 的 Texas Grand Slam 也含叉角羚。\n- 枪支不能用边缘火弹药（rimfire）。",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/pronghorn"
+    },
+    {
+      "id": "bighorn",
+      "titleZh": "沙漠大角羊：只凭许可",
+      "summaryZh": "只能凭许可打：多数发给土地主或其代理人，少量公共土地许可通过 Big Time Texas Hunts（Texas Grand Slam 等）和拍卖发放；2003 年 9 月 1 日以后得到的公羊头骨要经 TPWD 封记。",
+      "bodyZh": "- 「The harvest of desert bighorn sheep (DBS) is by permit only. Permits are issued to landowners or their agents. A limited number of permits are also available through “Big Time Texas Hunts”, and other public hunting opportunities.」\n- TPWD Trans-Pecos 页：得州有 11 个自由放养的大角羊群（1954 年起重新引入），2018 年观测 1,020 只、估计 1,500 只；公共土地许可「made available to the public through the public draw and the Big Time Texas Hunts drawing system (i.e. Public Bighorn Hunt and Texas Grand Slam)」，每年还捐一个公共土地许可给保护组织拍卖。2026-27 年 Drawn Hunts 目录里没有大角羊类别。\n- 「No person may possess a DBS ram skull obtained after Sept. 1, 2003, unless the skull has been plugged by TPWD」；野外捡到的头骨要 48 小时内通知 TPWD。\n- 非居民只能用 General 执照；不能用边缘火弹药。",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/desert-bighorn-sheep"
+    },
+    {
+      "id": "exotics-hogs",
+      "titleZh": "外来动物和野猪：私人土地全年、不限量",
+      "summaryZh": "外来动物（蛮羊、白斑鹿、马鹿、梅花鹿、黇鹿、欧洲马鹿、黑羚、蓝牛羚等所有非本地动物）在私人土地上没有季节、限额和方式限制，要狩猎执照和土地主许可；私人土地经土地主授权打野猪不用执照。",
+      "bodyZh": "- 「On private property, there are no required means and methods of take, state bag or possession limits, or closed seasons (hunting hours) on exotic animals」。「An exotic animal is any animal that is not indigenous to Texas, including but not limited to aoudad sheep, axis deer, elk, sika deer, fallow deer, red deer, and blackbuck and nilgai antelope.」\n- 违法：没有狩猎执照打外来动物（C 级轻罪）、在公路或公路用地上打、**没有土地主许可打**（A 级轻罪）、未经主人同意持有外来动物或尸体。很多外来动物在高围栏牧场里，是牧场的财产。\n- 非居民用 5 天执照（$48）就能打外来动物。公共土地上的外来动物只能通过 Drawn Hunts（Exotic、NWR Exotic、Guided 类别）。\n- **野猪**：「No hunting license is required to hunt feral hogs on private property with landowner authorization」，猎人教育要求照样适用；活猪运输和放生受得州动物卫生委员会（TAHC）管制。\n- **CWD 易感外来鹿**（马鹿、欧洲马鹿、梅花鹿、驼鹿、驯鹿）：TAHC 规定每处地产每个日历年要把成年死亡个体（含猎人打的）检测到 3 个有效结果——这是土地主的义务，但打这些动物时可能被要求留样。",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/nongame-and-other-species"
+    },
+    {
+      "id": "hunter-education",
+      "titleZh": "猎人教育",
+      "summaryZh": "1971 年 9 月 2 日及以后出生的人（含外州猎人）都要完成猎人教育，得州承认所有州和省的证书；打猎时随身带证明。17 岁以上没上过课的可以买一次 $10 的延期并在陪同下打猎。",
+      "bodyZh": "- 「Every hunter (including out-of-state hunters) born on or after Sept. 2, 1971, must successfully complete a Hunter Education Course. Proof of certification or deferral is required to be on your person while hunting」；买执照时不查。\n- 「Texas recognizes Hunter Education certificates from all other states and provinces. You will need to carry a proof of that certification on your person while hunting in Texas.」（TPWD 不能补发外州证书。）\n- 9 岁以下必须有人陪同；9–16 岁要上课或有人陪同；17 岁以上要上课，或买「Hunter Education Deferral」（$10，一生一次，到当年执照年度结束）并有人陪同。陪同人：17 岁以上、持得州执照、已通过猎人教育或豁免，在正常说话能听到的范围内。\n- 免上课：美国武装部队现役和光荣退伍人员；得州陆军 / 空军国民警卫队、Texas State Guard 现役或曾服役人员；现任或曾任的治安官（peace officer）。\n- **公共猎区更严**：「When hunting on public lands, youth under 17 are required to be under the immediate supervision of a duly permitted, authorized supervising adult, age 18 or older, who is licensed to hunt in Texas」；12 岁以下要在正常说话距离内，12–16 岁且有猎人教育证书的，监护成人只需在同一猎区单元内。",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/hunter-education"
+    },
+    {
+      "id": "cwd",
+      "titleZh": "CWD：全州胴体处理规定和自愿检测",
+      "summaryZh": "2026-27 年 TPWD 只列自愿 CWD 检测站；全州规定：白尾鹿和骡鹿（以及外州带入的 CWD 易感物种）离开猎场时，没用的部分要扔进商业垃圾、带回猎场或深埋，肉可以剔骨带走。",
+      "bodyZh": "- 「CWD is a fatal disease that has been discovered in white-tailed deer, mule deer, elk, and red deer in localized portions of Texas. TPWD offers voluntary CWD check stations for those hunters who wish to voluntarily test their harvest.」第一例 2012 年在西德州的野生骡鹿身上发现。检测免费，约两周出结果。\n- **胴体处理（全州）**：适用于在得州打的白尾鹿、骡鹿，以及「a CWD-susceptible species or parts of a CWD-susceptible species harvested outside of Texas」运离猎场的部分。可以在任何地方剔骨（肉只能是整块肌肉，不能绞、切片），多头鹿的肉分袋装；没用的部分「Disposed of in a commercial trash service, or Returned to the property where the animal was harvested, or Buried at least three feet below the ground」。交给商业屠宰或标本店的由他们处理。\n- **CWD 区的说法不一致**：Outdoor Annual 2026-27 的 CWD 页和检测站地图页只列「Voluntary CWD Check Stations」，没有列出区；但「After Killing a Deer」页仍写「In zones with mandatory testing, the intact, unfrozen head … must be presented at a TPWD-designated check station within 48 hours of harvest」，骡鹿页也提到「any CWD zone」。同一页还写「additional zones may be established without prior notice anywhere in the state upon discovery of CWD」——**出发前在 TPWD CWD 页确认有没有强制检测区**。\n- 外来易感物种（马鹿、欧洲马鹿、梅花鹿等）按 TAHC 规定检测（见「外来动物和野猪」）。\n- 带回加州的鹿科胴体还要遵守加州的进口规定。",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/cwd"
+    },
+    {
+      "id": "means-methods",
+      "titleZh": "猎法：饵料可用、不能用狗打鹿、不能用灯照猎物",
+      "summaryZh": "私人土地上可以用饵料（东区火鸡和候鸟除外，多数公共土地也禁止）；打白尾鹿、骡鹿、大角羊、叉角羚不能用边缘火弹药；不能用狗打鹿、不能用灯照射猎物、不能用无人机找猎物；不能越过地界开枪。",
+      "bodyZh": "TPWD「Means and Methods」2026-27：\n- **饵料**：可以给 game animals、nongame 和高地猎鸟下饵，「except for wild turkey in the East Zone and migratory game birds」；「Baiting is unlawful on most public property」。\n- 「Rimfire Ammunition (of any caliber) may not be used to hunt white-tailed deer, mule deer, desert bighorn sheep, or pronghorn.」\n- 合法弓具含复合弓、十字弓、长弓、反曲弓（前装枪专季不能用弓打鹿）；Collin、Dallas、Grayson、Rockwall 四县的弓猎专季只有上肢残障并随身带医生证明的人能用十字弓打鹿。打火鸡和松鼠以外的猎物要用宽头箭（broadhead）；箭长、箭重、宽头尺寸和机械宽头都没有限制。\n- 「use dogs to hunt deer in this state」违法；追踪受伤的鹿最多 2 条狗（Jasper、Newton、Sabine、San Augustine 县要牵绳）。可以用狗打猎鸟。\n- 不能用任何人工光照射 game animal 或鸟（「All hunters may use battery-powered scoping devices that project a light or dot only inside the scope or pin sight lights on archery equipment」）。\n- 不能用飞机或无人机打猎、找、驱赶或拍摄野生动物，「Use of drones to locate wounded animals is not permitted」。\n- 「knowingly discharge a firearm causing a projectile to cross a property line」违法，除非两边都是你的或有土地主书面许可。\n- 毛皮动物在私人土地上可以夜间用灯猎（「Furbearers may be hunted at night on private property with the aid of an artificial light」）。",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/general-regulations/means-and-methods"
+    },
+    {
+      "id": "deer-seasons",
+      "titleZh": "鹿：季节、分区和县限额",
+      "summaryZh": "白尾鹿 252 个县：弓猎专季 10 月 3 日–11 月 6 日，一般季北区 11 月 7 日–1 月 3 日、南区到 1 月 17 日；全年最多 5 头（有角最多 3 头），具体按县。骡鹿 74 个县，全年 2 头（有角最多 1 头）。",
+      "bodyZh": "- **白尾鹿**：弓猎专季 2026 年 10 月 3 日–11 月 6 日（要弓猎背书）；青少年 10 月 30 日–11 月 1 日（北区另 1 月 4–17 日）；一般季北区 11 月 7 日–2027 年 1 月 3 日、南区到 1 月 17 日；前装枪 1 月 4–17 日（90 个县）；特别晚季北区 1 月 4–17 日、南区 1 月 18–31 日（只限无角和单枝角公鹿）。\n- 「No person may exceed the annual bag limit of five white-tailed deer, no more than three of which may be bucks. The annual bag limit does not apply on MLDP properties.」各县限额、无角鹿日（doe days）和有角限制看县页；2026-27 年有 21 个县的无角鹿日从 4 天增加到 16 天。\n- **有角限制县**：限额 2 头公鹿，其中最多 1 头可以是两侧分叉且内宽 13 英寸以上，另一头必须至少一侧不分叉。\n- **骡鹿**：弓猎专季 Panhandle 10 月 3 日–11 月 20 日、Trans-Pecos 和 Brewster / Pecos / Terrell 10 月 3 日–11 月 26 日；一般季 Panhandle 11 月 21 日–12 月 6 日、Trans-Pecos 11 月 27 日–12 月 13 日（已过）。全年 2 头、有角最多 1 头；Panhandle 和南部平原的列出县加 Terrell 县有 20 英寸外宽限制（CWD 区内不适用）。\n- 有角鹿定义：角尖露出皮肤，或绒角超过 1 英寸；其余标签上都按无角算。",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/white-tailed-deer"
+    },
+    {
+      "id": "turkey",
+      "titleZh": "火鸡：分区、只打有胡须的、东区规定",
+      "summaryZh": "2026-27 年起禁止打无须母火鸡；秋季北区 11 月 7 日–1 月 3 日、南区到 1 月 17 日；2027 春季南区 3 月 20 日、北区 4 月 3 日、单火鸡县 4 月 1 日、东区 4 月 22 日开始；全年 4 只（东区最多 1 只），全州 24 小时内上报。",
+      "bodyZh": "- 要高地猎鸟背书（$7）；非居民必须用 General 执照（5 天执照不能打火鸡）。\n- 弓猎专季 2026 年 10 月 3 日–11 月 6 日；秋季北区 11 月 7 日–2027 年 1 月 3 日、南区到 1 月 17 日、Brooks / Kenedy / Kleberg / Willacy 到 2 月 28 日；青少年秋季 10 月 30 日–11 月 1 日，另北区 1 月 4–17 日、南区 1 月 18–31 日。\n- 2027 春季：南区 3 月 20 日–5 月 2 日、北区 4 月 3 日–5 月 16 日、单火鸡县 4 月 1–30 日（1 只公火鸡）、东区 4 月 22 日–5 月 14 日；青少年春季南区 3 月 13–14 日和 5 月 8–9 日、北区 3 月 27–28 日和 5 月 22–23 日。\n- 「The annual bag limit for turkey (all subspecies), in the aggregate for all counties, is four (4), only one of which may be from the East Zone.」「Harvest of unbearded hens is prohibited.」不能打栖木上的火鸡。\n- **东区**（Bowie、Fannin、Lamar、Red River 的 US 82 以北部分，Cass、Grayson、Jasper（Angelina National Forest 以外）、Marion、Nacogdoches、Newton、Polk、Sabine）：只能用霰弹枪和合法弓具，禁止饵料。\n- 新规：「Matagorda and Wharton counties now closed to Wild Turkey hunting」；但火鸡页的 Western One-Gobbler Zone 名单里仍列着 Matagorda 和 Wharton——以县页为准。",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/turkey"
+    },
+    {
+      "id": "alligator",
+      "titleZh": "短吻鳄：只在私人土地，要 CITES 标签",
+      "summaryZh": "核心 22 县 2026 年 9 月 10–30 日（标签发给土地主），其他县 2027 年 4 月 1 日–6 月 30 日每人每年 1 条；只能在私人土地上（可以从公共水域捕，但人和器具要在私人土地上）；非居民只能用 General 执照。",
+      "bodyZh": "- 「Alligators may be taken under any resident hunting license or a non-resident general hunting license.」CITES 标签在核心县和非核心县都要。\n- **核心县**（Angelina、Brazoria、Calhoun、Chambers、Galveston、Hardin、Jackson、Jasper、Jefferson、Liberty、Matagorda、Nacogdoches、Newton、Orange、Polk、Refugio、Sabine、San Augustine、San Jacinto、Trinity、Tyler、Victoria）：9 月 10–30 日；「no person may hunt an alligator without possessing a valid CITES tag on their person」，标签由 TPWD 实地评估后发给土地主，只能用在发标签的地产上。\n- **非核心县**：4 月 1 日–6 月 30 日，每人每执照年度 1 条，9 月季已经打过鳄鱼的地产不能再打；打到后挂 WRD，72 小时内寄报告和 $21 换 CITES 标签。\n- 「Alligators may only be taken on private property」；猎时为日出前半小时到日落；钩线要固定在私人土地上、至少 300 磅拉力、每天检查；只有非核心县的私人土地上才能用枪（不能用边缘火）射鳄鱼，任何县都可以用枪处决已经上钩的鳄鱼；禁止从公共水域用枪射鳄鱼。\n- 公共抽签：Alligator（WMA）、Youth Alligator、NWR Alligator 类别；TPWD 猎次说明写要出售的话另需 $126 皮张标签。从外州带短吻鳄（含蛋和部位）进得州要 $105 进口许可。",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/alligator"
+    },
+    {
+      "id": "furbearers-nongame",
+      "titleZh": "毛皮动物、nongame 动物和受保护物种",
+      "summaryZh": "毛皮动物用狩猎执照全年休闲猎取、不限量但不能卖（要卖须 Trapper 执照并在商业季）；郊狼、短尾猫、美洲狮等 nongame 动物在私人土地全年、不限量。黑熊、白鼻浣熊、森林响尾蛇、拟鳄龟、得州角蜥、得州陆龟等受保护，不能猎。",
+      "bodyZh": "- **毛皮动物**：「Badger, beaver, fox, mink, muskrat, nutria, opossum, otter, raccoon, ring-tailed cat, skunk and civet cat (spotted skunk)」；「Coyotes and Bobcats are not classed as fur-bearing animals」。休闲 9 月 1 日–8 月 31 日、不限量、不能卖；商业（Trapper 执照，居民 $19 / 非居民 $315）多数 11 月 1 日–3 月 31 日、河狸 10 月 1 日–5 月 31 日、海狸鼠全年。「Furbearers may be hunted at night on private property with the aid of an artificial light.」水獭要在 90 天内挂 TPWD 的 CITES 标签。\n- **nongame 动物**（犰狳、短尾猫、郊狼、鼯鼠、蛙、地松鼠、美洲狮、豪猪、草原犬鼠、兔、淡水龟等）：「A hunting license is required … There are no closed seasons, bag limits or possession limits; and, they may be hunted at any time by any lawful means or methods on private property.」\n- 限制：短尾猫皮张出售或运出州要挂 CITES 标签；**郊狼处于全州狂犬病检疫，禁止运输或出售活郊狼**；野生淡水龟每种最多持有 6 只、不能商业采集；不能持有菱斑龟（diamondback terrapin）；野外采集响尾蛇等出售要 nongame 许可。\n- **美洲狮**：「Mountain lions are classified as nongame animals; they are not protected and can be harvested at any time.」请把目击、猎获报给 (512) 389-4505。\n- **受保护**：「Black bears are listed as a state-threatened species by TPWD. They are protected and cannot be hunted or killed.」受威胁 / 濒危的 nongame 物种都不能猎（TPWD 名单含白鼻浣熊、豹猫、森林响尾蛇、拟鳄龟、得州角蜥、得州陆龟、得州靛蛇等）；所有本地鸟类除列明的不受保护种外都受保护。",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/nongame-and-other-species"
+    },
+    {
+      "id": "license-id",
+      "titleZh": "买执照：2026 年 8 月 3 日起要身份验证",
+      "summaryZh": "17 岁以上买执照要本人在场并出示有效身份证件（REAL ID 可以）；网上买要单独验证身份，外国居民不能网上买。网上每笔 $5 手续费，执照不退不换。",
+      "bodyZh": "- 「Effective August 3, 2026, each individual (age 17 and over) must be physically present and show valid proof of identification to obtain a recreational hunting or fishing license. An unexpired REAL ID from any U.S. State or Territory will satisfy the identification requirement… If purchasing online, each license holder will need to have their ID independently validated. Foreign residents are not eligible for online purchases.」\n- 约 1,700 个代售点、TPWD 总部和执法办公室能买；网上用 Visa、Discover、MasterCard，「A $5.00 administrative fee will be charged」；电子执照只能网上买，可以和 Texas Hunt & Fish App 同步、马上用。\n- 打猎时要带执照、背书和身份证件（驾照、身份证或护照）。需要挂标签的狩猎必须带纸质执照，除非买的是允许电子标签的电子执照。\n- 「License fees are not refundable, exchangeable or transferable.」",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/purchase-requirements"
+    },
+    {
+      "id": "residency",
+      "titleZh": "居民资格",
+      "summaryZh": "买执照前在得州连续住满 6 个月以上才算居民（另有现役军人及家属等例外）；非居民 17 岁以下买青少年执照按居民算。",
+      "bodyZh": "- 居民：「A person who has lived continuously in Texas for more than six months immediately before buying their license」、Kickapoo Traditional Tribe of Texas 成员，或在任何地方现役的美国军人及其家属。\n- 证明：得州公共安全部（DPS）至少 6 个月前签发的有效驾照或身份证，再加两份其他文件（房产税单、水电账单、选民登记等，要写名字和得州住址）；买执照时只看驾照或身份证。\n- 「Non-residents under 17 years of age are considered residents for the purchase of the youth hunting license (Item 169).」\n- 不符合以上条件的都按非居民买执照。",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/purchase-requirements"
+    },
+    {
+      "id": "transport-import",
+      "titleZh": "转交、运输和带进得州",
+      "summaryZh": "把要标签或有限额的猎物交给别人时附野生动物资源文件（WRD）；从外州带猎物进得州要有原猎地的有效执照或标签；外州带入的 CWD 易感物种要按全州胴体规定处理。",
+      "bodyZh": "- 「A person may give or receive any legally taken wildlife … if the resource is accompanied by a Wildlife Resource Document (WRD)」；火鸡的 WRD 要跟到最终加工完。\n- 「It is unlawful to import a wildlife or aquatic resource into this state or possess a resource taken outside this state unless the person possesses a valid hunting, fishing, or other applicable license, endorsement, tag, permit, or document for the state or country in which the resource was legally taken」，并能按要求出示驾照或身份证。\n- 鹿的标签要跟着肉到最终目的地、被分割为止；头和身体分开时按 Proof of Sex 规定保留性别证明。\n- 从墨西哥带入：有美国海关的证明即可。",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/general-regulations/transfer-of-wildlife"
+    },
+    {
+      "id": "screwworm",
+      "titleZh": "新大陆螺旋蝇（New World Screwworm）",
+      "summaryZh": "2026 年得州确认出现新大陆螺旋蝇；TPWD 请猎人用相机和打猎时留意野生动物，发现感染迹象立即报给当地 TPWD 生物学家。",
+      "bodyZh": "- TPWD 2026 年 10 月新闻稿：「New World Screwworm (NWS) was confirmed earlier this year in Texas and hunters are strongly encouraged to monitor wildlife by using trail cameras and while hunting this season. Any signs of a NWS infestation should be promptly reported to the local TPWD biologist」。\n- 更多信息见 TPWD 的 screwworm 页。",
+      "url": "https://tpwd.texas.gov/newsmedia/releases/?req=20261001b"
+    },
+    {
+      "id": "nonresident-tips",
+      "titleZh": "给非居民（加州）的提示",
+      "summaryZh": "最省事的是私人土地一般季（鹿、外来动物、野猪、火鸡），一张 $315 的 General 执照就有全部鹿和火鸡标签；公共土地靠 APH 和 Drawn Hunts 抽签，每年在想要的类别报一份攒立方积分。",
+      "bodyZh": "- **先算钱**：鹿 / 火鸡 = General 执照 $315（标签都在上面）+ 背书（弓猎 $7、火鸡 $7）；只打外来动物、野猪、西貒可以只买 5 天执照 $48。私人土地租猎或向导费另算。\n- **找地**：得州公共土地只有约 100 万英亩，私人土地要有土地主许可；付钱租猎时可以确认对方有 Hunting Lease License。MLDP 牧场季节更长。\n- **公共土地**：买 APH（$48）去 walk-in 猎区；同时每年 7 月开始在 Drawn Hunts 报（$3 / 份），同类别可报多个猎区、分数共用，积分立方增长——想抽骡鹿、外来动物、好的鹿猎次就要连续几年在同一类别报。E-Postcard 和 USFS 许可纯随机、免费（要 APH）。\n- **难抽的**：骡鹿枪猎、叉角羚、向导套餐（南非剑羚、弯角剑羚）每个名额都有几千人抢；大角羊基本只能靠 Big Time Texas Hunts 或土地主（券 $9，不限张数，2027 年 5 月 15 日开卖）。\n- **出发前**：带猎人教育证书（加州的有效）；2026 年 8 月 3 日起买执照要验证身份；打鹿和火鸡后立刻剪标签、火鸡全州 24 小时上报；确认当地有没有 CWD 强制检测区；带回加州按加州的胴体进口规定。",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-licenses"
+    }
+  ],
+  "sources": [
+    {
+      "label": "TPWD：Drawn Hunts（公共狩猎抽签系统首页）",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD：2026 - 2027 Drawn Hunt Catalog by Category（Special Permit、E-Postcard、USFS、National Wildlife Refuge 各类别；每个猎次的名额和去年申请人数）",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-categories.phtml",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD：Loyalty Points System（每季每类别申请得 1 分、提交时就加分、同类别各申请分数相同、中签清零、组队平均四舍五入、立方）",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/loyalty-points.phtml",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD：Drawn Hunts Fees（申请费 $3 / 私人土地和向导 $10、许可费 $80 / $130、青少年免）",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/fees.phtml",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD：Drawn Hunts FAQs（无居住地限制、7 月 1 日开报、每类别每猎区一份、青少年类别最多 3 份、积分不能买、付款约 10 天）",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/faqs.phtml",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD：Drawn Hunts Application Deadlines（2026-27 各类别截止日：8 月 1 日–11 月 1 日）",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/deadlines.phtml",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD：Drawn Hunts Age Requirements（Special Permit 至少 8 岁、国家保护区至少 9 岁、17 岁算成人、向导套餐只限成人）",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/age-requirements.phtml",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD：Secondary Draw and Standby Permits（第二次抽签、现场 standby 不影响积分）",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/secondary-draw-standby-permit.phtml",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD：Youth and Youth/Adult Hunts（青少年 8–16 岁、监护成人 18 岁以上）",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/youth.phtml",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD：If Drawn（中签后付费 / 接受许可、不能换人、取消猎次退费并恢复积分）",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/if-drawn.phtml",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD：Drawn Hunts Regulations（公共猎区规则、荧光橙）",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/regulations.phtml",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD：Drawn Hunts Statistics（2017-18 至 2025-26 每季 Harvest Data CSV）",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/statistics.phtml",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD：2025-26 Hunts Harvest Data（CSV：每个抽签猎次每个时段的名额、到场人数、参与猎人、成功猎人和收获）",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/statistics/2025-26-Harvest-Data.csv",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD：Drawn Hunt Catalog – Gun Mule Deer（MDG，2026-27 各猎次名额和去年申请人数）",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=MDG",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD：Drawn Hunt Catalog – Pronghorn（GAE，Rita Blanca National Grasslands）",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GAE",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD：Drawn Hunt Catalog – Guided Exotic Hunt Package（EXX：不给积分）",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=EXX",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD：Drawn Hunt Catalog – USFS Antlerless Deer Permit – Adult（FSD：要 APH、每类别一份）",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=FSD",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD Outdoor Annual：Hunting Licenses（2026-27：居民 $25、非居民 General $315、非居民 5 天 $48、青少年 $7、Trapper、出租狩猎权执照；执照到 8 月 31 日）",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-licenses",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD Outdoor Annual：Hunting Endorsements（弓猎、高地猎鸟、候鸟背书各 $7，联邦候鸟印花 $25，爬行和两栖动物背书 $10）",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-endorsements",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD Outdoor Annual：Hunting Permits & Certifications（HIP、沙丘鹤许可、叉角羚许可、年度公共狩猎许可 $48、日许可 $20、standby 许可）",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-permits-certifications",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD Outdoor Annual：Purchase Requirements（居民资格、2026 年 8 月 3 日起的身份验证、网上 $5 手续费、执照有效期）",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/purchase-requirements",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD Outdoor Annual：Super Combo & Combo License Packages（只限居民）",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/combination-hunting-fishing/super-combo-combo-license-packages",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD Outdoor Annual：Tagging Deer（执照上的白尾鹿 #6–#10、骡鹿 #1、#14 标签、收获记录、强制上报县）",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/tagging-instructions/tagging-deer",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD Outdoor Annual：Tagging Wild Turkey（火鸡 #2–#5 标签、全州强制上报）",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/tagging-instructions/tagging-turkey",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD Outdoor Annual：Digital Licenses and Tagging（Texas Hunt & Fish 电子标签）",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/tagging-instructions/digitaltags",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD Outdoor Annual：White-tailed Deer 2026-2027 Seasons & Regulations（各季日期、全年限额、强制上报、有角限制、特别晚季、CWD）",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/white-tailed-deer",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD Outdoor Annual：Mule Deer 2026-2027 Seasons & Regulations（Panhandle、Trans-Pecos、Brewster / Pecos / Terrell 季节，全年 2 头，20 英寸外宽限制）",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/mule-deer",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD Outdoor Annual：Pronghorn 2026-2027（只凭许可，2026 年 10 月 3–18 日，41 个县）",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/pronghorn",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD Outdoor Annual：Desert Bighorn Sheep 2026-2027（只凭许可，发给土地主；Big Time Texas Hunts；公羊头骨封记）",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/desert-bighorn-sheep",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD Outdoor Annual：Wild Turkey 2026-2027 Seasons & Regulations（秋季 / 春季分区日期、东区规定、全州强制上报、禁止打无须母火鸡）",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/turkey",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD Outdoor Annual：Javelina 2026-2027（北区 / 南区季节，每执照年度 2 头，99 个县）",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/javelina",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD Outdoor Annual：Alligator 2026-2027（核心县 9 月 10–30 日、非核心县 4 月 1 日–6 月 30 日、CITES 标签、只在私人土地）",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/alligator",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD Outdoor Annual：Nongame, Exotic, Endangered, Threatened & Protected Species（nongame 名单、外来动物定义、野猪和郊狼、美洲狮、黑熊受保护）",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/nongame-and-other-species",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD Outdoor Annual：Definitions: Fur-bearing Animals（毛皮动物名单；郊狼和短尾猫不算）",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/fur-bearing-animal-regulations/definitions",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD Outdoor Annual：Overview: Fur-bearing Animal Regulations（狩猎执照休闲猎取不限量、不能卖；水獭 CITES 标签；私人土地夜间可用灯）",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/fur-bearing-animal-regulations/general-regulations",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD Outdoor Annual：License Requirements: Fur-Bearing Animals（Trapper 执照居民 $19 / 非居民 $315）",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/fur-bearing-animal-regulations/license-requirements",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD Outdoor Annual：Means and Methods（饵料、边缘火、狗、灯光、无人机、越界射击、消音器、十字弓）",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/general-regulations/means-and-methods",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD Outdoor Annual：Hunter Education（1971 年 9 月 2 日及以后出生须完成、延期、军警豁免）",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/hunter-education",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD Hunter Education FAQ（得州承认所有州和省的猎人教育证书）",
+      "url": "https://tpwd.texas.gov/education/hunter-education/faq",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD Outdoor Annual：Chronic Wasting Disease（自愿检测站、全州胴体处理、外来易感物种）",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/cwd",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD Outdoor Annual：Statewide Carcass Disposal Restrictions（全州胴体处理；外州带入的 CWD 易感物种同样适用）",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/cwd/statewide-carcass-disposal-restrictions",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD Outdoor Annual：Exotic CWD-Susceptible Species（TAHC：每处地产每年 3 个有效检测）",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/cwd/exotic-cwd-susceptible-species",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD：Chronic Wasting Disease（2012 年首次在得州发现；自愿检测站；免费检测）",
+      "url": "https://tpwd.texas.gov/huntwild/wild/diseases/cwd/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD Outdoor Annual：After Killing a Deer or Pronghorn（标签、CWD 区强制检测条款、运输、强制上报）",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/general-regulations/after-killing-a-deer",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD Outdoor Annual：New This Year for Hunting（2026-27：21 个县无角鹿日 4 → 16 天、Matagorda 和 Wharton 关闭火鸡、禁止打无须母火鸡）",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/new-this-year-hunting",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD Outdoor Annual：Transfer & Importation of Wildlife（WRD、进口规定、短吻鳄进口许可 $105）",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/general-regulations/transfer-of-wildlife",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD Outdoor Annual：Kerr County 2026-2027（县页示例：白尾鹿限额、MLDP 标签要居民或非居民 General 执照、火鸡全年 4 只）",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/counties/kerr",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD：Annual Public Hunting Permit（$48，100 多万英亩、180 多个猎区、约 120 处鸽和小型猎物租地、17 岁以下免费随行）",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/annual_public_hunting/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD：Public Hunting – What You Need to Know（2026-27 公共猎区规则、OSR / eOSR、荧光橙、E-Postcard、USFS 许可、地图手册）",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/annual_public_hunting/need-to-know/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD：Public Hunting in Texas（100 多万英亩公共可进入土地）",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD：Big Time Texas Hunts（2026-27 套餐；2027 年的券 2027 年 5 月 15 日开卖）",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/btth/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD：Big Time Texas Hunts Official Rules（17 岁以上买券、$9 网上 / $10 代售点、不限张数、2026 年 10 月 15 日截止、5 个工作日内认领、不能转卖）",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/btth/rules.phtml",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD：Big Time Texas Hunts – How to Enter（买券不需要执照）",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/public/btth/howtoenter.phtml",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD：MLDP – Managed Lands Deer Program（Harvest Option / Conservation Option、经 LMA 系统申请、报名时间）",
+      "url": "https://tpwd.texas.gov/business/permits/land/wildlife_management/mldp/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD：Pronghorn Permits（只有土地主或土地经理能申请、7 月 1 日前、免费、Pronghorn Lease List）",
+      "url": "https://tpwd.texas.gov/huntwild/wild/game_management/pronghorn/permits.phtml",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD：Pronghorn Experimental Season Results（Panhandle 公叉角羚许可使用率约 55%）",
+      "url": "https://tpwd.texas.gov/huntwild/wild/game_management/pronghorn/results.phtml",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD：Trans-Pecos Desert Bighorn Sheep（11 个自由放养群、2018 年观测 1,020 只 / 估计 1,500 只、公共土地许可经抽签和 Big Time Texas Hunts 发放、每年一个拍卖许可）",
+      "url": "https://tpwd.texas.gov/landwater/land/habitats/trans_pecos/big_game/desertbighornsheep/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD：Harvest Surveys（2025-26 大型猎物、公共猎区使用、小型猎物收获估计）",
+      "url": "https://tpwd.texas.gov/huntwild/hunt/planning/harvest_surveys/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD 新闻稿「White-tailed Deer Harvest Numbers Expected to be Good for 2026-27 Hunting Season」（2026 年 10 月 1 日：白尾鹿约 564 万头、各生态区种群、5.5 岁以上公鹿平均 B&C 分、New World Screwworm）",
+      "url": "https://tpwd.texas.gov/newsmedia/releases/?req=20261001b",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD：Federal and State Listed Mammals in Texas（黑熊、白鼻浣熊等州受威胁）",
+      "url": "https://tpwd.texas.gov/huntwild/wild/wildlife_diversity/nongame/listed-species/mammals.phtml",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "TPWD：Federal and State Listed Amphibians and Reptiles in Texas（森林响尾蛇、拟鳄龟、得州角蜥、得州陆龟等）",
+      "url": "https://tpwd.texas.gov/huntwild/wild/wildlife_diversity/nongame/listed-species/amphibians-reptiles.phtml",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "verifiedAt": "2026-12-19"
+}

@@ -1664,7 +1664,9 @@ legend {
   color: var(--spruce);
   font-size: 13.5px;
   font-weight: 700;
-  white-space: nowrap;
+  /* Wrap long category labels (Texas lists category codes) instead of pushing the table wider than its card. */
+  min-width: 7em;
+  max-width: 14em;
 }
 .points-table td {
   font-size: 13.5px;

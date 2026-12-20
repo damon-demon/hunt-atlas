@@ -1,0 +1,2092 @@
+{
+  "mapNoteZh": "得克萨斯州的地图层按得克萨斯州公园与野生动物局（TPWD）《Outdoor Annual》2026–2027 年度狩猎规定画出，共 13 层：县界（254 个县，按县规定的季节和限额以及私人土地抽签都用这一层）；野鸭分区（High Plains Mallard Management Unit、North Zone、South Zone）、雁类分区（Western Zone、Eastern Zone）、鸽类分区（North、Central、South，2026–27 年度没有 Special South Zone）、沙丘鹤分区（Zone A、B、C）；白尾鹿 North / South Zone、骡鹿三个季节区、领西猯（javelina）Northern / Southern、短吻鳄 core / non-core 县、雉鸡开放县、春季火鸡和秋季火鸡分区；以及抽签狩猎地点（每个 TPWD 公共土地抽签地点一个区）。水禽、鸽类和沙丘鹤的分区线按 TPWD 规定里的文字描述（与美国鱼类及野生动物管理局 USFWS 的联邦狩猎框架一致），沿美国人口普查局 TIGER/Line 2025 的公路线画出；其余分区用 TIGER 县界按 TPWD 每个县的规定页拼出，规定页里按公路切开的县（例如 US 90 以南、I-35 以西、US 82 以北）沿同样的公路线切开。每个县都和它的县规定页核对过。沙丘鹤 Zone C 只画开放的部分，两个禁猎区不画：一个在东部和北部（US 81、US 287、I-35W、I-35 到奥斯汀的 US 290，再沿 US 290、休斯敦 610 环路和 I-45 到加尔维斯顿），一个在 Corpus Christi 到 Port Lavaca 的海湾地区（这一段的水道用美国陆军工程兵团公开的航道中心线）。规定只说到海边为止，近海水面按线的延长线划分。有几处 TPWD 县规定页和分区文字不完全一致，地图按文字画：Falls 县县页写 Zone B，但按文字几乎全县都在禁猎区；Galveston 县 I-45 以东按文字是禁猎区；Calhoun 县县页只开放 US 87 和 SH 35 以北，按文字 Lavaca 湾和航道以东也开放。白尾鹿、火鸡等的季节以县页为准，去之前请再看一下县页。抽签狩猎地点画了 122 个，边界来自 TPWD 公开的野生动物管理区（WMA）和州立公园边界、USFWS 2026–27 年度保护区狩猎单元，以及美国地质调查局 PAD-US 4.1（州有林、国家草原、Granger 湖工程兵团土地、Potter 县的联邦土地管理局 Cross Bar 地块、Lufkin 市的 Kurth 湖）。国家野生动物保护区（NWR）画的是 USFWS 标为可以打猎的狩猎单元；Granger PHL 画的是工程兵团在 Granger 湖的全部土地（包括湖面），TPWD 没有单独公布打猎区的边界。私人土地抽签（各县的牧场等）不在这一层，用县界层。没有画的只有 Pedernales Falls SP Annex（州立公园的附属地块）：公开的州立公园边界和 PAD-US 都没有它单独的边界，宁可不画也不用近似边界代替。鹌鹑、小水鸭、秧鸡、沙锥、丘鹬、松鼠等全州同一季节，没有分区图层。",
+  "center": [
+    31.2,
+    -99.3
+  ],
+  "zoom": 6,
+  "layers": [
+    {
+      "layer": "counties",
+      "nameZh": "县界（Counties，按县规定的季节、限额和私人土地抽签）",
+      "file": "counties.geojson",
+      "source": {
+        "label": "U.S. Census Bureau TIGER/Line Shapefiles 2025, Texas county subdivisions (dissolved to the 254 counties)",
+        "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUSUB/",
+        "accessed": "2026-12-19"
+      },
+      "sources": [],
+      "zones": [
+        {
+          "zoneId": "anderson",
+          "name": "Anderson County"
+        },
+        {
+          "zoneId": "andrews",
+          "name": "Andrews County"
+        },
+        {
+          "zoneId": "angelina",
+          "name": "Angelina County"
+        },
+        {
+          "zoneId": "aransas",
+          "name": "Aransas County"
+        },
+        {
+          "zoneId": "archer",
+          "name": "Archer County"
+        },
+        {
+          "zoneId": "armstrong",
+          "name": "Armstrong County"
+        },
+        {
+          "zoneId": "atascosa",
+          "name": "Atascosa County"
+        },
+        {
+          "zoneId": "austin",
+          "name": "Austin County"
+        },
+        {
+          "zoneId": "bailey",
+          "name": "Bailey County"
+        },
+        {
+          "zoneId": "bandera",
+          "name": "Bandera County"
+        },
+        {
+          "zoneId": "bastrop",
+          "name": "Bastrop County"
+        },
+        {
+          "zoneId": "baylor",
+          "name": "Baylor County"
+        },
+        {
+          "zoneId": "bee",
+          "name": "Bee County"
+        },
+        {
+          "zoneId": "bell",
+          "name": "Bell County"
+        },
+        {
+          "zoneId": "bexar",
+          "name": "Bexar County"
+        },
+        {
+          "zoneId": "blanco",
+          "name": "Blanco County"
+        },
+        {
+          "zoneId": "borden",
+          "name": "Borden County"
+        },
+        {
+          "zoneId": "bosque",
+          "name": "Bosque County"
+        },
+        {
+          "zoneId": "bowie",
+          "name": "Bowie County"
+        },
+        {
+          "zoneId": "brazoria",
+          "name": "Brazoria County"
+        },
+        {
+          "zoneId": "brazos",
+          "name": "Brazos County"
+        },
+        {
+          "zoneId": "brewster",
+          "name": "Brewster County"
+        },
+        {
+          "zoneId": "briscoe",
+          "name": "Briscoe County"
+        },
+        {
+          "zoneId": "brooks",
+          "name": "Brooks County"
+        },
+        {
+          "zoneId": "brown",
+          "name": "Brown County"
+        },
+        {
+          "zoneId": "burleson",
+          "name": "Burleson County"
+        },
+        {
+          "zoneId": "burnet",
+          "name": "Burnet County"
+        },
+        {
+          "zoneId": "caldwell",
+          "name": "Caldwell County"
+        },
+        {
+          "zoneId": "calhoun",
+          "name": "Calhoun County"
+        },
+        {
+          "zoneId": "callahan",
+          "name": "Callahan County"
+        },
+        {
+          "zoneId": "cameron",
+          "name": "Cameron County"
+        },
+        {
+          "zoneId": "camp",
+          "name": "Camp County"
+        },
+        {
+          "zoneId": "carson",
+          "name": "Carson County"
+        },
+        {
+          "zoneId": "cass",
+          "name": "Cass County"
+        },
+        {
+          "zoneId": "castro",
+          "name": "Castro County"
+        },
+        {
+          "zoneId": "chambers",
+          "name": "Chambers County"
+        },
+        {
+          "zoneId": "cherokee",
+          "name": "Cherokee County"
+        },
+        {
+          "zoneId": "childress",
+          "name": "Childress County"
+        },
+        {
+          "zoneId": "clay",
+          "name": "Clay County"
+        },
+        {
+          "zoneId": "cochran",
+          "name": "Cochran County"
+        },
+        {
+          "zoneId": "coke",
+          "name": "Coke County"
+        },
+        {
+          "zoneId": "coleman",
+          "name": "Coleman County"
+        },
+        {
+          "zoneId": "collin",
+          "name": "Collin County"
+        },
+        {
+          "zoneId": "collingsworth",
+          "name": "Collingsworth County"
+        },
+        {
+          "zoneId": "colorado",
+          "name": "Colorado County"
+        },
+        {
+          "zoneId": "comal",
+          "name": "Comal County"
+        },
+        {
+          "zoneId": "comanche",
+          "name": "Comanche County"
+        },
+        {
+          "zoneId": "concho",
+          "name": "Concho County"
+        },
+        {
+          "zoneId": "cooke",
+          "name": "Cooke County"
+        },
+        {
+          "zoneId": "coryell",
+          "name": "Coryell County"
+        },
+        {
+          "zoneId": "cottle",
+          "name": "Cottle County"
+        },
+        {
+          "zoneId": "crane",
+          "name": "Crane County"
+        },
+        {
+          "zoneId": "crockett",
+          "name": "Crockett County"
+        },
+        {
+          "zoneId": "crosby",
+          "name": "Crosby County"
+        },
+        {
+          "zoneId": "culberson",
+          "name": "Culberson County"
+        },
+        {
+          "zoneId": "dallam",
+          "name": "Dallam County"
+        },
+        {
+          "zoneId": "dallas",
+          "name": "Dallas County"
+        },
+        {
+          "zoneId": "dawson",
+          "name": "Dawson County"
+        },
+        {
+          "zoneId": "de-witt",
+          "name": "DeWitt County"
+        },
+        {
+          "zoneId": "deaf-smith",
+          "name": "Deaf Smith County"
+        },
+        {
+          "zoneId": "delta",
+          "name": "Delta County"
+        },
+        {
+          "zoneId": "denton",
+          "name": "Denton County"
+        },
+        {
+          "zoneId": "dickens",
+          "name": "Dickens County"
+        },
+        {
+          "zoneId": "dimmit",
+          "name": "Dimmit County"
+        },
+        {
+          "zoneId": "donley",
+          "name": "Donley County"
+        },
+        {
+          "zoneId": "duval",
+          "name": "Duval County"
+        },
+        {
+          "zoneId": "eastland",
+          "name": "Eastland County"
+        },
+        {
+          "zoneId": "ector",
+          "name": "Ector County"
+        },
+        {
+          "zoneId": "edwards",
+          "name": "Edwards County"
+        },
+        {
+          "zoneId": "el-paso",
+          "name": "El Paso County"
+        },
+        {
+          "zoneId": "ellis",
+          "name": "Ellis County"
+        },
+        {
+          "zoneId": "erath",
+          "name": "Erath County"
+        },
+        {
+          "zoneId": "falls",
+          "name": "Falls County"
+        },
+        {
+          "zoneId": "fannin",
+          "name": "Fannin County"
+        },
+        {
+          "zoneId": "fayette",
+          "name": "Fayette County"
+        },
+        {
+          "zoneId": "fisher",
+          "name": "Fisher County"
+        },
+        {
+          "zoneId": "floyd",
+          "name": "Floyd County"
+        },
+        {
+          "zoneId": "foard",
+          "name": "Foard County"
+        },
+        {
+          "zoneId": "fort-bend",
+          "name": "Fort Bend County"
+        },
+        {
+          "zoneId": "franklin",
+          "name": "Franklin County"
+        },
+        {
+          "zoneId": "freestone",
+          "name": "Freestone County"
+        },
+        {
+          "zoneId": "frio",
+          "name": "Frio County"
+        },
+        {
+          "zoneId": "gaines",
+          "name": "Gaines County"
+        },
+        {
+          "zoneId": "galveston",
+          "name": "Galveston County"
+        },
+        {
+          "zoneId": "garza",
+          "name": "Garza County"
+        },
+        {
+          "zoneId": "gillespie",
+          "name": "Gillespie County"
+        },
+        {
+          "zoneId": "glasscock",
+          "name": "Glasscock County"
+        },
+        {
+          "zoneId": "goliad",
+          "name": "Goliad County"
+        },
+        {
+          "zoneId": "gonzales",
+          "name": "Gonzales County"
+        },
+        {
+          "zoneId": "gray",
+          "name": "Gray County"
+        },
+        {
+          "zoneId": "grayson",
+          "name": "Grayson County"
+        },
+        {
+          "zoneId": "gregg",
+          "name": "Gregg County"
+        },
+        {
+          "zoneId": "grimes",
+          "name": "Grimes County"
+        },
+        {
+          "zoneId": "guadalupe",
+          "name": "Guadalupe County"
+        },
+        {
+          "zoneId": "hale",
+          "name": "Hale County"
+        },
+        {
+          "zoneId": "hall",
+          "name": "Hall County"
+        },
+        {
+          "zoneId": "hamilton",
+          "name": "Hamilton County"
+        },
+        {
+          "zoneId": "hansford",
+          "name": "Hansford County"
+        },
+        {
+          "zoneId": "hardeman",
+          "name": "Hardeman County"
+        },
+        {
+          "zoneId": "hardin",
+          "name": "Hardin County"
+        },
+        {
+          "zoneId": "harris",
+          "name": "Harris County"
+        },
+        {
+          "zoneId": "harrison",
+          "name": "Harrison County"
+        },
+        {
+          "zoneId": "hartley",
+          "name": "Hartley County"
+        },
+        {
+          "zoneId": "haskell",
+          "name": "Haskell County"
+        },
+        {
+          "zoneId": "hays",
+          "name": "Hays County"
+        },
+        {
+          "zoneId": "hemphill",
+          "name": "Hemphill County"
+        },
+        {
+          "zoneId": "henderson",
+          "name": "Henderson County"
+        },
+        {
+          "zoneId": "hidalgo",
+          "name": "Hidalgo County"
+        },
+        {
+          "zoneId": "hill",
+          "name": "Hill County"
+        },
+        {
+          "zoneId": "hockley",
+          "name": "Hockley County"
+        },
+        {
+          "zoneId": "hood",
+          "name": "Hood County"
+        },
+        {
+          "zoneId": "hopkins",
+          "name": "Hopkins County"
+        },
+        {
+          "zoneId": "houston",
+          "name": "Houston County"
+        },
+        {
+          "zoneId": "howard",
+          "name": "Howard County"
+        },
+        {
+          "zoneId": "hudspeth",
+          "name": "Hudspeth County"
+        },
+        {
+          "zoneId": "hunt",
+          "name": "Hunt County"
+        },
+        {
+          "zoneId": "hutchinson",
+          "name": "Hutchinson County"
+        },
+        {
+          "zoneId": "irion",
+          "name": "Irion County"
+        },
+        {
+          "zoneId": "jack",
+          "name": "Jack County"
+        },
+        {
+          "zoneId": "jackson",
+          "name": "Jackson County"
+        },
+        {
+          "zoneId": "jasper",
+          "name": "Jasper County"
+        },
+        {
+          "zoneId": "jeff-davis",
+          "name": "Jeff Davis County"
+        },
+        {
+          "zoneId": "jefferson",
+          "name": "Jefferson County"
+        },
+        {
+          "zoneId": "jim-hogg",
+          "name": "Jim Hogg County"
+        },
+        {
+          "zoneId": "jim-wells",
+          "name": "Jim Wells County"
+        },
+        {
+          "zoneId": "johnson",
+          "name": "Johnson County"
+        },
+        {
+          "zoneId": "jones",
+          "name": "Jones County"
+        },
+        {
+          "zoneId": "karnes",
+          "name": "Karnes County"
+        },
+        {
+          "zoneId": "kaufman",
+          "name": "Kaufman County"
+        },
+        {
+          "zoneId": "kendall",
+          "name": "Kendall County"
+        },
+        {
+          "zoneId": "kenedy",
+          "name": "Kenedy County"
+        },
+        {
+          "zoneId": "kent",
+          "name": "Kent County"
+        },
+        {
+          "zoneId": "kerr",
+          "name": "Kerr County"
+        },
+        {
+          "zoneId": "kimble",
+          "name": "Kimble County"
+        },
+        {
+          "zoneId": "king",
+          "name": "King County"
+        },
+        {
+          "zoneId": "kinney",
+          "name": "Kinney County"
+        },
+        {
+          "zoneId": "kleberg",
+          "name": "Kleberg County"
+        },
+        {
+          "zoneId": "knox",
+          "name": "Knox County"
+        },
+        {
+          "zoneId": "la-salle",
+          "name": "La Salle County"
+        },
+        {
+          "zoneId": "lamar",
+          "name": "Lamar County"
+        },
+        {
+          "zoneId": "lamb",
+          "name": "Lamb County"
+        },
+        {
+          "zoneId": "lampasas",
+          "name": "Lampasas County"
+        },
+        {
+          "zoneId": "lavaca",
+          "name": "Lavaca County"
+        },
+        {
+          "zoneId": "lee",
+          "name": "Lee County"
+        },
+        {
+          "zoneId": "leon",
+          "name": "Leon County"
+        },
+        {
+          "zoneId": "liberty",
+          "name": "Liberty County"
+        },
+        {
+          "zoneId": "limestone",
+          "name": "Limestone County"
+        },
+        {
+          "zoneId": "lipscomb",
+          "name": "Lipscomb County"
+        },
+        {
+          "zoneId": "live-oak",
+          "name": "Live Oak County"
+        },
+        {
+          "zoneId": "llano",
+          "name": "Llano County"
+        },
+        {
+          "zoneId": "loving",
+          "name": "Loving County"
+        },
+        {
+          "zoneId": "lubbock",
+          "name": "Lubbock County"
+        },
+        {
+          "zoneId": "lynn",
+          "name": "Lynn County"
+        },
+        {
+          "zoneId": "madison",
+          "name": "Madison County"
+        },
+        {
+          "zoneId": "marion",
+          "name": "Marion County"
+        },
+        {
+          "zoneId": "martin",
+          "name": "Martin County"
+        },
+        {
+          "zoneId": "mason",
+          "name": "Mason County"
+        },
+        {
+          "zoneId": "matagorda",
+          "name": "Matagorda County"
+        },
+        {
+          "zoneId": "maverick",
+          "name": "Maverick County"
+        },
+        {
+          "zoneId": "mcculloch",
+          "name": "McCulloch County"
+        },
+        {
+          "zoneId": "mclennan",
+          "name": "McLennan County"
+        },
+        {
+          "zoneId": "mcmullen",
+          "name": "McMullen County"
+        },
+        {
+          "zoneId": "medina",
+          "name": "Medina County"
+        },
+        {
+          "zoneId": "menard",
+          "name": "Menard County"
+        },
+        {
+          "zoneId": "midland",
+          "name": "Midland County"
+        },
+        {
+          "zoneId": "milam",
+          "name": "Milam County"
+        },
+        {
+          "zoneId": "mills",
+          "name": "Mills County"
+        },
+        {
+          "zoneId": "mitchell",
+          "name": "Mitchell County"
+        },
+        {
+          "zoneId": "montague",
+          "name": "Montague County"
+        },
+        {
+          "zoneId": "montgomery",
+          "name": "Montgomery County"
+        },
+        {
+          "zoneId": "moore",
+          "name": "Moore County"
+        },
+        {
+          "zoneId": "morris",
+          "name": "Morris County"
+        },
+        {
+          "zoneId": "motley",
+          "name": "Motley County"
+        },
+        {
+          "zoneId": "nacogdoches",
+          "name": "Nacogdoches County"
+        },
+        {
+          "zoneId": "navarro",
+          "name": "Navarro County"
+        },
+        {
+          "zoneId": "newton",
+          "name": "Newton County"
+        },
+        {
+          "zoneId": "nolan",
+          "name": "Nolan County"
+        },
+        {
+          "zoneId": "nueces",
+          "name": "Nueces County"
+        },
+        {
+          "zoneId": "ochiltree",
+          "name": "Ochiltree County"
+        },
+        {
+          "zoneId": "oldham",
+          "name": "Oldham County"
+        },
+        {
+          "zoneId": "orange",
+          "name": "Orange County"
+        },
+        {
+          "zoneId": "palo-pinto",
+          "name": "Palo Pinto County"
+        },
+        {
+          "zoneId": "panola",
+          "name": "Panola County"
+        },
+        {
+          "zoneId": "parker",
+          "name": "Parker County"
+        },
+        {
+          "zoneId": "parmer",
+          "name": "Parmer County"
+        },
+        {
+          "zoneId": "pecos",
+          "name": "Pecos County"
+        },
+        {
+          "zoneId": "polk",
+          "name": "Polk County"
+        },
+        {
+          "zoneId": "potter",
+          "name": "Potter County"
+        },
+        {
+          "zoneId": "presidio",
+          "name": "Presidio County"
+        },
+        {
+          "zoneId": "rains",
+          "name": "Rains County"
+        },
+        {
+          "zoneId": "randall",
+          "name": "Randall County"
+        },
+        {
+          "zoneId": "reagan",
+          "name": "Reagan County"
+        },
+        {
+          "zoneId": "real",
+          "name": "Real County"
+        },
+        {
+          "zoneId": "red-river",
+          "name": "Red River County"
+        },
+        {
+          "zoneId": "reeves",
+          "name": "Reeves County"
+        },
+        {
+          "zoneId": "refugio",
+          "name": "Refugio County"
+        },
+        {
+          "zoneId": "roberts",
+          "name": "Roberts County"
+        },
+        {
+          "zoneId": "robertson",
+          "name": "Robertson County"
+        },
+        {
+          "zoneId": "rockwall",
+          "name": "Rockwall County"
+        },
+        {
+          "zoneId": "runnels",
+          "name": "Runnels County"
+        },
+        {
+          "zoneId": "rusk",
+          "name": "Rusk County"
+        },
+        {
+          "zoneId": "sabine",
+          "name": "Sabine County"
+        },
+        {
+          "zoneId": "san-augustine",
+          "name": "San Augustine County"
+        },
+        {
+          "zoneId": "san-jacinto",
+          "name": "San Jacinto County"
+        },
+        {
+          "zoneId": "san-patricio",
+          "name": "San Patricio County"
+        },
+        {
+          "zoneId": "san-saba",
+          "name": "San Saba County"
+        },
+        {
+          "zoneId": "schleicher",
+          "name": "Schleicher County"
+        },
+        {
+          "zoneId": "scurry",
+          "name": "Scurry County"
+        },
+        {
+          "zoneId": "shackelford",
+          "name": "Shackelford County"
+        },
+        {
+          "zoneId": "shelby",
+          "name": "Shelby County"
+        },
+        {
+          "zoneId": "sherman",
+          "name": "Sherman County"
+        },
+        {
+          "zoneId": "smith",
+          "name": "Smith County"
+        },
+        {
+          "zoneId": "somervell",
+          "name": "Somervell County"
+        },
+        {
+          "zoneId": "starr",
+          "name": "Starr County"
+        },
+        {
+          "zoneId": "stephens",
+          "name": "Stephens County"
+        },
+        {
+          "zoneId": "sterling",
+          "name": "Sterling County"
+        },
+        {
+          "zoneId": "stonewall",
+          "name": "Stonewall County"
+        },
+        {
+          "zoneId": "sutton",
+          "name": "Sutton County"
+        },
+        {
+          "zoneId": "swisher",
+          "name": "Swisher County"
+        },
+        {
+          "zoneId": "tarrant",
+          "name": "Tarrant County"
+        },
+        {
+          "zoneId": "taylor",
+          "name": "Taylor County"
+        },
+        {
+          "zoneId": "terrell",
+          "name": "Terrell County"
+        },
+        {
+          "zoneId": "terry",
+          "name": "Terry County"
+        },
+        {
+          "zoneId": "throckmorton",
+          "name": "Throckmorton County"
+        },
+        {
+          "zoneId": "titus",
+          "name": "Titus County"
+        },
+        {
+          "zoneId": "tom-green",
+          "name": "Tom Green County"
+        },
+        {
+          "zoneId": "travis",
+          "name": "Travis County"
+        },
+        {
+          "zoneId": "trinity",
+          "name": "Trinity County"
+        },
+        {
+          "zoneId": "tyler",
+          "name": "Tyler County"
+        },
+        {
+          "zoneId": "upshur",
+          "name": "Upshur County"
+        },
+        {
+          "zoneId": "upton",
+          "name": "Upton County"
+        },
+        {
+          "zoneId": "uvalde",
+          "name": "Uvalde County"
+        },
+        {
+          "zoneId": "val-verde",
+          "name": "Val Verde County"
+        },
+        {
+          "zoneId": "van-zandt",
+          "name": "Van Zandt County"
+        },
+        {
+          "zoneId": "victoria",
+          "name": "Victoria County"
+        },
+        {
+          "zoneId": "walker",
+          "name": "Walker County"
+        },
+        {
+          "zoneId": "waller",
+          "name": "Waller County"
+        },
+        {
+          "zoneId": "ward",
+          "name": "Ward County"
+        },
+        {
+          "zoneId": "washington",
+          "name": "Washington County"
+        },
+        {
+          "zoneId": "webb",
+          "name": "Webb County"
+        },
+        {
+          "zoneId": "wharton",
+          "name": "Wharton County"
+        },
+        {
+          "zoneId": "wheeler",
+          "name": "Wheeler County"
+        },
+        {
+          "zoneId": "wichita",
+          "name": "Wichita County"
+        },
+        {
+          "zoneId": "wilbarger",
+          "name": "Wilbarger County"
+        },
+        {
+          "zoneId": "willacy",
+          "name": "Willacy County"
+        },
+        {
+          "zoneId": "williamson",
+          "name": "Williamson County"
+        },
+        {
+          "zoneId": "wilson",
+          "name": "Wilson County"
+        },
+        {
+          "zoneId": "winkler",
+          "name": "Winkler County"
+        },
+        {
+          "zoneId": "wise",
+          "name": "Wise County"
+        },
+        {
+          "zoneId": "wood",
+          "name": "Wood County"
+        },
+        {
+          "zoneId": "yoakum",
+          "name": "Yoakum County"
+        },
+        {
+          "zoneId": "young",
+          "name": "Young County"
+        },
+        {
+          "zoneId": "zapata",
+          "name": "Zapata County"
+        },
+        {
+          "zoneId": "zavala",
+          "name": "Zavala County"
+        }
+      ],
+      "method": "The 254 counties: TIGER county subdivisions dissolved to counties (coastal counties include their bays and coastal water). Shared-arc simplification keeps neighbouring counties on identical borders."
+    },
+    {
+      "layer": "duck-zones",
+      "nameZh": "野鸭分区（Duck Zones：High Plains Mallard Management Unit、North Zone、South Zone）",
+      "file": "duck-zones.geojson",
+      "source": {
+        "label": "TPWD Outdoor Annual 2026-2027: Duck, \"Duck Hunting Zone Map\" zone descriptions",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/duck",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "USFWS, Migratory Bird Hunting; Final 2025-26 Frameworks for Migratory Bird Hunting Regulations (Federal Register 2025-15703, Aug. 18, 2025), Area, Unit and Zone Descriptions: Texas",
+          "url": "https://www.federalregister.gov/documents/2025/08/18/2025-15703/migratory-bird-hunting-final-2025-26-frameworks-for-migratory-bird-hunting-regulations",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "U.S. Census Bureau TIGER/Line Shapefiles 2025, Texas: county subdivisions (dissolved to counties), primary and secondary roads; all-road edges and feature names of Hudspeth, Nueces, Kleberg and Calhoun counties (FM 1088, Park Road 22, the Lavaca Bay shore)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "hpmmu",
+          "name": "High Plains Mallard Management Unit – west of a line from the International Toll Bridge at Del Rio, north along U.S. 277 to Abilene, State Hwy. 351 and State Hwy. 6 to Albany, U.S. 283 to Vernon and U.S. 183 to the Oklahoma line"
+        },
+        {
+          "zoneId": "north",
+          "name": "North Zone – remainder of the state (east of the High Plains Mallard Management Unit, north of the South Zone line)"
+        },
+        {
+          "zoneId": "south",
+          "name": "South Zone – south of a line from the International Bridge and U.S. 277 Spur at Del Rio, east along U.S. 90 to San Antonio and I-10 to the Louisiana line"
+        }
+      ],
+      "method": "Two lines traced on TIGER roads from the Outdoor Annual text: from the Del Rio international bridge along Spur 239 (the U.S. 277 Spur) and U.S. 277 to Abilene, SH 351 and SH 6 to Albany, U.S. 283 to Vernon and U.S. 183 to the Red River (High Plains Mallard Management Unit = west of it); and from the same bridge along Spur 239 to U.S. 90, U.S. 90 to I-10 in San Antonio and I-10 to the Sabine River (South Zone = south of it); North Zone = the rest. Where TIGER has no junction of two routes (U.S. 277 / SH 351 in Abilene, a few interchanges) the line follows the shortest connecting roads; a 1.2 km gap in TIGER's U.S. 277 north of San Angelo is bridged by a straight segment. Every county was checked against its TPWD county page."
+    },
+    {
+      "layer": "goose-zones",
+      "nameZh": "雁类分区（Goose Zones：Western Zone、Eastern Zone）",
+      "file": "goose-zones.geojson",
+      "source": {
+        "label": "TPWD Outdoor Annual 2026-2027: Goose, \"Goose Hunting Zone Map\" zone descriptions",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/goose",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau TIGER/Line Shapefiles 2025, Texas: county subdivisions (dissolved to counties), primary and secondary roads; all-road edges and feature names of Hudspeth, Nueces, Kleberg and Calhoun counties (FM 1088, Park Road 22, the Lavaca Bay shore)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "western",
+          "name": "Western Zone – west of a line from the International Toll Bridge at Laredo, north along I-35 and I-35W to Fort Worth, U.S. 81/287 to Bowie and U.S. 81 to the Oklahoma line"
+        },
+        {
+          "zoneId": "eastern",
+          "name": "Eastern Zone – remainder of the state"
+        }
+      ],
+      "method": "One line on TIGER roads: from the Rio Grande at the south end of I-35 in Laredo along I-35 to Hillsboro, I-35W to Fort Worth, U.S. 81/287 to Bowie and U.S. 81 to the Red River; Western Zone = west of it, Eastern Zone = the rest. Checked against the county pages."
+    },
+    {
+      "layer": "dove-zones",
+      "nameZh": "鸽类分区（Dove Zones：North、Central、South）",
+      "file": "dove-zones.geojson",
+      "source": {
+        "label": "TPWD Outdoor Annual 2026-2027: Dove, \"Dove Hunting Zones\"",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/dove",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "USFWS, Migratory Bird Hunting; Final 2025-26 Frameworks for Migratory Bird Hunting Regulations (Federal Register 2025-15703, Aug. 18, 2025), Area, Unit and Zone Descriptions: Texas",
+          "url": "https://www.federalregister.gov/documents/2025/08/18/2025-15703/migratory-bird-hunting-final-2025-26-frameworks-for-migratory-bird-hunting-regulations",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "U.S. Census Bureau TIGER/Line Shapefiles 2025, Texas: county subdivisions (dissolved to counties), primary and secondary roads; all-road edges and feature names of Hudspeth, Nueces, Kleberg and Calhoun counties (FM 1088, Park Road 22, the Lavaca Bay shore)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "north",
+          "name": "North Zone – north of a line from the International Bridge south of Fort Hancock (FM 1088, State Hwy. 20, State Hwy. 148) along I-10 to I-20, I-20 to I-30 at Fort Worth and I-30 to the Arkansas line"
+        },
+        {
+          "zoneId": "central",
+          "name": "Central Zone – between the North Zone and the South Zone"
+        },
+        {
+          "zoneId": "south",
+          "name": "South Zone – south of a line from the International Toll Bridge in Del Rio along U.S. 277 Spur, U.S. 90 to Loop 1604, Loop 1604 around San Antonio to I-10 and I-10 to the Louisiana line"
+        }
+      ],
+      "method": "North Zone = north of the line from the Fort Hancock international bridge along FM 1088, SH 20 and SH 148 (TIGER: State Spur 148) to I-10, I-10 to I-20, I-20 to I-30 west of Fort Worth and I-30 to the Arkansas line; South Zone = south of the line from the Del Rio international bridge along Spur 239 to U.S. 90, U.S. 90 to Loop 1604, the southern half of Loop 1604 around San Antonio to I-10 and I-10 to the Sabine River; Central Zone = between. Lines traced on TIGER roads, checked against the county pages."
+    },
+    {
+      "layer": "crane-zones",
+      "nameZh": "沙丘鹤分区（Sandhill Crane Zones：Zone A、B、C）",
+      "file": "crane-zones.geojson",
+      "source": {
+        "label": "TPWD Outdoor Annual 2026-2027: Sandhill Crane, zones A, B, C and the Zone C closed area",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/sandhill-crane",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "USFWS, Migratory Bird Hunting; Final 2025-26 Frameworks for Migratory Bird Hunting Regulations (Federal Register 2025-15703, Aug. 18, 2025), Area, Unit and Zone Descriptions: Texas",
+          "url": "https://www.federalregister.gov/documents/2025/08/18/2025-15703/migratory-bird-hunting-final-2025-26-frameworks-for-migratory-bird-hunting-regulations",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "U.S. Census Bureau TIGER/Line Shapefiles 2025, Texas: county subdivisions (dissolved to counties), primary and secondary roads; all-road edges and feature names of Hudspeth, Nueces, Kleberg and Calhoun counties (FM 1088, Park Road 22, the Lavaca Bay shore)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "U.S. Army Corps of Engineers, National Channel Framework: channel centerlines (Port Lavaca Channel, Matagorda Ship Channel)",
+          "url": "https://services7.arcgis.com/n1YM8pTrFmm7L4hs/arcgis/rest/services/National_Channel_Framework/FeatureServer/0",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "zone-a",
+          "name": "Zone A – west of a line from the international toll bridge at Laredo along U.S. 81 and I-35 to I-10 in San Antonio, I-10 to U.S. 83 at Junction, U.S. 83 to U.S. 62 north of Childress and U.S. 62 to the Oklahoma line"
+        },
+        {
+          "zoneId": "zone-b",
+          "name": "Zone B – between the Zone A line and a line from the Oklahoma line along U.S. 81 and U.S. 287 to I-35W in Fort Worth and I-35 to I-10 in San Antonio"
+        },
+        {
+          "zoneId": "zone-c",
+          "name": "Zone C – remainder of the state, except the closed areas (east and north of U.S. 81 / U.S. 287 / I-35 to Austin / U.S. 290 / Loop 610 / I-45 / State Hwy. 342 in Galveston; and the coastal bend closed area from the Kleberg-Nueces line to the Port Lavaca Ship Channel)"
+        }
+      ],
+      "method": "Zone A = west of the line from the south end of I-35 at the Laredo bridge along I-35 to I-10 in San Antonio, I-10 to U.S. 83 at Junction, U.S. 83 to U.S. 62 north of Childress and U.S. 62 to the Oklahoma line (the federal text starts on U.S. 81 in Laredo, a few hundred metres away). Zone B = between that line and the goose-zone line (U.S. 81, U.S. 287, I-35W, I-35). Zone C = east of the goose-zone line minus the two closed areas, which are not drawn: (a) east / north of U.S. 81, U.S. 287, I-35W and I-35 to U.S. 290 East in Austin, U.S. 290 to Loop 610, the west and south Loop 610 to I-45 and I-45 to Spur 342 (61st Street) in Galveston; (b) the coastal bend from the Kleberg-Nueces county line along Park Road 22, SH 358, SH 286, I-37, U.S. 181, U.S. 77, U.S. 87 and SH 35 to the south end of the Lavaca Bay Causeway, the Lavaca Bay shore (TIGER shoreline) to Port Lavaca harbor and the USACE centerlines of the Port Lavaca Channel and Matagorda Ship Channel to the Gulf. Gulf water beyond the ends of the closed-area lines is split by straight offshore extensions. Checked against the county pages.",
+      "zoneNotes": [
+        {
+          "zoneId": "zone-b",
+          "note": "Falls County: the TPWD county page lists Zone B without limits, but by the zone text only a sliver west of I-35 is Zone B; the rest of the county lies in the closed area."
+        },
+        {
+          "zoneId": "zone-c",
+          "note": "Galveston County: the county page lists Zone C without limits; by the zone text the part east of I-45 is closed. Calhoun County: the county page opens only the part north of U.S. 87 and SH 35; the zone text (followed here) also leaves the land east of Lavaca Bay and the ship channel (Point Comfort, Olivia, Port Alto) in Zone C."
+        }
+      ]
+    },
+    {
+      "layer": "pheasant-area",
+      "nameZh": "雉鸡开放县（Pheasant：37 个县）",
+      "file": "pheasant-area.geojson",
+      "source": {
+        "label": "TPWD Outdoor Annual 2026-2027: Pheasant, counties with a pheasant season",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/pheasant",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau TIGER/Line Shapefiles 2025, Texas: county subdivisions (dissolved to counties), primary and secondary roads; all-road edges and feature names of Hudspeth, Nueces, Kleberg and Calhoun counties (FM 1088, Park Road 22, the Lavaca Bay shore)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "open",
+          "name": "Pheasant season counties (37 Panhandle counties)"
+        }
+      ],
+      "method": "The 37 counties whose TPWD county page lists a pheasant season (TIGER counties)."
+    },
+    {
+      "layer": "deer-zones",
+      "nameZh": "白尾鹿分区（White-tailed Deer：North Zone、South Zone）",
+      "file": "deer-zones.geojson",
+      "source": {
+        "label": "TPWD Outdoor Annual 2026-2027: White-tailed Deer, North Zone / South Zone seasons and county pages",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/white-tailed-deer",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau TIGER/Line Shapefiles 2025, Texas: county subdivisions (dissolved to counties), primary and secondary roads; all-road edges and feature names of Hudspeth, Nueces, Kleberg and Calhoun counties (FM 1088, Park Road 22, the Lavaca Bay shore)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "north",
+          "name": "White-tailed Deer North Zone"
+        },
+        {
+          "zoneId": "south",
+          "name": "White-tailed Deer South Zone"
+        }
+      ],
+      "method": "South Zone = the 26 counties whose county page lists only the South Zone, plus the parts of Val Verde, Kinney, Uvalde and Medina south of U.S. 90 (in Val Verde also east of Spur 239), cut along the duck South Zone line; North Zone = every other county except El Paso and Hudspeth, which have no white-tailed deer season.",
+      "zoneNotes": [
+        {
+          "zoneId": "north",
+          "note": "Travis and Williamson counties: the county pages split the North Zone at I-35 into two subareas with different antlerless rules (one zone here)."
+        }
+      ]
+    },
+    {
+      "layer": "mule-deer-areas",
+      "nameZh": "骡鹿季节区（Mule Deer：Panhandle、Trans-Pecos，以及 Brewster、Pecos、Terrell 三县）",
+      "file": "mule-deer-areas.geojson",
+      "source": {
+        "label": "TPWD Outdoor Annual 2026-2027: Mule Deer, season groups and county pages",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/mule-deer",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau TIGER/Line Shapefiles 2025, Texas: county subdivisions (dissolved to counties), primary and secondary roads; all-road edges and feature names of Hudspeth, Nueces, Kleberg and Calhoun counties (FM 1088, Park Road 22, the Lavaca Bay shore)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "panhandle",
+          "name": "Mule Deer Panhandle"
+        },
+        {
+          "zoneId": "trans-pecos",
+          "name": "Mule Deer Trans-Pecos"
+        },
+        {
+          "zoneId": "brewster-pecos-terrell",
+          "name": "Mule Deer Brewster, Pecos, Terrell Counties"
+        }
+      ],
+      "method": "Counties as their TPWD county pages list them: Panhandle (55), Trans-Pecos (16) and Brewster, Pecos and Terrell (3); the other counties have no mule deer season."
+    },
+    {
+      "layer": "turkey-spring-zones",
+      "nameZh": "春季火鸡分区（Spring Turkey：North、South、One-Turkey Counties、East Zone）",
+      "file": "turkey-spring-zones.geojson",
+      "source": {
+        "label": "TPWD Outdoor Annual 2026-2027: Wild Turkey, spring season zones and county pages",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/turkey",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau TIGER/Line Shapefiles 2025, Texas: county subdivisions (dissolved to counties), primary and secondary roads; all-road edges and feature names of Hudspeth, Nueces, Kleberg and Calhoun counties (FM 1088, Park Road 22, the Lavaca Bay shore)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "north",
+          "name": "Spring turkey North Zone (Apr. 3 - May 16, 2027)"
+        },
+        {
+          "zoneId": "south",
+          "name": "Spring turkey South Zone (Mar. 20 - May 2, 2027)"
+        },
+        {
+          "zoneId": "one-turkey",
+          "name": "Spring turkey One-Turkey Counties (Apr. 1 - 30, 2027)"
+        },
+        {
+          "zoneId": "east",
+          "name": "Spring turkey East Zone (Apr. 22 - May 14, 2027)"
+        }
+      ],
+      "method": "Each county's spring season dates on its TPWD county page give its zone (North Apr. 3 - May 16, South Mar. 20 - May 2, One-Turkey Apr. 1 - 30, East Apr. 22 - May 14). Counties the page splits are cut along I-35 (the goose-zone line), I-35E north of Hillsboro, I-10 and U.S. 90 (the duck South Zone line) and U.S. 82; counties and parts without a spring season are left out."
+    },
+    {
+      "layer": "turkey-fall-zones",
+      "nameZh": "秋季火鸡分区（Fall Turkey：North、South，以及 Brooks、Kenedy、Kleberg、Willacy 四县）",
+      "file": "turkey-fall-zones.geojson",
+      "source": {
+        "label": "TPWD Outdoor Annual 2026-2027: Wild Turkey, fall season zones and county pages",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/turkey",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau TIGER/Line Shapefiles 2025, Texas: county subdivisions (dissolved to counties), primary and secondary roads; all-road edges and feature names of Hudspeth, Nueces, Kleberg and Calhoun counties (FM 1088, Park Road 22, the Lavaca Bay shore)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "north",
+          "name": "Fall turkey North Zone (Nov. 7, 2026 - Jan. 3, 2027)"
+        },
+        {
+          "zoneId": "south",
+          "name": "Fall turkey South Zone (Nov. 7, 2026 - Jan. 17, 2027)"
+        },
+        {
+          "zoneId": "brooks-kenedy-kleberg-willacy",
+          "name": "Fall turkey Brooks, Kenedy, Kleberg and Willacy Counties (Nov. 7, 2026 - Feb. 28, 2027)"
+        }
+      ],
+      "method": "Each county's fall season dates on its TPWD county page give its zone (North Nov. 7 - Jan. 3, South Nov. 7 - Jan. 17, Brooks / Kenedy / Kleberg / Willacy Nov. 7 - Feb. 28). Counties the page splits are cut along I-35, I-35E and U.S. 90; counties and parts without a fall season are left out."
+    },
+    {
+      "layer": "javelina-zones",
+      "nameZh": "领西猯季节区（Javelina：Northern、Southern）",
+      "file": "javelina-zones.geojson",
+      "source": {
+        "label": "TPWD Outdoor Annual 2026-2027: Javelina, Northern / Southern seasons and county pages",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/javelina",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau TIGER/Line Shapefiles 2025, Texas: county subdivisions (dissolved to counties), primary and secondary roads; all-road edges and feature names of Hudspeth, Nueces, Kleberg and Calhoun counties (FM 1088, Park Road 22, the Lavaca Bay shore)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "northern",
+          "name": "Javelina Northern counties"
+        },
+        {
+          "zoneId": "southern",
+          "name": "Javelina Southern counties"
+        }
+      ],
+      "method": "Northern (49) and Southern (50) counties as the county pages list them; the 155 counties with no open season are left out."
+    },
+    {
+      "layer": "alligator-zones",
+      "nameZh": "短吻鳄分区（Alligator：Core 县、Non-core 县）",
+      "file": "alligator-zones.geojson",
+      "source": {
+        "label": "TPWD Outdoor Annual 2026-2027: Alligator, core / non-core counties",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/alligator",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau TIGER/Line Shapefiles 2025, Texas: county subdivisions (dissolved to counties), primary and secondary roads; all-road edges and feature names of Hudspeth, Nueces, Kleberg and Calhoun counties (FM 1088, Park Road 22, the Lavaca Bay shore)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "core",
+          "name": "Alligator core counties"
+        },
+        {
+          "zoneId": "non-core",
+          "name": "Alligator non-core counties"
+        }
+      ],
+      "method": "Core (22) and non-core (232) counties as the county pages list them."
+    },
+    {
+      "layer": "drawn-hunt-areas",
+      "nameZh": "抽签狩猎地点（Drawn Hunt Areas，按 TPWD 公布的公共土地地点）",
+      "file": "drawn-hunt-areas.geojson",
+      "source": {
+        "label": "TPWD Texas Public Hunt System 2026-2027, Drawn Hunt Catalog by Area",
+        "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-areas.phtml",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "TPWD Wildlife Division hosted layer \"WMA Boundaries for Public Distribution\"",
+          "url": "https://services1.arcgis.com/1mtXwieMId59thmg/arcgis/rest/services/WMA_Boundaries_4PublicDistribution/FeatureServer/0",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "TPWD State Parks hosted layer \"Texas State Parks Boundaries\"",
+          "url": "https://services1.arcgis.com/1mtXwieMId59thmg/arcgis/rest/services/Texas_State_Parks_Boundaries/FeatureServer/0",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "USFWS \"FWS National Hunt Units 2026-2027\" (hunt units of the National Wildlife Refuge System), Texas",
+          "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "USGS Protected Areas Database of the United States (PAD-US) 4.1, public feature service",
+          "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "abilene-sp",
+          "name": "Abilene SP"
+        },
+        {
+          "zoneId": "alabama-creek-wma",
+          "name": "Alabama Creek WMA"
+        },
+        {
+          "zoneId": "alazan-bayou-wma",
+          "name": "Alazan Bayou WMA"
+        },
+        {
+          "zoneId": "angelina-neches-dam-b-wma",
+          "name": "Angelina Neches/Dam B WMA"
+        },
+        {
+          "zoneId": "aransas-nwr",
+          "name": "Aransas NWR"
+        },
+        {
+          "zoneId": "atlanta-sp",
+          "name": "Atlanta SP"
+        },
+        {
+          "zoneId": "balcones-canyonlands-nwr",
+          "name": "Balcones Canyonlands NWR"
+        },
+        {
+          "zoneId": "bannister-wma",
+          "name": "Bannister WMA"
+        },
+        {
+          "zoneId": "bastrop-sp",
+          "name": "Bastrop SP"
+        },
+        {
+          "zoneId": "bear-creek-state-park",
+          "name": "Bear Creek State Park"
+        },
+        {
+          "zoneId": "big-bend-ranch-sp",
+          "name": "Big Bend Ranch SP"
+        },
+        {
+          "zoneId": "big-lake-bottom-wma",
+          "name": "Big Lake Bottom WMA"
+        },
+        {
+          "zoneId": "black-gap-wma",
+          "name": "Black Gap WMA"
+        },
+        {
+          "zoneId": "brazos-bend-sp",
+          "name": "Brazos Bend SP"
+        },
+        {
+          "zoneId": "buffalo-lake-nwr",
+          "name": "Buffalo Lake NWR"
+        },
+        {
+          "zoneId": "caddo-lake-nwr",
+          "name": "Caddo Lake NWR"
+        },
+        {
+          "zoneId": "caddo-lake-wma",
+          "name": "Caddo Lake WMA"
+        },
+        {
+          "zoneId": "caddo-national-grasslands-wma-bois-darc-unit",
+          "name": "Caddo National Grasslands WMA - Bois d'Arc Unit"
+        },
+        {
+          "zoneId": "caddo-national-grasslands-wma-ladonia-unit",
+          "name": "Caddo National Grasslands WMA - Ladonia Unit"
+        },
+        {
+          "zoneId": "caprock-canyons-sp",
+          "name": "Caprock Canyons SP"
+        },
+        {
+          "zoneId": "chaparral-wma",
+          "name": "Chaparral WMA"
+        },
+        {
+          "zoneId": "choke-canyon-sp-calliham-unit",
+          "name": "Choke Canyon SP- Calliham Unit"
+        },
+        {
+          "zoneId": "choke-canyon-sp-north-shore-unit",
+          "name": "Choke Canyon SP - North Shore Unit"
+        },
+        {
+          "zoneId": "choke-canyon-sp-south-shore-unit",
+          "name": "Choke Canyon SP - South Shore Unit"
+        },
+        {
+          "zoneId": "city-of-lufkin-lake-kurth",
+          "name": "City of Lufkin - Lake Kurth"
+        },
+        {
+          "zoneId": "colorado-bend-sp",
+          "name": "Colorado Bend SP"
+        },
+        {
+          "zoneId": "cooper-lake-state-park",
+          "name": "Cooper Lake State Park"
+        },
+        {
+          "zoneId": "cooper-wma",
+          "name": "Cooper WMA"
+        },
+        {
+          "zoneId": "copper-breaks-sp",
+          "name": "Copper Breaks SP"
+        },
+        {
+          "zoneId": "davis-mountains-sp",
+          "name": "Davis Mountains SP"
+        },
+        {
+          "zoneId": "devils-river-sna-dan-allen-hughes",
+          "name": "Devils River SNA - Dan Allen Hughes"
+        },
+        {
+          "zoneId": "devils-river-sna-del-norte-unit",
+          "name": "Devils River SNA - Del Norte Unit"
+        },
+        {
+          "zoneId": "devils-sinkhole-sna",
+          "name": "Devil's Sinkhole SNA"
+        },
+        {
+          "zoneId": "dimmitt-playa-playa-lakes-wma",
+          "name": "Dimmitt Playa, Playa Lakes WMA"
+        },
+        {
+          "zoneId": "dinosaur-valley-sp",
+          "name": "Dinosaur Valley SP"
+        },
+        {
+          "zoneId": "elephant-mountain-wma",
+          "name": "Elephant Mountain WMA"
+        },
+        {
+          "zoneId": "enchanted-rock-sna",
+          "name": "Enchanted Rock SNA"
+        },
+        {
+          "zoneId": "eo-siecke-state-forest",
+          "name": "E.O. Siecke State Forest"
+        },
+        {
+          "zoneId": "fort-boggy-sp",
+          "name": "Fort Boggy SP"
+        },
+        {
+          "zoneId": "garner-sp",
+          "name": "Garner SP"
+        },
+        {
+          "zoneId": "gene-howe-wma",
+          "name": "Gene Howe WMA"
+        },
+        {
+          "zoneId": "government-canyon-sna",
+          "name": "Government Canyon SNA"
+        },
+        {
+          "zoneId": "granger-phl",
+          "name": "Granger PHL"
+        },
+        {
+          "zoneId": "guadalupe-delta-wma",
+          "name": "Guadalupe Delta WMA"
+        },
+        {
+          "zoneId": "guadalupe-river-sp",
+          "name": "Guadalupe River SP"
+        },
+        {
+          "zoneId": "gus-engeling-wma",
+          "name": "Gus Engeling WMA"
+        },
+        {
+          "zoneId": "hagerman-nwr",
+          "name": "Hagerman NWR"
+        },
+        {
+          "zoneId": "hill-country-sna",
+          "name": "Hill Country SNA"
+        },
+        {
+          "zoneId": "honey-creek-sna",
+          "name": "Honey Creek SNA"
+        },
+        {
+          "zoneId": "huntsville-sp",
+          "name": "Huntsville SP"
+        },
+        {
+          "zoneId": "id-fairchild-state-forest",
+          "name": "I.D. Fairchild State Forest"
+        },
+        {
+          "zoneId": "inks-lake-longhorn-caverns-sp",
+          "name": "Inks Lake/Longhorn Caverns SP"
+        },
+        {
+          "zoneId": "james-daughtrey-wma",
+          "name": "James Daughtrey WMA"
+        },
+        {
+          "zoneId": "jd-murphree-wma",
+          "name": "J.D. Murphree WMA"
+        },
+        {
+          "zoneId": "john-henry-kirby-state-forest",
+          "name": "John Henry Kirby State Forest"
+        },
+        {
+          "zoneId": "justin-hurst-wma",
+          "name": "Justin Hurst WMA"
+        },
+        {
+          "zoneId": "keechi-creek-wma",
+          "name": "Keechi Creek WMA"
+        },
+        {
+          "zoneId": "kerr-wma",
+          "name": "Kerr WMA"
+        },
+        {
+          "zoneId": "laguna-atascosa-nwr",
+          "name": "Laguna Atascosa NWR"
+        },
+        {
+          "zoneId": "laguna-atascosa-nwr-bahia-grande-unit",
+          "name": "Laguna Atascosa NWR - Bahia Grande Unit"
+        },
+        {
+          "zoneId": "lake-brownwood-sp",
+          "name": "Lake Brownwood SP"
+        },
+        {
+          "zoneId": "lake-mcclellan-recreation-area",
+          "name": "Lake McClellan Recreation Area"
+        },
+        {
+          "zoneId": "lake-mineral-wells-sp",
+          "name": "Lake Mineral Wells SP"
+        },
+        {
+          "zoneId": "lake-somerville-sp-birch-creek-unit",
+          "name": "Lake Somerville SP - Birch Creek Unit"
+        },
+        {
+          "zoneId": "lake-somerville-sp-nails-creek-unit",
+          "name": "Lake Somerville SP - Nails Creek Unit"
+        },
+        {
+          "zoneId": "lake-tawakoni-state-park",
+          "name": "Lake Tawakoni State Park"
+        },
+        {
+          "zoneId": "lake-whitney-sp",
+          "name": "Lake Whitney SP"
+        },
+        {
+          "zoneId": "las-palomas-wma-arroyo-colorado-unit",
+          "name": "Las Palomas WMA - Arroyo Colorado Unit"
+        },
+        {
+          "zoneId": "las-palomas-wma-longoria-unit",
+          "name": "Las Palomas WMA - Longoria Unit"
+        },
+        {
+          "zoneId": "lost-maples-sna",
+          "name": "Lost Maples SNA"
+        },
+        {
+          "zoneId": "lower-rio-grande-nwr-schaleben",
+          "name": "Lower Rio Grande NWR - Schaleben"
+        },
+        {
+          "zoneId": "lower-rio-grande-nwr-tecolote",
+          "name": "Lower Rio Grande NWR - Tecolote"
+        },
+        {
+          "zoneId": "lower-rio-grande-valley-nwr-east-lake",
+          "name": "Lower Rio Grande Valley NWR - East Lake"
+        },
+        {
+          "zoneId": "lower-rio-grande-valley-nwr-teniente",
+          "name": "Lower Rio Grande Valley NWR - Teniente"
+        },
+        {
+          "zoneId": "mad-island-wma",
+          "name": "Mad Island WMA"
+        },
+        {
+          "zoneId": "mason-mountain-wma",
+          "name": "Mason Mountain WMA"
+        },
+        {
+          "zoneId": "masterson-state-forest",
+          "name": "Masterson State Forest"
+        },
+        {
+          "zoneId": "matador-wma",
+          "name": "Matador WMA"
+        },
+        {
+          "zoneId": "matagorda-island-wma",
+          "name": "Matagorda Island WMA"
+        },
+        {
+          "zoneId": "moore-plantation-wma",
+          "name": "Moore Plantation WMA"
+        },
+        {
+          "zoneId": "muleshoe-nwr",
+          "name": "Muleshoe NWR"
+        },
+        {
+          "zoneId": "muse-wma",
+          "name": "Muse WMA"
+        },
+        {
+          "zoneId": "nannie-stringfellow-wma",
+          "name": "Nannie Stringfellow WMA"
+        },
+        {
+          "zoneId": "neches-river-nwr-dead-water-unit",
+          "name": "Neches River NWR - Dead Water Unit"
+        },
+        {
+          "zoneId": "neches-river-nwr-rocky-point-unit",
+          "name": "Neches River NWR - Rocky Point Unit"
+        },
+        {
+          "zoneId": "neches-river-nwr-sandy-bluff-unit",
+          "name": "Neches River NWR - Sandy Bluff Unit"
+        },
+        {
+          "zoneId": "neches-river-nwr-walnut-branch-unit",
+          "name": "Neches River NWR - Walnut Branch Unit"
+        },
+        {
+          "zoneId": "old-sabine-bottom-wma",
+          "name": "Old Sabine Bottom WMA"
+        },
+        {
+          "zoneId": "palmetto-sp",
+          "name": "Palmetto SP"
+        },
+        {
+          "zoneId": "palo-duro-canyon-sp",
+          "name": "Palo Duro Canyon SP"
+        },
+        {
+          "zoneId": "pat-mayse-wma",
+          "name": "Pat Mayse WMA"
+        },
+        {
+          "zoneId": "paul-and-toni-fox-burns-wma",
+          "name": "Paul & Toni Fox Burns WMA"
+        },
+        {
+          "zoneId": "pedernales-falls-sp",
+          "name": "Pedernales Falls SP"
+        },
+        {
+          "zoneId": "possum-kingdom-sp",
+          "name": "Possum Kingdom SP"
+        },
+        {
+          "zoneId": "post-oak-ridge-state-park",
+          "name": "Post Oak Ridge State Park"
+        },
+        {
+          "zoneId": "potter-county-cross-bar-mgt-area",
+          "name": "Potter County - Cross Bar Mgt. Area"
+        },
+        {
+          "zoneId": "powderhorn-state-park",
+          "name": "Powderhorn State Park"
+        },
+        {
+          "zoneId": "powderhorn-wma",
+          "name": "Powderhorn WMA"
+        },
+        {
+          "zoneId": "ray-roberts-lake-state-park-isle-du-bois",
+          "name": "Ray Roberts Lake State Park - Isle du Bois"
+        },
+        {
+          "zoneId": "richland-creek-wma-carl-frentress-unit",
+          "name": "Richland Creek WMA - Carl Frentress Unit"
+        },
+        {
+          "zoneId": "richland-creek-wma-south-unit",
+          "name": "Richland Creek WMA - South Unit"
+        },
+        {
+          "zoneId": "rita-blanca-national-grasslands",
+          "name": "Rita Blanca National Grasslands"
+        },
+        {
+          "zoneId": "roger-fawcett-wma",
+          "name": "Roger Fawcett WMA"
+        },
+        {
+          "zoneId": "sam-houston-national-forest-wma",
+          "name": "Sam Houston National Forest WMA"
+        },
+        {
+          "zoneId": "san-angelo-sp",
+          "name": "San Angelo SP"
+        },
+        {
+          "zoneId": "seminole-canyon-sp-hs",
+          "name": "Seminole Canyon SP / HS"
+        },
+        {
+          "zoneId": "sierra-diablo-wma",
+          "name": "Sierra Diablo WMA"
+        },
+        {
+          "zoneId": "silver-lake-state-park",
+          "name": "Silver Lake State Park"
+        },
+        {
+          "zoneId": "south-llano-river-sp",
+          "name": "South Llano River SP"
+        },
+        {
+          "zoneId": "stephen-f-austin-sp",
+          "name": "Stephen F. Austin SP"
+        },
+        {
+          "zoneId": "taylor-lakes-playa-lakes-wma",
+          "name": "Taylor Lakes, Playa Lakes WMA"
+        },
+        {
+          "zoneId": "teacup-mountain-wma",
+          "name": "Teacup Mountain WMA"
+        },
+        {
+          "zoneId": "trinity-river-nwr-boars-den",
+          "name": "Trinity River NWR - Boars Den"
+        },
+        {
+          "zoneId": "trinity-river-nwr-brierwood",
+          "name": "Trinity River NWR - Brierwood"
+        },
+        {
+          "zoneId": "trinity-river-nwr-butler",
+          "name": "Trinity River NWR - Butler"
+        },
+        {
+          "zoneId": "trinity-river-nwr-hirsch",
+          "name": "Trinity River NWR - Hirsch"
+        },
+        {
+          "zoneId": "trinity-river-nwr-mcguire",
+          "name": "Trinity River NWR - Mcguire"
+        },
+        {
+          "zoneId": "trinity-river-nwr-page",
+          "name": "Trinity River NWR - Page"
+        },
+        {
+          "zoneId": "trinity-river-wma",
+          "name": "Trinity River WMA"
+        },
+        {
+          "zoneId": "village-creek-sp",
+          "name": "Village Creek SP"
+        },
+        {
+          "zoneId": "white-oak-creek-wma",
+          "name": "White Oak Creek WMA"
+        },
+        {
+          "zoneId": "yoakum-dunes-wma",
+          "name": "Yoakum Dunes WMA"
+        }
+      ],
+      "method": "One feature per public drawn-hunt area of the TPWD 2026-27 catalog (zoneId = slug of the area name as TPWD prints it). Geometry from the TPWD WMA and state park boundary layers, the USFWS 2026-27 refuge hunt units and PAD-US 4.1. Private-lands hunt areas are not in this layer (their hunts use the counties layer).",
+      "zoneNotes": [
+        {
+          "zoneId": "aransas-nwr",
+          "note": "USFWS hunt units Blackjack North and Blackjack South (the refuge's Matagorda Island unit is the Matagorda Island WMA hunt area)"
+        },
+        {
+          "zoneId": "balcones-canyonlands-nwr",
+          "note": "USFWS hunt units of Balcones Canyonlands NWR that USFWS marks huntable (\"Yes\" / \"Special Regulations Apply\"), merged"
+        },
+        {
+          "zoneId": "buffalo-lake-nwr",
+          "note": "USFWS hunt units of Buffalo Lake NWR that USFWS marks huntable (\"Yes\" / \"Special Regulations Apply\"), merged"
+        },
+        {
+          "zoneId": "caddo-lake-nwr",
+          "note": "USFWS hunt units of Caddo Lake NWR that USFWS marks huntable (\"Yes\" / \"Special Regulations Apply\"), merged"
+        },
+        {
+          "zoneId": "city-of-lufkin-lake-kurth",
+          "note": "PAD-US 4.1 \"Kurth Lake Property\" (City of Lufkin)"
+        },
+        {
+          "zoneId": "cooper-lake-state-park",
+          "note": "TPWD state park layer units \"Cooper - Doctors Creek\", \"Cooper - South Sulphur\", merged"
+        },
+        {
+          "zoneId": "eo-siecke-state-forest",
+          "note": "PAD-US 4.1 E.O. Siecke State Forest (Texas A&M Forest Service)"
+        },
+        {
+          "zoneId": "gene-howe-wma",
+          "note": "TPWD WMA layer \"Gene Howe WMA\" plus its separate \"W.A. (Pat) Murphy\" unit"
+        },
+        {
+          "zoneId": "granger-phl",
+          "note": "PAD-US 4.1 \"Granger Recreation Area\": the whole U.S. Army Corps of Engineers fee property at Granger Lake, including the lake; TPWD publishes no separate boundary of the public hunting land"
+        },
+        {
+          "zoneId": "guadalupe-delta-wma",
+          "note": "TPWD WMA layer units \"Guadalupe Delta WMA - Guadalupe River Unit\", \"Guadalupe Delta WMA - Hynes Bay Unit\", \"Guadalupe Delta WMA - Mission Lake Unit\", \"Guadalupe Delta WMA -San Antonio River Unit\", merged"
+        },
+        {
+          "zoneId": "hagerman-nwr",
+          "note": "USFWS hunt units of Hagerman NWR that USFWS marks huntable (\"Yes\" / \"Special Regulations Apply\"), merged"
+        },
+        {
+          "zoneId": "id-fairchild-state-forest",
+          "note": "PAD-US 4.1 I.D. Fairchild State Forest (Texas A&M Forest Service)"
+        },
+        {
+          "zoneId": "inks-lake-longhorn-caverns-sp",
+          "note": "TPWD state park layer units \"Inks Lake\", \"Longhorn Cavern\", merged"
+        },
+        {
+          "zoneId": "john-henry-kirby-state-forest",
+          "note": "PAD-US 4.1 John Henry Kirby State Forest (Texas A&M Forest Service)"
+        },
+        {
+          "zoneId": "laguna-atascosa-nwr",
+          "note": "USFWS hunt units 1-10 of Laguna Atascosa NWR"
+        },
+        {
+          "zoneId": "laguna-atascosa-nwr-bahia-grande-unit",
+          "note": "USFWS hunt unit \"Bahia Grande\" of Laguna Atascosa NWR"
+        },
+        {
+          "zoneId": "lake-mcclellan-recreation-area",
+          "note": "PAD-US 4.1 McClellan Creek National Grassland (U.S. Forest Service), which holds Lake McClellan Recreation Area"
+        },
+        {
+          "zoneId": "lower-rio-grande-nwr-schaleben",
+          "note": "USFWS hunt unit \"Schaleben\" of Lower Rio Grande Valley NWR"
+        },
+        {
+          "zoneId": "lower-rio-grande-nwr-tecolote",
+          "note": "USFWS hunt unit \"Tecolote\" of Lower Rio Grande Valley NWR"
+        },
+        {
+          "zoneId": "lower-rio-grande-valley-nwr-east-lake",
+          "note": "USFWS hunt unit \"East Lake\" of Lower Rio Grande Valley NWR"
+        },
+        {
+          "zoneId": "lower-rio-grande-valley-nwr-teniente",
+          "note": "USFWS hunt units Teniente East and Teniente West (Lower Rio Grande Valley NWR)"
+        },
+        {
+          "zoneId": "masterson-state-forest",
+          "note": "PAD-US 4.1 Masterson State Forest (Texas A&M Forest Service)"
+        },
+        {
+          "zoneId": "muleshoe-nwr",
+          "note": "USFWS hunt units of Muleshoe NWR that USFWS marks huntable (\"Yes\" / \"Special Regulations Apply\"), merged"
+        },
+        {
+          "zoneId": "neches-river-nwr-dead-water-unit",
+          "note": "USFWS hunt unit \"Dead Water Unit\" of Neches River NWR"
+        },
+        {
+          "zoneId": "neches-river-nwr-rocky-point-unit",
+          "note": "USFWS hunt unit \"Rocky Point Unit\" of Neches River NWR"
+        },
+        {
+          "zoneId": "neches-river-nwr-sandy-bluff-unit",
+          "note": "USFWS hunt unit \"Sandy Bluff Unit\" of Neches River NWR"
+        },
+        {
+          "zoneId": "neches-river-nwr-walnut-branch-unit",
+          "note": "USFWS hunt unit \"Walnut Branch Unit\" of Neches River NWR"
+        },
+        {
+          "zoneId": "paul-and-toni-fox-burns-wma",
+          "note": "TPWD WMA layer (Brown County, next to Muse WMA); TPWD's hunt-area map marker sits about 50 km away"
+        },
+        {
+          "zoneId": "potter-county-cross-bar-mgt-area",
+          "note": "PAD-US 4.1 Bureau of Land Management land in Potter County (the Cross Bar parcels of the BLM Oklahoma Field Office record)"
+        },
+        {
+          "zoneId": "richland-creek-wma-south-unit",
+          "note": "TPWD WMA layer \"Richland Creek WMA - Trinity Unit\", the southern of the two units (the northern one is the Carl Frentress Unit); the catalog calls it South Unit"
+        },
+        {
+          "zoneId": "rita-blanca-national-grasslands",
+          "note": "PAD-US 4.1 Rita Blanca National Grassland, Texas part (Dallam County)"
+        },
+        {
+          "zoneId": "sam-houston-national-forest-wma",
+          "note": "a 0.08 km² seam where it overlaps huntsville-sp (another source's boundary) is cut out"
+        },
+        {
+          "zoneId": "trinity-river-nwr-boars-den",
+          "note": "USFWS hunt unit \"Boars Den\" of Trinity River NWR"
+        },
+        {
+          "zoneId": "trinity-river-nwr-brierwood",
+          "note": "USFWS hunt unit \"Brierwood\" of Trinity River NWR"
+        },
+        {
+          "zoneId": "trinity-river-nwr-butler",
+          "note": "USFWS hunt unit \"Butler\" of Trinity River NWR"
+        },
+        {
+          "zoneId": "trinity-river-nwr-hirsch",
+          "note": "USFWS hunt unit \"Hirsch\" of Trinity River NWR"
+        },
+        {
+          "zoneId": "trinity-river-nwr-mcguire",
+          "note": "USFWS hunt unit \"McGuire\" of Trinity River NWR"
+        },
+        {
+          "zoneId": "trinity-river-nwr-page",
+          "note": "USFWS hunt unit \"Page\" of Trinity River NWR"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "pedernales-falls-sp-annex",
+          "reason": "TPWD lists the Pedernales Falls SP Annex as its own hunt area, but neither TPWD's state park boundary layer nor PAD-US has a separate annex boundary"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": []
+}

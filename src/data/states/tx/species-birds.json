@@ -1,0 +1,2404 @@
+[
+  {
+    "speciesId": "ducks",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "鸭（含秋沙鸭）分三个鸭区：西部的 **High Plains 绿头鸭管理单元**（2026 年 10 月 24–25 日、10 月 30 日–2027 年 1 月 31 日）、**北区**（11 月 14–29 日、12 月 5 日–1 月 31 日）和**南区**（11 月 7–29 日、12 月 12 日–1 月 31 日），另有 9 月 19–27 日全州水鸭季和各区两天的青少年日、退伍军人 / 现役军人日。每天 6 只，斑鸭每天 1 只、开季头 5 天禁猎。不用抽签、不限名额。**非居民最省的是 $48 的非居民 5 天小型猎物执照**（所有猎鸟都能打，火鸡除外）加 $7 候鸟背书、免费 HIP 和 $25 联邦水禽印花；在 TPWD 公共猎区还要 $48 的年度公共狩猎许可。全州必须用无毒弹。TPWD 2025–26 季调查全州约 6.2 万人打到约 50 万只鸭。",
+    "seasonsZh": "2026–27 年：\n- **9 月水鸭季**（teal，全州）：9 月 19–27 日\n- **High Plains 绿头鸭管理单元**（西部）：青少年 / 退伍军人日 10 月 17–18 日；常规季 10 月 24–25 日、10 月 30 日–2027 年 1 月 31 日（斑鸭 10 月 31 日起）\n- **北区**：青少年 / 退伍军人日 11 月 7–8 日；常规季 11 月 14–29 日、12 月 5 日–2027 年 1 月 31 日（斑鸭 11 月 19 日起）\n- **南区**：青少年 / 退伍军人日 10 月 31 日–11 月 1 日；常规季 11 月 7–29 日、12 月 12 日–2027 年 1 月 31 日（斑鸭 11 月 12 日起）\n- 鹰猎另有北区和南区 2027 年 2 月 1–21 日",
+    "bagLimitZh": "- 每天 6 只（含秋沙鸭）：绿头鸭最多 5（母的最多 2）、林鸳鸯 3、针尾鸭 3、红头潜鸭 2、帆背潜鸭 2、斑背潜鸭 1、斑鸭（dusky duck）1，未列的种类各最多 6\n- 9 月水鸭季每天 6 只（蓝翅、绿翅、肉桂水鸭合计）\n- 持有量为每天袋数的 3 倍\n- 鹰猎每天 3 只、持有 9 只（所有候鸟合计）",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照",
+        "nameEn": "Hunting License (Resident / Non-resident General)",
+        "residentFee": 25,
+        "nonresidentFee": 315,
+        "noteZh": "居民狩猎执照（Item 101）$25；**非居民普通狩猎执照（Non-resident General Hunting License，Item 105）$315**，「Valid to hunt any legal bird or animal (including deer)」，从购买日起到 8 月 31 日有效（8 月 15 日开卖）。**只打鸟的非居民可以改买 $48 的 5 天执照**（见下一项）。17 岁以下的非居民按居民算，买 $7 的青少年狩猎执照（Item 169，免州背书，要 HIP）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物 / 外来动物狩猎执照（可代替 $315 执照）",
+        "nameEn": "Non-resident Special 5-Day Small Game/Exotic Hunting License",
+        "nonresidentFee": 48,
+        "noteZh": "非居民，连续 5 天有效（日期印在执照上）：「Valid to hunt exotic animals, all legal game birds (except wild turkey), all non-game animals, fur-bearing animals, squirrel, and javelina」——**鸭、雁、鹤、鸽、鹌鹑、雉鸡等所有猎鸟（火鸡除外）都能用**；不能打鹿、叉角羚、大角羊和短吻鳄。背书照样要买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "得州候鸟背书",
+        "nameEn": "Texas Migratory Game Bird Endorsement",
+        "residentFee": 7,
+        "nonresidentFee": 7,
+        "noteZh": "17 岁以上打任何候鸟（鸭、雁、骨顶、秧鸡、水鸡、沙锥、鸽、沙丘鹤、丘鹬）都要（Item 168，居民和非居民同价 $7）；持青少年执照的 17 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦水禽印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "16 岁以上打水禽要有（Item 138，「$25 plus fulfillment」）；TPWD 卖的电子印花印在执照上或在电子执照上生效，整季有效，实体印花 3 月 10 日后寄出。打鸽、鹤、秧鸡、沙锥、丘鹬不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（免费）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打任何候鸟都要（Item 137，免费），买执照时告诉店员要打候鸟、回答几个问题，执照上会印「HIP」；「A HIP certification from another state is not valid in Texas」。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "年度公共狩猎许可（在 TPWD 公共猎区打猎用）",
+        "nameEn": "Annual Public Hunting Permit",
+        "residentFee": 48,
+        "nonresidentFee": 48,
+        "noteZh": "17 岁以上在 TPWD 拥有、管理或租下的公共猎区（WMA、州立公园、租来的鸽 / 小型猎物地块等 180 多个区域）打猎要有（Item 173，居民和非居民都 $48，2026-27 公共狩猎年到 2027 年 8 月 31 日）；「you must hold or purchase a season Hunting license to purchase an Annual Public Hunting Permit」。17 岁以下跟着持证成年人免费。只在私人土地打不用。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "duck-zones",
+    "sources": [
+      {
+        "label": "TPWD 2026-2027 Outdoor Annual Hunting Regulations（PDF：高地鸟 p.18、候鸟规则和 HIP p.19–21、鸽和鸭 p.22–23、雁 / 沙丘鹤 / 其他候鸟 p.24–25、不受保护的鸟 p.29、定义和猎具 p.3–5）",
+        "url": "https://tpwd.texas.gov/documents/237/pwd_bk_l2000_1170a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Duck 2026-2027 Seasons & Regulations（鸭区、季节、袋数、dusky duck、青少年和退伍军人日、鹰猎季）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/duck",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Teal 2026-2027（9 月水鸭季）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/blue-winged-green-winged-and-cinnamon-teal",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：2026-2027 Hunting Season Dates",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/2026-2027-hunting-season-dates",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：License, Permit and Endorsement Requirements: Migratory Game Bird（执照、APH、背书、联邦印花、HIP、退伍军人证明）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/migratory-game-bird-regulations/stamps-permits-and-certification",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Methods: Migratory Game Bird（霰弹枪、无毒弹、诱饵）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/migratory-game-bird-regulations/methods",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Licenses（居民 $25、非居民普通 $315、非居民 5 天小型猎物 / 外来动物 $48、青少年 $7）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-licenses",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Endorsements（候鸟背书、高地鸟背书 $7，联邦水禽印花 $25 加手续费）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-endorsements",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Permits & Certifications（联邦沙丘鹤许可、HIP、年度公共狩猎许可 $48、每日许可 $20）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-permits-certifications",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD：Annual Public Hunting Permit / Walk-in Hunts 2026-27（$48 APH、180 多个区域、约 120 块租来的鸽和小型猎物地块）",
+        "url": "https://tpwd.texas.gov/huntwild/hunt/public/annual_public_hunting/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD 2026-27 Public Hunting Lands Map Booklet（8 个公共狩猎区域的「Hunting Opportunity Offered by Species」速查表）",
+        "url": "https://tpwd.texas.gov/publications/pwdpubs/media/pwd_bk_w7000_0112a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "USFWS Migratory Game Bird Hunting Memorandum 2026–01: Authorization Conditions（2026-27 联邦框架：中部候鸟线鸭 / 雁 / 鹤 / 鸽 / 秧鸡 / 沙锥 / 丘鹬，得州各区界线）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD：Harvest Surveys（2025-26 Statewide Small Game Harvest Estimates：猎人数、成功率、出猎日、猎获）",
+        "url": "https://tpwd.texas.gov/huntwild/hunt/planning/harvest_surveys/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023-24 and 2024-25 Hunting Seasons（表 1C 得州鸭 / 雁、表 5 9 月水鸭季、表 13 哀鸽、表 14 白翅哀鸽、表 16–20 丘鹬 / 沙锥 / 骨顶 / 水鸡 / 秧鸡）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "mottled-duck",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "斑鸭在得州和墨西哥鸭、美洲黑鸭及杂交一起算「dusky duck」：鸭季里每天最多 1 只，**各鸭区开季头 5 天不能打**（HPMMU 10 月 31 日起、北区 11 月 19 日起、南区 11 月 12 日起），青少年日和退伍军人日可以打。主要在墨西哥湾沿岸的沼泽和稻田。执照和鸭一样：非居民 $48 的 5 天执照或 $315 普通执照，加候鸟背书、HIP、联邦水禽印花；必须用无毒弹。USFWS 翅膀调查估计 2024–25 季得州打到斑鸭 8,732 只。",
+    "seasonsZh": "2026–27 年（斑鸭可打的日子）：\n- **HPMMU**：10 月 31 日–2027 年 1 月 31 日\n- **北区**：11 月 19–29 日、12 月 5 日–2027 年 1 月 31 日\n- **南区**：11 月 12–29 日、12 月 12 日–2027 年 1 月 31 日\n- 各区青少年 / 退伍军人日（HPMMU 10 月 17–18 日、北区 11 月 7–8 日、南区 10 月 31 日–11 月 1 日）",
+    "bagLimitZh": "- 每天 1 只 dusky duck（斑鸭、墨西哥鸭、美洲黑鸭及杂交合计），算在每天 6 只鸭里\n- 持有 3 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照",
+        "nameEn": "Hunting License (Resident / Non-resident General)",
+        "residentFee": 25,
+        "nonresidentFee": 315,
+        "noteZh": "居民狩猎执照（Item 101）$25；**非居民普通狩猎执照（Non-resident General Hunting License，Item 105）$315**，「Valid to hunt any legal bird or animal (including deer)」，从购买日起到 8 月 31 日有效（8 月 15 日开卖）。**只打鸟的非居民可以改买 $48 的 5 天执照**（见下一项）。17 岁以下的非居民按居民算，买 $7 的青少年狩猎执照（Item 169，免州背书，要 HIP）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物 / 外来动物狩猎执照（可代替 $315 执照）",
+        "nameEn": "Non-resident Special 5-Day Small Game/Exotic Hunting License",
+        "nonresidentFee": 48,
+        "noteZh": "非居民，连续 5 天有效（日期印在执照上）：「Valid to hunt exotic animals, all legal game birds (except wild turkey), all non-game animals, fur-bearing animals, squirrel, and javelina」——**鸭、雁、鹤、鸽、鹌鹑、雉鸡等所有猎鸟（火鸡除外）都能用**；不能打鹿、叉角羚、大角羊和短吻鳄。背书照样要买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "得州候鸟背书",
+        "nameEn": "Texas Migratory Game Bird Endorsement",
+        "residentFee": 7,
+        "nonresidentFee": 7,
+        "noteZh": "17 岁以上打任何候鸟（鸭、雁、骨顶、秧鸡、水鸡、沙锥、鸽、沙丘鹤、丘鹬）都要（Item 168，居民和非居民同价 $7）；持青少年执照的 17 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦水禽印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "16 岁以上打水禽要有（Item 138，「$25 plus fulfillment」）；TPWD 卖的电子印花印在执照上或在电子执照上生效，整季有效，实体印花 3 月 10 日后寄出。打鸽、鹤、秧鸡、沙锥、丘鹬不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（免费）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打任何候鸟都要（Item 137，免费），买执照时告诉店员要打候鸟、回答几个问题，执照上会印「HIP」；「A HIP certification from another state is not valid in Texas」。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "年度公共狩猎许可（在 TPWD 公共猎区打猎用）",
+        "nameEn": "Annual Public Hunting Permit",
+        "residentFee": 48,
+        "nonresidentFee": 48,
+        "noteZh": "17 岁以上在 TPWD 拥有、管理或租下的公共猎区（WMA、州立公园、租来的鸽 / 小型猎物地块等 180 多个区域）打猎要有（Item 173，居民和非居民都 $48，2026-27 公共狩猎年到 2027 年 8 月 31 日）；「you must hold or purchase a season Hunting license to purchase an Annual Public Hunting Permit」。17 岁以下跟着持证成年人免费。只在私人土地打不用。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "duck-zones",
+    "sources": [
+      {
+        "label": "TPWD 2026-2027 Outdoor Annual Hunting Regulations（PDF：高地鸟 p.18、候鸟规则和 HIP p.19–21、鸽和鸭 p.22–23、雁 / 沙丘鹤 / 其他候鸟 p.24–25、不受保护的鸟 p.29、定义和猎具 p.3–5）",
+        "url": "https://tpwd.texas.gov/documents/237/pwd_bk_l2000_1170a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Duck 2026-2027 Seasons & Regulations（鸭区、季节、袋数、dusky duck、青少年和退伍军人日、鹰猎季）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/duck",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：2026-2027 Hunting Season Dates",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/2026-2027-hunting-season-dates",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：License, Permit and Endorsement Requirements: Migratory Game Bird（执照、APH、背书、联邦印花、HIP、退伍军人证明）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/migratory-game-bird-regulations/stamps-permits-and-certification",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Endorsements（候鸟背书、高地鸟背书 $7，联邦水禽印花 $25 加手续费）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-endorsements",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "USFWS Migratory Game Bird Hunting Memorandum 2026–01: Authorization Conditions（2026-27 联邦框架：中部候鸟线鸭 / 雁 / 鹤 / 鸽 / 秧鸡 / 沙锥 / 丘鹬，得州各区界线）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023-24 and 2024-25 Hunting Seasons（表 1C 得州鸭 / 雁、表 5 9 月水鸭季、表 13 哀鸽、表 14 白翅哀鸽、表 16–20 丘鹬 / 沙锥 / 骨顶 / 水鸡 / 秧鸡）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "american-coot",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "骨顶和鸭同季、同鸭区（HPMMU 10 月 24–25 日、10 月 30 日–2027 年 1 月 31 日；北区 11 月 14–29 日、12 月 5 日–1 月 31 日；南区 11 月 7–29 日、12 月 12 日–1 月 31 日），每天 15 只、持有 45 只，青少年和退伍军人日也能打。TPWD 把骨顶算在「waterfowl」里（公共猎区定义：「Ducks (including teal), mergansers, coots and geese」），要候鸟背书、HIP，全州用无毒弹；TPWD 写「A valid Federal Duck Stamp … required of waterfowl hunters 16 years of age or older」。非居民用 $48 的 5 天执照就行。",
+    "seasonsZh": "2026–27 年：\n- **HPMMU**：10 月 24–25 日、10 月 30 日–2027 年 1 月 31 日\n- **北区**：11 月 14–29 日、12 月 5 日–2027 年 1 月 31 日\n- **南区**：11 月 7–29 日、12 月 12 日–2027 年 1 月 31 日\n- 各区青少年 / 退伍军人日",
+    "bagLimitZh": "- 每天 15 只，持有 45 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照",
+        "nameEn": "Hunting License (Resident / Non-resident General)",
+        "residentFee": 25,
+        "nonresidentFee": 315,
+        "noteZh": "居民狩猎执照（Item 101）$25；**非居民普通狩猎执照（Non-resident General Hunting License，Item 105）$315**，「Valid to hunt any legal bird or animal (including deer)」，从购买日起到 8 月 31 日有效（8 月 15 日开卖）。**只打鸟的非居民可以改买 $48 的 5 天执照**（见下一项）。17 岁以下的非居民按居民算，买 $7 的青少年狩猎执照（Item 169，免州背书，要 HIP）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物 / 外来动物狩猎执照（可代替 $315 执照）",
+        "nameEn": "Non-resident Special 5-Day Small Game/Exotic Hunting License",
+        "nonresidentFee": 48,
+        "noteZh": "非居民，连续 5 天有效（日期印在执照上）：「Valid to hunt exotic animals, all legal game birds (except wild turkey), all non-game animals, fur-bearing animals, squirrel, and javelina」——**鸭、雁、鹤、鸽、鹌鹑、雉鸡等所有猎鸟（火鸡除外）都能用**；不能打鹿、叉角羚、大角羊和短吻鳄。背书照样要买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "得州候鸟背书",
+        "nameEn": "Texas Migratory Game Bird Endorsement",
+        "residentFee": 7,
+        "nonresidentFee": 7,
+        "noteZh": "17 岁以上打任何候鸟（鸭、雁、骨顶、秧鸡、水鸡、沙锥、鸽、沙丘鹤、丘鹬）都要（Item 168，居民和非居民同价 $7）；持青少年执照的 17 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦水禽印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "16 岁以上打水禽要有（Item 138，「$25 plus fulfillment」）；TPWD 卖的电子印花印在执照上或在电子执照上生效，整季有效，实体印花 3 月 10 日后寄出。打鸽、鹤、秧鸡、沙锥、丘鹬不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（免费）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打任何候鸟都要（Item 137，免费），买执照时告诉店员要打候鸟、回答几个问题，执照上会印「HIP」；「A HIP certification from another state is not valid in Texas」。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "年度公共狩猎许可（在 TPWD 公共猎区打猎用）",
+        "nameEn": "Annual Public Hunting Permit",
+        "residentFee": 48,
+        "nonresidentFee": 48,
+        "noteZh": "17 岁以上在 TPWD 拥有、管理或租下的公共猎区（WMA、州立公园、租来的鸽 / 小型猎物地块等 180 多个区域）打猎要有（Item 173，居民和非居民都 $48，2026-27 公共狩猎年到 2027 年 8 月 31 日）；「you must hold or purchase a season Hunting license to purchase an Annual Public Hunting Permit」。17 岁以下跟着持证成年人免费。只在私人土地打不用。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "duck-zones",
+    "sources": [
+      {
+        "label": "TPWD 2026-2027 Outdoor Annual Hunting Regulations（PDF：高地鸟 p.18、候鸟规则和 HIP p.19–21、鸽和鸭 p.22–23、雁 / 沙丘鹤 / 其他候鸟 p.24–25、不受保护的鸟 p.29、定义和猎具 p.3–5）",
+        "url": "https://tpwd.texas.gov/documents/237/pwd_bk_l2000_1170a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Duck 2026-2027 Seasons & Regulations（鸭区、季节、袋数、dusky duck、青少年和退伍军人日、鹰猎季）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/duck",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：2026-2027 Hunting Season Dates",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/2026-2027-hunting-season-dates",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：License, Permit and Endorsement Requirements: Migratory Game Bird（执照、APH、背书、联邦印花、HIP、退伍军人证明）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/migratory-game-bird-regulations/stamps-permits-and-certification",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Endorsements（候鸟背书、高地鸟背书 $7，联邦水禽印花 $25 加手续费）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-endorsements",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD：APH What You Need to Know 2026-27（公共猎区规定、橙色衣物、青少年、签到）",
+        "url": "https://tpwd.texas.gov/huntwild/hunt/public/annual_public_hunting/need-to-know/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "USFWS Migratory Game Bird Hunting Memorandum 2026–01: Authorization Conditions（2026-27 联邦框架：中部候鸟线鸭 / 雁 / 鹤 / 鸽 / 秧鸡 / 沙锥 / 丘鹬，得州各区界线）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "geese",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "雁分**西区**和**东区**（以 IH-35 / IH-35W / US 81 为界，和鸭区不同）：东区 9 月 12–27 日有**早期加拿大雁季**（每天 5 只），常规季东区暗色雁 11 月 7 日–2027 年 1 月 31 日（每天 5 只、白额雁最多 2）、光雁 11 月 7 日–2 月 19 日，西区暗色雁和光雁 11 月 7 日–2 月 7 日；两区光雁都是**每天 5 只**（联邦框架允许 50 只，得州选了 5 只），2026-27 年法规没有春季光雁保护令。不用抽签。非居民用 $48 的 5 天执照加候鸟背书、HIP、联邦水禽印花；全州用无毒弹。TPWD 2025–26 季调查全州约 13,200 名猎雁人打到约 4.2 万只雁。",
+    "seasonsZh": "2026–27 年（雁区和鸭区不同）：\n- **东区早期加拿大雁季**：9 月 12–27 日\n- **东区暗色雁**（加拿大雁、白额雁等）：11 月 7 日–2027 年 1 月 31 日\n- **东区光雁**（雪雁、蓝雁、罗斯雁）：11 月 7 日–2027 年 2 月 19 日\n- **西区暗色雁和光雁**：11 月 7 日–2027 年 2 月 7 日\n- 青少年水禽日（各鸭区，见鸭）也可以打雁\n- 2026-27 年法规没有春季光雁保护令（Light Goose Conservation Order）",
+    "bagLimitZh": "- 西区：暗色雁每天 5 只、光雁每天 5 只\n- 东区：早期加拿大雁每天 5 只；暗色雁每天 5 只（白额雁最多 2）；光雁每天 5 只\n- 持有量为每天袋数的 3 倍",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照",
+        "nameEn": "Hunting License (Resident / Non-resident General)",
+        "residentFee": 25,
+        "nonresidentFee": 315,
+        "noteZh": "居民狩猎执照（Item 101）$25；**非居民普通狩猎执照（Non-resident General Hunting License，Item 105）$315**，「Valid to hunt any legal bird or animal (including deer)」，从购买日起到 8 月 31 日有效（8 月 15 日开卖）。**只打鸟的非居民可以改买 $48 的 5 天执照**（见下一项）。17 岁以下的非居民按居民算，买 $7 的青少年狩猎执照（Item 169，免州背书，要 HIP）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物 / 外来动物狩猎执照（可代替 $315 执照）",
+        "nameEn": "Non-resident Special 5-Day Small Game/Exotic Hunting License",
+        "nonresidentFee": 48,
+        "noteZh": "非居民，连续 5 天有效（日期印在执照上）：「Valid to hunt exotic animals, all legal game birds (except wild turkey), all non-game animals, fur-bearing animals, squirrel, and javelina」——**鸭、雁、鹤、鸽、鹌鹑、雉鸡等所有猎鸟（火鸡除外）都能用**；不能打鹿、叉角羚、大角羊和短吻鳄。背书照样要买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "得州候鸟背书",
+        "nameEn": "Texas Migratory Game Bird Endorsement",
+        "residentFee": 7,
+        "nonresidentFee": 7,
+        "noteZh": "17 岁以上打任何候鸟（鸭、雁、骨顶、秧鸡、水鸡、沙锥、鸽、沙丘鹤、丘鹬）都要（Item 168，居民和非居民同价 $7）；持青少年执照的 17 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦水禽印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "16 岁以上打水禽要有（Item 138，「$25 plus fulfillment」）；TPWD 卖的电子印花印在执照上或在电子执照上生效，整季有效，实体印花 3 月 10 日后寄出。打鸽、鹤、秧鸡、沙锥、丘鹬不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（免费）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打任何候鸟都要（Item 137，免费），买执照时告诉店员要打候鸟、回答几个问题，执照上会印「HIP」；「A HIP certification from another state is not valid in Texas」。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "年度公共狩猎许可（在 TPWD 公共猎区打猎用）",
+        "nameEn": "Annual Public Hunting Permit",
+        "residentFee": 48,
+        "nonresidentFee": 48,
+        "noteZh": "17 岁以上在 TPWD 拥有、管理或租下的公共猎区（WMA、州立公园、租来的鸽 / 小型猎物地块等 180 多个区域）打猎要有（Item 173，居民和非居民都 $48，2026-27 公共狩猎年到 2027 年 8 月 31 日）；「you must hold or purchase a season Hunting license to purchase an Annual Public Hunting Permit」。17 岁以下跟着持证成年人免费。只在私人土地打不用。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "goose-zones",
+    "sources": [
+      {
+        "label": "TPWD 2026-2027 Outdoor Annual Hunting Regulations（PDF：高地鸟 p.18、候鸟规则和 HIP p.19–21、鸽和鸭 p.22–23、雁 / 沙丘鹤 / 其他候鸟 p.24–25、不受保护的鸟 p.29、定义和猎具 p.3–5）",
+        "url": "https://tpwd.texas.gov/documents/237/pwd_bk_l2000_1170a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Goose 2026-2027（雁区、早期加拿大雁、暗色雁、光雁）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/goose",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Duck 2026-2027 Seasons & Regulations（鸭区、季节、袋数、dusky duck、青少年和退伍军人日、鹰猎季）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/duck",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：2026-2027 Hunting Season Dates",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/2026-2027-hunting-season-dates",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：License, Permit and Endorsement Requirements: Migratory Game Bird（执照、APH、背书、联邦印花、HIP、退伍军人证明）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/migratory-game-bird-regulations/stamps-permits-and-certification",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Methods: Migratory Game Bird（霰弹枪、无毒弹、诱饵）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/migratory-game-bird-regulations/methods",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Licenses（居民 $25、非居民普通 $315、非居民 5 天小型猎物 / 外来动物 $48、青少年 $7）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-licenses",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Endorsements（候鸟背书、高地鸟背书 $7，联邦水禽印花 $25 加手续费）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-endorsements",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Permits & Certifications（联邦沙丘鹤许可、HIP、年度公共狩猎许可 $48、每日许可 $20）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-permits-certifications",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD：Annual Public Hunting Permit / Walk-in Hunts 2026-27（$48 APH、180 多个区域、约 120 块租来的鸽和小型猎物地块）",
+        "url": "https://tpwd.texas.gov/huntwild/hunt/public/annual_public_hunting/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD 2026-27 Public Hunting Lands Map Booklet（8 个公共狩猎区域的「Hunting Opportunity Offered by Species」速查表）",
+        "url": "https://tpwd.texas.gov/publications/pwdpubs/media/pwd_bk_w7000_0112a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "USFWS Migratory Game Bird Hunting Memorandum 2026–01: Authorization Conditions（2026-27 联邦框架：中部候鸟线鸭 / 雁 / 鹤 / 鸽 / 秧鸡 / 沙锥 / 丘鹬，得州各区界线）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD：Harvest Surveys（2025-26 Statewide Small Game Harvest Estimates：猎人数、成功率、出猎日、猎获）",
+        "url": "https://tpwd.texas.gov/huntwild/hunt/planning/harvest_surveys/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023-24 and 2024-25 Hunting Seasons（表 1C 得州鸭 / 雁、表 5 9 月水鸭季、表 13 哀鸽、表 14 白翅哀鸽、表 16–20 丘鹬 / 沙锥 / 骨顶 / 水鸡 / 秧鸡）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "snow-goose",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "雪雁（含蓝色型）算光雁：东区 2026 年 11 月 7 日–2027 年 2 月 19 日、西区 11 月 7 日–2 月 7 日，**每天 5 只**、持有 15 只（联邦框架允许每天 50 只、不限持有，得州选得严）。TPWD 2026-27 年法规和季节日期页都没有光雁保护令（Light Goose Conservation Order），所以春季不能打，也不能用电子诱鸟器。不用抽签；非居民用 $48 的 5 天执照加候鸟背书、HIP、联邦水禽印花，必须用无毒弹。USFWS 估计 2024–25 季得州打到雪雁 21,624、蓝雁 1,201 只。",
+    "seasonsZh": "2026–27 年：\n- **东区光雁**：11 月 7 日–2027 年 2 月 19 日\n- **西区光雁**：11 月 7 日–2027 年 2 月 7 日\n- 2026-27 年法规没有春季光雁保护令",
+    "bagLimitZh": "- 光雁（雪雁含蓝色型、罗斯雁）两区都是每天 5 只，持有 15 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照",
+        "nameEn": "Hunting License (Resident / Non-resident General)",
+        "residentFee": 25,
+        "nonresidentFee": 315,
+        "noteZh": "居民狩猎执照（Item 101）$25；**非居民普通狩猎执照（Non-resident General Hunting License，Item 105）$315**，「Valid to hunt any legal bird or animal (including deer)」，从购买日起到 8 月 31 日有效（8 月 15 日开卖）。**只打鸟的非居民可以改买 $48 的 5 天执照**（见下一项）。17 岁以下的非居民按居民算，买 $7 的青少年狩猎执照（Item 169，免州背书，要 HIP）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物 / 外来动物狩猎执照（可代替 $315 执照）",
+        "nameEn": "Non-resident Special 5-Day Small Game/Exotic Hunting License",
+        "nonresidentFee": 48,
+        "noteZh": "非居民，连续 5 天有效（日期印在执照上）：「Valid to hunt exotic animals, all legal game birds (except wild turkey), all non-game animals, fur-bearing animals, squirrel, and javelina」——**鸭、雁、鹤、鸽、鹌鹑、雉鸡等所有猎鸟（火鸡除外）都能用**；不能打鹿、叉角羚、大角羊和短吻鳄。背书照样要买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "得州候鸟背书",
+        "nameEn": "Texas Migratory Game Bird Endorsement",
+        "residentFee": 7,
+        "nonresidentFee": 7,
+        "noteZh": "17 岁以上打任何候鸟（鸭、雁、骨顶、秧鸡、水鸡、沙锥、鸽、沙丘鹤、丘鹬）都要（Item 168，居民和非居民同价 $7）；持青少年执照的 17 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦水禽印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "16 岁以上打水禽要有（Item 138，「$25 plus fulfillment」）；TPWD 卖的电子印花印在执照上或在电子执照上生效，整季有效，实体印花 3 月 10 日后寄出。打鸽、鹤、秧鸡、沙锥、丘鹬不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（免费）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打任何候鸟都要（Item 137，免费），买执照时告诉店员要打候鸟、回答几个问题，执照上会印「HIP」；「A HIP certification from another state is not valid in Texas」。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "年度公共狩猎许可（在 TPWD 公共猎区打猎用）",
+        "nameEn": "Annual Public Hunting Permit",
+        "residentFee": 48,
+        "nonresidentFee": 48,
+        "noteZh": "17 岁以上在 TPWD 拥有、管理或租下的公共猎区（WMA、州立公园、租来的鸽 / 小型猎物地块等 180 多个区域）打猎要有（Item 173，居民和非居民都 $48，2026-27 公共狩猎年到 2027 年 8 月 31 日）；「you must hold or purchase a season Hunting license to purchase an Annual Public Hunting Permit」。17 岁以下跟着持证成年人免费。只在私人土地打不用。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "goose-zones",
+    "sources": [
+      {
+        "label": "TPWD 2026-2027 Outdoor Annual Hunting Regulations（PDF：高地鸟 p.18、候鸟规则和 HIP p.19–21、鸽和鸭 p.22–23、雁 / 沙丘鹤 / 其他候鸟 p.24–25、不受保护的鸟 p.29、定义和猎具 p.3–5）",
+        "url": "https://tpwd.texas.gov/documents/237/pwd_bk_l2000_1170a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Goose 2026-2027（雁区、早期加拿大雁、暗色雁、光雁）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/goose",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：2026-2027 Hunting Season Dates",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/2026-2027-hunting-season-dates",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：License, Permit and Endorsement Requirements: Migratory Game Bird（执照、APH、背书、联邦印花、HIP、退伍军人证明）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/migratory-game-bird-regulations/stamps-permits-and-certification",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Methods: Migratory Game Bird（霰弹枪、无毒弹、诱饵）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/migratory-game-bird-regulations/methods",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Endorsements（候鸟背书、高地鸟背书 $7，联邦水禽印花 $25 加手续费）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-endorsements",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "USFWS Migratory Game Bird Hunting Memorandum 2026–01: Authorization Conditions（2026-27 联邦框架：中部候鸟线鸭 / 雁 / 鹤 / 鸽 / 秧鸡 / 沙锥 / 丘鹬，得州各区界线）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023-24 and 2024-25 Hunting Seasons（表 1C 得州鸭 / 雁、表 5 9 月水鸭季、表 13 哀鸽、表 14 白翅哀鸽、表 16–20 丘鹬 / 沙锥 / 骨顶 / 水鸡 / 秧鸡）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "rosss-goose",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "罗斯雁算光雁，和雪雁同季同袋数：东区 2026 年 11 月 7 日–2027 年 2 月 19 日、西区 11 月 7 日–2 月 7 日，光雁合计每天 5 只、持有 15 只；2026-27 年没有光雁保护令。非居民用 $48 的 5 天执照加候鸟背书、HIP、联邦水禽印花，必须用无毒弹。USFWS 估计 2024–25 季得州打到罗斯雁 6,607 只。",
+    "seasonsZh": "2026–27 年：\n- **东区光雁**：11 月 7 日–2027 年 2 月 19 日\n- **西区光雁**：11 月 7 日–2027 年 2 月 7 日\n- 2026-27 年法规没有春季光雁保护令",
+    "bagLimitZh": "- 光雁（雪雁含蓝色型、罗斯雁）两区都是每天 5 只，持有 15 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照",
+        "nameEn": "Hunting License (Resident / Non-resident General)",
+        "residentFee": 25,
+        "nonresidentFee": 315,
+        "noteZh": "居民狩猎执照（Item 101）$25；**非居民普通狩猎执照（Non-resident General Hunting License，Item 105）$315**，「Valid to hunt any legal bird or animal (including deer)」，从购买日起到 8 月 31 日有效（8 月 15 日开卖）。**只打鸟的非居民可以改买 $48 的 5 天执照**（见下一项）。17 岁以下的非居民按居民算，买 $7 的青少年狩猎执照（Item 169，免州背书，要 HIP）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物 / 外来动物狩猎执照（可代替 $315 执照）",
+        "nameEn": "Non-resident Special 5-Day Small Game/Exotic Hunting License",
+        "nonresidentFee": 48,
+        "noteZh": "非居民，连续 5 天有效（日期印在执照上）：「Valid to hunt exotic animals, all legal game birds (except wild turkey), all non-game animals, fur-bearing animals, squirrel, and javelina」——**鸭、雁、鹤、鸽、鹌鹑、雉鸡等所有猎鸟（火鸡除外）都能用**；不能打鹿、叉角羚、大角羊和短吻鳄。背书照样要买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "得州候鸟背书",
+        "nameEn": "Texas Migratory Game Bird Endorsement",
+        "residentFee": 7,
+        "nonresidentFee": 7,
+        "noteZh": "17 岁以上打任何候鸟（鸭、雁、骨顶、秧鸡、水鸡、沙锥、鸽、沙丘鹤、丘鹬）都要（Item 168，居民和非居民同价 $7）；持青少年执照的 17 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦水禽印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "16 岁以上打水禽要有（Item 138，「$25 plus fulfillment」）；TPWD 卖的电子印花印在执照上或在电子执照上生效，整季有效，实体印花 3 月 10 日后寄出。打鸽、鹤、秧鸡、沙锥、丘鹬不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（免费）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打任何候鸟都要（Item 137，免费），买执照时告诉店员要打候鸟、回答几个问题，执照上会印「HIP」；「A HIP certification from another state is not valid in Texas」。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "年度公共狩猎许可（在 TPWD 公共猎区打猎用）",
+        "nameEn": "Annual Public Hunting Permit",
+        "residentFee": 48,
+        "nonresidentFee": 48,
+        "noteZh": "17 岁以上在 TPWD 拥有、管理或租下的公共猎区（WMA、州立公园、租来的鸽 / 小型猎物地块等 180 多个区域）打猎要有（Item 173，居民和非居民都 $48，2026-27 公共狩猎年到 2027 年 8 月 31 日）；「you must hold or purchase a season Hunting license to purchase an Annual Public Hunting Permit」。17 岁以下跟着持证成年人免费。只在私人土地打不用。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "goose-zones",
+    "sources": [
+      {
+        "label": "TPWD 2026-2027 Outdoor Annual Hunting Regulations（PDF：高地鸟 p.18、候鸟规则和 HIP p.19–21、鸽和鸭 p.22–23、雁 / 沙丘鹤 / 其他候鸟 p.24–25、不受保护的鸟 p.29、定义和猎具 p.3–5）",
+        "url": "https://tpwd.texas.gov/documents/237/pwd_bk_l2000_1170a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Goose 2026-2027（雁区、早期加拿大雁、暗色雁、光雁）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/goose",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：2026-2027 Hunting Season Dates",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/2026-2027-hunting-season-dates",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：License, Permit and Endorsement Requirements: Migratory Game Bird（执照、APH、背书、联邦印花、HIP、退伍军人证明）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/migratory-game-bird-regulations/stamps-permits-and-certification",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Endorsements（候鸟背书、高地鸟背书 $7，联邦水禽印花 $25 加手续费）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-endorsements",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023-24 and 2024-25 Hunting Seasons（表 1C 得州鸭 / 雁、表 5 9 月水鸭季、表 13 哀鸽、表 14 白翅哀鸽、表 16–20 丘鹬 / 沙锥 / 骨顶 / 水鸡 / 秧鸡）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "sandhill-crane",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "沙丘鹤分三区：**A 区**（西部）2026 年 10 月 31 日–2027 年 1 月 31 日、**B 区**（中北部）11 月 27 日–1 月 31 日，每天 3 只、持有 9 只；**C 区**（南部和沿海）12 月 12 日–1 月 17 日，每天 2 只、持有 6 只；东北部和 Corpus Christi–Lavaca 湾的沿海带不开放（254 个县里 191 个有鹤季）。不用抽签，但要**联邦沙丘鹤狩猎许可**（免费，必须由 TPWD 在网上或执法办公室发）、候鸟背书和 HIP，不用联邦水禽印花；**非居民用 $48 的 5 天执照就行**。得州是全美猎鹤最多的州：2025–26 季发出 70,380 张鹤许可，21,163 名活跃猎人打到 57,091 只（USFWS）。濒危的美洲鹤在得州越冬，开枪前一定要认清。",
+    "seasonsZh": "- **A 区**：2026 年 10 月 31 日–2027 年 1 月 31 日\n- **B 区**：2026 年 11 月 27 日–2027 年 1 月 31 日\n- **C 区**：2026 年 12 月 12 日–2027 年 1 月 17 日（关闭区除外）",
+    "bagLimitZh": "- A 区、B 区：每天 3 只，持有 9 只\n- C 区：每天 2 只，持有 6 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照",
+        "nameEn": "Hunting License (Resident / Non-resident General)",
+        "residentFee": 25,
+        "nonresidentFee": 315,
+        "noteZh": "居民狩猎执照（Item 101）$25；**非居民普通狩猎执照（Non-resident General Hunting License，Item 105）$315**，「Valid to hunt any legal bird or animal (including deer)」，从购买日起到 8 月 31 日有效（8 月 15 日开卖）。**只打鸟的非居民可以改买 $48 的 5 天执照**（见下一项）。17 岁以下的非居民按居民算，买 $7 的青少年狩猎执照（Item 169，免州背书，要 HIP）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物 / 外来动物狩猎执照（可代替 $315 执照）",
+        "nameEn": "Non-resident Special 5-Day Small Game/Exotic Hunting License",
+        "nonresidentFee": 48,
+        "noteZh": "非居民，连续 5 天有效（日期印在执照上）：「Valid to hunt exotic animals, all legal game birds (except wild turkey), all non-game animals, fur-bearing animals, squirrel, and javelina」——**鸭、雁、鹤、鸽、鹌鹑、雉鸡等所有猎鸟（火鸡除外）都能用**；不能打鹿、叉角羚、大角羊和短吻鳄。背书照样要买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "得州候鸟背书",
+        "nameEn": "Texas Migratory Game Bird Endorsement",
+        "residentFee": 7,
+        "nonresidentFee": 7,
+        "noteZh": "17 岁以上打任何候鸟（鸭、雁、骨顶、秧鸡、水鸡、沙锥、鸽、沙丘鹤、丘鹬）都要（Item 168，居民和非居民同价 $7）；持青少年执照的 17 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（免费）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打任何候鸟都要（Item 137，免费），买执照时告诉店员要打候鸟、回答几个问题，执照上会印「HIP」；「A HIP certification from another state is not valid in Texas」。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦沙丘鹤狩猎许可（免费）",
+        "nameEn": "Federal Sandhill Crane Hunting Permit",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打沙丘鹤要有（Item 590，免费），必须由 TPWD 发：只能在网上（txfgsales.com）或 TPWD 执法办公室、奥斯汀总部办；网上办的以交易收据代替许可。26% 的持证人会被抽到填联邦猎获调查。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "年度公共狩猎许可（在 TPWD 公共猎区打猎用）",
+        "nameEn": "Annual Public Hunting Permit",
+        "residentFee": 48,
+        "nonresidentFee": 48,
+        "noteZh": "17 岁以上在 TPWD 拥有、管理或租下的公共猎区（WMA、州立公园、租来的鸽 / 小型猎物地块等 180 多个区域）打猎要有（Item 173，居民和非居民都 $48，2026-27 公共狩猎年到 2027 年 8 月 31 日）；「you must hold or purchase a season Hunting license to purchase an Annual Public Hunting Permit」。17 岁以下跟着持证成年人免费。只在私人土地打不用。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "crane-zones",
+    "sources": [
+      {
+        "label": "TPWD 2026-2027 Outdoor Annual Hunting Regulations（PDF：高地鸟 p.18、候鸟规则和 HIP p.19–21、鸽和鸭 p.22–23、雁 / 沙丘鹤 / 其他候鸟 p.24–25、不受保护的鸟 p.29、定义和猎具 p.3–5）",
+        "url": "https://tpwd.texas.gov/documents/237/pwd_bk_l2000_1170a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Sandhill Crane 2026-2027（A/B/C 区、Zone C 关闭区、联邦沙丘鹤许可、美洲鹤）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/sandhill-crane",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：2026-2027 Hunting Season Dates",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/2026-2027-hunting-season-dates",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Species Illegal to Hunt: Migratory Game Bird（美洲鹤、天鹅等）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/migratory-game-bird-regulations/illegal-species",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：License, Permit and Endorsement Requirements: Migratory Game Bird（执照、APH、背书、联邦印花、HIP、退伍军人证明）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/migratory-game-bird-regulations/stamps-permits-and-certification",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Licenses（居民 $25、非居民普通 $315、非居民 5 天小型猎物 / 外来动物 $48、青少年 $7）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-licenses",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Endorsements（候鸟背书、高地鸟背书 $7，联邦水禽印花 $25 加手续费）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-endorsements",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Permits & Certifications（联邦沙丘鹤许可、HIP、年度公共狩猎许可 $48、每日许可 $20）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-permits-certifications",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD：Annual Public Hunting Permit / Walk-in Hunts 2026-27（$48 APH、180 多个区域、约 120 块租来的鸽和小型猎物地块）",
+        "url": "https://tpwd.texas.gov/huntwild/hunt/public/annual_public_hunting/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD 2026-27 Public Hunting Lands Map Booklet（8 个公共狩猎区域的「Hunting Opportunity Offered by Species」速查表）",
+        "url": "https://tpwd.texas.gov/publications/pwdpubs/media/pwd_bk_w7000_0112a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "USFWS Migratory Game Bird Hunting Memorandum 2026–01: Authorization Conditions（2026-27 联邦框架：中部候鸟线鸭 / 雁 / 鹤 / 鸽 / 秧鸡 / 沙锥 / 丘鹬，得州各区界线）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "USFWS：Status and Harvests of Sandhill Cranes 2026（表 1：2025–26 季中部大陆种群各州许可、猎获、猎人、出猎日）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-09/status-and-harvests-of-sandhill-cranes-2026.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "mourning-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "哀鸽是得州打得最多的猎鸟：三个鸽区 2026 年都从 **9 月 1 日**开季——北区 9 月 1 日–11 月 8 日、12 月 18 日–2027 年 1 月 7 日，中区 9 月 1 日–10 月 25 日、12 月 11 日–1 月 14 日，南区 9 月 1 日–10 月 25 日、12 月 18 日–1 月 21 日；哀鸽、白翅哀鸽、白额棕翅鸠合计每天 15 只（白额棕翅鸠最多 2）。不用抽签；要候鸟背书和 HIP，不用联邦印花。**非居民用 $48 的 5 天执照就行**。TPWD 2025–26 季调查约 32 万名猎鸽人打到约 616 万只哀鸽。",
+    "seasonsZh": "2026–27 年：\n- **北区**：9 月 1 日–11 月 8 日、12 月 18 日–2027 年 1 月 7 日\n- **中区**：9 月 1 日–10 月 25 日、12 月 11 日–2027 年 1 月 14 日\n- **南区**：9 月 1 日–10 月 25 日、12 月 18 日–2027 年 1 月 21 日\n- 鹰猎全州 11 月 13–29 日（每天 3 只）",
+    "bagLimitZh": "- 哀鸽、白翅哀鸽、白额棕翅鸠合计每天 15 只，其中白额棕翅鸠最多 2 只\n- 持有 45 只（白额棕翅鸠最多 6 只）\n- 灰斑鸠和原鸽不受保护、不计入袋数",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照",
+        "nameEn": "Hunting License (Resident / Non-resident General)",
+        "residentFee": 25,
+        "nonresidentFee": 315,
+        "noteZh": "居民狩猎执照（Item 101）$25；**非居民普通狩猎执照（Non-resident General Hunting License，Item 105）$315**，「Valid to hunt any legal bird or animal (including deer)」，从购买日起到 8 月 31 日有效（8 月 15 日开卖）。**只打鸟的非居民可以改买 $48 的 5 天执照**（见下一项）。17 岁以下的非居民按居民算，买 $7 的青少年狩猎执照（Item 169，免州背书，要 HIP）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物 / 外来动物狩猎执照（可代替 $315 执照）",
+        "nameEn": "Non-resident Special 5-Day Small Game/Exotic Hunting License",
+        "nonresidentFee": 48,
+        "noteZh": "非居民，连续 5 天有效（日期印在执照上）：「Valid to hunt exotic animals, all legal game birds (except wild turkey), all non-game animals, fur-bearing animals, squirrel, and javelina」——**鸭、雁、鹤、鸽、鹌鹑、雉鸡等所有猎鸟（火鸡除外）都能用**；不能打鹿、叉角羚、大角羊和短吻鳄。背书照样要买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "得州候鸟背书",
+        "nameEn": "Texas Migratory Game Bird Endorsement",
+        "residentFee": 7,
+        "nonresidentFee": 7,
+        "noteZh": "17 岁以上打任何候鸟（鸭、雁、骨顶、秧鸡、水鸡、沙锥、鸽、沙丘鹤、丘鹬）都要（Item 168，居民和非居民同价 $7）；持青少年执照的 17 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（免费）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打任何候鸟都要（Item 137，免费），买执照时告诉店员要打候鸟、回答几个问题，执照上会印「HIP」；「A HIP certification from another state is not valid in Texas」。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "年度公共狩猎许可（在 TPWD 公共猎区打猎用）",
+        "nameEn": "Annual Public Hunting Permit",
+        "residentFee": 48,
+        "nonresidentFee": 48,
+        "noteZh": "17 岁以上在 TPWD 拥有、管理或租下的公共猎区（WMA、州立公园、租来的鸽 / 小型猎物地块等 180 多个区域）打猎要有（Item 173，居民和非居民都 $48，2026-27 公共狩猎年到 2027 年 8 月 31 日）；「you must hold or purchase a season Hunting license to purchase an Annual Public Hunting Permit」。17 岁以下跟着持证成年人免费。只在私人土地打不用。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "dove-zones",
+    "sources": [
+      {
+        "label": "TPWD 2026-2027 Outdoor Annual Hunting Regulations（PDF：高地鸟 p.18、候鸟规则和 HIP p.19–21、鸽和鸭 p.22–23、雁 / 沙丘鹤 / 其他候鸟 p.24–25、不受保护的鸟 p.29、定义和猎具 p.3–5）",
+        "url": "https://tpwd.texas.gov/documents/237/pwd_bk_l2000_1170a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Dove 2026-2027（北 / 中 / 南三个鸽区、袋数、灰斑鸠和原鸽不受保护）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/dove",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：2026-2027 Hunting Season Dates",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/2026-2027-hunting-season-dates",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：New in Hunting for 2026-2027（南区鸽季提前到 9 月 1 日、取消白翅哀鸽特别日）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/new-this-year-hunting",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：License, Permit and Endorsement Requirements: Migratory Game Bird（执照、APH、背书、联邦印花、HIP、退伍军人证明）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/migratory-game-bird-regulations/stamps-permits-and-certification",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Methods: Migratory Game Bird（霰弹枪、无毒弹、诱饵）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/migratory-game-bird-regulations/methods",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Licenses（居民 $25、非居民普通 $315、非居民 5 天小型猎物 / 外来动物 $48、青少年 $7）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-licenses",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Endorsements（候鸟背书、高地鸟背书 $7，联邦水禽印花 $25 加手续费）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-endorsements",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Permits & Certifications（联邦沙丘鹤许可、HIP、年度公共狩猎许可 $48、每日许可 $20）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-permits-certifications",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD：Annual Public Hunting Permit / Walk-in Hunts 2026-27（$48 APH、180 多个区域、约 120 块租来的鸽和小型猎物地块）",
+        "url": "https://tpwd.texas.gov/huntwild/hunt/public/annual_public_hunting/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD 2026-27 Public Hunting Lands Map Booklet（8 个公共狩猎区域的「Hunting Opportunity Offered by Species」速查表）",
+        "url": "https://tpwd.texas.gov/publications/pwdpubs/media/pwd_bk_w7000_0112a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "USFWS Migratory Game Bird Hunting Memorandum 2026–01: Authorization Conditions（2026-27 联邦框架：中部候鸟线鸭 / 雁 / 鹤 / 鸽 / 秧鸡 / 沙锥 / 丘鹬，得州各区界线）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD：Regular (Daily) Permit Hunts 2026-27",
+        "url": "https://tpwd.texas.gov/huntwild/hunt/public/regular_daily_permits/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD：Harvest Surveys（2025-26 Statewide Small Game Harvest Estimates：猎人数、成功率、出猎日、猎获）",
+        "url": "https://tpwd.texas.gov/huntwild/hunt/planning/harvest_surveys/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023-24 and 2024-25 Hunting Seasons（表 1C 得州鸭 / 雁、表 5 9 月水鸭季、表 13 哀鸽、表 14 白翅哀鸽、表 16–20 丘鹬 / 沙锥 / 骨顶 / 水鸡 / 秧鸡）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "white-winged-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "白翅哀鸽和哀鸽同季同袋数（三个鸽区 2026 年 9 月 1 日开季，合计每天 15 只）。TPWD 说它原在南得州、「increasing statewide」。**2026-27 年取消了南区的白翅哀鸽特别日**，南区常规季改从 9 月 1 日开始。非居民用 $48 的 5 天执照加候鸟背书和 HIP。TPWD 2025–26 季调查全州打到约 186 万只白翅哀鸽。",
+    "seasonsZh": "2026–27 年：\n- **北区**：9 月 1 日–11 月 8 日、12 月 18 日–2027 年 1 月 7 日\n- **中区**：9 月 1 日–10 月 25 日、12 月 11 日–2027 年 1 月 14 日\n- **南区**：9 月 1 日–10 月 25 日、12 月 18 日–2027 年 1 月 21 日\n- 鹰猎全州 11 月 13–29 日（每天 3 只）",
+    "bagLimitZh": "- 哀鸽、白翅哀鸽、白额棕翅鸠合计每天 15 只，其中白额棕翅鸠最多 2 只\n- 持有 45 只（白额棕翅鸠最多 6 只）\n- 灰斑鸠和原鸽不受保护、不计入袋数",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照",
+        "nameEn": "Hunting License (Resident / Non-resident General)",
+        "residentFee": 25,
+        "nonresidentFee": 315,
+        "noteZh": "居民狩猎执照（Item 101）$25；**非居民普通狩猎执照（Non-resident General Hunting License，Item 105）$315**，「Valid to hunt any legal bird or animal (including deer)」，从购买日起到 8 月 31 日有效（8 月 15 日开卖）。**只打鸟的非居民可以改买 $48 的 5 天执照**（见下一项）。17 岁以下的非居民按居民算，买 $7 的青少年狩猎执照（Item 169，免州背书，要 HIP）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物 / 外来动物狩猎执照（可代替 $315 执照）",
+        "nameEn": "Non-resident Special 5-Day Small Game/Exotic Hunting License",
+        "nonresidentFee": 48,
+        "noteZh": "非居民，连续 5 天有效（日期印在执照上）：「Valid to hunt exotic animals, all legal game birds (except wild turkey), all non-game animals, fur-bearing animals, squirrel, and javelina」——**鸭、雁、鹤、鸽、鹌鹑、雉鸡等所有猎鸟（火鸡除外）都能用**；不能打鹿、叉角羚、大角羊和短吻鳄。背书照样要买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "得州候鸟背书",
+        "nameEn": "Texas Migratory Game Bird Endorsement",
+        "residentFee": 7,
+        "nonresidentFee": 7,
+        "noteZh": "17 岁以上打任何候鸟（鸭、雁、骨顶、秧鸡、水鸡、沙锥、鸽、沙丘鹤、丘鹬）都要（Item 168，居民和非居民同价 $7）；持青少年执照的 17 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（免费）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打任何候鸟都要（Item 137，免费），买执照时告诉店员要打候鸟、回答几个问题，执照上会印「HIP」；「A HIP certification from another state is not valid in Texas」。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "年度公共狩猎许可（在 TPWD 公共猎区打猎用）",
+        "nameEn": "Annual Public Hunting Permit",
+        "residentFee": 48,
+        "nonresidentFee": 48,
+        "noteZh": "17 岁以上在 TPWD 拥有、管理或租下的公共猎区（WMA、州立公园、租来的鸽 / 小型猎物地块等 180 多个区域）打猎要有（Item 173，居民和非居民都 $48，2026-27 公共狩猎年到 2027 年 8 月 31 日）；「you must hold or purchase a season Hunting license to purchase an Annual Public Hunting Permit」。17 岁以下跟着持证成年人免费。只在私人土地打不用。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "dove-zones",
+    "sources": [
+      {
+        "label": "TPWD 2026-2027 Outdoor Annual Hunting Regulations（PDF：高地鸟 p.18、候鸟规则和 HIP p.19–21、鸽和鸭 p.22–23、雁 / 沙丘鹤 / 其他候鸟 p.24–25、不受保护的鸟 p.29、定义和猎具 p.3–5）",
+        "url": "https://tpwd.texas.gov/documents/237/pwd_bk_l2000_1170a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Dove 2026-2027（北 / 中 / 南三个鸽区、袋数、灰斑鸠和原鸽不受保护）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/dove",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：2026-2027 Hunting Season Dates",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/2026-2027-hunting-season-dates",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：New in Hunting for 2026-2027（南区鸽季提前到 9 月 1 日、取消白翅哀鸽特别日）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/new-this-year-hunting",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：License, Permit and Endorsement Requirements: Migratory Game Bird（执照、APH、背书、联邦印花、HIP、退伍军人证明）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/migratory-game-bird-regulations/stamps-permits-and-certification",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Endorsements（候鸟背书、高地鸟背书 $7，联邦水禽印花 $25 加手续费）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-endorsements",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "USFWS Migratory Game Bird Hunting Memorandum 2026–01: Authorization Conditions（2026-27 联邦框架：中部候鸟线鸭 / 雁 / 鹤 / 鸽 / 秧鸡 / 沙锥 / 丘鹬，得州各区界线）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD：Harvest Surveys（2025-26 Statewide Small Game Harvest Estimates：猎人数、成功率、出猎日、猎获）",
+        "url": "https://tpwd.texas.gov/huntwild/hunt/planning/harvest_surveys/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023-24 and 2024-25 Hunting Seasons（表 1C 得州鸭 / 雁、表 5 9 月水鸭季、表 13 哀鸽、表 14 白翅哀鸽、表 16–20 丘鹬 / 沙锥 / 骨顶 / 水鸡 / 秧鸡）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "white-tipped-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "白额棕翅鸠（white-tipped dove，TPWD 也叫 white-fronted dove）只在南得州，和哀鸽同季，但在每天 15 只鸽里**最多 2 只**、持有最多 6 只。尾宽圆、翼下锈红色。非居民用 $48 的 5 天执照加候鸟背书和 HIP。TPWD 2025–26 季调查全州打到约 8.3 万只。",
+    "seasonsZh": "2026–27 年：\n- **北区**：9 月 1 日–11 月 8 日、12 月 18 日–2027 年 1 月 7 日\n- **中区**：9 月 1 日–10 月 25 日、12 月 11 日–2027 年 1 月 14 日\n- **南区**：9 月 1 日–10 月 25 日、12 月 18 日–2027 年 1 月 21 日\n- 鹰猎全州 11 月 13–29 日（每天 3 只）",
+    "bagLimitZh": "- 每天最多 2 只（算在哀鸽、白翅哀鸽合计 15 只里）\n- 持有最多 6 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照",
+        "nameEn": "Hunting License (Resident / Non-resident General)",
+        "residentFee": 25,
+        "nonresidentFee": 315,
+        "noteZh": "居民狩猎执照（Item 101）$25；**非居民普通狩猎执照（Non-resident General Hunting License，Item 105）$315**，「Valid to hunt any legal bird or animal (including deer)」，从购买日起到 8 月 31 日有效（8 月 15 日开卖）。**只打鸟的非居民可以改买 $48 的 5 天执照**（见下一项）。17 岁以下的非居民按居民算，买 $7 的青少年狩猎执照（Item 169，免州背书，要 HIP）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物 / 外来动物狩猎执照（可代替 $315 执照）",
+        "nameEn": "Non-resident Special 5-Day Small Game/Exotic Hunting License",
+        "nonresidentFee": 48,
+        "noteZh": "非居民，连续 5 天有效（日期印在执照上）：「Valid to hunt exotic animals, all legal game birds (except wild turkey), all non-game animals, fur-bearing animals, squirrel, and javelina」——**鸭、雁、鹤、鸽、鹌鹑、雉鸡等所有猎鸟（火鸡除外）都能用**；不能打鹿、叉角羚、大角羊和短吻鳄。背书照样要买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "得州候鸟背书",
+        "nameEn": "Texas Migratory Game Bird Endorsement",
+        "residentFee": 7,
+        "nonresidentFee": 7,
+        "noteZh": "17 岁以上打任何候鸟（鸭、雁、骨顶、秧鸡、水鸡、沙锥、鸽、沙丘鹤、丘鹬）都要（Item 168，居民和非居民同价 $7）；持青少年执照的 17 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（免费）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打任何候鸟都要（Item 137，免费），买执照时告诉店员要打候鸟、回答几个问题，执照上会印「HIP」；「A HIP certification from another state is not valid in Texas」。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "年度公共狩猎许可（在 TPWD 公共猎区打猎用）",
+        "nameEn": "Annual Public Hunting Permit",
+        "residentFee": 48,
+        "nonresidentFee": 48,
+        "noteZh": "17 岁以上在 TPWD 拥有、管理或租下的公共猎区（WMA、州立公园、租来的鸽 / 小型猎物地块等 180 多个区域）打猎要有（Item 173，居民和非居民都 $48，2026-27 公共狩猎年到 2027 年 8 月 31 日）；「you must hold or purchase a season Hunting license to purchase an Annual Public Hunting Permit」。17 岁以下跟着持证成年人免费。只在私人土地打不用。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "dove-zones",
+    "sources": [
+      {
+        "label": "TPWD 2026-2027 Outdoor Annual Hunting Regulations（PDF：高地鸟 p.18、候鸟规则和 HIP p.19–21、鸽和鸭 p.22–23、雁 / 沙丘鹤 / 其他候鸟 p.24–25、不受保护的鸟 p.29、定义和猎具 p.3–5）",
+        "url": "https://tpwd.texas.gov/documents/237/pwd_bk_l2000_1170a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Dove 2026-2027（北 / 中 / 南三个鸽区、袋数、灰斑鸠和原鸽不受保护）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/dove",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：2026-2027 Hunting Season Dates",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/2026-2027-hunting-season-dates",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：License, Permit and Endorsement Requirements: Migratory Game Bird（执照、APH、背书、联邦印花、HIP、退伍军人证明）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/migratory-game-bird-regulations/stamps-permits-and-certification",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Endorsements（候鸟背书、高地鸟背书 $7，联邦水禽印花 $25 加手续费）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-endorsements",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "USFWS Migratory Game Bird Hunting Memorandum 2026–01: Authorization Conditions（2026-27 联邦框架：中部候鸟线鸭 / 雁 / 鹤 / 鸽 / 秧鸡 / 沙锥 / 丘鹬，得州各区界线）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD：Harvest Surveys（2025-26 Statewide Small Game Harvest Estimates：猎人数、成功率、出猎日、猎获）",
+        "url": "https://tpwd.texas.gov/huntwild/hunt/planning/harvest_surveys/",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "eurasian-collared-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "灰斑鸠在得州**不受州和联邦法律保护**：「There is no closed season or bag limit restrictions for Eurasian collared-doves」，全年随时可打、不限数量，只要有狩猎执照（非居民 $48 的 5 天执照也行），不用候鸟背书和 HIP。TPWD 建议留着羽毛，方便证明不是算袋数的哀鸽。TPWD 2025–26 季调查猎鸽人顺带打到约 40 万只。",
+    "seasonsZh": "- 全年，没有关闭期",
+    "bagLimitZh": "- 不限每天袋数和持有量",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照",
+        "nameEn": "Hunting License (Resident / Non-resident General)",
+        "residentFee": 25,
+        "nonresidentFee": 315,
+        "noteZh": "居民狩猎执照（Item 101）$25；**非居民普通狩猎执照（Non-resident General Hunting License，Item 105）$315**，「Valid to hunt any legal bird or animal (including deer)」，从购买日起到 8 月 31 日有效（8 月 15 日开卖）。**只打鸟的非居民可以改买 $48 的 5 天执照**（见下一项）。17 岁以下的非居民按居民算，买 $7 的青少年狩猎执照（Item 169，免州背书，要 HIP）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物 / 外来动物狩猎执照（可代替 $315 执照）",
+        "nameEn": "Non-resident Special 5-Day Small Game/Exotic Hunting License",
+        "nonresidentFee": 48,
+        "noteZh": "非居民，连续 5 天有效（日期印在执照上）：「Valid to hunt exotic animals, all legal game birds (except wild turkey), all non-game animals, fur-bearing animals, squirrel, and javelina」——**鸭、雁、鹤、鸽、鹌鹑、雉鸡等所有猎鸟（火鸡除外）都能用**；不能打鹿、叉角羚、大角羊和短吻鳄。背书照样要买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "TPWD 2026-2027 Outdoor Annual Hunting Regulations（PDF：高地鸟 p.18、候鸟规则和 HIP p.19–21、鸽和鸭 p.22–23、雁 / 沙丘鹤 / 其他候鸟 p.24–25、不受保护的鸟 p.29、定义和猎具 p.3–5）",
+        "url": "https://tpwd.texas.gov/documents/237/pwd_bk_l2000_1170a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Dove 2026-2027（北 / 中 / 南三个鸽区、袋数、灰斑鸠和原鸽不受保护）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/dove",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Nongame, Exotic, Endangered, Threatened & Protected Species（「Unprotected Birds」、受保护的鸟）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/nongame-and-other-species",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Licenses（居民 $25、非居民普通 $315、非居民 5 天小型猎物 / 外来动物 $48、青少年 $7）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-licenses",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD：Harvest Surveys（2025-26 Statewide Small Game Harvest Estimates：猎人数、成功率、出猎日、猎获）",
+        "url": "https://tpwd.texas.gov/huntwild/hunt/planning/harvest_surveys/",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "rails",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "秧鸡全州 2026 年 9 月 19–27 日（和 9 月水鸭季同期）、11 月 7 日–2027 年 1 月 6 日：**王秧鸡和长嘴秧鸡**合计每天 15 只（持有 45），**索拉秧鸡和弗吉尼亚秧鸡**合计每天 25 只（持有 75）；鹰猎另有 2027 年 2 月 1–21 日。要候鸟背书和 HIP，不用联邦印花；非居民用 $48 的 5 天执照就行。长嘴秧鸡主要在沿海盐沼。猎人很少，TPWD 和 USFWS 的猎获估计都太不可靠，没有可用的猎获率。",
+    "seasonsZh": "- 全州：2026 年 9 月 19–27 日、11 月 7 日–2027 年 1 月 6 日\n- 鹰猎：2027 年 2 月 1–21 日",
+    "bagLimitZh": "- 王秧鸡、长嘴秧鸡合计每天 15 只，持有 45 只\n- 索拉秧鸡、弗吉尼亚秧鸡合计每天 25 只，持有 75 只\n- 鹰猎每天 3 只、持有 9 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照",
+        "nameEn": "Hunting License (Resident / Non-resident General)",
+        "residentFee": 25,
+        "nonresidentFee": 315,
+        "noteZh": "居民狩猎执照（Item 101）$25；**非居民普通狩猎执照（Non-resident General Hunting License，Item 105）$315**，「Valid to hunt any legal bird or animal (including deer)」，从购买日起到 8 月 31 日有效（8 月 15 日开卖）。**只打鸟的非居民可以改买 $48 的 5 天执照**（见下一项）。17 岁以下的非居民按居民算，买 $7 的青少年狩猎执照（Item 169，免州背书，要 HIP）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物 / 外来动物狩猎执照（可代替 $315 执照）",
+        "nameEn": "Non-resident Special 5-Day Small Game/Exotic Hunting License",
+        "nonresidentFee": 48,
+        "noteZh": "非居民，连续 5 天有效（日期印在执照上）：「Valid to hunt exotic animals, all legal game birds (except wild turkey), all non-game animals, fur-bearing animals, squirrel, and javelina」——**鸭、雁、鹤、鸽、鹌鹑、雉鸡等所有猎鸟（火鸡除外）都能用**；不能打鹿、叉角羚、大角羊和短吻鳄。背书照样要买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "得州候鸟背书",
+        "nameEn": "Texas Migratory Game Bird Endorsement",
+        "residentFee": 7,
+        "nonresidentFee": 7,
+        "noteZh": "17 岁以上打任何候鸟（鸭、雁、骨顶、秧鸡、水鸡、沙锥、鸽、沙丘鹤、丘鹬）都要（Item 168，居民和非居民同价 $7）；持青少年执照的 17 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（免费）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打任何候鸟都要（Item 137，免费），买执照时告诉店员要打候鸟、回答几个问题，执照上会印「HIP」；「A HIP certification from another state is not valid in Texas」。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "年度公共狩猎许可（在 TPWD 公共猎区打猎用）",
+        "nameEn": "Annual Public Hunting Permit",
+        "residentFee": 48,
+        "nonresidentFee": 48,
+        "noteZh": "17 岁以上在 TPWD 拥有、管理或租下的公共猎区（WMA、州立公园、租来的鸽 / 小型猎物地块等 180 多个区域）打猎要有（Item 173，居民和非居民都 $48，2026-27 公共狩猎年到 2027 年 8 月 31 日）；「you must hold or purchase a season Hunting license to purchase an Annual Public Hunting Permit」。17 岁以下跟着持证成年人免费。只在私人土地打不用。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "TPWD 2026-2027 Outdoor Annual Hunting Regulations（PDF：高地鸟 p.18、候鸟规则和 HIP p.19–21、鸽和鸭 p.22–23、雁 / 沙丘鹤 / 其他候鸟 p.24–25、不受保护的鸟 p.29、定义和猎具 p.3–5）",
+        "url": "https://tpwd.texas.gov/documents/237/pwd_bk_l2000_1170a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Rails, Gallinules and Moorhens 2026-2027",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/king-and-clapper-rails",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：2026-2027 Hunting Season Dates",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/2026-2027-hunting-season-dates",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：License, Permit and Endorsement Requirements: Migratory Game Bird（执照、APH、背书、联邦印花、HIP、退伍军人证明）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/migratory-game-bird-regulations/stamps-permits-and-certification",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Methods: Migratory Game Bird（霰弹枪、无毒弹、诱饵）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/migratory-game-bird-regulations/methods",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Licenses（居民 $25、非居民普通 $315、非居民 5 天小型猎物 / 外来动物 $48、青少年 $7）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-licenses",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Endorsements（候鸟背书、高地鸟背书 $7，联邦水禽印花 $25 加手续费）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-endorsements",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Permits & Certifications（联邦沙丘鹤许可、HIP、年度公共狩猎许可 $48、每日许可 $20）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-permits-certifications",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD：Annual Public Hunting Permit / Walk-in Hunts 2026-27（$48 APH、180 多个区域、约 120 块租来的鸽和小型猎物地块）",
+        "url": "https://tpwd.texas.gov/huntwild/hunt/public/annual_public_hunting/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD 2026-27 Public Hunting Lands Map Booklet（8 个公共狩猎区域的「Hunting Opportunity Offered by Species」速查表）",
+        "url": "https://tpwd.texas.gov/publications/pwdpubs/media/pwd_bk_w7000_0112a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "USFWS Migratory Game Bird Hunting Memorandum 2026–01: Authorization Conditions（2026-27 联邦框架：中部候鸟线鸭 / 雁 / 鹤 / 鸽 / 秧鸡 / 沙锥 / 丘鹬，得州各区界线）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD：Harvest Surveys（2025-26 Statewide Small Game Harvest Estimates：猎人数、成功率、出猎日、猎获）",
+        "url": "https://tpwd.texas.gov/huntwild/hunt/planning/harvest_surveys/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023-24 and 2024-25 Hunting Seasons（表 1C 得州鸭 / 雁、表 5 9 月水鸭季、表 13 哀鸽、表 14 白翅哀鸽、表 16–20 丘鹬 / 沙锥 / 骨顶 / 水鸡 / 秧鸡）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "gallinules",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "水鸡（common gallinule，TPWD 叫 moorhen）和紫青水鸡和秧鸡同季：全州 2026 年 9 月 19–27 日、11 月 7 日–2027 年 1 月 6 日，合计每天 15 只、持有 45 只；青少年水禽日也可以打。要候鸟背书和 HIP；非居民用 $48 的 5 天执照就行。没有可用的猎获估计（TPWD 2025–26 季调查样本里没有猎水鸡的人）。",
+    "seasonsZh": "- 全州：2026 年 9 月 19–27 日、11 月 7 日–2027 年 1 月 6 日\n- 鹰猎：2027 年 2 月 1–21 日",
+    "bagLimitZh": "- 普通水鸡、紫青水鸡合计每天 15 只，持有 45 只\n- 鹰猎每天 3 只、持有 9 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照",
+        "nameEn": "Hunting License (Resident / Non-resident General)",
+        "residentFee": 25,
+        "nonresidentFee": 315,
+        "noteZh": "居民狩猎执照（Item 101）$25；**非居民普通狩猎执照（Non-resident General Hunting License，Item 105）$315**，「Valid to hunt any legal bird or animal (including deer)」，从购买日起到 8 月 31 日有效（8 月 15 日开卖）。**只打鸟的非居民可以改买 $48 的 5 天执照**（见下一项）。17 岁以下的非居民按居民算，买 $7 的青少年狩猎执照（Item 169，免州背书，要 HIP）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物 / 外来动物狩猎执照（可代替 $315 执照）",
+        "nameEn": "Non-resident Special 5-Day Small Game/Exotic Hunting License",
+        "nonresidentFee": 48,
+        "noteZh": "非居民，连续 5 天有效（日期印在执照上）：「Valid to hunt exotic animals, all legal game birds (except wild turkey), all non-game animals, fur-bearing animals, squirrel, and javelina」——**鸭、雁、鹤、鸽、鹌鹑、雉鸡等所有猎鸟（火鸡除外）都能用**；不能打鹿、叉角羚、大角羊和短吻鳄。背书照样要买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "得州候鸟背书",
+        "nameEn": "Texas Migratory Game Bird Endorsement",
+        "residentFee": 7,
+        "nonresidentFee": 7,
+        "noteZh": "17 岁以上打任何候鸟（鸭、雁、骨顶、秧鸡、水鸡、沙锥、鸽、沙丘鹤、丘鹬）都要（Item 168，居民和非居民同价 $7）；持青少年执照的 17 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（免费）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打任何候鸟都要（Item 137，免费），买执照时告诉店员要打候鸟、回答几个问题，执照上会印「HIP」；「A HIP certification from another state is not valid in Texas」。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "年度公共狩猎许可（在 TPWD 公共猎区打猎用）",
+        "nameEn": "Annual Public Hunting Permit",
+        "residentFee": 48,
+        "nonresidentFee": 48,
+        "noteZh": "17 岁以上在 TPWD 拥有、管理或租下的公共猎区（WMA、州立公园、租来的鸽 / 小型猎物地块等 180 多个区域）打猎要有（Item 173，居民和非居民都 $48，2026-27 公共狩猎年到 2027 年 8 月 31 日）；「you must hold or purchase a season Hunting license to purchase an Annual Public Hunting Permit」。17 岁以下跟着持证成年人免费。只在私人土地打不用。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "TPWD 2026-2027 Outdoor Annual Hunting Regulations（PDF：高地鸟 p.18、候鸟规则和 HIP p.19–21、鸽和鸭 p.22–23、雁 / 沙丘鹤 / 其他候鸟 p.24–25、不受保护的鸟 p.29、定义和猎具 p.3–5）",
+        "url": "https://tpwd.texas.gov/documents/237/pwd_bk_l2000_1170a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Rails, Gallinules and Moorhens 2026-2027",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/king-and-clapper-rails",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：2026-2027 Hunting Season Dates",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/2026-2027-hunting-season-dates",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Duck 2026-2027 Seasons & Regulations（鸭区、季节、袋数、dusky duck、青少年和退伍军人日、鹰猎季）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/duck",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：License, Permit and Endorsement Requirements: Migratory Game Bird（执照、APH、背书、联邦印花、HIP、退伍军人证明）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/migratory-game-bird-regulations/stamps-permits-and-certification",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Methods: Migratory Game Bird（霰弹枪、无毒弹、诱饵）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/migratory-game-bird-regulations/methods",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Licenses（居民 $25、非居民普通 $315、非居民 5 天小型猎物 / 外来动物 $48、青少年 $7）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-licenses",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Endorsements（候鸟背书、高地鸟背书 $7，联邦水禽印花 $25 加手续费）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-endorsements",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Permits & Certifications（联邦沙丘鹤许可、HIP、年度公共狩猎许可 $48、每日许可 $20）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-permits-certifications",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD：Annual Public Hunting Permit / Walk-in Hunts 2026-27（$48 APH、180 多个区域、约 120 块租来的鸽和小型猎物地块）",
+        "url": "https://tpwd.texas.gov/huntwild/hunt/public/annual_public_hunting/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD 2026-27 Public Hunting Lands Map Booklet（8 个公共狩猎区域的「Hunting Opportunity Offered by Species」速查表）",
+        "url": "https://tpwd.texas.gov/publications/pwdpubs/media/pwd_bk_w7000_0112a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "USFWS Migratory Game Bird Hunting Memorandum 2026–01: Authorization Conditions（2026-27 联邦框架：中部候鸟线鸭 / 雁 / 鹤 / 鸽 / 秧鸡 / 沙锥 / 丘鹬，得州各区界线）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD：Harvest Surveys（2025-26 Statewide Small Game Harvest Estimates：猎人数、成功率、出猎日、猎获）",
+        "url": "https://tpwd.texas.gov/huntwild/hunt/planning/harvest_surveys/",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "wilsons-snipe",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "威尔逊沙锥（common snipe / jacksnipe）全州 2026 年 11 月 7 日–2027 年 2 月 21 日，每天 8 只、持有 24 只。要候鸟背书和 HIP，不用联邦印花；非居民用 $48 的 5 天执照就行。猎人很少，TPWD 和 USFWS 的猎获估计误差太大，没有可用的猎获率。",
+    "seasonsZh": "- 全州：2026 年 11 月 7 日–2027 年 2 月 21 日",
+    "bagLimitZh": "- 每天 8 只，持有 24 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照",
+        "nameEn": "Hunting License (Resident / Non-resident General)",
+        "residentFee": 25,
+        "nonresidentFee": 315,
+        "noteZh": "居民狩猎执照（Item 101）$25；**非居民普通狩猎执照（Non-resident General Hunting License，Item 105）$315**，「Valid to hunt any legal bird or animal (including deer)」，从购买日起到 8 月 31 日有效（8 月 15 日开卖）。**只打鸟的非居民可以改买 $48 的 5 天执照**（见下一项）。17 岁以下的非居民按居民算，买 $7 的青少年狩猎执照（Item 169，免州背书，要 HIP）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物 / 外来动物狩猎执照（可代替 $315 执照）",
+        "nameEn": "Non-resident Special 5-Day Small Game/Exotic Hunting License",
+        "nonresidentFee": 48,
+        "noteZh": "非居民，连续 5 天有效（日期印在执照上）：「Valid to hunt exotic animals, all legal game birds (except wild turkey), all non-game animals, fur-bearing animals, squirrel, and javelina」——**鸭、雁、鹤、鸽、鹌鹑、雉鸡等所有猎鸟（火鸡除外）都能用**；不能打鹿、叉角羚、大角羊和短吻鳄。背书照样要买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "得州候鸟背书",
+        "nameEn": "Texas Migratory Game Bird Endorsement",
+        "residentFee": 7,
+        "nonresidentFee": 7,
+        "noteZh": "17 岁以上打任何候鸟（鸭、雁、骨顶、秧鸡、水鸡、沙锥、鸽、沙丘鹤、丘鹬）都要（Item 168，居民和非居民同价 $7）；持青少年执照的 17 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（免费）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打任何候鸟都要（Item 137，免费），买执照时告诉店员要打候鸟、回答几个问题，执照上会印「HIP」；「A HIP certification from another state is not valid in Texas」。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "年度公共狩猎许可（在 TPWD 公共猎区打猎用）",
+        "nameEn": "Annual Public Hunting Permit",
+        "residentFee": 48,
+        "nonresidentFee": 48,
+        "noteZh": "17 岁以上在 TPWD 拥有、管理或租下的公共猎区（WMA、州立公园、租来的鸽 / 小型猎物地块等 180 多个区域）打猎要有（Item 173，居民和非居民都 $48，2026-27 公共狩猎年到 2027 年 8 月 31 日）；「you must hold or purchase a season Hunting license to purchase an Annual Public Hunting Permit」。17 岁以下跟着持证成年人免费。只在私人土地打不用。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "TPWD 2026-2027 Outdoor Annual Hunting Regulations（PDF：高地鸟 p.18、候鸟规则和 HIP p.19–21、鸽和鸭 p.22–23、雁 / 沙丘鹤 / 其他候鸟 p.24–25、不受保护的鸟 p.29、定义和猎具 p.3–5）",
+        "url": "https://tpwd.texas.gov/documents/237/pwd_bk_l2000_1170a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Wilson's Snipe 2026-2027",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/wilsons-snipe-common-snipe-or-jacksnipe",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：2026-2027 Hunting Season Dates",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/2026-2027-hunting-season-dates",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：License, Permit and Endorsement Requirements: Migratory Game Bird（执照、APH、背书、联邦印花、HIP、退伍军人证明）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/migratory-game-bird-regulations/stamps-permits-and-certification",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Methods: Migratory Game Bird（霰弹枪、无毒弹、诱饵）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/migratory-game-bird-regulations/methods",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Licenses（居民 $25、非居民普通 $315、非居民 5 天小型猎物 / 外来动物 $48、青少年 $7）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-licenses",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Endorsements（候鸟背书、高地鸟背书 $7，联邦水禽印花 $25 加手续费）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-endorsements",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Permits & Certifications（联邦沙丘鹤许可、HIP、年度公共狩猎许可 $48、每日许可 $20）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-permits-certifications",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD：Annual Public Hunting Permit / Walk-in Hunts 2026-27（$48 APH、180 多个区域、约 120 块租来的鸽和小型猎物地块）",
+        "url": "https://tpwd.texas.gov/huntwild/hunt/public/annual_public_hunting/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD 2026-27 Public Hunting Lands Map Booklet（8 个公共狩猎区域的「Hunting Opportunity Offered by Species」速查表）",
+        "url": "https://tpwd.texas.gov/publications/pwdpubs/media/pwd_bk_w7000_0112a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "USFWS Migratory Game Bird Hunting Memorandum 2026–01: Authorization Conditions（2026-27 联邦框架：中部候鸟线鸭 / 雁 / 鹤 / 鸽 / 秧鸡 / 沙锥 / 丘鹬，得州各区界线）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD：Harvest Surveys（2025-26 Statewide Small Game Harvest Estimates：猎人数、成功率、出猎日、猎获）",
+        "url": "https://tpwd.texas.gov/huntwild/hunt/planning/harvest_surveys/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023-24 and 2024-25 Hunting Seasons（表 1C 得州鸭 / 雁、表 5 9 月水鸭季、表 13 哀鸽、表 14 白翅哀鸽、表 16–20 丘鹬 / 沙锥 / 骨顶 / 水鸡 / 秧鸡）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "american-woodcock",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "丘鹬全州 2026 年 12 月 18 日–2027 年 1 月 31 日，每天 3 只、持有 9 只；鹰猎另有 2 月 1–21 日。主要在东得州的林地和河谷越冬。要候鸟背书和 HIP；非居民用 $48 的 5 天执照就行。猎人很少（TPWD 估计约 1,100 人），猎获估计不可靠。",
+    "seasonsZh": "- 全州：2026 年 12 月 18 日–2027 年 1 月 31 日\n- 鹰猎：2027 年 2 月 1–21 日",
+    "bagLimitZh": "- 每天 3 只，持有 9 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照",
+        "nameEn": "Hunting License (Resident / Non-resident General)",
+        "residentFee": 25,
+        "nonresidentFee": 315,
+        "noteZh": "居民狩猎执照（Item 101）$25；**非居民普通狩猎执照（Non-resident General Hunting License，Item 105）$315**，「Valid to hunt any legal bird or animal (including deer)」，从购买日起到 8 月 31 日有效（8 月 15 日开卖）。**只打鸟的非居民可以改买 $48 的 5 天执照**（见下一项）。17 岁以下的非居民按居民算，买 $7 的青少年狩猎执照（Item 169，免州背书，要 HIP）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物 / 外来动物狩猎执照（可代替 $315 执照）",
+        "nameEn": "Non-resident Special 5-Day Small Game/Exotic Hunting License",
+        "nonresidentFee": 48,
+        "noteZh": "非居民，连续 5 天有效（日期印在执照上）：「Valid to hunt exotic animals, all legal game birds (except wild turkey), all non-game animals, fur-bearing animals, squirrel, and javelina」——**鸭、雁、鹤、鸽、鹌鹑、雉鸡等所有猎鸟（火鸡除外）都能用**；不能打鹿、叉角羚、大角羊和短吻鳄。背书照样要买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "得州候鸟背书",
+        "nameEn": "Texas Migratory Game Bird Endorsement",
+        "residentFee": 7,
+        "nonresidentFee": 7,
+        "noteZh": "17 岁以上打任何候鸟（鸭、雁、骨顶、秧鸡、水鸡、沙锥、鸽、沙丘鹤、丘鹬）都要（Item 168，居民和非居民同价 $7）；持青少年执照的 17 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（免费）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打任何候鸟都要（Item 137，免费），买执照时告诉店员要打候鸟、回答几个问题，执照上会印「HIP」；「A HIP certification from another state is not valid in Texas」。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "年度公共狩猎许可（在 TPWD 公共猎区打猎用）",
+        "nameEn": "Annual Public Hunting Permit",
+        "residentFee": 48,
+        "nonresidentFee": 48,
+        "noteZh": "17 岁以上在 TPWD 拥有、管理或租下的公共猎区（WMA、州立公园、租来的鸽 / 小型猎物地块等 180 多个区域）打猎要有（Item 173，居民和非居民都 $48，2026-27 公共狩猎年到 2027 年 8 月 31 日）；「you must hold or purchase a season Hunting license to purchase an Annual Public Hunting Permit」。17 岁以下跟着持证成年人免费。只在私人土地打不用。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "TPWD 2026-2027 Outdoor Annual Hunting Regulations（PDF：高地鸟 p.18、候鸟规则和 HIP p.19–21、鸽和鸭 p.22–23、雁 / 沙丘鹤 / 其他候鸟 p.24–25、不受保护的鸟 p.29、定义和猎具 p.3–5）",
+        "url": "https://tpwd.texas.gov/documents/237/pwd_bk_l2000_1170a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Woodcock 2026-2027",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/woodcock",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：2026-2027 Hunting Season Dates",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/2026-2027-hunting-season-dates",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：License, Permit and Endorsement Requirements: Migratory Game Bird（执照、APH、背书、联邦印花、HIP、退伍军人证明）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/migratory-game-bird-regulations/stamps-permits-and-certification",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Methods: Migratory Game Bird（霰弹枪、无毒弹、诱饵）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/migratory-game-bird-regulations/methods",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Licenses（居民 $25、非居民普通 $315、非居民 5 天小型猎物 / 外来动物 $48、青少年 $7）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-licenses",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Endorsements（候鸟背书、高地鸟背书 $7，联邦水禽印花 $25 加手续费）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-endorsements",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Permits & Certifications（联邦沙丘鹤许可、HIP、年度公共狩猎许可 $48、每日许可 $20）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-permits-certifications",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD：Annual Public Hunting Permit / Walk-in Hunts 2026-27（$48 APH、180 多个区域、约 120 块租来的鸽和小型猎物地块）",
+        "url": "https://tpwd.texas.gov/huntwild/hunt/public/annual_public_hunting/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD 2026-27 Public Hunting Lands Map Booklet（8 个公共狩猎区域的「Hunting Opportunity Offered by Species」速查表）",
+        "url": "https://tpwd.texas.gov/publications/pwdpubs/media/pwd_bk_w7000_0112a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "USFWS Migratory Game Bird Hunting Memorandum 2026–01: Authorization Conditions（2026-27 联邦框架：中部候鸟线鸭 / 雁 / 鹤 / 鸽 / 秧鸡 / 沙锥 / 丘鹬，得州各区界线）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD：Harvest Surveys（2025-26 Statewide Small Game Harvest Estimates：猎人数、成功率、出猎日、猎获）",
+        "url": "https://tpwd.texas.gov/huntwild/hunt/planning/harvest_surveys/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023-24 and 2024-25 Hunting Seasons（表 1C 得州鸭 / 雁、表 5 9 月水鸭季、表 13 哀鸽、表 14 白翅哀鸽、表 16–20 丘鹬 / 沙锥 / 骨顶 / 水鸡 / 秧鸡）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "bobwhite-quail",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "山齿鹑全州 2026 年 11 月 1 日–2027 年 2 月 28 日，和鳞斑鹑、甘氏鹑合计每天 15 只、持有 45 只。不用抽签；要**高地鸟背书**（$7），**非居民用 $48 的 5 天执照就行**。TPWD 2026 年路边调查大多数生态区高于 15 年平均：Rolling Plains 每条路线 13.68 只、South Texas 10.17 只、Gulf Coast Prairies 7.50 只，TPWD 预计「fair to good」。2025–26 季全州约 4.4 万人打到约 65 万只山齿鹑（TPWD）。私人土地上可以用诱饵和狗。",
+    "seasonsZh": "- 全州：2026 年 11 月 1 日–2027 年 2 月 28 日",
+    "bagLimitZh": "- 山齿鹑、鳞斑鹑、甘氏鹑合计每天 15 只，持有 45 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照",
+        "nameEn": "Hunting License (Resident / Non-resident General)",
+        "residentFee": 25,
+        "nonresidentFee": 315,
+        "noteZh": "居民狩猎执照（Item 101）$25；**非居民普通狩猎执照（Non-resident General Hunting License，Item 105）$315**，「Valid to hunt any legal bird or animal (including deer)」，从购买日起到 8 月 31 日有效（8 月 15 日开卖）。**只打鸟的非居民可以改买 $48 的 5 天执照**（见下一项）。17 岁以下的非居民按居民算，买 $7 的青少年狩猎执照（Item 169，免州背书，要 HIP）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物 / 外来动物狩猎执照（可代替 $315 执照）",
+        "nameEn": "Non-resident Special 5-Day Small Game/Exotic Hunting License",
+        "nonresidentFee": 48,
+        "noteZh": "非居民，连续 5 天有效（日期印在执照上）：「Valid to hunt exotic animals, all legal game birds (except wild turkey), all non-game animals, fur-bearing animals, squirrel, and javelina」——**鸭、雁、鹤、鸽、鹌鹑、雉鸡等所有猎鸟（火鸡除外）都能用**；不能打鹿、叉角羚、大角羊和短吻鳄。背书照样要买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "高地鸟背书",
+        "nameEn": "Upland Game Bird Endorsement",
+        "residentFee": 7,
+        "nonresidentFee": 7,
+        "noteZh": "17 岁以上打鹌鹑、雉鸡、小冠雉（chachalaca）和火鸡要有（Item 167，居民和非居民同价 $7）；持青少年执照的 17 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "年度公共狩猎许可（在 TPWD 公共猎区打猎用）",
+        "nameEn": "Annual Public Hunting Permit",
+        "residentFee": 48,
+        "nonresidentFee": 48,
+        "noteZh": "17 岁以上在 TPWD 拥有、管理或租下的公共猎区（WMA、州立公园、租来的鸽 / 小型猎物地块等 180 多个区域）打猎要有（Item 173，居民和非居民都 $48，2026-27 公共狩猎年到 2027 年 8 月 31 日）；「you must hold or purchase a season Hunting license to purchase an Annual Public Hunting Permit」。17 岁以下跟着持证成年人免费。只在私人土地打不用。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "TPWD 2026-2027 Outdoor Annual Hunting Regulations（PDF：高地鸟 p.18、候鸟规则和 HIP p.19–21、鸽和鸭 p.22–23、雁 / 沙丘鹤 / 其他候鸟 p.24–25、不受保护的鸟 p.29、定义和猎具 p.3–5）",
+        "url": "https://tpwd.texas.gov/documents/237/pwd_bk_l2000_1170a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Quail 2026-2027（含「No open season for Mearn's (Montezuma) quail」）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/quail",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：2026-2027 Hunting Season Dates",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/2026-2027-hunting-season-dates",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Licenses（居民 $25、非居民普通 $315、非居民 5 天小型猎物 / 外来动物 $48、青少年 $7）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-licenses",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Endorsements（候鸟背书、高地鸟背书 $7，联邦水禽印花 $25 加手续费）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-endorsements",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD：Annual Public Hunting Permit / Walk-in Hunts 2026-27（$48 APH、180 多个区域、约 120 块租来的鸽和小型猎物地块）",
+        "url": "https://tpwd.texas.gov/huntwild/hunt/public/annual_public_hunting/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD：APH What You Need to Know 2026-27（公共猎区规定、橙色衣物、青少年、签到）",
+        "url": "https://tpwd.texas.gov/huntwild/hunt/public/annual_public_hunting/need-to-know/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD 2026-27 Public Hunting Lands Map Booklet（8 个公共狩猎区域的「Hunting Opportunity Offered by Species」速查表）",
+        "url": "https://tpwd.texas.gov/publications/pwdpubs/media/pwd_bk_w7000_0112a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD：Harvest Surveys（2025-26 Statewide Small Game Harvest Estimates：猎人数、成功率、出猎日、猎获）",
+        "url": "https://tpwd.texas.gov/huntwild/hunt/planning/harvest_surveys/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD：Texas Bobwhite Quail Forecast 2026-27（各生态区路边调查和 2025-26 猎获）",
+        "url": "https://tpwd.texas.gov/huntwild/hunt/planning/quail_forecast/forecast/",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "scaled-quail",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "鳞斑鹑（scaled quail，得州叫 blue quail）和山齿鹑同季：全州 2026 年 11 月 1 日–2027 年 2 月 28 日，三种鹌鹑合计每天 15 只、持有 45 只。主要在西部（Trans-Pecos、South Plains、Panhandle 南部）。要高地鸟背书；非居民用 $48 的 5 天执照就行。TPWD 2025–26 季调查全州约 16,100 人打到约 13.8 万只鳞斑鹑。",
+    "seasonsZh": "- 全州：2026 年 11 月 1 日–2027 年 2 月 28 日",
+    "bagLimitZh": "- 山齿鹑、鳞斑鹑、甘氏鹑合计每天 15 只，持有 45 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照",
+        "nameEn": "Hunting License (Resident / Non-resident General)",
+        "residentFee": 25,
+        "nonresidentFee": 315,
+        "noteZh": "居民狩猎执照（Item 101）$25；**非居民普通狩猎执照（Non-resident General Hunting License，Item 105）$315**，「Valid to hunt any legal bird or animal (including deer)」，从购买日起到 8 月 31 日有效（8 月 15 日开卖）。**只打鸟的非居民可以改买 $48 的 5 天执照**（见下一项）。17 岁以下的非居民按居民算，买 $7 的青少年狩猎执照（Item 169，免州背书，要 HIP）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物 / 外来动物狩猎执照（可代替 $315 执照）",
+        "nameEn": "Non-resident Special 5-Day Small Game/Exotic Hunting License",
+        "nonresidentFee": 48,
+        "noteZh": "非居民，连续 5 天有效（日期印在执照上）：「Valid to hunt exotic animals, all legal game birds (except wild turkey), all non-game animals, fur-bearing animals, squirrel, and javelina」——**鸭、雁、鹤、鸽、鹌鹑、雉鸡等所有猎鸟（火鸡除外）都能用**；不能打鹿、叉角羚、大角羊和短吻鳄。背书照样要买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "高地鸟背书",
+        "nameEn": "Upland Game Bird Endorsement",
+        "residentFee": 7,
+        "nonresidentFee": 7,
+        "noteZh": "17 岁以上打鹌鹑、雉鸡、小冠雉（chachalaca）和火鸡要有（Item 167，居民和非居民同价 $7）；持青少年执照的 17 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "年度公共狩猎许可（在 TPWD 公共猎区打猎用）",
+        "nameEn": "Annual Public Hunting Permit",
+        "residentFee": 48,
+        "nonresidentFee": 48,
+        "noteZh": "17 岁以上在 TPWD 拥有、管理或租下的公共猎区（WMA、州立公园、租来的鸽 / 小型猎物地块等 180 多个区域）打猎要有（Item 173，居民和非居民都 $48，2026-27 公共狩猎年到 2027 年 8 月 31 日）；「you must hold or purchase a season Hunting license to purchase an Annual Public Hunting Permit」。17 岁以下跟着持证成年人免费。只在私人土地打不用。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "TPWD 2026-2027 Outdoor Annual Hunting Regulations（PDF：高地鸟 p.18、候鸟规则和 HIP p.19–21、鸽和鸭 p.22–23、雁 / 沙丘鹤 / 其他候鸟 p.24–25、不受保护的鸟 p.29、定义和猎具 p.3–5）",
+        "url": "https://tpwd.texas.gov/documents/237/pwd_bk_l2000_1170a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Quail 2026-2027（含「No open season for Mearn's (Montezuma) quail」）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/quail",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：2026-2027 Hunting Season Dates",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/2026-2027-hunting-season-dates",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Licenses（居民 $25、非居民普通 $315、非居民 5 天小型猎物 / 外来动物 $48、青少年 $7）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-licenses",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Endorsements（候鸟背书、高地鸟背书 $7，联邦水禽印花 $25 加手续费）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-endorsements",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD：Annual Public Hunting Permit / Walk-in Hunts 2026-27（$48 APH、180 多个区域、约 120 块租来的鸽和小型猎物地块）",
+        "url": "https://tpwd.texas.gov/huntwild/hunt/public/annual_public_hunting/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD 2026-27 Public Hunting Lands Map Booklet（8 个公共狩猎区域的「Hunting Opportunity Offered by Species」速查表）",
+        "url": "https://tpwd.texas.gov/publications/pwdpubs/media/pwd_bk_w7000_0112a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD：Harvest Surveys（2025-26 Statewide Small Game Harvest Estimates：猎人数、成功率、出猎日、猎获）",
+        "url": "https://tpwd.texas.gov/huntwild/hunt/planning/harvest_surveys/",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "gambels-quail",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "甘氏鹑在得州只分布在最西部的 Trans-Pecos（格兰德河谷一带），和其他鹌鹑同季：全州 2026 年 11 月 1 日–2027 年 2 月 28 日，三种合计每天 15 只。要高地鸟背书；非居民用 $48 的 5 天执照就行。TPWD 的猎获调查没有单列甘氏鹑。",
+    "seasonsZh": "- 全州：2026 年 11 月 1 日–2027 年 2 月 28 日",
+    "bagLimitZh": "- 山齿鹑、鳞斑鹑、甘氏鹑合计每天 15 只，持有 45 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照",
+        "nameEn": "Hunting License (Resident / Non-resident General)",
+        "residentFee": 25,
+        "nonresidentFee": 315,
+        "noteZh": "居民狩猎执照（Item 101）$25；**非居民普通狩猎执照（Non-resident General Hunting License，Item 105）$315**，「Valid to hunt any legal bird or animal (including deer)」，从购买日起到 8 月 31 日有效（8 月 15 日开卖）。**只打鸟的非居民可以改买 $48 的 5 天执照**（见下一项）。17 岁以下的非居民按居民算，买 $7 的青少年狩猎执照（Item 169，免州背书，要 HIP）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物 / 外来动物狩猎执照（可代替 $315 执照）",
+        "nameEn": "Non-resident Special 5-Day Small Game/Exotic Hunting License",
+        "nonresidentFee": 48,
+        "noteZh": "非居民，连续 5 天有效（日期印在执照上）：「Valid to hunt exotic animals, all legal game birds (except wild turkey), all non-game animals, fur-bearing animals, squirrel, and javelina」——**鸭、雁、鹤、鸽、鹌鹑、雉鸡等所有猎鸟（火鸡除外）都能用**；不能打鹿、叉角羚、大角羊和短吻鳄。背书照样要买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "高地鸟背书",
+        "nameEn": "Upland Game Bird Endorsement",
+        "residentFee": 7,
+        "nonresidentFee": 7,
+        "noteZh": "17 岁以上打鹌鹑、雉鸡、小冠雉（chachalaca）和火鸡要有（Item 167，居民和非居民同价 $7）；持青少年执照的 17 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "年度公共狩猎许可（在 TPWD 公共猎区打猎用）",
+        "nameEn": "Annual Public Hunting Permit",
+        "residentFee": 48,
+        "nonresidentFee": 48,
+        "noteZh": "17 岁以上在 TPWD 拥有、管理或租下的公共猎区（WMA、州立公园、租来的鸽 / 小型猎物地块等 180 多个区域）打猎要有（Item 173，居民和非居民都 $48，2026-27 公共狩猎年到 2027 年 8 月 31 日）；「you must hold or purchase a season Hunting license to purchase an Annual Public Hunting Permit」。17 岁以下跟着持证成年人免费。只在私人土地打不用。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "TPWD 2026-2027 Outdoor Annual Hunting Regulations（PDF：高地鸟 p.18、候鸟规则和 HIP p.19–21、鸽和鸭 p.22–23、雁 / 沙丘鹤 / 其他候鸟 p.24–25、不受保护的鸟 p.29、定义和猎具 p.3–5）",
+        "url": "https://tpwd.texas.gov/documents/237/pwd_bk_l2000_1170a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Quail 2026-2027（含「No open season for Mearn's (Montezuma) quail」）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/quail",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：2026-2027 Hunting Season Dates",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/2026-2027-hunting-season-dates",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Licenses（居民 $25、非居民普通 $315、非居民 5 天小型猎物 / 外来动物 $48、青少年 $7）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-licenses",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Endorsements（候鸟背书、高地鸟背书 $7，联邦水禽印花 $25 加手续费）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-endorsements",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "ring-necked-pheasant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "雉鸡 2026 年 12 月 5 日–2027 年 1 月 3 日，**只在 Panhandle 和 South Plains 的 37 个县开放**，只打公鸡，每天 3 只、持有 9 只；运到目的地前要留一条带距的腿或全身羽毛作性别证明。不用抽签；要高地鸟背书，**非居民用 $48 的 5 天执照就行**。公共猎区里只有 Panhandle 一带租来的私人地块开放雉鸡。TPWD 2025–26 季调查估计约 3,300 人打到约 3,750 只（样本很少，不可靠）。",
+    "seasonsZh": "- 37 个县（Panhandle / South Plains）：2026 年 12 月 5 日–2027 年 1 月 3 日",
+    "bagLimitZh": "- 每天 3 只公鸡，持有 9 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照",
+        "nameEn": "Hunting License (Resident / Non-resident General)",
+        "residentFee": 25,
+        "nonresidentFee": 315,
+        "noteZh": "居民狩猎执照（Item 101）$25；**非居民普通狩猎执照（Non-resident General Hunting License，Item 105）$315**，「Valid to hunt any legal bird or animal (including deer)」，从购买日起到 8 月 31 日有效（8 月 15 日开卖）。**只打鸟的非居民可以改买 $48 的 5 天执照**（见下一项）。17 岁以下的非居民按居民算，买 $7 的青少年狩猎执照（Item 169，免州背书，要 HIP）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物 / 外来动物狩猎执照（可代替 $315 执照）",
+        "nameEn": "Non-resident Special 5-Day Small Game/Exotic Hunting License",
+        "nonresidentFee": 48,
+        "noteZh": "非居民，连续 5 天有效（日期印在执照上）：「Valid to hunt exotic animals, all legal game birds (except wild turkey), all non-game animals, fur-bearing animals, squirrel, and javelina」——**鸭、雁、鹤、鸽、鹌鹑、雉鸡等所有猎鸟（火鸡除外）都能用**；不能打鹿、叉角羚、大角羊和短吻鳄。背书照样要买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "高地鸟背书",
+        "nameEn": "Upland Game Bird Endorsement",
+        "residentFee": 7,
+        "nonresidentFee": 7,
+        "noteZh": "17 岁以上打鹌鹑、雉鸡、小冠雉（chachalaca）和火鸡要有（Item 167，居民和非居民同价 $7）；持青少年执照的 17 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "年度公共狩猎许可（在 TPWD 公共猎区打猎用）",
+        "nameEn": "Annual Public Hunting Permit",
+        "residentFee": 48,
+        "nonresidentFee": 48,
+        "noteZh": "17 岁以上在 TPWD 拥有、管理或租下的公共猎区（WMA、州立公园、租来的鸽 / 小型猎物地块等 180 多个区域）打猎要有（Item 173，居民和非居民都 $48，2026-27 公共狩猎年到 2027 年 8 月 31 日）；「you must hold or purchase a season Hunting license to purchase an Annual Public Hunting Permit」。17 岁以下跟着持证成年人免费。只在私人土地打不用。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "pheasant-area",
+    "sources": [
+      {
+        "label": "TPWD 2026-2027 Outdoor Annual Hunting Regulations（PDF：高地鸟 p.18、候鸟规则和 HIP p.19–21、鸽和鸭 p.22–23、雁 / 沙丘鹤 / 其他候鸟 p.24–25、不受保护的鸟 p.29、定义和猎具 p.3–5）",
+        "url": "https://tpwd.texas.gov/documents/237/pwd_bk_l2000_1170a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Pheasant 2026-2027（37 个开放县）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/pheasant",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：2026-2027 Hunting Season Dates",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/2026-2027-hunting-season-dates",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Licenses（居民 $25、非居民普通 $315、非居民 5 天小型猎物 / 外来动物 $48、青少年 $7）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-licenses",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Endorsements（候鸟背书、高地鸟背书 $7，联邦水禽印花 $25 加手续费）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-endorsements",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD：Annual Public Hunting Permit / Walk-in Hunts 2026-27（$48 APH、180 多个区域、约 120 块租来的鸽和小型猎物地块）",
+        "url": "https://tpwd.texas.gov/huntwild/hunt/public/annual_public_hunting/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD：APH What You Need to Know 2026-27（公共猎区规定、橙色衣物、青少年、签到）",
+        "url": "https://tpwd.texas.gov/huntwild/hunt/public/annual_public_hunting/need-to-know/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD 2026-27 Public Hunting Lands Map Booklet（8 个公共狩猎区域的「Hunting Opportunity Offered by Species」速查表）",
+        "url": "https://tpwd.texas.gov/publications/pwdpubs/media/pwd_bk_w7000_0112a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD：Harvest Surveys（2025-26 Statewide Small Game Harvest Estimates：猎人数、成功率、出猎日、猎获）",
+        "url": "https://tpwd.texas.gov/huntwild/hunt/planning/harvest_surveys/",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "plain-chachalaca",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "小冠雉（plain chachalaca）美国只在得州最南端有：只在 **Cameron、Hidalgo、Starr、Willacy 四个县**开放，2026 年 11 月 1 日–2027 年 2 月 28 日，每天 5 只、持有 15 只。要高地鸟背书；非居民用 $48 的 5 天执照就行。公共猎区只有 Las Palomas WMA 的 8 个单元。没有猎获调查数字。",
+    "seasonsZh": "- Cameron、Hidalgo、Starr、Willacy 县：2026 年 11 月 1 日–2027 年 2 月 28 日",
+    "bagLimitZh": "- 每天 5 只，持有 15 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照",
+        "nameEn": "Hunting License (Resident / Non-resident General)",
+        "residentFee": 25,
+        "nonresidentFee": 315,
+        "noteZh": "居民狩猎执照（Item 101）$25；**非居民普通狩猎执照（Non-resident General Hunting License，Item 105）$315**，「Valid to hunt any legal bird or animal (including deer)」，从购买日起到 8 月 31 日有效（8 月 15 日开卖）。**只打鸟的非居民可以改买 $48 的 5 天执照**（见下一项）。17 岁以下的非居民按居民算，买 $7 的青少年狩猎执照（Item 169，免州背书，要 HIP）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物 / 外来动物狩猎执照（可代替 $315 执照）",
+        "nameEn": "Non-resident Special 5-Day Small Game/Exotic Hunting License",
+        "nonresidentFee": 48,
+        "noteZh": "非居民，连续 5 天有效（日期印在执照上）：「Valid to hunt exotic animals, all legal game birds (except wild turkey), all non-game animals, fur-bearing animals, squirrel, and javelina」——**鸭、雁、鹤、鸽、鹌鹑、雉鸡等所有猎鸟（火鸡除外）都能用**；不能打鹿、叉角羚、大角羊和短吻鳄。背书照样要买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "高地鸟背书",
+        "nameEn": "Upland Game Bird Endorsement",
+        "residentFee": 7,
+        "nonresidentFee": 7,
+        "noteZh": "17 岁以上打鹌鹑、雉鸡、小冠雉（chachalaca）和火鸡要有（Item 167，居民和非居民同价 $7）；持青少年执照的 17 岁以下免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "年度公共狩猎许可（在 TPWD 公共猎区打猎用）",
+        "nameEn": "Annual Public Hunting Permit",
+        "residentFee": 48,
+        "nonresidentFee": 48,
+        "noteZh": "17 岁以上在 TPWD 拥有、管理或租下的公共猎区（WMA、州立公园、租来的鸽 / 小型猎物地块等 180 多个区域）打猎要有（Item 173，居民和非居民都 $48，2026-27 公共狩猎年到 2027 年 8 月 31 日）；「you must hold or purchase a season Hunting license to purchase an Annual Public Hunting Permit」。17 岁以下跟着持证成年人免费。只在私人土地打不用。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "counties",
+    "sources": [
+      {
+        "label": "TPWD 2026-2027 Outdoor Annual Hunting Regulations（PDF：高地鸟 p.18、候鸟规则和 HIP p.19–21、鸽和鸭 p.22–23、雁 / 沙丘鹤 / 其他候鸟 p.24–25、不受保护的鸟 p.29、定义和猎具 p.3–5）",
+        "url": "https://tpwd.texas.gov/documents/237/pwd_bk_l2000_1170a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Chachalaca 2026-2027（4 个开放县）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/chachalaca",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：2026-2027 Hunting Season Dates",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/2026-2027-hunting-season-dates",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Licenses（居民 $25、非居民普通 $315、非居民 5 天小型猎物 / 外来动物 $48、青少年 $7）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-licenses",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Endorsements（候鸟背书、高地鸟背书 $7，联邦水禽印花 $25 加手续费）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-endorsements",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD：Annual Public Hunting Permit / Walk-in Hunts 2026-27（$48 APH、180 多个区域、约 120 块租来的鸽和小型猎物地块）",
+        "url": "https://tpwd.texas.gov/huntwild/hunt/public/annual_public_hunting/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD：APH What You Need to Know 2026-27（公共猎区规定、橙色衣物、青少年、签到）",
+        "url": "https://tpwd.texas.gov/huntwild/hunt/public/annual_public_hunting/need-to-know/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD 2026-27 Public Hunting Lands Map Booklet（8 个公共狩猎区域的「Hunting Opportunity Offered by Species」速查表）",
+        "url": "https://tpwd.texas.gov/publications/pwdpubs/media/pwd_bk_w7000_0112a.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "egyptian-goose",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "埃及雁在得州**不受州和联邦法律保护**（TPWD「Unprotected Birds」：「these species may be killed at any time, their nests or eggs destroyed, and their feathers possessed. Hunting license required」），全年随时可打、不限数量，只要有狩猎执照（非居民 $48 的 5 天执照也行），不用候鸟背书、HIP 和联邦印花。在私人土地要土地主同意；公共猎区只能打地图上列出的物种。",
+    "seasonsZh": "- 全年，没有关闭期",
+    "bagLimitZh": "- 不限数量",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照",
+        "nameEn": "Hunting License (Resident / Non-resident General)",
+        "residentFee": 25,
+        "nonresidentFee": 315,
+        "noteZh": "居民狩猎执照（Item 101）$25；**非居民普通狩猎执照（Non-resident General Hunting License，Item 105）$315**，「Valid to hunt any legal bird or animal (including deer)」，从购买日起到 8 月 31 日有效（8 月 15 日开卖）。**只打鸟的非居民可以改买 $48 的 5 天执照**（见下一项）。17 岁以下的非居民按居民算，买 $7 的青少年狩猎执照（Item 169，免州背书，要 HIP）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物 / 外来动物狩猎执照（可代替 $315 执照）",
+        "nameEn": "Non-resident Special 5-Day Small Game/Exotic Hunting License",
+        "nonresidentFee": 48,
+        "noteZh": "非居民，连续 5 天有效（日期印在执照上）：「Valid to hunt exotic animals, all legal game birds (except wild turkey), all non-game animals, fur-bearing animals, squirrel, and javelina」——**鸭、雁、鹤、鸽、鹌鹑、雉鸡等所有猎鸟（火鸡除外）都能用**；不能打鹿、叉角羚、大角羊和短吻鳄。背书照样要买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "TPWD 2026-2027 Outdoor Annual Hunting Regulations（PDF：高地鸟 p.18、候鸟规则和 HIP p.19–21、鸽和鸭 p.22–23、雁 / 沙丘鹤 / 其他候鸟 p.24–25、不受保护的鸟 p.29、定义和猎具 p.3–5）",
+        "url": "https://tpwd.texas.gov/documents/237/pwd_bk_l2000_1170a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Nongame, Exotic, Endangered, Threatened & Protected Species（「Unprotected Birds」、受保护的鸟）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/nongame-and-other-species",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Licenses（居民 $25、非居民普通 $315、非居民 5 天小型猎物 / 外来动物 $48、青少年 $7）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-licenses",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "muscovy-duck",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "野化番鸭（Muscovy duck）在得州**不受保护，全年随时可打、不限数量**，只要有狩猎执照——**但 Hidalgo、Starr、Zapata 三县除外**（「Muscovy ducks (except in Hidalgo, Starr, Zapata counties)」，这三县的番鸭受保护、不能打）。非居民 $48 的 5 天执照也行。",
+    "seasonsZh": "- 全年（Hidalgo、Starr、Zapata 三县除外）",
+    "bagLimitZh": "- 不限数量",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照",
+        "nameEn": "Hunting License (Resident / Non-resident General)",
+        "residentFee": 25,
+        "nonresidentFee": 315,
+        "noteZh": "居民狩猎执照（Item 101）$25；**非居民普通狩猎执照（Non-resident General Hunting License，Item 105）$315**，「Valid to hunt any legal bird or animal (including deer)」，从购买日起到 8 月 31 日有效（8 月 15 日开卖）。**只打鸟的非居民可以改买 $48 的 5 天执照**（见下一项）。17 岁以下的非居民按居民算，买 $7 的青少年狩猎执照（Item 169，免州背书，要 HIP）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天小型猎物 / 外来动物狩猎执照（可代替 $315 执照）",
+        "nameEn": "Non-resident Special 5-Day Small Game/Exotic Hunting License",
+        "nonresidentFee": 48,
+        "noteZh": "非居民，连续 5 天有效（日期印在执照上）：「Valid to hunt exotic animals, all legal game birds (except wild turkey), all non-game animals, fur-bearing animals, squirrel, and javelina」——**鸭、雁、鹤、鸽、鹌鹑、雉鸡等所有猎鸟（火鸡除外）都能用**；不能打鹿、叉角羚、大角羊和短吻鳄。背书照样要买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "TPWD 2026-2027 Outdoor Annual Hunting Regulations（PDF：高地鸟 p.18、候鸟规则和 HIP p.19–21、鸽和鸭 p.22–23、雁 / 沙丘鹤 / 其他候鸟 p.24–25、不受保护的鸟 p.29、定义和猎具 p.3–5）",
+        "url": "https://tpwd.texas.gov/documents/237/pwd_bk_l2000_1170a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Nongame, Exotic, Endangered, Threatened & Protected Species（「Unprotected Birds」、受保护的鸟）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/nongame-and-other-species",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Hunting Licenses（居民 $25、非居民普通 $315、非居民 5 天小型猎物 / 外来动物 $48、青少年 $7）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/licenses/hunting-licenses-and-permits/hunting-licenses",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "montezuma-quail",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "蒙特祖玛鹌鹑（Mearns' quail）在得州不能打：「No open season for Mearn's (Montezuma) quail」，TPWD 2026-27 年法规把它和 Attwater 草原松鸡、小草原松鸡一起列为「Species with no open season」。",
+    "sources": [
+      {
+        "label": "TPWD 2026-2027 Outdoor Annual Hunting Regulations（PDF：高地鸟 p.18、候鸟规则和 HIP p.19–21、鸽和鸭 p.22–23、雁 / 沙丘鹤 / 其他候鸟 p.24–25、不受保护的鸟 p.29、定义和猎具 p.3–5）",
+        "url": "https://tpwd.texas.gov/documents/237/pwd_bk_l2000_1170a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Quail 2026-2027（含「No open season for Mearn's (Montezuma) quail」）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/quail",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "lesser-prairie-chicken",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "小草原松鸡在得州不能打：TPWD 2026-27 年法规「Species with no open season (cannot be hunted) include Attwater's prairie-chicken, Mearn's (Montezuma) quail, and lesser prairie-chicken」。",
+    "sources": [
+      {
+        "label": "TPWD 2026-2027 Outdoor Annual Hunting Regulations（PDF：高地鸟 p.18、候鸟规则和 HIP p.19–21、鸽和鸭 p.22–23、雁 / 沙丘鹤 / 其他候鸟 p.24–25、不受保护的鸟 p.29、定义和猎具 p.3–5）",
+        "url": "https://tpwd.texas.gov/documents/237/pwd_bk_l2000_1170a.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "greater-prairie-chicken",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "大草原松鸡在得州的亚种是濒危的 Attwater 草原松鸡（沿海草原），不能打：TPWD 2026-27 年法规把「Attwater's prairie-chicken」列为没有开放季的物种。",
+    "sources": [
+      {
+        "label": "TPWD 2026-2027 Outdoor Annual Hunting Regulations（PDF：高地鸟 p.18、候鸟规则和 HIP p.19–21、鸽和鸭 p.22–23、雁 / 沙丘鹤 / 其他候鸟 p.24–25、不受保护的鸟 p.29、定义和猎具 p.3–5）",
+        "url": "https://tpwd.texas.gov/documents/237/pwd_bk_l2000_1170a.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "american-crow",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "得州没有乌鸦猎季：TPWD 2026-27 年法规的候鸟和高地鸟季节里都没有乌鸦；本地鸟类「are protected by various state and federal laws and may not be killed」，不受保护的只有欧洲椋鸟、家麻雀、野化原鸽、埃及雁、番鸭（三县除外）和灰斑鸠，乌鸦不在其中。",
+    "sources": [
+      {
+        "label": "TPWD 2026-2027 Outdoor Annual Hunting Regulations（PDF：高地鸟 p.18、候鸟规则和 HIP p.19–21、鸽和鸭 p.22–23、雁 / 沙丘鹤 / 其他候鸟 p.24–25、不受保护的鸟 p.29、定义和猎具 p.3–5）",
+        "url": "https://tpwd.texas.gov/documents/237/pwd_bk_l2000_1170a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Nongame, Exotic, Endangered, Threatened & Protected Species（「Unprotected Birds」、受保护的鸟）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/nongame-and-other-species",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "band-tailed-pigeon",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "斑尾鸽在得州不能打：TPWD 鸽页把它列为受保护物种「Do Not Hunt」（黄嘴、颈后白环，在西部山区林地），得州 2026-27 年没有斑尾鸽季。",
+    "sources": [
+      {
+        "label": "TPWD 2026-2027 Outdoor Annual Hunting Regulations（PDF：高地鸟 p.18、候鸟规则和 HIP p.19–21、鸽和鸭 p.22–23、雁 / 沙丘鹤 / 其他候鸟 p.24–25、不受保护的鸟 p.29、定义和猎具 p.3–5）",
+        "url": "https://tpwd.texas.gov/documents/237/pwd_bk_l2000_1170a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Dove 2026-2027（北 / 中 / 南三个鸽区、袋数、灰斑鸠和原鸽不受保护）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/dove",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "tundra-swan",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "天鹅在得州不能打：TPWD「Species Illegal to Hunt」把天鹅（全白、颈长、翼展 6 英尺以上、2–10 只一群）和美洲鹤、白鹮、林鹳、白鹈鹕等一起列为不能打的鸟，得州 2026-27 年没有天鹅季。打光雁时注意分辨。",
+    "sources": [
+      {
+        "label": "TPWD 2026-2027 Outdoor Annual Hunting Regulations（PDF：高地鸟 p.18、候鸟规则和 HIP p.19–21、鸽和鸭 p.22–23、雁 / 沙丘鹤 / 其他候鸟 p.24–25、不受保护的鸟 p.29、定义和猎具 p.3–5）",
+        "url": "https://tpwd.texas.gov/documents/237/pwd_bk_l2000_1170a.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "TPWD Outdoor Annual：Species Illegal to Hunt: Migratory Game Bird（美洲鹤、天鹅等）",
+        "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/migratory-game-bird-regulations/illegal-species",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  }
+]
