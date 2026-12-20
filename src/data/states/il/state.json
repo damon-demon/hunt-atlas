@@ -1,0 +1,1324 @@
+{
+  "code": "IL",
+  "nameZh": "伊利诺伊州",
+  "nameEn": "Illinois",
+  "agency": {
+    "name": "Illinois Department of Natural Resources (IDNR)",
+    "url": "https://dnr.illinois.gov/"
+  },
+  "licenseYear": "2026-27",
+  "center": [
+    39.8,
+    -89.2
+  ],
+  "zoom": 6,
+  "mapNoteZh": "伊利诺伊州共 7 个地图层。县界：美国人口普查局 2024 年 1:50 万县界，102 个县（沿密歇根湖岸线），鹿和火鸡的县抽签许可、冬末无角鹿季、CWD 特别鹿季等都按县。春季火鸡区（North / South）：规定书写明 Crawford、Jasper、Effingham、Fayette、Bond、Madison 六县以北是北区，其余（含这六县）是南区，地图按县界拼出，南区 34 个县与 IDNR 2027 年春季火鸡说明一致；Cook 和 DuPage 两县在北区范围内，但 2027 年春季不开放。野鸭分区（North、Central、South，2026–2030 年适用，原来的 South Central 区已取消）和雁分区（North、Central、South）：雁北区的界线从印第安纳州界沿 I-80 走，比野鸭北区的界线偏北，所以 Will 县、Grundy 县和 Cook 县南部约 1,543 平方千米对野鸭属北区、对雁属中区；雁南区与野鸭南区相同。高地鸟分区（雉鸡、鹌鹑、灰山鹑：North / South）：以 US 36（印第安纳州界到 Springfield）、IL 29（到 Pekin）、IL 9（到 Dallas City）为界。没有找到 IDNR 公开的这三种分区 GIS 数据，地图按 2026-27 年规定书的文字，沿美国人口普查局 TIGER 2025 公路线画出，线的末端按文字接到州界：北区界线沿 IL 17 到密西西比河边（New Boston 附近）后正南穿过河到艾奥瓦州界；中区南界沿 Modoc 渡口航线向西南穿过密西西比河到密苏里州界；高地鸟界线在 Dallas City 按“正西到密西西比河”取最短距离接到州界（不到 1 千米）。靠近界线打猎时请以规定书文字和公路为准。CWD 特别鹿季开放的县（2026-27 年，25 个县）：按 IDNR 2026-27 年 CWD 特别季说明画整县；规定书第 18 页写的是 Kane 县只开放 IL 47 以西部分，说明页列的是整个 Kane 县，在 Kane 县 IL 47 以东打猎前请向 IDNR 确认。州立公共狩猎地（211 处）：名单和名称按 IDNR 公共狩猎地年度报告（2025-26 年）列出的 217 处州立场地，边界用 IDNR 狩猎者地图上的狩猎和诱捕区图层。这些边界画的是整个场地，包括禁猎的公园区、营地、保护区和水面，哪里能猎、猎什么、要不要登记或抽签，要看各场地的规定。少数场地画出的面积和报告的面积差别较大（例如 Kaskaskia River 只画出报告面积的约 21%：河边另有一大片 IDNR 地块不在名单上，没有画）。密西西比河 12、13、14、16、17、18 号池在 IDNR 图层中没有边界，没有画。没有画的还有：短尾猫禁猎区（I-39 / US 51 以东、US 36 以北；Rockford 以北 I-39 和 US 51 不走同一条路，西界不明确）、獾的诱捕分区、秋季猎枪火鸡开放县（规定书只有地图图片，按县查）、IDNR 的 CWD 管理小区、联邦和县级的公共狩猎地（如 Shawnee 国家森林、Crab Orchard 国家野生动物保护区）。九月小水鸭季、哀鸽、丘鹬、秧鸡、沙锥、乌鸦、兔、松鼠、毛皮兽和全州射弓鹿季都没有分区。为了加载快做了简化：只删减多余的点，相邻区共用的边界简化后仍完全重合，分区线和县界最多偏离约 16 米，狩猎地边界一般不超过约 16 米，不到 0.5 公顷的碎块和小洞省略。边界以 IDNR 的规定和现场标示为准。",
+  "licenses": [
+    {
+      "id": "hunting-license",
+      "nameZh": "狩猎执照（居民 Hunting / 非居民 Nonresident Hunting）",
+      "nameEn": "Resident / Nonresident Hunting License",
+      "residentFee": 12,
+      "nonresidentFee": 57,
+      "noteZh": "所有猎人都要的基本执照（数字摘要价格，不含代理费；IDNR 价格表含代理费为居民 $12.50、**非居民 $57.75**）。**3 月 1 日开卖，有效到次年 3 月 31 日**，2026-27 年的到 2027 年 3 月 31 日。打鹿、火鸡要另加许可和栖息地印花，打鸭雁要加州 / 联邦水禽印花和 HIP。只来几天的非居民可买 5 天执照（$35）。1980 年 1 月 1 日以后出生的人要先有猎人教育证书或以前的狩猎执照。「A valid Social Security number is required for any type of license purchase」。",
+      "group": "license",
+      "stage": "always",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey",
+        "ducks",
+        "american-coot",
+        "geese",
+        "brant",
+        "snow-goose",
+        "rosss-goose",
+        "rails",
+        "wilsons-snipe",
+        "american-woodcock",
+        "mourning-dove",
+        "white-winged-dove",
+        "ring-necked-pheasant",
+        "bobwhite-quail",
+        "gray-partridge",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "groundhog",
+        "american-crow",
+        "eurasian-collared-dove",
+        "ringed-turtle-dove",
+        "coyote",
+        "bobcat",
+        "red-fox",
+        "raccoon",
+        "opossum",
+        "skunk",
+        "weasel",
+        "mink",
+        "muskrat",
+        "beaver",
+        "river-otter",
+        "american-badger"
+      ],
+      "required": true
+    },
+    {
+      "id": "nr-5day",
+      "nameZh": "非居民 5 天狩猎执照",
+      "nameEn": "Nonresident Hunting License (5 day)",
+      "nonresidentFee": 35,
+      "noteZh": "连续 5 天有效的非居民基本执照（含代理费 $35.75），可代替年度执照；鹿、火鸡许可和印花照样要另买。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey",
+        "ducks",
+        "american-coot",
+        "geese",
+        "brant",
+        "snow-goose",
+        "rosss-goose",
+        "rails",
+        "wilsons-snipe",
+        "american-woodcock",
+        "mourning-dove",
+        "white-winged-dove",
+        "ring-necked-pheasant",
+        "bobwhite-quail",
+        "gray-partridge",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "groundhog",
+        "american-crow",
+        "eurasian-collared-dove",
+        "ringed-turtle-dove",
+        "coyote",
+        "bobcat",
+        "red-fox",
+        "raccoon",
+        "opossum",
+        "skunk",
+        "weasel",
+        "mink",
+        "muskrat",
+        "beaver",
+        "river-otter",
+        "american-badger"
+      ],
+      "optional": true
+    },
+    {
+      "id": "sportsman",
+      "nameZh": "居民 Sportsman's 狩猎 + 钓鱼组合执照",
+      "nameEn": "Resident Sportsman's Combination Hunting/Fishing License",
+      "residentFee": 25.5,
+      "noteZh": "只限居民；3 年版、65–74 岁、75 岁以上和退伍军人另有价格。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey",
+        "ducks",
+        "american-coot",
+        "geese",
+        "brant",
+        "snow-goose",
+        "rosss-goose",
+        "rails",
+        "wilsons-snipe",
+        "american-woodcock",
+        "mourning-dove",
+        "white-winged-dove",
+        "ring-necked-pheasant",
+        "bobwhite-quail",
+        "gray-partridge",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "groundhog",
+        "american-crow",
+        "eurasian-collared-dove",
+        "ringed-turtle-dove",
+        "coyote",
+        "bobcat",
+        "red-fox",
+        "raccoon",
+        "opossum",
+        "skunk",
+        "weasel",
+        "mink",
+        "muskrat",
+        "beaver",
+        "river-otter",
+        "american-badger"
+      ],
+      "optional": true
+    },
+    {
+      "id": "apprentice",
+      "nameZh": "学徒狩猎执照（Apprentice）",
+      "nameEn": "Apprentice Hunting License",
+      "residentFee": 7,
+      "nonresidentFee": 7,
+      "noteZh": "给还没上猎人教育的新手：「A hunter safety course is not required to purchase this license」，要由 21 岁以上、持有效伊利诺伊执照的居民或非居民猎人监督。IDNR 价格表列为居民和非居民都可买（$7.50 含代理费）。",
+      "group": "license",
+      "stage": "buy",
+      "optional": true
+    },
+    {
+      "id": "youth-license",
+      "nameZh": "青少年狩猎和诱捕执照（18 岁以下）",
+      "nameEn": "Youth Hunting and Trapping License",
+      "residentFee": 7,
+      "nonresidentFee": 7,
+      "noteZh": "18 岁以下可买（价格表列为居民和非居民都可买，$7.50 含代理费），要由 21 岁以上、持相应伊利诺伊执照的成人近身监督。",
+      "group": "license",
+      "stage": "buy",
+      "optional": true
+    },
+    {
+      "id": "habitat-stamp",
+      "nameZh": "州栖息地印花（State Habitat Stamp）",
+      "nameEn": "State Habitat Stamp",
+      "residentFee": 5,
+      "nonresidentFee": 5,
+      "noteZh": "**18 岁以上**打鹿、火鸡、高地鸟、鸽、丘鹬、兔、松鼠和毛皮动物（含诱捕）都要（电子版 $5.50）；**只打水禽和骨顶不用**，在持证狩猎场和州立放养雉鸡场打人工饲养的鸟也不用。1993 年前买终身执照的人和残障退伍军人免。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey",
+        "ring-necked-pheasant",
+        "bobwhite-quail",
+        "gray-partridge",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "groundhog",
+        "american-crow",
+        "coyote",
+        "bobcat",
+        "red-fox",
+        "raccoon",
+        "opossum",
+        "skunk",
+        "weasel",
+        "mink",
+        "muskrat",
+        "beaver",
+        "river-otter",
+        "american-badger",
+        "mourning-dove",
+        "white-winged-dove",
+        "american-woodcock",
+        "rails",
+        "wilsons-snipe"
+      ]
+    },
+    {
+      "id": "state-waterfowl-stamp",
+      "nameZh": "伊利诺伊州候鸟水禽印花（State Migratory Waterfowl Stamp）",
+      "nameEn": "State Migratory Waterfowl Stamp",
+      "residentFee": 15,
+      "nonresidentFee": 15,
+      "noteZh": "18 岁以上打鸭、雁、骨顶要（电子版 $15.50），只作为执照上的一行，没有纸质印花；光雁保护令期间也要。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "american-coot",
+        "geese",
+        "brant",
+        "snow-goose",
+        "rosss-goose"
+      ]
+    },
+    {
+      "id": "duck-stamp",
+      "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+      "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+      "residentFee": 25,
+      "nonresidentFee": 25,
+      "noteZh": "16 岁以上打水禽要；纸质印花要在正面用墨水签名，电子印花全国通用。光雁保护令期间不用。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "american-coot",
+        "geese",
+        "brant",
+        "snow-goose",
+        "rosss-goose"
+      ]
+    },
+    {
+      "id": "hip",
+      "nameZh": "HIP 候鸟登记（免费）",
+      "nameEn": "Harvest Information Program (HIP) Certification",
+      "residentFee": 0,
+      "nonresidentFee": 0,
+      "noteZh": "打鸭雁、骨顶、鸽、秧鸡、沙锥、丘鹬前要在伊利诺伊登记（买执照时或打 1-866-716-6550），每年、每个州分别登记；打乌鸦不用。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "american-coot",
+        "geese",
+        "brant",
+        "snow-goose",
+        "rosss-goose",
+        "rails",
+        "wilsons-snipe",
+        "american-woodcock",
+        "mourning-dove",
+        "white-winged-dove"
+      ]
+    },
+    {
+      "id": "deer-firearm",
+      "nameZh": "火器 / 前装枪鹿许可（按县抽签，任意性别）",
+      "nameEn": "Firearm / Muzzleloader Deer Permit (Either-Sex)",
+      "residentFee": 25,
+      "nonresidentFee": 300,
+      "noteZh": "按县（或特别狩猎区）配额的抽签许可，**申请时交许可费，没中签退还**（17 Ill. Adm. Code 650.20）。**非居民不能报第一轮**，第二轮居民优先，第三轮不限份数；剩余许可 2026 年 10 月 20 日起在代理处现买（非居民 $300.50，只能到店买）。火器许可用于 11 月 20–22 日和 12 月 3–6 日两段枪季，前装枪许可用于 12 月 11–13 日（也可在第二段枪季用前装枪）；没用掉的可接着在原县的冬末或 CWD 特别季打（按原许可的性别）。",
+      "group": "tag",
+      "stage": "apply",
+      "speciesIds": [
+        "whitetail-deer"
+      ]
+    },
+    {
+      "id": "deer-firearm-ao",
+      "nameZh": "火器 / 前装枪无角鹿许可（Antlerless-Only）",
+      "nameEn": "Firearm / Muzzleloader Antlerless-Only Permit",
+      "residentFee": 17.5,
+      "nonresidentFee": 25,
+      "noteZh": "抽签时可和任意性别许可一起申请的无角鹿许可。非居民**有任意性别许可才是 $25**，没有的话只能在代理处买 $100（$100.50）；居民 $17.50（代理处 $18）。",
+      "group": "tag",
+      "stage": "apply",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "deer-archery",
+      "nameZh": "弓猎鹿组合许可（1 张任意性别 + 1 张无角）",
+      "nameEn": "Combination Archery Deer Permit (ES & AO)",
+      "residentFee": 25,
+      "nonresidentFee": 410,
+      "noteZh": "**非居民**：每年 6 月 1–30 日网上抽签（$410），每人每年 1 份，全州限 25,000 份，前 7,500 份优先给 IDNR 持证向导的客户（这部分只能在该向导控制的土地用，其余全州通用）；没卖完的 2026 年 8 月 3 日–2027 年 1 月 17 日在代理处先到先得（$411）。2025-26 年非居民组合许可发出 25,000 份，正好是上限。**居民**在代理处不限量现买（$25，代理处 $26）；18 岁以下非居民可按居民价买（$26）。",
+      "group": "tag",
+      "stage": "apply",
+      "speciesIds": [
+        "whitetail-deer"
+      ]
+    },
+    {
+      "id": "deer-archery-ao",
+      "nameZh": "单张无角弓猎鹿许可",
+      "nameEn": "Single Antlerless-Only Archery Deer Permit",
+      "residentFee": 17.5,
+      "nonresidentFee": 25,
+      "noteZh": "在代理处现买、不限张数。非居民**已有任意性别弓猎许可**（或非居民土地主弓猎许可）时 $25（$25.50），没有时 $100（$100.50）。居民数字摘要写 $17.50，IDNR 价格表写 $15.50（含代理费），以买时为准。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "deer-youth",
+      "nameZh": "青少年鹿许可（全州通用，任意性别）",
+      "nameEn": "Youth Deer Season Firearm Permit (Either-Sex)",
+      "residentFee": 10,
+      "nonresidentFee": 10,
+      "noteZh": "18 岁以下，居民和非居民同价，在代理处现买（$10.50），可在任何开放县用；2026 年青少年季 10 月 10–12 日（已过），没用掉的也可在 11 月、12 月两段枪季用。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "deer-late-winter",
+      "nameZh": "冬末无角鹿县许可（只限居民）",
+      "nameEn": "Late-Winter Antlerless-Only County Permit",
+      "residentFee": 17.5,
+      "noteZh": "2026-27 年 31 个县的私人土地，12 月 31 日–2027 年 1 月 3 日和 1 月 15–17 日；**只卖给居民**（代理处 $18，不限张数）。「Nonresident hunters must have a valid unfilled deer permit」——非居民只能带着没用掉的火器、前装枪或青少年许可在原县打无角鹿。特别狩猎区的冬末 / CWD 许可也只限居民抽签（$17.50）。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "deer-cwd",
+      "nameZh": "CWD 特别季县许可（无角鹿）",
+      "nameEn": "Special CWD Season County Permit (Antlerless-Only)",
+      "residentFee": 5,
+      "nonresidentFee": 5,
+      "noteZh": "2026-27 年 25 个县的私人土地，12 月 31 日–2027 年 1 月 3 日和 1 月 15–17 日；**居民和非居民都能买**，2026 年 12 月 8 日–2027 年 1 月 17 日在代理处现买，不限张数，$5（$5.50）。这一季打的鹿不算进每年 2 头带角鹿的限额。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "deer-landowner",
+      "nameZh": "土地主鹿许可（只限自己的地）",
+      "nameEn": "Landowner Deer Permits (property-only)",
+      "residentFee": 0,
+      "nonresidentFee": 175,
+      "noteZh": "居民土地主和农业租户免费。**非居民土地主**每年先交资格申请（40 英亩以上，IDNR 页面说法；数字摘要写 39.5 英亩），批准后买火器组合许可 $175 或弓猎组合许可 $210（1 张任意性别 + 1 张无角）；2027 年 3 月 8 日–9 月 10 日买，申请要在 9 月 1 日前批下。非居民土地主不发前装枪许可，要报第二、三轮。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "turkey-spring",
+      "nameZh": "春季火鸡抽签申请（含许可费）",
+      "nameEn": "Spring Turkey Lottery Application (R-L-ST / NR-L-ST)",
+      "residentFee": 19,
+      "nonresidentFee": 129,
+      "noteZh": "2027 年申请表：居民 $19、**非居民 $129**；17 Ill. Adm. Code 710.20(a) 写的许可费是居民 $15、非居民 $125，差额是不退的手续费（申请表：「Processing fees are non-refundable」），没中签只退许可费。剩余许可 2027 年 3 月 9 日起在代理处现买（$15.50 / $125.50）。每人春季最多 3 张（含青少年和土地主许可），每张只在印在上面的县（或特别狩猎区）和时段有效。",
+      "group": "tag",
+      "stage": "apply",
+      "speciesIds": [
+        "wild-turkey"
+      ]
+    },
+    {
+      "id": "turkey-fall-gun",
+      "nameZh": "秋季霰弹枪火鸡许可（按县抽签）",
+      "nameEn": "Fall Gun Turkey Permit",
+      "residentFee": 15,
+      "nonresidentFee": 125,
+      "noteZh": "2026 年 10 月 24 日–11 月 1 日，只在开放县；第一轮只限居民，第二轮非居民可报（居民优先），剩余许可 9 月 21 日起现买。每人最多 2 张，每张 1 只任意性别。",
+      "group": "tag",
+      "stage": "apply",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "optional": true
+    },
+    {
+      "id": "turkey-fall-archery",
+      "nameZh": "秋季弓猎火鸡许可（现买）",
+      "nameEn": "Fall Archery Turkey Permit (OTC)",
+      "residentFee": 5,
+      "nonresidentFee": 75,
+      "noteZh": "不抽签，只在代理处现买，全州通用：2026 年 10 月 1 日–2027 年 1 月 17 日（开放枪猎鹿的县在枪季期间关闭），每人最多 2 张、每张 1 只任意性别。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "optional": true
+    },
+    {
+      "id": "turkey-youth",
+      "nameZh": "青少年春季火鸡许可",
+      "nameEn": "Youth Spring Turkey Permit",
+      "residentFee": 10,
+      "nonresidentFee": 10,
+      "noteZh": "18 岁以下，居民和非居民同价：按县许可 2027 年 3 月 2 日–4 月 4 日在代理处现买；特别狩猎区青少年许可 2027 年 1 月 19 日–2 月 15 日网上抽签。青少年季 2027 年 3 月 27–28 日、4 月 3–4 日，每年 1 张，算在春季 3 张里。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "optional": true
+    },
+    {
+      "id": "turkey-landowner",
+      "nameZh": "土地主火鸡许可（只限自己的地）",
+      "nameEn": "Landowner Turkey Permits (property-only)",
+      "residentFee": 0,
+      "nonresidentFee": 37.5,
+      "noteZh": "居民土地主免费；**非居民土地主**春季 $37.50（2027 年资格申请要在 2 月 9 日前批下、2 月 19 日前买；5 个时段都能用、只打 1 只），秋季霰弹枪 $37.50、秋季弓猎 $25。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "optional": true
+    },
+    {
+      "id": "trapping",
+      "nameZh": "诱捕执照",
+      "nameEn": "Trapping License",
+      "residentFee": 10.5,
+      "nonresidentFee": 175,
+      "noteZh": "居民 $10.50（IDNR 价格表，含代理费；数字摘要只写「Variable」）；**非居民 $175**（「Reciprocity means your state of residence allows Illinois residents to trap」）或 $250（没有互惠）。1998 年 1 月 1 日以后出生的首次诱捕者要先上诱捕者教育课。诱捕还要栖息地印花；只打不诱捕的用狩猎执照。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "coyote",
+        "bobcat",
+        "red-fox",
+        "raccoon",
+        "opossum",
+        "skunk",
+        "weasel",
+        "mink",
+        "muskrat",
+        "beaver",
+        "river-otter",
+        "american-badger"
+      ],
+      "optional": true
+    },
+    {
+      "id": "bobcat-app",
+      "nameZh": "短尾猫狩猎和诱捕许可抽签申请",
+      "nameEn": "Bobcat Hunting & Trapping Permit Lottery Application",
+      "residentFee": 5,
+      "nonresidentFee": 5,
+      "noteZh": "每年 9 月 1–30 日网上申请，「A non-refundable application fee of $5.00」；上一年没拿到许可的人进第一轮随机抽签，剩下的再抽给上一年拿到的人。每张许可 1 只。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "bobcat"
+      ]
+    },
+    {
+      "id": "bobcat-reg",
+      "nameZh": "短尾猫登记许可（打到后买）",
+      "nameEn": "Bobcat Registration Permit",
+      "residentFee": 5,
+      "nonresidentFee": 5,
+      "noteZh": "打到短尾猫后 48 小时内买（IDNR 页面写 $5.50 加代理费），之后寄来 CITES 皮张标签。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "bobcat"
+      ]
+    },
+    {
+      "id": "otter-reg",
+      "nameZh": "水獭登记许可",
+      "nameEn": "River Otter Registration Permit",
+      "residentFee": 5,
+      "nonresidentFee": 5,
+      "noteZh": "每诱到一只水獭，48 小时内买一张（$5.50 含代理费）；每人每季最多 5 只。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "river-otter"
+      ],
+      "optional": true
+    },
+    {
+      "id": "wf-area",
+      "nameZh": "公共鸭 / 雁狩猎区许可（免费）",
+      "nameEn": "Public Duck / Goose Hunting Area Permit",
+      "residentFee": 0,
+      "nonresidentFee": 0,
+      "noteZh": "IDNR 部分地点指定日期的鸭、雁许可，网上抽签：第一轮 8 月 16–31 日只限居民；第二轮 9 月 1–15 日（第一轮没中的居民、非居民和没报第一轮的人）；第三轮 9 月 16–28 日；10 月 1 日起剩余许可先到先得，到猎日前 72 小时。鸭、雁各最多 5 张。部分地点现场抽签或另收费。",
+      "group": "access",
+      "stage": "apply",
+      "speciesIds": [
+        "ducks",
+        "geese"
+      ],
+      "optional": true
+    },
+    {
+      "id": "upland-permit",
+      "nameZh": "免费高地猎物许可 / 鸽许可",
+      "nameEn": "Free Upland Game / Dove Hunting Permit",
+      "residentFee": 0,
+      "nonresidentFee": 0,
+      "noteZh": "部分 IDNR 地点打野生雉鸡、鹌鹑、灰山鹑、兔要先抽免费许可（8 月 1–31 日，只抽一次，居民优先，每年 1 张）；IDNR 鸽场 9 月 1–5 日的鸽许可：第一轮 6 月 1–30 日只限居民，第二轮 7 月 6–20 日非居民可报，7 月 27 日–8 月 25 日先到先得（2026 年日程）。",
+      "group": "access",
+      "stage": "apply",
+      "speciesIds": [
+        "ring-necked-pheasant",
+        "bobwhite-quail",
+        "gray-partridge",
+        "cottontail-rabbit",
+        "mourning-dove"
+      ],
+      "optional": true
+    },
+    {
+      "id": "controlled-pheasant",
+      "nameZh": "放养雉鸡狩猎区许可（收场地费）",
+      "nameEn": "Controlled Pheasant Hunting Area Permit",
+      "noteZh": "IDNR 放养雉鸡场（打人工饲养放出的雉鸡，母鸡也可打）要先订许可：2026 年第一轮 8 月 3–10 日只限居民，第二轮 8 月 10–17 日非居民可报，第三轮 8 月 17–24 日（第二张），8 月 29 日早 8 点起先到先得。按场地收费，金额 IDNR 页面没写。打放养雉鸡不用栖息地印花。",
+      "group": "access",
+      "stage": "apply",
+      "speciesIds": [
+        "ring-necked-pheasant"
+      ],
+      "optional": true
+    },
+    {
+      "id": "fishing",
+      "nameZh": "钓鱼执照（捉牛蛙、拟鳄龟用）",
+      "nameEn": "Sport Fishing License",
+      "residentFee": 15,
+      "nonresidentFee": 31.5,
+      "noteZh": "「A sport fishing license is required to harvest reptiles and amphibians」。2026 年钓鱼规定价格（含代理费）：居民年票 $15，**非居民年票 $31.50**、3 天 $15.50、24 小时 $10.50；有效期 2026 年 4 月 1 日–2027 年 3 月 31 日，16 岁以下不用。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "american-bullfrog",
+        "common-snapping-turtle"
+      ],
+      "optional": true
+    }
+  ],
+  "feesNoteZh": "价格来自 2026-27 年数字摘要（不含代理费和手续费，网上或代理处一般多 $0.50–1）和 IDNR 价格表；**年度执照和印花 3 月 1 日开卖、有效到次年 3 月 31 日**。**非居民最低花费**：弓猎鹿 = 狩猎执照 $57 + 栖息地印花 $5 + 弓猎组合许可 $410（6 月抽签，或 8 月起买剩余的 $411）= $472；火器鹿 = $57 + $5 + 任意性别许可 $300（第二、三轮抽签或 10 月下旬起买剩余），加无角许可 $25；春季火鸡 = $57 + $5 + 申请 $129（没中签退 $125 许可费）；鸭雁 = $57 + 州水禽印花 $15 + 联邦印花 $25 + HIP（只打水禽不用栖息地印花）；鸽、雉鸡、兔 = $57 + $5（鸽加 HIP）。",
+  "pointSystem": {
+    "type": "random",
+    "summaryZh": "伊利诺伊**没有优先积分，也没有奖励积分**：鹿、火鸡等许可按县（或特别狩猎区）配额用电脑随机抽签，分几轮进行。唯一的「优先」：第一轮只限居民，上一年第一轮因配额用完没中的居民今年报同样的县优先；第二轮居民排在非居民前面（春季火鸡第二轮是还没中过的人优先）。什么都不累积。**非居民**的火器 / 前装枪鹿只能报第二、三轮或买剩余许可；弓猎鹿另有 6 月的非居民抽签（25,000 份）；春季火鸡可报第二、三轮。",
+    "headlineZh": "没有积分、分轮随机抽签，第一轮只限居民。2027 春季火鸡第二轮 2026-12-11 至 2027-01-11（非居民可报）、第三轮 1 月 22 日–2 月 9 日；非居民弓猎鹿 6 月 1–30 日。",
+    "explainZh": "**分轮随机抽签，没有积分**\n- IDNR 的鹿、火鸡许可都是「computerized, random lottery」，按县或特别狩猎区（州立公园、鱼类和野生动物区、国家野生动物保护区、陆军工程兵团土地等）的配额发。没有可以攒或买的分数。\n- 唯一的延续优先只在**第一轮、只给居民**：「Hunter preference in obtaining a permit during the First Lottery Drawing will be given: to individuals that applied for an either-sex permit in the previous year's First Lottery Drawing who were rejected because the quota was depleted in their county choices」，而且要报和上一年一样的县（17 Ill. Adm. Code 650.20(j)；春季火鸡同理，710.20）。「The permit preference system does not apply to special hunt areas or to State sites allocating permits in the lottery」（650.22）。所以**非居民永远没有优先**。\n- **钱**：申请时交许可费，「A refund shall be issued … [when] The applicant for a permit was unsuccessful in obtaining a permit in the lottery for which the applicant applied」（650.20(o)(1)(B)）；春季火鸡另有不退的手续费（非居民申请 $129，许可费 $125）。\n\n**火器 / 前装枪鹿（按县配额；2026 年已抽完）**\n- 第一轮 2026 年 3 月 3 日–4 月 30 日：**只限居民**（「Nonresidents may not apply to participate in the First Lottery Drawing」，650.20(c)）；火器、前装枪各 1 份，最多 1 张任意性别 + 1 张无角，可组队（最多 6 人）。\n- 第二轮 5 月 11 日–6 月 30 日：非居民和第一轮没拿到火器许可的居民；「Illinois residents will be given preference for permits allocated in the Second Lottery Drawing」（650.20(g)）；1 张任意性别 + 1 张无角；可组队，**居民和非居民混合的队按非居民处理**（650.23）。\n- 第三轮 7 月 13 日–8 月 21 日：居民和非居民都可报、不限份数、不能组队；非居民「must have received an either-sex permit in order to obtain an antlerless-only permit」。\n- 剩余许可 2026 年 10 月 20 日起在代理处现买（只能到店），先到先得。\n- **2027 年日期 IDNR 还没公布**。规则写的截止：第一轮到 4 月 30 日、第二轮到 6 月 30 日、第三轮到 8 月第三个星期五（2027 年是 8 月 20 日）；开始日期未知（2026 年是 3 月 3 日、5 月 11 日、7 月 13 日）。\n- 非居民火器 / 前装枪许可**没有单独的配额上限**，和居民共用各县配额，只是第二轮排在居民后面。\n\n**非居民弓猎鹿（全州通用，另有抽签）**\n- 数字摘要：「Applications are accepted 1-30 June」，「The number of permits is limited to 25,000, with clients of outfitters licensed by IDNR given preference in the drawing for the first 7,500」，6 月 30 日后随机抽签，「Any permits remaining after the drawing will be sold over-the-counter on a first-come, first-serve basis」。\n- 组合许可 $410（1 张任意性别 + 1 张无角），每人每年 1 份；剩余的 8 月 3 日起 $411 现买。法律下限：「The Department shall not limit the number of non-resident, either-sex archery deer hunting permits to less than 20,000」（520 ILCS 5/2.26）。\n- 2025-26 年非居民组合许可发出 **25,000** 份，正好是上限（鹿收获报告）；IDNR 没公布申请人数，所以没有中签率。\n- 另外可以不限张数现买单张无角弓猎许可（有任意性别弓猎许可时 $25，否则 $100）。\n\n**春季火鸡（2027 年，按县 × 时段）**\n- 第一轮 2026 年 10 月 6 日–12 月 1 日：只限居民（已结束）。\n- **第二轮 2026 年 12 月 11 日–2027 年 1 月 11 日**：「All hunters are eligible to apply for one turkey hunting permit, but hunters who have not already been awarded a permit will receive preference」；1 份，可组队，混合队按非居民处理，「Illinois residents are given preference for permits allocated in lotteries」（非居民申请表）。\n- 第三轮 2027 年 1 月 22 日–2 月 9 日：所有人，最多 3 份（春季总共不超过 3 张），不能组队。\n- 2027 年 3 月 9 日起剩余县许可在代理处现买；特别狩猎区许可不现卖。\n- 每份申请最多填 10 个县 / 特别狩猎区 + 时段志愿，按顺序往下看。\n\n**其他抽签**\n- **秋季霰弹枪火鸡**（2026 年已结束）：第一轮 5 月 5 日–7 月 6 日只限居民；第二轮 7 月 17 日–8 月 24 日，非居民可报，「Eligible Illinois residents have preference over nonresidents in this lottery」。\n- **公共鸭 / 雁狩猎区**：第一轮 8 月 16–31 日只限居民，第二轮 9 月 1–15 日非居民可报，第三轮 9 月 16–28 日，10 月 1 日起先到先得。\n- **高地猎物许可**（8 月，一次抽签，「Residents receive application preference」）、**鸽场许可**（第二轮起非居民可报）、**放养雉鸡场**（第二轮起非居民可报）。\n- **短尾猫**：9 月 1–30 日，$5 不退；上一年没拿到许可的人进第一轮。2025 年「over 9,700 applications for 2,000 permits」。\n- **冬末 / CWD 特别狩猎区**：2026 年 10 月 27 日–11 月 23 日，只限居民，每人 1 份。\n\n**中签率**\n- 本轮读到的 IDNR 和 Hunt Illinois 页面没有按县的申请人数 / 中签人数表；查结果和剩余配额要用 IDNR 的网上查询系统（属于执照系统），本站不抓取。所以除了短尾猫的全州数字，这里没有中签率。",
+    "rows": [
+      {
+        "speciesZh": "白尾鹿：火器 / 前装枪许可（按县抽签）",
+        "speciesIds": [
+          "whitetail-deer"
+        ],
+        "choices": "火器、前装枪各 1 份；第一、二轮最多 1 张任意性别 + 1 张无角，可最多 6 人组队；第三轮不限份数、不能组队。2027 年日期待公布（规则截止 4 月 30 日 / 6 月 30 日 / 8 月 20 日）",
+        "firstRoundZh": "第一轮只限居民；上一年第一轮因配额用完没中、今年报同样县的居民优先",
+        "splitZh": "100% 随机，没有积分；配额按县 / 特别狩猎区，居民和非居民共用；剩余许可 10 月下旬起现买",
+        "nonresidentZh": "只能报第二轮（排在居民后面，混合队按非居民）和第三轮，或买剩余许可；任意性别 $300、无角 $25",
+        "resetZh": "没有积分可清"
+      },
+      {
+        "speciesZh": "白尾鹿：非居民弓猎组合许可",
+        "speciesIds": [
+          "whitetail-deer"
+        ],
+        "choices": "每年 6 月 1–30 日网上申请，每人 1 份（1 张任意性别 + 1 张无角），$410",
+        "firstRoundZh": "前 7,500 份优先给 IDNR 持证向导的客户（只能在该向导控制的土地用）",
+        "splitZh": "全州限 25,000 份（法律下限 20,000），其余随机；剩余的 8 月 3 日起 $411 现买。2025-26 年发满 25,000 份",
+        "nonresidentZh": "只给非居民（居民不限量现买）；18 岁以下非居民按居民价",
+        "resetZh": "没有积分可清"
+      },
+      {
+        "speciesZh": "野火鸡：2027 年春季（按县 × 时段）",
+        "speciesIds": [
+          "wild-turkey"
+        ],
+        "choices": "每份最多 10 个志愿；第一、二轮各 1 份，可最多 6 人组队；第三轮最多 3 份。春季总共最多 3 张",
+        "firstRoundZh": "第一轮只限居民（上一年被拒的居民同志愿优先）；第二轮还没中过的人优先",
+        "splitZh": "100% 随机；剩余县许可 2027 年 3 月 9 日起现买",
+        "nonresidentZh": "第二轮 2026-12-11 至 2027-01-11、第三轮 1 月 22 日–2 月 9 日；申请 $129（许可费 $125，没中签退）；居民在抽签中优先",
+        "resetZh": "没有积分可清"
+      },
+      {
+        "speciesZh": "野火鸡：秋季霰弹枪（按县）",
+        "speciesIds": [
+          "wild-turkey"
+        ],
+        "choices": "第一、二轮各 1 份，可组队；每人最多 2 张",
+        "firstRoundZh": "第一轮只限居民（2026 年 5 月 5 日–7 月 6 日）",
+        "splitZh": "100% 随机；剩余许可 9 月 21 日起现买",
+        "nonresidentZh": "第二轮（2026 年 7 月 17 日–8 月 24 日），居民优先；$125。秋季弓猎不用抽签（$75 现买）",
+        "resetZh": "没有积分可清"
+      },
+      {
+        "speciesZh": "鸭、雁：公共水禽狩猎区许可",
+        "speciesIds": [
+          "ducks",
+          "geese"
+        ],
+        "choices": "网上申请指定地点和日期；鸭、雁各最多 5 张（抽签加先到先得）",
+        "firstRoundZh": "第一轮 8 月 16–31 日只限居民",
+        "splitZh": "第二轮 9 月 1–15 日、第三轮 9 月 16–28 日，10 月 1 日起先到先得；部分地点现场抽签",
+        "nonresidentZh": "第二轮起可报；许可免费",
+        "resetZh": "没有积分可清"
+      },
+      {
+        "speciesZh": "高地鸟、兔、鸽：IDNR 地点许可；放养雉鸡场",
+        "speciesIds": [
+          "ring-necked-pheasant",
+          "bobwhite-quail",
+          "gray-partridge",
+          "cottontail-rabbit",
+          "mourning-dove"
+        ],
+        "choices": "高地猎物许可 8 月 1–31 日一次抽签、每年 1 张；鸽场最多报 5 处、可带 1 名同伴同报；放养雉鸡场第三轮可拿第二张",
+        "firstRoundZh": "高地猎物许可居民优先；鸽场和放养雉鸡场第一轮只限居民",
+        "splitZh": "随机；鸽场 7 月 27 日–8 月 25 日、放养雉鸡场 8 月 29 日起先到先得（2026 年日程）",
+        "nonresidentZh": "鸽场和放养雉鸡场第二轮起可报；高地猎物许可可报但排在居民后面",
+        "resetZh": "没有积分可清"
+      },
+      {
+        "speciesZh": "短尾猫：狩猎和诱捕许可",
+        "speciesIds": [
+          "bobcat"
+        ],
+        "choices": "每年 9 月 1–30 日网上申请，$5 不退；每张许可 1 只",
+        "firstRoundZh": "上一年没拿到许可的人进第一轮随机抽签；剩下的再抽给上一年拿到的人",
+        "splitZh": "2025 年 9,700 多份申请、2,000 张许可",
+        "nonresidentZh": "居民和非居民同价（$5），数字摘要没写居民限制",
+        "resetZh": "拿到一次后下一年排在第二轮"
+      }
+    ],
+    "keyPointsZh": [
+      "**没有积分**：所有 IDNR 抽签都是分轮随机；第一轮只限居民，第二轮居民（或还没中过的人）优先，没中签退许可费。",
+      "**非居民弓猎鹿**：6 月 1–30 日抽 $410 的组合许可（25,000 份，2025-26 年发满），剩余 8 月 3 日起现买。",
+      "**非居民火器 / 前装枪鹿**：报第二轮（约 5 月中–6 月 30 日）或第三轮（约 7 月中–8 月 20 日），或 10 月下旬起到代理处买剩余许可；任意性别 $300。",
+      "**2027 春季火鸡**：第二轮 2027 年 1 月 11 日截止、第三轮 1 月 22 日–2 月 9 日，非居民申请 $129；3 月 9 日起买剩余县许可。",
+      "查中签结果、剩余配额都在 IDNR 的网上执照 / 查询系统里，本站不抓取；没有按县的申请人数，所以鹿和火鸡没有中签率。"
+    ]
+  },
+  "deadlines": [
+    {
+      "id": "il-2027-spring-turkey-lottery2-draw-open",
+      "titleZh": "2027 春季火鸡第二轮抽签开始（居民和非居民）",
+      "date": "2026-12-11",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "第二轮 2026 年 12 月 11 日–2027 年 1 月 11 日：所有人可报 1 份，还没中过许可的人优先，居民优先于非居民；可组队。",
+      "url": "https://dnr.illinois.gov/hunting/turkey/turkeyseasonsdeadlinesavailablepermits.html"
+    },
+    {
+      "id": "il-2026-deer-late-winter-cwd",
+      "titleZh": "冬末无角鹿季和 CWD 特别季（第一段）",
+      "date": "2026-12-31",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "12 月 31 日–2027 年 1 月 3 日，第二段 1 月 15–17 日，只在私人土地。冬末季 31 个县、许可只卖给居民（非居民可用没用掉的火器 / 前装枪 / 青少年许可在原县打无角鹿）；CWD 特别季 25 个县，居民和非居民 $5 现买、不限张数，不算带角鹿限额。可用霰弹枪、前装枪、中心火步枪和手枪。",
+      "url": "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/hunting/deer/documents/2026-2027specialcwdseasonhuntinginformation.pdf"
+    },
+    {
+      "id": "il-2027-centerfire-3-rounds",
+      "titleZh": "中心火步枪和手枪改为可装 3 发",
+      "date": "2027-01-01",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "「On Jan. 1, 2027, centerfire handguns (excluding revolvers) and centerfire rifles shall not be capable of holding more than 3 rounds in the magazine and chamber combined」；之前的鹿季仍只准单发。转轮手枪不受限。",
+      "url": "https://dnr.illinois.gov/hunting/law-change-that-affects-hunting-season.html"
+    },
+    {
+      "id": "il-2027-spring-turkey-lottery2-draw-deadline",
+      "titleZh": "2027 春季火鸡第二轮抽签截止（非居民可报）",
+      "date": "2027-01-11",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "网上或纸质申请，非居民 $129（含 $125 许可费，没中签退许可费），居民 $19；每份最多 10 个县 / 时段志愿；结果约在截止后 4 周出。第三轮 1 月 22 日开始。",
+      "url": "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/hunting/turkey/2027nr-l-st-app.pdf"
+    },
+    {
+      "id": "il-2027-deer-archery-close",
+      "titleZh": "弓猎鹿季、秋季弓猎火鸡和 CWD / 冬末季结束",
+      "date": "2027-01-17",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey"
+      ],
+      "noteZh": "弓猎鹿 2026 年 10 月 1 日–2027 年 1 月 17 日（枪季期间在开放县关闭）；秋季弓猎火鸡同日结束；冬末和 CWD 特别季第二段 1 月 15–17 日。非居民剩余弓猎组合许可现卖也到这一天。",
+      "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/InsertCard.pdf"
+    },
+    {
+      "id": "il-2027-youth-turkey-sha-lottery",
+      "titleZh": "青少年春季火鸡特别狩猎区抽签（1 月 19 日–2 月 15 日）",
+      "date": "2027-01-19",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "只在网上申请，18 岁以下居民和非居民；按县的青少年许可不用抽签，3 月 2 日起现买。",
+      "url": "https://dnr.illinois.gov/hunting/youth-turkey-information.html"
+    },
+    {
+      "id": "il-2027-spring-turkey-lottery3-open",
+      "titleZh": "2027 春季火鸡第三轮抽签开始",
+      "date": "2027-01-22",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "1 月 22 日–2 月 9 日：所有人可报，最多 3 份（春季总共不超过 3 张），不能组队。",
+      "url": "https://dnr.illinois.gov/hunting/turkey/turkeyseasonsdeadlinesavailablepermits.html"
+    },
+    {
+      "id": "il-2027-light-goose-co-open",
+      "titleZh": "光雁保护令开始（北区；中区、南区 2 月 1 日）",
+      "date": "2027-01-27",
+      "speciesIds": [
+        "snow-goose",
+        "rosss-goose"
+      ],
+      "noteZh": "北区 1 月 27 日–4 月 30 日，中区和南区 2 月 1 日–4 月 30 日：不限只数，可用不加塞的霰弹枪和电子叫声；要狩猎执照和州水禽印花，不用联邦印花。",
+      "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/InsertCard.pdf"
+    },
+    {
+      "id": "il-2027-goose-close",
+      "titleZh": "常规雁季结束（中区、南区）",
+      "date": "2027-01-31",
+      "speciesIds": [
+        "geese",
+        "brant",
+        "snow-goose",
+        "rosss-goose"
+      ],
+      "noteZh": "加拿大雁、白额雁、光雁、黑雁：北区到 1 月 26 日，中区和南区到 1 月 31 日。南区青少年水禽日 1 月 30 日。鸭季已在北区 12 月 27 日、中区 1 月 3 日、南区 1 月 24 日结束。",
+      "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/InsertCard.pdf"
+    },
+    {
+      "id": "il-2027-spring-turkey-lottery3-draw-deadline",
+      "titleZh": "2027 春季火鸡第三轮抽签截止",
+      "date": "2027-02-09",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "最多 3 份，每份 $129（非居民）。同一天也是 2027 年非居民土地主春季火鸡资格申请的批准截止日（2 月 19 日前买许可）。",
+      "url": "https://dnr.illinois.gov/hunting/spring-turkey-program.html"
+    },
+    {
+      "id": "il-2027-small-game-fur-close",
+      "titleZh": "兔、松鼠和多数毛皮动物季结束；公共地点登记截止",
+      "date": "2027-02-15",
+      "speciesIds": [
+        "cottontail-rabbit",
+        "tree-squirrel",
+        "raccoon",
+        "opossum",
+        "red-fox",
+        "bobcat",
+        "mink",
+        "muskrat",
+        "weasel",
+        "american-badger"
+      ],
+      "noteZh": "兔 2026 年 11 月 7 日–2027 年 2 月 15 日，松鼠 8 月 1 日–2 月 15 日，浣熊、负鼠、赤狐、短尾猫狩猎和多数诱捕季到 2 月 15 日。用过 Windshield Card 的公共狩猎地要在 2 月 15 日前回网站登记收获。青少年火鸡特别狩猎区抽签也在这天截止。",
+      "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/InsertCard.pdf"
+    },
+    {
+      "id": "il-2027-crow-close",
+      "titleZh": "乌鸦季结束",
+      "date": "2027-02-28",
+      "speciesIds": [
+        "american-crow"
+      ],
+      "noteZh": "2026 年 10 月 28 日–2027 年 2 月 28 日，不限只数，可用电子叫声。",
+      "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/InsertCard.pdf"
+    },
+    {
+      "id": "il-2027-licenses-on-sale",
+      "titleZh": "2027-28 年执照和印花开卖",
+      "date": "2027-03-01",
+      "speciesIds": [],
+      "noteZh": "「Annual hunting licenses and state stamps go on sale 1 March and are valid through 31 March of the following year」。2026-27 年的执照用到 3 月 31 日。",
+      "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf"
+    },
+    {
+      "id": "il-2027-spring-turkey-otc",
+      "titleZh": "春季火鸡剩余县许可开始现买",
+      "date": "2027-03-09",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "第三轮后剩余的县许可，3 月第二个星期二起在代理处先到先得，卖到配额用完或该时段结束；特别狩猎区许可不现卖。非居民 $125.50。",
+      "url": "https://dnr.illinois.gov/hunting/spring-turkey-program.html"
+    },
+    {
+      "id": "il-2027-youth-turkey",
+      "titleZh": "2027 青少年春季火鸡猎",
+      "date": "2027-03-27",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "3 月 27–28 日、4 月 3–4 日，南北两区同时开；18 岁以下（居民或非居民），每年 1 张，要有不打猎的成人陪同。",
+      "url": "https://dnr.illinois.gov/hunting/youth-turkey-information.html"
+    },
+    {
+      "id": "il-2027-licenses-expire",
+      "titleZh": "2026-27 年执照和印花到期；河狸、水獭诱捕季结束",
+      "date": "2027-03-31",
+      "speciesIds": [
+        "beaver",
+        "river-otter",
+        "groundhog"
+      ],
+      "noteZh": "狩猎执照、栖息地印花和州水禽印花到 3 月 31 日；河狸、水獭诱捕到 3 月 31 日，土拨鼠狩猎季（2026 年 6 月 1 日起）同日结束。",
+      "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf"
+    },
+    {
+      "id": "il-2027-spring-turkey-south-open",
+      "titleZh": "2027 春季火鸡季开始（南区）",
+      "date": "2027-04-05",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "南区 5 个时段：4 月 5–9 日、10–15 日、16–21 日、22–28 日、4 月 29 日–5 月 6 日。北区 4 月 12 日开始。射猎时间日出前半小时到日落，**IDNR 和陆军工程兵团地点到 13 点**。",
+      "url": "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/hunting/turkey/2027springturkeyhuntinginformationnsertfinal11302026.pdf"
+    },
+    {
+      "id": "il-2027-spring-turkey-north-open",
+      "titleZh": "2027 春季火鸡季开始（北区）",
+      "date": "2027-04-12",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "北区 5 个时段：4 月 12–16 日、17–22 日、23–28 日、4 月 29 日–5 月 5 日、5 月 6–13 日。",
+      "url": "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/hunting/turkey/2027springturkeyhuntinginformationnsertfinal11302026.pdf"
+    },
+    {
+      "id": "il-2027-deer-lottery1-deadline",
+      "titleZh": "2027 火器 / 前装枪鹿第一轮抽签截止（只限居民）（2027 年日期 IDNR 还没公布，按规则 / 2026 年日程推算，申请前请核对）",
+      "date": "2027-04-30",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "规则：第一轮申请「through April 30」，只限居民；2026 年是 3 月 3 日开始。光雁保护令同日结束。",
+      "url": "https://dnr.illinois.gov/hunting/deerfirearmmuzzleloader.html"
+    },
+    {
+      "id": "il-2027-spring-turkey-close",
+      "titleZh": "2027 春季火鸡季结束（北区）",
+      "date": "2027-05-13",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "南区 5 月 6 日结束，北区第 5 时段 5 月 6–13 日。",
+      "url": "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/hunting/turkey/2027springturkeyhuntinginformationnsertfinal11302026.pdf"
+    },
+    {
+      "id": "il-2027-nr-archery-deer-lottery-open",
+      "titleZh": "2027 非居民弓猎鹿组合许可抽签开始（2027 年日期 IDNR 还没公布，按规则 / 2026 年日程推算，申请前请核对）",
+      "date": "2027-06-01",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "数字摘要：「Applications are accepted 1-30 June」；$410，每人 1 份，全州 25,000 份（前 7,500 份向导客户优先）。",
+      "url": "https://dnr.illinois.gov/hunting/deerarcheryinformation.html"
+    },
+    {
+      "id": "il-2027-deer-lottery2-draw-deadline",
+      "titleZh": "2027 火器 / 前装枪鹿第二轮抽签截止（非居民可报）（2027 年日期 IDNR 还没公布，按规则 / 2026 年日程推算，申请前请核对）",
+      "date": "2027-06-30",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "规则：第二轮申请到 6 月 30 日（2026 年 5 月 11 日–6 月 30 日）；非居民和第一轮没拿到许可的居民可报，居民优先；任意性别 $300 + 无角 $25，没中签退款。",
+      "url": "https://dnr.illinois.gov/hunting/deerfirearmmuzzleloader.html"
+    },
+    {
+      "id": "il-2027-nr-archery-deer-draw-deadline",
+      "titleZh": "2027 非居民弓猎鹿组合许可抽签截止（2027 年日期 IDNR 还没公布，按规则 / 2026 年日程推算，申请前请核对）",
+      "date": "2027-06-30",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "6 月 30 日后随机抽签；剩余的 8 月初起在代理处现买（2026 年 8 月 3 日起，$411）。",
+      "url": "https://dnr.illinois.gov/hunting/deerarcheryinformation.html"
+    },
+    {
+      "id": "il-2027-deer-lottery3-draw-deadline",
+      "titleZh": "2027 火器 / 前装枪鹿第三轮抽签截止（2027 年日期 IDNR 还没公布，按规则 / 2026 年日程推算，申请前请核对）",
+      "date": "2027-08-20",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "规则：第三轮到 8 月第三个星期五（2027 年 8 月 20 日；2026 年是 7 月 13 日–8 月 21 日）；所有人、不限份数、不能组队；非居民要有任意性别许可才能拿 $25 的无角许可。剩余许可 10 月第三个星期二起现买。",
+      "url": "https://dnr.illinois.gov/hunting/deerfirearmmuzzleloader.html"
+    },
+    {
+      "id": "il-2027-fall-turkey-lottery2-deadline",
+      "titleZh": "2027 秋季霰弹枪火鸡第二轮抽签截止（非居民可报）（2027 年日期 IDNR 还没公布，按规则 / 2026 年日程推算，申请前请核对）",
+      "date": "2027-08-24",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "2026 年第二轮 7 月 17 日–8 月 24 日，非居民和第一轮没报 / 没中的居民，居民优先；$125。",
+      "url": "https://dnr.illinois.gov/hunting/turkey/turkeyseasonsdeadlinesavailablepermits.html"
+    },
+    {
+      "id": "il-2027-upland-permit-deadline",
+      "titleZh": "免费高地猎物许可抽签截止（2027 年日期 IDNR 还没公布，按规则 / 2026 年日程推算，申请前请核对）",
+      "date": "2027-08-31",
+      "speciesIds": [
+        "ring-necked-pheasant",
+        "bobwhite-quail",
+        "gray-partridge",
+        "cottontail-rabbit"
+      ],
+      "noteZh": "数字摘要：每年 8 月 1–31 日，只抽一次，居民优先，每人每年 1 张。",
+      "url": "https://dnr.illinois.gov/hunting/uplandgame.html"
+    },
+    {
+      "id": "il-2027-nr-landowner-deer-approval",
+      "titleZh": "非居民土地主鹿 / 秋季火鸡资格批准截止",
+      "date": "2027-09-01",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey"
+      ],
+      "noteZh": "「the application and any required supporting documents must be received - and approved - in our office by close of business September 1, 2027」；批准后 9 月 10 日前买许可（火器组合 $175、弓猎组合 $210）。",
+      "url": "https://dnr.illinois.gov/hunting/non-resident-landowner-program.html"
+    },
+    {
+      "id": "il-2027-wf-area-lottery2-deadline",
+      "titleZh": "公共鸭 / 雁狩猎区第二轮抽签截止（非居民可报）（2027 年日期 IDNR 还没公布，按规则 / 2026 年日程推算，申请前请核对）",
+      "date": "2027-09-15",
+      "speciesIds": [
+        "ducks",
+        "geese"
+      ],
+      "noteZh": "数字摘要日程：第一轮 8 月 16–31 日只限居民，第二轮 9 月 1–15 日，第三轮 9 月 16–28 日，10 月 1 日起先到先得；许可免费。",
+      "url": "https://dnr.illinois.gov/hunting/waterfowl/onlinepermitapplication.html"
+    },
+    {
+      "id": "il-2027-bobcat-permit-deadline",
+      "titleZh": "短尾猫许可抽签截止",
+      "date": "2027-09-30",
+      "speciesIds": [
+        "bobcat"
+      ],
+      "noteZh": "每年 9 月 1–30 日，$5 不退；2025 年 9,700 多份申请、2,000 张许可。",
+      "url": "https://dnr.illinois.gov/hunting/furbearers.html"
+    }
+  ],
+  "rules": [
+    {
+      "id": "nonresident-licenses",
+      "essential": true,
+      "titleZh": "非居民在伊利诺伊能打什么、要买什么",
+      "summaryZh": "先买非居民狩猎执照（$57，或 5 天 $35）和栖息地印花（$5）。鹿：弓猎组合许可 $410（6 月抽签，剩余 8 月起现买）；火器 / 前装枪按县抽签（非居民只能报第二、三轮，$300）。火鸡：春季按县抽签（$129 申请），秋季弓猎 $75 现买。冬末无角鹿季许可只卖给居民。",
+      "bodyZh": "- **基本执照**：非居民狩猎执照 **$57**（含代理费 $57.75），或 5 天 **$35**；3 月 1 日开卖，有效到次年 3 月 31 日。18 岁以上还要**栖息地印花 $5**（只打水禽不用）。买执照要社会安全号（SSN）。\n- **白尾鹿**：\n  - 弓猎：非居民组合许可（1 张任意性别 + 1 张无角）**$410**，每年 6 月 1–30 日网上抽签，全州限 25,000 份（前 7,500 份向导客户优先）；剩余的 8 月 3 日起 $411 现买。可再现买不限张数的单张无角许可（$25）。\n  - 火器（11 月 20–22 日、12 月 3–6 日）和前装枪（12 月 11–13 日）：按县抽签，「Nonresidents may not apply to participate in the First Lottery Drawing」；第二轮居民优先，第三轮所有人；剩余许可 10 月第三个星期二起到代理处买。任意性别 **$300**，有任意性别许可后无角 **$25**（否则 $100）。Cook、DuPage、Lake 和 Kane 县 IL-47 以东不开枪猎。\n  - 冬末无角鹿季（31 个县）：许可**只卖给居民**；非居民只能用没用掉的火器 / 前装枪 / 青少年许可。CWD 特别季（25 个县）：居民和非居民都能买 **$5** 的县许可。\n  - 青少年（18 岁以下）：全州青少年火器许可 $10（居民非居民同价）；非居民青少年可按居民价买弓猎组合许可（$26）。\n- **野火鸡**：春季按县 × 时段抽签，非居民可报第二轮（2026-12-11 至 2027-01-11）和第三轮（1 月 22 日–2 月 9 日），申请 **$129**；剩余县许可 3 月 9 日起现买（$125.50）；每人春季最多 3 张。秋季霰弹枪也是按县抽签（第二轮起非居民可报，$125）；**秋季弓猎不抽签**，$75 现买，最多 2 张。\n- **鸭雁**：狩猎执照 + 州水禽印花 $15 + 联邦印花 $25 + HIP；IDNR 部分地点要抽免费的指定日期许可（第二轮起非居民可报）。\n- **雉鸡、鹌鹑、兔、鸽、松鼠**：狩猎执照 + 栖息地印花（鸽、丘鹬加 HIP）；部分 IDNR 地点要抽免费许可，放养雉鸡场另收场地费。\n- **毛皮动物**：打用狩猎执照；**诱捕**要非居民诱捕执照（$175，你的州允许伊利诺伊居民诱捕时；否则 $250）。短尾猫要先抽许可（$5，9 月）。\n- **非居民土地主**（40 英亩以上，每年申请资格）：火器 / 弓猎鹿组合许可 $175 / $210，春季、秋季火鸡 $37.50（秋季弓猎 $25），只能在自己的地上用。\n- 居民资格：申请前在伊利诺伊有固定住所（permanent abode）连续 30 天以上、且不在其他州申领同类执照；看的是住所（投票、交州所得税、驾照所在地等），在伊利诺伊有地但不住在那里不算居民。",
+      "url": "https://dnr.illinois.gov/lpr/non-residentlicensespermitsfees.html"
+    },
+    {
+      "id": "lotteries-random",
+      "essential": true,
+      "titleZh": "抽签：分轮随机、没有积分，第一轮只限居民",
+      "summaryZh": "伊利诺伊没有优先积分或奖励积分。鹿、火鸡许可按县配额分三轮随机抽签：第一轮只限居民，第二轮非居民可报但居民优先，第三轮所有人；剩余的到代理处现买。没中签退许可费。",
+      "bodyZh": "- **没有积分**：「computerized, random lottery」；唯一的延续优先是第一轮里「individuals that applied for an either-sex permit in the previous year's First Lottery Drawing who were rejected because the quota was depleted in their county choices」（只给居民、要报同样的县，特别狩猎区不适用）。\n- **火器 / 前装枪鹿**（按县）：第一轮只限居民；第二轮「Illinois residents will be given preference for permits allocated in the Second Lottery Drawing」，可组队，「居民和非居民混合的队按非居民处理」（17 Ill. Adm. Code 650.23）；第三轮不限份数、不能组队。2027 年日期还没公布（规则截止 4 月 30 日、6 月 30 日、8 月第三个星期五）。\n- **非居民弓猎鹿**：6 月 1–30 日单独抽签，25,000 份，前 7,500 份给 IDNR 持证向导的客户。\n- **春季火鸡**：第一轮只限居民；第二轮「All hunters are eligible to apply for one turkey hunting permit, but hunters who have not already been awarded a permit will receive preference」；第三轮最多 3 份。每份最多 10 个县 / 时段志愿。\n- **秋季霰弹枪火鸡**：第一轮只限居民，第二轮非居民可报（居民优先）。\n- **钱**：申请时交许可费，没中签退还（650.20(o)；710.20(l)）；春季火鸡另有不退的手续费（非居民 $129 里约 $4）。\n- **特别狩猎区**（州立公园、鱼类和野生动物区、国家野生动物保护区、陆军工程兵团土地等）在同一轮里按自己的配额抽，没有任何优先。\n- 中签结果约在截止后 4 周出；查结果和剩余配额要登录 IDNR 的网上系统（本站不抓取）。",
+      "url": "https://dnr.illinois.gov/hunting/deerfirearmmuzzleloader.html"
+    },
+    {
+      "id": "application-dates",
+      "essential": true,
+      "titleZh": "2027 年申请日程（非居民相关）",
+      "summaryZh": "正在进行：2027 春季火鸡第二轮（到 2027 年 1 月 11 日）。接下来：春季火鸡第三轮 1 月 22 日–2 月 9 日；非居民弓猎鹿 6 月 1–30 日；火器 / 前装枪鹿第二轮约 5 月中–6 月 30 日、第三轮约 7 月中–8 月 20 日（2027 年日期待公布）。",
+      "bodyZh": "- **春季火鸡（已公布）**：第一轮 2026 年 10 月 6 日–12 月 1 日（只限居民，已结束）；**第二轮 2026 年 12 月 11 日–2027 年 1 月 11 日**；第三轮 2027 年 1 月 22 日–2 月 9 日；剩余县许可 3 月 9 日起现买。青少年特别狩猎区抽签 1 月 19 日–2 月 15 日，青少年按县许可 3 月 2 日–4 月 4 日现买。非居民土地主春季资格 2 月 9 日前批准、2 月 19 日前买。\n- **火器 / 前装枪鹿（2027 年待公布）**：2026 年是第一轮 3 月 3 日–4 月 30 日（只限居民）、第二轮 5 月 11 日–6 月 30 日、第三轮 7 月 13 日–8 月 21 日、10 月 20 日起现买。规则写的截止：4 月 30 日、6 月 30 日、8 月第三个星期五（2027 年 8 月 20 日）。\n- **非居民弓猎鹿**：每年 6 月 1–30 日；剩余的 8 月初起现买。\n- **秋季霰弹枪火鸡（2027 年待公布）**：2026 年第一轮 5 月 5 日–7 月 6 日（只限居民）、第二轮 7 月 17 日–8 月 24 日、9 月 21 日起现买。\n- **鸽场**（2026 年）：第一轮 6 月 1–30 日只限居民，第二轮 7 月 6–20 日，7 月 27 日–8 月 25 日先到先得。**高地猎物许可**：8 月 1–31 日。**放养雉鸡场**（2026 年）：8 月 3–10 日只限居民、8 月 10–17 日、8 月 17–24 日、8 月 29 日起先到先得。\n- **公共鸭 / 雁狩猎区**：8 月 16–31 日只限居民、9 月 1–15 日、9 月 16–28 日、10 月 1 日起先到先得；青少年水禽许可（10–17 岁）9 月 1 日–10 月 1 日纸质申请。\n- **短尾猫**：9 月 1–30 日。**冬末 / CWD 特别狩猎区**：10 月 27 日–11 月 23 日（只限居民）。",
+      "url": "https://dnr.illinois.gov/hunting/turkey/turkeyseasonsdeadlinesavailablepermits.html"
+    },
+    {
+      "id": "hunter-education",
+      "essential": true,
+      "titleZh": "猎人教育",
+      "summaryZh": "1980 年 1 月 1 日及以后出生的人买狩猎执照前要有猎人教育证书，或证明以前在伊利诺伊或别的州持有过狩猎执照（以前买过加州狩猎执照就行）。没上过课的新手可买学徒执照，在 21 岁以上持证猎人监督下打。",
+      "bodyZh": "- 数字摘要：「Anyone born on or after January 1, 1980 is required to complete a hunter safety education course (certificate of competency) or provide evidence of holding a hunting license issued by Illinois or another state in a prior year before purchasing a hunting license」（520 ILCS 5/3.2）。\n- 学徒执照（$7）：「A hunter safety course is not required to purchase this license」，要由 21 岁以上、持有效伊利诺伊执照的居民或非居民猎人监督。\n- 青少年狩猎和诱捕执照（18 岁以下，$7）：要由 21 岁以上、持相应执照的成人近身监督。\n- IDNR 猎人教育页面只写「a hunting license issued by the State of Illinois in a prior year」，数字摘要写「Illinois or another state」；外州的猎人教育证书是否通用，两处都没明说，带上证书和以前的执照。\n- 伊利诺伊有教室课、网课 + 实地课两种形式（免费）；**诱捕**：1998 年 1 月 1 日以后出生的首次诱捕者要先上诱捕者教育课。",
+      "url": "https://dnr.illinois.gov/safety/huntersafety.html"
+    },
+    {
+      "id": "stamps-hip",
+      "titleZh": "栖息地印花、水禽印花和 HIP",
+      "summaryZh": "18 岁以上打水禽以外的任何猎物要州栖息地印花（$5）；打鸭雁、骨顶要州水禽印花（$15，18 岁以上）和联邦印花（$25，16 岁以上）；所有候鸟（乌鸦除外）要 HIP 登记。",
+      "bodyZh": "- **栖息地印花** $5：「Before any person 18 years of age or older takes, attempts to take, or pursues any species of wildlife protected by the Wildlife Code, except migratory waterfowl, coots, and hand-reared birds on licensed game breeding and hunting preserve areas and state-controlled pheasant hunting areas, he or she shall first obtain a State Habitat Stamp」。诱捕毛皮动物也要。\n- **州候鸟水禽印花** $15：18 岁以上打水禽（含光雁保护令期间）；只是执照上的一行，2011 年起没有纸质印花。\n- **联邦印花** $25：16 岁以上；纸质印花要用墨水签名，电子印花全国通用；光雁保护令期间不用。\n- **HIP**：免费，每年在每个打候鸟的州分别登记（买执照时或电话 1-866-716-6550）；打乌鸦不用。",
+      "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf"
+    },
+    {
+      "id": "firearms-foid",
+      "essential": true,
+      "titleZh": "带枪：FOID 豁免、运输和弹药",
+      "summaryZh": "伊利诺伊要求持枪要有 FOID 卡，但持非居民狩猎执照的猎人在猎季、在允许打猎的地方可以不用；其他时间和地方枪要卸弹、装在枪套 / 枪盒里。车上和船上枪必须卸弹并完整装箱，弓要松弦或装套。",
+      "bodyZh": "- **FOID**：430 ILCS 65/2(b)(5) 豁免「Nonresident hunters during hunting season, with valid nonresident hunting licenses and while in an area where hunting is permitted; however, at all other times and in all other places these persons must have their firearms unloaded and enclosed in a case」。2027 年春季火鸡说明也写「A licensed out-of-state sportsman hunting in Illinois」不需要 FOID。\n- **车上运输**：「You cannot legally have or carry a shotgun, rifle, handgun or airgun in or on any vehicle … unless the firearm or airgun is unloaded and completely enclosed in a case」；弓「unstrung or enclosed in a case, or otherwise made inoperable」。\n- **船上**：2 月 1 日–5 月 31 日在 IDNR 管辖区域的船上不能带霰弹枪，持未用火鸡许可或正在合法打猎的人除外。\n- **从公路上**不能打猎或开枪；夜里不能用车灯或从车上照射野生动物（步行用小手电猎浣熊、负鼠、赤狐、郊狼、臭鼬除外）。\n- **Protect Illinois Communities Act**（攻击性武器禁令）对 Wildlife Code 允许的狩猎用枪有豁免：「If it was legal under the Wildlife Code to use a specific type of firearm last year to hunt snow geese or turkeys, for example, then it is currently legal to use that weapon this year」。\n- 霰弹枪不得大于 10 号、枪管至少 18 英寸、全长至少 26 英寸，**最多装 3 发**（要固定塞；光雁保护令期间除外）；不能用消音器；打鸟不能用步枪、手枪或气枪；不能朝水面或冰面开步枪 / 手枪。",
+      "url": "https://ftp.ilga.gov/ILCS/Ch%200430/Act%200065/043000650K2.html"
+    },
+    {
+      "id": "blaze-orange",
+      "essential": true,
+      "titleZh": "橙色 / 粉色衣物",
+      "summaryZh": "火器鹿季（含青少年、前装枪、冬末、CWD 季）在开放县打鹿要橙色或粉色帽子加 400 平方英寸的上衣；在 IDNR 土地上打雉鸡、鹌鹑、山鹑、丘鹬、兔也要；打火鸡不强制。",
+      "bodyZh": "- **鹿**：「A solid blaze orange or blaze pink cap/hat and an upper outer garment displaying at least 400 square inches of solid blaze orange or blaze pink material must be worn」——在开放枪猎的县打鹿的所有火器鹿季、火器季期间用狗追踪伤鹿、陪青少年枪猎的人；弓猎鹿和秋季弓猎火鸡的人在开放县的青少年、前装枪、冬末、CWD 和火器季期间也要。迷彩橙不算。\n- **地面掩体**：在 IDNR 土地上火器鹿季用地面掩体，顶部要挂 400 平方英寸的橙色或粉色、360 度可见。\n- **高地猎物**：在 IDNR 土地上打雉鸡、鹌鹑、山鹑、丘鹬或兔要橙 / 粉帽加 400 平方英寸上衣（陪青少年放养雉鸡猎也要）；在非 IDNR 土地上用枪打高地鸟（鸽除外）或兔要橙 / 粉帽。打鸽、乌鸦、松鼠不用。\n- **诱捕者**在火器鹿季期间也要帽子加 400 平方英寸。\n- **火鸡**：「While not required, hunters are encouraged to wear at least a blaze orange or blaze pink hat or vest when not actively hunting」。",
+      "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf"
+    },
+    {
+      "id": "deer-firearms",
+      "titleZh": "合法的鹿用火器和弓",
+      "summaryZh": "只准用 10–20 号独头弹霰弹枪、.45 以上前装步枪、单发中心火步枪、.30 以上中心火转轮或单发手枪；步枪和手枪弹要 .30 以上、枪口能量 500 英尺磅以上，不能用全金属被甲弹。2027 年 1 月 1 日起中心火步枪和手枪（转轮除外）可装 3 发。",
+      "bodyZh": "- **霰弹枪**：「loaded with slugs only, of not larger than 10 nor smaller than 20 gauge, not capable of firing more than three consecutive slugs」；弹头至少 .44 口径。\n- **前装步枪**：单管或双管，至少 .45 口径、枪管至少 16 英寸，单个弹头（至少 .44）；只能用黑火药或替代品，可用电子点火。\n- **单发中心火步枪**和**中心火转轮 / 单发手枪**（.30 以上、枪管至少 4 英寸）：「a bottleneck centerfire cartridge of .30 caliber or larger with a case length not exceeding 1.4 inches, or a straight-walled centerfire cartridge of .30 caliber or larger」，要有 500 英尺磅以上枪口能量的工厂弹；「Full metal jacket bullets may not be used to harvest deer」。\n- **2027 年 1 月 1 日起**：「centerfire handguns (excluding revolvers) and centerfire rifles shall not be capable of holding more than 3 rounds in the magazine and chamber combined」；之前（含 2026 年 12 月 31 日的冬末 / CWD 季首日）仍只准单发。\n- 不准用消音器；可用瞄准镜。火器鹿季期间持未用火器许可的人只在私人土地可改用弓。\n- **弓**：长弓、反曲弓、复合弓（至少 30 磅拉力）和十字弩（至少 125 磅），宽刃箭头至少 7/8 英寸。\n- 打鹿时不能带其他不合该季规定的枪和弹药（Firearm Concealed Carry Act 允许的除外）。",
+      "url": "https://dnr.illinois.gov/hunting/law-change-that-affects-hunting-season.html"
+    },
+    {
+      "id": "cwd-carcass",
+      "essential": true,
+      "titleZh": "CWD、检查站和带鹿出入州",
+      "summaryZh": "伊利诺伊北部有 CWD：火器鹿季在 18 个 CWD 监测县打的鹿要送检查站；外州打的鹿和马鹿胴体不准带进伊利诺伊（去骨肉、角、清理过的头骨板等除外）。带鹿回加州前要查加州和沿途各州的规定。",
+      "bodyZh": "- **检查站**：火器鹿季在 Boone、Bureau、Carroll、DeKalb、Ford、Grundy、Jo Daviess、Kane、Kankakee、Kendall、LaSalle、Lee、Livingston、McHenry、Ogle、Stephenson、Will、Winnebago 县打的鹿「must be physically registered at any designated check station and receive a permanent leg tag」。其他季节和县用电话或网上登记。\n- **CWD 特别季**（2026-27 年 25 个县的私人土地，12 月 31 日–1 月 3 日、1 月 15–17 日）：县许可 $5 居民和非居民都能买、不限张数，不算每年 2 头带角鹿的限额。\n- **带进伊利诺伊**：「Importation of hunter-harvested deer and elk carcasses into Illinois is prohibited except」去骨肉、角、带头骨板的角、皮、上犬齿、清理干净的头骨板、做好的标本；带脊柱或头的胴体只有在入境后 72 小时内交给持证屠宰或标本店才可以。\n- **非居民带鹿出州**：「Nonresident hunters who harvest a wild deer in Illinois should contact the state wildlife agency in states they will be traveling through, including their home state」。\n- 鹿登记以前要保持整只（或去内脏），野外最多切成四大块，性别证据要留在一块上。",
+      "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf"
+    },
+    {
+      "id": "baiting-feeding",
+      "titleZh": "诱饵和喂食",
+      "summaryZh": "任何时候都不准喂鹿或用诱饵打鹿（商店卖的鹿诱饵也不行），撤掉诱饵后 10 天内仍算有饵；打火鸡、鸽、丘鹬也不准用饵；候鸟按联邦诱饵规定。正常的农作和食物地不算。",
+      "bodyZh": "- 鹿：「You cannot legally feed deer at any time and/or take deer by the use or aid of bait or baiting of any kind. Despite their widespread availability, deer baits and attractants commonly sold in stores are also illegal to use at any time」；「An area is considered as baited during the presence of and for 10 consecutive days following the removal of the bait」。只用于气味、不能吃的产品可以。\n- 火鸡：不能用饵、活的或电子诱饵、狗或录音叫声。\n- 鸽、丘鹬：不能用饵；正常收割、割草、食物地不算。\n- 候鸟（鸭雁、鸽等）还要遵守联邦法规 50 CFR Part 20 的诱饵规定。",
+      "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf"
+    },
+    {
+      "id": "public-sites",
+      "essential": true,
+      "titleZh": "公共狩猎地：Windshield Card、地点许可和规定",
+      "summaryZh": "许多 IDNR 公共狩猎地要打印免费的 Windshield Card 放在车上，并在 2 月 15 日前回网站登记收获；有的地点要抽许可或签到签退。IDNR 土地上树架要每天拆、每人只能用 1 个树架或掩体、不准赶鹿。",
+      "bodyZh": "- **Windshield Card**：「Free \"Windshield Cards\" are required to hunt certain species and record hunting effort/harvest at many Illinois Public Hunting Sites」；每个打猎的人、每个地点都要打印一张放在车上，「Hunters are required to return to this website prior to Feb. 15 each year to record harvest information」（网址 dnr2.illinois.gov/Windshieldcard/）。\n- **地点规定**：每个地点的开放物种、射猎时间、是否要无毒弹、是否要抽签都在 huntillinois.org 的 Hunter Fact Sheet 上；部分地点射猎时间比全州规定短。\n- **IDNR 土地上**：只能用 1 个树架或地面掩体；树架不能用钉子或伤树皮的东西，「must be portable and removed at the end of each day」；不准赶鹿（deer drive）；打猎时段内不准用狗追踪伤鹿；春季火鸡开放地点在射猎时间内（日出前半小时到 13 点）禁止采蘑菇等非狩猎活动。\n- **特别狩猎区**：州立公园、鱼类和野生动物区、国家野生动物保护区和陆军工程兵团土地上的鹿、火鸡要在同一轮抽签里报该地点的配额；县许可不能在特别狩猎区用。\n- **私人土地**：要土地主或租户许可；离有人住的房屋 300 码内要房主许可（弓猎、只用霰弹的霰弹枪、诱捕以及 IDNR / 联邦土地上是 100 码）。",
+      "url": "https://dnr.illinois.gov/hunting/publichuntingareas.html"
+    },
+    {
+      "id": "harvest-reporting",
+      "titleZh": "收获登记",
+      "summaryZh": "鹿和火鸡要在打到当天 22 点前打电话 1-866-452-4325 或上网登记，把确认号写在临时标签上；CWD 监测县的火器鹿季要送检查站。短尾猫、水獭 48 小时内买登记许可。",
+      "bodyZh": "- 鹿：「must be registered by 10 p.m. on the same calendar day the deer was harvested by calling the toll-free telephone check-in system at 1-866-452-4325 (1-866-ILCHECK)」或网上登记；确认号写在临时腿标签上，标签要跟着鹿直到家里且加工完。\n- 火鸡：同样当天 22 点前登记，确认号写在腿标签上；打到后、移动前就要挂好临时标签。\n- 短尾猫、水獭：48 小时内买登记许可，之后寄来 CITES 皮张标签。\n- 野猪：打到后要通知 IDNR 野生动物疾病和入侵动物项目（(773) 636-0819）。\n- 用 Windshield Card 的公共狩猎地：2 月 15 日前回网站登记。",
+      "url": "https://dnr.illinois.gov/hunting/harvestreporting.html"
+    },
+    {
+      "id": "turkey-rules",
+      "titleZh": "火鸡猎法和规定",
+      "summaryZh": "只准 .410–10 号霰弹枪（最大 4 号弹）和弓；春季只打公火鸡或有胡须的母火鸡。春季射猎时间日出前半小时到日落，但 IDNR 和陆军工程兵团地点到 13 点；7 点前不准打树上的火鸡；季前有禁止叫鸡期。",
+      "bodyZh": "- **枪和弓**：「.410s to 10 gauge are allowed」，「No. 4 shot is the largest shot」；弓至少 30 磅、十字弩至少 125 磅，宽刃箭头至少 7/8 英寸；春季可同时带霰弹枪和弓，秋季弓猎不能带枪（隐蔽携带除外）。\n- **射猎时间（春季）**：17 Ill. Adm. Code 710.30 和 2027 年春季火鸡说明：日出前半小时到日落，「except hunting ends at 1 p.m. on IDNR-owned, -managed, or -leased sites and U.S. Army Corps of Engineers-owned sites」。（2026-27 年数字摘要的季节表只写了到 13 点。）秋季霰弹枪到日落，秋季弓猎到日落后半小时。\n- 「It is illegal to shoot a wild turkey while it is in a tree BEFORE 7 a.m.」\n- **禁止叫鸡期**：南区 3 月 15 日起、北区 3 月 22 日起到第一时段开始前一天，在开放县的野外不能用火鸡叫或模仿火鸡叫（青少年猎的参加者和陪同成人除外；猫头鹰等定位叫不算）。\n- 不能用活的或电子诱饵、狗、录音叫声、饵；春季每张许可 1 只公火鸡（含 jake）或有胡须的母火鸡，最多 3 张；秋季每张 1 只任意性别。\n- 每张春季许可只在印在上面的县（或特别狩猎区）和时段有效；Marshall-Putnam、Gallatin-Hardin 两组县合发许可；2027 年 Cook 和 DuPage 县不开春季火鸡。\n- 衣物不强制，但建议不打猎时戴橙 / 粉帽或背心。",
+      "url": "https://ftp.ilga.gov/JCAR/AdminCode/017/017007100000300R.html"
+    },
+    {
+      "id": "waterfowl-rules",
+      "titleZh": "水禽规定",
+      "summaryZh": "2026–2030 年伊利诺伊鸭分北、中、南三区，雁也分三区但北区界线不同；只准无毒弹；所有野生天鹅都受保护。光雁保护令期间可用电子叫声和不加塞的枪。",
+      "bodyZh": "- **分区**：鸭北区、中区、南区按公路划分；雁北区是 I-80（印第安纳州界到 I-39）、I-39、IL 18、IL 29、IL 17 以北，所以 Will、Grundy、Kankakee 一带有一条狭长地带鸭算北区、雁算中区；南区鸭雁相同。\n- **射猎时间**：早季小水鸭、秧鸡、沙锥日出到日落；鸭雁日出前半小时到日落；光雁保护令到日落后半小时。\n- **无毒弹**：打水禽、骨顶要用无毒弹；很多 IDNR 地点打其他鸟也要无毒弹。\n- **天鹅**：「All wild swans are protected in Illinois」——先认清雪雁和天鹅再开枪。\n- **青少年水禽日**：北区 10 月 17–18 日，中区 10 月 24–25 日，南区 11 月 7 日和 2027 年 1 月 30 日；17 岁以下，要 18 岁以上成人陪同，成人不能打（除非同时开着别的季）。\n- **公共水禽狩猎区**：指定日期许可要抽签（第二轮起非居民可报），「Some Permits require in-person drawing」；具体规定看各地点的 Hunter Fact Sheet。",
+      "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf"
+    },
+    {
+      "id": "upland-permits",
+      "titleZh": "高地猎物、鸽场和放养雉鸡场",
+      "summaryZh": "野生雉鸡（只准公鸡）、鹌鹑、灰山鹑按南北两区开季；部分 IDNR 地点要抽免费的高地猎物许可或鸽许可；放养雉鸡场要订许可、收场地费，那里母鸡也可打、不用栖息地印花。",
+      "bodyZh": "- **分区**：雉鸡、鹌鹑、灰山鹑按 US 36（印第安纳州界到 Springfield）、IL 29（到 Pekin）、IL 9（到 Dallas City）分南北区；北区 2026 年 11 月 7 日–2027 年 1 月 8 日，南区到 1 月 15 日。\n- **免费高地猎物许可**：「These free hunts limit the number of hunters, via permit, pursuing wild birds and rabbits on habitat areas and select state sites」；8 月 1–31 日只抽一次，「Residents receive application preference」，每人每年 1 张；持证人可带同伴，同伴不能单独打。\n- **鸽场许可**（9 月 1–5 日）：最多报 5 处、可带 1 名同伴同报；「Nonresidents can apply for the second lottery and also receive over-the-counter permits」。\n- **放养雉鸡场**：打人工放出的雉鸡，2026 年第一轮只限居民、第二轮起非居民可报，8 月 29 日起先到先得；每天猎前一天 9 点前买或转让许可。「Hen pheasants are illegal to harvest or possess, except as specified on controlled hunting areas」。\n- 鸟只能用霰弹枪或弓（只准 flu-flu 箭、不准宽刃箭头）打；不能打地上或停着的鸟（受伤的除外）；不能用录音叫声打候鸟（乌鸦除外）。",
+      "url": "https://dnr.illinois.gov/hunting/uplandgame.html"
+    },
+    {
+      "id": "furbearers",
+      "titleZh": "毛皮动物和短尾猫",
+      "summaryZh": "浣熊、负鼠、赤狐、短尾猫 11 月 10 日–2 月 15 日可猎可诱捕；郊狼和条纹臭鼬全年可猎；河狸、水獭、水貂、麝鼠、鼬、獾只能诱捕。**灰狐禁猎**。短尾猫要先抽许可，伊利诺伊东北部有禁猎区。火器鹿季期间在开放县停猎毛皮动物。",
+      "bodyZh": "- **狩猎**：浣熊、负鼠、赤狐、短尾猫 2026 年 11 月 10 日–2027 年 2 月 15 日；土拨鼠 6 月 1 日–3 月 31 日；郊狼、条纹臭鼬全年（11 月 10 日–3 月 15 日不限时间）。以上都在开放枪猎鹿的县的两段火器鹿季期间关闭；持未用火器鹿许可的人在火器鹿季可用打鹿的枪打郊狼。\n- **只能诱捕**：「You cannot legally harvest beaver, badger, river otter, weasel, mink or muskrat except by trapping」。诱捕季 11 月 10 日–2 月 15 日（河狸、水獭到 3 月 31 日，土拨鼠 6 月 1 日–9 月 30 日）；獾北区每季 2 只、南区 1 只（以 US 36 分），水獭每季 5 只。\n- **短尾猫**：要先有抽签得来的许可（9 月 1–30 日申请，$5 不退），每张 1 只，48 小时内买登记许可；「It is prohibited to take a bobcat in an area bounded by Interstate 39/Route 51 on the west side and U.S. Route 36 on the southside」。2025 年 9,700 多份申请、2,000 张许可，中签者成功率平均约 32%。\n- **灰狐**：「The gray fox hunting and trapping seasons are closed」（种群下降）。\n- 诱捕要诱捕执照（非居民 $175 / $250）和栖息地印花，陷阱要挂金属牌或刻上主人的姓名和地址（或 IDNR 客户编号）；陆上脚夹最大 6½ 英寸，套索至少一半在水下。\n- 夜里可用手持小灯步行打浣熊、负鼠、赤狐、郊狼、臭鼬；打毛皮动物不能带爬树或砍树工具（郊狼另有规定）。",
+      "url": "https://dnr.illinois.gov/hunting/furbearers.html"
+    },
+    {
+      "id": "wild-pigs",
+      "titleZh": "野猪（feral swine）",
+      "summaryZh": "野猪只能由持有效火器、前装枪、冬末或 CWD 鹿许可的猎人在这几个鹿季里顺带射杀，打到要报告 IDNR，可以留下；禁止向导、禁止围栏内猎猪、禁止运输和放养。",
+      "bodyZh": "- 「Hunters may only shoot feral swine during the firearm, muzzleloader, late winter, and CWD deer seasons if the hunter possesses a valid firearm, muzzleloader, late winter, or CWD deer permit. It is illegal to harvest feral swine outside of those dates, unless the individual has been issued a Nuisance Wildlife Permit」。\n- 打到要打 (773) 636-0819 报告；「Hunters may keep the legally harvested feral swine」。\n- 「It is illegal to provide outfitting or guide services for feral swine hunting in Illinois」；「It is illegal to hunt feral swine in an enclosure」；「It is illegal to release, transport, and/or possess feral swine」。\n- 误打家猪或别人的宠物猪要负民事或刑事责任。IDNR 和美国农业部在全力清除野猪。",
+      "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf"
+    },
+    {
+      "id": "prohibited-species",
+      "titleZh": "不能打的物种",
+      "summaryZh": "黑熊、灰狼、美洲狮、全白的白尾鹿、鼯鼠、红松鼠、白松鼠全年受保护；灰狐禁猎；所有天鹅、鹰、雕、猫头鹰受保护；短吻鳄龟禁止捕捉。",
+      "bodyZh": "- 「All white white-tailed deer, grey/timber wolves, flying squirrel, red squirrel, white squirrel, eastern woodrat, golden mouse, rice rat, bats, mountain lion and black bear and parts thereof … are protected throughout the year and cannot legally be harvested. Note: piebald deer are legal to harvest」。\n- 黑熊、灰狼、美洲狮在伊利诺伊没有已知繁殖种群，偶有个体经过；灰狼是联邦和州的濒危物种。\n- 灰狐：狩猎和诱捕季关闭。\n- 天鹅：「All wild swans are protected in Illinois」。鹰、雕、猫头鹰受保护（放鹰规定除外）。\n- 松鼠只能打灰松鼠和狐松鼠；兔和松鼠不能诱捕。\n- 短吻鳄龟（alligator snapping turtle）：州濒危，「may not be taken by any sport fishing method」。\n- 不受保护、全年不限：灰斑鸠、巴巴里鸽（ringed turtle dove）、家鸽、家麻雀、欧椋鸟；疣鼻栖鸭（muscovy duck）和紫水鸡（purple swamphen）也可合法猎取。",
+      "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf"
+    },
+    {
+      "id": "nonresident-tips",
+      "titleZh": "给非居民（加州）猎人的提示",
+      "summaryZh": "非居民打白尾鹿最稳的是弓猎：每年 6 月报非居民弓猎组合许可（$410，25,000 份，2025-26 年发满），没抽中就在 8 月初抢剩余的。枪猎鹿非居民只能报第二、三轮。春季火鸡第二轮 1 月 11 日截止，第三轮 2 月 9 日截止，3 月起还能买剩余县许可。",
+      "bodyZh": "- **白尾鹿**：伊利诺伊没有积分要攒，但非居民弓猎许可每年限 25,000 份，2025-26 年正好发满，**6 月 1–30 日一定要报**；前 7,500 份优先给 IDNR 持证向导的客户。中签后全州通用，弓猎季 10 月 1 日–1 月 17 日（火器鹿季期间在开放县关闭）。另可不限张数现买 $25 的单张无角弓猎许可。\n- **枪猎鹿**：非居民只能报第二轮（排在居民后面）和第三轮，或 10 月下旬到代理处买剩余县许可（只能到店买）；11 月下旬和 12 月初两段共 7 天，可用独头弹霰弹枪、前装枪、单发中心火步枪（2027 年起可装 3 发）。冬末无角鹿季许可只卖给居民。\n- **火鸡**：春季按县 × 时段抽签，非居民 $129；没抽中的 3 月 9 日起买剩余县许可。南区 4 月 5 日、北区 4 月 12 日开始；IDNR 和陆军工程兵团地点 13 点收枪。秋季弓猎 $75 现买，不用抽签。\n- **鸭雁**：全州有 100 多处公共水禽狩猎地；IDNR 地点的指定日期许可，非居民要在第二轮（9 月 1–15 日）报。\n- **带枪**：持非居民狩猎执照在猎季、猎区内不用 FOID 卡；其他时候枪要卸弹装箱。车上枪必须卸弹并完整装箱。\n- **带鹿回家**：伊利诺伊禁止带入外州鹿胴体；回加州前查加州和沿途各州对带头、带脊柱胴体的规定（伊利诺伊北部有 CWD）。\n- 买执照要社会安全号（SSN）。申请、查结果、买执照都在 IDNR 的网上执照系统，本站不抓取。",
+      "url": "https://dnr.illinois.gov/hunting/deerarcheryinformation.html"
+    }
+  ],
+  "sources": [
+    {
+      "label": "IDNR：2026-27 Illinois Digest of Hunting and Trapping Regulations（DNR-ORC-HY26-27；执照和许可价格、季节、限额、各项规定）",
+      "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "IDNR：2026-27 Hunting & Trapping Season Dates 速查卡（InsertCard）",
+      "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/InsertCard.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "IDNR：Non-Resident Licenses, Permits and Fees（非居民价格表，含代理费）",
+      "url": "https://dnr.illinois.gov/lpr/non-residentlicensespermitsfees.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "IDNR：All Licenses, Permits and Stamps（全部执照、许可、印花价格表，含代理费）",
+      "url": "https://dnr.illinois.gov/lpr/alllicensespermitsstamps.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "IDNR：Deer Permits Over-the-Counter（现买鹿许可价格）",
+      "url": "https://dnr.illinois.gov/lpr/deerpermitsotc.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "IDNR：Getting Started（谁能打猎、SSN、FOID、Protect Illinois Communities Act）",
+      "url": "https://dnr.illinois.gov/hunting/gettingstarted.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "IDNR：Hunter Safety Education（1980 年以后出生要猎人教育；课程形式）",
+      "url": "https://dnr.illinois.gov/safety/huntersafety.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "IDNR：Deer Firearm and Muzzleloader（2026 年火器 / 前装枪鹿抽签各轮日期、资格、剩余许可）",
+      "url": "https://dnr.illinois.gov/hunting/deerfirearmmuzzleloader.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "IDNR：Deer Archery Information（非居民弓猎组合许可抽签和现买、价格）",
+      "url": "https://dnr.illinois.gov/hunting/deerarcheryinformation.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "IDNR：Youth Deer Information（2026 年青少年鹿季）",
+      "url": "https://dnr.illinois.gov/hunting/youth-deer-information.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "IDNR：Single-shot rifles and deer hunting in Illinois（单发步枪规定；2027-01-01 起中心火步枪和手枪可装 3 发）",
+      "url": "https://dnr.illinois.gov/hunting/law-change-that-affects-hunting-season.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "IDNR：2026-2027 Late-Winter Antlerless Deer Season Hunting Information（冬末无角鹿季：31 个县、只限居民买许可）",
+      "url": "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/hunting/deer/documents/2026-2027latewinterhuntinginformation.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "IDNR：2026-2027 Special CWD Deer Season Hunting Information（CWD 特别季：25 个县、居民和非居民 $5 现买）",
+      "url": "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/hunting/deer/documents/2026-2027specialcwdseasonhuntinginformation.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "IDNR：Summary of 2025-2026 Illinois Deer Seasons（各季收获、各类许可张数、非居民弓猎组合许可 25,000 份）",
+      "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/04/2025-2026-Illinois-Deer-Harvest-Report.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "IDNR：Nonresident Landowner Program（2027 年非居民土地主申请、许可价格和购买日期）",
+      "url": "https://dnr.illinois.gov/hunting/non-resident-landowner-program.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "IDNR：Turkey Seasons, Deadlines and Available Permits（春季 / 秋季火鸡抽签日程）",
+      "url": "https://dnr.illinois.gov/hunting/turkey/turkeyseasonsdeadlinesavailablepermits.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "IDNR：Spring Turkey Program（春季火鸡抽签规则）",
+      "url": "https://dnr.illinois.gov/hunting/spring-turkey-program.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "IDNR：2027 Nonresident Spring Turkey Lottery Application（NR-L-ST，$129，各轮规则、组队、退款）",
+      "url": "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/hunting/turkey/2027nr-l-st-app.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "IDNR：2027 Resident Spring Turkey Lottery Application（R-L-ST，$19）",
+      "url": "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/hunting/turkey/2027r-l-st-app.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "IDNR：2027 Spring Wild Turkey Hunting Information Sheet（2027 年各区时段、开放县、射猎时间、FOID）",
+      "url": "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/hunting/turkey/2027springturkeyhuntinginformationnsertfinal11302026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "IDNR：Youth Turkey Information（2027 年青少年春季火鸡）",
+      "url": "https://dnr.illinois.gov/hunting/youth-turkey-information.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "IDNR：2026 Illinois Spring Turkey Summary（2026 年春季收获 18,502 只、许可成功率 26.9%）",
+      "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/10/2026-Illinois-Spring-Turkey-Summary-FINALcorrected.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "IDNR：Harvest Reporting（鹿和火鸡当天 22 点前登记）",
+      "url": "https://dnr.illinois.gov/hunting/harvestreporting.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "IDNR：Harvest Information Program（HIP 登记）",
+      "url": "https://dnr.illinois.gov/hunting/harvestinformationprogram.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "IDNR：Waterfowl Online Permit Application（公共鸭 / 雁狩猎区许可抽签）",
+      "url": "https://dnr.illinois.gov/hunting/waterfowl/onlinepermitapplication.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "IDNR：Upland Game Hunting（免费高地猎物许可）",
+      "url": "https://dnr.illinois.gov/hunting/uplandgame.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "IDNR：Dove Hunting（打鸽要求、免费鸽许可）",
+      "url": "https://dnr.illinois.gov/hunting/dove.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "IDNR：Controlled Pheasant Hunting Program（2026 年放养雉鸡狩猎区许可各轮日期）",
+      "url": "https://dnr.illinois.gov/hunting/controlledpheasanthunting.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "IDNR：Furbearer Hunting and Trapping（短尾猫许可抽签、登记标签）",
+      "url": "https://dnr.illinois.gov/hunting/furbearers.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "IDNR：Public Hunting Areas（IDNR 公共狩猎地、Hunter Fact Sheet）",
+      "url": "https://dnr.illinois.gov/hunting/publichuntingareas.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "17 Ill. Adm. Code 650.20 Firearm Deer Permit Requirements（抽签各轮、居民优先、退款）",
+      "url": "https://ftp.ilga.gov/JCAR/AdminCode/017/017006500000200R.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "17 Ill. Adm. Code 650.22 Special Hunt Areas（优先制度不适用于特别狩猎区和州立地点）",
+      "url": "https://ftp.ilga.gov/JCAR/AdminCode/017/017006500000220R.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "17 Ill. Adm. Code 650.23 Group Applications（组队申请；居民和非居民混合队按非居民处理）",
+      "url": "https://ftp.ilga.gov/JCAR/AdminCode/017/017006500000230R.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "17 Ill. Adm. Code 710.20 Spring Turkey Permit Requirements（春季火鸡各轮、许可费、退款）",
+      "url": "https://ftp.ilga.gov/JCAR/AdminCode/017/017007100000200R.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "17 Ill. Adm. Code 710.30 Turkey Hunting Regulations（射猎时间：全州到日落，IDNR 和陆军工程兵团地点到 13 点）",
+      "url": "https://ftp.ilga.gov/JCAR/AdminCode/017/017007100000300R.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "520 ILCS 5/2.26 Wildlife Code（非居民弓猎任意性别许可不少于 20,000 份）",
+      "url": "https://ftp.ilga.gov/ILCS/Ch%200520/Act%200005/052000050K2.26.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "430 ILCS 65/2 FOID Card Act（持非居民狩猎执照的猎人在猎季、猎区内不需 FOID）",
+      "url": "https://ftp.ilga.gov/ILCS/Ch%200430/Act%200065/043000650K2.html",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "IDNR：2026 Illinois Fishing Information（钓鱼执照价格；牛蛙、拟鳄龟季节和限额）",
+      "url": "https://www.ifishillinois.org/site-documents/FishingDigest.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "verifiedAt": "2026-12-20"
+}

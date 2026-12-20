@@ -1,0 +1,1620 @@
+{
+  "mapNoteZh": "伊利诺伊州共 7 个地图层。县界：美国人口普查局 2024 年 1:50 万县界，102 个县（沿密歇根湖岸线），鹿和火鸡的县抽签许可、冬末无角鹿季、CWD 特别鹿季等都按县。春季火鸡区（North / South）：规定书写明 Crawford、Jasper、Effingham、Fayette、Bond、Madison 六县以北是北区，其余（含这六县）是南区，地图按县界拼出，南区 34 个县与 IDNR 2027 年春季火鸡说明一致；Cook 和 DuPage 两县在北区范围内，但 2027 年春季不开放。野鸭分区（North、Central、South，2026–2030 年适用，原来的 South Central 区已取消）和雁分区（North、Central、South）：雁北区的界线从印第安纳州界沿 I-80 走，比野鸭北区的界线偏北，所以 Will 县、Grundy 县和 Cook 县南部约 1,543 平方千米对野鸭属北区、对雁属中区；雁南区与野鸭南区相同。高地鸟分区（雉鸡、鹌鹑、灰山鹑：North / South）：以 US 36（印第安纳州界到 Springfield）、IL 29（到 Pekin）、IL 9（到 Dallas City）为界。没有找到 IDNR 公开的这三种分区 GIS 数据，地图按 2026-27 年规定书的文字，沿美国人口普查局 TIGER 2025 公路线画出，线的末端按文字接到州界：北区界线沿 IL 17 到密西西比河边（New Boston 附近）后正南穿过河到艾奥瓦州界；中区南界沿 Modoc 渡口航线向西南穿过密西西比河到密苏里州界；高地鸟界线在 Dallas City 按“正西到密西西比河”取最短距离接到州界（不到 1 千米）。靠近界线打猎时请以规定书文字和公路为准。CWD 特别鹿季开放的县（2026-27 年，25 个县）：按 IDNR 2026-27 年 CWD 特别季说明画整县；规定书第 18 页写的是 Kane 县只开放 IL 47 以西部分，说明页列的是整个 Kane 县，在 Kane 县 IL 47 以东打猎前请向 IDNR 确认。州立公共狩猎地（211 处）：名单和名称按 IDNR 公共狩猎地年度报告（2025-26 年）列出的 217 处州立场地，边界用 IDNR 狩猎者地图上的狩猎和诱捕区图层。这些边界画的是整个场地，包括禁猎的公园区、营地、保护区和水面，哪里能猎、猎什么、要不要登记或抽签，要看各场地的规定。少数场地画出的面积和报告的面积差别较大（例如 Kaskaskia River 只画出报告面积的约 21%：河边另有一大片 IDNR 地块不在名单上，没有画）。密西西比河 12、13、14、16、17、18 号池在 IDNR 图层中没有边界，没有画。没有画的还有：短尾猫禁猎区（I-39 / US 51 以东、US 36 以北；Rockford 以北 I-39 和 US 51 不走同一条路，西界不明确）、獾的诱捕分区、秋季猎枪火鸡开放县（规定书只有地图图片，按县查）、IDNR 的 CWD 管理小区、联邦和县级的公共狩猎地（如 Shawnee 国家森林、Crab Orchard 国家野生动物保护区）。九月小水鸭季、哀鸽、丘鹬、秧鸡、沙锥、乌鸦、兔、松鼠、毛皮兽和全州射弓鹿季都没有分区。为了加载快做了简化：只删减多余的点，相邻区共用的边界简化后仍完全重合，分区线和县界最多偏离约 16 米，狩猎地边界一般不超过约 16 米，不到 0.5 公顷的碎块和小洞省略。边界以 IDNR 的规定和现场标示为准。",
+  "center": [
+    39.8,
+    -89.2
+  ],
+  "zoom": 6,
+  "layers": [
+    {
+      "layer": "counties",
+      "nameZh": "县界（102 个县：鹿和火鸡的县抽签许可、冬末无角鹿季和 CWD 特别季的开放县等）",
+      "file": "counties.geojson",
+      "source": {
+        "label": "U.S. Census Bureau, 2024 cartographic boundary file, counties 1:500,000 (cb_2024_us_county_500k; the 102 Illinois counties, clipped to the Lake Michigan shoreline)",
+        "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_county_500k.zip",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "IDNR, 2026-2027 Special CWD Deer Season Hunting Information (\"Counties Open to Special CWD Deer Season\": 25 counties; Dec. 31, 2026 - Jan. 3, 2027 and Jan. 15-17, 2027)",
+          "url": "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/hunting/deer/documents/2026-2027specialcwdseasonhuntinginformation.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "IDNR, 2026-2027 Late-Winter Antlerless Deer Season Hunting Information (\"Counties Open to Late-Winter Deer Season\": 31 counties)",
+          "url": "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/hunting/deer/documents/2026-2027latewinterhuntinginformation.pdf",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "adams",
+          "name": "Adams County"
+        },
+        {
+          "zoneId": "alexander",
+          "name": "Alexander County"
+        },
+        {
+          "zoneId": "bond",
+          "name": "Bond County"
+        },
+        {
+          "zoneId": "boone",
+          "name": "Boone County"
+        },
+        {
+          "zoneId": "brown",
+          "name": "Brown County"
+        },
+        {
+          "zoneId": "bureau",
+          "name": "Bureau County"
+        },
+        {
+          "zoneId": "calhoun",
+          "name": "Calhoun County"
+        },
+        {
+          "zoneId": "carroll",
+          "name": "Carroll County"
+        },
+        {
+          "zoneId": "cass",
+          "name": "Cass County"
+        },
+        {
+          "zoneId": "champaign",
+          "name": "Champaign County"
+        },
+        {
+          "zoneId": "christian",
+          "name": "Christian County"
+        },
+        {
+          "zoneId": "clark",
+          "name": "Clark County"
+        },
+        {
+          "zoneId": "clay",
+          "name": "Clay County"
+        },
+        {
+          "zoneId": "clinton",
+          "name": "Clinton County"
+        },
+        {
+          "zoneId": "coles",
+          "name": "Coles County"
+        },
+        {
+          "zoneId": "cook",
+          "name": "Cook County"
+        },
+        {
+          "zoneId": "crawford",
+          "name": "Crawford County"
+        },
+        {
+          "zoneId": "cumberland",
+          "name": "Cumberland County"
+        },
+        {
+          "zoneId": "dekalb",
+          "name": "DeKalb County"
+        },
+        {
+          "zoneId": "dewitt",
+          "name": "De Witt County"
+        },
+        {
+          "zoneId": "douglas",
+          "name": "Douglas County"
+        },
+        {
+          "zoneId": "dupage",
+          "name": "DuPage County"
+        },
+        {
+          "zoneId": "edgar",
+          "name": "Edgar County"
+        },
+        {
+          "zoneId": "edwards",
+          "name": "Edwards County"
+        },
+        {
+          "zoneId": "effingham",
+          "name": "Effingham County"
+        },
+        {
+          "zoneId": "fayette",
+          "name": "Fayette County"
+        },
+        {
+          "zoneId": "ford",
+          "name": "Ford County"
+        },
+        {
+          "zoneId": "franklin",
+          "name": "Franklin County"
+        },
+        {
+          "zoneId": "fulton",
+          "name": "Fulton County"
+        },
+        {
+          "zoneId": "gallatin",
+          "name": "Gallatin County"
+        },
+        {
+          "zoneId": "greene",
+          "name": "Greene County"
+        },
+        {
+          "zoneId": "grundy",
+          "name": "Grundy County"
+        },
+        {
+          "zoneId": "hamilton",
+          "name": "Hamilton County"
+        },
+        {
+          "zoneId": "hancock",
+          "name": "Hancock County"
+        },
+        {
+          "zoneId": "hardin",
+          "name": "Hardin County"
+        },
+        {
+          "zoneId": "henderson",
+          "name": "Henderson County"
+        },
+        {
+          "zoneId": "henry",
+          "name": "Henry County"
+        },
+        {
+          "zoneId": "iroquois",
+          "name": "Iroquois County"
+        },
+        {
+          "zoneId": "jackson",
+          "name": "Jackson County"
+        },
+        {
+          "zoneId": "jasper",
+          "name": "Jasper County"
+        },
+        {
+          "zoneId": "jefferson",
+          "name": "Jefferson County"
+        },
+        {
+          "zoneId": "jersey",
+          "name": "Jersey County"
+        },
+        {
+          "zoneId": "jo-daviess",
+          "name": "Jo Daviess County"
+        },
+        {
+          "zoneId": "johnson",
+          "name": "Johnson County"
+        },
+        {
+          "zoneId": "kane",
+          "name": "Kane County"
+        },
+        {
+          "zoneId": "kankakee",
+          "name": "Kankakee County"
+        },
+        {
+          "zoneId": "kendall",
+          "name": "Kendall County"
+        },
+        {
+          "zoneId": "knox",
+          "name": "Knox County"
+        },
+        {
+          "zoneId": "lake",
+          "name": "Lake County"
+        },
+        {
+          "zoneId": "lasalle",
+          "name": "LaSalle County"
+        },
+        {
+          "zoneId": "lawrence",
+          "name": "Lawrence County"
+        },
+        {
+          "zoneId": "lee",
+          "name": "Lee County"
+        },
+        {
+          "zoneId": "livingston",
+          "name": "Livingston County"
+        },
+        {
+          "zoneId": "logan",
+          "name": "Logan County"
+        },
+        {
+          "zoneId": "macon",
+          "name": "Macon County"
+        },
+        {
+          "zoneId": "macoupin",
+          "name": "Macoupin County"
+        },
+        {
+          "zoneId": "madison",
+          "name": "Madison County"
+        },
+        {
+          "zoneId": "marion",
+          "name": "Marion County"
+        },
+        {
+          "zoneId": "marshall",
+          "name": "Marshall County"
+        },
+        {
+          "zoneId": "mason",
+          "name": "Mason County"
+        },
+        {
+          "zoneId": "massac",
+          "name": "Massac County"
+        },
+        {
+          "zoneId": "mcdonough",
+          "name": "McDonough County"
+        },
+        {
+          "zoneId": "mchenry",
+          "name": "McHenry County"
+        },
+        {
+          "zoneId": "mclean",
+          "name": "McLean County"
+        },
+        {
+          "zoneId": "menard",
+          "name": "Menard County"
+        },
+        {
+          "zoneId": "mercer",
+          "name": "Mercer County"
+        },
+        {
+          "zoneId": "monroe",
+          "name": "Monroe County"
+        },
+        {
+          "zoneId": "montgomery",
+          "name": "Montgomery County"
+        },
+        {
+          "zoneId": "morgan",
+          "name": "Morgan County"
+        },
+        {
+          "zoneId": "moultrie",
+          "name": "Moultrie County"
+        },
+        {
+          "zoneId": "ogle",
+          "name": "Ogle County"
+        },
+        {
+          "zoneId": "peoria",
+          "name": "Peoria County"
+        },
+        {
+          "zoneId": "perry",
+          "name": "Perry County"
+        },
+        {
+          "zoneId": "piatt",
+          "name": "Piatt County"
+        },
+        {
+          "zoneId": "pike",
+          "name": "Pike County"
+        },
+        {
+          "zoneId": "pope",
+          "name": "Pope County"
+        },
+        {
+          "zoneId": "pulaski",
+          "name": "Pulaski County"
+        },
+        {
+          "zoneId": "putnam",
+          "name": "Putnam County"
+        },
+        {
+          "zoneId": "randolph",
+          "name": "Randolph County"
+        },
+        {
+          "zoneId": "richland",
+          "name": "Richland County"
+        },
+        {
+          "zoneId": "rock-island",
+          "name": "Rock Island County"
+        },
+        {
+          "zoneId": "saline",
+          "name": "Saline County"
+        },
+        {
+          "zoneId": "sangamon",
+          "name": "Sangamon County"
+        },
+        {
+          "zoneId": "schuyler",
+          "name": "Schuyler County"
+        },
+        {
+          "zoneId": "scott",
+          "name": "Scott County"
+        },
+        {
+          "zoneId": "shelby",
+          "name": "Shelby County"
+        },
+        {
+          "zoneId": "st-clair",
+          "name": "St. Clair County"
+        },
+        {
+          "zoneId": "stark",
+          "name": "Stark County"
+        },
+        {
+          "zoneId": "stephenson",
+          "name": "Stephenson County"
+        },
+        {
+          "zoneId": "tazewell",
+          "name": "Tazewell County"
+        },
+        {
+          "zoneId": "union",
+          "name": "Union County"
+        },
+        {
+          "zoneId": "vermilion",
+          "name": "Vermilion County"
+        },
+        {
+          "zoneId": "wabash",
+          "name": "Wabash County"
+        },
+        {
+          "zoneId": "warren",
+          "name": "Warren County"
+        },
+        {
+          "zoneId": "washington",
+          "name": "Washington County"
+        },
+        {
+          "zoneId": "wayne",
+          "name": "Wayne County"
+        },
+        {
+          "zoneId": "white",
+          "name": "White County"
+        },
+        {
+          "zoneId": "whiteside",
+          "name": "Whiteside County"
+        },
+        {
+          "zoneId": "will",
+          "name": "Will County"
+        },
+        {
+          "zoneId": "williamson",
+          "name": "Williamson County"
+        },
+        {
+          "zoneId": "winnebago",
+          "name": "Winnebago County"
+        },
+        {
+          "zoneId": "woodford",
+          "name": "Woodford County"
+        }
+      ]
+    },
+    {
+      "layer": "waterfowl-zones",
+      "nameZh": "野鸭分区（Duck Zones：North、Central、South，2026–2030 年；野鸭、骨顶鸡、秋沙鸭和青少年水禽日）",
+      "file": "waterfowl-zones.geojson",
+      "source": {
+        "label": "IDNR, Illinois Digest of Hunting and Trapping Regulations 2026-2027, \"Waterfowl Hunting Zone Descriptions\" (North, Central and South Duck Zones; North, Central and South Goose Zones), p. 29",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "IDNR, Illinois Waterfowl Season Dates 2026-2030 (North, Central and South Zones for duck, Canada goose, light goose and brant, white-fronted goose; youth waterfowl season by zone)",
+          "url": "https://ngrrec-hunt-illinois-wordpress-images.s3.amazonaws.com/wp-content/uploads/2025/10/20142741/2026-2030WaterfowlSeasonsZonesDates.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line Shapefiles 2025: Illinois primary and secondary roads (tl_2025_17_prisecroads) and all road edges with alternate names for Will, Grundy, Kankakee, Randolph and Monroe counties (zone lines traced on the named roads)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "U.S. Census Bureau, 2024 cartographic boundary file, counties 1:500,000 (cb_2024_us_county_500k; the 102 Illinois counties, clipped to the Lake Michigan shoreline)",
+          "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_county_500k.zip",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "central",
+          "name": "Central Duck Zone – between the North Duck Zone line and I-70, IL 4, IL 161, IL 158, IL 159, IL 3, St. Leo's Rd, Modoc Rd, Modoc Ferry Rd, Levee Rd, County Route 12 and the Modoc Ferry route"
+        },
+        {
+          "zoneId": "north",
+          "name": "North Duck Zone – north of Peotone-Beecher Rd, IL 50, Wilmington-Peotone Rd, IL 53, New River Rd, I-55, Pine Bluff-Lorenzo Rd, IL 47, I-80, I-39, IL 18, IL 29 and IL 17"
+        },
+        {
+          "zoneId": "south",
+          "name": "South Duck Zone – the remainder of the state (south of the Central Duck Zone)"
+        }
+      ]
+    },
+    {
+      "layer": "goose-zones",
+      "nameZh": "雁分区（Goose Zones：North、Central、South；加拿大雁、雪雁、白额雁和黑雁，北区界线与野鸭不同）",
+      "file": "goose-zones.geojson",
+      "source": {
+        "label": "IDNR, Illinois Digest of Hunting and Trapping Regulations 2026-2027, \"Waterfowl Hunting Zone Descriptions\" (North, Central and South Duck Zones; North, Central and South Goose Zones), p. 29",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "IDNR, Illinois Waterfowl Season Dates 2026-2030 (North, Central and South Zones for duck, Canada goose, light goose and brant, white-fronted goose; youth waterfowl season by zone)",
+          "url": "https://ngrrec-hunt-illinois-wordpress-images.s3.amazonaws.com/wp-content/uploads/2025/10/20142741/2026-2030WaterfowlSeasonsZonesDates.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line Shapefiles 2025: Illinois primary and secondary roads (tl_2025_17_prisecroads) and all road edges with alternate names for Will, Grundy, Kankakee, Randolph and Monroe counties (zone lines traced on the named roads)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "U.S. Census Bureau, 2024 cartographic boundary file, counties 1:500,000 (cb_2024_us_county_500k; the 102 Illinois counties, clipped to the Lake Michigan shoreline)",
+          "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_county_500k.zip",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "central",
+          "name": "Central Goose Zone – between the North Goose Zone line and I-70, IL 4, IL 161, IL 158, IL 159, IL 3, St. Leo's Rd, Modoc Rd, Modoc Ferry Rd, Levee Rd, County Route 12 and the Modoc Ferry route"
+        },
+        {
+          "zoneId": "north",
+          "name": "North Goose Zone – north of I-80 (from the Indiana line), I-39, IL 18, IL 29 and IL 17"
+        },
+        {
+          "zoneId": "south",
+          "name": "South Goose Zone – same as the South Duck Zone"
+        }
+      ]
+    },
+    {
+      "layer": "upland-zones",
+      "nameZh": "高地鸟分区（Upland Bird Zones：North、South；雉鸡、鹌鹑、灰山鹑）",
+      "file": "upland-zones.geojson",
+      "source": {
+        "label": "IDNR, Illinois Digest of Hunting and Trapping Regulations 2026-2027, \"Upland Bird Zones\": \"Zones for rooster pheasant, quail, Hungarian partridge are divided by U.S. Route 36 from the Indiana state line to Springfield, Illinois Route 29 from Springfield to Pekin, and Illinois Route 9 from Pekin to Dallas City, then due west to the Mississippi River.\", p. 37",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau, TIGER/Line Shapefiles 2025: Illinois primary and secondary roads (tl_2025_17_prisecroads) and all road edges with alternate names for Will, Grundy, Kankakee, Randolph and Monroe counties (zone lines traced on the named roads)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "U.S. Census Bureau, 2024 cartographic boundary file, counties 1:500,000 (cb_2024_us_county_500k; the 102 Illinois counties, clipped to the Lake Michigan shoreline)",
+          "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_county_500k.zip",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "north",
+          "name": "Upland North Zone – north of US 36 (Indiana line to Springfield), IL 29 (Springfield to Pekin) and IL 9 (Pekin to Dallas City), then due west to the Mississippi River"
+        },
+        {
+          "zoneId": "south",
+          "name": "Upland South Zone – south of that line"
+        }
+      ]
+    },
+    {
+      "layer": "turkey-zones",
+      "nameZh": "春季火鸡区（Spring Turkey Zones：North、South，按县界）",
+      "file": "turkey-zones.geojson",
+      "source": {
+        "label": "IDNR, Illinois Digest of Hunting and Trapping Regulations 2026-2027, \"Spring Turkey Zones\": \"North Zone includes that portion of Illinois north of Crawford, Jasper, Effingham, Fayette, Bond and Madison counties. South Zone includes the remainder of the state.\", p. 23",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau, 2024 cartographic boundary file, counties 1:500,000 (cb_2024_us_county_500k; the 102 Illinois counties, clipped to the Lake Michigan shoreline)",
+          "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_county_500k.zip",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "north",
+          "name": "Spring Turkey North Zone – north of Crawford, Jasper, Effingham, Fayette, Bond and Madison counties"
+        },
+        {
+          "zoneId": "south",
+          "name": "Spring Turkey South Zone – Crawford, Jasper, Effingham, Fayette, Bond and Madison counties and the rest of the state to the south"
+        }
+      ]
+    },
+    {
+      "layer": "cwd-counties",
+      "nameZh": "CWD 特别鹿季开放的县（2026-27 年，25 个县）",
+      "file": "cwd-counties.geojson",
+      "source": {
+        "label": "IDNR, 2026-2027 Special CWD Deer Season Hunting Information (\"Counties Open to Special CWD Deer Season\": 25 counties; Dec. 31, 2026 - Jan. 3, 2027 and Jan. 15-17, 2027)",
+        "url": "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/hunting/deer/documents/2026-2027specialcwdseasonhuntinginformation.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "IDNR, Illinois Digest of Hunting and Trapping Regulations 2026-2027, \"Special CWD Deer Hunting Seasons\" (counties open, \"and the portion of Kane County west of State Route 47\"), p. 18",
+          "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "U.S. Census Bureau, 2024 cartographic boundary file, counties 1:500,000 (cb_2024_us_county_500k; the 102 Illinois counties, clipped to the Lake Michigan shoreline)",
+          "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_county_500k.zip",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "cwd",
+          "name": "2026-27 Special CWD Deer Season counties (Adams, Boone, Bureau, Carroll, DeKalb, Effingham, Ford, Grundy, Jo Daviess, Kane, Kankakee, Kendall, LaSalle, Lee, Livingston, Marshall, McHenry, Ogle, Peoria, Putnam, Scott, Stark, Stephenson, Will, Winnebago)"
+        }
+      ]
+    },
+    {
+      "layer": "public-hunting-sites",
+      "nameZh": "州立公共狩猎地（IDNR 的州立公园、鱼类和野生动物区、自然区等，名称按 IDNR 公共狩猎地年度报告）",
+      "file": "public-hunting-sites.geojson",
+      "source": {
+        "label": "IDNR ArcGIS Online: \"Hunting and Trapping Areas\" layer of IDNR's Hunter Fact Sheet Maps (Disolve16Dec2026_shp, 2,643 land-use polygons dissolved by site Name and Area_Zone, edited 2026-12-16)",
+        "url": "https://services.arcgis.com/b9DHj1BjfdLLFv11/arcgis/rest/services/Disolve16Dec2026_shp/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "IDNR, Illinois Public Hunting Areas Report: 2025-2026 Wildlife Harvest (IPHAR), Table 1 (217 sites; site names and classifications)",
+          "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/07/IPHAR2025-2026.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "IDNR ArcGIS Online: IPHAR_shp (\"Hunting and Trapping Sites\", 262 site points with county; used to check the site matches)",
+          "url": "https://services.arcgis.com/b9DHj1BjfdLLFv11/arcgis/rest/services/IPHAR_shp/FeatureServer/0",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "IDNR, Hunter Fact Sheet Maps (ArcGIS web app; layers \"Hunting and Trapping Areas\", \"Hunting and Trapping Sites\" = IPHAR_shp)",
+          "url": "https://idnr.maps.arcgis.com/apps/webappviewer/index.html?id=fa7f661055a84d3bb03d3b5fb37bbd23",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "adeline-jay-geo-karis-illinois-beach",
+          "name": "Adeline Jay Geo - Karis Illinois Beach – State Park (Lake County)"
+        },
+        {
+          "zoneId": "alvah-borah",
+          "name": "Alvah Borah – State Habitat Area (Wayne County)"
+        },
+        {
+          "zoneId": "anderson-lake",
+          "name": "Anderson Lake – State Fish and Wildlife Area (Fulton, Schuyler counties)"
+        },
+        {
+          "zoneId": "apple-river-canyon",
+          "name": "Apple River Canyon – State Park (Jo Daviess County)"
+        },
+        {
+          "zoneId": "argyle-lake",
+          "name": "Argyle Lake – State Park (McDonough County)"
+        },
+        {
+          "zoneId": "banner-marsh",
+          "name": "Banner Marsh – State Fish and Wildlife Area (Peoria, Fulton counties)"
+        },
+        {
+          "zoneId": "beall-woods",
+          "name": "Beall Woods – State Park (Wabash County)"
+        },
+        {
+          "zoneId": "beaver-dam",
+          "name": "Beaver Dam – State Park (Macoupin County)"
+        },
+        {
+          "zoneId": "big-bend",
+          "name": "Big Bend – State Fish and Wildlife Area (Whiteside County)"
+        },
+        {
+          "zoneId": "big-grand-pierre-glade",
+          "name": "Big Grand Pierre Glade – State Natural Area (Pope County)"
+        },
+        {
+          "zoneId": "big-river",
+          "name": "Big River – State Forest (Henderson County)"
+        },
+        {
+          "zoneId": "birkbeck",
+          "name": "Birkbeck – State Habitat Area (De Witt County)"
+        },
+        {
+          "zoneId": "black-crown-marsh",
+          "name": "Black Crown Marsh – State Natural Area (McHenry, Lake counties)"
+        },
+        {
+          "zoneId": "bohm-woods",
+          "name": "Bohm Woods – Nature Preserve (Madison County)"
+        },
+        {
+          "zoneId": "bradford",
+          "name": "Bradford – State Habitat Area (Stark County)"
+        },
+        {
+          "zoneId": "buffalo-prairie",
+          "name": "Buffalo Prairie – State Habitat Area (Knox County)"
+        },
+        {
+          "zoneId": "buffalo-rock",
+          "name": "Buffalo Rock – State Park (LaSalle County)"
+        },
+        {
+          "zoneId": "burning-star-no-5",
+          "name": "Burning Star No. 5 – State Habitat Area (Jackson County)"
+        },
+        {
+          "zoneId": "butterfield-trail",
+          "name": "Butterfield Trail – State Recreation Area (Iroquois County)"
+        },
+        {
+          "zoneId": "cache-river",
+          "name": "Cache River – State Natural Area (Johnson, Pulaski counties)"
+        },
+        {
+          "zoneId": "cahokia-mounds",
+          "name": "Cahokia Mounds – State Habitat Area (St. Clair, Madison counties)"
+        },
+        {
+          "zoneId": "campbell-pond",
+          "name": "Campbell Pond – State Historic Site (Jackson, Franklin counties)"
+        },
+        {
+          "zoneId": "cape-bend",
+          "name": "Cape Bend – State Fish and Wildlife Area (Alexander County)"
+        },
+        {
+          "zoneId": "carlyle-lake",
+          "name": "Carlyle Lake – State Fish and Wildlife Area (Fayette, Clinton counties)"
+        },
+        {
+          "zoneId": "castle-rock",
+          "name": "Castle Rock – State Park (Ogle County)"
+        },
+        {
+          "zoneId": "cave-in-rock",
+          "name": "Cave-In-Rock – State Park (Hardin County)"
+        },
+        {
+          "zoneId": "cedar-draper-bluffs",
+          "name": "Cedar/Draper Bluffs – State Park (Johnson, Union counties)"
+        },
+        {
+          "zoneId": "cedar-glen",
+          "name": "Cedar Glen – State Natural Area (Hancock County)"
+        },
+        {
+          "zoneId": "chain-o-lakes",
+          "name": "Chain O' Lakes – State Park (Lake, McHenry counties)"
+        },
+        {
+          "zoneId": "chatsworth",
+          "name": "Chatsworth – State Habitat Area (Livingston County)"
+        },
+        {
+          "zoneId": "chauncey-marsh",
+          "name": "Chauncey Marsh – State Natural Area (Crawford, Lawrence counties)"
+        },
+        {
+          "zoneId": "clear-lake",
+          "name": "Clear Lake – State Fish and Wildlife Area (Mason County)"
+        },
+        {
+          "zoneId": "clifton",
+          "name": "Clifton – State Habitat Area (Iroquois County)"
+        },
+        {
+          "zoneId": "clinton-lake",
+          "name": "Clinton Lake – State Recreation Area (De Witt County)"
+        },
+        {
+          "zoneId": "coffeen-lake",
+          "name": "Coffeen Lake – State Fish and Wildlife Area (Montgomery County)"
+        },
+        {
+          "zoneId": "copperhead-hollow",
+          "name": "Copperhead Hollow – State Wildlife Area (Jersey County)"
+        },
+        {
+          "zoneId": "crawford-county",
+          "name": "Crawford County – State Fish and Wildlife Area (Crawford County)"
+        },
+        {
+          "zoneId": "cretaceous-hills",
+          "name": "Cretaceous Hills – State Natural Area (Pope County)"
+        },
+        {
+          "zoneId": "cypress-pond",
+          "name": "Cypress Pond – State Natural Area (Johnson, Union counties)"
+        },
+        {
+          "zoneId": "deer-pond",
+          "name": "Deer Pond – State Natural Area (Johnson County)"
+        },
+        {
+          "zoneId": "des-plaines",
+          "name": "Des Plaines – State Fish and Wildlife Area (Will County)"
+        },
+        {
+          "zoneId": "des-plaines-game-propagation-center",
+          "name": "Des Plaines Game Propagation Center – Game Propagation Center (Will County)"
+        },
+        {
+          "zoneId": "devils-island",
+          "name": "Devil's Island – State Fish and Wildlife Area (Alexander, Union counties)"
+        },
+        {
+          "zoneId": "dixon-springs",
+          "name": "Dixon Springs – State Park (Pope County)"
+        },
+        {
+          "zoneId": "dog-island",
+          "name": "Dog Island – State Fish and Wildlife Area (Pope County)"
+        },
+        {
+          "zoneId": "donnelley",
+          "name": "Donnelley – State Fish and Wildlife Area (Putnam County)"
+        },
+        {
+          "zoneId": "double-t",
+          "name": "Double \"T\" – State Fish and Wildlife Area (Fulton County)"
+        },
+        {
+          "zoneId": "dublin-highlands",
+          "name": "Dublin Highlands – State Habitat Area (Stephenson County)"
+        },
+        {
+          "zoneId": "eagle-creek",
+          "name": "Eagle Creek – State Recreation Area (Shelby County)"
+        },
+        {
+          "zoneId": "edward-r-madigan",
+          "name": "Edward R. Madigan – State Fish and Wildlife Area (Logan County)"
+        },
+        {
+          "zoneId": "eldon-hazlet",
+          "name": "Eldon Hazlet – State Recreation Area (Clinton County)"
+        },
+        {
+          "zoneId": "embarras-river-bottom",
+          "name": "Embarras River Bottom – State Natural Area (Lawrence County)"
+        },
+        {
+          "zoneId": "ferne-clyffe",
+          "name": "Ferne Clyffe – State Park (Johnson County)"
+        },
+        {
+          "zoneId": "finfrock",
+          "name": "Finfrock – State Habitat Area (De Witt County)"
+        },
+        {
+          "zoneId": "flag-pond",
+          "name": "Flag Pond – State Natural Area (Clay County)"
+        },
+        {
+          "zoneId": "fort-de-chartres",
+          "name": "Fort de Chartres – State Memorial (Randolph, Monroe counties)"
+        },
+        {
+          "zoneId": "fort-kaskaskia",
+          "name": "Fort Kaskaskia – State Memorial (Randolph County)"
+        },
+        {
+          "zoneId": "fort-massac",
+          "name": "Fort Massac – State Park (Massac County)"
+        },
+        {
+          "zoneId": "fox-creek",
+          "name": "Fox Creek – State Wildlife Area (Wayne, Richland counties)"
+        },
+        {
+          "zoneId": "fox-ridge",
+          "name": "Fox Ridge – State Park (Coles County)"
+        },
+        {
+          "zoneId": "frank-holten",
+          "name": "Frank Holten – State Park (St. Clair County)"
+        },
+        {
+          "zoneId": "franklin-creek",
+          "name": "Franklin Creek – State Natural Area (Lee County)"
+        },
+        {
+          "zoneId": "freeman-mine",
+          "name": "Freeman Mine – State Habitat Area (Montgomery County)"
+        },
+        {
+          "zoneId": "french-bluff",
+          "name": "French Bluff – State Natural Area (Carroll County)"
+        },
+        {
+          "zoneId": "george-s-park-memorial-woods",
+          "name": "George S. Park Memorial Woods – State Natural Area (Putnam County)"
+        },
+        {
+          "zoneId": "giant-city",
+          "name": "Giant City – State Park (Jackson, Union counties)"
+        },
+        {
+          "zoneId": "gifford",
+          "name": "Gifford – Nature Preserve (Champaign County)"
+        },
+        {
+          "zoneId": "goodes-woods",
+          "name": "Goode's Woods – State Habitat Area (Macoupin County)"
+        },
+        {
+          "zoneId": "green-river",
+          "name": "Green River – State Wildlife Area (Lee County)"
+        },
+        {
+          "zoneId": "hallsville",
+          "name": "Hallsville – State Habitat Area (De Witt County)"
+        },
+        {
+          "zoneId": "hamilton-county",
+          "name": "Hamilton County – State Fish and Wildlife Area (Hamilton County)"
+        },
+        {
+          "zoneId": "hanover-bluff",
+          "name": "Hanover Bluff – State Natural Area (Jo Daviess County)"
+        },
+        {
+          "zoneId": "harry-babe-woodyard",
+          "name": "Harry \"Babe\" Woodyard – State Natural Area (Vermilion County)"
+        },
+        {
+          "zoneId": "heidecke-lake-goose-lake-prairie",
+          "name": "Heidecke Lake/Goose Lake Prairie – State Fish and Wildlife Area (Grundy County)"
+        },
+        {
+          "zoneId": "henderson-creek",
+          "name": "Henderson Creek – State Fish and Wildlife Area (Henderson County)"
+        },
+        {
+          "zoneId": "hennepin-canal",
+          "name": "Hennepin Canal – State Trail (Bureau, Henry, Whiteside, Rock Island counties)"
+        },
+        {
+          "zoneId": "henry-allan-gleason",
+          "name": "Henry Allan Gleason – State Natural Area (Mason County)"
+        },
+        {
+          "zoneId": "herschel-workman",
+          "name": "Herschel Workman – State Habitat Area (Vermilion County)"
+        },
+        {
+          "zoneId": "hidden-springs",
+          "name": "Hidden Springs – State Forest (Shelby County)"
+        },
+        {
+          "zoneId": "hindsboro",
+          "name": "Hindsboro – State Habitat Area (Douglas County)"
+        },
+        {
+          "zoneId": "horseshoe-lake-alexander",
+          "name": "Horseshoe Lake - Alexander – State Fish and Wildlife Area (Alexander County)"
+        },
+        {
+          "zoneId": "horseshoe-lake-madison",
+          "name": "Horseshoe Lake - Madison – State Park (Madison County)"
+        },
+        {
+          "zoneId": "horseshoe-lake-madison-island-complex",
+          "name": "Horseshoe Lake - Madison Island Complex – State Park (Madison County)"
+        },
+        {
+          "zoneId": "hurricane-creek-paul-c-burrus",
+          "name": "Hurricane Creek (Paul C Burrus) – State Habitat Area (Coles County)"
+        },
+        {
+          "zoneId": "illinois-and-michigan-canal",
+          "name": "Illinois and Michigan Canal – State Trail (Will, LaSalle, Grundy counties)"
+        },
+        {
+          "zoneId": "ilo-dillon",
+          "name": "Ilo Dillon – State Habitat Area (Tazewell County)"
+        },
+        {
+          "zoneId": "iris-and-jack-witkowsky",
+          "name": "Iris and Jack Witkowsky – State Fish and Wildlife Area (Jo Daviess County)"
+        },
+        {
+          "zoneId": "iroquois-county",
+          "name": "Iroquois County – State Fish and Wildlife Area (Iroquois County)"
+        },
+        {
+          "zoneId": "james-pate-philip",
+          "name": "James \"Pate\" Philip – State Park (DuPage, Kane, Cook counties)"
+        },
+        {
+          "zoneId": "jim-edgar-panther-creek",
+          "name": "Jim Edgar Panther Creek – State Fish and Wildlife Area (Cass County)"
+        },
+        {
+          "zoneId": "johnson-sauk-trail",
+          "name": "Johnson-Sauk Trail – State Recreation Area (Henry County)"
+        },
+        {
+          "zoneId": "jubilee-college",
+          "name": "Jubilee College – State Park (Peoria County)"
+        },
+        {
+          "zoneId": "kankakee-river",
+          "name": "Kankakee River – State Park (Kankakee, Will counties)"
+        },
+        {
+          "zoneId": "kaskaskia-river",
+          "name": "Kaskaskia River – State Fish and Wildlife Area (St. Clair, Randolph, Monroe counties)"
+        },
+        {
+          "zoneId": "kickapoo",
+          "name": "Kickapoo – State Recreation Area (Vermilion County)"
+        },
+        {
+          "zoneId": "kidd-lake-marsh",
+          "name": "Kidd Lake Marsh – State Natural Area (Monroe County)"
+        },
+        {
+          "zoneId": "kinkaid-lake",
+          "name": "Kinkaid Lake – State Fish and Wildlife Area (Jackson County)"
+        },
+        {
+          "zoneId": "kishwaukee-river",
+          "name": "Kishwaukee River – State Natural Area (DeKalb County)"
+        },
+        {
+          "zoneId": "lake-depue",
+          "name": "Lake DePue – State Fish and Wildlife Area (Bureau County)"
+        },
+        {
+          "zoneId": "lake-le-aqua-na",
+          "name": "Lake Le-Aqua-Na – State Recreation Area (Stephenson County)"
+        },
+        {
+          "zoneId": "larry-d-closson-hickory-ridge",
+          "name": "Larry D. Closson (Hickory Ridge) – State Habitat Area (Douglas County)"
+        },
+        {
+          "zoneId": "lincoln-trail",
+          "name": "Lincoln Trail – State Park (Clark County)"
+        },
+        {
+          "zoneId": "little-rock-creek",
+          "name": "Little Rock Creek – State Habitat Area (Carroll County)"
+        },
+        {
+          "zoneId": "loda",
+          "name": "Loda – State Habitat Area (Iroquois County)"
+        },
+        {
+          "zoneId": "lowden-memorial",
+          "name": "Lowden Memorial – State Park (Ogle County)"
+        },
+        {
+          "zoneId": "lowden-miller",
+          "name": "Lowden-Miller – State Forest (Ogle County)"
+        },
+        {
+          "zoneId": "mackinaw-river",
+          "name": "Mackinaw River – State Fish and Wildlife Area (Tazewell County)"
+        },
+        {
+          "zoneId": "manito",
+          "name": "Manito – State Habitat Area (Tazewell County)"
+        },
+        {
+          "zoneId": "marseilles",
+          "name": "Marseilles – State Fish and Wildlife Area (LaSalle County)"
+        },
+        {
+          "zoneId": "marshall",
+          "name": "Marshall – State Fish and Wildlife Area (Marshall, Peoria counties)"
+        },
+        {
+          "zoneId": "matthiessen",
+          "name": "Matthiessen – State Park (LaSalle County)"
+        },
+        {
+          "zoneId": "mautino",
+          "name": "Mautino – State Fish and Wildlife Area (Bureau County)"
+        },
+        {
+          "zoneId": "maxine-loy",
+          "name": "Maxine Loy – State Habitat Area (Marion County)"
+        },
+        {
+          "zoneId": "maytown",
+          "name": "Maytown – State Habitat Area (Lee County)"
+        },
+        {
+          "zoneId": "mazonia-braidwood",
+          "name": "Mazonia-Braidwood – State Fish and Wildlife Area (Will, Kankakee, Grundy counties)"
+        },
+        {
+          "zoneId": "meeker",
+          "name": "Meeker – State Habitat Area (Jasper County)"
+        },
+        {
+          "zoneId": "meredosia-lake",
+          "name": "Meredosia Lake – State Fish and Wildlife Area (Cass, Morgan counties)"
+        },
+        {
+          "zoneId": "mermet",
+          "name": "Mermet – State Fish and Wildlife Area (Massac County)"
+        },
+        {
+          "zoneId": "middle-fork",
+          "name": "Middle Fork – State Fish and Wildlife Area (Vermilion County)"
+        },
+        {
+          "zoneId": "milks-grove",
+          "name": "Milk's Grove – State Habitat Area (Iroquois County)"
+        },
+        {
+          "zoneId": "miller-anderson-woods",
+          "name": "Miller-Anderson Woods – State Natural Area (Bureau, Putnam counties)"
+        },
+        {
+          "zoneId": "mississippi-palisades",
+          "name": "Mississippi Palisades – State Park (Carroll County)"
+        },
+        {
+          "zoneId": "mississippi-river-area-mra",
+          "name": "Mississippi River Area (MRA) – State Fish and Wildlife Area (Calhoun, Jersey counties)"
+        },
+        {
+          "zoneId": "mississippi-river-pool-21",
+          "name": "Mississippi River Pool 21 – State Fish and Wildlife Area (Adams County)"
+        },
+        {
+          "zoneId": "mississippi-river-pool-22",
+          "name": "Mississippi River Pool 22 – State Fish and Wildlife Area (Adams, Pike counties)"
+        },
+        {
+          "zoneId": "mississippi-river-pool-24",
+          "name": "Mississippi River Pool 24 – State Fish and Wildlife Area (Pike, Calhoun counties)"
+        },
+        {
+          "zoneId": "mitchells-grove",
+          "name": "Mitchell's Grove – State Natural Area (LaSalle County)"
+        },
+        {
+          "zoneId": "momence-wetlands",
+          "name": "Momence Wetlands – State Natural Area (Kankakee County)"
+        },
+        {
+          "zoneId": "moraine-hills-volo-bog",
+          "name": "Moraine Hills/Volo Bog – State Park (McHenry County)"
+        },
+        {
+          "zoneId": "moraine-view",
+          "name": "Moraine View – State Recreation Area (McLean County)"
+        },
+        {
+          "zoneId": "morrison-rockwood",
+          "name": "Morrison-Rockwood – State Park (Whiteside County)"
+        },
+        {
+          "zoneId": "mt-vernon-game-propagation-center",
+          "name": "Mt. Vernon Game Propagation Center – Game Propagation Center (Jefferson County)"
+        },
+        {
+          "zoneId": "nachusa",
+          "name": "Nachusa – State Natural Area (Ogle County)"
+        },
+        {
+          "zoneId": "nauvoo-max-row-unit",
+          "name": "Nauvoo (Max Row Unit) – State Park (Hancock County)"
+        },
+        {
+          "zoneId": "newton-lake",
+          "name": "Newton Lake – State Fish and Wildlife Area (Jasper County)"
+        },
+        {
+          "zoneId": "oakford",
+          "name": "Oakford – State Habitat Area (Menard, Mason counties)"
+        },
+        {
+          "zoneId": "peabody-river-king",
+          "name": "Peabody River King – State Fish and Wildlife Area (St. Clair County)"
+        },
+        {
+          "zoneId": "pecumsaugan-creek-blackball-mines",
+          "name": "Pecumsaugan Creek/Blackball Mines – State Natural Area (LaSalle County)"
+        },
+        {
+          "zoneId": "pekin-lake",
+          "name": "Pekin Lake – State Fish and Wildlife Area (Tazewell County)"
+        },
+        {
+          "zoneId": "perdueville",
+          "name": "Perdueville – State Habitat Area (Champaign, Ford counties)"
+        },
+        {
+          "zoneId": "pere-marquette",
+          "name": "Pere Marquette – State Park (Jersey County)"
+        },
+        {
+          "zoneId": "powerton-lake",
+          "name": "Powerton Lake – State Natural Area (Tazewell County)"
+        },
+        {
+          "zoneId": "prairie-ridge",
+          "name": "Prairie Ridge – State Park (Jasper, Marion counties)"
+        },
+        {
+          "zoneId": "pyramid",
+          "name": "Pyramid – State Park (Perry County)"
+        },
+        {
+          "zoneId": "rall-woods",
+          "name": "Rall Woods – State Natural Area (Jo Daviess County)"
+        },
+        {
+          "zoneId": "ramsey-lake",
+          "name": "Ramsey Lake – State Recreation Area (Fayette County)"
+        },
+        {
+          "zoneId": "randolph-county",
+          "name": "Randolph County – State Recreation Area (Randolph County)"
+        },
+        {
+          "zoneId": "rauchfuss-hill",
+          "name": "Rauchfuss Hill – State Recreation Area (Pope County)"
+        },
+        {
+          "zoneId": "ray-norbut",
+          "name": "Ray Norbut – State Fish and Wildlife Area (Pike County)"
+        },
+        {
+          "zoneId": "ray-norbut-dutch-creek-unit",
+          "name": "Ray Norbut (Dutch Creek Unit) – State Fish and Wildlife Area (Pike County)"
+        },
+        {
+          "zoneId": "red-hills",
+          "name": "Red Hills – State Park (Lawrence County)"
+        },
+        {
+          "zoneId": "redwing-slough-deer-lake",
+          "name": "Redwing Slough/Deer Lake – State Natural Area (Lake County)"
+        },
+        {
+          "zoneId": "rend-lake",
+          "name": "Rend Lake – State Fish and Wildlife Area (Jefferson County)"
+        },
+        {
+          "zoneId": "revis-hill-prairie",
+          "name": "Revis Hill Prairie – Nature Preserve (Mason County)"
+        },
+        {
+          "zoneId": "rice-lake",
+          "name": "Rice Lake – State Fish and Wildlife Area (Fulton County)"
+        },
+        {
+          "zoneId": "rock-cut",
+          "name": "Rock Cut – State Park (Winnebago County)"
+        },
+        {
+          "zoneId": "rockton-bog",
+          "name": "Rockton Bog – State Natural Area (Winnebago County)"
+        },
+        {
+          "zoneId": "sahara-woods",
+          "name": "Sahara Woods – State Fish and Wildlife Area (Saline County)"
+        },
+        {
+          "zoneId": "saline-county",
+          "name": "Saline County – State Fish and Wildlife Area (Saline, Gallatin counties)"
+        },
+        {
+          "zoneId": "sam-dale-lake",
+          "name": "Sam Dale Lake – State Fish and Wildlife Area (Wayne County)"
+        },
+        {
+          "zoneId": "sam-parr",
+          "name": "Sam Parr – State Fish and Wildlife Area (Jasper County)"
+        },
+        {
+          "zoneId": "sand-prairie",
+          "name": "Sand Prairie – State Habitat Area (Lee County)"
+        },
+        {
+          "zoneId": "sand-ridge",
+          "name": "Sand Ridge – State Forest (Mason County)"
+        },
+        {
+          "zoneId": "sandy-ford",
+          "name": "Sandy Ford – State Natural Area (LaSalle County)"
+        },
+        {
+          "zoneId": "sangamon-river",
+          "name": "Sangamon River – State Fish and Wildlife Area (Sangamon County)"
+        },
+        {
+          "zoneId": "sanganois",
+          "name": "Sanganois – State Fish and Wildlife Area (Cass, Mason counties)"
+        },
+        {
+          "zoneId": "sangchris-lake",
+          "name": "Sangchris Lake – State Recreation Area (Christian, Sangamon counties)"
+        },
+        {
+          "zoneId": "saybrook",
+          "name": "Saybrook – State Habitat Area (McLean County)"
+        },
+        {
+          "zoneId": "shabbona-lake",
+          "name": "Shabbona Lake – State Park (DeKalb County)"
+        },
+        {
+          "zoneId": "shelbyville",
+          "name": "Shelbyville – State Fish and Wildlife Area (Moultrie County)"
+        },
+        {
+          "zoneId": "sibley",
+          "name": "Sibley – State Habitat Area (Ford County)"
+        },
+        {
+          "zoneId": "sielbeck-forest",
+          "name": "Sielbeck Forest – State Natural Area (Massac County)"
+        },
+        {
+          "zoneId": "siloam-spring-buckhorn",
+          "name": "Siloam Spring - Buckhorn – State Park (Brown County)"
+        },
+        {
+          "zoneId": "siloam-springs",
+          "name": "Siloam Springs – State Park (Adams, Brown counties)"
+        },
+        {
+          "zoneId": "siloam-springs-fall-creek-unit",
+          "name": "Siloam Springs- Fall Creek Unit – State Park (Adams County)"
+        },
+        {
+          "zoneId": "silver-springs",
+          "name": "Silver Springs – State Fish and Wildlife Area (Kendall County)"
+        },
+        {
+          "zoneId": "skinner-farm",
+          "name": "Skinner Farm – State Habitat Area (Johnson County)"
+        },
+        {
+          "zoneId": "snakeden-hollow",
+          "name": "Snakeden Hollow – State Fish and Wildlife Area (Knox County)"
+        },
+        {
+          "zoneId": "sparks-pond",
+          "name": "Sparks Pond – State Natural Area (Mason County)"
+        },
+        {
+          "zoneId": "spoon-river",
+          "name": "Spoon River – State Forest (Knox County)"
+        },
+        {
+          "zoneId": "spring-lake",
+          "name": "Spring Lake – State Fish and Wildlife Area (Tazewell County)"
+        },
+        {
+          "zoneId": "starved-rock",
+          "name": "Starved Rock – State Park (LaSalle County)"
+        },
+        {
+          "zoneId": "stephen-a-forbes",
+          "name": "Stephen A. Forbes – State Recreation Area (Marion County)"
+        },
+        {
+          "zoneId": "steward",
+          "name": "Steward – State Habitat Area (Lee County)"
+        },
+        {
+          "zoneId": "tapley-woods",
+          "name": "Tapley Woods – State Natural Area (Jo Daviess County)"
+        },
+        {
+          "zoneId": "ten-mile-creek",
+          "name": "Ten Mile Creek – State Fish and Wildlife Area (Jefferson, Hamilton counties)"
+        },
+        {
+          "zoneId": "trail-of-tears",
+          "name": "Trail of Tears – State Forest (Union County)"
+        },
+        {
+          "zoneId": "turkey-bluffs",
+          "name": "Turkey Bluffs – State Fish and Wildlife Area (Randolph County)"
+        },
+        {
+          "zoneId": "union-county",
+          "name": "Union County – State Fish and Wildlife Area (Union County)"
+        },
+        {
+          "zoneId": "victoria",
+          "name": "Victoria – State Habitat Area (Knox County)"
+        },
+        {
+          "zoneId": "volo-wilson-bog",
+          "name": "Volo-Wilson Bog – State Natural Area (Lake, McHenry counties)"
+        },
+        {
+          "zoneId": "walnut-point",
+          "name": "Walnut Point – State Park (Douglas County)"
+        },
+        {
+          "zoneId": "wards-grove",
+          "name": "Ward's Grove – State Natural Area (Jo Daviess County)"
+        },
+        {
+          "zoneId": "washington-county",
+          "name": "Washington County – State Recreation Area (Washington County)"
+        },
+        {
+          "zoneId": "wayne-fitzgerrell",
+          "name": "Wayne Fitzgerrell – State Recreation Area (Franklin, Jefferson counties)"
+        },
+        {
+          "zoneId": "weinberg-king",
+          "name": "Weinberg-King – State Park (Schuyler County)"
+        },
+        {
+          "zoneId": "weinberg-king-cecil-white-unit",
+          "name": "Weinberg-King (Cecil White Unit) – State Park (Hancock County)"
+        },
+        {
+          "zoneId": "weinberg-king-scripps-unit",
+          "name": "Weinberg-King (Scripps Unit) – State Park (Schuyler County)"
+        },
+        {
+          "zoneId": "weinberg-king-spunky-bottoms-unit",
+          "name": "Weinberg-King (Spunky Bottoms Unit) – State Park (Brown County)"
+        },
+        {
+          "zoneId": "weldon-springs-piatt-county-unit",
+          "name": "Weldon Springs-Piatt County Unit – State Fish and Wildlife Area (Piatt County)"
+        },
+        {
+          "zoneId": "white-pines-forest",
+          "name": "White Pines Forest – State Park (Ogle County)"
+        },
+        {
+          "zoneId": "whitefield",
+          "name": "Whitefield – State Habitat Area (Marshall County)"
+        },
+        {
+          "zoneId": "wildcat-hollow",
+          "name": "Wildcat Hollow – State Habitat Area (Effingham County)"
+        },
+        {
+          "zoneId": "william-w-powers",
+          "name": "William W. Powers – State Recreation Area (Cook County)"
+        },
+        {
+          "zoneId": "willow-creek",
+          "name": "Willow Creek – State Habitat Area (Edgar County)"
+        },
+        {
+          "zoneId": "wilmington-shrub-prairie",
+          "name": "Wilmington Shrub Prairie – Nature Preserve (Will County)"
+        },
+        {
+          "zoneId": "winston-tunnel",
+          "name": "Winston Tunnel – State Natural Area (Jo Daviess County)"
+        },
+        {
+          "zoneId": "wise-ridge",
+          "name": "Wise Ridge – State Natural Area (Johnson County)"
+        },
+        {
+          "zoneId": "wolf-creek",
+          "name": "Wolf Creek – State Park (Shelby County)"
+        },
+        {
+          "zoneId": "woodford-county",
+          "name": "Woodford County – State Fish and Wildlife Area (Woodford, Peoria, Tazewell counties)"
+        },
+        {
+          "zoneId": "zoeller",
+          "name": "Zoeller (St. Clair County)"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "mississippi-river-pool-12",
+          "reason": "Mississippi River Pool 12 (Jo Daviess County): IPHAR 2025-26 Table 1 site; IDNR's IPHAR_shp has only a point, the Hunting and Trapping Areas layer no polygon - not drawn"
+        },
+        {
+          "zoneId": "mississippi-river-pool-13",
+          "reason": "Mississippi River Pool 13 (Carroll County): IPHAR 2025-26 Table 1 site; IDNR's IPHAR_shp has only a point, the Hunting and Trapping Areas layer no polygon - not drawn"
+        },
+        {
+          "zoneId": "mississippi-river-pool-14",
+          "reason": "Mississippi River Pool 14 (Whiteside County): IPHAR 2025-26 Table 1 site; IDNR's IPHAR_shp has only a point, the Hunting and Trapping Areas layer no polygon - not drawn"
+        },
+        {
+          "zoneId": "mississippi-river-pool-16",
+          "reason": "Mississippi River Pool 16 (Rock Island County): IPHAR 2025-26 Table 1 site; IDNR's IPHAR_shp has only a point, the Hunting and Trapping Areas layer no polygon - not drawn"
+        },
+        {
+          "zoneId": "mississippi-river-pool-17",
+          "reason": "Mississippi River Pool 17 (Mercer County): IPHAR 2025-26 Table 1 site; IDNR's IPHAR_shp has only a point, the Hunting and Trapping Areas layer no polygon - not drawn"
+        },
+        {
+          "zoneId": "mississippi-river-pool-18",
+          "reason": "Mississippi River Pool 18 (Henderson County): IPHAR 2025-26 Table 1 site; IDNR's IPHAR_shp has only a point, the Hunting and Trapping Areas layer no polygon - not drawn"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "bobcat-closed-area",
+      "nameZh": "短尾猫禁猎区（I-39 / US 51 以东、US 36 以北；其余地区持抽签许可可猎短尾猫）",
+      "source": {
+        "label": "IDNR, Illinois Digest of Hunting and Trapping Regulations 2026-2027, \"Bobcat Zones\": \"It is prohibited to take a bobcat in an area bounded by Interstate 39/ Route 51 on the west side and U.S. Route 36 on the southside. Bobcat may be harvested with a valid permit in the remainder of the state.\"; \"Trapping (Badger): Divided by U.S. Route 36.\", p. 44",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "closed",
+          "reason": "area closed to bobcat (Digest p. 44: \"bounded by Interstate 39/ Route 51 on the west side and U.S. Route 36 on the southside\"): north of Rockford I-39 runs with I-90 while US 51 runs on its own, so the west line there is not defined - not drawn; bobcat hunts (permit lottery) -> statewide [] with the closed area in the notes"
+        }
+      ]
+    },
+    {
+      "layer": "badger-trapping-zones",
+      "nameZh": "獾诱捕分区（North / South，以 US 36 为界）",
+      "source": {
+        "label": "IDNR, Illinois Digest of Hunting and Trapping Regulations 2026-2027, \"Bobcat Zones\": \"It is prohibited to take a bobcat in an area bounded by Interstate 39/ Route 51 on the west side and U.S. Route 36 on the southside. Bobcat may be harvested with a valid permit in the remainder of the state.\"; \"Trapping (Badger): Divided by U.S. Route 36.\", p. 44",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "badger North / South (Digest p. 42 and 44, \"Divided by U.S. Route 36\"): trapping only, no hunt uses it - not drawn"
+        }
+      ]
+    },
+    {
+      "layer": "fall-turkey-counties",
+      "nameZh": "秋季猎枪火鸡开放的县",
+      "source": {
+        "label": "IDNR, Illinois Digest of Hunting and Trapping Regulations 2026-2027, \"Fall Firearm Turkey Zone: Counties shaded in gray are those open to fall firearm turkey hunting.\" (map image), p. 23",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "the Digest shows the fall firearm turkey counties only as a map image; fall turkey permits are by county -> use counties ids - not drawn"
+        }
+      ]
+    },
+    {
+      "layer": "cwd-management-zones",
+      "nameZh": "IDNR 的 CWD 管理小区（64 个县内小区）",
+      "source": {
+        "label": "IDNR ArcGIS Online: CWD_Zones_2Jan2026 (64 named CWD management areas, e.g. \"Menominee-Galena\"; data edited 2026-01-08)",
+        "url": "https://services.arcgis.com/b9DHj1BjfdLLFv11/arcgis/rest/services/CWD_Zones_2Jan2026/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "sub-county CWD management areas: no 2026-27 season, permit or rule uses them (hunting is by county) - not drawn"
+        }
+      ]
+    },
+    {
+      "layer": "federal-and-other-public-land",
+      "nameZh": "联邦和其他公共狩猎地（Shawnee 国家森林、国家野生动物保护区、陆军工程兵团湖区等）",
+      "source": {
+        "label": "IDNR ArcGIS Online: IPHAR_shp (\"Hunting and Trapping Sites\", 262 site points with county; used to check the site matches)",
+        "url": "https://services.arcgis.com/b9DHj1BjfdLLFv11/arcgis/rest/services/IPHAR_shp/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "IDNR, Illinois Public Hunting Areas Report: 2025-2026 Wildlife Harvest (IPHAR), Table 1 (217 sites; site names and classifications)",
+          "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/07/IPHAR2025-2026.pdf",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "federal land (Shawnee National Forest, Crab Orchard / Cypress Creek / Upper Mississippi River NWRs, Midewin, Corps of Engineers lakes) and county / private walk-in land are not in IPHAR Table 1 (state sites) - not drawn"
+        }
+      ]
+    },
+    {
+      "layer": "idnr-sites-not-in-iphar",
+      "nameZh": "IDNR 图层中不在公共狩猎地报告名单上的场地（多为不开放狩猎的公园、历史遗址、自然保护区）",
+      "source": {
+        "label": "IDNR ArcGIS Online: \"Hunting and Trapping Areas\" layer of IDNR's Hunter Fact Sheet Maps (Disolve16Dec2026_shp, 2,643 land-use polygons dissolved by site Name and Area_Zone, edited 2026-12-16)",
+        "url": "https://services.arcgis.com/b9DHj1BjfdLLFv11/arcgis/rest/services/Disolve16Dec2026_shp/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "IDNR, Illinois Public Hunting Areas Report: 2025-2026 Wildlife Harvest (IPHAR), Table 1 (217 sites; site names and classifications)",
+          "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/07/IPHAR2025-2026.pdf",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "184 site names of the IDNR \"Hunting and Trapping Areas\" layer are not IPHAR 2025-26 Table 1 sites (e.g. Weldon Springs and Nauvoo main parks, Lake Murphysboro, Sinnissippi Lake, \"Fort Kaskaskia OWR\" river lands, historic sites, fish hatcheries) - not drawn"
+        }
+      ]
+    }
+  ]
+}

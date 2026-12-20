@@ -1,0 +1,1034 @@
+[
+  {
+    "speciesId": "ducks",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "伊利诺伊在密西西比候鸟飞行路线上，全州有 100 多处公共水禽狩猎地。鸭季分北、中、南三区（见季节），每日 6 只：绿头鸭 4 只（母鸭最多 2 只）、林鸳鸯 3、斑背潜鸭每区头 15 天 1 只后 45 天 2 只、红头潜鸭 2、帆背潜鸭 2、北美黑鸭 2、针尾鸭 3、斑头鸭 1；秋沙鸭另算每日 5 只（棕胁秋沙鸭最多 2 只）；早季小水鸭 9 月 5–13 日。海番鸭、长尾鸭按普通鸭限额；疣鼻栖鸭也可合法猎取。非居民要狩猎执照（$57）+ 州水禽印花（$15）+ 联邦印花（$25）+ HIP，**只打水禽不用栖息地印花**；只准无毒弹。IDNR 部分地点的指定日期许可要抽签（第一轮只限居民，第二轮 9 月 1–15 日非居民可报，免费），部分地点要现场抽签。",
+    "seasonsZh": "2026–27 年：\n- **早季小水鸭**：9 月 5–13 日（全州，只限蓝翅、绿翅、肉桂色小水鸭，日出到日落）\n- **北区**：10 月 24–25 日、10 月 31 日–12 月 27 日\n- **中区**：10 月 31 日–12 月 13 日、12 月 19 日–2027 年 1 月 3 日\n- **南区**：11 月 14 日–12 月 6 日、12 月 19 日–2027 年 1 月 24 日\n- **青少年水禽日**：北区 10 月 17–18 日，中区 10 月 24–25 日，南区 11 月 7 日和 2027 年 1 月 30 日\n- 秋沙鸭、骨顶同鸭季",
+    "bagLimitZh": "- 鸭每日 6 只：绿头鸭 4（母鸭最多 2）、林鸳鸯 3、斑背潜鸭 1（每区头 15 天）/ 2（后 45 天）、红头潜鸭 2、帆背潜鸭 2、北美黑鸭 2、针尾鸭 3、斑头鸭 1\n- 秋沙鸭每日 5 只（棕胁秋沙鸭最多 2），不算在鸭限额里\n- 早季小水鸭每日 6 只（三种合计），持有 18 只\n- 持有限额为每日限额的 3 倍",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（居民 Hunting / 非居民 Nonresident Hunting）",
+        "nameEn": "Resident / Nonresident Hunting License",
+        "residentFee": 12,
+        "nonresidentFee": 57,
+        "noteZh": "所有猎人都要的基本执照（数字摘要价格，不含代理费；IDNR 价格表含代理费为居民 $12.50、**非居民 $57.75**）。**3 月 1 日开卖，有效到次年 3 月 31 日**，2026-27 年的到 2027 年 3 月 31 日。打鹿、火鸡要另加许可和栖息地印花，打鸭雁要加州 / 联邦水禽印花和 HIP。只来几天的非居民可买 5 天执照（$35）。1980 年 1 月 1 日以后出生的人要先有猎人教育证书或以前的狩猎执照。「A valid Social Security number is required for any type of license purchase」。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "伊利诺伊州候鸟水禽印花（State Migratory Waterfowl Stamp）",
+        "nameEn": "State Migratory Waterfowl Stamp",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "18 岁以上打鸭、雁、骨顶要（电子版 $15.50），只作为执照上的一行，没有纸质印花；光雁保护令期间也要。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "16 岁以上打水禽要；纸质印花要在正面用墨水签名，电子印花全国通用。光雁保护令期间不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（免费）",
+        "nameEn": "Harvest Information Program (HIP) Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打鸭雁、骨顶、鸽、秧鸡、沙锥、丘鹬前要在伊利诺伊登记（买执照时或打 1-866-716-6550），每年、每个州分别登记；打乌鸦不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "公共鸭 / 雁狩猎区许可（免费）",
+        "nameEn": "Public Duck / Goose Hunting Area Permit",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "IDNR 部分地点指定日期的鸭、雁许可，网上抽签：第一轮 8 月 16–31 日只限居民；第二轮 9 月 1–15 日（第一轮没中的居民、非居民和没报第一轮的人）；第三轮 9 月 16–28 日；10 月 1 日起剩余许可先到先得，到猎日前 72 小时。鸭、雁各最多 5 张。部分地点现场抽签或另收费。",
+        "group": "access",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "IDNR：2026-27 Illinois Digest of Hunting and Trapping Regulations（DNR-ORC-HY26-27；执照和许可价格、季节、限额、各项规定）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "IDNR：2026-27 Hunting & Trapping Season Dates 速查卡（InsertCard）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/InsertCard.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "IDNR：Waterfowl Online Permit Application（公共鸭 / 雁狩猎区许可抽签）",
+        "url": "https://dnr.illinois.gov/hunting/waterfowl/onlinepermitapplication.html",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "IDNR：Harvest Information Program（HIP 登记）",
+        "url": "https://dnr.illinois.gov/hunting/harvestinformationprogram.html",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-coot",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "美洲骨顶和鸭同季同区（北区 10 月 24–25 日、10 月 31 日–12 月 27 日；中区、南区分两段），每日 15 只、持有 45 只；要狩猎执照、州水禽印花、联邦印花和 HIP，只准无毒弹。",
+    "seasonsZh": "- 同鸭季（按北、中、南区）",
+    "bagLimitZh": "- 每日 15 只，持有 45 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（居民 Hunting / 非居民 Nonresident Hunting）",
+        "nameEn": "Resident / Nonresident Hunting License",
+        "residentFee": 12,
+        "nonresidentFee": 57,
+        "noteZh": "所有猎人都要的基本执照（数字摘要价格，不含代理费；IDNR 价格表含代理费为居民 $12.50、**非居民 $57.75**）。**3 月 1 日开卖，有效到次年 3 月 31 日**，2026-27 年的到 2027 年 3 月 31 日。打鹿、火鸡要另加许可和栖息地印花，打鸭雁要加州 / 联邦水禽印花和 HIP。只来几天的非居民可买 5 天执照（$35）。1980 年 1 月 1 日以后出生的人要先有猎人教育证书或以前的狩猎执照。「A valid Social Security number is required for any type of license purchase」。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "伊利诺伊州候鸟水禽印花（State Migratory Waterfowl Stamp）",
+        "nameEn": "State Migratory Waterfowl Stamp",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "18 岁以上打鸭、雁、骨顶要（电子版 $15.50），只作为执照上的一行，没有纸质印花；光雁保护令期间也要。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "16 岁以上打水禽要；纸质印花要在正面用墨水签名，电子印花全国通用。光雁保护令期间不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（免费）",
+        "nameEn": "Harvest Information Program (HIP) Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打鸭雁、骨顶、鸽、秧鸡、沙锥、丘鹬前要在伊利诺伊登记（买执照时或打 1-866-716-6550），每年、每个州分别登记；打乌鸦不用。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "IDNR：2026-27 Illinois Digest of Hunting and Trapping Regulations（DNR-ORC-HY26-27；执照和许可价格、季节、限额、各项规定）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "IDNR：2026-27 Hunting & Trapping Season Dates 速查卡（InsertCard）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/InsertCard.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "IDNR：Waterfowl Online Permit Application（公共鸭 / 雁狩猎区许可抽签）",
+        "url": "https://dnr.illinois.gov/hunting/waterfowl/onlinepermitapplication.html",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "IDNR：Harvest Information Program（HIP 登记）",
+        "url": "https://dnr.illinois.gov/hunting/harvestinformationprogram.html",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "geese",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "加拿大雁有 9 月 1–15 日早季（北区、中区每日 5 只，南区 2 只）和按雁区的常规季（每日 3 只）；白额雁每日 2 只。雁区和鸭区不同：北区是 I-80、I-39、IL 18、IL 29、IL 17 以北。要狩猎执照 + 州水禽印花 + 联邦印花 + HIP，只准无毒弹；IDNR 部分地点的雁许可也要抽签（第二轮起非居民可报）。光雁见雪雁。",
+    "seasonsZh": "2026–27 年：\n- **早季加拿大雁**：9 月 1–15 日（北区、中区每日 5 只；南区每日 2 只）\n- **北区**：10 月 24–25 日、10 月 31 日–2027 年 1 月 26 日\n- **中区**：10 月 31 日–12 月 13 日、12 月 19 日–2027 年 1 月 31 日\n- **南区**：11 月 14 日–2027 年 1 月 31 日\n- 白额雁：北区 10 月 31 日–1 月 26 日，中区、南区同加拿大雁",
+    "bagLimitZh": "- 早季加拿大雁：北区、中区每日 5 只（持有 15），南区每日 2 只（持有 6）\n- 常规季加拿大雁每日 3 只，持有 9 只\n- 白额雁每日 2 只，持有 6 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（居民 Hunting / 非居民 Nonresident Hunting）",
+        "nameEn": "Resident / Nonresident Hunting License",
+        "residentFee": 12,
+        "nonresidentFee": 57,
+        "noteZh": "所有猎人都要的基本执照（数字摘要价格，不含代理费；IDNR 价格表含代理费为居民 $12.50、**非居民 $57.75**）。**3 月 1 日开卖，有效到次年 3 月 31 日**，2026-27 年的到 2027 年 3 月 31 日。打鹿、火鸡要另加许可和栖息地印花，打鸭雁要加州 / 联邦水禽印花和 HIP。只来几天的非居民可买 5 天执照（$35）。1980 年 1 月 1 日以后出生的人要先有猎人教育证书或以前的狩猎执照。「A valid Social Security number is required for any type of license purchase」。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "伊利诺伊州候鸟水禽印花（State Migratory Waterfowl Stamp）",
+        "nameEn": "State Migratory Waterfowl Stamp",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "18 岁以上打鸭、雁、骨顶要（电子版 $15.50），只作为执照上的一行，没有纸质印花；光雁保护令期间也要。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "16 岁以上打水禽要；纸质印花要在正面用墨水签名，电子印花全国通用。光雁保护令期间不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（免费）",
+        "nameEn": "Harvest Information Program (HIP) Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打鸭雁、骨顶、鸽、秧鸡、沙锥、丘鹬前要在伊利诺伊登记（买执照时或打 1-866-716-6550），每年、每个州分别登记；打乌鸦不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "公共鸭 / 雁狩猎区许可（免费）",
+        "nameEn": "Public Duck / Goose Hunting Area Permit",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "IDNR 部分地点指定日期的鸭、雁许可，网上抽签：第一轮 8 月 16–31 日只限居民；第二轮 9 月 1–15 日（第一轮没中的居民、非居民和没报第一轮的人）；第三轮 9 月 16–28 日；10 月 1 日起剩余许可先到先得，到猎日前 72 小时。鸭、雁各最多 5 张。部分地点现场抽签或另收费。",
+        "group": "access",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "goose-zones",
+    "sources": [
+      {
+        "label": "IDNR：2026-27 Illinois Digest of Hunting and Trapping Regulations（DNR-ORC-HY26-27；执照和许可价格、季节、限额、各项规定）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "IDNR：2026-27 Hunting & Trapping Season Dates 速查卡（InsertCard）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/InsertCard.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "IDNR：Waterfowl Online Permit Application（公共鸭 / 雁狩猎区许可抽签）",
+        "url": "https://dnr.illinois.gov/hunting/waterfowl/onlinepermitapplication.html",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "IDNR：Harvest Information Program（HIP 登记）",
+        "url": "https://dnr.illinois.gov/hunting/harvestinformationprogram.html",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "brant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "黑雁在伊利诺伊很少见，和光雁同季（按雁区），每日 1 只、持有 3 只；要求同其他雁。",
+    "seasonsZh": "- 同光雁常规季（按北、中、南雁区）",
+    "bagLimitZh": "- 每日 1 只，持有 3 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（居民 Hunting / 非居民 Nonresident Hunting）",
+        "nameEn": "Resident / Nonresident Hunting License",
+        "residentFee": 12,
+        "nonresidentFee": 57,
+        "noteZh": "所有猎人都要的基本执照（数字摘要价格，不含代理费；IDNR 价格表含代理费为居民 $12.50、**非居民 $57.75**）。**3 月 1 日开卖，有效到次年 3 月 31 日**，2026-27 年的到 2027 年 3 月 31 日。打鹿、火鸡要另加许可和栖息地印花，打鸭雁要加州 / 联邦水禽印花和 HIP。只来几天的非居民可买 5 天执照（$35）。1980 年 1 月 1 日以后出生的人要先有猎人教育证书或以前的狩猎执照。「A valid Social Security number is required for any type of license purchase」。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "伊利诺伊州候鸟水禽印花（State Migratory Waterfowl Stamp）",
+        "nameEn": "State Migratory Waterfowl Stamp",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "18 岁以上打鸭、雁、骨顶要（电子版 $15.50），只作为执照上的一行，没有纸质印花；光雁保护令期间也要。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "16 岁以上打水禽要；纸质印花要在正面用墨水签名，电子印花全国通用。光雁保护令期间不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（免费）",
+        "nameEn": "Harvest Information Program (HIP) Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打鸭雁、骨顶、鸽、秧鸡、沙锥、丘鹬前要在伊利诺伊登记（买执照时或打 1-866-716-6550），每年、每个州分别登记；打乌鸦不用。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "goose-zones",
+    "sources": [
+      {
+        "label": "IDNR：2026-27 Illinois Digest of Hunting and Trapping Regulations（DNR-ORC-HY26-27；执照和许可价格、季节、限额、各项规定）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "IDNR：2026-27 Hunting & Trapping Season Dates 速查卡（InsertCard）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/InsertCard.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "IDNR：Waterfowl Online Permit Application（公共鸭 / 雁狩猎区许可抽签）",
+        "url": "https://dnr.illinois.gov/hunting/waterfowl/onlinepermitapplication.html",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "IDNR：Harvest Information Program（HIP 登记）",
+        "url": "https://dnr.illinois.gov/hunting/harvestinformationprogram.html",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "snow-goose",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "雪雁（含蓝色型）常规季按雁区，和细嘴雁合计每日 20 只、不限持有；**光雁保护令**北区 2027 年 1 月 27 日–4 月 30 日、中区和南区 2 月 1 日–4 月 30 日：不限只数，可用不加塞的霰弹枪和电子叫声，射猎到日落后半小时；**不用联邦印花**，但要伊利诺伊州水禽印花和狩猎执照。",
+    "seasonsZh": "2026–27 年：\n- **常规季**：北区 10 月 24–25 日、10 月 31 日–2027 年 1 月 26 日；中区 10 月 31 日–12 月 13 日、12 月 19 日–1 月 31 日；南区 11 月 14 日–1 月 31 日\n- **光雁保护令**：北区 2027 年 1 月 27 日–4 月 30 日；中区、南区 2 月 1 日–4 月 30 日",
+    "bagLimitZh": "- 常规季和细嘴雁合计每日 20 只，不限持有\n- 保护令期间不限只数",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（居民 Hunting / 非居民 Nonresident Hunting）",
+        "nameEn": "Resident / Nonresident Hunting License",
+        "residentFee": 12,
+        "nonresidentFee": 57,
+        "noteZh": "所有猎人都要的基本执照（数字摘要价格，不含代理费；IDNR 价格表含代理费为居民 $12.50、**非居民 $57.75**）。**3 月 1 日开卖，有效到次年 3 月 31 日**，2026-27 年的到 2027 年 3 月 31 日。打鹿、火鸡要另加许可和栖息地印花，打鸭雁要加州 / 联邦水禽印花和 HIP。只来几天的非居民可买 5 天执照（$35）。1980 年 1 月 1 日以后出生的人要先有猎人教育证书或以前的狩猎执照。「A valid Social Security number is required for any type of license purchase」。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "伊利诺伊州候鸟水禽印花（State Migratory Waterfowl Stamp）",
+        "nameEn": "State Migratory Waterfowl Stamp",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "18 岁以上打鸭、雁、骨顶要（电子版 $15.50），只作为执照上的一行，没有纸质印花；光雁保护令期间也要。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "16 岁以上打水禽要；纸质印花要在正面用墨水签名，电子印花全国通用。光雁保护令期间不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（免费）",
+        "nameEn": "Harvest Information Program (HIP) Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打鸭雁、骨顶、鸽、秧鸡、沙锥、丘鹬前要在伊利诺伊登记（买执照时或打 1-866-716-6550），每年、每个州分别登记；打乌鸦不用。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "goose-zones",
+    "sources": [
+      {
+        "label": "IDNR：2026-27 Illinois Digest of Hunting and Trapping Regulations（DNR-ORC-HY26-27；执照和许可价格、季节、限额、各项规定）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "IDNR：2026-27 Hunting & Trapping Season Dates 速查卡（InsertCard）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/InsertCard.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "IDNR：Waterfowl Online Permit Application（公共鸭 / 雁狩猎区许可抽签）",
+        "url": "https://dnr.illinois.gov/hunting/waterfowl/onlinepermitapplication.html",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "IDNR：Harvest Information Program（HIP 登记）",
+        "url": "https://dnr.illinois.gov/hunting/harvestinformationprogram.html",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "rosss-goose",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "细嘴雁和雪雁算在一起：常规季每日合计 20 只、不限持有；光雁保护令（北区 2027 年 1 月 27 日起，中区、南区 2 月 1 日起，到 4 月 30 日）不限只数，不用联邦印花。",
+    "seasonsZh": "2026–27 年：\n- **常规季**：北区 10 月 24–25 日、10 月 31 日–2027 年 1 月 26 日；中区 10 月 31 日–12 月 13 日、12 月 19 日–1 月 31 日；南区 11 月 14 日–1 月 31 日\n- **光雁保护令**：北区 2027 年 1 月 27 日–4 月 30 日；中区、南区 2 月 1 日–4 月 30 日",
+    "bagLimitZh": "- 和雪雁合计每日 20 只（常规季），不限持有",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（居民 Hunting / 非居民 Nonresident Hunting）",
+        "nameEn": "Resident / Nonresident Hunting License",
+        "residentFee": 12,
+        "nonresidentFee": 57,
+        "noteZh": "所有猎人都要的基本执照（数字摘要价格，不含代理费；IDNR 价格表含代理费为居民 $12.50、**非居民 $57.75**）。**3 月 1 日开卖，有效到次年 3 月 31 日**，2026-27 年的到 2027 年 3 月 31 日。打鹿、火鸡要另加许可和栖息地印花，打鸭雁要加州 / 联邦水禽印花和 HIP。只来几天的非居民可买 5 天执照（$35）。1980 年 1 月 1 日以后出生的人要先有猎人教育证书或以前的狩猎执照。「A valid Social Security number is required for any type of license purchase」。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "伊利诺伊州候鸟水禽印花（State Migratory Waterfowl Stamp）",
+        "nameEn": "State Migratory Waterfowl Stamp",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "18 岁以上打鸭、雁、骨顶要（电子版 $15.50），只作为执照上的一行，没有纸质印花；光雁保护令期间也要。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "16 岁以上打水禽要；纸质印花要在正面用墨水签名，电子印花全国通用。光雁保护令期间不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（免费）",
+        "nameEn": "Harvest Information Program (HIP) Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打鸭雁、骨顶、鸽、秧鸡、沙锥、丘鹬前要在伊利诺伊登记（买执照时或打 1-866-716-6550），每年、每个州分别登记；打乌鸦不用。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "goose-zones",
+    "sources": [
+      {
+        "label": "IDNR：2026-27 Illinois Digest of Hunting and Trapping Regulations（DNR-ORC-HY26-27；执照和许可价格、季节、限额、各项规定）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "IDNR：2026-27 Hunting & Trapping Season Dates 速查卡（InsertCard）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/InsertCard.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "IDNR：Waterfowl Online Permit Application（公共鸭 / 雁狩猎区许可抽签）",
+        "url": "https://dnr.illinois.gov/hunting/waterfowl/onlinepermitapplication.html",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "IDNR：Harvest Information Program（HIP 登记）",
+        "url": "https://dnr.illinois.gov/hunting/harvestinformationprogram.html",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "mourning-dove",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "哀鸽 2026 年 9 月 1 日–11 月 14 日、12 月 26 日–2027 年 1 月 9 日全州，和白翅哀鸽合计每日 15 只、持有 45 只，日出到日落；要狩猎执照、栖息地印花和 HIP，不能用饵。IDNR 鸽场开季头 5 天（9 月 1–5 日）要抽免费许可：第一轮只限居民，第二轮（2026 年 7 月 6–20 日）非居民可报，之后先到先得。很多 IDNR 地点要无毒弹。",
+    "seasonsZh": "2026–27 年（全州）：\n- 9 月 1 日–11 月 14 日\n- 12 月 26 日–2027 年 1 月 9 日\n- IDNR 鸽场 9 月 1–5 日要许可",
+    "bagLimitZh": "- 和白翅哀鸽合计每日 15 只，持有 45 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（居民 Hunting / 非居民 Nonresident Hunting）",
+        "nameEn": "Resident / Nonresident Hunting License",
+        "residentFee": 12,
+        "nonresidentFee": 57,
+        "noteZh": "所有猎人都要的基本执照（数字摘要价格，不含代理费；IDNR 价格表含代理费为居民 $12.50、**非居民 $57.75**）。**3 月 1 日开卖，有效到次年 3 月 31 日**，2026-27 年的到 2027 年 3 月 31 日。打鹿、火鸡要另加许可和栖息地印花，打鸭雁要加州 / 联邦水禽印花和 HIP。只来几天的非居民可买 5 天执照（$35）。1980 年 1 月 1 日以后出生的人要先有猎人教育证书或以前的狩猎执照。「A valid Social Security number is required for any type of license purchase」。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "州栖息地印花（State Habitat Stamp）",
+        "nameEn": "State Habitat Stamp",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "**18 岁以上**打鹿、火鸡、高地鸟、鸽、丘鹬、兔、松鼠和毛皮动物（含诱捕）都要（电子版 $5.50）；**只打水禽和骨顶不用**，在持证狩猎场和州立放养雉鸡场打人工饲养的鸟也不用。1993 年前买终身执照的人和残障退伍军人免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（免费）",
+        "nameEn": "Harvest Information Program (HIP) Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打鸭雁、骨顶、鸽、秧鸡、沙锥、丘鹬前要在伊利诺伊登记（买执照时或打 1-866-716-6550），每年、每个州分别登记；打乌鸦不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "免费高地猎物许可 / 鸽许可",
+        "nameEn": "Free Upland Game / Dove Hunting Permit",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "部分 IDNR 地点打野生雉鸡、鹌鹑、灰山鹑、兔要先抽免费许可（8 月 1–31 日，只抽一次，居民优先，每年 1 张）；IDNR 鸽场 9 月 1–5 日的鸽许可：第一轮 6 月 1–30 日只限居民，第二轮 7 月 6–20 日非居民可报，7 月 27 日–8 月 25 日先到先得（2026 年日程）。",
+        "group": "access",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "IDNR：2026-27 Illinois Digest of Hunting and Trapping Regulations（DNR-ORC-HY26-27；执照和许可价格、季节、限额、各项规定）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "IDNR：2026-27 Hunting & Trapping Season Dates 速查卡（InsertCard）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/InsertCard.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "IDNR：Dove Hunting（打鸽要求、免费鸽许可）",
+        "url": "https://dnr.illinois.gov/hunting/dove.html",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "white-winged-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "白翅哀鸽在伊利诺伊偶见，和哀鸽同季（9 月 1 日–11 月 14 日、12 月 26 日–2027 年 1 月 9 日），算在每日 15 只的合计限额里；要求同哀鸽。",
+    "seasonsZh": "- 同哀鸽",
+    "bagLimitZh": "- 和哀鸽合计每日 15 只，持有 45 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（居民 Hunting / 非居民 Nonresident Hunting）",
+        "nameEn": "Resident / Nonresident Hunting License",
+        "residentFee": 12,
+        "nonresidentFee": 57,
+        "noteZh": "所有猎人都要的基本执照（数字摘要价格，不含代理费；IDNR 价格表含代理费为居民 $12.50、**非居民 $57.75**）。**3 月 1 日开卖，有效到次年 3 月 31 日**，2026-27 年的到 2027 年 3 月 31 日。打鹿、火鸡要另加许可和栖息地印花，打鸭雁要加州 / 联邦水禽印花和 HIP。只来几天的非居民可买 5 天执照（$35）。1980 年 1 月 1 日以后出生的人要先有猎人教育证书或以前的狩猎执照。「A valid Social Security number is required for any type of license purchase」。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "州栖息地印花（State Habitat Stamp）",
+        "nameEn": "State Habitat Stamp",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "**18 岁以上**打鹿、火鸡、高地鸟、鸽、丘鹬、兔、松鼠和毛皮动物（含诱捕）都要（电子版 $5.50）；**只打水禽和骨顶不用**，在持证狩猎场和州立放养雉鸡场打人工饲养的鸟也不用。1993 年前买终身执照的人和残障退伍军人免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（免费）",
+        "nameEn": "Harvest Information Program (HIP) Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打鸭雁、骨顶、鸽、秧鸡、沙锥、丘鹬前要在伊利诺伊登记（买执照时或打 1-866-716-6550），每年、每个州分别登记；打乌鸦不用。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "IDNR：2026-27 Illinois Digest of Hunting and Trapping Regulations（DNR-ORC-HY26-27；执照和许可价格、季节、限额、各项规定）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "IDNR：2026-27 Hunting & Trapping Season Dates 速查卡（InsertCard）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/InsertCard.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "eurasian-collared-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "灰斑鸠是外来入侵种，保护已取消：**全年可打、不限只数**；但鸽季里打满哀鸽 / 白翅哀鸽的每日限额后不能留在野外接着打灰斑鸠。数字摘要要求所有猎人有基本狩猎执照；不受保护的物种要不要栖息地印花没有单独写。",
+    "seasonsZh": "- 全年",
+    "bagLimitZh": "- 不限只数",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（居民 Hunting / 非居民 Nonresident Hunting）",
+        "nameEn": "Resident / Nonresident Hunting License",
+        "residentFee": 12,
+        "nonresidentFee": 57,
+        "noteZh": "所有猎人都要的基本执照（数字摘要价格，不含代理费；IDNR 价格表含代理费为居民 $12.50、**非居民 $57.75**）。**3 月 1 日开卖，有效到次年 3 月 31 日**，2026-27 年的到 2027 年 3 月 31 日。打鹿、火鸡要另加许可和栖息地印花，打鸭雁要加州 / 联邦水禽印花和 HIP。只来几天的非居民可买 5 天执照（$35）。1980 年 1 月 1 日以后出生的人要先有猎人教育证书或以前的狩猎执照。「A valid Social Security number is required for any type of license purchase」。",
+        "group": "license",
+        "stage": "always"
+      }
+    ],
+    "sources": [
+      {
+        "label": "IDNR：2026-27 Illinois Digest of Hunting and Trapping Regulations（DNR-ORC-HY26-27；执照和许可价格、季节、限额、各项规定）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "ringed-turtle-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "巴巴里鸽（ringed turtle dove，多为逃逸笼养鸟）和灰斑鸠一样取消了保护：全年可打、不限只数；鸽季里打满哀鸽限额后不能留在野外接着打。",
+    "seasonsZh": "- 全年",
+    "bagLimitZh": "- 不限只数",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（居民 Hunting / 非居民 Nonresident Hunting）",
+        "nameEn": "Resident / Nonresident Hunting License",
+        "residentFee": 12,
+        "nonresidentFee": 57,
+        "noteZh": "所有猎人都要的基本执照（数字摘要价格，不含代理费；IDNR 价格表含代理费为居民 $12.50、**非居民 $57.75**）。**3 月 1 日开卖，有效到次年 3 月 31 日**，2026-27 年的到 2027 年 3 月 31 日。打鹿、火鸡要另加许可和栖息地印花，打鸭雁要加州 / 联邦水禽印花和 HIP。只来几天的非居民可买 5 天执照（$35）。1980 年 1 月 1 日以后出生的人要先有猎人教育证书或以前的狩猎执照。「A valid Social Security number is required for any type of license purchase」。",
+        "group": "license",
+        "stage": "always"
+      }
+    ],
+    "sources": [
+      {
+        "label": "IDNR：2026-27 Illinois Digest of Hunting and Trapping Regulations（DNR-ORC-HY26-27；执照和许可价格、季节、限额、各项规定）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-woodcock",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "小丘鹬 2026 年 10 月 17 日–11 月 30 日全州，每日 3 只、持有 9 只；要狩猎执照、栖息地印花和 HIP；在 IDNR 土地上要穿橙 / 粉帽和上衣。",
+    "seasonsZh": "2026 年：\n- 10 月 17 日–11 月 30 日，全州",
+    "bagLimitZh": "- 每日 3 只，持有 9 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（居民 Hunting / 非居民 Nonresident Hunting）",
+        "nameEn": "Resident / Nonresident Hunting License",
+        "residentFee": 12,
+        "nonresidentFee": 57,
+        "noteZh": "所有猎人都要的基本执照（数字摘要价格，不含代理费；IDNR 价格表含代理费为居民 $12.50、**非居民 $57.75**）。**3 月 1 日开卖，有效到次年 3 月 31 日**，2026-27 年的到 2027 年 3 月 31 日。打鹿、火鸡要另加许可和栖息地印花，打鸭雁要加州 / 联邦水禽印花和 HIP。只来几天的非居民可买 5 天执照（$35）。1980 年 1 月 1 日以后出生的人要先有猎人教育证书或以前的狩猎执照。「A valid Social Security number is required for any type of license purchase」。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "州栖息地印花（State Habitat Stamp）",
+        "nameEn": "State Habitat Stamp",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "**18 岁以上**打鹿、火鸡、高地鸟、鸽、丘鹬、兔、松鼠和毛皮动物（含诱捕）都要（电子版 $5.50）；**只打水禽和骨顶不用**，在持证狩猎场和州立放养雉鸡场打人工饲养的鸟也不用。1993 年前买终身执照的人和残障退伍军人免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（免费）",
+        "nameEn": "Harvest Information Program (HIP) Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打鸭雁、骨顶、鸽、秧鸡、沙锥、丘鹬前要在伊利诺伊登记（买执照时或打 1-866-716-6550），每年、每个州分别登记；打乌鸦不用。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "IDNR：2026-27 Illinois Digest of Hunting and Trapping Regulations（DNR-ORC-HY26-27；执照和许可价格、季节、限额、各项规定）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "IDNR：2026-27 Hunting & Trapping Season Dates 速查卡（InsertCard）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/InsertCard.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "wilsons-snipe",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "威氏沙锥 2026 年 9 月 5 日–12 月 20 日全州，每日 8 只、持有 24 只，日出到日落；要狩猎执照、栖息地印花和 HIP，只准无毒弹。",
+    "seasonsZh": "2026 年：\n- 9 月 5 日–12 月 20 日，全州",
+    "bagLimitZh": "- 每日 8 只，持有 24 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（居民 Hunting / 非居民 Nonresident Hunting）",
+        "nameEn": "Resident / Nonresident Hunting License",
+        "residentFee": 12,
+        "nonresidentFee": 57,
+        "noteZh": "所有猎人都要的基本执照（数字摘要价格，不含代理费；IDNR 价格表含代理费为居民 $12.50、**非居民 $57.75**）。**3 月 1 日开卖，有效到次年 3 月 31 日**，2026-27 年的到 2027 年 3 月 31 日。打鹿、火鸡要另加许可和栖息地印花，打鸭雁要加州 / 联邦水禽印花和 HIP。只来几天的非居民可买 5 天执照（$35）。1980 年 1 月 1 日以后出生的人要先有猎人教育证书或以前的狩猎执照。「A valid Social Security number is required for any type of license purchase」。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "州栖息地印花（State Habitat Stamp）",
+        "nameEn": "State Habitat Stamp",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "**18 岁以上**打鹿、火鸡、高地鸟、鸽、丘鹬、兔、松鼠和毛皮动物（含诱捕）都要（电子版 $5.50）；**只打水禽和骨顶不用**，在持证狩猎场和州立放养雉鸡场打人工饲养的鸟也不用。1993 年前买终身执照的人和残障退伍军人免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（免费）",
+        "nameEn": "Harvest Information Program (HIP) Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打鸭雁、骨顶、鸽、秧鸡、沙锥、丘鹬前要在伊利诺伊登记（买执照时或打 1-866-716-6550），每年、每个州分别登记；打乌鸦不用。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "IDNR：2026-27 Illinois Digest of Hunting and Trapping Regulations（DNR-ORC-HY26-27；执照和许可价格、季节、限额、各项规定）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "IDNR：2026-27 Hunting & Trapping Season Dates 速查卡（InsertCard）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/InsertCard.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "rails",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "**只限黄脚秧鸡（sora）和弗吉尼亚秧鸡**：2026 年 9 月 5 日–11 月 13 日全州，两种合计每日 25 只、持有 75 只，日出到日落；要狩猎执照、栖息地印花和 HIP，只准无毒弹。",
+    "seasonsZh": "2026 年：\n- 9 月 5 日–11 月 13 日，全州",
+    "bagLimitZh": "- 黄脚秧鸡和弗吉尼亚秧鸡合计每日 25 只，持有 75 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（居民 Hunting / 非居民 Nonresident Hunting）",
+        "nameEn": "Resident / Nonresident Hunting License",
+        "residentFee": 12,
+        "nonresidentFee": 57,
+        "noteZh": "所有猎人都要的基本执照（数字摘要价格，不含代理费；IDNR 价格表含代理费为居民 $12.50、**非居民 $57.75**）。**3 月 1 日开卖，有效到次年 3 月 31 日**，2026-27 年的到 2027 年 3 月 31 日。打鹿、火鸡要另加许可和栖息地印花，打鸭雁要加州 / 联邦水禽印花和 HIP。只来几天的非居民可买 5 天执照（$35）。1980 年 1 月 1 日以后出生的人要先有猎人教育证书或以前的狩猎执照。「A valid Social Security number is required for any type of license purchase」。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "州栖息地印花（State Habitat Stamp）",
+        "nameEn": "State Habitat Stamp",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "**18 岁以上**打鹿、火鸡、高地鸟、鸽、丘鹬、兔、松鼠和毛皮动物（含诱捕）都要（电子版 $5.50）；**只打水禽和骨顶不用**，在持证狩猎场和州立放养雉鸡场打人工饲养的鸟也不用。1993 年前买终身执照的人和残障退伍军人免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（免费）",
+        "nameEn": "Harvest Information Program (HIP) Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打鸭雁、骨顶、鸽、秧鸡、沙锥、丘鹬前要在伊利诺伊登记（买执照时或打 1-866-716-6550），每年、每个州分别登记；打乌鸦不用。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "IDNR：2026-27 Illinois Digest of Hunting and Trapping Regulations（DNR-ORC-HY26-27；执照和许可价格、季节、限额、各项规定）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "IDNR：2026-27 Hunting & Trapping Season Dates 速查卡（InsertCard）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/InsertCard.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-crow",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "短嘴鸦 2026 年 10 月 28 日–2027 年 2 月 28 日全州，不限只数；可用录音 / 电子叫声（其他候鸟不行）；不用 HIP。要狩猎执照和栖息地印花。",
+    "seasonsZh": "2026–27 年：\n- 10 月 28 日–2027 年 2 月 28 日",
+    "bagLimitZh": "- 不限只数",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（居民 Hunting / 非居民 Nonresident Hunting）",
+        "nameEn": "Resident / Nonresident Hunting License",
+        "residentFee": 12,
+        "nonresidentFee": 57,
+        "noteZh": "所有猎人都要的基本执照（数字摘要价格，不含代理费；IDNR 价格表含代理费为居民 $12.50、**非居民 $57.75**）。**3 月 1 日开卖，有效到次年 3 月 31 日**，2026-27 年的到 2027 年 3 月 31 日。打鹿、火鸡要另加许可和栖息地印花，打鸭雁要加州 / 联邦水禽印花和 HIP。只来几天的非居民可买 5 天执照（$35）。1980 年 1 月 1 日以后出生的人要先有猎人教育证书或以前的狩猎执照。「A valid Social Security number is required for any type of license purchase」。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "州栖息地印花（State Habitat Stamp）",
+        "nameEn": "State Habitat Stamp",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "**18 岁以上**打鹿、火鸡、高地鸟、鸽、丘鹬、兔、松鼠和毛皮动物（含诱捕）都要（电子版 $5.50）；**只打水禽和骨顶不用**，在持证狩猎场和州立放养雉鸡场打人工饲养的鸟也不用。1993 年前买终身执照的人和残障退伍军人免。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "IDNR：2026-27 Illinois Digest of Hunting and Trapping Regulations（DNR-ORC-HY26-27；执照和许可价格、季节、限额、各项规定）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "IDNR：2026-27 Hunting & Trapping Season Dates 速查卡（InsertCard）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/InsertCard.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "ring-necked-pheasant",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "野生环颈雉**只准打公鸡**：北区 2026 年 11 月 7 日–2027 年 1 月 8 日、南区到 1 月 15 日（以 US 36 / IL 29 / IL 9 分区），每日 2 只。部分 IDNR 栖息地要抽免费高地猎物许可（8 月，居民优先）。**放养雉鸡场**（IDNR 放出人工饲养的雉鸡）要订许可、收场地费，第二轮起非居民可报，那里也能打母鸡、不用栖息地印花。在 IDNR 土地上要穿橙 / 粉帽和 400 平方英寸上衣。",
+    "seasonsZh": "2026–27 年：\n- **北区**：11 月 7 日–2027 年 1 月 8 日\n- **南区**：11 月 7 日–2027 年 1 月 15 日\n- 放养雉鸡场按各场日程",
+    "bagLimitZh": "- 每日 2 只公鸡，持有 6 只（开季头两天持有不超过每日的 2 倍）\n- 母鸡只能在放养雉鸡场按规定打",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（居民 Hunting / 非居民 Nonresident Hunting）",
+        "nameEn": "Resident / Nonresident Hunting License",
+        "residentFee": 12,
+        "nonresidentFee": 57,
+        "noteZh": "所有猎人都要的基本执照（数字摘要价格，不含代理费；IDNR 价格表含代理费为居民 $12.50、**非居民 $57.75**）。**3 月 1 日开卖，有效到次年 3 月 31 日**，2026-27 年的到 2027 年 3 月 31 日。打鹿、火鸡要另加许可和栖息地印花，打鸭雁要加州 / 联邦水禽印花和 HIP。只来几天的非居民可买 5 天执照（$35）。1980 年 1 月 1 日以后出生的人要先有猎人教育证书或以前的狩猎执照。「A valid Social Security number is required for any type of license purchase」。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "州栖息地印花（State Habitat Stamp）",
+        "nameEn": "State Habitat Stamp",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "**18 岁以上**打鹿、火鸡、高地鸟、鸽、丘鹬、兔、松鼠和毛皮动物（含诱捕）都要（电子版 $5.50）；**只打水禽和骨顶不用**，在持证狩猎场和州立放养雉鸡场打人工饲养的鸟也不用。1993 年前买终身执照的人和残障退伍军人免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "免费高地猎物许可 / 鸽许可",
+        "nameEn": "Free Upland Game / Dove Hunting Permit",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "部分 IDNR 地点打野生雉鸡、鹌鹑、灰山鹑、兔要先抽免费许可（8 月 1–31 日，只抽一次，居民优先，每年 1 张）；IDNR 鸽场 9 月 1–5 日的鸽许可：第一轮 6 月 1–30 日只限居民，第二轮 7 月 6–20 日非居民可报，7 月 27 日–8 月 25 日先到先得（2026 年日程）。",
+        "group": "access",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "放养雉鸡狩猎区许可（收场地费）",
+        "nameEn": "Controlled Pheasant Hunting Area Permit",
+        "noteZh": "IDNR 放养雉鸡场（打人工饲养放出的雉鸡，母鸡也可打）要先订许可：2026 年第一轮 8 月 3–10 日只限居民，第二轮 8 月 10–17 日非居民可报，第三轮 8 月 17–24 日（第二张），8 月 29 日早 8 点起先到先得。按场地收费，金额 IDNR 页面没写。打放养雉鸡不用栖息地印花。",
+        "group": "access",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "upland-zones",
+    "sources": [
+      {
+        "label": "IDNR：2026-27 Illinois Digest of Hunting and Trapping Regulations（DNR-ORC-HY26-27；执照和许可价格、季节、限额、各项规定）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "IDNR：2026-27 Hunting & Trapping Season Dates 速查卡（InsertCard）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/InsertCard.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "IDNR：Upland Game Hunting（免费高地猎物许可）",
+        "url": "https://dnr.illinois.gov/hunting/uplandgame.html",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "IDNR：Controlled Pheasant Hunting Program（2026 年放养雉鸡狩猎区许可各轮日期）",
+        "url": "https://dnr.illinois.gov/hunting/controlledpheasanthunting.html",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "bobwhite-quail",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "山齿鹑和雉鸡同季同区（北区 2026 年 11 月 7 日–2027 年 1 月 8 日，南区到 1 月 15 日），每日 8 只、持有 20 只；部分 IDNR 地点要抽免费高地猎物许可。可用狗；在 IDNR 土地上要穿橙 / 粉衣物。",
+    "seasonsZh": "2026–27 年：\n- **北区**：11 月 7 日–2027 年 1 月 8 日\n- **南区**：11 月 7 日–2027 年 1 月 15 日",
+    "bagLimitZh": "- 每日 8 只，持有 20 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（居民 Hunting / 非居民 Nonresident Hunting）",
+        "nameEn": "Resident / Nonresident Hunting License",
+        "residentFee": 12,
+        "nonresidentFee": 57,
+        "noteZh": "所有猎人都要的基本执照（数字摘要价格，不含代理费；IDNR 价格表含代理费为居民 $12.50、**非居民 $57.75**）。**3 月 1 日开卖，有效到次年 3 月 31 日**，2026-27 年的到 2027 年 3 月 31 日。打鹿、火鸡要另加许可和栖息地印花，打鸭雁要加州 / 联邦水禽印花和 HIP。只来几天的非居民可买 5 天执照（$35）。1980 年 1 月 1 日以后出生的人要先有猎人教育证书或以前的狩猎执照。「A valid Social Security number is required for any type of license purchase」。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "州栖息地印花（State Habitat Stamp）",
+        "nameEn": "State Habitat Stamp",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "**18 岁以上**打鹿、火鸡、高地鸟、鸽、丘鹬、兔、松鼠和毛皮动物（含诱捕）都要（电子版 $5.50）；**只打水禽和骨顶不用**，在持证狩猎场和州立放养雉鸡场打人工饲养的鸟也不用。1993 年前买终身执照的人和残障退伍军人免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "免费高地猎物许可 / 鸽许可",
+        "nameEn": "Free Upland Game / Dove Hunting Permit",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "部分 IDNR 地点打野生雉鸡、鹌鹑、灰山鹑、兔要先抽免费许可（8 月 1–31 日，只抽一次，居民优先，每年 1 张）；IDNR 鸽场 9 月 1–5 日的鸽许可：第一轮 6 月 1–30 日只限居民，第二轮 7 月 6–20 日非居民可报，7 月 27 日–8 月 25 日先到先得（2026 年日程）。",
+        "group": "access",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "upland-zones",
+    "sources": [
+      {
+        "label": "IDNR：2026-27 Illinois Digest of Hunting and Trapping Regulations（DNR-ORC-HY26-27；执照和许可价格、季节、限额、各项规定）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "IDNR：2026-27 Hunting & Trapping Season Dates 速查卡（InsertCard）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/InsertCard.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "IDNR：Upland Game Hunting（免费高地猎物许可）",
+        "url": "https://dnr.illinois.gov/hunting/uplandgame.html",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "gray-partridge",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "灰山鹑（Hungarian partridge）和雉鸡同季同区（北区 2026 年 11 月 7 日–2027 年 1 月 8 日，南区到 1 月 15 日），每日 2 只、持有 6 只；在 IDNR 土地上要穿橙 / 粉衣物。",
+    "seasonsZh": "2026–27 年：\n- **北区**：11 月 7 日–2027 年 1 月 8 日\n- **南区**：11 月 7 日–2027 年 1 月 15 日",
+    "bagLimitZh": "- 每日 2 只，持有 6 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（居民 Hunting / 非居民 Nonresident Hunting）",
+        "nameEn": "Resident / Nonresident Hunting License",
+        "residentFee": 12,
+        "nonresidentFee": 57,
+        "noteZh": "所有猎人都要的基本执照（数字摘要价格，不含代理费；IDNR 价格表含代理费为居民 $12.50、**非居民 $57.75**）。**3 月 1 日开卖，有效到次年 3 月 31 日**，2026-27 年的到 2027 年 3 月 31 日。打鹿、火鸡要另加许可和栖息地印花，打鸭雁要加州 / 联邦水禽印花和 HIP。只来几天的非居民可买 5 天执照（$35）。1980 年 1 月 1 日以后出生的人要先有猎人教育证书或以前的狩猎执照。「A valid Social Security number is required for any type of license purchase」。",
+        "group": "license",
+        "stage": "always"
+      },
+      {
+        "nameZh": "州栖息地印花（State Habitat Stamp）",
+        "nameEn": "State Habitat Stamp",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "**18 岁以上**打鹿、火鸡、高地鸟、鸽、丘鹬、兔、松鼠和毛皮动物（含诱捕）都要（电子版 $5.50）；**只打水禽和骨顶不用**，在持证狩猎场和州立放养雉鸡场打人工饲养的鸟也不用。1993 年前买终身执照的人和残障退伍军人免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "免费高地猎物许可 / 鸽许可",
+        "nameEn": "Free Upland Game / Dove Hunting Permit",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "部分 IDNR 地点打野生雉鸡、鹌鹑、灰山鹑、兔要先抽免费许可（8 月 1–31 日，只抽一次，居民优先，每年 1 张）；IDNR 鸽场 9 月 1–5 日的鸽许可：第一轮 6 月 1–30 日只限居民，第二轮 7 月 6–20 日非居民可报，7 月 27 日–8 月 25 日先到先得（2026 年日程）。",
+        "group": "access",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "upland-zones",
+    "sources": [
+      {
+        "label": "IDNR：2026-27 Illinois Digest of Hunting and Trapping Regulations（DNR-ORC-HY26-27；执照和许可价格、季节、限额、各项规定）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "IDNR：2026-27 Hunting & Trapping Season Dates 速查卡（InsertCard）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/InsertCard.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "tundra-swan",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "天鹅在伊利诺伊**受保护**：「All wild swans are protected in Illinois」。IDNR 提醒猎人先分清天鹅和雪雁，号角天鹅（trumpeter swan）在中西部已明显恢复。",
+    "sources": [
+      {
+        "label": "IDNR：2026-27 Illinois Digest of Hunting and Trapping Regulations（DNR-ORC-HY26-27；执照和许可价格、季节、限额、各项规定）",
+        "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/08/HuntTrapDigest.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  }
+]
