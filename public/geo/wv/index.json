@@ -1,0 +1,1589 @@
+{
+  "mapNoteZh": "西弗吉尼亚州共 6 个地图层，边界来自西弗吉尼亚州自然资源局（WVDNR）ArcGIS Online 上的官方 GIS 数据（县界、野生动物管理区 WMA、州立森林、州立公园和国家野生动物保护区图层）和美国地质调查局 PAD-US 4.1 的国家森林联邦土地；WVDNR 只用文字描述的县内分界线（鹿季 Fayette、Greenbrier、Kanawha、Mineral、Raleigh、Wayne 六县，熊火器季 Barbour、Braxton、Clay、Mineral、Monroe、Upshur 六县）用美国人口普查局 TIGER/Line 2025 公开数据沿 WVDNR 写明的公路和河流切开；没有从 PDF 地图或图片描图。县界：55 个县。鹿狩猎县区：49 个整县加六个分界县的东西或南北两部分，共 61 区（Wayne 县的分界线有一段 TIGER 里没有对应的县道，改沿 WV 37 和 WV 152 公路，East Lynn 和 Wayne 镇之间约 40 平方公里可能划错一边）。熊火器季县区：同样 61 区（分界县不同；Barbour 县 US 33 公路以南的一小角按规定归入东部）。限量无角鹿抽签区（2026 年须申请的 Class N / NN，13 区）：Boone、Webster 两县，Fayette 西部、Greenbrier 北部、Kanawha 北部和南部、Raleigh 西部，Camp Creek 州立森林、Daniels Ridge WMA、Greenbrier 州立森林（大部分在 Greenbrier 北部里，两区重叠），Pocahontas 和 Nicholas 县的国家森林，Randolph 县的国家森林和州有土地（国家森林联邦土地加该县的州立森林和 WVDNR 野生动物管理区）。公共狩猎地：WVDNR 的全部 111 个 WMA（包括国家森林里的 14 个 WMA，其边界内夹有私人土地，须经土地主书面许可）、8 个州立森林、有鹿抽签的 4 个州立公园、Canaan Valley 和 Ohio River Islands 国家野生动物保护区（只画西弗吉尼亚境内的岛）。国家森林：Monongahela、George Washington、Jefferson 国家森林的联邦土地按县分成 12 块，区内私人土地不算。没有画：Wilson Cove 鹿研究区（没有官方边界）、城镇弓猎区、其他州立公园（禁猎）、New River Gorge 国家保护区和 Gauley River 国家休闲区（国家公园管理局土地，WVDNR 没有边界图层）。为了加载快做了简化：只删减多余的点，相邻县区共用的边界简化后仍重合，边界最多偏离约 16 米；很窄的河道条和县界缝隙会被省略。边界以 WVDNR 的规定和现场标示为准。",
+  "center": [
+    38.92,
+    -80.18
+  ],
+  "zoom": 7,
+  "layers": [
+    {
+      "layer": "counties",
+      "nameZh": "县界（55 个县：按县的规则，如秋季火鸡季、弓猎专用县、CWD 管控区等）",
+      "file": "counties.geojson",
+      "source": {
+        "label": "WVDNR ArcGIS Online, \"WV County Boundaries\" (West Virginia county boundaries, 1:24,000 scale; 55 counties, field Name)",
+        "url": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/WV_County_Boundaries/FeatureServer/12",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "WVDNR, 2026-2027 West Virginia Hunting and Trapping Regulations Summary (\"JULY 2026 - JUNE 2027 REGULATIONS SUMMARY\"), Turkey 2026 Fall Season (printed page 41: fall season county table)",
+          "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "barbour",
+          "name": "Barbour County"
+        },
+        {
+          "zoneId": "berkeley",
+          "name": "Berkeley County"
+        },
+        {
+          "zoneId": "boone",
+          "name": "Boone County"
+        },
+        {
+          "zoneId": "braxton",
+          "name": "Braxton County"
+        },
+        {
+          "zoneId": "brooke",
+          "name": "Brooke County"
+        },
+        {
+          "zoneId": "cabell",
+          "name": "Cabell County"
+        },
+        {
+          "zoneId": "calhoun",
+          "name": "Calhoun County"
+        },
+        {
+          "zoneId": "clay",
+          "name": "Clay County"
+        },
+        {
+          "zoneId": "doddridge",
+          "name": "Doddridge County"
+        },
+        {
+          "zoneId": "fayette",
+          "name": "Fayette County"
+        },
+        {
+          "zoneId": "gilmer",
+          "name": "Gilmer County"
+        },
+        {
+          "zoneId": "grant",
+          "name": "Grant County"
+        },
+        {
+          "zoneId": "greenbrier",
+          "name": "Greenbrier County"
+        },
+        {
+          "zoneId": "hampshire",
+          "name": "Hampshire County"
+        },
+        {
+          "zoneId": "hancock",
+          "name": "Hancock County"
+        },
+        {
+          "zoneId": "hardy",
+          "name": "Hardy County"
+        },
+        {
+          "zoneId": "harrison",
+          "name": "Harrison County"
+        },
+        {
+          "zoneId": "jackson",
+          "name": "Jackson County"
+        },
+        {
+          "zoneId": "jefferson",
+          "name": "Jefferson County"
+        },
+        {
+          "zoneId": "kanawha",
+          "name": "Kanawha County"
+        },
+        {
+          "zoneId": "lewis",
+          "name": "Lewis County"
+        },
+        {
+          "zoneId": "lincoln",
+          "name": "Lincoln County"
+        },
+        {
+          "zoneId": "logan",
+          "name": "Logan County"
+        },
+        {
+          "zoneId": "marion",
+          "name": "Marion County"
+        },
+        {
+          "zoneId": "marshall",
+          "name": "Marshall County"
+        },
+        {
+          "zoneId": "mason",
+          "name": "Mason County"
+        },
+        {
+          "zoneId": "mcdowell",
+          "name": "McDowell County"
+        },
+        {
+          "zoneId": "mercer",
+          "name": "Mercer County"
+        },
+        {
+          "zoneId": "mineral",
+          "name": "Mineral County"
+        },
+        {
+          "zoneId": "mingo",
+          "name": "Mingo County"
+        },
+        {
+          "zoneId": "monongalia",
+          "name": "Monongalia County"
+        },
+        {
+          "zoneId": "monroe",
+          "name": "Monroe County"
+        },
+        {
+          "zoneId": "morgan",
+          "name": "Morgan County"
+        },
+        {
+          "zoneId": "nicholas",
+          "name": "Nicholas County"
+        },
+        {
+          "zoneId": "ohio",
+          "name": "Ohio County"
+        },
+        {
+          "zoneId": "pendleton",
+          "name": "Pendleton County"
+        },
+        {
+          "zoneId": "pleasants",
+          "name": "Pleasants County"
+        },
+        {
+          "zoneId": "pocahontas",
+          "name": "Pocahontas County"
+        },
+        {
+          "zoneId": "preston",
+          "name": "Preston County"
+        },
+        {
+          "zoneId": "putnam",
+          "name": "Putnam County"
+        },
+        {
+          "zoneId": "raleigh",
+          "name": "Raleigh County"
+        },
+        {
+          "zoneId": "randolph",
+          "name": "Randolph County"
+        },
+        {
+          "zoneId": "ritchie",
+          "name": "Ritchie County"
+        },
+        {
+          "zoneId": "roane",
+          "name": "Roane County"
+        },
+        {
+          "zoneId": "summers",
+          "name": "Summers County"
+        },
+        {
+          "zoneId": "taylor",
+          "name": "Taylor County"
+        },
+        {
+          "zoneId": "tucker",
+          "name": "Tucker County"
+        },
+        {
+          "zoneId": "tyler",
+          "name": "Tyler County"
+        },
+        {
+          "zoneId": "upshur",
+          "name": "Upshur County"
+        },
+        {
+          "zoneId": "wayne",
+          "name": "Wayne County"
+        },
+        {
+          "zoneId": "webster",
+          "name": "Webster County"
+        },
+        {
+          "zoneId": "wetzel",
+          "name": "Wetzel County"
+        },
+        {
+          "zoneId": "wirt",
+          "name": "Wirt County"
+        },
+        {
+          "zoneId": "wood",
+          "name": "Wood County"
+        },
+        {
+          "zoneId": "wyoming",
+          "name": "Wyoming County"
+        }
+      ]
+    },
+    {
+      "layer": "deer-areas",
+      "nameZh": "鹿狩猎县区（55 个县，其中 Fayette、Greenbrier、Kanawha、Mineral、Raleigh、Wayne 六县按 WVDNR 的分界线各分两部分，共 61 区：鹿季和无角鹿规定按县或县的部分）",
+      "file": "deer-areas.geojson",
+      "source": {
+        "label": "WVDNR ArcGIS Online, \"WV County Boundaries\" (West Virginia county boundaries, 1:24,000 scale; 55 counties, field Name)",
+        "url": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/WV_County_Boundaries/FeatureServer/12",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "WVDNR, 2026-2027 West Virginia Hunting and Trapping Regulations Summary (\"JULY 2026 - JUNE 2027 REGULATIONS SUMMARY\"), Deer Split Counties - Maps Descriptions (printed pages 22-23: Fayette, Greenbrier, Kanawha, Mineral, Raleigh and Wayne division lines)",
+          "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "WVDNR, 2026-2027 West Virginia Hunting and Trapping Regulations Summary (\"JULY 2026 - JUNE 2027 REGULATIONS SUMMARY\"), Deer White-tailed Hunting Seasons by county (printed pages 13-15) and Wildlife Management Areas and other Public Lands (pages 16-17)",
+          "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line Shapefiles 2025 (edges, faces and feature names of the split counties; roads and streams named in the WVDNR split-county descriptions)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "barbour",
+          "name": "Barbour County"
+        },
+        {
+          "zoneId": "berkeley",
+          "name": "Berkeley County"
+        },
+        {
+          "zoneId": "boone",
+          "name": "Boone County"
+        },
+        {
+          "zoneId": "braxton",
+          "name": "Braxton County"
+        },
+        {
+          "zoneId": "brooke",
+          "name": "Brooke County"
+        },
+        {
+          "zoneId": "cabell",
+          "name": "Cabell County"
+        },
+        {
+          "zoneId": "calhoun",
+          "name": "Calhoun County"
+        },
+        {
+          "zoneId": "clay",
+          "name": "Clay County"
+        },
+        {
+          "zoneId": "doddridge",
+          "name": "Doddridge County"
+        },
+        {
+          "zoneId": "fayette-east",
+          "name": "Fayette County (East Portion)"
+        },
+        {
+          "zoneId": "fayette-west",
+          "name": "Fayette County (West Portion)"
+        },
+        {
+          "zoneId": "gilmer",
+          "name": "Gilmer County"
+        },
+        {
+          "zoneId": "grant",
+          "name": "Grant County"
+        },
+        {
+          "zoneId": "greenbrier-north",
+          "name": "Greenbrier County (North Portion)"
+        },
+        {
+          "zoneId": "greenbrier-south",
+          "name": "Greenbrier County (South Portion)"
+        },
+        {
+          "zoneId": "hampshire",
+          "name": "Hampshire County"
+        },
+        {
+          "zoneId": "hancock",
+          "name": "Hancock County"
+        },
+        {
+          "zoneId": "hardy",
+          "name": "Hardy County"
+        },
+        {
+          "zoneId": "harrison",
+          "name": "Harrison County"
+        },
+        {
+          "zoneId": "jackson",
+          "name": "Jackson County"
+        },
+        {
+          "zoneId": "jefferson",
+          "name": "Jefferson County"
+        },
+        {
+          "zoneId": "kanawha-north",
+          "name": "Kanawha County (North Portion)"
+        },
+        {
+          "zoneId": "kanawha-south",
+          "name": "Kanawha County (South Portion)"
+        },
+        {
+          "zoneId": "lewis",
+          "name": "Lewis County"
+        },
+        {
+          "zoneId": "lincoln",
+          "name": "Lincoln County"
+        },
+        {
+          "zoneId": "logan",
+          "name": "Logan County"
+        },
+        {
+          "zoneId": "marion",
+          "name": "Marion County"
+        },
+        {
+          "zoneId": "marshall",
+          "name": "Marshall County"
+        },
+        {
+          "zoneId": "mason",
+          "name": "Mason County"
+        },
+        {
+          "zoneId": "mcdowell",
+          "name": "McDowell County"
+        },
+        {
+          "zoneId": "mercer",
+          "name": "Mercer County"
+        },
+        {
+          "zoneId": "mineral-east",
+          "name": "Mineral County (East Portion)"
+        },
+        {
+          "zoneId": "mineral-west",
+          "name": "Mineral County (West Portion)"
+        },
+        {
+          "zoneId": "mingo",
+          "name": "Mingo County"
+        },
+        {
+          "zoneId": "monongalia",
+          "name": "Monongalia County"
+        },
+        {
+          "zoneId": "monroe",
+          "name": "Monroe County"
+        },
+        {
+          "zoneId": "morgan",
+          "name": "Morgan County"
+        },
+        {
+          "zoneId": "nicholas",
+          "name": "Nicholas County"
+        },
+        {
+          "zoneId": "ohio",
+          "name": "Ohio County"
+        },
+        {
+          "zoneId": "pendleton",
+          "name": "Pendleton County"
+        },
+        {
+          "zoneId": "pleasants",
+          "name": "Pleasants County"
+        },
+        {
+          "zoneId": "pocahontas",
+          "name": "Pocahontas County"
+        },
+        {
+          "zoneId": "preston",
+          "name": "Preston County"
+        },
+        {
+          "zoneId": "putnam",
+          "name": "Putnam County"
+        },
+        {
+          "zoneId": "raleigh-east",
+          "name": "Raleigh County (East Portion)"
+        },
+        {
+          "zoneId": "raleigh-west",
+          "name": "Raleigh County (West Portion)"
+        },
+        {
+          "zoneId": "randolph",
+          "name": "Randolph County"
+        },
+        {
+          "zoneId": "ritchie",
+          "name": "Ritchie County"
+        },
+        {
+          "zoneId": "roane",
+          "name": "Roane County"
+        },
+        {
+          "zoneId": "summers",
+          "name": "Summers County"
+        },
+        {
+          "zoneId": "taylor",
+          "name": "Taylor County"
+        },
+        {
+          "zoneId": "tucker",
+          "name": "Tucker County"
+        },
+        {
+          "zoneId": "tyler",
+          "name": "Tyler County"
+        },
+        {
+          "zoneId": "upshur",
+          "name": "Upshur County"
+        },
+        {
+          "zoneId": "wayne-north",
+          "name": "Wayne County (North Portion)"
+        },
+        {
+          "zoneId": "wayne-south",
+          "name": "Wayne County (South Portion)"
+        },
+        {
+          "zoneId": "webster",
+          "name": "Webster County"
+        },
+        {
+          "zoneId": "wetzel",
+          "name": "Wetzel County"
+        },
+        {
+          "zoneId": "wirt",
+          "name": "Wirt County"
+        },
+        {
+          "zoneId": "wood",
+          "name": "Wood County"
+        },
+        {
+          "zoneId": "wyoming",
+          "name": "Wyoming County"
+        }
+      ]
+    },
+    {
+      "layer": "bear-areas",
+      "nameZh": "熊火器季县区（55 个县，其中 Barbour、Braxton、Clay、Mineral、Monroe、Upshur 六县按 WVDNR 的分界线各分两部分，共 61 区：带猎犬 / 不带猎犬的熊季按县或县的部分）",
+      "file": "bear-areas.geojson",
+      "source": {
+        "label": "WVDNR ArcGIS Online, \"WV County Boundaries\" (West Virginia county boundaries, 1:24,000 scale; 55 counties, field Name)",
+        "url": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/WV_County_Boundaries/FeatureServer/12",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "WVDNR, 2026-2027 West Virginia Hunting and Trapping Regulations Summary (\"JULY 2026 - JUNE 2027 REGULATIONS SUMMARY\"), Bear Firearms Season (printed pages 38-39: \"May Hunt Bear Without Dogs\" and \"May Hunt Bear With Or Without Dogs\" county tables)",
+          "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line Shapefiles 2025 (edges, faces and feature names of the split counties; roads and streams named in the WVDNR split-county descriptions)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "barbour-east",
+          "name": "Barbour County (East of Route 92 / south of U.S. Route 33)"
+        },
+        {
+          "zoneId": "barbour-west",
+          "name": "Barbour County (West of Route 92 and Route 250)"
+        },
+        {
+          "zoneId": "berkeley",
+          "name": "Berkeley County"
+        },
+        {
+          "zoneId": "boone",
+          "name": "Boone County"
+        },
+        {
+          "zoneId": "braxton-east",
+          "name": "Braxton County (East of I-79)"
+        },
+        {
+          "zoneId": "braxton-west",
+          "name": "Braxton County (West of I-79)"
+        },
+        {
+          "zoneId": "brooke",
+          "name": "Brooke County"
+        },
+        {
+          "zoneId": "cabell",
+          "name": "Cabell County"
+        },
+        {
+          "zoneId": "calhoun",
+          "name": "Calhoun County"
+        },
+        {
+          "zoneId": "clay-north",
+          "name": "Clay County (North of Elk River)"
+        },
+        {
+          "zoneId": "clay-south",
+          "name": "Clay County (South of Elk River)"
+        },
+        {
+          "zoneId": "doddridge",
+          "name": "Doddridge County"
+        },
+        {
+          "zoneId": "fayette",
+          "name": "Fayette County"
+        },
+        {
+          "zoneId": "gilmer",
+          "name": "Gilmer County"
+        },
+        {
+          "zoneId": "grant",
+          "name": "Grant County"
+        },
+        {
+          "zoneId": "greenbrier",
+          "name": "Greenbrier County"
+        },
+        {
+          "zoneId": "hampshire",
+          "name": "Hampshire County"
+        },
+        {
+          "zoneId": "hancock",
+          "name": "Hancock County"
+        },
+        {
+          "zoneId": "hardy",
+          "name": "Hardy County"
+        },
+        {
+          "zoneId": "harrison",
+          "name": "Harrison County"
+        },
+        {
+          "zoneId": "jackson",
+          "name": "Jackson County"
+        },
+        {
+          "zoneId": "jefferson",
+          "name": "Jefferson County"
+        },
+        {
+          "zoneId": "kanawha",
+          "name": "Kanawha County"
+        },
+        {
+          "zoneId": "lewis",
+          "name": "Lewis County"
+        },
+        {
+          "zoneId": "lincoln",
+          "name": "Lincoln County"
+        },
+        {
+          "zoneId": "logan",
+          "name": "Logan County"
+        },
+        {
+          "zoneId": "marion",
+          "name": "Marion County"
+        },
+        {
+          "zoneId": "marshall",
+          "name": "Marshall County"
+        },
+        {
+          "zoneId": "mason",
+          "name": "Mason County"
+        },
+        {
+          "zoneId": "mcdowell",
+          "name": "McDowell County"
+        },
+        {
+          "zoneId": "mercer",
+          "name": "Mercer County"
+        },
+        {
+          "zoneId": "mineral-east-of-new-creek",
+          "name": "Mineral County (East of New Creek)"
+        },
+        {
+          "zoneId": "mineral-west-of-new-creek",
+          "name": "Mineral County (West of New Creek)"
+        },
+        {
+          "zoneId": "mingo",
+          "name": "Mingo County"
+        },
+        {
+          "zoneId": "monongalia",
+          "name": "Monongalia County"
+        },
+        {
+          "zoneId": "monroe-east",
+          "name": "Monroe County (East of Route 219)"
+        },
+        {
+          "zoneId": "monroe-west",
+          "name": "Monroe County (West of Route 219)"
+        },
+        {
+          "zoneId": "morgan",
+          "name": "Morgan County"
+        },
+        {
+          "zoneId": "nicholas",
+          "name": "Nicholas County"
+        },
+        {
+          "zoneId": "ohio",
+          "name": "Ohio County"
+        },
+        {
+          "zoneId": "pendleton",
+          "name": "Pendleton County"
+        },
+        {
+          "zoneId": "pleasants",
+          "name": "Pleasants County"
+        },
+        {
+          "zoneId": "pocahontas",
+          "name": "Pocahontas County"
+        },
+        {
+          "zoneId": "preston",
+          "name": "Preston County"
+        },
+        {
+          "zoneId": "putnam",
+          "name": "Putnam County"
+        },
+        {
+          "zoneId": "raleigh",
+          "name": "Raleigh County"
+        },
+        {
+          "zoneId": "randolph",
+          "name": "Randolph County"
+        },
+        {
+          "zoneId": "ritchie",
+          "name": "Ritchie County"
+        },
+        {
+          "zoneId": "roane",
+          "name": "Roane County"
+        },
+        {
+          "zoneId": "summers",
+          "name": "Summers County"
+        },
+        {
+          "zoneId": "taylor",
+          "name": "Taylor County"
+        },
+        {
+          "zoneId": "tucker",
+          "name": "Tucker County"
+        },
+        {
+          "zoneId": "tyler",
+          "name": "Tyler County"
+        },
+        {
+          "zoneId": "upshur-east",
+          "name": "Upshur County (East of Route 20)"
+        },
+        {
+          "zoneId": "upshur-west",
+          "name": "Upshur County (West of Route 20)"
+        },
+        {
+          "zoneId": "wayne",
+          "name": "Wayne County"
+        },
+        {
+          "zoneId": "webster",
+          "name": "Webster County"
+        },
+        {
+          "zoneId": "wetzel",
+          "name": "Wetzel County"
+        },
+        {
+          "zoneId": "wirt",
+          "name": "Wirt County"
+        },
+        {
+          "zoneId": "wood",
+          "name": "Wood County"
+        },
+        {
+          "zoneId": "wyoming",
+          "name": "Wyoming County"
+        }
+      ]
+    },
+    {
+      "layer": "antlerless-areas",
+      "nameZh": "限量无角鹿抽签区（2026 年 Class N / NN 须申请的 13 个区：6 个县或县的部分和 6 处公共土地）",
+      "file": "antlerless-areas.geojson",
+      "source": {
+        "label": "WVDNR, 2026-2027 West Virginia Hunting and Trapping Regulations Summary (\"JULY 2026 - JUNE 2027 REGULATIONS SUMMARY\"), Deer Antlerless Firearms Season table (printed page 18: \"Counties or parts thereof, State Forests and Wildlife Management Areas open to Limited Resident Class N or Nonresident Class NN (Must Apply)\")",
+        "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "WVDNR ArcGIS Online, \"WV County Boundaries\" (West Virginia county boundaries, 1:24,000 scale; 55 counties, field Name)",
+          "url": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/WV_County_Boundaries/FeatureServer/12",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "WVDNR, 2026-2027 West Virginia Hunting and Trapping Regulations Summary (\"JULY 2026 - JUNE 2027 REGULATIONS SUMMARY\"), Deer Split Counties - Maps Descriptions (printed pages 22-23: Fayette, Greenbrier, Kanawha, Mineral, Raleigh and Wayne division lines)",
+          "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line Shapefiles 2025 (edges, faces and feature names of the split counties; roads and streams named in the WVDNR split-county descriptions)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "WVDNR ArcGIS Online, \"West Virginia State Forests\" (8 state forests; field Name)",
+          "url": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_State_Forests/FeatureServer/16",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "WVDNR ArcGIS Online, \"West Virginia Wildlife Management Areas\" (WMA property boundaries incl. the national forest WMAs, AreaType WMA / NFWMA; field Name)",
+          "url": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Wildlife_Management_Areas/FeatureServer/14",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "USGS Protected Areas Database of the United States (PAD-US) 4.1, public feature service \"Manager Name\" (fee ownership; Mang_Name USFS, Unit_Nm Monongahela / George Washington / Jefferson National Forest, State_Nm WV)",
+          "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "boone",
+          "name": "Boone County"
+        },
+        {
+          "zoneId": "camp-creek-state-forest",
+          "name": "Camp Creek State Forest (Mercer Co.)"
+        },
+        {
+          "zoneId": "daniels-ridge-wma",
+          "name": "Daniels Ridge WMA (Monroe Co.)"
+        },
+        {
+          "zoneId": "fayette-west",
+          "name": "Fayette County (West Portion)"
+        },
+        {
+          "zoneId": "greenbrier-north",
+          "name": "Greenbrier County (North Portion)"
+        },
+        {
+          "zoneId": "greenbrier-state-forest",
+          "name": "Greenbrier State Forest (Greenbrier Co.)"
+        },
+        {
+          "zoneId": "kanawha-north",
+          "name": "Kanawha County (North Portion)"
+        },
+        {
+          "zoneId": "kanawha-south",
+          "name": "Kanawha County (South Portion)"
+        },
+        {
+          "zoneId": "national-forest-and-state-land-randolph",
+          "name": "National Forest and State Land (Randolph Co.)"
+        },
+        {
+          "zoneId": "national-forest-nicholas",
+          "name": "National Forest (Nicholas Co.)"
+        },
+        {
+          "zoneId": "national-forest-pocahontas",
+          "name": "National Forest (Pocahontas Co.)"
+        },
+        {
+          "zoneId": "raleigh-west",
+          "name": "Raleigh County (West Portion)"
+        },
+        {
+          "zoneId": "webster",
+          "name": "Webster County"
+        }
+      ]
+    },
+    {
+      "layer": "wmas",
+      "nameZh": "公共狩猎地（WVDNR 的野生动物管理区 WMA，包括国家森林里的 WMA、州立森林、有鹿抽签的 4 个州立公园、国家野生动物保护区）",
+      "file": "wmas.geojson",
+      "source": {
+        "label": "WVDNR ArcGIS Online, \"West Virginia Wildlife Management Areas\" (WMA property boundaries incl. the national forest WMAs, AreaType WMA / NFWMA; field Name)",
+        "url": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_Wildlife_Management_Areas/FeatureServer/14",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "WVDNR ArcGIS Online, \"West Virginia State Forests\" (8 state forests; field Name)",
+          "url": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_State_Forests/FeatureServer/16",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "WVDNR ArcGIS Online, \"West Virginia State Parks\" (state park boundaries; field Unit_Nm)",
+          "url": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_State_Parks/FeatureServer/18",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "WVDNR ArcGIS Online, \"West Virginia USFWS National Wildlife Refuges\" (Canaan Valley and Ohio River Islands NWR units; field Unit_Nm)",
+          "url": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_USFWS_National_Wildlife_Refuges/FeatureServer/20",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "WVDNR, 2026-2027 West Virginia Hunting and Trapping Regulations Summary (\"JULY 2026 - JUNE 2027 REGULATIONS SUMMARY\"), Wildlife Management Areas and Forests (printed page 48: District 1-6 WMAs, State Forests, National Forests - Monongahela, George Washington and Jefferson WMAs)",
+          "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "WVDNR, 2026-2027 West Virginia Hunting and Trapping Regulations Summary (\"JULY 2026 - JUNE 2027 REGULATIONS SUMMARY\"), Deer White-tailed Hunting Seasons by county (printed pages 13-15) and Wildlife Management Areas and other Public Lands (pages 16-17)",
+          "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "WVDNR, 2026-2027 West Virginia Hunting and Trapping Regulations Summary (\"JULY 2026 - JUNE 2027 REGULATIONS SUMMARY\"), State Park Deer Seasons (printed page 9: Beech Fork State Park, Pipestem Resort State Park, Stonewall Resort State Park, Twin Falls Resort State Park; \"Lottery applications are accepted at WVhunt.com, beginning on July 15\")",
+          "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "WVDNR, 2026-2027 West Virginia Hunting and Trapping Regulations Summary (\"JULY 2026 - JUNE 2027 REGULATIONS SUMMARY\"), Bear General Regulations, Special Season Tomblin WMA (printed page 34)",
+          "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "allegheny-wma",
+          "name": "Allegheny WMA"
+        },
+        {
+          "zoneId": "amherst-plymouth-wma",
+          "name": "Amherst/Plymouth WMA"
+        },
+        {
+          "zoneId": "anawalt-lake-wma",
+          "name": "Anawalt Lake WMA"
+        },
+        {
+          "zoneId": "bear-rock-lakes-wma",
+          "name": "Bear Rock Lakes WMA"
+        },
+        {
+          "zoneId": "beaver-dam-wma",
+          "name": "Beaver Dam WMA"
+        },
+        {
+          "zoneId": "becky-creek-wma",
+          "name": "Becky Creek WMA"
+        },
+        {
+          "zoneId": "beech-fork-lake-wma",
+          "name": "Beech Fork Lake WMA"
+        },
+        {
+          "zoneId": "beech-fork-state-park",
+          "name": "Beech Fork State Park"
+        },
+        {
+          "zoneId": "beury-mountain-wma",
+          "name": "Beury Mountain WMA"
+        },
+        {
+          "zoneId": "big-ditch-wma",
+          "name": "Big Ditch WMA"
+        },
+        {
+          "zoneId": "big-south-wma",
+          "name": "Big South WMA"
+        },
+        {
+          "zoneId": "big-ugly-wma",
+          "name": "Big Ugly WMA"
+        },
+        {
+          "zoneId": "blackwater-wma",
+          "name": "Blackwater WMA"
+        },
+        {
+          "zoneId": "bluestone-lake-wma",
+          "name": "Bluestone Lake WMA"
+        },
+        {
+          "zoneId": "bright-mccausland-homestead-wma",
+          "name": "Bright McCausland Homestead WMA"
+        },
+        {
+          "zoneId": "buffalo-run-wma",
+          "name": "Buffalo Run WMA"
+        },
+        {
+          "zoneId": "burches-run-wma",
+          "name": "Burches Run WMA"
+        },
+        {
+          "zoneId": "burning-springs-wma",
+          "name": "Burning Springs WMA"
+        },
+        {
+          "zoneId": "burnsville-lake-wma",
+          "name": "Burnsville Lake WMA"
+        },
+        {
+          "zoneId": "cabwaylingo-state-forest",
+          "name": "Cabwaylingo State Forest"
+        },
+        {
+          "zoneId": "calvin-price-state-forest",
+          "name": "Calvin Price State Forest"
+        },
+        {
+          "zoneId": "camp-creek-state-forest",
+          "name": "Camp Creek State Forest"
+        },
+        {
+          "zoneId": "canaan-valley-nwr",
+          "name": "Canaan Valley NWR"
+        },
+        {
+          "zoneId": "castlemans-run-lake-wma",
+          "name": "Castlemans Run Lake WMA"
+        },
+        {
+          "zoneId": "cecil-h-underwood-wma",
+          "name": "Cecil H. Underwood WMA"
+        },
+        {
+          "zoneId": "center-branch-wma",
+          "name": "Center Branch WMA"
+        },
+        {
+          "zoneId": "cheat-canyon-wma",
+          "name": "Cheat Canyon WMA"
+        },
+        {
+          "zoneId": "cheat-wma",
+          "name": "Cheat WMA"
+        },
+        {
+          "zoneId": "chief-cornstalk-wma",
+          "name": "Chief Cornstalk WMA"
+        },
+        {
+          "zoneId": "chief-logan-wma",
+          "name": "Chief Logan WMA"
+        },
+        {
+          "zoneId": "conaway-run-lake-wma",
+          "name": "Conaway Run Lake WMA"
+        },
+        {
+          "zoneId": "coopers-rock-state-forest",
+          "name": "Coopers Rock State Forest"
+        },
+        {
+          "zoneId": "cove-creek-wma",
+          "name": "Cove Creek WMA"
+        },
+        {
+          "zoneId": "cranberry-wma",
+          "name": "Cranberry WMA"
+        },
+        {
+          "zoneId": "cross-creek-wma",
+          "name": "Cross Creek WMA"
+        },
+        {
+          "zoneId": "daniels-ridge-wma",
+          "name": "Daniels Ridge WMA"
+        },
+        {
+          "zoneId": "dents-run-wma",
+          "name": "Dents Run WMA"
+        },
+        {
+          "zoneId": "dunkard-fork-wma",
+          "name": "Dunkard Fork WMA"
+        },
+        {
+          "zoneId": "east-lynn-lake-wma",
+          "name": "East Lynn Lake WMA"
+        },
+        {
+          "zoneId": "edwards-run-wma",
+          "name": "Edwards Run WMA"
+        },
+        {
+          "zoneId": "elk-fork-lake-wma",
+          "name": "Elk Fork Lake WMA"
+        },
+        {
+          "zoneId": "elk-river-wma",
+          "name": "Elk River WMA"
+        },
+        {
+          "zoneId": "fairfax-pond-rehe-wma",
+          "name": "Fairfax Pond-Rehe WMA"
+        },
+        {
+          "zoneId": "federal-ridge-wma",
+          "name": "Federal Ridge WMA"
+        },
+        {
+          "zoneId": "fort-mill-ridge-wma",
+          "name": "Fort Mill Ridge WMA"
+        },
+        {
+          "zoneId": "fox-forest-wma",
+          "name": "Fox Forest WMA"
+        },
+        {
+          "zoneId": "frozen-camp-wma",
+          "name": "Frozen Camp WMA"
+        },
+        {
+          "zoneId": "green-bottom-wma",
+          "name": "Green Bottom WMA"
+        },
+        {
+          "zoneId": "greenbrier-state-forest",
+          "name": "Greenbrier State Forest"
+        },
+        {
+          "zoneId": "handley-wma",
+          "name": "Handley WMA"
+        },
+        {
+          "zoneId": "hilbert-wma",
+          "name": "Hilbert WMA"
+        },
+        {
+          "zoneId": "hillcrest-wma",
+          "name": "Hillcrest WMA"
+        },
+        {
+          "zoneId": "horse-creek-lake-wma",
+          "name": "Horse Creek Lake WMA"
+        },
+        {
+          "zoneId": "hughes-river-wma",
+          "name": "Hughes River WMA"
+        },
+        {
+          "zoneId": "huttonsville-state-farm-wma",
+          "name": "Huttonsville State Farm WMA"
+        },
+        {
+          "zoneId": "kanawha-state-forest",
+          "name": "Kanawha State Forest"
+        },
+        {
+          "zoneId": "kumbrabow-state-forest",
+          "name": "Kumbrabow State Forest"
+        },
+        {
+          "zoneId": "lantz-farm-and-nature-preserve",
+          "name": "Lantz Farm and Nature Preserve WMA"
+        },
+        {
+          "zoneId": "laurel-lake-wma",
+          "name": "Laurel Lake WMA"
+        },
+        {
+          "zoneId": "lewis-wetzel-wma",
+          "name": "Lewis Wetzel WMA"
+        },
+        {
+          "zoneId": "little-canaan-wma",
+          "name": "Little Canaan WMA"
+        },
+        {
+          "zoneId": "little-coal-river-wma",
+          "name": "Little Coal River WMA"
+        },
+        {
+          "zoneId": "little-indian-creek-wma",
+          "name": "Little Indian Creek WMA"
+        },
+        {
+          "zoneId": "little-kanawha-river-wma",
+          "name": "Little Kanawha River WMA"
+        },
+        {
+          "zoneId": "little-river-wma",
+          "name": "Little River WMA"
+        },
+        {
+          "zoneId": "lost-river-wma",
+          "name": "Lost River WMA"
+        },
+        {
+          "zoneId": "lynn-camp-wma",
+          "name": "Lynn Camp WMA"
+        },
+        {
+          "zoneId": "mcclintic-wma",
+          "name": "McClintic WMA"
+        },
+        {
+          "zoneId": "meadow-river-wma",
+          "name": "Meadow River WMA"
+        },
+        {
+          "zoneId": "mill-creek-wma",
+          "name": "Mill Creek WMA"
+        },
+        {
+          "zoneId": "moncove-lake-wma",
+          "name": "Moncove Lake WMA"
+        },
+        {
+          "zoneId": "nathaniel-mountain-wma",
+          "name": "Nathaniel Mountain WMA"
+        },
+        {
+          "zoneId": "neola-wma",
+          "name": "Neola WMA"
+        },
+        {
+          "zoneId": "obrien-lake-wma",
+          "name": "O'Brien Lake WMA"
+        },
+        {
+          "zoneId": "ohio-river-islands-nwr",
+          "name": "Ohio River Islands NWR"
+        },
+        {
+          "zoneId": "otter-creek-wma",
+          "name": "Otter Creek WMA"
+        },
+        {
+          "zoneId": "panther-wma",
+          "name": "Panther WMA"
+        },
+        {
+          "zoneId": "pedlar-wma",
+          "name": "Pedlar WMA"
+        },
+        {
+          "zoneId": "pipestem-resort-state-park",
+          "name": "Pipestem Resort State Park"
+        },
+        {
+          "zoneId": "pleasant-creek-wma",
+          "name": "Pleasant Creek WMA"
+        },
+        {
+          "zoneId": "plum-orchard-lake-wma",
+          "name": "Plum Orchard Lake WMA"
+        },
+        {
+          "zoneId": "potomac-wma",
+          "name": "Potomac WMA"
+        },
+        {
+          "zoneId": "potts-creek-wma",
+          "name": "Potts Creek WMA"
+        },
+        {
+          "zoneId": "pruntytown-state-farm-wma",
+          "name": "Pruntytown State Farm WMA"
+        },
+        {
+          "zoneId": "rd-bailey-lake-wma",
+          "name": "R.D. Bailey Lake WMA"
+        },
+        {
+          "zoneId": "rimel-wma",
+          "name": "Rimel WMA"
+        },
+        {
+          "zoneId": "ritchie-mines-wma",
+          "name": "Ritchie Mines WMA"
+        },
+        {
+          "zoneId": "rollins-lake-wma",
+          "name": "Rollins Lake WMA"
+        },
+        {
+          "zoneId": "sand-hill-wma",
+          "name": "Sand Hill WMA"
+        },
+        {
+          "zoneId": "sandy-creek-wma",
+          "name": "Sandy Creek WMA"
+        },
+        {
+          "zoneId": "seneca-state-forest",
+          "name": "Seneca State Forest"
+        },
+        {
+          "zoneId": "shannondale-springs-wma",
+          "name": "Shannondale Springs WMA"
+        },
+        {
+          "zoneId": "shenandoah-wma",
+          "name": "Shenandoah WMA"
+        },
+        {
+          "zoneId": "short-mountain-wma",
+          "name": "Short Mountain WMA"
+        },
+        {
+          "zoneId": "sideling-hill-wma",
+          "name": "Sideling Hill WMA"
+        },
+        {
+          "zoneId": "slatyfork-wma",
+          "name": "Slatyfork WMA"
+        },
+        {
+          "zoneId": "sleepy-creek-wma",
+          "name": "Sleepy Creek WMA"
+        },
+        {
+          "zoneId": "smoke-camp-wma",
+          "name": "Smoke Camp WMA"
+        },
+        {
+          "zoneId": "snake-hill-wma",
+          "name": "Snake Hill WMA"
+        },
+        {
+          "zoneId": "south-branch-wma",
+          "name": "South Branch WMA"
+        },
+        {
+          "zoneId": "stonecoal-lake-wma",
+          "name": "Stonecoal Lake WMA"
+        },
+        {
+          "zoneId": "stonewall-jackson-lake-wma",
+          "name": "Stonewall Jackson Lake WMA"
+        },
+        {
+          "zoneId": "stonewall-resort-state-park",
+          "name": "Stonewall Resort State Park"
+        },
+        {
+          "zoneId": "stumptown-wma",
+          "name": "Stumptown WMA"
+        },
+        {
+          "zoneId": "summersville-lake-wma",
+          "name": "Summersville Lake WMA"
+        },
+        {
+          "zoneId": "tate-lohr-wma",
+          "name": "Tate Lohr WMA"
+        },
+        {
+          "zoneId": "tea-creek-wma",
+          "name": "Tea Creek WMA"
+        },
+        {
+          "zoneId": "teter-creek-lake-wma",
+          "name": "Teter Creek Lake WMA"
+        },
+        {
+          "zoneId": "the-jug-wma",
+          "name": "The Jug WMA"
+        },
+        {
+          "zoneId": "thorn-creek-wma",
+          "name": "Thorn Creek WMA"
+        },
+        {
+          "zoneId": "toll-gate-wma",
+          "name": "Toll Gate WMA"
+        },
+        {
+          "zoneId": "tomblin-wma",
+          "name": "Tomblin WMA"
+        },
+        {
+          "zoneId": "tug-fork-wma",
+          "name": "Tug Fork WMA"
+        },
+        {
+          "zoneId": "turkey-run-lake-wma",
+          "name": "Turkey Run Lake WMA"
+        },
+        {
+          "zoneId": "twin-falls-resort-state-park",
+          "name": "Twin Falls Resort State Park"
+        },
+        {
+          "zoneId": "upper-deckers-creek-wma",
+          "name": "Upper Deckers Creek WMA"
+        },
+        {
+          "zoneId": "upper-mud-river-wma",
+          "name": "Upper Mud River WMA"
+        },
+        {
+          "zoneId": "valley-bend-wetlands-wma",
+          "name": "Valley Bend Wetlands WMA"
+        },
+        {
+          "zoneId": "walker-creek-wma",
+          "name": "Walker Creek WMA"
+        },
+        {
+          "zoneId": "wallback-wma",
+          "name": "Wallback WMA"
+        },
+        {
+          "zoneId": "warden-lake-wma",
+          "name": "Warden Lake WMA"
+        },
+        {
+          "zoneId": "wardensville-wma",
+          "name": "Wardensville WMA"
+        },
+        {
+          "zoneId": "white-horse-mountain-wma",
+          "name": "White Horse Mountain WMA"
+        },
+        {
+          "zoneId": "widmeyer-wma",
+          "name": "Widmeyer WMA"
+        },
+        {
+          "zoneId": "woodrum-lake-wma",
+          "name": "Woodrum Lake WMA"
+        }
+      ]
+    },
+    {
+      "layer": "national-forests",
+      "nameZh": "国家森林土地（Monongahela、George Washington、Jefferson 国家森林的联邦土地，按县分块）",
+      "file": "national-forests.geojson",
+      "source": {
+        "label": "USGS Protected Areas Database of the United States (PAD-US) 4.1, public feature service \"Manager Name\" (fee ownership; Mang_Name USFS, Unit_Nm Monongahela / George Washington / Jefferson National Forest, State_Nm WV)",
+        "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "WVDNR ArcGIS Online, \"WV County Boundaries\" (West Virginia county boundaries, 1:24,000 scale; 55 counties, field Name)",
+          "url": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/WV_County_Boundaries/FeatureServer/12",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "WVDNR, 2026-2027 West Virginia Hunting and Trapping Regulations Summary (\"JULY 2026 - JUNE 2027 REGULATIONS SUMMARY\"), Deer White-tailed Hunting Seasons by county (printed pages 13-15) and Wildlife Management Areas and other Public Lands (pages 16-17)",
+          "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "national-forest-grant",
+          "name": "National Forest in Grant County (Monongahela National Forest)"
+        },
+        {
+          "zoneId": "national-forest-greenbrier",
+          "name": "National Forest in Greenbrier County (Monongahela National Forest)"
+        },
+        {
+          "zoneId": "national-forest-hampshire",
+          "name": "National Forest in Hampshire County (George Washington National Forest)"
+        },
+        {
+          "zoneId": "national-forest-hardy",
+          "name": "National Forest in Hardy County (George Washington National Forest)"
+        },
+        {
+          "zoneId": "national-forest-monroe",
+          "name": "National Forest in Monroe County (Jefferson and George Washington national forests)"
+        },
+        {
+          "zoneId": "national-forest-nicholas",
+          "name": "National Forest in Nicholas County (Monongahela National Forest)"
+        },
+        {
+          "zoneId": "national-forest-pendleton",
+          "name": "National Forest in Pendleton County (Monongahela and George Washington national forests)"
+        },
+        {
+          "zoneId": "national-forest-pocahontas",
+          "name": "National Forest in Pocahontas County (Monongahela National Forest)"
+        },
+        {
+          "zoneId": "national-forest-preston",
+          "name": "National Forest in Preston County (Monongahela National Forest)"
+        },
+        {
+          "zoneId": "national-forest-randolph",
+          "name": "National Forest in Randolph County (Monongahela National Forest)"
+        },
+        {
+          "zoneId": "national-forest-tucker",
+          "name": "National Forest in Tucker County (Monongahela National Forest)"
+        },
+        {
+          "zoneId": "national-forest-webster",
+          "name": "National Forest in Webster County (Monongahela National Forest)"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "wmas",
+      "nameZh": "没有官方边界的特别鹿狩猎区",
+      "source": {
+        "label": "WVDNR, 2026-2027 West Virginia Hunting and Trapping Regulations Summary (\"JULY 2026 - JUNE 2027 REGULATIONS SUMMARY\"), Deer Buck Firearms Season, Special Seasons and Restrictions (\"Wilson Cove Deer Study Area, located in Hardy County on the George Washington National Forest\"; printed page 29)",
+        "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "USGS Protected Areas Database of the United States (PAD-US) 4.1, public feature service \"Manager Name\" (fee ownership; Mang_Name USFS, Unit_Nm Monongahela / George Washington / Jefferson National Forest, State_Nm WV)",
+          "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "wilson-cove-deer-study-area",
+          "reason": "\"Wilson Cove Deer Study Area, located in Hardy County on the George Washington National Forest, will have a special antlered deer muzzleloader season November 23-December 6, 2026\" (not open to the traditional buck firearms season); WVDNR and the national forest publish no boundary in their open GIS services (no tracing); use `national-forests` [\"national-forest-hardy\"] or `counties` [\"hardy\"]"
+        }
+      ]
+    },
+    {
+      "layer": "wmas",
+      "nameZh": "城镇弓猎区",
+      "source": {
+        "label": "WVDNR, 2026-2027 West Virginia Hunting and Trapping Regulations Summary (\"JULY 2026 - JUNE 2027 REGULATIONS SUMMARY\"), Deer Archery and Crossbow Seasons, Special Seasons and Restrictions, Urban Deer/Bear Archery/Crossbow Split Season (printed page 25: \"available between Sept. 5-Dec. 31, 2026, and Jan. 11-31, 2027, to incorporated cities, towns, villages and incorporated homeowner associations\")",
+        "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "urban-archery-areas",
+          "reason": "Urban Deer/Bear Archery/Crossbow Split Season areas = the participating incorporated cities, towns, villages and incorporated homeowner associations; WVDNR publishes no list or boundary layer; no zoneIds"
+        }
+      ]
+    },
+    {
+      "layer": "wmas",
+      "nameZh": "其他州立公园（禁猎）",
+      "source": {
+        "label": "WVDNR, 2026-2027 West Virginia Hunting and Trapping Regulations Summary (\"JULY 2026 - JUNE 2027 REGULATIONS SUMMARY\"), General Regulations, Prohibitions (\"It is illegal to: hunt in state parks (except as otherwise designated), in safety zones in state forests or wildlife management areas and in Harpers Ferry National Historical Park\")",
+        "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "WVDNR ArcGIS Online, \"West Virginia State Parks\" (state park boundaries; field Unit_Nm)",
+          "url": "https://services9.arcgis.com/SQbkdxLkuQJuLGtx/arcgis/rest/services/West_Virginia_State_Parks/FeatureServer/18",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "hunting is illegal in state parks \"except as otherwise designated\": only the four state parks with 2026 deer lottery hunts are drawn (`beech-fork-state-park`, `pipestem-resort-state-park`, `stonewall-resort-state-park`, `twin-falls-resort-state-park`); the other parks of the WVDNR state park layer are not drawn"
+        }
+      ]
+    },
+    {
+      "layer": "federal-areas",
+      "nameZh": "国家公园管理局的土地（New River Gorge 国家保护区、Gauley River 国家休闲区）",
+      "source": {
+        "label": "WVDNR, 2026-2027 West Virginia Hunting and Trapping Regulations Summary (\"JULY 2026 - JUNE 2027 REGULATIONS SUMMARY\"), National Park Service Lands (\"Hunting is permitted on New River Gorge National Preserve, but is prohibited on New River Gorge National Park\"; trapping \"is permitted on Gauley River National Recreation Area\")",
+        "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "new-river-gorge-national-preserve",
+          "reason": "hunting is permitted on New River Gorge National Preserve and prohibited on New River Gorge National Park; WVDNR has no layer for the preserve / park boundary (not drawn, no tracing); use `counties` [\"fayette\", \"raleigh\", \"summers\"] or no zoneIds"
+        },
+        {
+          "zoneId": "gauley-river-national-recreation-area",
+          "reason": "Gauley River National Recreation Area (National Park Service; hunting under WVDNR rules, trapping permitted); no WVDNR boundary layer; use `counties` [\"fayette\", \"nicholas\"] or no zoneIds"
+        }
+      ]
+    }
+  ]
+}

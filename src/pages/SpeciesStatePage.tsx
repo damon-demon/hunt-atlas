@@ -18,6 +18,13 @@ import { geometryCenter, useGeoLayers, type ZoneProps } from '../lib/useGeo';
 
 const BTYPES: BusinessType[] = ['guide', 'taxidermist', 'butcher'];
 
+/** Fee lists with long notes get two columns' width; very long ones (WV quotes every stamp rule) the whole row. */
+function feeClass(fees: { noteZh?: string }[]): string {
+  const chars = fees.reduce((n, f) => n + (f.noteZh?.length ?? 0), 0);
+  if (chars > 1700) return 'ss-fees full';
+  return fees.length > 3 || chars > 300 ? 'ss-fees wide' : 'ss-fees';
+}
+
 export function SpeciesStatePage() {
   const { id = '', state: rawState = '' } = useParams();
   const code = rawState.toUpperCase();
@@ -139,7 +146,7 @@ export function SpeciesStatePage() {
             </div>
           )}
           {ss.tagFees && ss.tagFees.length > 0 && (
-            <div className={ss.tagFees.length > 3 || ss.tagFees.reduce((n, f) => n + (f.noteZh?.length ?? 0), 0) > 300 ? 'ss-fees wide' : 'ss-fees'}>
+            <div className={feeClass(ss.tagFees)}>
               <h2>标签与费用</h2>
               <table className="fees">
                 <thead><tr><th>项目</th><th className="n">居民</th><th className="n">外州</th></tr></thead>

@@ -53,8 +53,8 @@ interface Props {
 /**
  * Layers are merged into one collection, so a later layer (e.g. counties) can cover the
  * selected zone; restyling doesn't reorder paths, so raise it explicitly. Lives inside
- * MapContainer (which mounts its children a render late), after the GeoJSON and keyed like
- * it, so it runs after every (re-)add of the layer.
+ * MapContainer (which mounts its children a render late), after the GeoJSON and keyed off the
+ * same layer key (prefixed, as sibling keys must differ), so it runs after every (re-)add of the layer.
  */
 function RaiseSelected({ geo, selected }: { geo: RefObject<L.GeoJSON | null>; selected?: string }) {
   useEffect(() => {
@@ -144,7 +144,7 @@ export function ZoneMap({ center, zoom, zones, scoreByZone, activeZones, selecte
           </Popup>
         </Marker>
       ))}
-      <RaiseSelected key={layerKey} geo={geoRef} selected={selectedZone} />
+      <RaiseSelected key={`raise:${layerKey}`} geo={geoRef} selected={selectedZone} />
       <FitTo data={zones} selected={selectedZone} />
     </MapContainer>
   );

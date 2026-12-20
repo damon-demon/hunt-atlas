@@ -767,6 +767,13 @@ main {
   .ss-summary .ss-fees.wide {
     grid-column: span 2;
   }
+  /* Very long fee lists: how-to and seasons share the first row, fees take the whole second row. */
+  .ss-summary:has(> .ss-fees.full) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ss-summary .ss-fees.full {
+    grid-column: 1 / -1;
+  }
 }
 .bag-md p,
 .bag-md ul {

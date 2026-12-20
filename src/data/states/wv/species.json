@@ -1,0 +1,460 @@
+[
+  {
+    "speciesId": "whitetail-deer",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "白尾鹿遍布全州，**直接买执照和印花、不抽签**（只有 13 个限量无角鹿区和州立公园鹿猎要抽）：非居民 Class E $119 + CS/LE $13 = **$132** 就能在公鹿枪猎季（11 月 23 日–12 月 6 日）打 1 头公鹿；弓弩季（9 月 26 日–12 月 31 日）加 UU $32，前装枪季（12 月 14–20 日）加 VV $32，无角鹿每头加 NN $27（全州最多 3 头），追加公鹿 RRG $43、追加弓弩 RRB $37。Logan、McDowell、Mingo、Wyoming 四县只准弓猎。**限量无角鹿 Class N / NN**（13 个区共 2,800 张）7 月 15 日–9 月 4 日在 WVhunt.com 报名，纯随机、居民非居民同池。东部 8 县是 CWD 管控区（禁止诱饵、限制胴体外运）；外州带回的鹿也要剔骨。鹿枪猎和前装枪季开放的县要穿 400 平方英寸橙色。打到后 72 小时内 GameCheck。",
+    "seasonsZh": "2026–27 年（按县或县的部分，详见规则摘要第 13–18 页）：\n- **弓弩**：9 月 26 日–12 月 31 日（全州）\n- **青少年 / Class Q / Class XS**：10 月 17–18 日、12 月 26–27 日\n- **无角鹿枪猎**（开放的县）：10 月 22–25 日、11 月 23 日–12 月 6 日、12 月 10–13 日、12 月 28–31 日\n- **公鹿枪猎**：11 月 23 日–12 月 6 日（Logan、McDowell、Mingo、Wyoming 不开）\n- **前装枪**：12 月 14–20 日\n- **Mountaineer Heritage**：2027 年 1 月 14–17 日（侧锁 / 燧发前装枪、长弓和反曲弓，要 2027 年执照）\n- 城镇弓弩季：9 月 5 日–12 月 31 日、2027 年 1 月 11–31 日（参加的城镇和业主协会）",
+    "bagLimitZh": "- 带角鹿：各季合计每年 2 头（至少一头在 CWD 管控区打的可以 3 头）\n- 弓弩季 3 头（基础执照 1 + RB / RRB 2，其中 1 头无角）\n- 公鹿枪猎 1 + RG / RRG 1；前装枪 1 + RM / RRM 1\n- 无角鹿每头一张 N / NN，全州一年最多 3 头（限量区每区 1 头）\n- 每天最多 2 头，其中公鹿 1 头",
+    "tagFees": [
+      {
+        "nameZh": "狩猎和诱捕执照（居民 Class A / 非居民 Class E）",
+        "nameEn": "Hunting and Trapping License (Resident Class A / Nonresident Statewide Class E)",
+        "residentFee": 19,
+        "nonresidentFee": 119,
+        "noteZh": "居民 Class A $19，**非居民「Statewide Hunting /Trapping License (Class E)」$119**；一张执照打猎和诱捕都包括，可打 1 头公鹿（公鹿枪猎季）、小型猎物、候鸟（另要 HIP 和联邦印花）和毛皮动物。「Hunting, trapping and fishing Licenses are good for the calendar year. You must purchase new licenses at the beginning of each year」——按自然年，2026 年买的 12 月 31 日到期。还要保护印花（居民 CS $5 / 非居民 CS/LE $13）。1975 年 1 月 1 日及以后出生的要猎人教育证书，没有的可以买同价的学徒执照（居民 AH / 非居民 AAH）。只打熊的非居民用熊执照 Class EE（$162）代替；打熊又打别的，就 E 和 EE 都要。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "保护印花（居民 Class CS / 非居民 Class CS/LE）",
+        "nameEn": "Conservation Stamp (Resident CS) / Conservation/Law Enforcement Stamp (Nonresident CS/LE)",
+        "residentFee": 5,
+        "nonresidentFee": 13,
+        "noteZh": "居民「Conservation Stamp (Class CS)」$5：「Required for licensed hunters and anglers with Class A, AH, B and L licenses」；**非居民「Conservation/Law Enforcement Stamp (Class CS/LE)」$13**：「Required for licensed hunters and anglers with Class E, AAH, EE+DS, H, F, LL, XXJ and AAHJ licenses」。每年买一张，打猎和钓鱼共用。居民 Sportsman（X 系列）和终身执照已含。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "弓弩猎鹿印花（居民 Class BG / 非居民 Class UU）",
+        "nameEn": "Big Game Stamp (Resident BG) / Archery Deer Hunting Stamp (Nonresident UU)",
+        "residentFee": 10,
+        "nonresidentFee": 32,
+        "noteZh": "居民持 A / AH 要 BG $10；**非居民「Archery Deer Hunting Stamp (Class UU)」$32**：「Required to hunt during the Archery and Crossbow Seasons」（9 月 26 日–12 月 31 日）。已有 E + CS/LE 的非居民在枪猎季用弓代替枪不用 UU（前装枪季除外）。",
+        "group": "validation",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "前装枪猎鹿印花（居民 Class BG / 非居民 Class VV）",
+        "nameEn": "Big Game Stamp (Resident BG) / Muzzleloader Deer Hunting Stamp (Nonresident VV)",
+        "residentFee": 10,
+        "nonresidentFee": 32,
+        "noteZh": "居民持 A / AH 要 BG $10；**非居民「Muzzleloader Deer Hunting Stamp (Class VV)」$32**，前装枪季（2026 年 12 月 14–20 日）打鹿要。",
+        "group": "validation",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "无角鹿印花（居民 Class N / 非居民 Class NN，每张）",
+        "nameEn": "Antlerless Deer Hunting Stamp (Resident N / Nonresident NN)",
+        "residentFee": 10,
+        "nonresidentFee": 27,
+        "noteZh": "居民 N $10、**非居民 NN $27**，每张 1 头无角鹿，全州一年最多 3 张（3 头 Class N / NN 鹿）；只在开放无角鹿季的县或县的部分用。13 个**限量区**（Boone、Webster 两县，Fayette 西部、Greenbrier 北部、Kanawha 北部和南部、Raleigh 西部，Camp Creek / Greenbrier 州立森林、Daniels Ridge WMA 和三块国家森林土地）要先在 7 月中–9 月初抽中许可（「Open to residents and non-residents and prior permit application is required」，WVDNR 没印申请费），抽中后照样要买这张印花。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "追加弓弩猎鹿印花（居民 Class RB / 非居民 Class RRB，每张）",
+        "nameEn": "Additional Archery Deer Hunting Stamp (Resident RB / Nonresident RRB)",
+        "residentFee": 21,
+        "nonresidentFee": 37,
+        "noteZh": "居民 RB $21、非居民 RRB $37，每张多打 1 头弓弩鹿，最多 2 张（「two deer (one must be antlerless)」，在开放枪猎鹿的县）；Logan、McDowell、Mingo、Wyoming 四县全年弓弩鹿只有 2 头（一头要无角）。非居民要配 E + UU。「The Class RRB stamp must be purchased prior to the opening of the statewide archery season」（2026 年 9 月 26 日前）。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "追加枪猎公鹿印花（居民 Class RG / 非居民 Class RRG）",
+        "nameEn": "Additional Firearms Deer Hunting Stamp (Resident RG / Nonresident RRG)",
+        "residentFee": 21,
+        "nonresidentFee": 43,
+        "noteZh": "居民 RG $21、非居民 RRG $43，多打 1 头公鹿；「The Class RRG stamp must be purchased prior to the opening of buck firearms season」（2026 年 11 月 23 日前）。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "追加前装枪鹿印花（居民 Class RM / 非居民 Class RRM）",
+        "nameEn": "Additional Muzzleloader Deer Hunting Stamp (Resident RM / Nonresident RRM)",
+        "residentFee": 16,
+        "nonresidentFee": 37,
+        "noteZh": "居民 RM $16、非居民 RRM $37，前装枪季多打 1 头（不分公母；在 WMA 等公共土地上 RM / RRM 只能打带角鹿）；非居民要配 E + VV，「must be purchased prior to the opening of the muzzleloader season」。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "国家森林印花（Class I，只限非居民）",
+        "nameEn": "National Forest Hunting/Trapping/Fishing Stamp (Class I)",
+        "nonresidentFee": 2,
+        "noteZh": "**非居民** $2：「Required if hunting or trapping on National Forests in addition to a Class E, AAH, EE+DS, H, E-L and EE-L」——在 Monongahela、George Washington 和 Jefferson 国家森林（包括国家森林里的 WMA，如 Cranberry、Otter Creek、Cheat）打猎或诱捕都要；终身版 I-L $46。XXJ 已含；居民不用。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "居民 Sportsman 执照（Class X，18–64 岁，只限居民）",
+        "nameEn": "Resident Sportsman Hunting/Fishing/Trapping (Class X)",
+        "residentFee": 35,
+        "noteZh": "「For ages 18 through 64. Includes privileges of Conservation Stamp, Class A, B and BG licenses」——一张代替 A + CS + BG + 钓鱼 B；Class XP $45（含鳟鱼印花）、3 年版 X3 $105 / XP3 $135。打熊另加 DS，打无角鹿另加 N。非居民没有对应的套餐。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "青少年 Junior Sportsman（居民 Class XJ 15–17 岁 / 非居民 Class XXJ 8–17 岁）",
+        "nameEn": "Junior Sportsman Hunting/Trapping/Fishing (Resident XJ / Nonresident XXJ)",
+        "residentFee": 16,
+        "nonresidentFee": 16,
+        "noteZh": "居民 XJ「Similar to Class X, but for ages 15 through 17」；非居民 XXJ「Ages 8-17 (not required for fishing under age 15). Includes privileges of Class I, UU, VV and WW stamps」，还要 CS/LE（$13）。没上过猎人教育的青少年用同价的 AHJ / AAHJ。15 岁以下的**居民**有持照成人陪同可以免执照，**非居民不论年龄都要执照**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "学徒狩猎和诱捕执照（居民 Class AH / 非居民 Class AAH）",
+        "nameEn": "Apprentice Hunting/Trapping License (Resident AH / Nonresident AAH)",
+        "residentFee": 19,
+        "nonresidentFee": 119,
+        "noteZh": "和 A / E 同价同权利，「completion of hunter safety course not required」；给没上过猎人教育的人试猎：「No one who has ever had a base hunting license may buy the Apprentice License」，打猎时要「accompanied and directly supervised by a licensed adult」（18 岁以上持照成人）。还要 CS / CS/LE 和各种印花。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "州立公园鹿抽签申请费（每份 1–2 人）",
+        "nameEn": "State Park Lottery Hunt Application",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "「Each application is $15 and can be submitted for one or two people」；2026 年 7 月 15 日–8 月 31 日在 WVhunt.com 报，9 月 3 日随机抽。抽中后一周内要有西弗吉尼亚狩猎执照（非居民 E + CS/LE）。页面只印一个价（居民和非居民同价）。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "deer-areas",
+    "sources": [
+      {
+        "label": "规则摘要第 9–32 页：鹿（CWD、各县鹿季表、无角鹿、限量 Class N / NN 抽签区、弓弩、公鹿枪猎、前装枪、Mountaineer Heritage）",
+        "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则摘要第 44–47 页：Licenses Valid Base and Combinations、2026-2027 Hunting and Trapping Fees（居民 / 非居民 / 终身执照价格）",
+        "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "WVDNR：West Virginia 2026-2027 Hunting Season Dates（全部狩猎和诱捕季、日 / 持有 / 季限额）",
+        "url": "https://wvdnr.gov/hunting-seasons/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "WVDNR：West Virginia Lottery Hunts（2026 年限量无角鹿和州立公园鹿抽签：报名时间、$15 申请费、随机抽签）",
+        "url": "https://wvdnr.gov/hunting/wv-lottery-hunts/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "WVDNR 新闻稿：WVDNR Opens Applications for Antlerless Deer and State Park Lottery Hunts（2026 年 7 月）",
+        "url": "https://wvdnr.gov/wvdnr-opens-applications-for-antlerless-deer-and-state-park-lottery-hunts/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "WVDNR：Antlerless Deer Season: A Complete Guide",
+        "url": "https://wvdnr.gov/wv-antlerless-deer-season-guide/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "WVDNR：Chronic Wasting Disease（Containment Area、胴体运输、外州带回、检测点）",
+        "url": "https://wvdnr.gov/plants-animals/wildlife-disease/chronic-wasting-disease/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "WVDNR FAQ：Regulations and Licenses（非居民执照、土地主、终身执照、Class Q）",
+        "url": "https://wvdnr.gov/frequently-asked-questions/regulations-and-licenses/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "black-bear",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "黑熊**直接买执照、不抽签**（只有 Tomblin WMA 8 月底的特别季要许可）：**只打熊的非居民 = 熊执照 Class EE $162 + 熊损害印花 DS $10 + CS/LE $13 = $185**（不用 Class E；同时打别的物种再加 E）；居民 A + BG + DS + CS。弓弩季 9 月 26 日–12 月 31 日全州开放；枪猎按县分很多段（8 月 29 日起，带或不带猎犬），2026 年没有要许可的枪猎县。每年 2 头、每天 1 头，至少 1 头要在南部八县打；不准诱饵、不准打 75 磅以下和带幼崽的熊。**非居民只能在指定县的枪猎季带猎犬**，而且西弗吉尼亚**禁止有偿组织或带领熊猎**。24 小时内 GameCheck。",
+    "seasonsZh": "2026–27 年：\n- **弓弩**：9 月 26 日–12 月 31 日（全州）\n- **枪猎（按县，带或不带猎犬）**：8 月 29 日–9 月 7 日、9 月 19–25 日、10 月 3–9 日、10 月 22–25 日、11 月 23 日–12 月 6 日 / 12 月 31 日、12 月 7–31 日（各县不同，见规则摘要第 36–39 页）\n- **青少年 / Class Q / XS**：9 月 12–13 日、10 月 17–18 日\n- **Tomblin WMA 特别季**（抽签许可）：8 月 29 日–9 月 7 日\n- **Mountaineer Heritage**：2027 年 1 月 14–17 日（1 头，不计入全年 2 头）",
+    "bagLimitZh": "- 每年 2 头、每天 1 头；至少 1 头要在 Boone、Fayette、Kanawha、Logan、McDowell、Mingo、Raleigh、Wyoming 县打\n- 不准打 75 磅（去内脏 50 磅）以下的熊、带幼崽的熊\n- 24 小时内 GameCheck",
+    "tagFees": [
+      {
+        "nameZh": "熊执照（居民 Class A + Class BG / 非居民熊狩猎执照 Class EE）",
+        "nameEn": "Resident Class A + Big Game Stamp / Nonresident Bear Hunting License (Class EE)",
+        "residentFee": 29,
+        "nonresidentFee": 162,
+        "noteZh": "居民 = Class A $19 + BG $10（Sportsman X $35 已含两者）；**非居民「Bear Hunting License (Class EE)」$162**，规则摘要的执照表：「EE + CS/LE + DS or EE-L required by all nonresidents, except for Class DT holders」。WVDNR FAQ：「Nonresidents who plan to hunt only bear must purchase a nonresident bear hunting license Class EE ($162), a Bear Damage Stamp DS ($10), and a Conservation/Law Enforcement Stamp ($13)」，「To hunt other species, a nonresident must have a Class E ($119) license and appropriate stamps」。弓弩猎熊也一样要 EE。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "保护印花（居民 Class CS / 非居民 Class CS/LE）",
+        "nameEn": "Conservation Stamp (Resident CS) / Conservation/Law Enforcement Stamp (Nonresident CS/LE)",
+        "residentFee": 5,
+        "nonresidentFee": 13,
+        "noteZh": "居民「Conservation Stamp (Class CS)」$5：「Required for licensed hunters and anglers with Class A, AH, B and L licenses」；**非居民「Conservation/Law Enforcement Stamp (Class CS/LE)」$13**：「Required for licensed hunters and anglers with Class E, AAH, EE+DS, H, F, LL, XXJ and AAHJ licenses」。每年买一张，打猎和钓鱼共用。居民 Sportsman（X 系列）和终身执照已含。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "熊损害印花（Class DS）",
+        "nameEn": "Bear Damage Stamp (Class DS)",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "居民和非居民都是 $10：「Required to hunt or chase bear」（带猎犬追熊也算）。Class XS 已含。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "国家森林印花（Class I，只限非居民）",
+        "nameEn": "National Forest Hunting/Trapping/Fishing Stamp (Class I)",
+        "nonresidentFee": 2,
+        "noteZh": "**非居民** $2：「Required if hunting or trapping on National Forests in addition to a Class E, AAH, EE+DS, H, E-L and EE-L」——在 Monongahela、George Washington 和 Jefferson 国家森林（包括国家森林里的 WMA，如 Cranberry、Otter Creek、Cheat）打猎或诱捕都要；终身版 I-L $46。XXJ 已含；居民不用。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "青少年 Junior Sportsman（居民 Class XJ 15–17 岁 / 非居民 Class XXJ 8–17 岁）",
+        "nameEn": "Junior Sportsman Hunting/Trapping/Fishing (Resident XJ / Nonresident XXJ)",
+        "residentFee": 16,
+        "nonresidentFee": 16,
+        "noteZh": "居民 XJ「Similar to Class X, but for ages 15 through 17」；非居民 XXJ「Ages 8-17 (not required for fishing under age 15). Includes privileges of Class I, UU, VV and WW stamps」，还要 CS/LE（$13）。没上过猎人教育的青少年用同价的 AHJ / AAHJ。15 岁以下的**居民**有持照成人陪同可以免执照，**非居民不论年龄都要执照**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "bear-areas",
+    "sources": [
+      {
+        "label": "规则摘要第 33–40 页：熊（执照组合、限额、Tomblin WMA 特别季、带猎犬的县）",
+        "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则摘要第 44–47 页：Licenses Valid Base and Combinations、2026-2027 Hunting and Trapping Fees（居民 / 非居民 / 终身执照价格）",
+        "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "WVDNR FAQ：Black Bear Seasons & Regulations（非居民只打熊：EE $162 + DS $10 + CS/LE $13）",
+        "url": "https://wvdnr.gov/frequently-asked-questions/black-bear-seasons-regulations/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "WVDNR：West Virginia 2026-2027 Hunting Season Dates（全部狩猎和诱捕季、日 / 持有 / 季限额）",
+        "url": "https://wvdnr.gov/hunting-seasons/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则摘要第 1–8 页：General Regulations（禁止事项、诱捕、GameCheck、猎人教育、周日打猎、公共土地、定义）",
+        "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "wild-turkey",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "野火鸡全州都有，**直接买、不抽签**：非居民 Class E $119 + CS/LE $13 + **火鸡印花 WW $32 = $164**（居民 A + CS + BG）。秋季按县分三组（都从 10 月 10–18 日开始，部分县 10 月 26 日起再开一段；不分公母 1 只，可以用猎犬）；2027 春季 4 月 19 日–5 月 23 日全州（只限有胡须的，每天 1 只、全季 2 只，下午 1 点收枪），4 月 17–18 日青少年季；全年 3 只。可以用枪、弓或弩；春季不准用猎犬，秋春都不准诱饵和电子诱鸣器。在国家森林上非居民加 Class I $2。72 小时内 GameCheck。",
+    "seasonsZh": "- **秋季**（按县分三组）：2026 年 10 月 10–18 日；第二组另加 10 月 26 日–11 月 1 日；第三组另加 10 月 26 日–11 月 15 日；日出前半小时到日落后半小时，可以用猎犬\n- **2027 青少年春季**：4 月 17–18 日\n- **2027 春季**（全州，只限有胡须的）：4 月 19 日–5 月 23 日，日出前半小时到下午 1 点\n- **Mountaineer Heritage**：2027 年 1 月 14–17 日",
+    "bagLimitZh": "- 秋季 1 只\n- 春季每天 1 只、全季 2 只（只限有胡须的）\n- 全年合计 3 只\n- 72 小时内 GameCheck",
+    "tagFees": [
+      {
+        "nameZh": "狩猎和诱捕执照（居民 Class A / 非居民 Class E）",
+        "nameEn": "Hunting and Trapping License (Resident Class A / Nonresident Statewide Class E)",
+        "residentFee": 19,
+        "nonresidentFee": 119,
+        "noteZh": "居民 Class A $19，**非居民「Statewide Hunting /Trapping License (Class E)」$119**；一张执照打猎和诱捕都包括，可打 1 头公鹿（公鹿枪猎季）、小型猎物、候鸟（另要 HIP 和联邦印花）和毛皮动物。「Hunting, trapping and fishing Licenses are good for the calendar year. You must purchase new licenses at the beginning of each year」——按自然年，2026 年买的 12 月 31 日到期。还要保护印花（居民 CS $5 / 非居民 CS/LE $13）。1975 年 1 月 1 日及以后出生的要猎人教育证书，没有的可以买同价的学徒执照（居民 AH / 非居民 AAH）。只打熊的非居民用熊执照 Class EE（$162）代替；打熊又打别的，就 E 和 EE 都要。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "保护印花（居民 Class CS / 非居民 Class CS/LE）",
+        "nameEn": "Conservation Stamp (Resident CS) / Conservation/Law Enforcement Stamp (Nonresident CS/LE)",
+        "residentFee": 5,
+        "nonresidentFee": 13,
+        "noteZh": "居民「Conservation Stamp (Class CS)」$5：「Required for licensed hunters and anglers with Class A, AH, B and L licenses」；**非居民「Conservation/Law Enforcement Stamp (Class CS/LE)」$13**：「Required for licensed hunters and anglers with Class E, AAH, EE+DS, H, F, LL, XXJ and AAHJ licenses」。每年买一张，打猎和钓鱼共用。居民 Sportsman（X 系列）和终身执照已含。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "火鸡印花（居民 Class BG / 非居民 Class WW）",
+        "nameEn": "Big Game Stamp (Resident BG) / Turkey Hunting Stamp (Nonresident WW)",
+        "residentFee": 10,
+        "nonresidentFee": 32,
+        "noteZh": "居民持 A / AH 要 BG $10；**非居民「Turkey Hunting Stamp (Class WW)」$32**，秋季和春季都用这一张（秋季 1 只、春季 2 只公火鸡，全年 3 只）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "国家森林印花（Class I，只限非居民）",
+        "nameEn": "National Forest Hunting/Trapping/Fishing Stamp (Class I)",
+        "nonresidentFee": 2,
+        "noteZh": "**非居民** $2：「Required if hunting or trapping on National Forests in addition to a Class E, AAH, EE+DS, H, E-L and EE-L」——在 Monongahela、George Washington 和 Jefferson 国家森林（包括国家森林里的 WMA，如 Cranberry、Otter Creek、Cheat）打猎或诱捕都要；终身版 I-L $46。XXJ 已含；居民不用。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "居民 Sportsman 执照（Class X，18–64 岁，只限居民）",
+        "nameEn": "Resident Sportsman Hunting/Fishing/Trapping (Class X)",
+        "residentFee": 35,
+        "noteZh": "「For ages 18 through 64. Includes privileges of Conservation Stamp, Class A, B and BG licenses」——一张代替 A + CS + BG + 钓鱼 B；Class XP $45（含鳟鱼印花）、3 年版 X3 $105 / XP3 $135。打熊另加 DS，打无角鹿另加 N。非居民没有对应的套餐。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "青少年 Junior Sportsman（居民 Class XJ 15–17 岁 / 非居民 Class XXJ 8–17 岁）",
+        "nameEn": "Junior Sportsman Hunting/Trapping/Fishing (Resident XJ / Nonresident XXJ)",
+        "residentFee": 16,
+        "nonresidentFee": 16,
+        "noteZh": "居民 XJ「Similar to Class X, but for ages 15 through 17」；非居民 XXJ「Ages 8-17 (not required for fishing under age 15). Includes privileges of Class I, UU, VV and WW stamps」，还要 CS/LE（$13）。没上过猎人教育的青少年用同价的 AHJ / AAHJ。15 岁以下的**居民**有持照成人陪同可以免执照，**非居民不论年龄都要执照**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "学徒狩猎和诱捕执照（居民 Class AH / 非居民 Class AAH）",
+        "nameEn": "Apprentice Hunting/Trapping License (Resident AH / Nonresident AAH)",
+        "residentFee": 19,
+        "nonresidentFee": 119,
+        "noteZh": "和 A / E 同价同权利，「completion of hunter safety course not required」；给没上过猎人教育的人试猎：「No one who has ever had a base hunting license may buy the Apprentice License」，打猎时要「accompanied and directly supervised by a licensed adult」（18 岁以上持照成人）。还要 CS / CS/LE 和各种印花。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "counties",
+    "sources": [
+      {
+        "label": "规则摘要第 41–42 页：火鸡（秋季分县、2027 春季）",
+        "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则摘要第 44–47 页：Licenses Valid Base and Combinations、2026-2027 Hunting and Trapping Fees（居民 / 非居民 / 终身执照价格）",
+        "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "WVDNR：West Virginia 2026-2027 Hunting Season Dates（全部狩猎和诱捕季、日 / 持有 / 季限额）",
+        "url": "https://wvdnr.gov/hunting-seasons/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则摘要第 1–8 页：General Regulations（禁止事项、诱捕、GameCheck、猎人教育、周日打猎、公共土地、定义）",
+        "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "wild-pig",
+    "status": "limited",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "野猪季**只限居民**：「Residents Only – No Application Required」，只在 Boone、Logan、Raleigh、Wyoming 四县；执照表上非居民一栏写「Closed」。居民要 A + BG + CS（或 Sportsman 等）。弓弩 9 月 26 日–12 月 31 日和 2027 年 2 月 5–7 日，枪猎 10 月 24–31 日和 2 月 5–7 日；每年 1 头，不准用猎犬和诱饵；24 小时内 GameCheck。",
+    "seasonsZh": "- **弓弩**：2026 年 9 月 26 日–12 月 31 日、2027 年 2 月 5–7 日\n- **枪猎**：2026 年 10 月 24–31 日、2027 年 2 月 5–7 日\n- 只在 Boone、Logan、Raleigh、Wyoming 四县；其余县关闭",
+    "bagLimitZh": "- 每年 1 头\n- 24 小时内 GameCheck",
+    "tagFees": [
+      {
+        "nameZh": "狩猎和诱捕执照（居民 Class A / 非居民 Class E）",
+        "nameEn": "Hunting and Trapping License (Resident Class A / Nonresident Statewide Class E)",
+        "residentFee": 19,
+        "nonresidentFee": 119,
+        "noteZh": "居民 Class A $19，**非居民「Statewide Hunting /Trapping License (Class E)」$119**；一张执照打猎和诱捕都包括，可打 1 头公鹿（公鹿枪猎季）、小型猎物、候鸟（另要 HIP 和联邦印花）和毛皮动物。「Hunting, trapping and fishing Licenses are good for the calendar year. You must purchase new licenses at the beginning of each year」——按自然年，2026 年买的 12 月 31 日到期。还要保护印花（居民 CS $5 / 非居民 CS/LE $13）。1975 年 1 月 1 日及以后出生的要猎人教育证书，没有的可以买同价的学徒执照（居民 AH / 非居民 AAH）。只打熊的非居民用熊执照 Class EE（$162）代替；打熊又打别的，就 E 和 EE 都要。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "保护印花（居民 Class CS / 非居民 Class CS/LE）",
+        "nameEn": "Conservation Stamp (Resident CS) / Conservation/Law Enforcement Stamp (Nonresident CS/LE)",
+        "residentFee": 5,
+        "nonresidentFee": 13,
+        "noteZh": "居民「Conservation Stamp (Class CS)」$5：「Required for licensed hunters and anglers with Class A, AH, B and L licenses」；**非居民「Conservation/Law Enforcement Stamp (Class CS/LE)」$13**：「Required for licensed hunters and anglers with Class E, AAH, EE+DS, H, F, LL, XXJ and AAHJ licenses」。每年买一张，打猎和钓鱼共用。居民 Sportsman（X 系列）和终身执照已含。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "居民大型猎物印花（Class BG，只限居民）",
+        "nameEn": "Resident Big Game Stamp (Class BG)",
+        "residentFee": 10,
+        "noteZh": "「Required of Class A or AH license holders to hunt deer during the archery, crossbow and muzzleloader deer seasons, and to hunt bear (must also have Class DS), wild turkey and wild boar」；Sportsman（X、XP、X3、XP3、XJ）、AHJ、XS 和终身执照已含。**非居民没有 BG**：弓弩猎鹿用 UU、前装枪用 VV、火鸡用 WW、熊用 EE。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "居民 Sportsman 执照（Class X，18–64 岁，只限居民）",
+        "nameEn": "Resident Sportsman Hunting/Fishing/Trapping (Class X)",
+        "residentFee": 35,
+        "noteZh": "「For ages 18 through 64. Includes privileges of Conservation Stamp, Class A, B and BG licenses」——一张代替 A + CS + BG + 钓鱼 B；Class XP $45（含鳟鱼印花）、3 年版 X3 $105 / XP3 $135。打熊另加 DS，打无角鹿另加 N。非居民没有对应的套餐。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "counties",
+    "residentOnly": true,
+    "sources": [
+      {
+        "label": "规则摘要第 43 页：Wild Boar（「Residents Only – No Application Required」）",
+        "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则摘要第 44–47 页：Licenses Valid Base and Combinations、2026-2027 Hunting and Trapping Fees（居民 / 非居民 / 终身执照价格）",
+        "url": "https://wvdnr.gov/wp-content/uploads/2026/07/Pub_Regs_HuntTrap_202627_DNR_WILD_20260724.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "WVDNR：West Virginia 2026-2027 Hunting Season Dates（全部狩猎和诱捕季、日 / 持有 / 季限额）",
+        "url": "https://wvdnr.gov/hunting-seasons/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "elk",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "马鹿「No Open Season」：WVDNR 2016 年起在 Logan 县 Tomblin WMA 恢复马鹿（2024 年约 130 头），只能参加 WVDNR 的观赏导览，不能打。",
+    "sources": [
+      {
+        "label": "WVDNR：West Virginia 2026-2027 Hunting Season Dates（全部狩猎和诱捕季、日 / 持有 / 季限额）",
+        "url": "https://wvdnr.gov/hunting-seasons/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "WVDNR：Elk（Tomblin WMA 的马鹿恢复项目和观赏）",
+        "url": "https://wvdnr.gov/plants-animals/elk/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  }
+]

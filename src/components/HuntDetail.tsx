@@ -69,8 +69,8 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, pool, 
           )}
           <dl className="tag-facts">
             <div><dt>方式</dt><dd>{weaponZh[h.weapon]} · {accessZh[access]}</dd></div>
-            {h.sexZh && <div><dt>猎物</dt><dd>{h.sexZh}</dd></div>}
-            {h.seasonZh && <div><dt>季节</dt><dd>{h.seasonZh}</dd></div>}
+            {h.sexZh && <div><dt>猎物</dt><dd><Inline text={h.sexZh} /></dd></div>}
+            {h.seasonZh && <div><dt>季节</dt><dd><Inline text={h.seasonZh} /></dd></div>}
             {(h.quota ?? d?.tags) !== undefined && <div><dt>名额</dt><dd>{num(h.quota ?? d?.tags)}{h.nonresidentQuota !== undefined ? `（外州 ${h.nonresidentQuota}）` : ''}</dd></div>}
           </dl>
           <button type="button" className={wished ? 'btn on' : 'btn'} onClick={() => plannerActions.toggleWish(h.id)} aria-pressed={wished}>
@@ -164,7 +164,7 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, pool, 
       {h.publicLandZh && (
         <p className="note">
           <b>公共土地：</b>
-          {h.publicLandZh}
+          <Inline text={h.publicLandZh} />
         </p>
       )}
       {h.notesZh && <p className="note"><Inline text={h.notesZh} /></p>}

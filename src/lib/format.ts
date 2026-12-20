@@ -85,6 +85,11 @@ export function isLongLabel(label: string): boolean {
   return w > 3.2;
 }
 
+/** Text without the **bold** markers, for one-line spots that can't hold markup (e.g. a row inside a button). */
+export function plainText(text: string): string {
+  return text.replace(/\*\*(.+?)\*\*/g, '$1');
+}
+
 /** Google Maps search link (documented Maps URLs API) for a business by name + city. */
 export function mapsSearchUrl(name: string, city: string, state = 'CA'): string {
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${name} ${city} ${state}`)}`;
