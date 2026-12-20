@@ -28,7 +28,9 @@ export function CostCalculator({ st, list }: { st: StateInfo; list: StateSpecies
   const [sid, setSid] = useState(open.find((x) => x.speciesId === 'mule-deer')?.speciesId ?? open[0]?.speciesId);
   const ss = open.find((x) => x.speciesId === sid);
   const base = st.licenses.filter((f) => f.required);
-  const fees = ss?.tagFees ?? [];
+  // some states repeat the base license in species fees (MT/NM/WY) — count it once
+  const baseNames = new Set(base.map((f) => f.nameEn));
+  const fees = (ss?.tagFees ?? []).filter((f) => !baseNames.has(f.nameEn));
   const required = [...base, ...fees.filter((f) => !f.optional)];
   const optional = fees.filter((f) => f.optional);
   const now = required.filter((f) => f.stage !== 'if-drawn');

@@ -1,0 +1,626 @@
+[
+  {
+    "speciesId": "wild-pig",
+    "status": "open",
+    "access": [
+      "otc",
+      "landowner"
+    ],
+    "summaryZh": "野猪是夏威夷最普遍的大型猎物，Hawaiʻi 岛、Maui、Molokaʻi、Oʻahu、Kauaʻi 五个岛的公共猎区都能打（Lānaʻi 的公共猎区不列野猪）。**多数单元不抽签、不另买标签**：外州人买 $95 执照 + $10 保育印花，按单元的开放日去，在报到站或用 OuterSpatial app 进出登记即可。开放日和袋限按单元差别很大：有的全年每天开放（Oʻahu C、Maui A、Hawaiʻi 岛 B 单元各森林保护区），有的只在周末和州假日（Molokaʻi、Oʻahu D），袋限多为每人每天 1–4 头、不限季总数，Maui C / D / E 单元自 2026-10-21 起「No daily or seasonal limit」。很多单元准许带狗并用矛和刀猎猪，也有只准射箭的单元。猎鸟季（到 2027-01-31）期间不少单元暂停猎兽；Kauaʻi A、L 单元目前关闭。私人土地全年可猎，只要执照和地主许可，规则由地主定。",
+    "seasonsZh": "2026–27 年（HAR 13-123 各岛 Exhibit + 适应性管理规则，以 DLNR 公告为准）：\n- **Hawaiʻi 岛**：B 单元各森林保护区全年每天（2019 Exhibit：每天 2 头，可带狗、矛和刀）；A 单元 Mauna Kea 全年但猎鸟日除外（每天 4 头，不准带狗）；D 单元 Hilo / Kohala 限制水源区（每天 4 头，可带狗）；G 单元 Kaʻohe 全年每天（射箭全年，前装枪和独头弹霰弹枪只在 7–8 月；每天 4 头；猎鸟日关闭）；I 单元只准射箭或矛和刀；K 单元自然保护区不限量；Puʻu Mali / Kaʻohe 恢复区特别猎 2026-11-07 至 2027-02-28（带狗 + 步枪或刀，不限量）\n- **Maui**：A 单元（West Maui 等森林保护区）全年每天、可带狗；B 单元（Koʻolau）周末和州假日，部分路段车辆须预约；D 单元 Makawao 全年每天、不限量；C、E 单元猎鸟季关闭（E 只准射箭）；F 单元 2–10 月周末，2027-02-06 重开\n- **Molokaʻi**：A、B 单元全年周末和州假日；C–E 单元 2–10 月周末和州假日（C、E 2027-02-06 重开）；每天 2 头，可带狗，猎猪可用手枪\n- **Oʻahu**：A 单元 2–4 月射箭、5–7 月枪、8–10 月可带狗（猎鸟季关闭）；B 单元 2–7 月射箭（每天）、8–10 月枪（周末）；C 单元全年每天，可带狗、刀和矛；D 单元全年周末；E 单元只准射箭；F 州立公园、G 凭许可\n- **Kauaʻi**：B 单元全年周五至周一（可带狗）；C 单元全年周五至周一；D 单元 1–5 月周末射箭或狗 + 刀；E1 / E2 / H 凭年度许可；F、J、K 单元射箭（F 2–5 月也可狗 + 刀）；A 单元（2–5 月周末、须许可）和 L 单元**目前关闭**\n- **私人土地**：全年（凭地主许可）",
+    "bagLimitZh": "- 按单元，多为每人每天 1–4 头，不限季总数：Kauaʻi B 每天 1 头、C 每天 2 头；Oʻahu A 每天 1 头、B–G 每天 2 头；Molokaʻi、Maui A / B 每天 2 头；Hawaiʻi 岛 A、D、G 单元每天 4 头\n- Maui C / D / E 单元和 Hawaiʻi 岛 K 单元、Puʻu Mali / Kaʻohe 特别猎：不限量\n- 打满袋限后不准再持上膛的武器",
+    "tagFees": [
+      {
+        "nameZh": "Kauaʻi 野猪季许可（A 单元）",
+        "nameEn": "Kauaʻi Feral Pig Season Permit",
+        "residentFee": 5,
+        "nonresidentFee": 25,
+        "noteZh": "A 单元 2–5 月周末猎野猪要许可（HAR Exhibit 13 价格）；A 单元目前因风暴后的危树和道路问题关闭。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "Kauaʻi 山羊 / 鹿 / 野猪年度许可（E1、E2、H 单元）",
+        "nameEn": "Kauaʻi Goat/Deer/Pig Permit (Units E & H)",
+        "residentFee": 10,
+        "nonresidentFee": 25,
+        "noteZh": "Go Hunt 网上直接买；许可可打任意性别的鹿、野猪和山羊（每人每天合计 2 只）。有效期 2026-07-01 至 2027-06-30。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "Kauaʻi 年度山羊射箭许可（G、F、K 单元）",
+        "nameEn": "Kauaʻi Annual Goat Archery Permit (Units G, F & K)",
+        "residentFee": 5,
+        "nonresidentFee": 25,
+        "noteZh": "Go Hunt 网上直接买，购买期 2026-06-15 至 2027-06-14，有效期 2026-07-01 至 2027-06-30。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "units",
+    "sources": [
+      {
+        "label": "DLNR：Game Mammal Hunting（各岛物种表、执照、橙色、狩猎时间、合法武器、私人土地、枪支登记、受保护物种）",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/mammal",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-123 Exhibit 1（2019）：Kauaʻi 各单元猎兽季节、袋限、武器",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit1_Ch13-123_GameMammals_Kauai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-123 Exhibit 3（2019）：Oʻahu 各单元猎兽季节、袋限、武器",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit3_Ch13-123_GameMammals_Oahu.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-123 Exhibit 5（2019）：Molokaʻi 各单元猎兽季节、袋限、武器",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit5_Ch13-123_GameMammals_Molokai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-123 Exhibit 9（2019）：Maui 各单元猎兽季节、袋限、武器",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit9_Ch13-123_GameMammals_Maui.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-123 Exhibit 11（2019）：Hawaiʻi 岛各单元猎兽季节、袋限、武器",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit11_Ch13-123_GameMammals_HawaiiIsland.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Hawaiʻi 岛适应性管理规则（2026-05-18 生效至 2028-05-18；修订 Exhibit 11：A、D、E、F、G、I、K 单元）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/04/Exhibit-View-Notice-AMRC-2026-3.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Maui 适应性管理规则（2026-10-21 生效至 2028-10-21；C、D、E 单元不限量并加入白斑鹿）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/07/Exhibit-View-Maui-Notice-AMRC-2026.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR：Announcement for the 2026-2027 Hawaiʻi Game Bird Hunting Season（猎鸟季 2026-11-07 至 2027-01-31，及猎鸟季期间关闭的猎兽单元）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/2026-2027-FINAL_Game-Bird-Season-Announcement.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR 2026 年 11 月：Kauaʻi Hunting Units Reopen for Game Bird and Game Mammal Seasons（猎兽开放 B、C、D、E1、E2、F、G、H、J、K 单元；A、L 关闭）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/11/DOFAW-Kauai-GB-Season-Announcement.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR：Puʻu Mali 与 Kaʻohe 恢复区野猪特别猎（2026-11-07 至 2027-02-28）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/PuuMali_Kaohe_RA_SpecialHunt_Announcement-1.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Go Hunt Hawaiʻi：Purchase Tags & Permits（Kauaʻi 年度许可价格和日期、报到要求、OuterSpatial）",
+        "url": "https://gohunthawaii.ehawaii.gov/public/tags",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "feral-goat",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw",
+      "landowner"
+    ],
+    "summaryZh": "野化山羊在 Hawaiʻi 岛、Maui、Molokaʻi、Oʻahu、Kauaʻi 的公共猎区都能打，大多与野猪同一季、同一单元，**多数不抽签、不另买标签**，外州人只要执照 + 保育印花并到报到站登记。DLNR 把山羊当作要压低数量的物种：Hawaiʻi 岛 A 单元（Mauna Kea）和 G 单元（Kaʻohe）山羊不限量，2026-11-23 起又提高了 B 单元各森林保护区的山羊袋限；Maui C / D / E 单元自 2026-10-21 起不限量。Kauaʻi 规矩最多：A 单元山羊只在 6–8 月（射箭抽签每天 100 张，前装枪按日期抽签），B 单元步枪 5–8 月按日期抽签（所有合格申请人都发许可，外州 $30），F、G、K 单元凭射箭许可（外州 $25），E1 / E2 / H 凭年度许可。2027 年 Kauaʻi 山羊季尚未公布。私人土地全年可猎（地主许可）。",
+    "seasonsZh": "2026–27 年（以 DLNR 公告为准）：\n- **Hawaiʻi 岛**：A 单元 Mauna Kea 全年（猎鸟日除外，春季火鸡季枪猎只在林线以上）；B 单元各森林保护区全年每天；D 单元全年（Hilo 每天、Kohala 周末）；E 单元 PTA 射箭（须军方入场许可）、Puʻu Anahulu 东段 3 月第一个周五至 7 月最后一个周日射箭、9–10 月前装枪；F 单元 Puʻu Waʻawaʻa / Puʻu Anahulu 西段同样；G 单元 Kaʻohe 全年每天；I、K 单元全年\n- **Maui**：A 单元全年每天；B、D 单元（D 现为全年每天）；C 单元全年但猎鸟日除外（目前因风暴关闭）\n- **Molokaʻi**：A、B 单元全年周末；C–E 单元 2–10 月周末\n- **Oʻahu**：同野猪（A 单元猎鸟季关闭；C 单元全年每天）\n- **Kauaʻi**：B 单元步枪 5–8 月周五至周一（抽签排日期）；A 单元射箭 6 月第一个完整周末（抽签）、前装枪 6–8 月（抽签排周末）；F 单元 2–5 月射箭或狗 + 刀（每天）、7–8 月射箭、1 月和 6 月前装枪；G、K 单元射箭；C 单元全年周五至周一不限量；E1 / E2 / H 年度许可\n- **私人土地**：全年（凭地主许可）",
+    "bagLimitZh": "- 按单元：Kauaʻi B 单元每张许可标签 2 只、每人 2 张；Kauaʻi A 单元射箭每张许可 2 只 + 1 头猪；Kauaʻi F 每天 2 只；Molokaʻi、Maui A / B、Oʻahu B–G 每天 2 只；Oʻahu A 每天 1 只；Hawaiʻi 岛 D 单元每天 2 只\n- 不限量：Hawaiʻi 岛 A、G、K 单元，Maui C / D / E 单元，Kauaʻi C、G 单元\n- Hawaiʻi 岛 B 单元 2026-11-23 起提高（新数字只在图片表格里，出发前向 Hilo 办公室确认）",
+    "tagFees": [
+      {
+        "nameZh": "Kauaʻi 山羊步枪 / 前装枪抽签（申请 + 许可标签）",
+        "nameEn": "Kauaʻi Goat Rifle / Muzzleloader Lottery Permit-Tag",
+        "residentFee": 15,
+        "nonresidentFee": 30,
+        "noteZh": "2026 年 B 单元步枪（5–8 月）和 A 单元前装枪（6–8 月）排日期的抽签，居民 $15、外州 $30；最多 8 人一组；2026 年 3 月 27 日截止。2027 年季尚未公布。",
+        "group": "tag",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "Kauaʻi A 单元山羊射箭抽签许可",
+        "nameEn": "Kauaʻi Unit A Goat Archery Lottery Permit",
+        "residentFee": 5,
+        "nonresidentFee": 25,
+        "noteZh": "2026 年 6 月 6–7 日两天，每天抽 100 张；另交 $5 不退的处理费（居民外州一样）。每张许可可打 2 只山羊 + 1 头野猪。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "nameZh": "Kauaʻi 年度山羊射箭许可（G、F、K 单元）",
+        "nameEn": "Kauaʻi Annual Goat Archery Permit (Units G, F & K)",
+        "residentFee": 5,
+        "nonresidentFee": 25,
+        "noteZh": "Go Hunt 网上直接买，购买期 2026-06-15 至 2027-06-14，有效期 2026-07-01 至 2027-06-30。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "Kauaʻi 山羊 / 鹿 / 野猪年度许可（E1、E2、H 单元）",
+        "nameEn": "Kauaʻi Goat/Deer/Pig Permit (Units E & H)",
+        "residentFee": 10,
+        "nonresidentFee": 25,
+        "noteZh": "Go Hunt 网上直接买；许可可打任意性别的鹿、野猪和山羊（每人每天合计 2 只）。有效期 2026-07-01 至 2027-06-30。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "Kauaʻi F 单元前装枪许可",
+        "nameEn": "Kauaʻi Muzzleloader Permit (Unit F)",
+        "residentFee": 5,
+        "nonresidentFee": 25,
+        "noteZh": "2027 年 1 月和 6 月的前装枪山羊猎；Go Hunt 网上卖到 2027-06-30。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "units",
+    "sources": [
+      {
+        "label": "DLNR：Game Mammal Hunting（各岛物种表、执照、橙色、狩猎时间、合法武器、私人土地、枪支登记、受保护物种）",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/mammal",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-123 Exhibit 1（2019）：Kauaʻi 各单元猎兽季节、袋限、武器",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit1_Ch13-123_GameMammals_Kauai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-123 Exhibit 3（2019）：Oʻahu 各单元猎兽季节、袋限、武器",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit3_Ch13-123_GameMammals_Oahu.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-123 Exhibit 5（2019）：Molokaʻi 各单元猎兽季节、袋限、武器",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit5_Ch13-123_GameMammals_Molokai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-123 Exhibit 9（2019）：Maui 各单元猎兽季节、袋限、武器",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit9_Ch13-123_GameMammals_Maui.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-123 Exhibit 11（2019）：Hawaiʻi 岛各单元猎兽季节、袋限、武器",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit11_Ch13-123_GameMammals_HawaiiIsland.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Hawaiʻi 岛适应性管理规则（2026-05-18 生效至 2028-05-18；修订 Exhibit 11：A、D、E、F、G、I、K 单元）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/04/Exhibit-View-Notice-AMRC-2026-3.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Hawaiʻi 岛 / Oʻahu 适应性管理规则（2026-11-23 生效至 2028-11-23；提高 B 单元野化山羊袋限、改火鸡季；新表格为图片）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/Exhibit-View-Notice-AMRC-2026-HI-OA-Final-Draft.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Maui 适应性管理规则（2026-10-21 生效至 2028-10-21；C、D、E 单元不限量并加入白斑鹿）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/07/Exhibit-View-Maui-Notice-AMRC-2026.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Kauaʻi F 单元适应性管理规则（野化山羊：2–5 月射箭或狗 + 刀每天、7–8 月射箭、1 月和 6 月前装枪）",
+        "url": "https://dlnr.hawaii.gov/dofaw/files/2025/02/Final-Adaptive-Management-Proposed-Rule-Changes-for-Unit-F-on-Kauai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR：2026 Kauaʻi Goat Season Announcement（A 单元射箭抽签、A 单元前装枪 / B 单元步枪排日期抽签）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/03/2026-Kauai-Goat-Season-Announcement.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR：2026 Kalalau Valley 野化山羊 / 野猪控制项目（每期抽 3 组、每组 4 人）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/04/Announcement-Kalalau-Rifle-Goat-Control-2026.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR：2026 Kauaʻi A 单元 Puʻu ʻŌpae 山羊控制许可",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/03/2026-Unit-A-goat-control-announcement-1.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Go Hunt Hawaiʻi：Purchase Tags & Permits（Kauaʻi 年度许可价格和日期、报到要求、OuterSpatial）",
+        "url": "https://gohunthawaii.ehawaii.gov/public/tags",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR 2026 年 11 月：Kauaʻi Hunting Units Reopen for Game Bird and Game Mammal Seasons（猎兽开放 B、C、D、E1、E2、F、G、H、J、K 单元；A、L 关闭）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/11/DOFAW-Kauai-GB-Season-Announcement.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR：Announcement for the 2026-2027 Hawaiʻi Game Bird Hunting Season（猎鸟季 2026-11-07 至 2027-01-31，及猎鸟季期间关闭的猎兽单元）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/2026-2027-FINAL_Game-Bird-Season-Announcement.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "feral-sheep",
+    "status": "open",
+    "access": [
+      "otc",
+      "landowner"
+    ],
+    "summaryZh": "野化绵羊（以及摩弗伦羊和野化绵羊的杂交羊）**只在 Hawaiʻi 岛**。HAR 把摩弗伦羊、野化绵羊和杂交羊统称「wild sheep」，在同一单元按同一袋限打。主要猎区是 A 单元 Mauna Kea 狩猎管理区和森林保护区：2026-05-18 起野羊「No bag limit. No season limit」，全年开放但猎鸟日除外，不准带狗，到 Kilohana 或 Puʻu Huluhulu 报到并在晚上 7:30 前签出。G 单元 Kaʻohe 也不限量（射箭、前装枪、独头弹霰弹枪）。Puʻu Waʻawaʻa 和 Puʻu Anahulu（E、F 单元）打公羊要 $10 / 外州 $25 的标签，直接买，不抽签。DLNR 岛页写「By lottery, tags or permits required」，但 2026–27 年没有野羊抽签公告。外州人与居民规则相同。私人土地全年可猎（地主许可）。",
+    "seasonsZh": "2026–27 年（Hawaiʻi 岛适应性管理规则，2026-05-18 生效）：\n- **A 单元 Mauna Kea**：全年，猎鸟日（2026-11-07 至 2027-01-31 的周三、周四、周六、周日和州假日）除外；春季火鸡季（3 月 1 日–4 月 15 日）枪猎只准在林线以上\n- **G 单元 Kaʻohe**：全年每天（前装枪和独头弹霰弹枪 7–8 月）\n- **E 单元 Puʻu Anahulu 东段**：射箭 3 月第一个周五至 7 月最后一个周日；前装枪和独头弹霰弹枪（只限 makai 部分）9 月第一个周五至 10 月最后一个周日；周五至周日和州假日\n- **F 单元 Puʻu Waʻawaʻa / Puʻu Anahulu 西段**：4 月残障射箭、8 月青少年射箭、3–7 月一般射箭、9–10 月前装枪\n- **D 单元**（Hilo / Kohala 限制水源区）和 B 单元部分森林保护区也列野羊\n- **私人土地**：全年（凭地主许可）",
+    "bagLimitZh": "- A、G 单元：不限量\n- D 单元：每人每天 2 只；B 单元各森林保护区、C 单元每天 1 只（2019 Exhibit）\n- E 单元 Puʻu Anahulu 东段：每季 1 只典型公羊 + 1 只非典型公羊（须标签）\n- F 单元一般射箭：每人每季 1 只非典型公羊（须标签）；残障猎每天 3 只非典型 + 1 只典型公羊\n- A 单元野羊和山羊免留性别 / 物种证据",
+    "tagFees": [
+      {
+        "nameZh": "Hawaiʻi 岛 Puʻu Waʻawaʻa / Puʻu Anahulu 公羊标签",
+        "nameEn": "Puʻu Waʻawaʻa / Puʻu Anahulu Ram Tag",
+        "residentFee": 10,
+        "nonresidentFee": 25,
+        "noteZh": "Hawaiʻi 岛 E 单元 Puʻu Anahulu 东段和 F 单元 Puʻu Waʻawaʻa / Puʻu Anahulu 西段打公羊（典型和非典型）要标签，野猪和山羊不用。网上、Hilo 办公室或报到站买，不抽签。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "units",
+    "sources": [
+      {
+        "label": "DLNR：Game Mammal Hunting（各岛物种表、执照、橙色、狩猎时间、合法武器、私人土地、枪支登记、受保护物种）",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/mammal",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR：Hunt Hawaiʻi Island（物种表、适应性管理规则、地图）",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/hawaiiisland/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-123 Exhibit 11（2019）：Hawaiʻi 岛各单元猎兽季节、袋限、武器",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit11_Ch13-123_GameMammals_HawaiiIsland.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Hawaiʻi 岛适应性管理规则（2026-05-18 生效至 2028-05-18；修订 Exhibit 11：A、D、E、F、G、I、K 单元）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/04/Exhibit-View-Notice-AMRC-2026-3.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR：2026 Puʻu Waʻawaʻa / Puʻu Anahulu 青少年、残障和前装枪猎公告（公羊标签 $10 / $25）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/07/DOFAW-Ann-FY26-PWW-PAH-muzzleloader-combined-1.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR：Announcement for the 2026-2027 Hawaiʻi Game Bird Hunting Season（猎鸟季 2026-11-07 至 2027-01-31，及猎鸟季期间关闭的猎兽单元）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/2026-2027-FINAL_Game-Bird-Season-Announcement.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 第 13-123 章 Rules Regulating Game Mammal Hunting（2015 年版；§13-123-5 抽签、§13-123-22 公共猎区通用规定、§13-123-23 标签、Exhibit 13 费用表）",
+        "url": "https://dlnr.hawaii.gov/dofaw/files/2013/09/HAR-123-Game-Mammals.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "mouflon-sheep",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw",
+      "landowner"
+    ],
+    "summaryZh": "摩弗伦羊在两个岛：**Hawaiʻi 岛**按「wild sheep」（野羊）在公共猎区直接打，A 单元 Mauna Kea 和 G 单元 Kaʻohe 不限量，Puʻu Waʻawaʻa / Puʻu Anahulu 打公羊须买 $10 / 外州 $25 的标签（不抽签）。**Lānaʻi** 只有抽签：Lānaʻi 合作狩猎管理区的摩弗伦羊季每年夏秋，2026 年 3 月 30 日–5 月 1 日在 Go Hunt Hawaiʻi 网上申请（每人 $10），射箭 7 月、青少年和前装枪各一个周末、步枪 8–9 月按周末排；袋限 3 只（1 母羊、1 任意性别、1 非典型公羊），每张标签外州 $125（居民 $20）。外州人与夏威夷居民同池，最多 8 人组队，2025、2026 年所有申请人都排到了猎期。**2027 年 Lānaʻi 季尚未公布**（往年 3 月底开始申请）。私人土地全年可猎（地主许可）。",
+    "seasonsZh": "- **Lānaʻi 2026 年季**（已结束）：射箭 7 月 15–19 日、22–26 日；青少年 7 月 31 日–8 月 2 日；前装枪 8 月 7–9 日；步枪 8 月 14 日起按周末（名单排到第 7 个周末）。2027 年季尚未公布；HAR Exhibit 7 的惯例是射箭 7 月底至 8 月初 8 天、青少年 8 月第二个周末、前装枪第三个周末、之后 9 个周末步枪\n- **Hawaiʻi 岛**：同野化绵羊——A 单元全年（猎鸟日除外）、G 单元全年每天、E / F 单元 3–7 月射箭和 9–10 月前装枪（公羊须标签）\n- **私人土地**：全年（凭地主许可）",
+    "bagLimitZh": "- **Lānaʻi（2026 年）**：每人每个猎 3 只——1 只母羊、1 只任意性别、1 只非典型公羊；须买母羊和任意性别标签各一张，非典型公羊标签免费，可能另发免费母羊标签\n- **Hawaiʻi 岛**：A、G 单元不限量；E、F 单元按公羊标签（见野化绵羊）",
+    "tagFees": [
+      {
+        "nameZh": "Lānaʻi 抽签申请费（白斑鹿 / 摩弗伦羊）",
+        "nameEn": "Lānaʻi Axis Deer / Mouflon Sheep Lottery Application",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "每人每个猎 $10，居民和外州人一样，**不退**（「non-refundable even if the hunt is modified, cancelled or you are unable to participate」）。只能在 Go Hunt Hawaiʻi 网上申请。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "Lānaʻi 摩弗伦羊标签（每张）",
+        "nameEn": "Lānaʻi Mouflon Sheep Tag",
+        "residentFee": 20,
+        "nonresidentFee": 125,
+        "noteZh": "2026 年季每人须买母羊标签和任意性别标签各一张（$20 / $125 各一张），非典型公羊标签免费；2027 年季尚未公布。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "nameZh": "Hawaiʻi 岛 Puʻu Waʻawaʻa / Puʻu Anahulu 公羊标签",
+        "nameEn": "Puʻu Waʻawaʻa / Puʻu Anahulu Ram Tag",
+        "residentFee": 10,
+        "nonresidentFee": 25,
+        "noteZh": "Hawaiʻi 岛 E 单元 Puʻu Anahulu 东段和 F 单元 Puʻu Waʻawaʻa / Puʻu Anahulu 西段打公羊（典型和非典型）要标签，野猪和山羊不用。网上、Hilo 办公室或报到站买，不抽签。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "units",
+    "sources": [
+      {
+        "label": "DLNR：Game Mammal Hunting（各岛物种表、执照、橙色、狩猎时间、合法武器、私人土地、枪支登记、受保护物种）",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/mammal",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR：Hunt Lānaʻi",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/lanai/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR：Hunt Hawaiʻi Island（物种表、适应性管理规则、地图）",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/hawaiiisland/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-123 Exhibit 7（2019）：Lānaʻi 摩弗伦羊和白斑鹿猎",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit7_Ch13-123_GameMammals_Lanai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-123 Exhibit 11（2019）：Hawaiʻi 岛各单元猎兽季节、袋限、武器",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit11_Ch13-123_GameMammals_HawaiiIsland.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Hawaiʻi 岛适应性管理规则（2026-05-18 生效至 2028-05-18；修订 Exhibit 11：A、D、E、F、G、I、K 单元）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/04/Exhibit-View-Notice-AMRC-2026-3.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR：2026 Lānaʻi Mouflon Sheep Season Public Notice（申请 3/30–5/1、抽签 5/22、袋限 3 只、标签）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/03/2026-Mouflon-Public-Notice-Official.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR：2026 Lānaʻi 摩弗伦羊抽签公开名单（只统计人数）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/05/Public-Listing-Mouflon-2026.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR 2026-09-09：Lowell 飓风损坏 Kaumālapaʻu 港，提醒去 Lānaʻi 的猎人自带补给",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/09/Lanai-Hunt-Announcement-Hurricane-Lowell-Damages-to-Infrastructure-2.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR：2026 Puʻu Waʻawaʻa / Puʻu Anahulu 青少年、残障和前装枪猎公告（公羊标签 $10 / $25）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/07/DOFAW-Ann-FY26-PWW-PAH-muzzleloader-combined-1.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "axis-deer",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw",
+      "landowner"
+    ],
+    "summaryZh": "白斑鹿在 Maui、Molokaʻi、Lānaʻi 三岛。**Maui 和 Molokaʻi 不抽签**：在公共猎区打猪和山羊的开放日，「Any deer encountered while hunting on a public hunting area ... may be taken by the hunter regardless of number or sex」；Maui C / D / E 单元自 2026-10-21 起把白斑鹿列入且不限量（D 单元全年每天，E 只准射箭）。**Lānaʻi 只有抽签**：2027 年季已于 2026-12-04 抽完——鹿群减少，射箭每期 25 人、前装枪 25 人、步枪 5 个周末每周末 55 人；步枪 2,403 人申请只中 276 人（约 11.5%），射箭约 18%，前装枪约 20%，青少年全中；袋限每个猎 1 头公鹿，标签外州 $125（居民 $20）。外州人与居民同池，最多 8 人组队。白斑鹿危害严重，私人土地全年可猎（地主许可）。",
+    "seasonsZh": "2026–27 年：\n- **Lānaʻi 2027 年季**（只限中签者）：射箭 2 月 3–7、10–14、17–21、24–28 日（1、2、3 单元）；青少年 3 月 5–7 日；前装枪 3 月 12–14 日；步枪 3 月 19 日–4 月 18 日 5 个周末（周五至周日，1、2 单元）\n- **Maui**：A 单元全年每天；B 单元周末和州假日；D 单元全年每天；C 单元全年但猎鸟日除外（目前因风暴关闭）；E 单元射箭全年每天（猎鸟季关闭）；F 单元 2–10 月周末（2027-02-06 重开）\n- **Molokaʻi**：A、B 单元全年周末和州假日；C–E 单元 2–10 月周末和州假日（2027-02-06 重开）\n- **私人土地**：全年（凭地主许可）",
+    "bagLimitZh": "- **Maui、Molokaʻi 公共猎区**：不限数量和性别\n- **Lānaʻi 2027**：每个中签的猎 1 头公鹿；买鹿标签时可能免费发摩弗伦母羊标签；有未用标签时可顺带打山羊，不限数量和性别",
+    "tagFees": [
+      {
+        "nameZh": "Lānaʻi 抽签申请费（白斑鹿 / 摩弗伦羊）",
+        "nameEn": "Lānaʻi Axis Deer / Mouflon Sheep Lottery Application",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "每人每个猎 $10，居民和外州人一样，**不退**（「non-refundable even if the hunt is modified, cancelled or you are unable to participate」）。只能在 Go Hunt Hawaiʻi 网上申请。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "Lānaʻi 白斑鹿标签（公鹿）",
+        "nameEn": "Lānaʻi Axis Deer (Buck) Tag",
+        "residentFee": 20,
+        "nonresidentFee": 125,
+        "noteZh": "中签后买：「Hawaiʻi residents will be assessed twenty dollars ($20.00) and non-Hawaiʻi residents one hundred twenty-five dollars ($125.00) for each axis deer tag.」青少年猎免费。买鹿标签时可能免费发摩弗伦母羊标签。建议先在 Go Hunt 网上买好打印，报到站发标签可能有限。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "units",
+    "sources": [
+      {
+        "label": "DLNR：Game Mammal Hunting（各岛物种表、执照、橙色、狩猎时间、合法武器、私人土地、枪支登记、受保护物种）",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/mammal",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR：Hunt Maui",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/maui/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR：Hunt Molokaʻi",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/molokai/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR：Hunt Lānaʻi",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/lanai/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-123 Exhibit 5（2019）：Molokaʻi 各单元猎兽季节、袋限、武器",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit5_Ch13-123_GameMammals_Molokai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-123 Exhibit 7（2019）：Lānaʻi 摩弗伦羊和白斑鹿猎",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit7_Ch13-123_GameMammals_Lanai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-123 Exhibit 9（2019）：Maui 各单元猎兽季节、袋限、武器",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit9_Ch13-123_GameMammals_Maui.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Maui 适应性管理规则（2026-10-21 生效至 2028-10-21；C、D、E 单元不限量并加入白斑鹿）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/07/Exhibit-View-Maui-Notice-AMRC-2026.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR：2027 Lānaʻi Axis Deer Hunting Season Announcement（申请 2026-10-12 至 11-13、$10、四个猎、袋限、报到）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/2027-Lanaʻi-Axis-Deer-Hunt-Announcement_DOFAW-webpage_Letterhead_SDM.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR：2027 Lānaʻi 白斑鹿公告修订版（2026 年 11 月：步枪缩为 5 个周末、每周末 55 人，射箭每期 25 人，前装枪 25 人）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/11/2027-Lanaʻi-Axis-Deer-Hunt-Announcement-Amended.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Go Hunt Hawaiʻi：2027 Lānaʻi Axis Deer 步枪猎页面（申请须知和附录：组队、标签 $20 / $125、报到站不卖执照、禁止商业向导）",
+        "url": "https://gohunthawaii.ehawaii.gov/public/hunts/6f--677c15af9f02eb7",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR：2027 Lānaʻi Axis Deer Lottery Results 公开名单（本站只按行统计申请 / 中签人数和组数，不记录姓名）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/12/Public-listing-2027-Lanai-axis-deer.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR：2026 Lānaʻi Axis Deer Results 公开名单（只统计人数）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2025/12/2026-Lanai-axis-deer-results-Public-listing.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR：Announcement for the 2026-2027 Hawaiʻi Game Bird Hunting Season（猎鸟季 2026-11-07 至 2027-01-31，及猎鸟季期间关闭的猎兽单元）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/2026-2027-FINAL_Game-Bird-Season-Announcement.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR 2026-11-30：Maui Nui 私人土地主白斑鹿控制奖励计划（Landowner Incentive Program，每条合格鹿尾最高 $50）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/12/NR-Landowner-Incentive-Program.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "blacktail-deer",
+    "status": "limited",
+    "access": [
+      "draw",
+      "otc"
+    ],
+    "summaryZh": "黑尾鹿**只在 Kauaʻi**，只能凭许可或标签打。秋季三种：**射箭**（F 单元 9–12 月每天、J 和 K 单元周末，D 单元 6–8 月只准射箭；许可外州 $25，直接买）、**前装枪**（A、B 单元 9 月第一个周末，$25）、**步枪**（A、B 单元 9–10 月，抽签只排日期，「All qualified applicants will be issued permits」，每人分到 A 单元一个周末 + B 单元一个周末，外州 $30 含标签）。三种可以都报，但每执照年只能打 1 头鹿。步枪申请只收纸质表和支票 / 汇票（2026 年 7 月 31 日截止）。另外 E1 / E2 / H 单元的年度许可（外州 $25）可打任意性别的鹿。A 单元只准打叉角以上的公鹿；A、L 单元目前关闭。2027 年鹿季尚未公布。",
+    "seasonsZh": "2026 年（已结束；2027 年季往年 6–7 月公布）：\n- **射箭**：F 单元 9 月 1 日–12 月 31 日每天；J、K 单元同期周末和州假日；D 单元 6–8 月（只准射箭）和 9–12 月猪季周末\n- **前装枪**：A、B 单元 9 月 5–6 日\n- **步枪**（抽签排日期）：A 单元 9 月 12 日–10 月 25 日 7 个周末（只周六、周日）；B 单元 9 月 11 日–10 月 26 日（周五至周一）；没有补猎周末\n- **E1、H 单元**：全年周五至周一和州假日；**E2 单元**全年每天（年度许可）\n- L 单元（Waimea Heights）关闭",
+    "bagLimitZh": "- 每执照年 1 头鹿（射箭、前装枪、步枪合计）\n- **A 单元**：1 头有角公鹿，叉角或以上（fork horn or better）\n- **B 单元及射箭季**：1 头任意性别\n- **E1 / E2 / H 年度许可**：鹿、野猪、山羊每人每天合计 2 只\n- 打到鹿后可无枪陪同队友到季末；鹿送 Kōkeʻe 或 Puʻu ʻŌpae 报到站称重",
+    "tagFees": [
+      {
+        "nameZh": "Kauaʻi 黑尾鹿步枪抽签（申请 + 标签）",
+        "nameEn": "Kauaʻi Black-tailed Deer Rifle Lottery Application & Tag",
+        "residentFee": 15,
+        "nonresidentFee": 30,
+        "noteZh": "2026 年：申请时连标签一起付，居民 $15、外州 $30，不退；所有合格申请人都发许可（抽签只排周末）。纸质申请，支票或汇票，不收信用卡。HAR Exhibit 13 拆分为申请费 $5 / $5 + 步枪标签 $10 / $25。",
+        "group": "tag",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "Kauaʻi 黑尾鹿射箭许可（F、J、K、L 单元）",
+        "nameEn": "Kauaʻi Deer Archery Permit (Units F, J, K & L)",
+        "residentFee": 5,
+        "nonresidentFee": 25,
+        "noteZh": "2026 年 9 月 1 日–12 月 31 日射箭季用；Go Hunt 网上卖到 2026-12-31。L 单元目前关闭。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "Kauaʻi 黑尾鹿前装枪许可（A、B 单元）",
+        "nameEn": "Kauaʻi Deer Muzzleloader Permit-Tag",
+        "residentFee": 5,
+        "nonresidentFee": 25,
+        "noteZh": "2026 年只在 9 月 5–6 日（A、B 单元），不抽签。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "Kauaʻi 山羊 / 鹿 / 野猪年度许可（E1、E2、H 单元）",
+        "nameEn": "Kauaʻi Goat/Deer/Pig Permit (Units E & H)",
+        "residentFee": 10,
+        "nonresidentFee": 25,
+        "noteZh": "Go Hunt 网上直接买；许可可打任意性别的鹿、野猪和山羊（每人每天合计 2 只）。有效期 2026-07-01 至 2027-06-30。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "units",
+    "sources": [
+      {
+        "label": "DLNR：Game Mammal Hunting（各岛物种表、执照、橙色、狩猎时间、合法武器、私人土地、枪支登记、受保护物种）",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/mammal",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR：Hunt Kauaʻi",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/kauai/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-123 Exhibit 1（2019）：Kauaʻi 各单元猎兽季节、袋限、武器",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit1_Ch13-123_GameMammals_Kauai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR：2026 Black-tailed Deer Season on Kauaʻi（射箭、前装枪、步枪抽签，袋限，报到，费用）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/07/2026-Deer-Announcement.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR：2026 Kauaʻi 黑尾鹿步枪抽签申请表（纸质，最多 8 人，填猎人教育卡号）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/07/2026-DEER-Rifle-app.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Go Hunt Hawaiʻi：Purchase Tags & Permits（Kauaʻi 年度许可价格和日期、报到要求、OuterSpatial）",
+        "url": "https://gohunthawaii.ehawaii.gov/public/tags",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR 2026 年 11 月：Kauaʻi Hunting Units Reopen for Game Bird and Game Mammal Seasons（猎兽开放 B、C、D、E1、E2、F、G、H、J、K 单元；A、L 关闭）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/11/DOFAW-Kauai-GB-Season-Announcement.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 第 13-123 章 Rules Regulating Game Mammal Hunting（2015 年版；§13-123-5 抽签、§13-123-22 公共猎区通用规定、§13-123-23 标签、Exhibit 13 费用表）",
+        "url": "https://dlnr.hawaii.gov/dofaw/files/2013/09/HAR-123-Game-Mammals.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  }
+]

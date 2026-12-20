@@ -171,10 +171,10 @@ export function StatePage() {
                   <tr key={r.speciesZh}>
                     <th scope="row">{r.speciesZh}</th>
                     <td>{r.choices}</td>
-                    <td>{r.firstRoundZh}</td>
-                    <td>{r.splitZh}</td>
-                    <td>{r.nonresidentZh}</td>
-                    <td>{r.resetZh}</td>
+                    <td><Inline text={r.firstRoundZh} /></td>
+                    <td><Inline text={r.splitZh} /></td>
+                    <td><Inline text={r.nonresidentZh} /></td>
+                    <td><Inline text={r.resetZh} /></td>
                   </tr>
                 ))}
               </tbody>

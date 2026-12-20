@@ -146,7 +146,7 @@ export function SpeciesStatePage() {
                 <tbody>
                   {ss.tagFees.map((f) => (
                     <tr key={f.nameEn}>
-                      <td>{f.nameZh}<small>{f.nameEn}{f.noteZh ? ` · ${f.noteZh}` : ''}</small></td>
+                      <td>{f.nameZh}<small>{f.nameEn}{f.noteZh ? <> · <Inline text={f.noteZh} /></> : ''}</small></td>
                       <td className="n">{usd(f.residentFee)}</td>
                       <td className="n">{usd(f.nonresidentFee)}</td>
                     </tr>

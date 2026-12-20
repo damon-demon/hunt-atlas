@@ -8,6 +8,7 @@ import { CreepPanel } from './CreepPanel';
 import { LotteryPanel } from './LotteryPanel';
 import { Nearby } from './Nearby';
 import { Sources } from './bits';
+import { Inline } from './Markdown';
 
 interface Props {
   s: ScoredHunt;
@@ -140,15 +141,15 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, pool, 
       {d?.byPoints && d.byPoints.length > 0 && <PointsChart draw={d} myPoints={points} />}
       {d && access === 'draw' && pointsMatter(h) && pointsDraw && d.weighting !== 'points' && !d.randomPool && <CreepPanel hunt={h} points={points ?? 0} residency={s.residency} pool={pool} />}
       {d && access === 'draw' && !usesPoints && d.preferenceShare === undefined && <LotteryPanel hunt={h} residency={s.residency} />}
-      {d?.noteZh && <p className="note">{d.noteZh}</p>}
-      {h.harvest?.noteZh && <p className="note">{h.harvest.noteZh}</p>}
+      {d?.noteZh && <p className="note"><Inline text={d.noteZh} /></p>}
+      {h.harvest?.noteZh && <p className="note"><Inline text={h.harvest.noteZh} /></p>}
       {h.publicLandZh && (
         <p className="note">
           <b>公共土地：</b>
           {h.publicLandZh}
         </p>
       )}
-      {h.notesZh && <p className="note">{h.notesZh}</p>}
+      {h.notesZh && <p className="note"><Inline text={h.notesZh} /></p>}
 
       {siblings.length > 1 && (
         <section className="siblings">

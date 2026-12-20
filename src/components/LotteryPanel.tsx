@@ -3,6 +3,7 @@ import type { DrawStats, Hunt } from '../types';
 import { seriesFor, useHistory } from '../lib/history';
 import type { Residency } from '../lib/scoring';
 import { num, pct } from '../lib/format';
+import { Inline } from './Markdown';
 
 const LINE = '#2A6FB0';
 const RECENT = 3; // years averaged for the "if you keep applying" estimate
@@ -99,7 +100,7 @@ export function LotteryPanel({ hunt, residency }: Props) {
 
       <p className="chart-sub">
         中签率 = 当年{who}抽中人数 ÷ {who}申请人数（官方抽签结果）。“至少抽中一次”假设名额和申请人数保持近 {recent.length} 年的水平，只是参考。
-        {hist.get(hunt.id)?.noteZh ? ` ${hist.get(hunt.id)!.noteZh}` : ''}
+        {hist.get(hunt.id)?.noteZh ? <> <Inline text={hist.get(hunt.id)!.noteZh!} /></> : ''}
       </p>
 
       <details className="more">

@@ -1,0 +1,411 @@
+{
+  "mapNoteZh": "夏威夷的公共猎区是 DLNR（夏威夷州土地和自然资源部）林业与野生动物处（DOFAW）划定的公共狩猎单元（Public Hunting Unit），在考艾岛、瓦胡岛、莫洛凯岛、拉奈岛、毛伊岛和夏威夷岛（大岛）六个岛上，编号写成「岛名-单元」，例如 KAUAI-A、OAHU-C、LANAI-1、HAWAII-K。猎兽（野猪、山羊、野绵羊、摩弗伦羊、鹿）和猎鸟各有一套单元：猎兽单元按 HAR 13-123，猎鸟单元按 HAR 13-122，编号里带 BIRD（如 HAWAII-BIRD-A）。同一个字母不一定是同一块地：夏威夷岛猎鸟 A 单元多了 Puʻu Mali 恢复区、G 单元多了 Kaʻohe 恢复区，瓦胡岛的猎鸟单元是 1、2 两个，夏威夷岛 J 单元（Kapāpala 牧场合作猎区）和考艾岛 I 单元（Wailua 猎物管理区）只开放猎鸟，莫洛凯岛猎鸟只有 C、D、E 单元，毛伊岛只有 C、F 单元。考艾岛 E 单元分 E1、E2 两块（Mohihi 溪以北和以南）。夏威夷岛猎鸟时间表里单列的 PTA 是 E 单元里的 Pōhakuloa 训练场（美军训练场，开放与否听军方安排），单独画出。只在单元一部分有效的猎季（Pōhakuloa 训练场、Mauna Loa 猎物管理区和林地保护区、Puʻu Anahulu 猎物管理区东区、Kīpuka ʻĀinahou、Kapāpala 林地保护区、Kapāpala 牧场合作猎区、毛伊岛 C 单元里的 Kaonoulu 牧场合作猎区，以及另行公布的 Kahua/Ponoholo 牧场猎鸟特许区）画在单元上层的特别猎区里。单元之间的空白是安全区、禁猎区和关闭的林段；只在私人土地上（须地主许可）的狩猎地图画不出来。边界是 2015 年 5 月生效的狩猎规则的版本，来自 DOFAW 交给夏威夷州 GIS 计划的官方图层，DLNR 各岛的公共猎区网络地图用的也是它；为了加载快做了简化（只删减了多余的点，没有挪动边界，偏差不到 10 米）。DLNR 说明此后新增或撤销的猎区不在这份图上（例如考艾岛 Nounou 山新开放的约 700 英亩弓猎区；C 单元 Līhuʻe-Kōloa 和 Moloaʻa 新增的地块可能也没画进去），最新边界请问 DOFAW 各岛办公室；风暴损毁等临时关闭以 DLNR 的狩猎公告为准，边界以 HAR 13-122、13-123 的文字和附图为准。",
+  "layers": [
+    {
+      "layer": "units",
+      "nameZh": "猎兽公共狩猎单元（HAR 13-123：野猪、山羊、野绵羊、摩弗伦羊、鹿）",
+      "file": "units.geojson",
+      "source": {
+        "label": "Hawaiʻi Statewide GIS Program: \"Public Hunting Areas\" (item 903568fa96f44e83a376a8aaf128d49e; DLNR Division of Forestry and Wildlife data for the hunting rules adopted 05/09/2015, received from DOFAW November 2017; the layer of DLNR's six \"<island> Public Hunting Areas\" web maps on dlnr.hawaii.gov/recreation/current-hunting-maps/)",
+        "url": "https://geodata.hawaii.gov/arcgis/rest/services/Terrestrial/MapServer/33",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "Hawaiʻi Statewide GIS Program: \"Public Hunting Areas\" (item 903568fa96f44e83a376a8aaf128d49e; DLNR Division of Forestry and Wildlife data for the hunting rules adopted 05/09/2015, received from DOFAW November 2017; the layer of DLNR's six \"<island> Public Hunting Areas\" web maps on dlnr.hawaii.gov/recreation/current-hunting-maps/)",
+          "url": "https://geodata.hawaii.gov/arcgis/rest/services/Terrestrial/MapServer/33",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "HAR Title 13 Chapter 123, Rules Regulating Game Mammal Hunting (am and comp 05/09/2015), §§13-123-14 to 13-123-21 and the island area maps (Exhibits 2-12)",
+          "url": "https://dlnr.hawaii.gov/dofaw/files/2013/09/HAR-123-Game-Mammals.pdf",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "KAUAI-A",
+          "name": "Kauaʻi Unit A – Puʻu Ka Pele Forest Reserve (part) & Kekaha Game Management Area"
+        },
+        {
+          "zoneId": "KAUAI-B",
+          "name": "Kauaʻi Unit B – Nā Pali-Kona & Puʻu Ka Pele Forest Reserves (Pihea to Mokihana Ridge)"
+        },
+        {
+          "zoneId": "KAUAI-C",
+          "name": "Kauaʻi Unit C – Halelea, Kealia, Moloaʻa & Līhuʻe-Koloa Forest Reserves (parts)"
+        },
+        {
+          "zoneId": "KAUAI-D",
+          "name": "Kauaʻi Unit D – Kōkeʻe State Park (Kumuwela Ridge, Berry Flats, Kahuamaa Flats)"
+        },
+        {
+          "zoneId": "KAUAI-E1",
+          "name": "Kauaʻi Unit E1 – Nā Pali-Kona FR & Hono O Nā Pali NAR (Alakaʻi, north of Mohihi Stream)"
+        },
+        {
+          "zoneId": "KAUAI-E2",
+          "name": "Kauaʻi Unit E2 – Nā Pali-Kona FR (Alakaʻi, south of Mohihi Stream)"
+        },
+        {
+          "zoneId": "KAUAI-F",
+          "name": "Kauaʻi Unit F – Mokihana Ridge and state lands in Waimea Canyon"
+        },
+        {
+          "zoneId": "KAUAI-G",
+          "name": "Kauaʻi Unit G – Nā Pali Coast State Park & Hono O Nā Pali NAR (Hanakapiai to Kalalau valleys)"
+        },
+        {
+          "zoneId": "KAUAI-H",
+          "name": "Kauaʻi Unit H – Puʻu Ka Pele & Nā Pali-Kona FRs, Kuia NAR (Makaha Ridge to Honopu)"
+        },
+        {
+          "zoneId": "KAUAI-J",
+          "name": "Kauaʻi Unit J – Puʻu Ka Pele FR & Waimea Canyon State Park (part)"
+        },
+        {
+          "zoneId": "KAUAI-K",
+          "name": "Kauaʻi Unit K – Waimea Canyon Rim & Kalalau Rim Sections"
+        },
+        {
+          "zoneId": "KAUAI-L",
+          "name": "Kauaʻi Unit L – ADC lands between Kōkeʻe Road and Waimea Canyon Road"
+        },
+        {
+          "zoneId": "OAHU-A",
+          "name": "Oʻahu Unit A – Kuaokalā GMA & Forest Reserve (part), Mokulēʻia Forest Reserve (parts)"
+        },
+        {
+          "zoneId": "OAHU-B",
+          "name": "Oʻahu Unit B – Mākua-Keaʻau Forest Reserve (part)"
+        },
+        {
+          "zoneId": "OAHU-C",
+          "name": "Oʻahu Unit C – Waiʻanae Kai FR (Kumaipo), Kaipapau & Hauula FRs, ʻEwa FR (Waimano)"
+        },
+        {
+          "zoneId": "OAHU-D",
+          "name": "Oʻahu Unit D – Pupukea-Paumalu FR, Kuliouou FR, Honolulu Watershed FR (Wailupe, Kuliouou II)"
+        },
+        {
+          "zoneId": "OAHU-E",
+          "name": "Oʻahu Unit E – Honolulu Watershed FR at the Pali Highway (subunits 1 and 2)"
+        },
+        {
+          "zoneId": "OAHU-F",
+          "name": "Oʻahu Unit F – Ahupuaʻa ʻO Kahana State Park (part)"
+        },
+        {
+          "zoneId": "OAHU-G",
+          "name": "Oʻahu Unit G – ʻEwa Forest Reserve (Poamoho)"
+        },
+        {
+          "zoneId": "MOLOKAI-A",
+          "name": "Molokaʻi Unit A – Molokaʻi Forest Reserve (Keopukaloa & Honouliwai)"
+        },
+        {
+          "zoneId": "MOLOKAI-B",
+          "name": "Molokaʻi Unit B – Molokaʻi Forest Reserve (Wailau, Ualapue, Kahananui, East Ohia, Pukoo, Ahaino)"
+        },
+        {
+          "zoneId": "MOLOKAI-C",
+          "name": "Molokaʻi Unit C – Molokaʻi Forest Reserve in Kalawao County"
+        },
+        {
+          "zoneId": "MOLOKAI-D",
+          "name": "Molokaʻi Unit D – Molokaʻi Forest Reserve north of the Maunahui Forest Access Road"
+        },
+        {
+          "zoneId": "MOLOKAI-E",
+          "name": "Molokaʻi Unit E – Molokaʻi Forest Reserve south (makai) of the Maunahui Forest Access Road"
+        },
+        {
+          "zoneId": "LANAI-1",
+          "name": "Lānaʻi Unit 1 – Lānaʻi Cooperative GMA west of the Guard Road"
+        },
+        {
+          "zoneId": "LANAI-2",
+          "name": "Lānaʻi Unit 2 – Lānaʻi Cooperative GMA, north end (Polihua to Keomuku)"
+        },
+        {
+          "zoneId": "LANAI-3",
+          "name": "Lānaʻi Unit 3 – Lānaʻi Cooperative GMA east of the Guard Road (mammals: archery only)"
+        },
+        {
+          "zoneId": "MAUI-A",
+          "name": "Maui Unit A – West Maui, Hāna & Kīpahulu Forest Reserves (parts)"
+        },
+        {
+          "zoneId": "MAUI-B",
+          "name": "Maui Unit B – Koʻolau Forest Reserve"
+        },
+        {
+          "zoneId": "MAUI-C",
+          "name": "Maui Unit C – Kula Forest Reserve (incl. Kaonoulu Ranch) & Kahikinui Forest Reserve"
+        },
+        {
+          "zoneId": "MAUI-D",
+          "name": "Maui Unit D – Makawao Forest Reserve"
+        },
+        {
+          "zoneId": "MAUI-E",
+          "name": "Maui Unit E – Kula Forest Reserve, Kamaole Section (mammals: archery only)"
+        },
+        {
+          "zoneId": "MAUI-F",
+          "name": "Maui Unit F – Kahakuloa GMA & West Maui Forest Reserve (part)"
+        },
+        {
+          "zoneId": "HAWAII-A",
+          "name": "Hawaiʻi Unit A – Mauna Kea Forest Reserve & Game Management Area"
+        },
+        {
+          "zoneId": "HAWAII-B",
+          "name": "Hawaiʻi Unit B – Kohala, Hāmākua, Hilo, Waiākea, Upper Waiākea, ʻŌlaʻa, Kapāpala, Kaʻū, South Kona, Honuaʻula & Waiaha Springs Forest Reserves"
+        },
+        {
+          "zoneId": "HAWAII-C",
+          "name": "Hawaiʻi Unit C – Hilo Forest Reserve, upper Laupāhoehoe & Pīhā Sections"
+        },
+        {
+          "zoneId": "HAWAII-D",
+          "name": "Hawaiʻi Unit D – Hilo & Kohala Restricted Watersheds, Keauohana Forest Reserve"
+        },
+        {
+          "zoneId": "HAWAII-E",
+          "name": "Hawaiʻi Unit E – Pōhakuloa Training Area, Puʻu Anahulu GMA East Section, Mauna Loa GMA & FR, Kīpuka ʻĀinahou"
+        },
+        {
+          "zoneId": "HAWAII-F",
+          "name": "Hawaiʻi Unit F – Puʻu Waʻawaʻa Forest Reserve & Puʻu Anahulu GMA West Section"
+        },
+        {
+          "zoneId": "HAWAII-G",
+          "name": "Hawaiʻi Unit G – Kaʻohe Game Management Area"
+        },
+        {
+          "zoneId": "HAWAII-H",
+          "name": "Hawaiʻi Unit H – Kūlani buffer zone"
+        },
+        {
+          "zoneId": "HAWAII-I",
+          "name": "Hawaiʻi Unit I – Kalōpā & Honokaʻa (Hāmākua FR), Nānāwale FR, Honuaʻula FR (Makaula-ʻOʻoma tract), Mālama Kī FR"
+        },
+        {
+          "zoneId": "HAWAII-K",
+          "name": "Hawaiʻi Unit K – Natural Area Reserves (Puʻu O ʻUmi, Waiākea 1942 Lava Flow, Kahaualeʻa, Kīpāhoehoe, Laupāhoehoe, Manukā, Mauna Kea Ice Age, Puʻu Makaʻala)"
+        }
+      ]
+    },
+    {
+      "layer": "bird-units",
+      "nameZh": "猎鸟公共狩猎单元（HAR 13-122）",
+      "file": "bird-units.geojson",
+      "source": {
+        "label": "Hawaiʻi Statewide GIS Program: \"Public Hunting Areas\" (item 903568fa96f44e83a376a8aaf128d49e; DLNR Division of Forestry and Wildlife data for the hunting rules adopted 05/09/2015, received from DOFAW November 2017; the layer of DLNR's six \"<island> Public Hunting Areas\" web maps on dlnr.hawaii.gov/recreation/current-hunting-maps/)",
+        "url": "https://geodata.hawaii.gov/arcgis/rest/services/Terrestrial/MapServer/33",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "Hawaiʻi Statewide GIS Program: \"Public Hunting Areas\" (item 903568fa96f44e83a376a8aaf128d49e; DLNR Division of Forestry and Wildlife data for the hunting rules adopted 05/09/2015, received from DOFAW November 2017; the layer of DLNR's six \"<island> Public Hunting Areas\" web maps on dlnr.hawaii.gov/recreation/current-hunting-maps/)",
+          "url": "https://geodata.hawaii.gov/arcgis/rest/services/Terrestrial/MapServer/33",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "HAR Title 13 Chapter 122, Rules Regulating Game Bird Hunting (am and comp 05/09/2015), §§13-122-11 to 13-122-11.8 and the island area maps (Exhibits 2-12)",
+          "url": "https://dlnr.hawaii.gov/dofaw/files/2013/09/HAR-122-Game-Birds.pdf",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "KAUAI-BIRD-A",
+          "name": "Kauaʻi game bird Unit A – Puʻu Ka Pele Forest Reserve (part) & Kekaha GMA"
+        },
+        {
+          "zoneId": "KAUAI-BIRD-B",
+          "name": "Kauaʻi game bird Unit B – Nā Pali-Kona & Puʻu Ka Pele Forest Reserves (Pihea to Mokihana Ridge)"
+        },
+        {
+          "zoneId": "KAUAI-BIRD-E1",
+          "name": "Kauaʻi game bird Unit E1 – Nā Pali-Kona FR & Hono O Nā Pali NAR (north of Mohihi Stream)"
+        },
+        {
+          "zoneId": "KAUAI-BIRD-E2",
+          "name": "Kauaʻi game bird Unit E2 – Nā Pali-Kona FR (south of Mohihi Stream)"
+        },
+        {
+          "zoneId": "KAUAI-BIRD-H",
+          "name": "Kauaʻi game bird Unit H – Puʻu Ka Pele & Nā Pali-Kona FRs, Kuia NAR"
+        },
+        {
+          "zoneId": "KAUAI-BIRD-I",
+          "name": "Kauaʻi game bird Unit I – Wailua Game Management Area"
+        },
+        {
+          "zoneId": "KAUAI-BIRD-J",
+          "name": "Kauaʻi game bird Unit J – Puʻu Ka Pele FR & Waimea Canyon State Park (part; archery only)"
+        },
+        {
+          "zoneId": "KAUAI-BIRD-L",
+          "name": "Kauaʻi game bird Unit L – ADC lands between Kōkeʻe Road and Waimea Canyon Road"
+        },
+        {
+          "zoneId": "OAHU-BIRD-1",
+          "name": "Oʻahu game bird Unit 1 – Kuaokalā GMA & Forest Reserve, Mokulēʻia Forest Reserve (part)"
+        },
+        {
+          "zoneId": "OAHU-BIRD-2",
+          "name": "Oʻahu game bird Unit 2 – Mākua-Keaʻau Forest Reserve (part)"
+        },
+        {
+          "zoneId": "MOLOKAI-BIRD-C",
+          "name": "Molokaʻi game bird Unit C – Molokaʻi Forest Reserve in Kalawao County"
+        },
+        {
+          "zoneId": "MOLOKAI-BIRD-D",
+          "name": "Molokaʻi game bird Unit D – Molokaʻi Forest Reserve north of the Maunahui Forest Access Road"
+        },
+        {
+          "zoneId": "MOLOKAI-BIRD-E",
+          "name": "Molokaʻi game bird Unit E – Molokaʻi Forest Reserve south (makai) of the Maunahui Road"
+        },
+        {
+          "zoneId": "LANAI-BIRD-1",
+          "name": "Lānaʻi game bird Unit 1 – Lānaʻi Cooperative GMA west of the Guard Road"
+        },
+        {
+          "zoneId": "LANAI-BIRD-2",
+          "name": "Lānaʻi game bird Unit 2 – Lānaʻi Cooperative GMA, north end"
+        },
+        {
+          "zoneId": "LANAI-BIRD-3",
+          "name": "Lānaʻi game bird Unit 3 – Lānaʻi Cooperative GMA east of the Guard Road"
+        },
+        {
+          "zoneId": "MAUI-BIRD-C",
+          "name": "Maui game bird Unit C – Kula Forest Reserve (incl. Kaonoulu Ranch) & Kahikinui Forest Reserve"
+        },
+        {
+          "zoneId": "MAUI-BIRD-F",
+          "name": "Maui game bird Unit F – Kahakuloa GMA & West Maui Forest Reserve (part)"
+        },
+        {
+          "zoneId": "HAWAII-BIRD-A",
+          "name": "Hawaiʻi game bird Unit A – Mauna Kea Forest Reserve & GMA, Puʻu Mali Restoration Area (part)"
+        },
+        {
+          "zoneId": "HAWAII-BIRD-B",
+          "name": "Hawaiʻi game bird Unit B – Kohala, Hāmākua, Hilo, Waiākea, ʻŌlaʻa, Kapāpala, Kaʻū, South Kona, Honuaʻula & Waiaha Springs Forest Reserves"
+        },
+        {
+          "zoneId": "HAWAII-BIRD-C",
+          "name": "Hawaiʻi game bird Unit C – Hilo Forest Reserve, upper Laupāhoehoe & Pīhā Sections"
+        },
+        {
+          "zoneId": "HAWAII-BIRD-D",
+          "name": "Hawaiʻi game bird Unit D – Hilo Restricted Watershed & Keauohana Forest Reserve"
+        },
+        {
+          "zoneId": "HAWAII-BIRD-E",
+          "name": "Hawaiʻi game bird Unit E without PTA – Puʻu Anahulu GMA East Section, Mauna Loa GMA & FR, Kīpuka ʻĀinahou"
+        },
+        {
+          "zoneId": "HAWAII-BIRD-F",
+          "name": "Hawaiʻi game bird Unit F – Puʻu Waʻawaʻa Forest Reserve & Puʻu Anahulu GMA West Section"
+        },
+        {
+          "zoneId": "HAWAII-BIRD-G",
+          "name": "Hawaiʻi game bird Unit G – Kaʻohe GMA & Kaʻohe Restoration Area"
+        },
+        {
+          "zoneId": "HAWAII-BIRD-H",
+          "name": "Hawaiʻi game bird Unit H – Kūlani buffer zone"
+        },
+        {
+          "zoneId": "HAWAII-BIRD-I",
+          "name": "Hawaiʻi game bird Unit I – Kalōpā & Honokaʻa (Hāmākua FR), Nānāwale FR, Honuaʻula FR (Makaula-ʻOʻoma tract), Mālama Kī FR"
+        },
+        {
+          "zoneId": "HAWAII-BIRD-J",
+          "name": "Hawaiʻi game bird Unit J – Kapāpala Ranch Cooperative Game Management Area"
+        },
+        {
+          "zoneId": "HAWAII-BIRD-K",
+          "name": "Hawaiʻi game bird Unit K – Natural Area Reserves (Puʻu O ʻUmi, Waiākea 1942 Lava Flow, Kahaualeʻa, Kīpāhoehoe, Laupāhoehoe, Manukā, Mauna Kea Ice Age, Puʻu Makaʻala)"
+        },
+        {
+          "zoneId": "HAWAII-BIRD-PTA",
+          "name": "Hawaiʻi game bird \"PTA\" – Pōhakuloa Training Area (part of Unit E)"
+        }
+      ]
+    },
+    {
+      "layer": "special-areas",
+      "nameZh": "特别猎区（单元内单独规定猎季的区域：Pōhakuloa 训练场、Mauna Loa、Kapāpala、Kaonoulu 等）",
+      "file": "special-areas.geojson",
+      "source": {
+        "label": "Hawaiʻi Statewide GIS Program: \"Public Hunting Areas\" (item 903568fa96f44e83a376a8aaf128d49e; DLNR Division of Forestry and Wildlife data for the hunting rules adopted 05/09/2015, received from DOFAW November 2017; the layer of DLNR's six \"<island> Public Hunting Areas\" web maps on dlnr.hawaii.gov/recreation/current-hunting-maps/)",
+        "url": "https://geodata.hawaii.gov/arcgis/rest/services/Terrestrial/MapServer/33",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "Hawaiʻi Statewide GIS Program: \"Public Hunting Areas\" (item 903568fa96f44e83a376a8aaf128d49e; DLNR Division of Forestry and Wildlife data for the hunting rules adopted 05/09/2015, received from DOFAW November 2017; the layer of DLNR's six \"<island> Public Hunting Areas\" web maps on dlnr.hawaii.gov/recreation/current-hunting-maps/)",
+          "url": "https://geodata.hawaii.gov/arcgis/rest/services/Terrestrial/MapServer/33",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "DLNR: Exhibit 11, Chapter 13-123 Game Mammals, Hawaiʻi Island (season rows for parts of Units B and E)",
+          "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit11_Ch13-123_GameMammals_HawaiiIsland.pdf",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "DLNR: Exhibit 1, Chapter 13-122 Game Birds, Hawaiʻi Island (PTA, Unit J, Kapāpala FR)",
+          "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit1_Ch13-122_GameBirds_HawaiiIsland.pdf",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "DLNR: Kaonoulu Ranch Cooperative Game Management Area (Maui, within Hunting Unit C)",
+          "url": "https://dlnr.hawaii.gov/recreation/hunting/gma/kaonoulu-ranch/",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "mauna-loa-gma-fr",
+          "name": "Mauna Loa GMA & Forest Reserve portion of Hawaiʻi Unit E"
+        },
+        {
+          "zoneId": "puu-anahulu-gma-east",
+          "name": "Puʻu Anahulu GMA East Section, Hawaiʻi Unit E"
+        },
+        {
+          "zoneId": "kapapala-fr",
+          "name": "Kapāpala Forest Reserve, Hawaiʻi Unit B"
+        },
+        {
+          "zoneId": "kapapala-ranch-cgma",
+          "name": "Kapāpala Ranch Cooperative GMA (game bird Unit J), Hawaiʻi"
+        },
+        {
+          "zoneId": "kipuka-ainahou",
+          "name": "Kīpuka ʻĀinahou Nēnē Sanctuary & adjoining Mauna Loa FR, Hawaiʻi Unit E"
+        },
+        {
+          "zoneId": "pohakuloa-training-area",
+          "name": "Pōhakuloa Training Area (PTA), Hawaiʻi Unit E"
+        },
+        {
+          "zoneId": "kahua-ponoholo",
+          "name": "Kahua/Ponoholo Ranch Special Permit Area (game birds), Hawaiʻi"
+        },
+        {
+          "zoneId": "kaonoulu-ranch-cgma",
+          "name": "Kaonoulu Ranch Cooperative GMA in Kula Forest Reserve, Maui Unit C"
+        }
+      ]
+    }
+  ]
+}

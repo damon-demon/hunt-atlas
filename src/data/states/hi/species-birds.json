@@ -1,0 +1,1328 @@
+[
+  {
+    "speciesId": "ring-necked-pheasant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "六个岛都可以打环颈雉（DLNR 把蓝色突变型 Melanistic Mutant「Blue」Pheasant 单列，规则里和环颈雉一起算）。考艾岛 Kekaha、Wailua 猎物管理区和瓦胡岛 Kuaokalā 每季放养（2024–25 季考艾岛放了 744 只公雉、482 只母雉，瓦胡岛进口 834 只 Manchurian、Jumbo 和蓝色雉），属于放养再猎。每天 3 只，只限公鸡，和其他雉类合计；**只有考艾岛 Kekaha GMA 和瓦胡岛 Kuaokalā GMA 准打母雉**（算在 3 只内）。公共猎区按单元开放，有检查站的要登记进出；只准用霰弹枪或弓。私人土地须有执照、猎鸟印花和地主许可，只能在猎季的开放日打（地主可以另加要求）。外州猎人和本地人一样直接买证（不抽签、不限名额）：外州执照 $95 + 野生动物保育印花 $10 + 猎鸟印花 $10；须有猎人教育证明（外州卡可免费换 DLNR「豁免信」）；带进夏威夷的枪弹须在到达后 48 小时内向县警察局长登记。DLNR 没有公布 2020 年以后的猎鸟收获统计。",
+    "seasonsZh": "- **秋季猎鸟季**（六个岛）：11 月第一个周六到 1 月最后一个周日，2026–27 为 **11/7/2026–1/31/2027**。开放日：考艾岛周六、周日、周一和州假日；夏威夷岛 A、G 单元、PTA 和私人土地加周三、周四；瓦胡岛 2026-11-23 起加周三；其余周六、周日和州假日。\n- **2026–27 关闭**：考艾岛 J（只准弓猎）、L 单元，毛伊岛 C 单元（风暴损毁，可能改电话预约），莫洛凯岛 D 单元；夏威夷岛 Kahua/Ponoholo 牧场特许区待公告。",
+    "bagLimitZh": "- 每天 3 只公雉（各岛和其他雉类合计：毛伊岛、拉奈岛含绿雉；夏威夷岛不含黑鹇；考艾岛「任何雉类」；瓦胡岛含蓝色等雉类）\n- 母雉只准在考艾岛 Kekaha GMA 和瓦胡岛 Kuaokalā GMA 打，算在 3 只内（瓦胡岛请 1 月不要打母雉）",
+    "tagFees": [
+      {
+        "id": "game-bird-stamp",
+        "nameZh": "猎鸟印花（Game Bird Stamp）",
+        "nameEn": "Hawaiʻi Game Bird Stamp",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "公共和私人土地猎鸟都须有当年的猎鸟印花，签名贴在执照上；网上买执照时要自己勾选（野生动物保育印花会自动加上）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "bird-units",
+    "sources": [
+      {
+        "label": "DLNR DOFAW: Announcement for the 2026-2027 Hawaiʻi Game Bird Hunting Season（各岛开放单元、开放日、检查站、Unit F 孔雀、私人土地）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/2026-2027-FINAL_Game-Bird-Season-Announcement.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR Title 13 Chapter 122, Rules Regulating Game Bird Hunting, Field Trials, and Commercial Shooting Preserves (am and comp 05/09/15)（§13-122-6 猎鸟名单、§13-122-8 时间、§13-122-8.1 私人土地、§13-122-9 哀鸽、§13-122-11.1–11.6 公共猎鸟单元、§13-122-12 条件、Exhibit 13 费用）",
+        "url": "https://dlnr.hawaii.gov/dofaw/files/2013/09/HAR-122-Game-Birds.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Game Bird Hunting — species by island, hunting license, weapons, firearm registration, private land",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/bird/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Your Guide for Non-Resident Hawaiʻi Public Hunters（执照与印花价格、豁免信、有效期、售出不退）",
+        "url": "https://dlnr.hawaii.gov/recreation/your-guide-for-non-resident-hawaii-public-hunters/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 11: game birds, daily bag limits, hunting periods and days, Island of Kauaʻi (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit11_Ch13-122_GameBirds_Kauai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 9: game birds, daily bag limits, hunting periods and days, Island of Oʻahu (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit9_Ch13-122_GameBirds_Oahu.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 3: game birds, daily bag limits, hunting periods and days, Island of Maui (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit3_Ch13-122_GameBirds_Maui.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 5: game birds, daily bag limits, hunting periods and days, Island of Molokaʻi (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit5_Ch13-122_GameBirds_Molokai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 7: game birds, daily bag limits, hunting periods and days, Island of Lānaʻi (05/2014)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit7_Ch13-122_GameBirds_Lanai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 1: game birds, daily bag limits, hunting periods and days, Island of Hawaiʻi (10/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit1_Ch13-122_GameBirds_HawaiiIsland.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR adaptive management rule changes (HRS 183D-3(b)), islands of Hawaiʻi and Oʻahu — Exhibit View Notice: original vs revised HAR 13-122 Exhibit 1 and Exhibit 9, effective 11/23/2026",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/Exhibit-View-Notice-AMRC-2026-HI-OA-Final-Draft.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW report to the Legislature: Wildlife Revolving Fund, FY 2025（放养：考艾岛 2024–25 年放 744 只公雉、482 只母雉、105 只石鸡；瓦胡岛进口 834 只雉；毛伊岛约 400 只雉和 150 只石鸡）",
+        "url": "https://files.hawaii.gov/dlnr/reports-to-the-legislature/2026/FW26-Wildlife-Revolving-Fund-FY25.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "green-pheasant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "绿雉（日本雉）只在**毛伊岛和拉奈岛**可猎，和环颈雉合计每天 3 只公鸡。2026–27 毛伊岛公共猎区只开 F 单元（Kahakuloa GMA 和西毛伊林地保护区，DLNR 的 Kahakuloa 鸟种名单里没有绿雉），C 单元（Kula 林地保护区）因风暴损毁关闭；拉奈合作猎物管理区 1–3 单元周六、周日、州假日整季开放（DLNR 拉奈页列有绿雉）。私人土地须有执照、猎鸟印花和地主许可，只能在猎季的开放日打（地主可以另加要求）。外州猎人和本地人一样直接买证（不抽签、不限名额）：外州执照 $95 + 野生动物保育印花 $10 + 猎鸟印花 $10；须有猎人教育证明（外州卡可免费换 DLNR「豁免信」）；带进夏威夷的枪弹须在到达后 48 小时内向县警察局长登记。DLNR 没有公布 2020 年以后的猎鸟收获统计。",
+    "seasonsZh": "- **毛伊岛、拉奈岛**：11/7/2026–1/31/2027，周六、周日和州假日\n- 毛伊岛 C 单元 2026–27 关闭",
+    "bagLimitZh": "- 毛伊岛、拉奈岛：环颈雉和绿雉合计每天 3 只，只限公鸡",
+    "tagFees": [
+      {
+        "id": "game-bird-stamp",
+        "nameZh": "猎鸟印花（Game Bird Stamp）",
+        "nameEn": "Hawaiʻi Game Bird Stamp",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "公共和私人土地猎鸟都须有当年的猎鸟印花，签名贴在执照上；网上买执照时要自己勾选（野生动物保育印花会自动加上）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "bird-units",
+    "sources": [
+      {
+        "label": "DLNR DOFAW: Announcement for the 2026-2027 Hawaiʻi Game Bird Hunting Season（各岛开放单元、开放日、检查站、Unit F 孔雀、私人土地）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/2026-2027-FINAL_Game-Bird-Season-Announcement.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR Title 13 Chapter 122, Rules Regulating Game Bird Hunting, Field Trials, and Commercial Shooting Preserves (am and comp 05/09/15)（§13-122-6 猎鸟名单、§13-122-8 时间、§13-122-8.1 私人土地、§13-122-9 哀鸽、§13-122-11.1–11.6 公共猎鸟单元、§13-122-12 条件、Exhibit 13 费用）",
+        "url": "https://dlnr.hawaii.gov/dofaw/files/2013/09/HAR-122-Game-Birds.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Game Bird Hunting — species by island, hunting license, weapons, firearm registration, private land",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/bird/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Your Guide for Non-Resident Hawaiʻi Public Hunters（执照与印花价格、豁免信、有效期、售出不退）",
+        "url": "https://dlnr.hawaii.gov/recreation/your-guide-for-non-resident-hawaii-public-hunters/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 3: game birds, daily bag limits, hunting periods and days, Island of Maui (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit3_Ch13-122_GameBirds_Maui.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 7: game birds, daily bag limits, hunting periods and days, Island of Lānaʻi (05/2014)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit7_Ch13-122_GameBirds_Lanai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Lānaʻi Cooperative Game Management Area",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/gma/lanai/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Kahakuloa Game Management Area (Maui Unit F)",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/gma/kahakuloa/",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "kalij-pheasant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "黑鹇（Nepal kalij）在**夏威夷岛和瓦胡岛**可猎，不论雌雄。夏威夷岛每天 3 只，Mauna Kea、Kaʻohe、Kapāpala、Mauna Loa 等单元的 DLNR 名单都有它；**瓦胡岛 2026-11-23 起的临时规则新把黑鹇列入**，每天 6 只（DLNR 的 Kuaokalā 页列有黑鹇）。私人土地须有执照、猎鸟印花和地主许可，只能在猎季的开放日打（地主可以另加要求）。外州猎人和本地人一样直接买证（不抽签、不限名额）：外州执照 $95 + 野生动物保育印花 $10 + 猎鸟印花 $10；须有猎人教育证明（外州卡可免费换 DLNR「豁免信」）；带进夏威夷的枪弹须在到达后 48 小时内向县警察局长登记。DLNR 没有公布 2020 年以后的猎鸟收获统计。",
+    "seasonsZh": "- **夏威夷岛**：11/7/2026–1/31/2027，周六、周日和州假日（A、G 单元、PTA 和私人土地加周三、周四）\n- **瓦胡岛**：2026-11-23 起到 1/31/2027，周三、周六、周日和州假日",
+    "bagLimitZh": "- 夏威夷岛：每天 3 只，不论雌雄\n- 瓦胡岛：每天 6 只，不论雌雄（2026-11-23 起）",
+    "tagFees": [
+      {
+        "id": "game-bird-stamp",
+        "nameZh": "猎鸟印花（Game Bird Stamp）",
+        "nameEn": "Hawaiʻi Game Bird Stamp",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "公共和私人土地猎鸟都须有当年的猎鸟印花，签名贴在执照上；网上买执照时要自己勾选（野生动物保育印花会自动加上）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "bird-units",
+    "sources": [
+      {
+        "label": "DLNR DOFAW: Announcement for the 2026-2027 Hawaiʻi Game Bird Hunting Season（各岛开放单元、开放日、检查站、Unit F 孔雀、私人土地）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/2026-2027-FINAL_Game-Bird-Season-Announcement.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR Title 13 Chapter 122, Rules Regulating Game Bird Hunting, Field Trials, and Commercial Shooting Preserves (am and comp 05/09/15)（§13-122-6 猎鸟名单、§13-122-8 时间、§13-122-8.1 私人土地、§13-122-9 哀鸽、§13-122-11.1–11.6 公共猎鸟单元、§13-122-12 条件、Exhibit 13 费用）",
+        "url": "https://dlnr.hawaii.gov/dofaw/files/2013/09/HAR-122-Game-Birds.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Game Bird Hunting — species by island, hunting license, weapons, firearm registration, private land",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/bird/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Your Guide for Non-Resident Hawaiʻi Public Hunters（执照与印花价格、豁免信、有效期、售出不退）",
+        "url": "https://dlnr.hawaii.gov/recreation/your-guide-for-non-resident-hawaii-public-hunters/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 1: game birds, daily bag limits, hunting periods and days, Island of Hawaiʻi (10/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit1_Ch13-122_GameBirds_HawaiiIsland.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 9: game birds, daily bag limits, hunting periods and days, Island of Oʻahu (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit9_Ch13-122_GameBirds_Oahu.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR adaptive management rule changes (HRS 183D-3(b)), islands of Hawaiʻi and Oʻahu — Exhibit View Notice: original vs revised HAR 13-122 Exhibit 1 and Exhibit 9, effective 11/23/2026",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/Exhibit-View-Notice-AMRC-2026-HI-OA-Final-Draft.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR: Hawaiʻi's Adaptive Management Authority Rule Changing（已执行的临时规则及到期日：夏威夷岛 2026-05-18 和 2026-11-23、瓦胡岛 2026-11-23）",
+        "url": "https://dlnr.hawaii.gov/recreation/hawai%ca%bbis-adaptive-management-authority-rule-changing/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Mauna Kea Forest Reserve & Game Management Area (Hawaiʻi Unit A)",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/gma/maunakea/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Kaʻohe Game Management Area (Hawaiʻi Unit G)",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/gma/kaohe/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Kuaokalā Game Management Area (Oʻahu)",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/gma/kuaokala/",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "indian-peafowl",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "蓝孔雀不在 HAR 13-122 的基本猎鸟名单里，是 DLNR 另行加列的：**夏威夷岛 F 单元**（Puʻu Waʻawaʻa 林地保护区和 Puʻu Anahulu 西区）每人每天 1 只；**瓦胡岛 2026-11-23 起的临时规则把孔雀列入全岛猎鸟名单**，每天 3 只、不论雌雄（DLNR 的 Kuaokalā 页列有孔雀，往年公告也准在 Mākua-Keaʻau 打）。DLNR 鸟种页写夏威夷岛的孔雀在 Kapāpala 和 Puʻu Waʻawaʻa，2020 年曾开放 Kapāpala（J 单元），但 2026–27 公告只写了 F 单元，去 Kapāpala 打孔雀前先问 Hilo 办公室。私人土地须有执照、猎鸟印花和地主许可，只能在猎季的开放日打（地主可以另加要求）。外州猎人和本地人一样直接买证（不抽签、不限名额）：外州执照 $95 + 野生动物保育印花 $10 + 猎鸟印花 $10；须有猎人教育证明（外州卡可免费换 DLNR「豁免信」）；带进夏威夷的枪弹须在到达后 48 小时内向县警察局长登记。DLNR 没有公布 2020 年以后的猎鸟收获统计。",
+    "seasonsZh": "- **夏威夷岛 F 单元**：11/7/2026–1/31/2027，周六、周日和州假日\n- **瓦胡岛**：2026-11-23 起到 1/31/2027，周三、周六、周日和州假日（公共和私人土地）",
+    "bagLimitZh": "- 夏威夷岛 F 单元：每人每天 1 只\n- 瓦胡岛：每天 3 只，不论雌雄",
+    "tagFees": [
+      {
+        "id": "game-bird-stamp",
+        "nameZh": "猎鸟印花（Game Bird Stamp）",
+        "nameEn": "Hawaiʻi Game Bird Stamp",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "公共和私人土地猎鸟都须有当年的猎鸟印花，签名贴在执照上；网上买执照时要自己勾选（野生动物保育印花会自动加上）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "bird-units",
+    "sources": [
+      {
+        "label": "DLNR DOFAW: Announcement for the 2026-2027 Hawaiʻi Game Bird Hunting Season（各岛开放单元、开放日、检查站、Unit F 孔雀、私人土地）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/2026-2027-FINAL_Game-Bird-Season-Announcement.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR Title 13 Chapter 122, Rules Regulating Game Bird Hunting, Field Trials, and Commercial Shooting Preserves (am and comp 05/09/15)（§13-122-6 猎鸟名单、§13-122-8 时间、§13-122-8.1 私人土地、§13-122-9 哀鸽、§13-122-11.1–11.6 公共猎鸟单元、§13-122-12 条件、Exhibit 13 费用）",
+        "url": "https://dlnr.hawaii.gov/dofaw/files/2013/09/HAR-122-Game-Birds.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Game Bird Hunting — species by island, hunting license, weapons, firearm registration, private land",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/bird/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Your Guide for Non-Resident Hawaiʻi Public Hunters（执照与印花价格、豁免信、有效期、售出不退）",
+        "url": "https://dlnr.hawaii.gov/recreation/your-guide-for-non-resident-hawaii-public-hunters/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 1: game birds, daily bag limits, hunting periods and days, Island of Hawaiʻi (10/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit1_Ch13-122_GameBirds_HawaiiIsland.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 9: game birds, daily bag limits, hunting periods and days, Island of Oʻahu (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit9_Ch13-122_GameBirds_Oahu.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR adaptive management rule changes (HRS 183D-3(b)), islands of Hawaiʻi and Oʻahu — Exhibit View Notice: original vs revised HAR 13-122 Exhibit 1 and Exhibit 9, effective 11/23/2026",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/Exhibit-View-Notice-AMRC-2026-HI-OA-Final-Draft.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR: Hawaiʻi's Adaptive Management Authority Rule Changing（已执行的临时规则及到期日：夏威夷岛 2026-05-18 和 2026-11-23、瓦胡岛 2026-11-23）",
+        "url": "https://dlnr.hawaii.gov/recreation/hawai%ca%bbis-adaptive-management-authority-rule-changing/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: addition of peafowl to the list of legal game birds, Puʻu Waʻawaʻa FR (Unit F) and Kapāpala CGMA (Unit J), Hawaiʻi Island (11/13/2020)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2020/11/Peafowl_Hawaii-11_13-2020-3.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Kuaokalā Game Management Area (Oʻahu)",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/gma/kuaokala/",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "california-quail",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "加州鹌鹑在**夏威夷岛、毛伊岛、莫洛凯岛、拉奈岛**可猎；**考艾岛禁猎**（DLNR 鸟种页标为关闭，虽然考艾岛 Exhibit 11 的限额表还列着它）。瓦胡岛的限额表列了鹌鹑，但 DLNR 鸟种页没列瓦胡岛有加州鹌鹑。和其他鹌鹑合计：夏威夷岛每天 15 只，毛伊岛、莫洛凯岛、拉奈岛 8 只。私人土地须有执照、猎鸟印花和地主许可，只能在猎季的开放日打（地主可以另加要求）。外州猎人和本地人一样直接买证（不抽签、不限名额）：外州执照 $95 + 野生动物保育印花 $10 + 猎鸟印花 $10；须有猎人教育证明（外州卡可免费换 DLNR「豁免信」）；带进夏威夷的枪弹须在到达后 48 小时内向县警察局长登记。DLNR 没有公布 2020 年以后的猎鸟收获统计。",
+    "seasonsZh": "- **秋季猎鸟季**（六个岛）：11 月第一个周六到 1 月最后一个周日，2026–27 为 **11/7/2026–1/31/2027**。开放日：考艾岛周六、周日、周一和州假日；夏威夷岛 A、G 单元、PTA 和私人土地加周三、周四；瓦胡岛 2026-11-23 起加周三；其余周六、周日和州假日。\n- **2026–27 关闭**：考艾岛 J（只准弓猎）、L 单元，毛伊岛 C 单元（风暴损毁，可能改电话预约），莫洛凯岛 D 单元；夏威夷岛 Kahua/Ponoholo 牧场特许区待公告。",
+    "bagLimitZh": "- 夏威夷岛：加州鹌鹑、日本鹌鹑、黑腹翎鹑合计每天 15 只\n- 毛伊岛、莫洛凯岛：加州鹌鹑和日本鹌鹑合计 8 只\n- 拉奈岛：黑腹翎鹑、加州鹌鹑、日本鹌鹑合计 8 只\n- 考艾岛：禁猎",
+    "tagFees": [
+      {
+        "id": "game-bird-stamp",
+        "nameZh": "猎鸟印花（Game Bird Stamp）",
+        "nameEn": "Hawaiʻi Game Bird Stamp",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "公共和私人土地猎鸟都须有当年的猎鸟印花，签名贴在执照上；网上买执照时要自己勾选（野生动物保育印花会自动加上）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "bird-units",
+    "sources": [
+      {
+        "label": "DLNR DOFAW: Announcement for the 2026-2027 Hawaiʻi Game Bird Hunting Season（各岛开放单元、开放日、检查站、Unit F 孔雀、私人土地）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/2026-2027-FINAL_Game-Bird-Season-Announcement.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR Title 13 Chapter 122, Rules Regulating Game Bird Hunting, Field Trials, and Commercial Shooting Preserves (am and comp 05/09/15)（§13-122-6 猎鸟名单、§13-122-8 时间、§13-122-8.1 私人土地、§13-122-9 哀鸽、§13-122-11.1–11.6 公共猎鸟单元、§13-122-12 条件、Exhibit 13 费用）",
+        "url": "https://dlnr.hawaii.gov/dofaw/files/2013/09/HAR-122-Game-Birds.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Game Bird Hunting — species by island, hunting license, weapons, firearm registration, private land",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/bird/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Your Guide for Non-Resident Hawaiʻi Public Hunters（执照与印花价格、豁免信、有效期、售出不退）",
+        "url": "https://dlnr.hawaii.gov/recreation/your-guide-for-non-resident-hawaii-public-hunters/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 1: game birds, daily bag limits, hunting periods and days, Island of Hawaiʻi (10/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit1_Ch13-122_GameBirds_HawaiiIsland.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 3: game birds, daily bag limits, hunting periods and days, Island of Maui (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit3_Ch13-122_GameBirds_Maui.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 5: game birds, daily bag limits, hunting periods and days, Island of Molokaʻi (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit5_Ch13-122_GameBirds_Molokai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 7: game birds, daily bag limits, hunting periods and days, Island of Lānaʻi (05/2014)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit7_Ch13-122_GameBirds_Lanai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 11: game birds, daily bag limits, hunting periods and days, Island of Kauaʻi (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit11_Ch13-122_GameBirds_Kauai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR adaptive management rule changes (HRS 183D-3(b)), islands of Hawaiʻi and Oʻahu — Exhibit View Notice: original vs revised HAR 13-122 Exhibit 1 and Exhibit 9, effective 11/23/2026",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/Exhibit-View-Notice-AMRC-2026-HI-OA-Final-Draft.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "gambels-quail",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "黑腹翎鹑（Gambel's quail）只在**夏威夷岛和拉奈岛**可猎；夏威夷岛 DLNR 名单上有它的是 Kaʻohe 猎物管理区（G 单元，开放日多周三、周四）。和其他鹌鹑合计：夏威夷岛每天 15 只，拉奈岛 8 只。私人土地须有执照、猎鸟印花和地主许可，只能在猎季的开放日打（地主可以另加要求）。外州猎人和本地人一样直接买证（不抽签、不限名额）：外州执照 $95 + 野生动物保育印花 $10 + 猎鸟印花 $10；须有猎人教育证明（外州卡可免费换 DLNR「豁免信」）；带进夏威夷的枪弹须在到达后 48 小时内向县警察局长登记。DLNR 没有公布 2020 年以后的猎鸟收获统计。",
+    "seasonsZh": "- **夏威夷岛**：11/7/2026–1/31/2027，周六、周日和州假日（A、G 单元、PTA 和私人土地加周三、周四）\n- **拉奈岛**：11/7/2026–1/31/2027，周六、周日和州假日",
+    "bagLimitZh": "- 夏威夷岛：加州鹌鹑、日本鹌鹑、黑腹翎鹑合计每天 15 只\n- 拉奈岛：黑腹翎鹑、加州鹌鹑、日本鹌鹑合计 8 只",
+    "tagFees": [
+      {
+        "id": "game-bird-stamp",
+        "nameZh": "猎鸟印花（Game Bird Stamp）",
+        "nameEn": "Hawaiʻi Game Bird Stamp",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "公共和私人土地猎鸟都须有当年的猎鸟印花，签名贴在执照上；网上买执照时要自己勾选（野生动物保育印花会自动加上）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "bird-units",
+    "sources": [
+      {
+        "label": "DLNR DOFAW: Announcement for the 2026-2027 Hawaiʻi Game Bird Hunting Season（各岛开放单元、开放日、检查站、Unit F 孔雀、私人土地）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/2026-2027-FINAL_Game-Bird-Season-Announcement.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR Title 13 Chapter 122, Rules Regulating Game Bird Hunting, Field Trials, and Commercial Shooting Preserves (am and comp 05/09/15)（§13-122-6 猎鸟名单、§13-122-8 时间、§13-122-8.1 私人土地、§13-122-9 哀鸽、§13-122-11.1–11.6 公共猎鸟单元、§13-122-12 条件、Exhibit 13 费用）",
+        "url": "https://dlnr.hawaii.gov/dofaw/files/2013/09/HAR-122-Game-Birds.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Game Bird Hunting — species by island, hunting license, weapons, firearm registration, private land",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/bird/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Your Guide for Non-Resident Hawaiʻi Public Hunters（执照与印花价格、豁免信、有效期、售出不退）",
+        "url": "https://dlnr.hawaii.gov/recreation/your-guide-for-non-resident-hawaii-public-hunters/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 1: game birds, daily bag limits, hunting periods and days, Island of Hawaiʻi (10/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit1_Ch13-122_GameBirds_HawaiiIsland.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 7: game birds, daily bag limits, hunting periods and days, Island of Lānaʻi (05/2014)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit7_Ch13-122_GameBirds_Lanai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR adaptive management rule changes (HRS 183D-3(b)), islands of Hawaiʻi and Oʻahu — Exhibit View Notice: original vs revised HAR 13-122 Exhibit 1 and Exhibit 9, effective 11/23/2026",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/Exhibit-View-Notice-AMRC-2026-HI-OA-Final-Draft.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Kaʻohe Game Management Area (Hawaiʻi Unit G)",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/gma/kaohe/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Lānaʻi Cooperative Game Management Area",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/gma/lanai/",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "japanese-quail",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "日本鹌鹑在**夏威夷岛、毛伊岛、莫洛凯岛、拉奈岛、考艾岛**可猎，和其他鹌鹑合计：夏威夷岛每天 15 只，毛伊岛、莫洛凯岛、拉奈岛 8 只，考艾岛 6 只。私人土地须有执照、猎鸟印花和地主许可，只能在猎季的开放日打（地主可以另加要求）。外州猎人和本地人一样直接买证（不抽签、不限名额）：外州执照 $95 + 野生动物保育印花 $10 + 猎鸟印花 $10；须有猎人教育证明（外州卡可免费换 DLNR「豁免信」）；带进夏威夷的枪弹须在到达后 48 小时内向县警察局长登记。DLNR 没有公布 2020 年以后的猎鸟收获统计。",
+    "seasonsZh": "- **秋季猎鸟季**（六个岛）：11 月第一个周六到 1 月最后一个周日，2026–27 为 **11/7/2026–1/31/2027**。开放日：考艾岛周六、周日、周一和州假日；夏威夷岛 A、G 单元、PTA 和私人土地加周三、周四；瓦胡岛 2026-11-23 起加周三；其余周六、周日和州假日。\n- **2026–27 关闭**：考艾岛 J（只准弓猎）、L 单元，毛伊岛 C 单元（风暴损毁，可能改电话预约），莫洛凯岛 D 单元；夏威夷岛 Kahua/Ponoholo 牧场特许区待公告。",
+    "bagLimitZh": "- 夏威夷岛：与加州鹌鹑、黑腹翎鹑合计每天 15 只\n- 毛伊岛、莫洛凯岛：与加州鹌鹑合计 8 只\n- 拉奈岛：与黑腹翎鹑、加州鹌鹑合计 8 只\n- 考艾岛：每天 6 只（规则里与加州鹌鹑合计，加州鹌鹑在考艾岛禁猎）",
+    "tagFees": [
+      {
+        "id": "game-bird-stamp",
+        "nameZh": "猎鸟印花（Game Bird Stamp）",
+        "nameEn": "Hawaiʻi Game Bird Stamp",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "公共和私人土地猎鸟都须有当年的猎鸟印花，签名贴在执照上；网上买执照时要自己勾选（野生动物保育印花会自动加上）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "bird-units",
+    "sources": [
+      {
+        "label": "DLNR DOFAW: Announcement for the 2026-2027 Hawaiʻi Game Bird Hunting Season（各岛开放单元、开放日、检查站、Unit F 孔雀、私人土地）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/2026-2027-FINAL_Game-Bird-Season-Announcement.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR Title 13 Chapter 122, Rules Regulating Game Bird Hunting, Field Trials, and Commercial Shooting Preserves (am and comp 05/09/15)（§13-122-6 猎鸟名单、§13-122-8 时间、§13-122-8.1 私人土地、§13-122-9 哀鸽、§13-122-11.1–11.6 公共猎鸟单元、§13-122-12 条件、Exhibit 13 费用）",
+        "url": "https://dlnr.hawaii.gov/dofaw/files/2013/09/HAR-122-Game-Birds.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Game Bird Hunting — species by island, hunting license, weapons, firearm registration, private land",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/bird/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Your Guide for Non-Resident Hawaiʻi Public Hunters（执照与印花价格、豁免信、有效期、售出不退）",
+        "url": "https://dlnr.hawaii.gov/recreation/your-guide-for-non-resident-hawaii-public-hunters/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 1: game birds, daily bag limits, hunting periods and days, Island of Hawaiʻi (10/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit1_Ch13-122_GameBirds_HawaiiIsland.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 3: game birds, daily bag limits, hunting periods and days, Island of Maui (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit3_Ch13-122_GameBirds_Maui.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 5: game birds, daily bag limits, hunting periods and days, Island of Molokaʻi (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit5_Ch13-122_GameBirds_Molokai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 7: game birds, daily bag limits, hunting periods and days, Island of Lānaʻi (05/2014)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit7_Ch13-122_GameBirds_Lanai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 11: game birds, daily bag limits, hunting periods and days, Island of Kauaʻi (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit11_Ch13-122_GameBirds_Kauai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR adaptive management rule changes (HRS 183D-3(b)), islands of Hawaiʻi and Oʻahu — Exhibit View Notice: original vs revised HAR 13-122 Exhibit 1 and Exhibit 9, effective 11/23/2026",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/Exhibit-View-Notice-AMRC-2026-HI-OA-Final-Draft.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "chukar",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "石鸡六个岛都可以打，考艾岛（2024–25 季放了 105 只）和毛伊岛有放养。限额多数和灰鹧鸪、黑鹧鸪合计：夏威夷岛、毛伊岛、莫洛凯岛每天 8 只，拉奈岛（和灰鹧鸪）8 只，考艾岛 6 只；瓦胡岛石鸡单独每天 3 只。私人土地须有执照、猎鸟印花和地主许可，只能在猎季的开放日打（地主可以另加要求）。外州猎人和本地人一样直接买证（不抽签、不限名额）：外州执照 $95 + 野生动物保育印花 $10 + 猎鸟印花 $10；须有猎人教育证明（外州卡可免费换 DLNR「豁免信」）；带进夏威夷的枪弹须在到达后 48 小时内向县警察局长登记。DLNR 没有公布 2020 年以后的猎鸟收获统计。",
+    "seasonsZh": "- **秋季猎鸟季**（六个岛）：11 月第一个周六到 1 月最后一个周日，2026–27 为 **11/7/2026–1/31/2027**。开放日：考艾岛周六、周日、周一和州假日；夏威夷岛 A、G 单元、PTA 和私人土地加周三、周四；瓦胡岛 2026-11-23 起加周三；其余周六、周日和州假日。\n- **2026–27 关闭**：考艾岛 J（只准弓猎）、L 单元，毛伊岛 C 单元（风暴损毁，可能改电话预约），莫洛凯岛 D 单元；夏威夷岛 Kahua/Ponoholo 牧场特许区待公告。",
+    "bagLimitZh": "- 夏威夷岛、毛伊岛、莫洛凯岛：石鸡、灰鹧鸪、黑鹧鸪合计每天 8 只\n- 拉奈岛：石鸡和灰鹧鸪合计 8 只\n- 考艾岛：石鸡、灰鹧鸪、黑鹧鸪合计 6 只\n- 瓦胡岛：石鸡每天 3 只",
+    "tagFees": [
+      {
+        "id": "game-bird-stamp",
+        "nameZh": "猎鸟印花（Game Bird Stamp）",
+        "nameEn": "Hawaiʻi Game Bird Stamp",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "公共和私人土地猎鸟都须有当年的猎鸟印花，签名贴在执照上；网上买执照时要自己勾选（野生动物保育印花会自动加上）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "bird-units",
+    "sources": [
+      {
+        "label": "DLNR DOFAW: Announcement for the 2026-2027 Hawaiʻi Game Bird Hunting Season（各岛开放单元、开放日、检查站、Unit F 孔雀、私人土地）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/2026-2027-FINAL_Game-Bird-Season-Announcement.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR Title 13 Chapter 122, Rules Regulating Game Bird Hunting, Field Trials, and Commercial Shooting Preserves (am and comp 05/09/15)（§13-122-6 猎鸟名单、§13-122-8 时间、§13-122-8.1 私人土地、§13-122-9 哀鸽、§13-122-11.1–11.6 公共猎鸟单元、§13-122-12 条件、Exhibit 13 费用）",
+        "url": "https://dlnr.hawaii.gov/dofaw/files/2013/09/HAR-122-Game-Birds.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Game Bird Hunting — species by island, hunting license, weapons, firearm registration, private land",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/bird/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Your Guide for Non-Resident Hawaiʻi Public Hunters（执照与印花价格、豁免信、有效期、售出不退）",
+        "url": "https://dlnr.hawaii.gov/recreation/your-guide-for-non-resident-hawaii-public-hunters/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 11: game birds, daily bag limits, hunting periods and days, Island of Kauaʻi (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit11_Ch13-122_GameBirds_Kauai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 9: game birds, daily bag limits, hunting periods and days, Island of Oʻahu (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit9_Ch13-122_GameBirds_Oahu.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 3: game birds, daily bag limits, hunting periods and days, Island of Maui (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit3_Ch13-122_GameBirds_Maui.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 5: game birds, daily bag limits, hunting periods and days, Island of Molokaʻi (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit5_Ch13-122_GameBirds_Molokai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 7: game birds, daily bag limits, hunting periods and days, Island of Lānaʻi (05/2014)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit7_Ch13-122_GameBirds_Lanai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 1: game birds, daily bag limits, hunting periods and days, Island of Hawaiʻi (10/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit1_Ch13-122_GameBirds_HawaiiIsland.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR adaptive management rule changes (HRS 183D-3(b)), islands of Hawaiʻi and Oʻahu — Exhibit View Notice: original vs revised HAR 13-122 Exhibit 1 and Exhibit 9, effective 11/23/2026",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/Exhibit-View-Notice-AMRC-2026-HI-OA-Final-Draft.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW report to the Legislature: Wildlife Revolving Fund, FY 2025（放养：考艾岛 2024–25 年放 744 只公雉、482 只母雉、105 只石鸡；瓦胡岛进口 834 只雉；毛伊岛约 400 只雉和 150 只石鸡）",
+        "url": "https://files.hawaii.gov/dlnr/reports-to-the-legislature/2026/FW26-Wildlife-Revolving-Fund-FY25.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "gray-francolin",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "灰鹧鸪六个岛都可以打。限额：夏威夷岛、毛伊岛、莫洛凯岛和石鸡、黑鹧鸪合计每天 8 只，拉奈岛和石鸡合计 8 只，考艾岛和石鸡、黑鹧鸪合计 6 只，瓦胡岛和棕顶鹧鸪、黑鹧鸪合计 3 只。毛伊岛 2026–27 唯一开放的公共单元 F（Kahakuloa GMA）的 DLNR 名单里有灰鹧鸪。私人土地须有执照、猎鸟印花和地主许可，只能在猎季的开放日打（地主可以另加要求）。外州猎人和本地人一样直接买证（不抽签、不限名额）：外州执照 $95 + 野生动物保育印花 $10 + 猎鸟印花 $10；须有猎人教育证明（外州卡可免费换 DLNR「豁免信」）；带进夏威夷的枪弹须在到达后 48 小时内向县警察局长登记。DLNR 没有公布 2020 年以后的猎鸟收获统计。",
+    "seasonsZh": "- **秋季猎鸟季**（六个岛）：11 月第一个周六到 1 月最后一个周日，2026–27 为 **11/7/2026–1/31/2027**。开放日：考艾岛周六、周日、周一和州假日；夏威夷岛 A、G 单元、PTA 和私人土地加周三、周四；瓦胡岛 2026-11-23 起加周三；其余周六、周日和州假日。\n- **2026–27 关闭**：考艾岛 J（只准弓猎）、L 单元，毛伊岛 C 单元（风暴损毁，可能改电话预约），莫洛凯岛 D 单元；夏威夷岛 Kahua/Ponoholo 牧场特许区待公告。",
+    "bagLimitZh": "- 夏威夷岛、毛伊岛、莫洛凯岛：与石鸡、黑鹧鸪合计每天 8 只\n- 拉奈岛：与石鸡合计 8 只\n- 考艾岛：与石鸡、黑鹧鸪合计 6 只\n- 瓦胡岛：与棕顶鹧鸪、黑鹧鸪合计 3 只",
+    "tagFees": [
+      {
+        "id": "game-bird-stamp",
+        "nameZh": "猎鸟印花（Game Bird Stamp）",
+        "nameEn": "Hawaiʻi Game Bird Stamp",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "公共和私人土地猎鸟都须有当年的猎鸟印花，签名贴在执照上；网上买执照时要自己勾选（野生动物保育印花会自动加上）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "bird-units",
+    "sources": [
+      {
+        "label": "DLNR DOFAW: Announcement for the 2026-2027 Hawaiʻi Game Bird Hunting Season（各岛开放单元、开放日、检查站、Unit F 孔雀、私人土地）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/2026-2027-FINAL_Game-Bird-Season-Announcement.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR Title 13 Chapter 122, Rules Regulating Game Bird Hunting, Field Trials, and Commercial Shooting Preserves (am and comp 05/09/15)（§13-122-6 猎鸟名单、§13-122-8 时间、§13-122-8.1 私人土地、§13-122-9 哀鸽、§13-122-11.1–11.6 公共猎鸟单元、§13-122-12 条件、Exhibit 13 费用）",
+        "url": "https://dlnr.hawaii.gov/dofaw/files/2013/09/HAR-122-Game-Birds.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Game Bird Hunting — species by island, hunting license, weapons, firearm registration, private land",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/bird/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Your Guide for Non-Resident Hawaiʻi Public Hunters（执照与印花价格、豁免信、有效期、售出不退）",
+        "url": "https://dlnr.hawaii.gov/recreation/your-guide-for-non-resident-hawaii-public-hunters/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 11: game birds, daily bag limits, hunting periods and days, Island of Kauaʻi (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit11_Ch13-122_GameBirds_Kauai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 9: game birds, daily bag limits, hunting periods and days, Island of Oʻahu (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit9_Ch13-122_GameBirds_Oahu.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 3: game birds, daily bag limits, hunting periods and days, Island of Maui (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit3_Ch13-122_GameBirds_Maui.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 5: game birds, daily bag limits, hunting periods and days, Island of Molokaʻi (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit5_Ch13-122_GameBirds_Molokai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 7: game birds, daily bag limits, hunting periods and days, Island of Lānaʻi (05/2014)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit7_Ch13-122_GameBirds_Lanai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 1: game birds, daily bag limits, hunting periods and days, Island of Hawaiʻi (10/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit1_Ch13-122_GameBirds_HawaiiIsland.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR adaptive management rule changes (HRS 183D-3(b)), islands of Hawaiʻi and Oʻahu — Exhibit View Notice: original vs revised HAR 13-122 Exhibit 1 and Exhibit 9, effective 11/23/2026",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/Exhibit-View-Notice-AMRC-2026-HI-OA-Final-Draft.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Kahakuloa Game Management Area (Maui Unit F)",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/gma/kahakuloa/",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "black-francolin",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "黑鹧鸪在**夏威夷岛、毛伊岛、莫洛凯岛、瓦胡岛、考艾岛**可猎（拉奈岛没有）。限额：夏威夷岛、毛伊岛、莫洛凯岛和石鸡、灰鹧鸪合计每天 8 只，考艾岛合计 6 只，瓦胡岛和棕顶鹧鸪、灰鹧鸪合计 3 只。私人土地须有执照、猎鸟印花和地主许可，只能在猎季的开放日打（地主可以另加要求）。外州猎人和本地人一样直接买证（不抽签、不限名额）：外州执照 $95 + 野生动物保育印花 $10 + 猎鸟印花 $10；须有猎人教育证明（外州卡可免费换 DLNR「豁免信」）；带进夏威夷的枪弹须在到达后 48 小时内向县警察局长登记。DLNR 没有公布 2020 年以后的猎鸟收获统计。",
+    "seasonsZh": "- **秋季猎鸟季**（六个岛）：11 月第一个周六到 1 月最后一个周日，2026–27 为 **11/7/2026–1/31/2027**。开放日：考艾岛周六、周日、周一和州假日；夏威夷岛 A、G 单元、PTA 和私人土地加周三、周四；瓦胡岛 2026-11-23 起加周三；其余周六、周日和州假日。\n- **2026–27 关闭**：考艾岛 J（只准弓猎）、L 单元，毛伊岛 C 单元（风暴损毁，可能改电话预约），莫洛凯岛 D 单元；夏威夷岛 Kahua/Ponoholo 牧场特许区待公告。",
+    "bagLimitZh": "- 夏威夷岛、毛伊岛、莫洛凯岛：与石鸡、灰鹧鸪合计每天 8 只\n- 考艾岛：与石鸡、灰鹧鸪合计 6 只\n- 瓦胡岛：与棕顶鹧鸪、灰鹧鸪合计 3 只",
+    "tagFees": [
+      {
+        "id": "game-bird-stamp",
+        "nameZh": "猎鸟印花（Game Bird Stamp）",
+        "nameEn": "Hawaiʻi Game Bird Stamp",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "公共和私人土地猎鸟都须有当年的猎鸟印花，签名贴在执照上；网上买执照时要自己勾选（野生动物保育印花会自动加上）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "bird-units",
+    "sources": [
+      {
+        "label": "DLNR DOFAW: Announcement for the 2026-2027 Hawaiʻi Game Bird Hunting Season（各岛开放单元、开放日、检查站、Unit F 孔雀、私人土地）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/2026-2027-FINAL_Game-Bird-Season-Announcement.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR Title 13 Chapter 122, Rules Regulating Game Bird Hunting, Field Trials, and Commercial Shooting Preserves (am and comp 05/09/15)（§13-122-6 猎鸟名单、§13-122-8 时间、§13-122-8.1 私人土地、§13-122-9 哀鸽、§13-122-11.1–11.6 公共猎鸟单元、§13-122-12 条件、Exhibit 13 费用）",
+        "url": "https://dlnr.hawaii.gov/dofaw/files/2013/09/HAR-122-Game-Birds.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Game Bird Hunting — species by island, hunting license, weapons, firearm registration, private land",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/bird/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Your Guide for Non-Resident Hawaiʻi Public Hunters（执照与印花价格、豁免信、有效期、售出不退）",
+        "url": "https://dlnr.hawaii.gov/recreation/your-guide-for-non-resident-hawaii-public-hunters/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 11: game birds, daily bag limits, hunting periods and days, Island of Kauaʻi (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit11_Ch13-122_GameBirds_Kauai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 9: game birds, daily bag limits, hunting periods and days, Island of Oʻahu (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit9_Ch13-122_GameBirds_Oahu.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 3: game birds, daily bag limits, hunting periods and days, Island of Maui (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit3_Ch13-122_GameBirds_Maui.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 5: game birds, daily bag limits, hunting periods and days, Island of Molokaʻi (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit5_Ch13-122_GameBirds_Molokai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 1: game birds, daily bag limits, hunting periods and days, Island of Hawaiʻi (10/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit1_Ch13-122_GameBirds_HawaiiIsland.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR adaptive management rule changes (HRS 183D-3(b)), islands of Hawaiʻi and Oʻahu — Exhibit View Notice: original vs revised HAR 13-122 Exhibit 1 and Exhibit 9, effective 11/23/2026",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/Exhibit-View-Notice-AMRC-2026-HI-OA-Final-Draft.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Kahakuloa Game Management Area (Maui Unit F)",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/gma/kahakuloa/",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "erckels-francolin",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "棕顶鹧鸪（Erckel's francolin）在**夏威夷岛、拉奈岛、瓦胡岛、考艾岛**可猎，夏威夷岛、拉奈岛、考艾岛每天 3 只（单独算），瓦胡岛和灰鹧鸪、黑鹧鸪合计 3 只。私人土地须有执照、猎鸟印花和地主许可，只能在猎季的开放日打（地主可以另加要求）。外州猎人和本地人一样直接买证（不抽签、不限名额）：外州执照 $95 + 野生动物保育印花 $10 + 猎鸟印花 $10；须有猎人教育证明（外州卡可免费换 DLNR「豁免信」）；带进夏威夷的枪弹须在到达后 48 小时内向县警察局长登记。DLNR 没有公布 2020 年以后的猎鸟收获统计。",
+    "seasonsZh": "- **秋季猎鸟季**（六个岛）：11 月第一个周六到 1 月最后一个周日，2026–27 为 **11/7/2026–1/31/2027**。开放日：考艾岛周六、周日、周一和州假日；夏威夷岛 A、G 单元、PTA 和私人土地加周三、周四；瓦胡岛 2026-11-23 起加周三；其余周六、周日和州假日。\n- **2026–27 关闭**：考艾岛 J（只准弓猎）、L 单元，毛伊岛 C 单元（风暴损毁，可能改电话预约），莫洛凯岛 D 单元；夏威夷岛 Kahua/Ponoholo 牧场特许区待公告。",
+    "bagLimitZh": "- 夏威夷岛、拉奈岛、考艾岛：每天 3 只，不论雌雄\n- 瓦胡岛：与灰鹧鸪、黑鹧鸪合计 3 只",
+    "tagFees": [
+      {
+        "id": "game-bird-stamp",
+        "nameZh": "猎鸟印花（Game Bird Stamp）",
+        "nameEn": "Hawaiʻi Game Bird Stamp",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "公共和私人土地猎鸟都须有当年的猎鸟印花，签名贴在执照上；网上买执照时要自己勾选（野生动物保育印花会自动加上）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "bird-units",
+    "sources": [
+      {
+        "label": "DLNR DOFAW: Announcement for the 2026-2027 Hawaiʻi Game Bird Hunting Season（各岛开放单元、开放日、检查站、Unit F 孔雀、私人土地）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/2026-2027-FINAL_Game-Bird-Season-Announcement.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR Title 13 Chapter 122, Rules Regulating Game Bird Hunting, Field Trials, and Commercial Shooting Preserves (am and comp 05/09/15)（§13-122-6 猎鸟名单、§13-122-8 时间、§13-122-8.1 私人土地、§13-122-9 哀鸽、§13-122-11.1–11.6 公共猎鸟单元、§13-122-12 条件、Exhibit 13 费用）",
+        "url": "https://dlnr.hawaii.gov/dofaw/files/2013/09/HAR-122-Game-Birds.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Game Bird Hunting — species by island, hunting license, weapons, firearm registration, private land",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/bird/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Your Guide for Non-Resident Hawaiʻi Public Hunters（执照与印花价格、豁免信、有效期、售出不退）",
+        "url": "https://dlnr.hawaii.gov/recreation/your-guide-for-non-resident-hawaii-public-hunters/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 11: game birds, daily bag limits, hunting periods and days, Island of Kauaʻi (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit11_Ch13-122_GameBirds_Kauai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 9: game birds, daily bag limits, hunting periods and days, Island of Oʻahu (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit9_Ch13-122_GameBirds_Oahu.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 7: game birds, daily bag limits, hunting periods and days, Island of Lānaʻi (05/2014)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit7_Ch13-122_GameBirds_Lanai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 1: game birds, daily bag limits, hunting periods and days, Island of Hawaiʻi (10/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit1_Ch13-122_GameBirds_HawaiiIsland.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR adaptive management rule changes (HRS 183D-3(b)), islands of Hawaiʻi and Oʻahu — Exhibit View Notice: original vs revised HAR 13-122 Exhibit 1 and Exhibit 9, effective 11/23/2026",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/Exhibit-View-Notice-AMRC-2026-HI-OA-Final-Draft.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "francolins",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "夏威夷的三种鹧鸪（francolin）：**灰鹧鸪**（六个岛都有）、**黑鹧鸪**（拉奈岛以外五个岛）、**棕顶鹧鸪**（夏威夷岛、拉奈岛、瓦胡岛、考艾岛）。灰鹧鸪和黑鹧鸪多数岛和石鸡合计限额（夏威夷岛、毛伊岛、莫洛凯岛每天 8 只，考艾岛 6 只），棕顶鹧鸪单独每天 3 只；瓦胡岛三种合计每天 3 只。秋季猎鸟季 11/7/2026–1/31/2027，按岛和单元开放。私人土地须有执照、猎鸟印花和地主许可，只能在猎季的开放日打（地主可以另加要求）。外州猎人和本地人一样直接买证（不抽签、不限名额）：外州执照 $95 + 野生动物保育印花 $10 + 猎鸟印花 $10；须有猎人教育证明（外州卡可免费换 DLNR「豁免信」）；带进夏威夷的枪弹须在到达后 48 小时内向县警察局长登记。DLNR 没有公布 2020 年以后的猎鸟收获统计。",
+    "seasonsZh": "- **秋季猎鸟季**（六个岛）：11 月第一个周六到 1 月最后一个周日，2026–27 为 **11/7/2026–1/31/2027**。开放日：考艾岛周六、周日、周一和州假日；夏威夷岛 A、G 单元、PTA 和私人土地加周三、周四；瓦胡岛 2026-11-23 起加周三；其余周六、周日和州假日。\n- **2026–27 关闭**：考艾岛 J（只准弓猎）、L 单元，毛伊岛 C 单元（风暴损毁，可能改电话预约），莫洛凯岛 D 单元；夏威夷岛 Kahua/Ponoholo 牧场特许区待公告。",
+    "bagLimitZh": "- 夏威夷岛、毛伊岛、莫洛凯岛：灰鹧鸪、黑鹧鸪、石鸡合计每天 8 只；棕顶鹧鸪 3 只\n- 拉奈岛：灰鹧鸪和石鸡合计 8 只；棕顶鹧鸪 3 只\n- 考艾岛：灰鹧鸪、黑鹧鸪、石鸡合计 6 只；棕顶鹧鸪 3 只\n- 瓦胡岛：三种鹧鸪合计 3 只",
+    "tagFees": [
+      {
+        "id": "game-bird-stamp",
+        "nameZh": "猎鸟印花（Game Bird Stamp）",
+        "nameEn": "Hawaiʻi Game Bird Stamp",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "公共和私人土地猎鸟都须有当年的猎鸟印花，签名贴在执照上；网上买执照时要自己勾选（野生动物保育印花会自动加上）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "bird-units",
+    "sources": [
+      {
+        "label": "DLNR DOFAW: Announcement for the 2026-2027 Hawaiʻi Game Bird Hunting Season（各岛开放单元、开放日、检查站、Unit F 孔雀、私人土地）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/2026-2027-FINAL_Game-Bird-Season-Announcement.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR Title 13 Chapter 122, Rules Regulating Game Bird Hunting, Field Trials, and Commercial Shooting Preserves (am and comp 05/09/15)（§13-122-6 猎鸟名单、§13-122-8 时间、§13-122-8.1 私人土地、§13-122-9 哀鸽、§13-122-11.1–11.6 公共猎鸟单元、§13-122-12 条件、Exhibit 13 费用）",
+        "url": "https://dlnr.hawaii.gov/dofaw/files/2013/09/HAR-122-Game-Birds.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Game Bird Hunting — species by island, hunting license, weapons, firearm registration, private land",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/bird/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Your Guide for Non-Resident Hawaiʻi Public Hunters（执照与印花价格、豁免信、有效期、售出不退）",
+        "url": "https://dlnr.hawaii.gov/recreation/your-guide-for-non-resident-hawaii-public-hunters/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 11: game birds, daily bag limits, hunting periods and days, Island of Kauaʻi (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit11_Ch13-122_GameBirds_Kauai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 9: game birds, daily bag limits, hunting periods and days, Island of Oʻahu (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit9_Ch13-122_GameBirds_Oahu.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 3: game birds, daily bag limits, hunting periods and days, Island of Maui (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit3_Ch13-122_GameBirds_Maui.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 5: game birds, daily bag limits, hunting periods and days, Island of Molokaʻi (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit5_Ch13-122_GameBirds_Molokai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 7: game birds, daily bag limits, hunting periods and days, Island of Lānaʻi (05/2014)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit7_Ch13-122_GameBirds_Lanai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 1: game birds, daily bag limits, hunting periods and days, Island of Hawaiʻi (10/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit1_Ch13-122_GameBirds_HawaiiIsland.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR adaptive management rule changes (HRS 183D-3(b)), islands of Hawaiʻi and Oʻahu — Exhibit View Notice: original vs revised HAR 13-122 Exhibit 1 and Exhibit 9, effective 11/23/2026",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/Exhibit-View-Notice-AMRC-2026-HI-OA-Final-Draft.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "chestnut-bellied-sandgrouse",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "栗腹沙鸡只在**夏威夷岛**可猎，和哀鸽、珠颈斑鸠合计每天 10 只；夏威夷岛 DLNR 名单上有它的是 Kaʻohe 猎物管理区（G 单元，开放日多周三、周四）。私人土地须有执照、猎鸟印花和地主许可，只能在猎季的开放日打（地主可以另加要求）。外州猎人和本地人一样直接买证（不抽签、不限名额）：外州执照 $95 + 野生动物保育印花 $10 + 猎鸟印花 $10；须有猎人教育证明（外州卡可免费换 DLNR「豁免信」）；带进夏威夷的枪弹须在到达后 48 小时内向县警察局长登记。DLNR 没有公布 2020 年以后的猎鸟收获统计。",
+    "seasonsZh": "- **夏威夷岛**：11/7/2026–1/31/2027，周六、周日和州假日（A、G 单元、PTA 和私人土地加周三、周四）",
+    "bagLimitZh": "- 夏威夷岛：栗腹沙鸡、哀鸽、珠颈斑鸠合计每天 10 只",
+    "tagFees": [
+      {
+        "id": "game-bird-stamp",
+        "nameZh": "猎鸟印花（Game Bird Stamp）",
+        "nameEn": "Hawaiʻi Game Bird Stamp",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "公共和私人土地猎鸟都须有当年的猎鸟印花，签名贴在执照上；网上买执照时要自己勾选（野生动物保育印花会自动加上）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "bird-units",
+    "sources": [
+      {
+        "label": "DLNR DOFAW: Announcement for the 2026-2027 Hawaiʻi Game Bird Hunting Season（各岛开放单元、开放日、检查站、Unit F 孔雀、私人土地）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/2026-2027-FINAL_Game-Bird-Season-Announcement.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR Title 13 Chapter 122, Rules Regulating Game Bird Hunting, Field Trials, and Commercial Shooting Preserves (am and comp 05/09/15)（§13-122-6 猎鸟名单、§13-122-8 时间、§13-122-8.1 私人土地、§13-122-9 哀鸽、§13-122-11.1–11.6 公共猎鸟单元、§13-122-12 条件、Exhibit 13 费用）",
+        "url": "https://dlnr.hawaii.gov/dofaw/files/2013/09/HAR-122-Game-Birds.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Game Bird Hunting — species by island, hunting license, weapons, firearm registration, private land",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/bird/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Your Guide for Non-Resident Hawaiʻi Public Hunters（执照与印花价格、豁免信、有效期、售出不退）",
+        "url": "https://dlnr.hawaii.gov/recreation/your-guide-for-non-resident-hawaii-public-hunters/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 1: game birds, daily bag limits, hunting periods and days, Island of Hawaiʻi (10/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit1_Ch13-122_GameBirds_HawaiiIsland.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR adaptive management rule changes (HRS 183D-3(b)), islands of Hawaiʻi and Oʻahu — Exhibit View Notice: original vs revised HAR 13-122 Exhibit 1 and Exhibit 9, effective 11/23/2026",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/Exhibit-View-Notice-AMRC-2026-HI-OA-Final-Draft.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Kaʻohe Game Management Area (Hawaiʻi Unit G)",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/gma/kaohe/",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "mourning-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "哀鸽在**夏威夷岛和毛伊岛**可猎。哀鸽是联邦候鸟（《候鸟条约法》），所以**猎季比其他猎鸟早结束：2026–27 为 11/7/2026–1/10/2027（65 天）**。USFWS 2026 年框架给夏威夷的是 10/1–1/31 之间 65 天、每天最多 15 只（或 75 天、每天 12 只），夏威夷州规则更严；夏威夷不准用鹰猎猎候鸟。规则（照联邦法规）：只准用 10 号或更小口径、最多装 3 发的霰弹枪，用 BB 号或更小的弹丸，或用弓箭；不准用录音或电子扩音叫声、活诱饵；运输时每只须留一只带全羽的翅膀；在猎区内最多持有 10 只。USFWS 的框架对夏威夷只授权哀鸽季，**夏威夷没有开放的水禽（鸭、雁）猎季**。私人土地须有执照、猎鸟印花和地主许可，只能在猎季的开放日打（地主可以另加要求）。外州猎人和本地人一样直接买证（不抽签、不限名额）：外州执照 $95 + 野生动物保育印花 $10 + 猎鸟印花 $10；须有猎人教育证明（外州卡可免费换 DLNR「豁免信」）；带进夏威夷的枪弹须在到达后 48 小时内向县警察局长登记。DLNR 没有公布 2020 年以后的猎鸟收获统计。",
+    "seasonsZh": "- **夏威夷岛、毛伊岛**：11/7/2026–**1/10/2027**（联邦候鸟法规限制，比其他猎鸟早 3 周结束）；开放日同各单元（夏威夷岛 A、G 单元、PTA 和私人土地加周三、周四）\n- 没有私人土地的哀鸽特别季",
+    "bagLimitZh": "- 夏威夷岛：栗腹沙鸡、哀鸽、珠颈斑鸠合计每天 10 只\n- 毛伊岛：每天 10 只\n- 在猎区内最多持有 10 只",
+    "tagFees": [
+      {
+        "id": "game-bird-stamp",
+        "nameZh": "猎鸟印花（Game Bird Stamp）",
+        "nameEn": "Hawaiʻi Game Bird Stamp",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "公共和私人土地猎鸟都须有当年的猎鸟印花，签名贴在执照上；网上买执照时要自己勾选（野生动物保育印花会自动加上）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "bird-units",
+    "sources": [
+      {
+        "label": "DLNR DOFAW: Announcement for the 2026-2027 Hawaiʻi Game Bird Hunting Season（各岛开放单元、开放日、检查站、Unit F 孔雀、私人土地）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/2026-2027-FINAL_Game-Bird-Season-Announcement.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR Title 13 Chapter 122, Rules Regulating Game Bird Hunting, Field Trials, and Commercial Shooting Preserves (am and comp 05/09/15)（§13-122-6 猎鸟名单、§13-122-8 时间、§13-122-8.1 私人土地、§13-122-9 哀鸽、§13-122-11.1–11.6 公共猎鸟单元、§13-122-12 条件、Exhibit 13 费用）",
+        "url": "https://dlnr.hawaii.gov/dofaw/files/2013/09/HAR-122-Game-Birds.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Game Bird Hunting — species by island, hunting license, weapons, firearm registration, private land",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/bird/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Your Guide for Non-Resident Hawaiʻi Public Hunters（执照与印花价格、豁免信、有效期、售出不退）",
+        "url": "https://dlnr.hawaii.gov/recreation/your-guide-for-non-resident-hawaii-public-hunters/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 1: game birds, daily bag limits, hunting periods and days, Island of Hawaiʻi (10/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit1_Ch13-122_GameBirds_HawaiiIsland.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 3: game birds, daily bag limits, hunting periods and days, Island of Maui (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit3_Ch13-122_GameBirds_Maui.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR adaptive management rule changes (HRS 183D-3(b)), islands of Hawaiʻi and Oʻahu — Exhibit View Notice: original vs revised HAR 13-122 Exhibit 1 and Exhibit 9, effective 11/23/2026",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/Exhibit-View-Notice-AMRC-2026-HI-OA-Final-Draft.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "USFWS Migratory Game Bird Hunting Memorandum 2026-01, authorization conditions（Hawaii：哀鸽框架 10/1–1/31，65 天每天 15 只或 75 天每天 12 只；夏威夷不准用鹰猎猎候鸟）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "spotted-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "珠颈斑鸠（spotted dove，DLNR 也叫 lace-necked dove、large dove）六个岛都可以打，每天 10 只（夏威夷岛和栗腹沙鸡、哀鸽合计 10 只）。除了秋季猎鸟季，各岛还有**只限私人土地的特别季**（须有地主许可）。私人土地须有执照、猎鸟印花和地主许可，只能在猎季的开放日打（地主可以另加要求）。外州猎人和本地人一样直接买证（不抽签、不限名额）：外州执照 $95 + 野生动物保育印花 $10 + 猎鸟印花 $10；须有猎人教育证明（外州卡可免费换 DLNR「豁免信」）；带进夏威夷的枪弹须在到达后 48 小时内向县警察局长登记。DLNR 没有公布 2020 年以后的猎鸟收获统计。",
+    "seasonsZh": "- **秋季猎鸟季**（六个岛）：11 月第一个周六到 1 月最后一个周日，2026–27 为 **11/7/2026–1/31/2027**。开放日：考艾岛周六、周日、周一和州假日；夏威夷岛 A、G 单元、PTA 和私人土地加周三、周四；瓦胡岛 2026-11-23 起加周三；其余周六、周日和州假日。\n- **2026–27 关闭**：考艾岛 J（只准弓猎）、L 单元，毛伊岛 C 单元（风暴损毁，可能改电话预约），莫洛凯岛 D 单元；夏威夷岛 Kahua/Ponoholo 牧场特许区待公告。\n- **私人土地特别季**：考艾岛、毛伊岛、莫洛凯岛、拉奈岛：2 月第一个周六到 3 月最后一个周日（**2/6–3/28/2027**）\n- **私人土地特别季**：夏威夷岛、瓦胡岛：10 月第一个周六到最后一个周日（2026 年为 10/3–10/25，已过；下次 2027 年 10 月）\n- 私人土地特别季的开放日：周六、周日和州假日（瓦胡岛 2026-11-23 起加周三，考艾岛加周一），须有地主许可",
+    "bagLimitZh": "- 每天 10 只，不论雌雄（夏威夷岛与栗腹沙鸡、哀鸽合计 10 只）\n- 私人土地特别季同样每天 10 只",
+    "tagFees": [
+      {
+        "id": "game-bird-stamp",
+        "nameZh": "猎鸟印花（Game Bird Stamp）",
+        "nameEn": "Hawaiʻi Game Bird Stamp",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "公共和私人土地猎鸟都须有当年的猎鸟印花，签名贴在执照上；网上买执照时要自己勾选（野生动物保育印花会自动加上）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "bird-units",
+    "sources": [
+      {
+        "label": "DLNR DOFAW: Announcement for the 2026-2027 Hawaiʻi Game Bird Hunting Season（各岛开放单元、开放日、检查站、Unit F 孔雀、私人土地）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/2026-2027-FINAL_Game-Bird-Season-Announcement.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR Title 13 Chapter 122, Rules Regulating Game Bird Hunting, Field Trials, and Commercial Shooting Preserves (am and comp 05/09/15)（§13-122-6 猎鸟名单、§13-122-8 时间、§13-122-8.1 私人土地、§13-122-9 哀鸽、§13-122-11.1–11.6 公共猎鸟单元、§13-122-12 条件、Exhibit 13 费用）",
+        "url": "https://dlnr.hawaii.gov/dofaw/files/2013/09/HAR-122-Game-Birds.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Game Bird Hunting — species by island, hunting license, weapons, firearm registration, private land",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/bird/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Your Guide for Non-Resident Hawaiʻi Public Hunters（执照与印花价格、豁免信、有效期、售出不退）",
+        "url": "https://dlnr.hawaii.gov/recreation/your-guide-for-non-resident-hawaii-public-hunters/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 11: game birds, daily bag limits, hunting periods and days, Island of Kauaʻi (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit11_Ch13-122_GameBirds_Kauai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 9: game birds, daily bag limits, hunting periods and days, Island of Oʻahu (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit9_Ch13-122_GameBirds_Oahu.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 3: game birds, daily bag limits, hunting periods and days, Island of Maui (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit3_Ch13-122_GameBirds_Maui.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 5: game birds, daily bag limits, hunting periods and days, Island of Molokaʻi (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit5_Ch13-122_GameBirds_Molokai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 7: game birds, daily bag limits, hunting periods and days, Island of Lānaʻi (05/2014)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit7_Ch13-122_GameBirds_Lanai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 1: game birds, daily bag limits, hunting periods and days, Island of Hawaiʻi (10/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit1_Ch13-122_GameBirds_HawaiiIsland.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR adaptive management rule changes (HRS 183D-3(b)), islands of Hawaiʻi and Oʻahu — Exhibit View Notice: original vs revised HAR 13-122 Exhibit 1 and Exhibit 9, effective 11/23/2026",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/Exhibit-View-Notice-AMRC-2026-HI-OA-Final-Draft.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "zebra-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "斑姬地鸠（DLNR 叫 barred dove、small dove）六个岛都可以打，**每天 20 只**，是夏威夷限额最高的猎鸟。除了秋季猎鸟季，各岛还有**只限私人土地的特别季**（须有地主许可），考艾岛的长达 7–10 月。私人土地须有执照、猎鸟印花和地主许可，只能在猎季的开放日打（地主可以另加要求）。外州猎人和本地人一样直接买证（不抽签、不限名额）：外州执照 $95 + 野生动物保育印花 $10 + 猎鸟印花 $10；须有猎人教育证明（外州卡可免费换 DLNR「豁免信」）；带进夏威夷的枪弹须在到达后 48 小时内向县警察局长登记。DLNR 没有公布 2020 年以后的猎鸟收获统计。",
+    "seasonsZh": "- **秋季猎鸟季**（六个岛）：11 月第一个周六到 1 月最后一个周日，2026–27 为 **11/7/2026–1/31/2027**。开放日：考艾岛周六、周日、周一和州假日；夏威夷岛 A、G 单元、PTA 和私人土地加周三、周四；瓦胡岛 2026-11-23 起加周三；其余周六、周日和州假日。\n- **2026–27 关闭**：考艾岛 J（只准弓猎）、L 单元，毛伊岛 C 单元（风暴损毁，可能改电话预约），莫洛凯岛 D 单元；夏威夷岛 Kahua/Ponoholo 牧场特许区待公告。\n- **私人土地特别季**：夏威夷岛、莫洛凯岛：2 月第一个周六到 3 月最后一个周日（**2/6–3/28/2027**）\n- **私人土地特别季**：瓦胡岛：2 月第一个周六到 3 月最后一个周日（**2/6–3/28/2027**），另加 10 月第一个周六到最后一个周日（2026 年 10/3–10/25 已过）\n- **私人土地特别季**：毛伊岛、拉奈岛：10 月第一个周六到最后一个周日（2026 年 10/3–10/25 已过）\n- **私人土地特别季**：考艾岛：7 月第一个周六到 10 月最后一个周日（2026 年 7/4–10/25 已过）\n- 私人土地特别季的开放日：周六、周日和州假日（瓦胡岛 2026-11-23 起加周三，考艾岛加周一），须有地主许可",
+    "bagLimitZh": "- 每天 20 只，不论雌雄（秋季和私人土地特别季都是）",
+    "tagFees": [
+      {
+        "id": "game-bird-stamp",
+        "nameZh": "猎鸟印花（Game Bird Stamp）",
+        "nameEn": "Hawaiʻi Game Bird Stamp",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "公共和私人土地猎鸟都须有当年的猎鸟印花，签名贴在执照上；网上买执照时要自己勾选（野生动物保育印花会自动加上）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "bird-units",
+    "sources": [
+      {
+        "label": "DLNR DOFAW: Announcement for the 2026-2027 Hawaiʻi Game Bird Hunting Season（各岛开放单元、开放日、检查站、Unit F 孔雀、私人土地）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/2026-2027-FINAL_Game-Bird-Season-Announcement.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR Title 13 Chapter 122, Rules Regulating Game Bird Hunting, Field Trials, and Commercial Shooting Preserves (am and comp 05/09/15)（§13-122-6 猎鸟名单、§13-122-8 时间、§13-122-8.1 私人土地、§13-122-9 哀鸽、§13-122-11.1–11.6 公共猎鸟单元、§13-122-12 条件、Exhibit 13 费用）",
+        "url": "https://dlnr.hawaii.gov/dofaw/files/2013/09/HAR-122-Game-Birds.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Game Bird Hunting — species by island, hunting license, weapons, firearm registration, private land",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/bird/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Your Guide for Non-Resident Hawaiʻi Public Hunters（执照与印花价格、豁免信、有效期、售出不退）",
+        "url": "https://dlnr.hawaii.gov/recreation/your-guide-for-non-resident-hawaii-public-hunters/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 11: game birds, daily bag limits, hunting periods and days, Island of Kauaʻi (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit11_Ch13-122_GameBirds_Kauai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 9: game birds, daily bag limits, hunting periods and days, Island of Oʻahu (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit9_Ch13-122_GameBirds_Oahu.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 3: game birds, daily bag limits, hunting periods and days, Island of Maui (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit3_Ch13-122_GameBirds_Maui.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 5: game birds, daily bag limits, hunting periods and days, Island of Molokaʻi (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit5_Ch13-122_GameBirds_Molokai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 7: game birds, daily bag limits, hunting periods and days, Island of Lānaʻi (05/2014)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit7_Ch13-122_GameBirds_Lanai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 1: game birds, daily bag limits, hunting periods and days, Island of Hawaiʻi (10/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit1_Ch13-122_GameBirds_HawaiiIsland.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR adaptive management rule changes (HRS 183D-3(b)), islands of Hawaiʻi and Oʻahu — Exhibit View Notice: original vs revised HAR 13-122 Exhibit 1 and Exhibit 9, effective 11/23/2026",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/Exhibit-View-Notice-AMRC-2026-HI-OA-Final-Draft.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "wild-turkey",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "野火鸡各岛规则不同：**夏威夷岛**秋季 1 只（不论雌雄；2026-11-23 起的临时规则只在 11 月、公共猎区，2026–27 为 11/7–11/30，已过），另有**春季雄火鸡猎 3/1–4/15**（A、C、G 单元每天开放；E、F 单元只准弓猎；私人土地；须有火鸡标签，每天 1 只、整季 3 只，规则写明可能抽签分配许可，2026 年是直接买标签）；**莫洛凯岛、拉奈岛**秋季每天 1 只，不论雌雄；**毛伊岛只准在私人土地上打**（每天 1 只）；**瓦胡岛全岛禁猎**（DLNR 要让数量恢复）；考艾岛的猎鸟表里没有野火鸡。秋季猎火鸡不用标签，春季火鸡猎不准用狗、电子叫声器和活诱饵，准用 BB 号以上的霰弹。私人土地须有执照、猎鸟印花和地主许可，只能在猎季的开放日打（地主可以另加要求）。外州猎人和本地人一样直接买证（不抽签、不限名额）：外州执照 $95 + 野生动物保育印花 $10 + 猎鸟印花 $10；须有猎人教育证明（外州卡可免费换 DLNR「豁免信」）；带进夏威夷的枪弹须在到达后 48 小时内向县警察局长登记。DLNR 没有公布 2020 年以后的猎鸟收获统计。",
+    "seasonsZh": "- **夏威夷岛秋季**：11/7–11/30/2026（只在 11 月，公共猎区），开放日同各单元\n- **夏威夷岛春季雄火鸡**：3/1–4/15/2027（2027 年公告未出）；A、C、G 单元和私人土地每天；E、F 单元只准弓猎，跟猎兽弓猎日同步（F：Puʻu Waʻawaʻa 靠海部分；E：Puʻu Anahulu GMA 东区、Kīpuka ʻĀinahou）\n- **莫洛凯岛、拉奈岛**：11/7/2026–1/31/2027，周六、周日和州假日\n- **毛伊岛**：11/7/2026–1/31/2027，只限私人土地\n- **瓦胡岛**：禁猎",
+    "bagLimitZh": "- 夏威夷岛秋季：每天 1 只，不论雌雄\n- 夏威夷岛春季：每天 1 只有须雄火鸡，整季 3 只\n- 莫洛凯岛、拉奈岛：每天 1 只，不论雌雄\n- 毛伊岛（私人土地）：每天 1 只",
+    "tagFees": [
+      {
+        "id": "game-bird-stamp",
+        "nameZh": "猎鸟印花（Game Bird Stamp）",
+        "nameEn": "Hawaiʻi Game Bird Stamp",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "公共和私人土地猎鸟都须有当年的猎鸟印花，签名贴在执照上；网上买执照时要自己勾选（野生动物保育印花会自动加上）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "id": "hawaii-spring-turkey-tag",
+        "nameZh": "夏威夷岛春季火鸡标签（每只一个）",
+        "nameEn": "Hawaiʻi Island Spring Turkey Tag",
+        "residentFee": 5,
+        "nonresidentFee": 20,
+        "noteZh": "只有夏威夷岛春季雄火鸡猎（3/1–4/15）要；2026 年每个 $5 / $20，整季最多 3 只，不能转让；Hilo 办公室或 Go Hunt Hawaiʻi 网上买。秋季猎火鸡不用标签。",
+        "group": "tag",
+        "stage": "buy",
+        "speciesIds": [
+          "wild-turkey"
+        ],
+        "optional": true
+      }
+    ],
+    "zoneLayer": "bird-units",
+    "sources": [
+      {
+        "label": "DLNR DOFAW: Announcement for the 2026-2027 Hawaiʻi Game Bird Hunting Season（各岛开放单元、开放日、检查站、Unit F 孔雀、私人土地）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/2026-2027-FINAL_Game-Bird-Season-Announcement.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR Title 13 Chapter 122, Rules Regulating Game Bird Hunting, Field Trials, and Commercial Shooting Preserves (am and comp 05/09/15)（§13-122-6 猎鸟名单、§13-122-8 时间、§13-122-8.1 私人土地、§13-122-9 哀鸽、§13-122-11.1–11.6 公共猎鸟单元、§13-122-12 条件、Exhibit 13 费用）",
+        "url": "https://dlnr.hawaii.gov/dofaw/files/2013/09/HAR-122-Game-Birds.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Game Bird Hunting — species by island, hunting license, weapons, firearm registration, private land",
+        "url": "https://dlnr.hawaii.gov/recreation/hunting/bird/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Your Guide for Non-Resident Hawaiʻi Public Hunters（执照与印花价格、豁免信、有效期、售出不退）",
+        "url": "https://dlnr.hawaii.gov/recreation/your-guide-for-non-resident-hawaii-public-hunters/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 1: game birds, daily bag limits, hunting periods and days, Island of Hawaiʻi (10/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit1_Ch13-122_GameBirds_HawaiiIsland.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 9: game birds, daily bag limits, hunting periods and days, Island of Oʻahu (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit9_Ch13-122_GameBirds_Oahu.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 3: game birds, daily bag limits, hunting periods and days, Island of Maui (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit3_Ch13-122_GameBirds_Maui.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 5: game birds, daily bag limits, hunting periods and days, Island of Molokaʻi (04/2013)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit5_Ch13-122_GameBirds_Molokai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "HAR 13-122 Exhibit 7: game birds, daily bag limits, hunting periods and days, Island of Lānaʻi (05/2014)",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2019/08/Exhibit7_Ch13-122_GameBirds_Lanai.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR adaptive management rule changes (HRS 183D-3(b)), islands of Hawaiʻi and Oʻahu — Exhibit View Notice: original vs revised HAR 13-122 Exhibit 1 and Exhibit 9, effective 11/23/2026",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/10/Exhibit-View-Notice-AMRC-2026-HI-OA-Final-Draft.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR: Hawaiʻi's Adaptive Management Authority Rule Changing（已执行的临时规则及到期日：夏威夷岛 2026-05-18 和 2026-11-23、瓦胡岛 2026-11-23）",
+        "url": "https://dlnr.hawaii.gov/recreation/hawai%ca%bbis-adaptive-management-authority-rule-changing/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "DLNR DOFAW: Announcement of the opening of Hawaii Island 2026 Spring Bearded Turkey Season（2026 年单元、限额、火鸡标签 $5 / $20）",
+        "url": "https://dlnr.hawaii.gov/recreation/files/2026/02/ANNOUNCEMENT-2026-HAWAII-ISLAND-SPRING-BEARDED-TURKEY-HUNT.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  }
+]
