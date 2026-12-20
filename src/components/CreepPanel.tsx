@@ -232,7 +232,7 @@ export function CreepPanel({ hunt, points, residency, pool }: Props) {
     <section className="creep" aria-labelledby="creep-h">
       <h3 id="creep-h">积分膨胀预测</h3>
       <p className="creep-lede">
-        {weighted && <>积分平方加权抽签，没有分数线。</>}
+        {weighted && <>{d.weightFormula === 'doubled-then-cubed' ? '积分加权抽签' : '积分平方加权抽签'}，没有分数线。</>}
         {next.cutoff !== undefined && (
           <>
             {next.year} 年预计分数线 <b>{fmtCut(next.cutoff)} 分</b>
@@ -303,7 +303,7 @@ export function CreepPanel({ hunt, points, residency, pool }: Props) {
       <p className="chart-sub">
         {model.kind === 'fit' ? (
           <>
-            模型：没抽中的人每年 +1 分{weighted ? (d.weightFormula === 'one-plus-squared' ? '，抽签机会数 = 1 +（积分 + 1）²（含申请时买的 1 分）' : '，抽签权重 =（积分 + 1）²') : ''}
+            模型：没抽中的人每年 +1 分{weighted ? (d.weightFormula === 'one-plus-squared' ? '，抽签机会数 = 1 +（积分 + 1）²（含申请时买的 1 分）' : d.weightFormula === 'doubled-then-cubed' ? '，抽签机会数：0 分 1 次，1–3 分 1 + 2×积分，4 分起 1 + 积分³' : '，抽签权重 =（积分 + 1）²') : ''}
             {d.randomWeight && d.preferenceShare !== undefined
               ? `，${d.preferenceShare > 0 ? `约 ${Math.round(d.preferenceShare * 100)}% 名额按积分从高到低发，其余` : '名额全部'}随机抽，每人有“积分 + 1”个抽签号、取最小的一个`
               : ''}

@@ -1,0 +1,760 @@
+{
+  "mapNoteZh": "猎区是北达科他州狩猎和渔业局（NDGF）划的狩猎单元（Hunting Unit / Zone），用 NDGF 2026 年狩猎公告（proclamation）里印的编号表示，例如鹿 2B、3A1，叉角羚 1A（抽签统计表里印成 01A），马鹿 E1E，驼鹿 M10，大角羊 B4，火鸡 02。每个物种有自己的一套单元，同一个编号在不同物种里是不同的地方：白尾鹿和骡鹿共用鹿枪猎区（射弓季和前装枪季全州有效，不分区）；火鸡春季和秋季用同一套 21 个单元（以县为界）；美洲狮和短尾猫各分 Zone 1、Zone 2 两个区（只限本州居民）；沙丘鹤以 US 281 号公路为界分 Unit 1（西）和 Unit 2（东）。水禽有三套区：野鸭（含骨顶鸡、秋沙鸭）分 High Plains 和 Low Plains 两个单元；加拿大雁（八九月的早季和秋冬常规季）分 Missouri River、Western、Eastern 三个区，白额雁和雪雁类全州一个季；非居民水禽许可另有 6 个分区（NW、NC、NE、SW、SC、SE），非居民最多可猎 14 天，要选两个不同的分区各用 7 天（也可以同一周用两个区），分区和日期要写在许可上。小天鹅（Tundra Swan）全州有效，没有分区。印第安保留地（Fort Berthold、Standing Rock、Spirit Lake、Turtle Mountain 等）没有从单元里扣掉：NDGF 说部分单元位于保留地内，只在保留地的部落土地上打猎需要部落许可、不需要州许可，详情要问部落办公室。联邦和州的保护区、军事设施、公园等标明禁止狩猎的地方不开放狩猎，地图上也没有扣掉（例如 Theodore Roosevelt 国家公园画在马鹿 E2、E3 区里，但公告写明这两个区和 E4 都不含该公园）。边界来自 NDGF 官方 GIS（北达科他州 GIS Hub 上的 NDGF 综合信息图层，即 NDGF 网站「Hunting Units Map」用的图层），已逐一核对和 2026 年公告、抽签表的单元名单一致；为了加载快做了简化：只删减了多余的点，相邻单元共用的边界简化后仍完全重合，与原图最多差约 14 米。边界以各公告的文字描述为准（例如鹿枪公告写明单元以州际公路、美国国道和州道为界，另列出湖岸、河流等例外）；北达科他州 GIS 声明其数据按现状提供，不一定是最新的。",
+  "layers": [
+    {
+      "layer": "deer-units",
+      "nameZh": "鹿枪猎区（Deer Gun Hunting Unit，白尾鹿、骡鹿共用）",
+      "file": "deer-units.geojson",
+      "source": {
+        "label": "North Dakota Game and Fish Department (NDGF) GIS: General Information map service, layer \"Deer Units\" (ND GIS Hub, MapServer layer 33)",
+        "url": "https://ndgishub.nd.gov/arcgis/rest/services/Applications/GNF_GeneralInformation/MapServer/33",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "NDGF \"Hunting Units Map\" web app showing the \"Deer Units\" layer",
+          "url": "https://ndgf.maps.arcgis.com/apps/instant/sidebar/index.html?appid=827d26d541894c738d13d0f87a4c8cd2",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "NDGF: 2026-2027 Deer Hunting Proclamation, section 16 \"Deer Gun Hunting Units\"",
+          "url": "https://gf.nd.gov/regulations/deer#16-units",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "NDGF: 2026 deer lottery statistics by unit and license type",
+          "url": "https://gf.nd.gov/licensing/lotteries/summary/deer",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Unit 1"
+        },
+        {
+          "zoneId": "2A",
+          "name": "Unit 2A"
+        },
+        {
+          "zoneId": "2B",
+          "name": "Unit 2B"
+        },
+        {
+          "zoneId": "2C",
+          "name": "Unit 2C"
+        },
+        {
+          "zoneId": "2D",
+          "name": "Unit 2D"
+        },
+        {
+          "zoneId": "2E",
+          "name": "Unit 2E"
+        },
+        {
+          "zoneId": "2F1",
+          "name": "Unit 2F1"
+        },
+        {
+          "zoneId": "2F2",
+          "name": "Unit 2F2"
+        },
+        {
+          "zoneId": "2G",
+          "name": "Unit 2G"
+        },
+        {
+          "zoneId": "2G1",
+          "name": "Unit 2G1"
+        },
+        {
+          "zoneId": "2G2",
+          "name": "Unit 2G2"
+        },
+        {
+          "zoneId": "2H",
+          "name": "Unit 2H"
+        },
+        {
+          "zoneId": "2I",
+          "name": "Unit 2I"
+        },
+        {
+          "zoneId": "2J1",
+          "name": "Unit 2J1"
+        },
+        {
+          "zoneId": "2J2",
+          "name": "Unit 2J2"
+        },
+        {
+          "zoneId": "2K1",
+          "name": "Unit 2K1"
+        },
+        {
+          "zoneId": "2K2",
+          "name": "Unit 2K2"
+        },
+        {
+          "zoneId": "2L",
+          "name": "Unit 2L"
+        },
+        {
+          "zoneId": "3A1",
+          "name": "Unit 3A1"
+        },
+        {
+          "zoneId": "3A2",
+          "name": "Unit 3A2"
+        },
+        {
+          "zoneId": "3A3",
+          "name": "Unit 3A3"
+        },
+        {
+          "zoneId": "3A4",
+          "name": "Unit 3A4"
+        },
+        {
+          "zoneId": "3B1",
+          "name": "Unit 3B1"
+        },
+        {
+          "zoneId": "3B2",
+          "name": "Unit 3B2"
+        },
+        {
+          "zoneId": "3B3",
+          "name": "Unit 3B3"
+        },
+        {
+          "zoneId": "3C",
+          "name": "Unit 3C"
+        },
+        {
+          "zoneId": "3D1",
+          "name": "Unit 3D1"
+        },
+        {
+          "zoneId": "3D2",
+          "name": "Unit 3D2"
+        },
+        {
+          "zoneId": "3E1",
+          "name": "Unit 3E1"
+        },
+        {
+          "zoneId": "3E2",
+          "name": "Unit 3E2"
+        },
+        {
+          "zoneId": "3F1",
+          "name": "Unit 3F1"
+        },
+        {
+          "zoneId": "3F2",
+          "name": "Unit 3F2"
+        },
+        {
+          "zoneId": "4A",
+          "name": "Unit 4A"
+        },
+        {
+          "zoneId": "4B",
+          "name": "Unit 4B"
+        },
+        {
+          "zoneId": "4C",
+          "name": "Unit 4C"
+        },
+        {
+          "zoneId": "4D",
+          "name": "Unit 4D"
+        },
+        {
+          "zoneId": "4E",
+          "name": "Unit 4E"
+        },
+        {
+          "zoneId": "4F",
+          "name": "Unit 4F"
+        }
+      ]
+    },
+    {
+      "layer": "pronghorn-units",
+      "nameZh": "叉角羚猎区（Pronghorn Hunting Unit）",
+      "file": "pronghorn-units.geojson",
+      "source": {
+        "label": "North Dakota Game and Fish Department (NDGF) GIS: General Information map service, layer \"Pronghorn Units\" (ND GIS Hub, MapServer layer 43)",
+        "url": "https://ndgishub.nd.gov/arcgis/rest/services/Applications/GNF_GeneralInformation/MapServer/43",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "NDGF \"Hunting Units Map\" web app showing the \"Pronghorn Units\" layer",
+          "url": "https://ndgf.maps.arcgis.com/apps/webappviewer/index.html?id=1ba666bbeae8410d9237b26287da60cf",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "NDGF: 2026-2027 Pronghorn Hunting Proclamation, sections 11 and 14 (2026 pronghorn hunting units)",
+          "url": "https://gf.nd.gov/regulations/pronghorn",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "NDGF: 2026 pronghorn lottery statistics (units printed with a leading zero, e.g. 01A)",
+          "url": "https://gf.nd.gov/licensing/lotteries/summary/pronghorn",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1A",
+          "name": "Unit 1A"
+        },
+        {
+          "zoneId": "1D",
+          "name": "Unit 1D"
+        },
+        {
+          "zoneId": "2A",
+          "name": "Unit 2A"
+        },
+        {
+          "zoneId": "2B",
+          "name": "Unit 2B"
+        },
+        {
+          "zoneId": "3A",
+          "name": "Unit 3A"
+        },
+        {
+          "zoneId": "3B",
+          "name": "Unit 3B"
+        },
+        {
+          "zoneId": "4A",
+          "name": "Unit 4A"
+        },
+        {
+          "zoneId": "4C",
+          "name": "Unit 4C"
+        },
+        {
+          "zoneId": "5A",
+          "name": "Unit 5A"
+        },
+        {
+          "zoneId": "6A",
+          "name": "Unit 6A"
+        },
+        {
+          "zoneId": "7A",
+          "name": "Unit 7A"
+        },
+        {
+          "zoneId": "8A",
+          "name": "Unit 8A"
+        },
+        {
+          "zoneId": "9A",
+          "name": "Unit 9A"
+        },
+        {
+          "zoneId": "9C",
+          "name": "Unit 9C"
+        },
+        {
+          "zoneId": "10A",
+          "name": "Unit 10A"
+        },
+        {
+          "zoneId": "11A",
+          "name": "Unit 11A"
+        },
+        {
+          "zoneId": "13A",
+          "name": "Unit 13A"
+        },
+        {
+          "zoneId": "17A",
+          "name": "Unit 17A"
+        }
+      ]
+    },
+    {
+      "layer": "elk-units",
+      "nameZh": "马鹿猎区（Elk Hunting Unit）",
+      "file": "elk-units.geojson",
+      "source": {
+        "label": "North Dakota Game and Fish Department (NDGF) GIS: General Information map service, layer \"Elk Units\" (ND GIS Hub, MapServer layer 34)",
+        "url": "https://ndgishub.nd.gov/arcgis/rest/services/Applications/GNF_GeneralInformation/MapServer/34",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "NDGF \"Hunting Units Map\" web app showing the \"Elk Units\" layer",
+          "url": "https://ndgf.maps.arcgis.com/apps/instant/sidebar/index.html?appid=219f8ac8cc1940c7aa96323cc800a9a5",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "NDGF: 2026-2027 Elk, Moose and Bighorn Sheep Proclamation, section 12 \"Unit Boundary Descriptions\"",
+          "url": "https://gf.nd.gov/regulations/moose-elk-sheep",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "E1E",
+          "name": "Unit E1E"
+        },
+        {
+          "zoneId": "E1W",
+          "name": "Unit E1W"
+        },
+        {
+          "zoneId": "E2",
+          "name": "Unit E2"
+        },
+        {
+          "zoneId": "E3",
+          "name": "Unit E3"
+        },
+        {
+          "zoneId": "E4",
+          "name": "Unit E4"
+        },
+        {
+          "zoneId": "E5",
+          "name": "Unit E5"
+        },
+        {
+          "zoneId": "E6",
+          "name": "Unit E6"
+        },
+        {
+          "zoneId": "E7",
+          "name": "Unit E7"
+        }
+      ]
+    },
+    {
+      "layer": "moose-units",
+      "nameZh": "驼鹿猎区（Moose Hunting Unit）",
+      "file": "moose-units.geojson",
+      "source": {
+        "label": "North Dakota Game and Fish Department (NDGF) GIS: General Information map service, layer \"Moose Units\" (ND GIS Hub, MapServer layer 38)",
+        "url": "https://ndgishub.nd.gov/arcgis/rest/services/Applications/GNF_GeneralInformation/MapServer/38",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "NDGF \"Hunting Units Map\" web app showing the \"Moose Units\" layer",
+          "url": "https://ndgf.maps.arcgis.com/apps/instant/sidebar/index.html?appid=0bae7b33f9f14c71a3927e4dedc7d82c",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "NDGF: 2026-2027 Elk, Moose and Bighorn Sheep Proclamation, section 12 \"Unit Boundary Descriptions\"",
+          "url": "https://gf.nd.gov/regulations/moose-elk-sheep",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "M5",
+          "name": "Unit M5"
+        },
+        {
+          "zoneId": "M6",
+          "name": "Unit M6"
+        },
+        {
+          "zoneId": "M8",
+          "name": "Unit M8"
+        },
+        {
+          "zoneId": "M9",
+          "name": "Unit M9"
+        },
+        {
+          "zoneId": "M10",
+          "name": "Unit M10"
+        },
+        {
+          "zoneId": "M11",
+          "name": "Unit M11"
+        }
+      ]
+    },
+    {
+      "layer": "sheep-units",
+      "nameZh": "大角羊猎区（Bighorn Sheep Hunting Unit）",
+      "file": "sheep-units.geojson",
+      "source": {
+        "label": "North Dakota Game and Fish Department (NDGF) GIS: General Information map service, layer \"Bighorn Sheep Units\" (ND GIS Hub, MapServer layer 29)",
+        "url": "https://ndgishub.nd.gov/arcgis/rest/services/Applications/GNF_GeneralInformation/MapServer/29",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "NDGF \"Hunting Units Map\" web app showing the \"Bighorn Sheep Units\" layer",
+          "url": "https://ndgf.maps.arcgis.com/apps/instant/sidebar/index.html?appid=cbe49d1527194ecc8e8b0cacae59ebba",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "NDGF: 2026-2027 Elk, Moose and Bighorn Sheep Proclamation, section 12 \"Unit Boundary Descriptions\"",
+          "url": "https://gf.nd.gov/regulations/moose-elk-sheep",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "B1",
+          "name": "Unit B1"
+        },
+        {
+          "zoneId": "B2",
+          "name": "Unit B2"
+        },
+        {
+          "zoneId": "B3",
+          "name": "Unit B3"
+        },
+        {
+          "zoneId": "B4",
+          "name": "Unit B4"
+        },
+        {
+          "zoneId": "B5",
+          "name": "Unit B5"
+        }
+      ]
+    },
+    {
+      "layer": "turkey-units",
+      "nameZh": "火鸡猎区（Wild Turkey Hunting Unit，春季和秋季相同）",
+      "file": "turkey-units.geojson",
+      "source": {
+        "label": "North Dakota Game and Fish Department (NDGF) GIS: General Information map service, layer \"Spring Turkey Units / Fall Turkey Units\" (ND GIS Hub, MapServer layer 50, = Fall Turkey Units layer 49)",
+        "url": "https://ndgishub.nd.gov/arcgis/rest/services/Applications/GNF_GeneralInformation/MapServer/50",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "NDGF \"Hunting Units Map\" web app showing the \"Spring Turkey Units / Fall Turkey Units\" layer",
+          "url": "https://ndgf.maps.arcgis.com/apps/webappviewer/index.html?id=67358dad8d0341c89cae06bec0705793",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "NDGF: 2026 Spring Wild Turkey Proclamation, section 11 \"Hunting Unit Descriptions\" (same units in the 2026 Fall Wild Turkey Proclamation)",
+          "url": "https://gf.nd.gov/regulations/spring-turkey",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "NDGF: 2026-27 Fall Wild Turkey Proclamation, section 11 \"Hunting Unit Descriptions\"",
+          "url": "https://gf.nd.gov/regulations/fall-turkey",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "02",
+          "name": "Unit 02 – Barnes County, Cass County, Griggs County, Steele County and Traill County"
+        },
+        {
+          "zoneId": "03",
+          "name": "Unit 03 – Benson County, Pierce County east of ND Highway 3 and south of ND Highway 17, and Ramsey County"
+        },
+        {
+          "zoneId": "04",
+          "name": "Unit 04 – Those portions of Billings and Golden Valley counties south of Interstate 94"
+        },
+        {
+          "zoneId": "06",
+          "name": "Unit 06 – Adams County and Bowman County"
+        },
+        {
+          "zoneId": "13",
+          "name": "Unit 13 – Dunn County"
+        },
+        {
+          "zoneId": "17",
+          "name": "Unit 17 – Those portions of Billings and Golden Valley counties north of Interstate 94"
+        },
+        {
+          "zoneId": "19",
+          "name": "Unit 19 – Grant County, Sioux County, and that part of Morton County south of Interstate 94 that lies west of Morton County Road No. 86 (the Almont to Carson road) and that part of Morton County north of Interstate 94 that lies west of ND Highway 31"
+        },
+        {
+          "zoneId": "25",
+          "name": "Unit 25 – McHenry County and that part of Pierce County west of ND Highway 3 and that part of Ward County that lies east of U.S. Highway 83"
+        },
+        {
+          "zoneId": "27",
+          "name": "Unit 27 – McKenzie County"
+        },
+        {
+          "zoneId": "30",
+          "name": "Unit 30 – Morton County except for that part of Morton County south of Interstate 94 that lies west of Morton County Road No. 86 (the Almont to Carson Road) and except that part of Morton County north of Interstate 94 that lies west of ND Highway 31"
+        },
+        {
+          "zoneId": "31",
+          "name": "Unit 31 – Mountrail County"
+        },
+        {
+          "zoneId": "37",
+          "name": "Unit 37 – Dickey County, LaMoure County, Logan County, McIntosh County, Ransom County, Richland County and Sargent County"
+        },
+        {
+          "zoneId": "40",
+          "name": "Unit 40 – Rolette County, and those portions of Bottineau and Renville counties east of U.S. Highway 83 and that portion of Pierce County north of ND Highway 17"
+        },
+        {
+          "zoneId": "44",
+          "name": "Unit 44 – Hettinger County and Slope County"
+        },
+        {
+          "zoneId": "45",
+          "name": "Unit 45 – Stark County"
+        },
+        {
+          "zoneId": "47",
+          "name": "Unit 47 – Eddy County, Foster County, Kidder County, Sheridan County, Stutsman County and Wells County"
+        },
+        {
+          "zoneId": "50",
+          "name": "Unit 50 – Cavalier County, Grand Forks County, Nelson County, Pembina County, Towner County and Walsh County"
+        },
+        {
+          "zoneId": "51",
+          "name": "Unit 51 – Burke County, all of Renville County (except that portion east of U.S. Highway 83), that part of Bottineau County west of U.S. Highway 83, and that part of Ward County that lies west of U.S. Highway 83"
+        },
+        {
+          "zoneId": "53",
+          "name": "Unit 53 – Williams County and Divide County"
+        },
+        {
+          "zoneId": "98",
+          "name": "Unit 98 – Burleigh County, Emmons County and McLean County"
+        },
+        {
+          "zoneId": "99",
+          "name": "Unit 99 – Mercer County and Oliver County"
+        }
+      ]
+    },
+    {
+      "layer": "lion-zones",
+      "nameZh": "美洲狮管理区（Mountain Lion Management Zone）",
+      "file": "lion-zones.geojson",
+      "source": {
+        "label": "North Dakota Game and Fish Department (NDGF) GIS: General Information map service, layer \"Mountain Lion Units\" (ND GIS Hub, MapServer layer 39)",
+        "url": "https://ndgishub.nd.gov/arcgis/rest/services/Applications/GNF_GeneralInformation/MapServer/39",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "NDGF \"Hunting Units Map\" web app showing the \"Mountain Lion Units\" layer",
+          "url": "https://ndgf.maps.arcgis.com/apps/webappviewer/index.html?id=1a0e38b3ade149358c8cea9b8de261c0",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "NDGF: 2026-2027 Small Game, Waterfowl and Furbearer Proclamation, section 23 \"Mountain Lions\"",
+          "url": "https://gf.nd.gov/regulations/small-game#23-lion",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Zone 1 (south of ND Highway 1804 and Lake Sakakawea, west of ND Highway 8 / U.S. Highway 85)"
+        },
+        {
+          "zoneId": "2",
+          "name": "Zone 2 (remainder of the state)"
+        }
+      ]
+    },
+    {
+      "layer": "nr-waterfowl-zones",
+      "nameZh": "非居民水禽许可分区（Nonresident Waterfowl License Zone）",
+      "file": "nr-waterfowl-zones.geojson",
+      "source": {
+        "label": "North Dakota Game and Fish Department (NDGF) GIS: General Information map service, layer \"Nonresident Waterfowl Units\" (ND GIS Hub, MapServer layer 40)",
+        "url": "https://ndgishub.nd.gov/arcgis/rest/services/Applications/GNF_GeneralInformation/MapServer/40",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "NDGF \"Hunting Units Map\" web app showing the \"Nonresident Waterfowl Units\" layer",
+          "url": "https://ndgf.maps.arcgis.com/apps/webappviewer/index.html?id=7d2327d5e475432c94ab2fd22f7a0ccb",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "NDGF: 2026-2027 Small Game, Waterfowl and Furbearer Proclamation, section 10 \"Nonresident Waterfowl Licenses and Zones\"",
+          "url": "https://gf.nd.gov/regulations/small-game#10-licenses",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "NW",
+          "name": "Northwest Zone (NW)"
+        },
+        {
+          "zoneId": "NC",
+          "name": "North-Central Zone (NC)"
+        },
+        {
+          "zoneId": "NE",
+          "name": "Northeast Zone (NE)"
+        },
+        {
+          "zoneId": "SW",
+          "name": "Southwest Zone (SW)"
+        },
+        {
+          "zoneId": "SC",
+          "name": "South-Central Zone (SC)"
+        },
+        {
+          "zoneId": "SE",
+          "name": "Southeast Zone (SE)"
+        }
+      ]
+    },
+    {
+      "layer": "duck-units",
+      "nameZh": "野鸭猎区（High Plains / Low Plains Unit，野鸭、骨顶鸡、秋沙鸭）",
+      "file": "duck-units.geojson",
+      "source": {
+        "label": "North Dakota Game and Fish Department (NDGF) GIS: General Information map service, layer \"Hunting Units (Duck Units)\" (ND GIS Hub, MapServer layer 37)",
+        "url": "https://ndgishub.nd.gov/arcgis/rest/services/Applications/GNF_GeneralInformation/MapServer/37",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "NDGF \"Hunting Units Map\" web app showing the \"Hunting Units (Duck Units)\" layer",
+          "url": "https://ndgf.maps.arcgis.com/apps/webappviewer/index.html?id=7d06d24871bf40128432ca456cf623ab",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "NDGF: 2026-2027 Small Game, Waterfowl and Furbearer Proclamation, section 39 \"Ducks, Coots and Mergansers\"",
+          "url": "https://gf.nd.gov/regulations/small-game#39-ducks-coots-mergansers",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "high-plains",
+          "name": "High Plains Unit"
+        },
+        {
+          "zoneId": "low-plains",
+          "name": "Low Plains Unit"
+        }
+      ]
+    },
+    {
+      "layer": "goose-zones",
+      "nameZh": "加拿大雁分区（Canada Goose Zone，早季和常规季共用）",
+      "file": "goose-zones.geojson",
+      "source": {
+        "label": "North Dakota Game and Fish Department (NDGF) GIS: General Information map service, layer \"Goose Units\" (ND GIS Hub, MapServer layer 36)",
+        "url": "https://ndgishub.nd.gov/arcgis/rest/services/Applications/GNF_GeneralInformation/MapServer/36",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "NDGF \"Hunting Units Map\" web app showing the \"Goose Units\" layer",
+          "url": "https://ndgf.maps.arcgis.com/apps/webappviewer/index.html?id=1c4320416d07440688736fb4ed8b8fd0",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "NDGF: 2026-2027 Small Game, Waterfowl and Furbearer Proclamation, section 38 \"Early Canada Goose Season/Zones\" (zone boundaries; section 40 \"Geese\" uses the same three areas for the regular Canada goose season)",
+          "url": "https://gf.nd.gov/regulations/small-game#38-early-goose",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "missouri-river",
+          "name": "Missouri River Canada Goose Zone"
+        },
+        {
+          "zoneId": "western",
+          "name": "Western Canada Goose Zone"
+        },
+        {
+          "zoneId": "eastern",
+          "name": "Eastern Canada Goose Zone"
+        }
+      ]
+    },
+    {
+      "layer": "crane-units",
+      "nameZh": "沙丘鹤猎区（Sandhill Crane Unit）",
+      "file": "crane-units.geojson",
+      "source": {
+        "label": "North Dakota Game and Fish Department (NDGF) GIS: General Information map service, layer \"Sandhill Crane Units\" (ND GIS Hub, MapServer layer 47)",
+        "url": "https://ndgishub.nd.gov/arcgis/rest/services/Applications/GNF_GeneralInformation/MapServer/47",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "NDGF \"Hunting Units Map\" web app showing the \"Sandhill Crane Units\" layer",
+          "url": "https://ndgf.maps.arcgis.com/apps/webappviewer/index.html?id=0b8d63d5d904477b850d6d1cf4130d5d",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "NDGF: 2026-2027 Small Game, Waterfowl and Furbearer Proclamation, section 31 \"Sandhill Crane\"",
+          "url": "https://gf.nd.gov/regulations/small-game#31-cranes",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Unit 1 (west of U.S. Highway 281)"
+        },
+        {
+          "zoneId": "2",
+          "name": "Unit 2 (east of U.S. Highway 281)"
+        }
+      ]
+    },
+    {
+      "layer": "bobcat-zones",
+      "nameZh": "短尾猫管理区（Bobcat Management Zone）",
+      "file": "bobcat-zones.geojson",
+      "source": {
+        "label": "North Dakota Game and Fish Department (NDGF) GIS: General Information map service, layer \"Bobcat Units\" (ND GIS Hub, MapServer layer 30)",
+        "url": "https://ndgishub.nd.gov/arcgis/rest/services/Applications/GNF_GeneralInformation/MapServer/30",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "NDGF \"Hunting Units Map\" web app showing the \"Bobcat Units\" layer",
+          "url": "https://ndgf.maps.arcgis.com/apps/webappviewer/index.html?id=242a800005704cde95de8af1189c51fd",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "NDGF: 2026-2027 Small Game, Waterfowl and Furbearer Proclamation, section 21 \"Bobcat\"",
+          "url": "https://gf.nd.gov/regulations/small-game#21-bobcat",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Zone 1 (west of U.S. Highway 83)"
+        },
+        {
+          "zoneId": "2",
+          "name": "Zone 2 (remainder of the state)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1359 @@
+[
+  {
+    "speciesId": "mule-deer",
+    "status": "open",
+    "access": [
+      "draw",
+      "otc",
+      "landowner",
+      "auction-raffle"
+    ],
+    "summaryZh": "骡鹿主要在西部荒地（Badlands）。**有角骡鹿**枪猎执照只在 4A–4F 区单独发（2026 年 1,200 张，居民第一志愿 11,266 人申请、中 938 个），4A–4E 区 0–3 分几乎中不了，4 分约 5–30%、5 分约 8–50%（奖励积分 4 分起立方；4F 较容易）；其他猎区的「Any Antlered / Any Antlerless Deer」执照骡鹿白尾鹿都能打。前装枪只限白尾鹿。**非居民**：鹿枪猎只有每区 1%（4A–4F 的有角骡鹿 2026 年只有 4C、4D 各 1 张进了非居民抽签，388 / 250 人申请）；现实的路线是**非居民任意鹿弓猎**（240 张，含骡鹿，4 月 15 日–5 月 15 日申请，有奖励积分）。居民弓猎执照（任意鹿）直接买、不限量。",
+    "seasonsZh": "2026 年：\n- **弓猎**：9 月 4 日（中午）–2027 年 1 月 3 日，全州；非居民 9 月 4–13 日只能在私人土地（不含 PLOTS）\n- **青少年鹿季**：9 月 18–27 日（只限居民青少年）\n- **枪猎**：11 月 6 日（中午）–22 日（16 天半），限执照上的猎区和鹿类型\n- **前装枪**：11 月 27 日–12 月 13 日，全州，只限白尾鹿",
+    "bagLimitZh": "- 每张执照 1 头，限执照上的种类和有角 / 无角（至少一只可见的角算有角）\n- 每人每年只能有 1 张一般弓猎执照；枪猎执照通过抽签，一般 1 张（剩余执照另算）",
+    "tagFees": [
+      {
+        "nameZh": "鹿枪猎执照（Deer Gun License）",
+        "nameEn": "Deer Gun License",
+        "residentFee": 35,
+        "nonresidentFee": 350,
+        "noteZh": "只能抽签（2026 年 6 月 3 日截止），奖励积分；抽中才收执照费（「License fees will only be collected if the applicant is successful in the lottery」）。居民 15 岁以下 $10。每张限一个猎区、一种鹿（例如 2B Any Antlered Deer），枪猎季 11 月 6–22 日。**非居民只分到每个猎区枪猎执照的 1%**（含非居民土地主执照），2026 年非居民抽签只剩 92 张；第二轮抽签之后剩下的执照非居民可按居民条件买（NDGF 价格页 $55，含申请费）。",
+        "group": "tag",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "非居民鹿抽签申请费",
+        "nameEn": "Nonresident Deer Application Fee",
+        "residentFee": 0,
+        "nonresidentFee": 5,
+        "noteZh": "居民没有申请费。非居民鹿枪猎、前装枪抽签每份 $5，不退（NDGF 价格表把它算进 $355）；NDCC 20.1-03-12(4)：非居民大型猎物和弓猎抽签执照「a nonrefundable five dollar application fee must accompany any lottery license fee」。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "鹿弓猎执照（Deer Bow License）",
+        "nameEn": "Deer Bow License",
+        "residentFee": 35,
+        "nonresidentFee": 350,
+        "noteZh": "居民（任意鹿）和非居民白尾鹿弓猎执照**直接买、不限量**（居民 15 岁以下 $10）；**非居民任意鹿弓猎（含骡鹿）限 240 张**，每年 4 月 15 日–5 月 15 日网上申请抽签，有奖励积分（NDGF 价格页没单列，按法律非居民抽签执照另收 $5 不退申请费）。每人每年只能买 1 张一般弓猎执照。标签从 Bismarck 寄出，要留邮寄时间。非居民弓猎季前 9 天半（2026 年 9 月 4–13 日）只能在私人土地打，PLOTS 除外。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民土地主鹿执照（Nonresident Landowner）",
+        "nameEn": "Nonresident Landowner Deer License",
+        "nonresidentFee": 350,
+        "noteZh": "在一个开放猎区拥有至少 150 英亩土地的非居民可申请，只在申请表上的土地有效，弓猎、枪猎、前装枪季都能用到打到为止；名额从该猎区非居民 1% 里先扣，只在 Bismarck 总部办。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "nameZh": "购买奖励积分（只限居民）",
+        "nameEn": "Bonus Point Purchase (residents)",
+        "noteZh": "居民不想拿执照、只想攒分时，每个加权抽签每年可买 1 分，价格等于该执照费（NDCC 20.1-03-11.5：「The applicant shall pay the same fee as the respective license」）：鹿枪猎 / 前装枪 / 叉角羚 $35、火鸡 $20、天鹅 $10。**非居民不能买分**，只能靠申请第一志愿没中来攒。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "deer-units",
+    "sources": [
+      {
+        "label": "NDGF 2026 Deer Hunting Proclamation and Regulations（季节、资格、执照、非居民弓猎、执照数量）",
+        "url": "https://gf.nd.gov/regulations/deer",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF 2026 Deer Hunting Guide（PDF：非居民 1%、执照价格、土地主执照）",
+        "url": "https://gf.nd.gov/gnf/regulations/docs/deer/2026-Deer-Guide.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Deer Hunting（2026 季节、抽签截止 6 月 3 日、非居民任意鹿弓猎申请 4 月 15 日–5 月 15 日）",
+        "url": "https://gf.nd.gov/hunting/deer",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：2026 Deer Lottery Stats（居民，按猎区和类型、按积分的中签 / 申请人数）",
+        "url": "https://gf.nd.gov/licensing/lotteries/summary/deer",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：2026 Nonresident Deer Lottery Stats（非居民鹿枪猎、任意鹿弓猎、前装枪）",
+        "url": "https://gf.nd.gov/licensing/lotteries/summary/deer-nonresident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF Weighted Lottery FAQ（奖励积分怎么得、倍数和立方公式、组队、买积分、四轮抽签顺序）",
+        "url": "https://gf.nd.gov/help?term_node_tid_depth=910",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Resident Licenses and Requirements（居民执照价格）",
+        "url": "https://gf.nd.gov/licensing/resident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Nonresident Licenses and Requirements（非居民执照价格、水禽分区、野鸡开季第一周限制）",
+        "url": "https://gf.nd.gov/licensing/nonresident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "North Dakota Century Code 20.1-03（20.1-03-07 非居民执照、20.1-03-11 非居民鹿 1% 和土地主执照、20.1-03-11.5 买积分、20.1-03-12 费用）",
+        "url": "https://ndlegis.gov/cencode/t20-1c03.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "whitetail-deer",
+    "status": "open",
+    "access": [
+      "draw",
+      "otc",
+      "landowner",
+      "auction-raffle"
+    ],
+    "summaryZh": "白尾鹿全州都有，是北达科他最主要的大型猎物。**枪猎**只能抽签（2026 年 39,100 张、6 月 3 日截止），按猎区 × 类型（Any Antlered、Any Antlerless、Antlered / Antlerless Whitetail 等），奖励积分 4 分起立方；东部很多无角鹿执照 0 分就能中，第二轮后的剩余执照先到先得。**前装枪**全州只限白尾鹿，有角 / 无角各 375 张（抽签）。**弓猎**居民任意鹿、**非居民白尾鹿直接买、不限量**（非居民 $350）。非居民枪猎只有每区 1%（2026 年非居民抽签 92 张），第二轮之后的剩余执照非居民可按居民条件买（$55）。",
+    "seasonsZh": "2026 年：\n- **弓猎**：9 月 4 日（中午）–2027 年 1 月 3 日，全州；非居民 9 月 4–13 日只能在私人土地（不含 PLOTS）\n- **青少年鹿季**：9 月 18–27 日（只限居民青少年）\n- **枪猎**：11 月 6 日（中午）–22 日（16 天半），限执照上的猎区和鹿类型\n- **前装枪**：11 月 27 日–12 月 13 日，全州，只限白尾鹿",
+    "bagLimitZh": "- 每张执照 1 头，限执照上的种类和有角 / 无角（至少一只可见的角算有角）\n- 每人每年只能有 1 张一般弓猎执照",
+    "tagFees": [
+      {
+        "nameZh": "鹿枪猎执照（Deer Gun License）",
+        "nameEn": "Deer Gun License",
+        "residentFee": 35,
+        "nonresidentFee": 350,
+        "noteZh": "只能抽签（2026 年 6 月 3 日截止），奖励积分；抽中才收执照费（「License fees will only be collected if the applicant is successful in the lottery」）。居民 15 岁以下 $10。每张限一个猎区、一种鹿（例如 2B Any Antlered Deer），枪猎季 11 月 6–22 日。**非居民只分到每个猎区枪猎执照的 1%**（含非居民土地主执照），2026 年非居民抽签只剩 92 张；第二轮抽签之后剩下的执照非居民可按居民条件买（NDGF 价格页 $55，含申请费）。",
+        "group": "tag",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "非居民鹿抽签申请费",
+        "nameEn": "Nonresident Deer Application Fee",
+        "residentFee": 0,
+        "nonresidentFee": 5,
+        "noteZh": "居民没有申请费。非居民鹿枪猎、前装枪抽签每份 $5，不退（NDGF 价格表把它算进 $355）；NDCC 20.1-03-12(4)：非居民大型猎物和弓猎抽签执照「a nonrefundable five dollar application fee must accompany any lottery license fee」。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "前装枪鹿执照（Muzzleloader License）",
+        "nameEn": "Muzzleloader Deer License",
+        "residentFee": 35,
+        "nonresidentFee": 350,
+        "noteZh": "只能抽签（和鹿枪猎同一个申请，2026 年 6 月 3 日截止），奖励积分；全州有效、**只限白尾鹿**：2026 年有角白尾鹿 375 张、无角白尾鹿 375 张（法律规定为白尾鹿枪猎执照的 2%），非居民各 3 张。季节 11 月 27 日–12 月 13 日，不能用瞄准镜（1 倍除外）。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "nameZh": "鹿弓猎执照（Deer Bow License）",
+        "nameEn": "Deer Bow License",
+        "residentFee": 35,
+        "nonresidentFee": 350,
+        "noteZh": "居民（任意鹿）和非居民白尾鹿弓猎执照**直接买、不限量**（居民 15 岁以下 $10）；**非居民任意鹿弓猎（含骡鹿）限 240 张**，每年 4 月 15 日–5 月 15 日网上申请抽签，有奖励积分（NDGF 价格页没单列，按法律非居民抽签执照另收 $5 不退申请费）。每人每年只能买 1 张一般弓猎执照。标签从 Bismarck 寄出，要留邮寄时间。非居民弓猎季前 9 天半（2026 年 9 月 4–13 日）只能在私人土地打，PLOTS 除外。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民土地主鹿执照（Nonresident Landowner）",
+        "nameEn": "Nonresident Landowner Deer License",
+        "nonresidentFee": 350,
+        "noteZh": "在一个开放猎区拥有至少 150 英亩土地的非居民可申请，只在申请表上的土地有效，弓猎、枪猎、前装枪季都能用到打到为止；名额从该猎区非居民 1% 里先扣，只在 Bismarck 总部办。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "nameZh": "购买奖励积分（只限居民）",
+        "nameEn": "Bonus Point Purchase (residents)",
+        "noteZh": "居民不想拿执照、只想攒分时，每个加权抽签每年可买 1 分，价格等于该执照费（NDCC 20.1-03-11.5：「The applicant shall pay the same fee as the respective license」）：鹿枪猎 / 前装枪 / 叉角羚 $35、火鸡 $20、天鹅 $10。**非居民不能买分**，只能靠申请第一志愿没中来攒。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "deer-units",
+    "sources": [
+      {
+        "label": "NDGF 2026 Deer Hunting Proclamation and Regulations（季节、资格、执照、非居民弓猎、执照数量）",
+        "url": "https://gf.nd.gov/regulations/deer",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF 2026 Deer Hunting Guide（PDF：非居民 1%、执照价格、土地主执照）",
+        "url": "https://gf.nd.gov/gnf/regulations/docs/deer/2026-Deer-Guide.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Deer Hunting（2026 季节、抽签截止 6 月 3 日、非居民任意鹿弓猎申请 4 月 15 日–5 月 15 日）",
+        "url": "https://gf.nd.gov/hunting/deer",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：2026 Deer Lottery Stats（居民，按猎区和类型、按积分的中签 / 申请人数）",
+        "url": "https://gf.nd.gov/licensing/lotteries/summary/deer",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：2026 Nonresident Deer Lottery Stats（非居民鹿枪猎、任意鹿弓猎、前装枪）",
+        "url": "https://gf.nd.gov/licensing/lotteries/summary/deer-nonresident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF Weighted Lottery FAQ（奖励积分怎么得、倍数和立方公式、组队、买积分、四轮抽签顺序）",
+        "url": "https://gf.nd.gov/help?term_node_tid_depth=910",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Resident Licenses and Requirements（居民执照价格）",
+        "url": "https://gf.nd.gov/licensing/resident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Nonresident Licenses and Requirements（非居民执照价格、水禽分区、野鸡开季第一周限制）",
+        "url": "https://gf.nd.gov/licensing/nonresident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "North Dakota Century Code 20.1-03（20.1-03-07 非居民执照、20.1-03-11 非居民鹿 1% 和土地主执照、20.1-03-11.5 买积分、20.1-03-12 费用）",
+        "url": "https://ndlegis.gov/cencode/t20-1c03.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "North Dakota Century Code 20.1-08（20.1-08-04.1 大型角羊、04.2 驼鹿、04.5 前装枪、04.6 马鹿、04.9 野鸡开季非居民限制）",
+        "url": "https://ndlegis.gov/cencode/t20-1c08.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "elk",
+    "status": "limited",
+    "access": [
+      "draw",
+      "landowner",
+      "auction-raffle"
+    ],
+    "summaryZh": "**只限居民**，终身只能通过抽签拿一次（NDCC 20.1-08-04.6），**没有积分、纯随机**，3 月 25 日截止（2026）。2026 年 1,062 张（Any Elk 372、Antlerless 690，含特别配额 4 张），E1E、E1W、E2、E3、E4、E6、E7 区；E5 是其余地区，所有区的抽签执照都可在 E5 用。Any Elk 很难：E3 91 张 / 9,304 人、E2 42 / 6,745、E1E 25 / 4,222。土地主优先执照（付居民价、最多每区 15%）不限终身一次。抽中后须在 2027 年 1 月 15 日前报告收获。**非居民不能打马鹿**（只有非营利组织的抽奖 / 拍卖执照）。",
+    "seasonsZh": "2026–27 年：\n- **弓猎**：9 月 4–27 日（E1E、E1W、E2、E6、E7），不用穿橙色\n- **一般季**：E3、E4、E5 9 月 4 日–2027 年 1 月 3 日；E1E、E1W、E2、E7 10 月 2 日–1 月 3 日；E6 10 月 2 日–11 月 5 日和 11 月 23 日–1 月 3 日\n- **无角马鹿早段**：8 月 7 日起；E1E、E1W、E2、E6、E7 到 9 月 27 日，只在私人土地、不含 PLOTS（加入 PLOTS 的土地主本人除外）；E3、E4 到 8 月 30 日\n- **无角马鹿冬季段**：2027 年 1 月 9–17 日",
+    "bagLimitZh": "- 每张执照 1 头，种类按执照（Any Elk / Antlerless Elk）\n- 终身一次（抽签执照）",
+    "tagFees": [
+      {
+        "nameZh": "驼鹿 / 马鹿申请费（只限居民）",
+        "nameEn": "Moose / Elk Application Fee",
+        "residentFee": 5,
+        "noteZh": "每份申请 $5，不退；每个物种只能交一份申请。驼鹿和马鹿只限居民，没有积分，纯随机。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "驼鹿 / 马鹿执照（居民）",
+        "nameEn": "Moose / Elk License",
+        "residentFee": 35,
+        "noteZh": "**只限居民**，终身只能通过抽签拿一次（每个物种）；抽中后付执照费（15 岁以下 $10）。2026 年驼鹿 296 张（含特别配额）、马鹿 1,062 张，3 月 25 日截止。",
+        "group": "tag",
+        "stage": "if-drawn"
+      }
+    ],
+    "zoneLayer": "elk-units",
+    "residentOnly": true,
+    "sources": [
+      {
+        "label": "NDGF 2026 Bighorn Sheep, Elk, Moose Proclamation and Hunting Regulations（资格、终身一次、执照数量、橙色衣物）",
+        "url": "https://gf.nd.gov/regulations/moose-elk-sheep",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：2026 Elk Lottery Stats",
+        "url": "https://gf.nd.gov/licensing/lotteries/summary/elk",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Resident Licenses and Requirements（居民执照价格）",
+        "url": "https://gf.nd.gov/licensing/resident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Hunting Lotteries（各抽签的居民 / 非居民资格、加权抽签说明、统计链接）",
+        "url": "https://gf.nd.gov/hunting/lotteries",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "North Dakota Century Code 20.1-08（20.1-08-04.1 大型角羊、04.2 驼鹿、04.5 前装枪、04.6 马鹿、04.9 野鸡开季非居民限制）",
+        "url": "https://ndlegis.gov/cencode/t20-1c08.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "North Dakota Century Code 20.1-03（20.1-03-07 非居民执照、20.1-03-11 非居民鹿 1% 和土地主执照、20.1-03-11.5 买积分、20.1-03-12 费用）",
+        "url": "https://ndlegis.gov/cencode/t20-1c03.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Annual Lottery/Licensing Statistics Overviews（各年执照发放数、特别大型猎物申请数）",
+        "url": "https://gf.nd.gov/licensing/lotteries/summary/yearly-overview",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "moose",
+    "status": "limited",
+    "access": [
+      "draw",
+      "landowner",
+      "auction-raffle"
+    ],
+    "summaryZh": "**只限居民**，终身只能通过抽签拿一次（NDCC 20.1-08-04.2），**没有积分、纯随机**，3 月 25 日截止（2026）。2026 年 296 张（Any Moose 181、Antlerless 115，含特别配额 4 张），M5、M6、M8、M9、M10、M11 区（州北部）。Any Moose：M10 52 张 / 10,811 人、M9 28 / 7,238、M11 26 / 4,907、M8 13 / 2,326、M6 9 / 1,583、M5 6 / 480。土地主免费执照最多每区 15%。抽中后须在 2027 年 1 月 15 日前报告收获。**非居民不能打驼鹿**。",
+    "seasonsZh": "2026 年：\n- **弓猎**：9 月 4–27 日，不用穿橙色\n- **一般季**：10 月 9 日–11 月 1 日",
+    "bagLimitZh": "- 每张执照 1 头（Any Moose / Antlerless Moose）\n- 终身一次（抽签执照）",
+    "tagFees": [
+      {
+        "nameZh": "驼鹿 / 马鹿申请费（只限居民）",
+        "nameEn": "Moose / Elk Application Fee",
+        "residentFee": 5,
+        "noteZh": "每份申请 $5，不退；每个物种只能交一份申请。驼鹿和马鹿只限居民，没有积分，纯随机。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "驼鹿 / 马鹿执照（居民）",
+        "nameEn": "Moose / Elk License",
+        "residentFee": 35,
+        "noteZh": "**只限居民**，终身只能通过抽签拿一次（每个物种）；抽中后付执照费（15 岁以下 $10）。2026 年驼鹿 296 张（含特别配额）、马鹿 1,062 张，3 月 25 日截止。",
+        "group": "tag",
+        "stage": "if-drawn"
+      }
+    ],
+    "zoneLayer": "moose-units",
+    "residentOnly": true,
+    "sources": [
+      {
+        "label": "NDGF 2026 Bighorn Sheep, Elk, Moose Proclamation and Hunting Regulations（资格、终身一次、执照数量、橙色衣物）",
+        "url": "https://gf.nd.gov/regulations/moose-elk-sheep",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：2026 Moose Lottery Stats",
+        "url": "https://gf.nd.gov/licensing/lotteries/summary/moose",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Resident Licenses and Requirements（居民执照价格）",
+        "url": "https://gf.nd.gov/licensing/resident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Hunting Lotteries（各抽签的居民 / 非居民资格、加权抽签说明、统计链接）",
+        "url": "https://gf.nd.gov/hunting/lotteries",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "North Dakota Century Code 20.1-08（20.1-08-04.1 大型角羊、04.2 驼鹿、04.5 前装枪、04.6 马鹿、04.9 野鸡开季非居民限制）",
+        "url": "https://ndlegis.gov/cencode/t20-1c08.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "North Dakota Century Code 20.1-03（20.1-03-07 非居民执照、20.1-03-11 非居民鹿 1% 和土地主执照、20.1-03-11.5 买积分、20.1-03-12 费用）",
+        "url": "https://ndlegis.gov/cencode/t20-1c03.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Annual Lottery/Licensing Statistics Overviews（各年执照发放数、特别大型猎物申请数）",
+        "url": "https://gf.nd.gov/licensing/lotteries/summary/yearly-overview",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "pronghorn",
+    "status": "limited",
+    "access": [
+      "draw",
+      "landowner",
+      "auction-raffle"
+    ],
+    "summaryZh": "**只限居民**（「Only North Dakota residents are eligible for a license」），抽签（2026 年 8 月 5 日截止），奖励积分 4 分起立方。2026 年 18 个区开放、1,310 张，土地主免费执照最多占一半；热门区很难：1A 130 张、扣掉免费执照 62 张后 3,044 人抢，0–5 分几乎中不了，8 分 6%、11 分 24%。申请人须在当年 12 月 31 日前满 12 岁。**非居民不能打叉角羚**。",
+    "seasonsZh": "2026 年：\n- **弓猎**：9 月 4–27 日\n- **枪或弓**：10 月 2–18 日（中午开）",
+    "bagLimitZh": "- 每张执照 1 只，按执照上的类型和区",
+    "tagFees": [
+      {
+        "nameZh": "叉角羚执照（Pronghorn License）",
+        "nameEn": "Pronghorn License",
+        "residentFee": 35,
+        "noteZh": "**只限居民**，抽签（2026 年 8 月 5 日截止），奖励积分；居民 15 岁以下 $10，申请人须在当年 12 月 31 日前满 12 岁。2026 年 1,310 张。",
+        "group": "tag",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "购买奖励积分（只限居民）",
+        "nameEn": "Bonus Point Purchase (residents)",
+        "noteZh": "居民不想拿执照、只想攒分时，每个加权抽签每年可买 1 分，价格等于该执照费（NDCC 20.1-03-11.5：「The applicant shall pay the same fee as the respective license」）：鹿枪猎 / 前装枪 / 叉角羚 $35、火鸡 $20、天鹅 $10。**非居民不能买分**，只能靠申请第一志愿没中来攒。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "pronghorn-units",
+    "residentOnly": true,
+    "sources": [
+      {
+        "label": "NDGF 2026 Pronghorn Proclamation and Hunting Regulations（只限居民、1,310 张）",
+        "url": "https://gf.nd.gov/regulations/pronghorn",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：2026 Pronghorn Lottery Stats",
+        "url": "https://gf.nd.gov/licensing/lotteries/summary/pronghorn",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Resident Licenses and Requirements（居民执照价格）",
+        "url": "https://gf.nd.gov/licensing/resident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Hunting Lotteries（各抽签的居民 / 非居民资格、加权抽签说明、统计链接）",
+        "url": "https://gf.nd.gov/hunting/lotteries",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF Weighted Lottery FAQ（奖励积分怎么得、倍数和立方公式、组队、买积分、四轮抽签顺序）",
+        "url": "https://gf.nd.gov/help?term_node_tid_depth=910",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "North Dakota Century Code 20.1-03（20.1-03-07 非居民执照、20.1-03-11 非居民鹿 1% 和土地主执照、20.1-03-11.5 买积分、20.1-03-12 费用）",
+        "url": "https://ndlegis.gov/cencode/t20-1c03.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "rocky-mountain-bighorn-sheep",
+    "status": "limited",
+    "access": [
+      "draw",
+      "auction-raffle"
+    ],
+    "summaryZh": "居民和非居民都能申请（3 月 25 日截止，2026），**没有积分、纯随机**，终身只能通过抽签拿一次。执照数 9 月 1 日夏季调查后才定，抽签在那之后，9 月 1–14 日逐个联系中签人（14 日前联系不上就作废重抽）。2026 年 5 张、22,739 人申请（2025 年 8 张 / 21,221 人）。**每年最多 1 张给非居民**，全给了居民的年份非居民一张都没有（NDCC 20.1-08-04.1）。非居民申请费 $100 不退、抽中再付 $500。若肺炎复发，局长可取消猎季，申请费不退。另有 Wild Sheep Foundation 拍卖 1 张。",
+    "seasonsZh": "2026 年（B1–B5 区）：\n- 10 月 30 日–11 月 13 日\n- 11 月 14 日–12 月 31 日",
+    "bagLimitZh": "- 公羊 1 只（按执照）\n- 终身一次",
+    "tagFees": [
+      {
+        "nameZh": "大角羊申请费",
+        "nameEn": "Bighorn Sheep Application Fee",
+        "residentFee": 5,
+        "nonresidentFee": 100,
+        "noteZh": "每份申请不退（居民 $5、非居民 $100，NDCC 20.1-03-12.2）；肺炎复发取消猎季也不退。没有积分，纯随机。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "大角羊执照（Bighorn Sheep License）",
+        "nameEn": "Bighorn Sheep License",
+        "residentFee": 35,
+        "nonresidentFee": 500,
+        "noteZh": "终身只能通过抽签拿一次；申请时付申请费（居民 $5、非居民 $100），抽中后居民 $35、非居民再付 $500。**每年最多 1 张给非居民**，全部给了居民的年份非居民一张都没有。执照数 9 月 1 日调查后才定，2026 年 5 张、22,739 人申请。",
+        "group": "tag",
+        "stage": "if-drawn"
+      }
+    ],
+    "zoneLayer": "sheep-units",
+    "sources": [
+      {
+        "label": "NDGF 2026 Bighorn Sheep, Elk, Moose Proclamation and Hunting Regulations（资格、终身一次、执照数量、橙色衣物）",
+        "url": "https://gf.nd.gov/regulations/moose-elk-sheep",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Bighorn Sheep Lottery Statistics（2017–2026 年执照数和申请人数）",
+        "url": "https://gf.nd.gov/licensing/lotteries/summary/bighorn-sheep",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Resident Licenses and Requirements（居民执照价格）",
+        "url": "https://gf.nd.gov/licensing/resident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Nonresident Licenses and Requirements（非居民执照价格、水禽分区、野鸡开季第一周限制）",
+        "url": "https://gf.nd.gov/licensing/nonresident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Hunting Lotteries（各抽签的居民 / 非居民资格、加权抽签说明、统计链接）",
+        "url": "https://gf.nd.gov/hunting/lotteries",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "North Dakota Century Code 20.1-08（20.1-08-04.1 大型角羊、04.2 驼鹿、04.5 前装枪、04.6 马鹿、04.9 野鸡开季非居民限制）",
+        "url": "https://ndlegis.gov/cencode/t20-1c08.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "wild-turkey",
+    "status": "limited",
+    "access": [
+      "draw",
+      "otc-quota"
+    ],
+    "summaryZh": "春季和秋季都是按单元（春秋同一套 21 个单元，以县为界）的加权抽签，奖励积分 1–3 分翻倍、4 分起立方（1 + 分³），春、秋各算各的积分。**春季只限居民**（「Only North Dakota residents are eligible」）：2026 年 8,497 张，2 月 11 日截止，剩余执照 2 月 25 日起先到先得（仍只限居民，每人春季最多 2 张）；15 岁以下、从没拿过春季执照的居民青少年保证拿到全州任意开放单元的执照。**秋季第一轮只限居民**：2026 年 3,700 张，9 月 2 日截止。**非居民唯一的路线是买秋季剩余执照**（$100）：「Should licenses remain following the initial lottery, both residents and non-residents are eligible to apply」，2026 年 9 月 16 日上午 10 点（中部时间）起网上先到先得，只剩 13 区 514 张、25 区 252 张、45 区 33 张。2026 年多数单元 0 分就能中（春季只有 02、37、50、98 等单元 0 分中签 50–80%）。",
+    "seasonsZh": "2026–27 年：\n- **春季**：4 月 11 日–5 月 17 日（只限居民），只能在执照上的单元打\n- **秋季**：2026 年 10 月 10 日–2027 年 1 月 3 日，只能在执照上的单元打；非居民 10 月 10–16 日不能上 PLOTS 和 NDGF 野生动物管理区（WMA）\n- 每天日出前半小时到日落",
+    "bagLimitZh": "- **春季**：每张执照 1 只有须或雄性火鸡；每人春季最多 2 张（第二张只能买剩余执照）\n- **秋季**：每张执照 1 只，公母不限；每人秋季最多 5 张",
+    "tagFees": [
+      {
+        "nameZh": "居民小型猎物执照（16 岁以上要有）",
+        "nameEn": "Small Game License (resident turkey hunters)",
+        "residentFee": 20,
+        "nonresidentFee": 0,
+        "noteZh": "居民 16 岁以上打火鸡另须小型猎物执照 $20（或组合执照）；非居民买秋季剩余执照不需要小型猎物执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "火鸡执照（Wild Turkey License）",
+        "nameEn": "Wild Turkey License",
+        "residentFee": 20,
+        "nonresidentFee": 100,
+        "noteZh": "春季火鸡和秋季第一轮抽签**只限居民**（居民另须小型猎物执照，15 岁以下除外），抽中才收费，奖励积分。秋季抽签后有剩余时，居民和非居民都能申请或先到先得：非居民 $100（只需证书和一般狩猎和栖息地执照，不用小型猎物执照）。",
+        "group": "tag",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "购买奖励积分（只限居民）",
+        "nameEn": "Bonus Point Purchase (residents)",
+        "noteZh": "居民不想拿执照、只想攒分时，每个加权抽签每年可买 1 分，价格等于该执照费（NDCC 20.1-03-11.5：「The applicant shall pay the same fee as the respective license」）：鹿枪猎 / 前装枪 / 叉角羚 $35、火鸡 $20、天鹅 $10。**非居民不能买分**，只能靠申请第一志愿没中来攒。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "turkey-units",
+    "sources": [
+      {
+        "label": "NDGF 2026 Spring Wild Turkey Proclamation（只限居民）",
+        "url": "https://gf.nd.gov/regulations/spring-turkey",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF 2026 Fall Wild Turkey Proclamation（第一轮只限居民，剩余执照居民和非居民都可申请）",
+        "url": "https://gf.nd.gov/regulations/fall-turkey",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Wild Turkey Hunting（2026 季节、秋季剩余执照 9 月 16 日上午 10 点起先到先得、青少年春季执照）",
+        "url": "https://gf.nd.gov/hunting/turkey",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：2026 Spring Turkey Lottery Stats（居民，按单元、按积分）",
+        "url": "https://gf.nd.gov/licensing/lotteries/summary/spring-turkey",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：2026 Fall Turkey Lottery Stats（居民第一轮，按单元、按积分）",
+        "url": "https://gf.nd.gov/licensing/lotteries/summary/fall-turkey",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF 2026 Fall Wild Turkey Guide（PDF）",
+        "url": "https://gf.nd.gov/gnf/regulations/docs/fallturkey/fall-2026-wild-turkey-guide.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF News Releases（2026-01-20「Turkey Application Deadline」：春季火鸡 2 月 11 日截止）",
+        "url": "https://gf.nd.gov/news-releases?page=9",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF News Releases（2026-02-17「Spring Turkey Drawing Held, Licenses Remain」：剩余执照 2 月 25 日起先到先得、每人春季最多 2 张）",
+        "url": "https://gf.nd.gov/news-releases?page=8",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF News Releases（2026-08-31「Fall Turkey Deadline」、2026-09-04「Remaining Fall Turkey Licenses Available Sept. 16」：13 区 514、25 区 252、45 区 33 张）",
+        "url": "https://gf.nd.gov/news-releases?page=2",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF Weighted Lottery FAQ（奖励积分怎么得、倍数和立方公式、组队、买积分、四轮抽签顺序）",
+        "url": "https://gf.nd.gov/help?term_node_tid_depth=910",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Resident Licenses and Requirements（居民执照价格）",
+        "url": "https://gf.nd.gov/licensing/resident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Nonresident Licenses and Requirements（非居民执照价格、水禽分区、野鸡开季第一周限制）",
+        "url": "https://gf.nd.gov/licensing/nonresident",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "mountain-lion",
+    "status": "limited",
+    "access": [
+      "otc",
+      "otc-quota"
+    ],
+    "summaryZh": "**只限居民**（「Mountain lions may only be hunted by North Dakota residents」），用居民毛皮动物执照，每人 1 只；不能打有斑点的幼崽和带崽的母狮，不能用陷阱或绳套。1 区（西部荒地一带：ND 1804 以南、ND 8 和 US 85 以西）早季限 8 只、晚季（可用猎犬）限 7 只或 3 只母狮，达到即关；2 区（其余地区）不限总数。12 小时内报告，整只送检。**非居民不能打**。",
+    "seasonsZh": "2026–27 年：\n- **1 区早季**：9 月 4 日–11 月 22 日（不能用狗）\n- **1 区晚季**：11 月 23 日–2027 年 3 月 31 日（可用猎犬）\n- **2 区**：9 月 4 日–2027 年 3 月 31 日（猎犬 11 月 23 日起）\n- 1 区早季没打满、晚季关闭 5 天后，早季可重开（条件季）",
+    "bagLimitZh": "- 每人 1 只；1 区按季节总数关季",
+    "tagFees": [
+      {
+        "nameZh": "居民毛皮动物执照（Furbearer License）",
+        "nameEn": "Resident Furbearer License",
+        "residentFee": 20,
+        "noteZh": "居民猎或诱捕毛皮动物要有（15 岁以下不用）；不用一般狩猎和栖息地执照，只要 $2 证书。短尾猫、美洲狮、渔貂、美洲貂、水獭**只有居民能打**。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "lion-zones",
+    "residentOnly": true,
+    "sources": [
+      {
+        "label": "NDGF 2026-2027 Small Game, Waterfowl and Furbearer Proclamation（毛皮动物季节、非居民水禽分区和首周限制、野鸡开季周限制、受保护毛皮动物）",
+        "url": "https://gf.nd.gov/regulations/small-game",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Mountain Lion Hunting（配额追踪、报告和标签）",
+        "url": "https://gf.nd.gov/hunting/mountain-lion",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Resident Licenses and Requirements（居民执照价格）",
+        "url": "https://gf.nd.gov/licensing/resident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Season Dates（2026-27 各物种季节和抽签截止日）",
+        "url": "https://gf.nd.gov/hunting/season-dates",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "bobcat",
+    "status": "limited",
+    "access": [
+      "otc",
+      "otc-quota"
+    ],
+    "summaryZh": "**只限居民**（「Bobcat may only be harvested by North Dakota residents」），用居民毛皮动物执照。1 区（US-83 以西）不限只数；2 区（其余）每人 1 只、全区 8 只达到即关。须剥皮后连整只尸体（含头）送 NDGF 上标签，尸体归 NDGF。非居民对等诱捕执照也不能捕短尾猫。",
+    "seasonsZh": "2026–27 年：\n- **1 区**：枪、气枪、弓、陷阱 11 月 7 日–2027 年 3 月 15 日；绳套和猎犬 11 月 23 日起\n- **2 区**：11 月 23 日–2027 年 3 月 15 日（各种方法）",
+    "bagLimitZh": "- 1 区不限；2 区每人 1 只（全区 8 只）\n- 1 区季末 14 天内（3 月 29 日前）送检；2 区 12 小时内报告",
+    "tagFees": [
+      {
+        "nameZh": "居民毛皮动物执照（Furbearer License）",
+        "nameEn": "Resident Furbearer License",
+        "residentFee": 20,
+        "noteZh": "居民猎或诱捕毛皮动物要有（15 岁以下不用）；不用一般狩猎和栖息地执照，只要 $2 证书。短尾猫、美洲狮、渔貂、美洲貂、水獭**只有居民能打**。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "bobcat-zones",
+    "residentOnly": true,
+    "sources": [
+      {
+        "label": "NDGF 2026-2027 Small Game, Waterfowl and Furbearer Proclamation（毛皮动物季节、非居民水禽分区和首周限制、野鸡开季周限制、受保护毛皮动物）",
+        "url": "https://gf.nd.gov/regulations/small-game",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Furbearers（各毛皮动物页面）",
+        "url": "https://gf.nd.gov/hunting/furbearers",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Resident Licenses and Requirements（居民执照价格）",
+        "url": "https://gf.nd.gov/licensing/resident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Nonresident Licenses and Requirements（非居民执照价格、水禽分区、野鸡开季第一周限制）",
+        "url": "https://gf.nd.gov/licensing/nonresident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "North Dakota Century Code 20.1-03（20.1-03-07 非居民执照、20.1-03-11 非居民鹿 1% 和土地主执照、20.1-03-11.5 买积分、20.1-03-12 费用）",
+        "url": "https://ndlegis.gov/cencode/t20-1c03.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "coyote",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "郊狼是毛皮动物，全州**白天全年**可猎（枪、气枪、弓、猎犬）和诱捕，**夜猎季**（2026 年 11 月 23 日–2027 年 5 月 31 日）夜间可徒步用枪、1 月 4 日起也可用弓。居民用毛皮动物执照（$20）；**非居民用毛皮动物和非狩猎物种执照（$50）就能猎**（非居民只能猎狐和郊狼），诱捕要对等州的非居民诱捕执照。",
+    "seasonsZh": "- **白天猎、诱捕**：全年（3 月 31 日「官方」关、4 月 1 日重开）\n- **夜猎**：2026 年 11 月 23 日–2027 年 5 月 31 日\n- **绳套**：11 月 23 日–2027 年 3 月 15 日",
+    "bagLimitZh": "- 不限",
+    "tagFees": [
+      {
+        "nameZh": "毛皮动物执照（居民 $20）/ 毛皮动物和非狩猎物种执照（非居民 $50）",
+        "nameEn": "Furbearer License (resident) / Furbearer and Nongame License (nonresident)",
+        "residentFee": 20,
+        "nonresidentFee": 50,
+        "noteZh": "居民买居民毛皮动物执照（15 岁以下不用）；非居民买毛皮动物和非狩猎物种执照，只能凭它猎狐和郊狼（外加非狩猎物种）。两种都不用一般狩猎和栖息地执照，只要证书（下面的费用计算器仍会把一般狩猎和栖息地执照算进去）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民对等诱捕执照（Reciprocal Trapping License）",
+        "nameEn": "Nonresident Reciprocal Trapping License",
+        "nonresidentFee": 350,
+        "noteZh": "只卖给其所在州也允许北达科他居民在那里诱捕的非居民（含绳套）；**不能捕 短尾猫、美洲狮、渔貂或水獭**（美洲貂也只限居民）。诱捕私人土地（包括 PLOTS）须有书面许可。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "NDGF 2026-2027 Small Game, Waterfowl and Furbearer Proclamation（毛皮动物季节、非居民水禽分区和首周限制、野鸡开季周限制、受保护毛皮动物）",
+        "url": "https://gf.nd.gov/regulations/small-game",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Nonresident Licenses and Requirements（非居民执照价格、水禽分区、野鸡开季第一周限制）",
+        "url": "https://gf.nd.gov/licensing/nonresident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Resident Licenses and Requirements（居民执照价格）",
+        "url": "https://gf.nd.gov/licensing/resident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "North Dakota Century Code 20.1-03（20.1-03-07 非居民执照、20.1-03-11 非居民鹿 1% 和土地主执照、20.1-03-11.5 买积分、20.1-03-12 费用）",
+        "url": "https://ndlegis.gov/cencode/t20-1c03.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "red-fox",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "赤狐规则和郊狼相同：白天全年可猎和诱捕，夜猎季 11 月 23 日–5 月 31 日，绳套 11 月 23 日–3 月 15 日。非居民可用毛皮动物和非狩猎物种执照（$50）猎，诱捕要对等州的诱捕执照。",
+    "seasonsZh": "- **白天猎、诱捕**：全年\n- **夜猎**：2026 年 11 月 23 日–2027 年 5 月 31 日\n- **绳套**：11 月 23 日–2027 年 3 月 15 日",
+    "bagLimitZh": "- 不限",
+    "tagFees": [
+      {
+        "nameZh": "毛皮动物执照（居民 $20）/ 毛皮动物和非狩猎物种执照（非居民 $50）",
+        "nameEn": "Furbearer License (resident) / Furbearer and Nongame License (nonresident)",
+        "residentFee": 20,
+        "nonresidentFee": 50,
+        "noteZh": "居民买居民毛皮动物执照（15 岁以下不用）；非居民买毛皮动物和非狩猎物种执照，只能凭它猎狐和郊狼（外加非狩猎物种）。两种都不用一般狩猎和栖息地执照，只要证书（下面的费用计算器仍会把一般狩猎和栖息地执照算进去）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民对等诱捕执照（Reciprocal Trapping License）",
+        "nameEn": "Nonresident Reciprocal Trapping License",
+        "nonresidentFee": 350,
+        "noteZh": "只卖给其所在州也允许北达科他居民在那里诱捕的非居民（含绳套）；**不能捕 短尾猫、美洲狮、渔貂或水獭**（美洲貂也只限居民）。诱捕私人土地（包括 PLOTS）须有书面许可。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "NDGF 2026-2027 Small Game, Waterfowl and Furbearer Proclamation（毛皮动物季节、非居民水禽分区和首周限制、野鸡开季周限制、受保护毛皮动物）",
+        "url": "https://gf.nd.gov/regulations/small-game",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Nonresident Licenses and Requirements（非居民执照价格、水禽分区、野鸡开季第一周限制）",
+        "url": "https://gf.nd.gov/licensing/nonresident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Resident Licenses and Requirements（居民执照价格）",
+        "url": "https://gf.nd.gov/licensing/resident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "North Dakota Century Code 20.1-03（20.1-03-07 非居民执照、20.1-03-11 非居民鹿 1% 和土地主执照、20.1-03-11.5 买积分、20.1-03-12 费用）",
+        "url": "https://ndlegis.gov/cencode/t20-1c03.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "gray-fox",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "灰狐和赤狐、郊狼同一条规定（公告第 22 节「Red Fox, Gray Fox, Coyote and Badger」）：白天全年可猎和诱捕，夜猎季 11 月 23 日–5 月 31 日。非居民可用毛皮动物和非狩猎物种执照（$50）猎。",
+    "seasonsZh": "- **白天猎、诱捕**：全年\n- **夜猎**：2026 年 11 月 23 日–2027 年 5 月 31 日\n- **绳套**：11 月 23 日–2027 年 3 月 15 日",
+    "bagLimitZh": "- 不限",
+    "tagFees": [
+      {
+        "nameZh": "毛皮动物执照（居民 $20）/ 毛皮动物和非狩猎物种执照（非居民 $50）",
+        "nameEn": "Furbearer License (resident) / Furbearer and Nongame License (nonresident)",
+        "residentFee": 20,
+        "nonresidentFee": 50,
+        "noteZh": "居民买居民毛皮动物执照（15 岁以下不用）；非居民买毛皮动物和非狩猎物种执照，只能凭它猎狐和郊狼（外加非狩猎物种）。两种都不用一般狩猎和栖息地执照，只要证书（下面的费用计算器仍会把一般狩猎和栖息地执照算进去）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民对等诱捕执照（Reciprocal Trapping License）",
+        "nameEn": "Nonresident Reciprocal Trapping License",
+        "nonresidentFee": 350,
+        "noteZh": "只卖给其所在州也允许北达科他居民在那里诱捕的非居民（含绳套）；**不能捕 短尾猫、美洲狮、渔貂或水獭**（美洲貂也只限居民）。诱捕私人土地（包括 PLOTS）须有书面许可。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "NDGF 2026-2027 Small Game, Waterfowl and Furbearer Proclamation（毛皮动物季节、非居民水禽分区和首周限制、野鸡开季周限制、受保护毛皮动物）",
+        "url": "https://gf.nd.gov/regulations/small-game",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Nonresident Licenses and Requirements（非居民执照价格、水禽分区、野鸡开季第一周限制）",
+        "url": "https://gf.nd.gov/licensing/nonresident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Resident Licenses and Requirements（居民执照价格）",
+        "url": "https://gf.nd.gov/licensing/resident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "North Dakota Century Code 20.1-03（20.1-03-07 非居民执照、20.1-03-11 非居民鹿 1% 和土地主执照、20.1-03-11.5 买积分、20.1-03-12 费用）",
+        "url": "https://ndlegis.gov/cencode/t20-1c03.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "american-badger",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "獾白天全年可猎（枪、气枪、弓、猎犬）和诱捕，不在夜猎物种之列；绳套 11 月 23 日–3 月 15 日。**非居民不能猎獾**（非居民毛皮动物执照只能猎狐和郊狼），只能用对等州的非居民诱捕执照捕。",
+    "seasonsZh": "- **白天猎、诱捕**：全年\n- **绳套**：11 月 23 日–2027 年 3 月 15 日",
+    "bagLimitZh": "- 不限",
+    "tagFees": [
+      {
+        "nameZh": "毛皮动物执照（居民 $20）/ 对等诱捕执照（非居民 $350）",
+        "nameEn": "Furbearer License (resident) / Reciprocal Trapping License (nonresident)",
+        "residentFee": 20,
+        "nonresidentFee": 350,
+        "noteZh": "居民买居民毛皮动物执照（15 岁以下不用）。**非居民不能猎这种动物**，只能诱捕，而且只能买对等诱捕执照——只卖给其所在州也允许北达科他居民去诱捕的非居民。两种都不用一般狩猎和栖息地执照，只要证书。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "NDGF 2026-2027 Small Game, Waterfowl and Furbearer Proclamation（毛皮动物季节、非居民水禽分区和首周限制、野鸡开季周限制、受保护毛皮动物）",
+        "url": "https://gf.nd.gov/regulations/small-game",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Nonresident Licenses and Requirements（非居民执照价格、水禽分区、野鸡开季第一周限制）",
+        "url": "https://gf.nd.gov/licensing/nonresident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Resident Licenses and Requirements（居民执照价格）",
+        "url": "https://gf.nd.gov/licensing/resident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "North Dakota Century Code 20.1-03（20.1-03-07 非居民执照、20.1-03-11 非居民鹿 1% 和土地主执照、20.1-03-11.5 买积分、20.1-03-12 费用）",
+        "url": "https://ndlegis.gov/cencode/t20-1c03.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "raccoon",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "浣熊全州全年可用枪、气枪、陷阱、水下绳套、弓猎取，全年可带猎犬追，任何时间可徒步借 6 伏以下的红 / 绿 / 琥珀色灯光（树上或被困住的浣熊不限颜色）、夜视或热成像猎。陆上绳套 11 月 23 日–5 月 10 日。**非居民不能猎浣熊**，只能用对等州的非居民诱捕执照捕。",
+    "seasonsZh": "- **猎、诱捕、猎犬**：全年（3 月 31 日「官方」关、4 月 1 日重开）\n- **陆上绳套**：2026 年 11 月 23 日–2027 年 5 月 10 日（3 月 16 日起须在水边 50 英尺内）",
+    "bagLimitZh": "- 不限",
+    "tagFees": [
+      {
+        "nameZh": "毛皮动物执照（居民 $20）/ 对等诱捕执照（非居民 $350）",
+        "nameEn": "Furbearer License (resident) / Reciprocal Trapping License (nonresident)",
+        "residentFee": 20,
+        "nonresidentFee": 350,
+        "noteZh": "居民买居民毛皮动物执照（15 岁以下不用）。**非居民不能猎这种动物**，只能诱捕，而且只能买对等诱捕执照——只卖给其所在州也允许北达科他居民去诱捕的非居民。两种都不用一般狩猎和栖息地执照，只要证书。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "NDGF 2026-2027 Small Game, Waterfowl and Furbearer Proclamation（毛皮动物季节、非居民水禽分区和首周限制、野鸡开季周限制、受保护毛皮动物）",
+        "url": "https://gf.nd.gov/regulations/small-game",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Nonresident Licenses and Requirements（非居民执照价格、水禽分区、野鸡开季第一周限制）",
+        "url": "https://gf.nd.gov/licensing/nonresident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Resident Licenses and Requirements（居民执照价格）",
+        "url": "https://gf.nd.gov/licensing/resident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "North Dakota Century Code 20.1-03（20.1-03-07 非居民执照、20.1-03-11 非居民鹿 1% 和土地主执照、20.1-03-11.5 买积分、20.1-03-12 费用）",
+        "url": "https://ndlegis.gov/cencode/t20-1c03.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "beaver",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "河狸全州全年可用枪、气枪、陷阱、水下绳套、弓猎取，可在夜间借有色灯光猎；造成财产损失的河狸坝可拆。**非居民不能猎河狸**，只能用对等州的非居民诱捕执照捕。",
+    "seasonsZh": "- **猎、诱捕**：全年（3 月 31 日「官方」关、4 月 1 日重开）\n- **陆上绳套**：2026 年 11 月 23 日–2027 年 5 月 10 日",
+    "bagLimitZh": "- 不限",
+    "tagFees": [
+      {
+        "nameZh": "毛皮动物执照（居民 $20）/ 对等诱捕执照（非居民 $350）",
+        "nameEn": "Furbearer License (resident) / Reciprocal Trapping License (nonresident)",
+        "residentFee": 20,
+        "nonresidentFee": 350,
+        "noteZh": "居民买居民毛皮动物执照（15 岁以下不用）。**非居民不能猎这种动物**，只能诱捕，而且只能买对等诱捕执照——只卖给其所在州也允许北达科他居民去诱捕的非居民。两种都不用一般狩猎和栖息地执照，只要证书。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "NDGF 2026-2027 Small Game, Waterfowl and Furbearer Proclamation（毛皮动物季节、非居民水禽分区和首周限制、野鸡开季周限制、受保护毛皮动物）",
+        "url": "https://gf.nd.gov/regulations/small-game",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Nonresident Licenses and Requirements（非居民执照价格、水禽分区、野鸡开季第一周限制）",
+        "url": "https://gf.nd.gov/licensing/nonresident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Resident Licenses and Requirements（居民执照价格）",
+        "url": "https://gf.nd.gov/licensing/resident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "North Dakota Century Code 20.1-03（20.1-03-07 非居民执照、20.1-03-11 非居民鹿 1% 和土地主执照、20.1-03-11.5 买积分、20.1-03-12 费用）",
+        "url": "https://ndlegis.gov/cencode/t20-1c03.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "mink",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "水貂和麝鼠同一条规定：诱捕 2026 年 10 月 24 日–2027 年 5 月 10 日（3 月 16 日后陷阱须没入水中或有保护罩），绳套 11 月 23 日起，用 .22 及以下边缘发火枪、气枪或弓猎取 11 月 23 日–5 月 10 日。非居民只能用对等州的诱捕执照捕。",
+    "seasonsZh": "- **诱捕**：2026 年 10 月 24 日–2027 年 5 月 10 日\n- **猎取、绳套**：11 月 23 日–2027 年 5 月 10 日",
+    "bagLimitZh": "- 不限",
+    "tagFees": [
+      {
+        "nameZh": "毛皮动物执照（居民 $20）/ 对等诱捕执照（非居民 $350）",
+        "nameEn": "Furbearer License (resident) / Reciprocal Trapping License (nonresident)",
+        "residentFee": 20,
+        "nonresidentFee": 350,
+        "noteZh": "居民买居民毛皮动物执照（15 岁以下不用）。**非居民不能猎这种动物**，只能诱捕，而且只能买对等诱捕执照——只卖给其所在州也允许北达科他居民去诱捕的非居民。两种都不用一般狩猎和栖息地执照，只要证书。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "NDGF 2026-2027 Small Game, Waterfowl and Furbearer Proclamation（毛皮动物季节、非居民水禽分区和首周限制、野鸡开季周限制、受保护毛皮动物）",
+        "url": "https://gf.nd.gov/regulations/small-game",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Nonresident Licenses and Requirements（非居民执照价格、水禽分区、野鸡开季第一周限制）",
+        "url": "https://gf.nd.gov/licensing/nonresident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Resident Licenses and Requirements（居民执照价格）",
+        "url": "https://gf.nd.gov/licensing/resident",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "muskrat",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "麝鼠诱捕 2026 年 10 月 24 日–2027 年 5 月 10 日，可打开麝鼠窝放陷阱但须恢复原状以免冻结；3 月 16 日后不能在麝鼠窝外面下夹或绳套，非漂浮集群笼须在水下 2 英寸以上。猎取（.22 及以下边缘发火枪、气枪、弓）11 月 23 日–5 月 10 日。非居民只能用对等州的诱捕执照捕。",
+    "seasonsZh": "- **诱捕**：2026 年 10 月 24 日–2027 年 5 月 10 日\n- **猎取、绳套**：11 月 23 日–2027 年 5 月 10 日",
+    "bagLimitZh": "- 不限",
+    "tagFees": [
+      {
+        "nameZh": "毛皮动物执照（居民 $20）/ 对等诱捕执照（非居民 $350）",
+        "nameEn": "Furbearer License (resident) / Reciprocal Trapping License (nonresident)",
+        "residentFee": 20,
+        "nonresidentFee": 350,
+        "noteZh": "居民买居民毛皮动物执照（15 岁以下不用）。**非居民不能猎这种动物**，只能诱捕，而且只能买对等诱捕执照——只卖给其所在州也允许北达科他居民去诱捕的非居民。两种都不用一般狩猎和栖息地执照，只要证书。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "NDGF 2026-2027 Small Game, Waterfowl and Furbearer Proclamation（毛皮动物季节、非居民水禽分区和首周限制、野鸡开季周限制、受保护毛皮动物）",
+        "url": "https://gf.nd.gov/regulations/small-game",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Nonresident Licenses and Requirements（非居民执照价格、水禽分区、野鸡开季第一周限制）",
+        "url": "https://gf.nd.gov/licensing/nonresident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Resident Licenses and Requirements（居民执照价格）",
+        "url": "https://gf.nd.gov/licensing/resident",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "weasel",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "鼬（长尾鼬、白鼬）：诱捕 2026 年 10 月 24 日–2027 年 3 月 15 日，绳套和猎取（.22 及以下边缘发火枪、气枪、弓）11 月 23 日–3 月 15 日，白天日出前半小时到日落后半小时。非居民只能用对等州的诱捕执照捕。",
+    "seasonsZh": "- **诱捕**：2026 年 10 月 24 日–2027 年 3 月 15 日\n- **猎取、绳套**：11 月 23 日–2027 年 3 月 15 日",
+    "bagLimitZh": "- 不限",
+    "tagFees": [
+      {
+        "nameZh": "毛皮动物执照（居民 $20）/ 对等诱捕执照（非居民 $350）",
+        "nameEn": "Furbearer License (resident) / Reciprocal Trapping License (nonresident)",
+        "residentFee": 20,
+        "nonresidentFee": 350,
+        "noteZh": "居民买居民毛皮动物执照（15 岁以下不用）。**非居民不能猎这种动物**，只能诱捕，而且只能买对等诱捕执照——只卖给其所在州也允许北达科他居民去诱捕的非居民。两种都不用一般狩猎和栖息地执照，只要证书。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "NDGF 2026-2027 Small Game, Waterfowl and Furbearer Proclamation（毛皮动物季节、非居民水禽分区和首周限制、野鸡开季周限制、受保护毛皮动物）",
+        "url": "https://gf.nd.gov/regulations/small-game",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Nonresident Licenses and Requirements（非居民执照价格、水禽分区、野鸡开季第一周限制）",
+        "url": "https://gf.nd.gov/licensing/nonresident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Resident Licenses and Requirements（居民执照价格）",
+        "url": "https://gf.nd.gov/licensing/resident",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "american-marten",
+    "status": "limited",
+    "access": [
+      "otc-quota"
+    ],
+    "summaryZh": "**只限居民**，只能用陷阱或绳套捕（禁止猎），2026 年 11 月 23–29 日，全州每人 1 只；12 小时内报告，剥皮后连整只尸体送检上标签。非居民不能捕。",
+    "seasonsZh": "- 诱捕 / 绳套：2026 年 11 月 23–29 日",
+    "bagLimitZh": "- 每人 1 只",
+    "tagFees": [
+      {
+        "nameZh": "居民毛皮动物执照（Furbearer License）",
+        "nameEn": "Resident Furbearer License",
+        "residentFee": 20,
+        "noteZh": "居民猎或诱捕毛皮动物要有（15 岁以下不用）；不用一般狩猎和栖息地执照，只要 $2 证书。短尾猫、美洲狮、渔貂、美洲貂、水獭**只有居民能打**。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "residentOnly": true,
+    "sources": [
+      {
+        "label": "NDGF 2026-2027 Small Game, Waterfowl and Furbearer Proclamation（毛皮动物季节、非居民水禽分区和首周限制、野鸡开季周限制、受保护毛皮动物）",
+        "url": "https://gf.nd.gov/regulations/small-game",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Resident Licenses and Requirements（居民执照价格）",
+        "url": "https://gf.nd.gov/licensing/resident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Season Dates（2026-27 各物种季节和抽签截止日）",
+        "url": "https://gf.nd.gov/hunting/season-dates",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "fisher",
+    "status": "limited",
+    "access": [
+      "otc-quota"
+    ],
+    "summaryZh": "**只限居民**，只能用陷阱或绳套捕（禁止猎），2026 年 11 月 23–29 日，全州每人 1 只；12 小时内报告，剥皮后连整只尸体送检上标签。非居民对等诱捕执照也不能捕渔貂。",
+    "seasonsZh": "- 诱捕 / 绳套：2026 年 11 月 23–29 日",
+    "bagLimitZh": "- 每人 1 只",
+    "tagFees": [
+      {
+        "nameZh": "居民毛皮动物执照（Furbearer License）",
+        "nameEn": "Resident Furbearer License",
+        "residentFee": 20,
+        "noteZh": "居民猎或诱捕毛皮动物要有（15 岁以下不用）；不用一般狩猎和栖息地执照，只要 $2 证书。短尾猫、美洲狮、渔貂、美洲貂、水獭**只有居民能打**。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "residentOnly": true,
+    "sources": [
+      {
+        "label": "NDGF 2026-2027 Small Game, Waterfowl and Furbearer Proclamation（毛皮动物季节、非居民水禽分区和首周限制、野鸡开季周限制、受保护毛皮动物）",
+        "url": "https://gf.nd.gov/regulations/small-game",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Resident Licenses and Requirements（居民执照价格）",
+        "url": "https://gf.nd.gov/licensing/resident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Nonresident Licenses and Requirements（非居民执照价格、水禽分区、野鸡开季第一周限制）",
+        "url": "https://gf.nd.gov/licensing/nonresident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Season Dates（2026-27 各物种季节和抽签截止日）",
+        "url": "https://gf.nd.gov/hunting/season-dates",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "river-otter",
+    "status": "limited",
+    "access": [
+      "otc-quota"
+    ],
+    "summaryZh": "**只限居民**，只能用陷阱或绳套捕（禁止猎），2026 年 11 月 23 日–12 月 13 日，全州每人 1 只；12 小时内报告，剥皮后连整只尸体送检上标签。非居民对等诱捕执照也不能捕水獭。",
+    "seasonsZh": "- 诱捕 / 绳套：2026 年 11 月 23 日–12 月 13 日",
+    "bagLimitZh": "- 每人 1 只",
+    "tagFees": [
+      {
+        "nameZh": "居民毛皮动物执照（Furbearer License）",
+        "nameEn": "Resident Furbearer License",
+        "residentFee": 20,
+        "noteZh": "居民猎或诱捕毛皮动物要有（15 岁以下不用）；不用一般狩猎和栖息地执照，只要 $2 证书。短尾猫、美洲狮、渔貂、美洲貂、水獭**只有居民能打**。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "residentOnly": true,
+    "sources": [
+      {
+        "label": "NDGF 2026-2027 Small Game, Waterfowl and Furbearer Proclamation（毛皮动物季节、非居民水禽分区和首周限制、野鸡开季周限制、受保护毛皮动物）",
+        "url": "https://gf.nd.gov/regulations/small-game",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Resident Licenses and Requirements（居民执照价格）",
+        "url": "https://gf.nd.gov/licensing/resident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Nonresident Licenses and Requirements（非居民执照价格、水禽分区、野鸡开季第一周限制）",
+        "url": "https://gf.nd.gov/licensing/nonresident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Season Dates（2026-27 各物种季节和抽签截止日）",
+        "url": "https://gf.nd.gov/hunting/season-dates",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "skunk",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "臭鼬在北达科他不是法定毛皮动物，是不受保护物种：全州全年、不限只数。居民不用执照；非居民只要非狩猎物种执照（$25，或 $50 的毛皮动物和非狩猎物种执照）。",
+    "seasonsZh": "- 全年",
+    "bagLimitZh": "- 不限",
+    "tagFees": [
+      {
+        "nameZh": "非狩猎物种执照（只有非居民要买）",
+        "nameEn": "Nonresident Nongame License",
+        "residentFee": 0,
+        "nonresidentFee": 25,
+        "noteZh": "居民打不受保护物种不用执照；非居民只要非狩猎物种执照（$25，加 $5 证书），也可用 $50 的毛皮动物和非狩猎物种执照（同时能猎狐和郊狼）。不用一般狩猎和栖息地执照（下面的费用计算器仍会把它算进去）。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "NDGF：Hunting - Other Species（地松鼠、草原犬鼠、豪猪、兔、臭鼬全年不限）",
+        "url": "https://gf.nd.gov/regulations/other-game-species",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Nonresident Licenses and Requirements（非居民执照价格、水禽分区、野鸡开季第一周限制）",
+        "url": "https://gf.nd.gov/licensing/nonresident",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "NDGF：Hunting Licenses（执照要求、猎人教育、例外）",
+        "url": "https://gf.nd.gov/hunting/licensing",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "North Dakota Century Code 20.1-01（定义：大型猎物、毛皮动物、小型猎物）",
+        "url": "https://ndlegis.gov/cencode/t20-1c01.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "black-bear",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "黑熊在北达科他法律上是毛皮动物，但**不开放**：「The season for Canada lynx ..., gray wolf ..., swift fox ..., black bear ..., and wolverine ... shall remain closed」（2026-27 公告第 27 节）。",
+    "sources": [
+      {
+        "label": "NDGF 2026-2027 Small Game, Waterfowl and Furbearer Proclamation（毛皮动物季节、非居民水禽分区和首周限制、野鸡开季周限制、受保护毛皮动物）",
+        "url": "https://gf.nd.gov/regulations/small-game",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "North Dakota Century Code 20.1-01（定义：大型猎物、毛皮动物、小型猎物）",
+        "url": "https://ndlegis.gov/cencode/t20-1c01.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "gray-wolf",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "灰狼在北达科他是受保护的毛皮动物，2026-27 年**不开放**（公告第 27 节）。",
+    "sources": [
+      {
+        "label": "NDGF 2026-2027 Small Game, Waterfowl and Furbearer Proclamation（毛皮动物季节、非居民水禽分区和首周限制、野鸡开季周限制、受保护毛皮动物）",
+        "url": "https://gf.nd.gov/regulations/small-game",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "canada-lynx",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "加拿大猞猁**不开放**（公告第 27 节）；只有圈养繁殖（F2 代以上）的猞猁皮可用 USFWS 的标签。",
+    "sources": [
+      {
+        "label": "NDGF 2026-2027 Small Game, Waterfowl and Furbearer Proclamation（毛皮动物季节、非居民水禽分区和首周限制、野鸡开季周限制、受保护毛皮动物）",
+        "url": "https://gf.nd.gov/regulations/small-game",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "swift-fox",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "草原狐（迅狐）**不开放**（公告第 27 节）；误捕须 12 小时内报告并交出整只尸体。",
+    "sources": [
+      {
+        "label": "NDGF 2026-2027 Small Game, Waterfowl and Furbearer Proclamation（毛皮动物季节、非居民水禽分区和首周限制、野鸡开季周限制、受保护毛皮动物）",
+        "url": "https://gf.nd.gov/regulations/small-game",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "wolverine",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "狼獾**不开放**（公告第 27 节）。",
+    "sources": [
+      {
+        "label": "NDGF 2026-2027 Small Game, Waterfowl and Furbearer Proclamation（毛皮动物季节、非居民水禽分区和首周限制、野鸡开季周限制、受保护毛皮动物）",
+        "url": "https://gf.nd.gov/regulations/small-game",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  }
+]

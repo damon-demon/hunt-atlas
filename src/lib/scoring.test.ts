@@ -204,6 +204,24 @@ describe('squared-points lottery', () => {
     const official = mt([{ points: 0, applicants: 463, drawn: 0 }], 463, 2);
     expect(estimateDrawOdds(official, 0)).toBeGreaterThan(0);
   });
+  it("North Dakota's doubled-then-cubed chances (1, 3, 5, 7, 65, 126…): the jump at 4 points, expected winners = tags", () => {
+    // 2026 deer gun unit 2B Any Antlered (NDGF): applicants per level 0–7, 159 issued; actual 1.6% at 3 points, 24.4% at 4.
+    const apps = [447, 677, 577, 450, 340, 141, 22, 1];
+    const draw = {
+      year: 2026,
+      tags: 159,
+      applicants: apps.reduce((s, a) => s + a, 0),
+      weighting: 'squared-points' as const,
+      weightFormula: 'doubled-then-cubed' as const,
+      byPoints: apps.map((applicants, points) => ({ points, applicants })),
+    };
+    const nd: Hunt = { ...h, state: 'ND', draw };
+    const thin: Hunt = { ...nd, draw: { ...draw, tags: 1, byPoints: [{ points: 0, applicants: 100000 }, { points: 2, applicants: 1 }, { points: 4, applicants: 1 }] } };
+    expect(estimateDrawOdds(thin, 2)! / estimateDrawOdds(thin, 0)!).toBeCloseTo(5, 1);
+    expect(estimateDrawOdds(thin, 4)! / estimateDrawOdds(thin, 0)!).toBeCloseTo(65, 0);
+    expect(estimateDrawOdds(nd, 4)! / estimateDrawOdds(nd, 3)!).toBeGreaterThan(5);
+    expect(apps.reduce((s, a, p) => s + a * levelOdds(draw, p)!, 0)).toBeCloseTo(159, 3);
+  });
 });
 
 describe('Montana combination licenses: the 25% random share only goes to applicants without points', () => {

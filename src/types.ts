@@ -206,8 +206,10 @@ export interface DrawStats {
    * With 'squared-points', the agency's exact formula when it differs from (points + 1)².
    * 'one-plus-squared': weight = 1 + (points held + 1)² — Montana: "3² = 9 + original application", counting the point bought
    * with this application. Applicants who didn't buy a point (in `applicants` but not in `byPoints`) weigh 1.
+   * 'doubled-then-cubed': North Dakota — "Existing Bonus Points * Multiplier + 1 (the current year's application)", points
+   * "doubled" in years 2–4 and "cubed" from year 5: chances = 1 at 0 points, 1 + 2P at 1–3, 1 + P³ at 4+ (P = points held).
    */
-  weightFormula?: 'one-plus-squared';
+  weightFormula?: 'one-plus-squared' | 'doubled-then-cubed';
   /**
    * Who the random share (1 − preferenceShare) is drawn among. Default: everyone the points round left.
    * 'no-points': only applicants outside the point table — Montana's nonresident combination licenses give 25% "to applicants

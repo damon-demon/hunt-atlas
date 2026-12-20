@@ -37,7 +37,10 @@ export const SQUARED_OFFSET = 1;
 const sqWeight = (p: number) => (p + SQUARED_OFFSET) ** 2;
 /** Montana: 1 + P², P counting the point bought with this application; held −1 = applied without buying one (weight 1). */
 const onePlusSq = (p: number) => 1 + (p + 1) ** 2;
-const weightOf = (d: DrawStats) => (d.weightFormula === 'one-plus-squared' ? onePlusSq : sqWeight);
+/** North Dakota: 1 chance at 0 points, 1 + 2P at 1–3 points, 1 + P³ from 4 (P = points held before applying). */
+const doubledThenCubed = (p: number) => (p <= 0 ? 1 : p <= 3 ? 1 + 2 * p : 1 + p ** 3);
+const weightOf = (d: DrawStats) =>
+  d.weightFormula === 'one-plus-squared' ? onePlusSq : d.weightFormula === 'doubled-then-cubed' ? doubledThenCubed : sqWeight;
 /** Applicants missing from the point table (Montana: didn't buy a point) still hold one chance. */
 function weightedRows(d: DrawStats, rows: { points: number; applicants: number }[]) {
   if (d.weightFormula !== 'one-plus-squared' || d.applicants === undefined) return rows;
