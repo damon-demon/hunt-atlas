@@ -1,0 +1,905 @@
+{
+  "mapNoteZh": "印第安纳州共 4 个地图层，全部来自印第安纳州的官方 GIS 数据，没有从 PDF 地图或图片描图：县界来自 IndianaMap（gisdata.in.gov）；预约狩猎地产来自 IndianaMap 上印第安纳自然遗产数据中心的 DNR 管理土地图层；水禽分区和减鹿区来自印第安纳自然资源部（Indiana DNR）ArcGIS Online 上的图层。县界：92 个县（县无角鹿限额等按县的规则都按县；私人土地准入计划 IPLA 的预约狩猎也按县，IPLA 的私人地块只把地图发给中签者，没有画）。预约狩猎地产：DNR 2022–2026 年随机抽签预约狩猎用到的 57 处地产——20 个鱼类和野生动物区（FWA）、2 个湿地保护区（Aukiki、Province Pond）、2 个州立水库（Mississinewa Lake、Salamonie Lake）、25 个州立公园和州立休闲区（州立公园鹿群管理猎）、6 个自然保护区和 2 个国家野生动物保护区（Big Oaks、Muscatatuck）；画的是整个地产边界（包括园内的自然保护区），可以打猎的范围以 DNR 发给中签者的说明和地图为准。Raccoon 州立休闲区画的是整个 Cecil M. Harden Lake 地产；Baseline Barrens 自然保护区的 GIS 边界只有约 20 英亩（DNR 的狩猎说明写的是 82 英亩）。Limberlost Swamp 自然保护区和 Buss Conservation Area 在 DNR 的 GIS 里没有边界，没有画；猎鸟栖息地（Gamebird Habitat Area）由 DNR 随机分配给中签者，没有画。水禽分区：North、Central、South，野鸭、雁、美洲骨顶和秋沙鸭的季节都按这三个区。减鹿区（Deer Reduction Zone，2026 年 9 月 15 日 – 2027 年 1 月 31 日）：12 个传统减鹿区和 9 条公路减鹿走廊（走廊包括公路中心线两侧半英里内碰到的每一整块地块，公有土地只能在中心线两侧半英里内打猎）；Porter County 减鹿区 2026–27 年暂停，没有画。鹿慢性消耗病（CWD）阳性区（东北部 6 个县）和加强监测区 DNR 只给了地图图片，没有画；DNR 说明这些区域的狩猎规则没有变化。为了加载快做了简化：只删减多余的点，相邻县和分区共用的边界简化后仍完全重合，边界最多偏离约 16 米；地产和减鹿区里不到约 0.4 公顷的小洞省略。边界以 DNR 的规定和现场标示为准。",
+  "center": [
+    39.8,
+    -86.2
+  ],
+  "zoom": 7,
+  "layers": [
+    {
+      "layer": "counties",
+      "nameZh": "县界（92 个县：县无角鹿限额、按县的规则，以及私人土地准入计划 IPLA 的预约狩猎）",
+      "file": "counties.geojson",
+      "source": {
+        "label": "IndianaMap (gisdata.in.gov), \"County Boundaries of Indiana Current\" (92 counties; IndianaMap hosted layer, the county layer of the DNR Deer Reduction Zone web map)",
+        "url": "https://gisdata.in.gov/server/rest/services/Hosted/County_Boundaries_of_Indiana_Current/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Indiana DNR, Reserved Hunt Information (2026 reserved hunts: spring turkey, youth, deer, state park deer management, dove, small game, put-and-take pheasant and waterfowl areas; \"Past hunt draw results\" 2024 and 2025)",
+          "url": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/reserved-hunts/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "adams",
+          "name": "Adams County"
+        },
+        {
+          "zoneId": "allen",
+          "name": "Allen County"
+        },
+        {
+          "zoneId": "bartholomew",
+          "name": "Bartholomew County"
+        },
+        {
+          "zoneId": "benton",
+          "name": "Benton County"
+        },
+        {
+          "zoneId": "blackford",
+          "name": "Blackford County"
+        },
+        {
+          "zoneId": "boone",
+          "name": "Boone County"
+        },
+        {
+          "zoneId": "brown",
+          "name": "Brown County"
+        },
+        {
+          "zoneId": "carroll",
+          "name": "Carroll County"
+        },
+        {
+          "zoneId": "cass",
+          "name": "Cass County"
+        },
+        {
+          "zoneId": "clark",
+          "name": "Clark County"
+        },
+        {
+          "zoneId": "clay",
+          "name": "Clay County"
+        },
+        {
+          "zoneId": "clinton",
+          "name": "Clinton County"
+        },
+        {
+          "zoneId": "crawford",
+          "name": "Crawford County"
+        },
+        {
+          "zoneId": "daviess",
+          "name": "Daviess County"
+        },
+        {
+          "zoneId": "dearborn",
+          "name": "Dearborn County"
+        },
+        {
+          "zoneId": "decatur",
+          "name": "Decatur County"
+        },
+        {
+          "zoneId": "dekalb",
+          "name": "DeKalb County"
+        },
+        {
+          "zoneId": "delaware",
+          "name": "Delaware County"
+        },
+        {
+          "zoneId": "dubois",
+          "name": "Dubois County"
+        },
+        {
+          "zoneId": "elkhart",
+          "name": "Elkhart County"
+        },
+        {
+          "zoneId": "fayette",
+          "name": "Fayette County"
+        },
+        {
+          "zoneId": "floyd",
+          "name": "Floyd County"
+        },
+        {
+          "zoneId": "fountain",
+          "name": "Fountain County"
+        },
+        {
+          "zoneId": "franklin",
+          "name": "Franklin County"
+        },
+        {
+          "zoneId": "fulton",
+          "name": "Fulton County"
+        },
+        {
+          "zoneId": "gibson",
+          "name": "Gibson County"
+        },
+        {
+          "zoneId": "grant",
+          "name": "Grant County"
+        },
+        {
+          "zoneId": "greene",
+          "name": "Greene County"
+        },
+        {
+          "zoneId": "hamilton",
+          "name": "Hamilton County"
+        },
+        {
+          "zoneId": "hancock",
+          "name": "Hancock County"
+        },
+        {
+          "zoneId": "harrison",
+          "name": "Harrison County"
+        },
+        {
+          "zoneId": "hendricks",
+          "name": "Hendricks County"
+        },
+        {
+          "zoneId": "henry",
+          "name": "Henry County"
+        },
+        {
+          "zoneId": "howard",
+          "name": "Howard County"
+        },
+        {
+          "zoneId": "huntington",
+          "name": "Huntington County"
+        },
+        {
+          "zoneId": "jackson",
+          "name": "Jackson County"
+        },
+        {
+          "zoneId": "jasper",
+          "name": "Jasper County"
+        },
+        {
+          "zoneId": "jay",
+          "name": "Jay County"
+        },
+        {
+          "zoneId": "jefferson",
+          "name": "Jefferson County"
+        },
+        {
+          "zoneId": "jennings",
+          "name": "Jennings County"
+        },
+        {
+          "zoneId": "johnson",
+          "name": "Johnson County"
+        },
+        {
+          "zoneId": "knox",
+          "name": "Knox County"
+        },
+        {
+          "zoneId": "kosciusko",
+          "name": "Kosciusko County"
+        },
+        {
+          "zoneId": "lagrange",
+          "name": "LaGrange County"
+        },
+        {
+          "zoneId": "lake",
+          "name": "Lake County"
+        },
+        {
+          "zoneId": "laporte",
+          "name": "LaPorte County"
+        },
+        {
+          "zoneId": "lawrence",
+          "name": "Lawrence County"
+        },
+        {
+          "zoneId": "madison",
+          "name": "Madison County"
+        },
+        {
+          "zoneId": "marion",
+          "name": "Marion County"
+        },
+        {
+          "zoneId": "marshall",
+          "name": "Marshall County"
+        },
+        {
+          "zoneId": "martin",
+          "name": "Martin County"
+        },
+        {
+          "zoneId": "miami",
+          "name": "Miami County"
+        },
+        {
+          "zoneId": "monroe",
+          "name": "Monroe County"
+        },
+        {
+          "zoneId": "montgomery",
+          "name": "Montgomery County"
+        },
+        {
+          "zoneId": "morgan",
+          "name": "Morgan County"
+        },
+        {
+          "zoneId": "newton",
+          "name": "Newton County"
+        },
+        {
+          "zoneId": "noble",
+          "name": "Noble County"
+        },
+        {
+          "zoneId": "ohio",
+          "name": "Ohio County"
+        },
+        {
+          "zoneId": "orange",
+          "name": "Orange County"
+        },
+        {
+          "zoneId": "owen",
+          "name": "Owen County"
+        },
+        {
+          "zoneId": "parke",
+          "name": "Parke County"
+        },
+        {
+          "zoneId": "perry",
+          "name": "Perry County"
+        },
+        {
+          "zoneId": "pike",
+          "name": "Pike County"
+        },
+        {
+          "zoneId": "porter",
+          "name": "Porter County"
+        },
+        {
+          "zoneId": "posey",
+          "name": "Posey County"
+        },
+        {
+          "zoneId": "pulaski",
+          "name": "Pulaski County"
+        },
+        {
+          "zoneId": "putnam",
+          "name": "Putnam County"
+        },
+        {
+          "zoneId": "randolph",
+          "name": "Randolph County"
+        },
+        {
+          "zoneId": "ripley",
+          "name": "Ripley County"
+        },
+        {
+          "zoneId": "rush",
+          "name": "Rush County"
+        },
+        {
+          "zoneId": "scott",
+          "name": "Scott County"
+        },
+        {
+          "zoneId": "shelby",
+          "name": "Shelby County"
+        },
+        {
+          "zoneId": "spencer",
+          "name": "Spencer County"
+        },
+        {
+          "zoneId": "st-joseph",
+          "name": "St. Joseph County"
+        },
+        {
+          "zoneId": "starke",
+          "name": "Starke County"
+        },
+        {
+          "zoneId": "steuben",
+          "name": "Steuben County"
+        },
+        {
+          "zoneId": "sullivan",
+          "name": "Sullivan County"
+        },
+        {
+          "zoneId": "switzerland",
+          "name": "Switzerland County"
+        },
+        {
+          "zoneId": "tippecanoe",
+          "name": "Tippecanoe County"
+        },
+        {
+          "zoneId": "tipton",
+          "name": "Tipton County"
+        },
+        {
+          "zoneId": "union",
+          "name": "Union County"
+        },
+        {
+          "zoneId": "vanderburgh",
+          "name": "Vanderburgh County"
+        },
+        {
+          "zoneId": "vermillion",
+          "name": "Vermillion County"
+        },
+        {
+          "zoneId": "vigo",
+          "name": "Vigo County"
+        },
+        {
+          "zoneId": "wabash",
+          "name": "Wabash County"
+        },
+        {
+          "zoneId": "warren",
+          "name": "Warren County"
+        },
+        {
+          "zoneId": "warrick",
+          "name": "Warrick County"
+        },
+        {
+          "zoneId": "washington",
+          "name": "Washington County"
+        },
+        {
+          "zoneId": "wayne",
+          "name": "Wayne County"
+        },
+        {
+          "zoneId": "wells",
+          "name": "Wells County"
+        },
+        {
+          "zoneId": "white",
+          "name": "White County"
+        },
+        {
+          "zoneId": "whitley",
+          "name": "Whitley County"
+        }
+      ]
+    },
+    {
+      "layer": "dnr-properties",
+      "nameZh": "DNR 预约狩猎地产（2022–2026 年随机抽签预约狩猎的鱼类和野生动物区、湿地保护区、州立水库、州立公园、自然保护区和国家野生动物保护区）",
+      "file": "dnr-properties.geojson",
+      "source": {
+        "label": "IndianaMap (gisdata.in.gov), \"IN DNR Properties\" = ManagedLandsAll_DNR_INHD_IN (Indiana Natural Heritage Data Center managed lands, DNR-managed units; 654 polygons, fields unitname / subunit / manager / owner; last edited 2026-06-16)",
+        "url": "https://gisdata.in.gov/server/rest/services/Hosted/ManagedLands_DNR_Open/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "IndianaMap (gisdata.in.gov), \"Properties with Public Hunting, features\" (ManagedLandsAll_Live, hunting = yes; 189 polygons incl. the U.S. Fish and Wildlife Service refuges; last edited 2026-12-14)",
+          "url": "https://gisdata.in.gov/server/rest/services/Hosted/ManagedLandsAll_Live_HUNT/FeatureServer/1",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Indiana DNR, Reserved Hunt Information (2026 reserved hunts: spring turkey, youth, deer, state park deer management, dove, small game, put-and-take pheasant and waterfowl areas; \"Past hunt draw results\" 2024 and 2025)",
+          "url": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/reserved-hunts/",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Indiana DNR, 2025 reserved draw results (deer, dove, game bird, spring turkey, squirrel & rabbit, waterfowl, youth deer; property names per hunt)",
+          "url": "https://www.in.gov/dnr/fish-and-wildlife/files/fw-deer-draw-numbers-2025.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Indiana DNR, 2024 reserved draw results (deer incl. \"State Parks & Reservoirs Early Reduction\", dove, game bird areas, spring turkey, waterfowl; property names per hunt)",
+          "url": "https://www.in.gov/dA/fb6def4960/fw-deer-draw-numbers-2024.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Indiana DNR, 2026 reserved hunt information packets (fw-2026-<Property>-Deer.pdf: Baseline Barrens, Big Walnut, Buss Conservation Area, Limberlost Swamp, Moraine, Portland Arch nature preserves ...)",
+          "url": "https://www.in.gov/dnr/fish-and-wildlife/files/hunts/fw-2026-Buss-Deer.pdf",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "atterbury-fish-and-wildlife-area",
+          "name": "Atterbury Fish & Wildlife Area (Johnson County)"
+        },
+        {
+          "zoneId": "aukiki-wetland-conservation-area",
+          "name": "Aukiki Wetland Conservation Area (Jasper County)"
+        },
+        {
+          "zoneId": "baseline-barrens-nature-preserve",
+          "name": "Baseline Barrens Nature Preserve (Washington County)"
+        },
+        {
+          "zoneId": "big-oaks-national-wildlife-refuge",
+          "name": "Big Oaks National Wildlife Refuge (Ripley, Jefferson and Jennings counties)"
+        },
+        {
+          "zoneId": "big-walnut-nature-preserve",
+          "name": "Big Walnut Nature Preserve (Putnam County)"
+        },
+        {
+          "zoneId": "bloomfield-barrens-nature-preserve",
+          "name": "Bloomfield Barrens Nature Preserve (Spencer County)"
+        },
+        {
+          "zoneId": "bluffs-of-beaver-bend-nature-preserve",
+          "name": "Bluffs of Beaver Bend Nature Preserve (Martin County)"
+        },
+        {
+          "zoneId": "brown-county-state-park",
+          "name": "Brown County State Park (Brown County)"
+        },
+        {
+          "zoneId": "busseron-creek-fish-and-wildlife-area",
+          "name": "Busseron Creek Fish & Wildlife Area (Sullivan County)"
+        },
+        {
+          "zoneId": "cave-river-valley-natural-area",
+          "name": "Cave River Valley Natural Area (Washington County)"
+        },
+        {
+          "zoneId": "chain-o-lakes-state-park",
+          "name": "Chain O'Lakes State Park (Noble County)"
+        },
+        {
+          "zoneId": "charlestown-state-park",
+          "name": "Charlestown State Park (Clark County)"
+        },
+        {
+          "zoneId": "clifty-falls-state-park",
+          "name": "Clifty Falls State Park (Jefferson County)"
+        },
+        {
+          "zoneId": "crosley-fish-and-wildlife-area",
+          "name": "Crosley Fish & Wildlife Area (Jennings County)"
+        },
+        {
+          "zoneId": "deer-creek-fish-and-wildlife-area",
+          "name": "Deer Creek Fish & Wildlife Area (Putnam County)"
+        },
+        {
+          "zoneId": "fairbanks-landing-fish-and-wildlife-area",
+          "name": "Fairbanks Landing Fish & Wildlife Area (Sullivan and Vigo counties)"
+        },
+        {
+          "zoneId": "fort-harrison-state-park",
+          "name": "Fort Harrison State Park (Marion County)"
+        },
+        {
+          "zoneId": "glendale-fish-and-wildlife-area",
+          "name": "Glendale Fish & Wildlife Area (Daviess County)"
+        },
+        {
+          "zoneId": "goose-pond-fish-and-wildlife-area",
+          "name": "Goose Pond Fish & Wildlife Area (Greene County)"
+        },
+        {
+          "zoneId": "harmonie-state-park",
+          "name": "Harmonie State Park (Posey County)"
+        },
+        {
+          "zoneId": "hillenbrand-fish-and-wildlife-area",
+          "name": "Hillenbrand Fish & Wildlife Area (Greene County)"
+        },
+        {
+          "zoneId": "hovey-lake-fish-and-wildlife-area",
+          "name": "Hovey Lake Fish & Wildlife Area (Posey County)"
+        },
+        {
+          "zoneId": "indiana-dunes-state-park",
+          "name": "Indiana Dunes State Park (Porter County)"
+        },
+        {
+          "zoneId": "jasper-pulaski-fish-and-wildlife-area",
+          "name": "Jasper-Pulaski Fish & Wildlife Area (Jasper and Pulaski counties)"
+        },
+        {
+          "zoneId": "je-roush-lake-fish-and-wildlife-area",
+          "name": "J.E. Roush Lake Fish & Wildlife Area (Huntington and Wells counties)"
+        },
+        {
+          "zoneId": "kankakee-fish-and-wildlife-area",
+          "name": "Kankakee Fish & Wildlife Area (Starke and LaPorte counties)"
+        },
+        {
+          "zoneId": "kingsbury-fish-and-wildlife-area",
+          "name": "Kingsbury Fish & Wildlife Area (LaPorte County)"
+        },
+        {
+          "zoneId": "lasalle-fish-and-wildlife-area",
+          "name": "LaSalle Fish & Wildlife Area (Newton and Lake counties)"
+        },
+        {
+          "zoneId": "lincoln-state-park",
+          "name": "Lincoln State Park (Spencer County)"
+        },
+        {
+          "zoneId": "mccormicks-creek-state-park",
+          "name": "McCormick's Creek State Park (Owen County)"
+        },
+        {
+          "zoneId": "mississinewa-lake",
+          "name": "Mississinewa Lake (Wabash, Grant and Miami counties)"
+        },
+        {
+          "zoneId": "moraine-nature-preserve",
+          "name": "Moraine Nature Preserve (Porter County)"
+        },
+        {
+          "zoneId": "muscatatuck-national-wildlife-refuge",
+          "name": "Muscatatuck National Wildlife Refuge (Jackson and Jennings counties)"
+        },
+        {
+          "zoneId": "obannon-woods-state-park",
+          "name": "O'Bannon Woods State Park (Harrison County)"
+        },
+        {
+          "zoneId": "ouabache-state-park",
+          "name": "Ouabache State Park (Wells County)"
+        },
+        {
+          "zoneId": "pigeon-river-fish-and-wildlife-area",
+          "name": "Pigeon River Fish & Wildlife Area (LaGrange and Steuben counties)"
+        },
+        {
+          "zoneId": "pokagon-state-park",
+          "name": "Pokagon State Park (Steuben County)"
+        },
+        {
+          "zoneId": "portland-arch-nature-preserve",
+          "name": "Portland Arch Nature Preserve (Fountain County)"
+        },
+        {
+          "zoneId": "potato-creek-state-park",
+          "name": "Potato Creek State Park (St. Joseph County)"
+        },
+        {
+          "zoneId": "prophetstown-state-park",
+          "name": "Prophetstown State Park (Tippecanoe County)"
+        },
+        {
+          "zoneId": "province-pond-wetland-conservation-area",
+          "name": "Province Pond Wetland Conservation Area (Henry County)"
+        },
+        {
+          "zoneId": "raccoon-state-recreation-area",
+          "name": "Raccoon State Recreation Area – Cecil M. Harden Lake (Parke and Putnam counties)"
+        },
+        {
+          "zoneId": "salamonie-lake",
+          "name": "Salamonie Lake (Huntington and Wabash counties)"
+        },
+        {
+          "zoneId": "shades-state-park",
+          "name": "Shades State Park (Montgomery and Parke counties)"
+        },
+        {
+          "zoneId": "shakamak-state-park",
+          "name": "Shakamak State Park (Sullivan, Greene and Clay counties)"
+        },
+        {
+          "zoneId": "spring-mill-state-park",
+          "name": "Spring Mill State Park (Lawrence County)"
+        },
+        {
+          "zoneId": "sugar-ridge-fish-and-wildlife-area",
+          "name": "Sugar Ridge Fish & Wildlife Area (Pike and Warrick counties)"
+        },
+        {
+          "zoneId": "summit-lake-state-park",
+          "name": "Summit Lake State Park (Henry County)"
+        },
+        {
+          "zoneId": "tippecanoe-river-state-park",
+          "name": "Tippecanoe River State Park (Pulaski County)"
+        },
+        {
+          "zoneId": "tri-county-fish-and-wildlife-area",
+          "name": "Tri-County Fish & Wildlife Area (Kosciusko and Noble counties)"
+        },
+        {
+          "zoneId": "trine-state-recreation-area",
+          "name": "Trine State Recreation Area (Steuben County)"
+        },
+        {
+          "zoneId": "turkey-run-state-park",
+          "name": "Turkey Run State Park (Parke County)"
+        },
+        {
+          "zoneId": "versailles-state-park",
+          "name": "Versailles State Park (Ripley County)"
+        },
+        {
+          "zoneId": "whitewater-memorial-state-park",
+          "name": "Whitewater Memorial State Park (Union County)"
+        },
+        {
+          "zoneId": "wilbur-wright-fish-and-wildlife-area",
+          "name": "Wilbur Wright Fish & Wildlife Area (Henry County)"
+        },
+        {
+          "zoneId": "willow-slough-fish-and-wildlife-area",
+          "name": "Willow Slough Fish & Wildlife Area (Newton County)"
+        },
+        {
+          "zoneId": "winamac-fish-and-wildlife-area",
+          "name": "Winamac Fish & Wildlife Area (Pulaski County)"
+        }
+      ]
+    },
+    {
+      "layer": "waterfowl-zones",
+      "nameZh": "水禽分区（North、Central、South；野鸭、雁、美洲骨顶和秋沙鸭的季节按区）",
+      "file": "waterfowl-zones.geojson",
+      "source": {
+        "label": "Indiana DNR ArcGIS Online, \"Waterfowl Hunting Zones Public\" (WWI_Waterfowl_Hunting_Zones: North, Central, South; layer description = the DNR zone definitions)",
+        "url": "https://services.arcgis.com/2Mcx1M1MORKfBNPM/arcgis/rest/services/Waterfowl_Hunting_Zones_Public/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Indiana DNR, Waterfowl & Migratory Game Bird Hunting (\"Zones: North: That part of Indiana north of a line extending east from the Illinois border along State Road 18 to U.S. 31 ...; Central ...; South: That part of Indiana south of a line extending east from the Illinois border along I-70 ...\")",
+          "url": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/waterfowl-and-migratory-game-birds/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "central",
+          "name": "Central Waterfowl Zone"
+        },
+        {
+          "zoneId": "north",
+          "name": "North Waterfowl Zone"
+        },
+        {
+          "zoneId": "south",
+          "name": "South Waterfowl Zone"
+        }
+      ]
+    },
+    {
+      "layer": "deer-reduction-zones",
+      "nameZh": "减鹿区（Deer Reduction Zone，2026–27 年：12 个传统减鹿区和 9 条公路减鹿走廊）",
+      "file": "deer-reduction-zones.geojson",
+      "source": {
+        "label": "Indiana DNR ArcGIS Online, DRZ_Indiana layer 0 = \"2026-2027 Deer Reduction Zones - Traditional\" in the DNR web map \"Indiana Deer Reduction Zones, Indiana DNR\" (18 polygons; no Porter County)",
+        "url": "https://services.arcgis.com/2Mcx1M1MORKfBNPM/arcgis/rest/services/DRZ_Indiana/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Indiana DNR ArcGIS Online, \"Indiana DRZ - Traditional & Corridors\" (IndianaDRZ_Traditional_Corridors layer 0, last edited 2026-03-19; the 15 road-corridor polygons by county and road are used)",
+          "url": "https://services.arcgis.com/2Mcx1M1MORKfBNPM/arcgis/rest/services/IndianaDRZ_Traditional_Corridors/FeatureServer/0",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Indiana DNR web map \"Indiana Deer Reduction Zones 2021-2022 Season, Indiana DNR\" (item 6948238abd9d44a3964b9b55e8e9aa21, modified 2026-09-02; used by the DNR Deer Reduction Zones experience linked from the DNR page)",
+          "url": "https://www.arcgis.com/sharing/rest/content/items/6948238abd9d44a3964b9b55e8e9aa21/data?f=json",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Indiana DNR, Deer Reduction Zones (2026-27: Sept. 15, 2026 - Jan. 31, 2027; traditional zones and corridors; \"The Porter County Deer Reduction Zone is suspended for the 2026-2027 hunting season because of the 2024 EHD event in this area.\")",
+          "url": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/deer-hunting/deer-reduction-zones/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "allen-county",
+          "name": "Allen County Deer Reduction Zone (Fort Wayne)"
+        },
+        {
+          "zoneId": "brown-county-corridor",
+          "name": "Brown County Deer Reduction Zone corridor (State Road 46)"
+        },
+        {
+          "zoneId": "central-indiana",
+          "name": "Central Indiana Deer Reduction Zone (all of Marion County and parts of Boone, Hamilton, Hendricks, Johnson and Morgan counties)"
+        },
+        {
+          "zoneId": "cordry-sweetwater",
+          "name": "Cordry-Sweetwater Deer Reduction Zone (Brown County)"
+        },
+        {
+          "zoneId": "dearborn-county-corridor",
+          "name": "Dearborn County Deer Reduction Zone corridor (US 50, State Road 48, State Road 148)"
+        },
+        {
+          "zoneId": "dekalb-county-corridor",
+          "name": "DeKalb County Deer Reduction Zone corridor (Interstate 69)"
+        },
+        {
+          "zoneId": "evansville",
+          "name": "Evansville Deer Reduction Zone (Vanderburgh County)"
+        },
+        {
+          "zoneId": "fulton-county-corridor",
+          "name": "Fulton County Deer Reduction Zone corridor (US 31)"
+        },
+        {
+          "zoneId": "griffy-lake-nature-preserve",
+          "name": "Griffy Lake Nature Preserve Deer Reduction Zone (Monroe County; controlled hunt run by Bloomington Parks & Recreation)"
+        },
+        {
+          "zoneId": "lafayette",
+          "name": "Lafayette Deer Reduction Zone (Tippecanoe County)"
+        },
+        {
+          "zoneId": "lagrange-county-corridor",
+          "name": "LaGrange County Deer Reduction Zone corridor (US 20, State Road 9, State Road 3)"
+        },
+        {
+          "zoneId": "lake-county",
+          "name": "Lake County Deer Reduction Zone"
+        },
+        {
+          "zoneId": "madison-county-corridor",
+          "name": "Madison County Deer Reduction Zone corridor (Interstate 69)"
+        },
+        {
+          "zoneId": "michigan-city-laporte",
+          "name": "Michigan City/LaPorte Deer Reduction Zone (LaPorte County)"
+        },
+        {
+          "zoneId": "monroe-county-corridor",
+          "name": "Monroe County Deer Reduction Zone corridor (State Road 37)"
+        },
+        {
+          "zoneId": "muncie",
+          "name": "Muncie Deer Reduction Zone (Delaware County)"
+        },
+        {
+          "zoneId": "south-bend-mishawaka-elkhart",
+          "name": "South Bend/Mishawaka/Elkhart Deer Reduction Zone (St. Joseph and Elkhart counties)"
+        },
+        {
+          "zoneId": "steuben-county-corridor",
+          "name": "Steuben County Deer Reduction Zone corridor (Interstate 69, Interstate 80/90 Toll Road, US 20)"
+        },
+        {
+          "zoneId": "wabash-county-corridor",
+          "name": "Wabash County Deer Reduction Zone corridor (State Road 114)"
+        },
+        {
+          "zoneId": "warrick-county",
+          "name": "Warrick County Deer Reduction Zone"
+        },
+        {
+          "zoneId": "warsaw",
+          "name": "Warsaw Deer Reduction Zone (Kosciusko County)"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "dnr-properties",
+      "nameZh": "DNR 预约狩猎地产（没有 GIS 边界的，和私人土地准入计划 IPLA 地块）",
+      "source": {
+        "label": "IndianaMap (gisdata.in.gov), \"IN DNR Properties\" = ManagedLandsAll_DNR_INHD_IN (Indiana Natural Heritage Data Center managed lands, DNR-managed units; 654 polygons, fields unitname / subunit / manager / owner; last edited 2026-06-16)",
+        "url": "https://gisdata.in.gov/server/rest/services/Hosted/ManagedLands_DNR_Open/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Indiana DNR, 2026 reserved hunt information packets (fw-2026-<Property>-Deer.pdf: Baseline Barrens, Big Walnut, Buss Conservation Area, Limberlost Swamp, Moraine, Portland Arch nature preserves ...)",
+          "url": "https://www.in.gov/dnr/fish-and-wildlife/files/hunts/fw-2026-Buss-Deer.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Indiana DNR, Reserved Hunt Information (2026 reserved hunts: spring turkey, youth, deer, state park deer management, dove, small game, put-and-take pheasant and waterfowl areas; \"Past hunt draw results\" 2024 and 2025)",
+          "url": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/reserved-hunts/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "limberlost-swamp-nature-preserve",
+          "reason": "2026 deer firearms reserved hunt \"Limberlost Swamp Nature Preserve\"; no feature of that name in the IndianaMap / DNR managed-lands layers (only \"Limberlost Bird Sanctuary\", 12 acres, and non-DNR sites), and the hunt packet gives no location in its text"
+        },
+        {
+          "zoneId": "buss-conservation-area",
+          "reason": "2026 archery deer reserved hunt \"Buss Conservation Area\" (\"a 240 acre agricultural use area near Monticello, Indiana along the Tippecanoe River\"; packet coordinates 40.847211, -86.774435); not in the DNR managed-lands layers"
+        },
+        {
+          "zoneId": "ipla-*",
+          "reason": "Indiana Private Lands Access parcels are private; DNR lists them only \"by county\" (\"Participating private lands by county:\") and gives maps to drawn hunters: use `counties` with the county id"
+        }
+      ]
+    },
+    {
+      "layer": "gamebird-habitat-areas",
+      "nameZh": "猎鸟栖息地（Gamebird Habitat Area）",
+      "source": {
+        "label": "Indiana DNR, Reserved Hunt Information (2026 reserved hunts: spring turkey, youth, deer, state park deer management, dove, small game, put-and-take pheasant and waterfowl areas; \"Past hunt draw results\" 2024 and 2025)",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/reserved-hunts/",
+        "accessed": "2026-12-20"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "youth, pheasant / quail / woodcock and dove Gamebird Habitat Area reserved hunts: \"Areas are randomly assigned to drawn hunters. Maps and further information will be provided to successfully drawn hunters.\" (no list of the areas used); use statewide `[]`"
+        }
+      ]
+    },
+    {
+      "layer": "deer-reduction-zones",
+      "nameZh": "减鹿区（2026–27 年暂停的）",
+      "source": {
+        "label": "Indiana DNR ArcGIS Online, \"Indiana DRZ - Traditional & Corridors\" (IndianaDRZ_Traditional_Corridors layer 0, last edited 2026-03-19; the 15 road-corridor polygons by county and road are used)",
+        "url": "https://services.arcgis.com/2Mcx1M1MORKfBNPM/arcgis/rest/services/IndianaDRZ_Traditional_Corridors/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Indiana DNR, Deer Reduction Zones (2026-27: Sept. 15, 2026 - Jan. 31, 2027; traditional zones and corridors; \"The Porter County Deer Reduction Zone is suspended for the 2026-2027 hunting season because of the 2024 EHD event in this area.\")",
+          "url": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/deer-hunting/deer-reduction-zones/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "porter-county",
+          "reason": "\"The Porter County Deer Reduction Zone is suspended for the 2026-2027 hunting season because of the 2024 EHD event in this area.\" (DNR Deer Reduction Zones page); the 2026-2027 traditional DRZ layer has no Porter County polygon"
+        }
+      ]
+    },
+    {
+      "layer": "cwd-area",
+      "nameZh": "鹿慢性消耗病（CWD）阳性区和加强监测区",
+      "source": {
+        "label": "Indiana DNR, Chronic Wasting Disease (CWD) (\"Indiana CWD Positive Area and Enhanced Surveillance Zone (March 2026)\" shown as a map image; \"Positive Areas are applied at the county level\")",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/wildlife-resources/wildlife-diseases-in-indiana/chronic-wasting-disease-cwd/",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Indiana Hunting & Trapping Guide 2026-27 (eRegulations), Deer Disease Information (\"There are no changes to hunting rules or regulations in Positive Areas or ESZs.\"; \"The current Positive Area includes six counties in northeastern Indiana (see map below)\")",
+          "url": "https://www.eregulations.com/indiana/hunting/deer-disease-information",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "DNR shows the CWD Positive Area (\"six counties in northeastern Indiana\") and the Enhanced Surveillance Zones only as a map image (\"Indiana CWD Positive Area and Enhanced Surveillance Zone (March 2026)\"); no DNR GIS layer and no county list in text. \"There are no changes to hunting rules or regulations in Positive Areas or ESZs.\" (2026-27 guide, Deer Disease Information)"
+        }
+      ]
+    }
+  ]
+}

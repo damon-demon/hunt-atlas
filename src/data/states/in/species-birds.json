@@ -1,0 +1,1141 @@
+[
+  {
+    "speciesId": "ducks",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "野鸭**直接买执照就能打**：非居民年度狩猎执照 $90（或 5 天 $50）+ 州水禽印花 $11 + 联邦印花 + 免费 HIP。季节分北、中、南三个区，每天 6 只（含种类限额）；只能用无毒弹、最多 3 发。热门 FWA（Goose Pond、Hovey Lake、Kankakee、Kingsbury、LaSalle、Province Pond）和 IPLA 的水禽日要抽预约猎（$1，可选 5 个日期，居民非居民同池），FWA 现场也有每日抽签。",
+    "seasonsZh": "2026–27 年（按 North / Central / South 区）：\n- **早季水鸭**（全州）：9 月 5–13 日（日出到日落）\n- **北区**：10 月 24 日–12 月 13 日、12 月 19–27 日（青少年 / 退伍军人日 10 月 17–18 日）\n- **中区**：10 月 31 日–11 月 8 日、11 月 21 日–2027 年 1 月 10 日（青少年 / 退伍军人日 10 月 24–25 日）\n- **南区**：11 月 7–8 日、11 月 28 日–2027 年 1 月 24 日（青少年 / 退伍军人日 10 月 31 日–11 月 1 日）",
+    "bagLimitZh": "- 鸭每天 6 只：绿头鸭最多 4（母 2）、林鸳鸯 3、帆背潜鸭 2、针尾鸭 3、红头潜鸭 2、北美黑鸭 2、斑鸭 1、斑背潜鸭 1–2（北区 11 月 7 日、中区 11 月 26 日、南区 12 月 10 日以前只限 1 只）\n- 秋沙鸭每天 5 只（棕胁秋沙鸭最多 2）；骨顶每天 15 只\n- 早季水鸭每天 6 只\n- 持有量为日限额的 3 倍；青少年 / 退伍军人日斑背潜鸭每天 1 只",
+    "tagFees": [
+      {
+        "nameZh": "年度狩猎执照（Annual Hunting，只管小型猎物）",
+        "nameEn": "Annual Hunting License",
+        "residentFee": 20,
+        "nonresidentFee": 90,
+        "noteZh": "「The general hunting license is for hunting small game species only and does not allow for harvesting deer」：打小型猎物、高地鸟、候鸟、乌鸦、毛皮动物（狩猎）和短尾猫（另加短尾猫执照）都要它；**鹿和火鸡不用它**（鹿执照、火鸡执照本身就是狩猎执照）。非居民青少年（17 岁以下）$20。非居民采集蛙和龟也必须有它。4 月 1 日–次年 3 月 31 日有效。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天狩猎执照（Five-day Hunting）",
+        "nameEn": "Nonresident Five-day Hunting License",
+        "nonresidentFee": 50,
+        "noteZh": "只卖非居民，代替年度狩猎执照打小型猎物、鸟和毛皮动物（短尾猫狩猎也认）；非居民青少年也可买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "州水禽印花（Waterfowl Stamp Privilege）",
+        "nameEn": "Indiana Waterfowl Stamp Privilege",
+        "residentFee": 11,
+        "nonresidentFee": 11,
+        "noteZh": "打鸭、雁、骨顶、秋沙鸭要（18 岁以上）；光雁保护令期间也要；纪念版实体印花不算狩猎资格。青少年免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "16 岁以上打鸭雁要签名的联邦印花（土地主在自家农地打也要）；光雁保护令期间不用。DNR 资料没有写价格，向 USFWS 或邮局买。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Number",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：打鸭、雁、骨顶、鸽、丘鹬、沙锥、秧鸡都要，网上（GoOutdoorsIN.com）或电话登记，号码写在执照上，有效到当季最后一个候鸟季结束；光雁保护令期间不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "预约狩猎申请技术费（Reserved Hunt Application）",
+        "nameEn": "Reserved Hunt Application Tech Fee",
+        "residentFee": 1,
+        "nonresidentFee": 1,
+        "noteZh": "「A $1 tech fee is charged for each hunt application」；只能在 Activity Hub（GoOutdoorsIN.com）网上申请，**申请前要先买好该物种、该季节的执照**（和印花）。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "2026-27 规则手册：Waterfowl & Migratory Bird Regulations（鸭雁分区季节、限额、HIP、印花、预约水禽猎）",
+        "url": "https://www.eregulations.com/indiana/hunting/waterfowl-migratory-bird-regulations",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Indiana DNR：Hunting & Trapping Seasons（2026 年 4 月–2027 年 3 月季节表 PDF，2026-12-11 修订；披肩榛鸡 Suspended）",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/files/fw-hunting_trapping_seasons.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Indiana DNR：Waterfowl & Migratory Game Bird Hunting（North / Central / South 分区界线、执照和印花、无毒弹、Ohio River 规定）",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/waterfowl-and-migratory-game-birds",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "2026-27 规则手册：License Prices（居民 / 非居民执照和印花价格，新增短尾猫狩猎执照）",
+        "url": "https://www.eregulations.com/indiana/hunting/license-prices",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Indiana DNR：Reserved Hunt Information（2026 年预约狩猎名单、申请期、$1 技术费、「preference points … squared」、2024 / 2025 年抽签数字）",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/reserved-hunts",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Indiana DNR：2026 Waterfowl Hunt Draw — Goose Pond FWA 说明（可选 5 个日期、每组 ≤3 人）",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/files/hunts/fw-2026-Goose-Pond-Waterfowl.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-coot",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "美洲骨顶和鸭同季（按北、中、南区），每天 15 只；执照和印花同鸭（狩猎执照 + 州水禽印花 + 联邦印花 + HIP）。",
+    "seasonsZh": "同鸭季（各区两段）",
+    "bagLimitZh": "- 每天 15 只，持有 45 只",
+    "tagFees": [
+      {
+        "nameZh": "年度狩猎执照（Annual Hunting，只管小型猎物）",
+        "nameEn": "Annual Hunting License",
+        "residentFee": 20,
+        "nonresidentFee": 90,
+        "noteZh": "「The general hunting license is for hunting small game species only and does not allow for harvesting deer」：打小型猎物、高地鸟、候鸟、乌鸦、毛皮动物（狩猎）和短尾猫（另加短尾猫执照）都要它；**鹿和火鸡不用它**（鹿执照、火鸡执照本身就是狩猎执照）。非居民青少年（17 岁以下）$20。非居民采集蛙和龟也必须有它。4 月 1 日–次年 3 月 31 日有效。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天狩猎执照（Five-day Hunting）",
+        "nameEn": "Nonresident Five-day Hunting License",
+        "nonresidentFee": 50,
+        "noteZh": "只卖非居民，代替年度狩猎执照打小型猎物、鸟和毛皮动物（短尾猫狩猎也认）；非居民青少年也可买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "州水禽印花（Waterfowl Stamp Privilege）",
+        "nameEn": "Indiana Waterfowl Stamp Privilege",
+        "residentFee": 11,
+        "nonresidentFee": 11,
+        "noteZh": "打鸭、雁、骨顶、秋沙鸭要（18 岁以上）；光雁保护令期间也要；纪念版实体印花不算狩猎资格。青少年免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "16 岁以上打鸭雁要签名的联邦印花（土地主在自家农地打也要）；光雁保护令期间不用。DNR 资料没有写价格，向 USFWS 或邮局买。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Number",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：打鸭、雁、骨顶、鸽、丘鹬、沙锥、秧鸡都要，网上（GoOutdoorsIN.com）或电话登记，号码写在执照上，有效到当季最后一个候鸟季结束；光雁保护令期间不用。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "2026-27 规则手册：Waterfowl & Migratory Bird Regulations（鸭雁分区季节、限额、HIP、印花、预约水禽猎）",
+        "url": "https://www.eregulations.com/indiana/hunting/waterfowl-migratory-bird-regulations",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Indiana DNR：Hunting & Trapping Seasons（2026 年 4 月–2027 年 3 月季节表 PDF，2026-12-11 修订；披肩榛鸡 Suspended）",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/files/fw-hunting_trapping_seasons.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Indiana DNR：Waterfowl & Migratory Game Bird Hunting（North / Central / South 分区界线、执照和印花、无毒弹、Ohio River 规定）",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/waterfowl-and-migratory-game-birds",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "2026-27 规则手册：License Prices（居民 / 非居民执照和印花价格，新增短尾猫狩猎执照）",
+        "url": "https://www.eregulations.com/indiana/hunting/license-prices",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "geese",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "加拿大雁 9 月早季加两段常规季（按北、中、南区），加拿大雁和黑雁合计每天 5 只、白额雁 2 只、浅色雁 20 只（不限持有）；2 月 15 日–3 月 31 日是光雁保护令。执照同鸭：非居民 $90 / $50 狩猎执照 + $11 州水禽印花 + 联邦印花 + HIP。IPLA 早季雁和晚季雁、FWA 水禽日要抽预约猎。",
+    "seasonsZh": "2026–27 年（加拿大雁、浅色雁、黑雁，按区）：\n- **北区**：9 月 5–13 日、10 月 24 日–11 月 1 日、11 月 21 日–2027 年 2 月 14 日\n- **中区**：9 月 5–13 日、10 月 31 日–11 月 8 日、11 月 21 日–2027 年 2 月 14 日\n- **南区**：9 月 1–13 日、11 月 7–11 日、11 月 21 日–2027 年 2 月 14 日\n- **白额雁**（各区）：11 月 21 日–2027 年 2 月 14 日\n- **光雁保护令**（雪雁、细嘴雁，全州）：2027 年 2 月 15 日–3 月 31 日",
+    "bagLimitZh": "- 加拿大雁 + 黑雁合计每天 5 只，持有 15 只\n- 白额雁每天 2 只，持有 6 只\n- 浅色雁（雪雁、蓝雁、细嘴雁）每天 20 只，不限持有；保护令期间不限量",
+    "tagFees": [
+      {
+        "nameZh": "年度狩猎执照（Annual Hunting，只管小型猎物）",
+        "nameEn": "Annual Hunting License",
+        "residentFee": 20,
+        "nonresidentFee": 90,
+        "noteZh": "「The general hunting license is for hunting small game species only and does not allow for harvesting deer」：打小型猎物、高地鸟、候鸟、乌鸦、毛皮动物（狩猎）和短尾猫（另加短尾猫执照）都要它；**鹿和火鸡不用它**（鹿执照、火鸡执照本身就是狩猎执照）。非居民青少年（17 岁以下）$20。非居民采集蛙和龟也必须有它。4 月 1 日–次年 3 月 31 日有效。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天狩猎执照（Five-day Hunting）",
+        "nameEn": "Nonresident Five-day Hunting License",
+        "nonresidentFee": 50,
+        "noteZh": "只卖非居民，代替年度狩猎执照打小型猎物、鸟和毛皮动物（短尾猫狩猎也认）；非居民青少年也可买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "州水禽印花（Waterfowl Stamp Privilege）",
+        "nameEn": "Indiana Waterfowl Stamp Privilege",
+        "residentFee": 11,
+        "nonresidentFee": 11,
+        "noteZh": "打鸭、雁、骨顶、秋沙鸭要（18 岁以上）；光雁保护令期间也要；纪念版实体印花不算狩猎资格。青少年免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "16 岁以上打鸭雁要签名的联邦印花（土地主在自家农地打也要）；光雁保护令期间不用。DNR 资料没有写价格，向 USFWS 或邮局买。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Number",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：打鸭、雁、骨顶、鸽、丘鹬、沙锥、秧鸡都要，网上（GoOutdoorsIN.com）或电话登记，号码写在执照上，有效到当季最后一个候鸟季结束；光雁保护令期间不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "预约狩猎申请技术费（Reserved Hunt Application）",
+        "nameEn": "Reserved Hunt Application Tech Fee",
+        "residentFee": 1,
+        "nonresidentFee": 1,
+        "noteZh": "「A $1 tech fee is charged for each hunt application」；只能在 Activity Hub（GoOutdoorsIN.com）网上申请，**申请前要先买好该物种、该季节的执照**（和印花）。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "2026-27 规则手册：Waterfowl & Migratory Bird Regulations（鸭雁分区季节、限额、HIP、印花、预约水禽猎）",
+        "url": "https://www.eregulations.com/indiana/hunting/waterfowl-migratory-bird-regulations",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Indiana DNR：Hunting & Trapping Seasons（2026 年 4 月–2027 年 3 月季节表 PDF，2026-12-11 修订；披肩榛鸡 Suspended）",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/files/fw-hunting_trapping_seasons.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Indiana DNR：Waterfowl & Migratory Game Bird Hunting（North / Central / South 分区界线、执照和印花、无毒弹、Ohio River 规定）",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/waterfowl-and-migratory-game-birds",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "2026-27 规则手册：License Prices（居民 / 非居民执照和印花价格，新增短尾猫狩猎执照）",
+        "url": "https://www.eregulations.com/indiana/hunting/license-prices",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Indiana DNR：Reserved Hunt Information（2026 年预约狩猎名单、申请期、$1 技术费、「preference points … squared」、2024 / 2025 年抽签数字）",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/reserved-hunts",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "brant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "黑雁和加拿大雁同季同限额（合计每天 5 只），印第安纳只是偶见。",
+    "seasonsZh": "同加拿大雁季（各区三段）",
+    "bagLimitZh": "- 和加拿大雁合计每天 5 只",
+    "tagFees": [
+      {
+        "nameZh": "年度狩猎执照（Annual Hunting，只管小型猎物）",
+        "nameEn": "Annual Hunting License",
+        "residentFee": 20,
+        "nonresidentFee": 90,
+        "noteZh": "「The general hunting license is for hunting small game species only and does not allow for harvesting deer」：打小型猎物、高地鸟、候鸟、乌鸦、毛皮动物（狩猎）和短尾猫（另加短尾猫执照）都要它；**鹿和火鸡不用它**（鹿执照、火鸡执照本身就是狩猎执照）。非居民青少年（17 岁以下）$20。非居民采集蛙和龟也必须有它。4 月 1 日–次年 3 月 31 日有效。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天狩猎执照（Five-day Hunting）",
+        "nameEn": "Nonresident Five-day Hunting License",
+        "nonresidentFee": 50,
+        "noteZh": "只卖非居民，代替年度狩猎执照打小型猎物、鸟和毛皮动物（短尾猫狩猎也认）；非居民青少年也可买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "州水禽印花（Waterfowl Stamp Privilege）",
+        "nameEn": "Indiana Waterfowl Stamp Privilege",
+        "residentFee": 11,
+        "nonresidentFee": 11,
+        "noteZh": "打鸭、雁、骨顶、秋沙鸭要（18 岁以上）；光雁保护令期间也要；纪念版实体印花不算狩猎资格。青少年免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "16 岁以上打鸭雁要签名的联邦印花（土地主在自家农地打也要）；光雁保护令期间不用。DNR 资料没有写价格，向 USFWS 或邮局买。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Number",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：打鸭、雁、骨顶、鸽、丘鹬、沙锥、秧鸡都要，网上（GoOutdoorsIN.com）或电话登记，号码写在执照上，有效到当季最后一个候鸟季结束；光雁保护令期间不用。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "2026-27 规则手册：Waterfowl & Migratory Bird Regulations（鸭雁分区季节、限额、HIP、印花、预约水禽猎）",
+        "url": "https://www.eregulations.com/indiana/hunting/waterfowl-migratory-bird-regulations",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Indiana DNR：Hunting & Trapping Seasons（2026 年 4 月–2027 年 3 月季节表 PDF，2026-12-11 修订；披肩榛鸡 Suspended）",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/files/fw-hunting_trapping_seasons.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Indiana DNR：Waterfowl & Migratory Game Bird Hunting（North / Central / South 分区界线、执照和印花、无毒弹、Ohio River 规定）",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/waterfowl-and-migratory-game-birds",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "2026-27 规则手册：License Prices（居民 / 非居民执照和印花价格，新增短尾猫狩猎执照）",
+        "url": "https://www.eregulations.com/indiana/hunting/license-prices",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "snow-goose",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "雪雁按雁季每天 20 只、不限持有；**2027 年 2 月 15 日–3 月 31 日光雁保护令**全州开放：免费许可 + 狩猎执照 + 州水禽印花（不用联邦印花和 HIP），不限量、可用电子鸟笛和不加塞的霰弹枪。",
+    "seasonsZh": "2026–27 年（加拿大雁、浅色雁、黑雁，按区）：\n- **北区**：9 月 5–13 日、10 月 24 日–11 月 1 日、11 月 21 日–2027 年 2 月 14 日\n- **中区**：9 月 5–13 日、10 月 31 日–11 月 8 日、11 月 21 日–2027 年 2 月 14 日\n- **南区**：9 月 1–13 日、11 月 7–11 日、11 月 21 日–2027 年 2 月 14 日\n- **白额雁**（各区）：11 月 21 日–2027 年 2 月 14 日\n- **光雁保护令**（雪雁、细嘴雁，全州）：2027 年 2 月 15 日–3 月 31 日",
+    "bagLimitZh": "- 常规季每天 20 只（浅色雁合计），不限持有\n- 保护令期间不限量",
+    "tagFees": [
+      {
+        "nameZh": "年度狩猎执照（Annual Hunting，只管小型猎物）",
+        "nameEn": "Annual Hunting License",
+        "residentFee": 20,
+        "nonresidentFee": 90,
+        "noteZh": "「The general hunting license is for hunting small game species only and does not allow for harvesting deer」：打小型猎物、高地鸟、候鸟、乌鸦、毛皮动物（狩猎）和短尾猫（另加短尾猫执照）都要它；**鹿和火鸡不用它**（鹿执照、火鸡执照本身就是狩猎执照）。非居民青少年（17 岁以下）$20。非居民采集蛙和龟也必须有它。4 月 1 日–次年 3 月 31 日有效。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天狩猎执照（Five-day Hunting）",
+        "nameEn": "Nonresident Five-day Hunting License",
+        "nonresidentFee": 50,
+        "noteZh": "只卖非居民，代替年度狩猎执照打小型猎物、鸟和毛皮动物（短尾猫狩猎也认）；非居民青少年也可买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "州水禽印花（Waterfowl Stamp Privilege）",
+        "nameEn": "Indiana Waterfowl Stamp Privilege",
+        "residentFee": 11,
+        "nonresidentFee": 11,
+        "noteZh": "打鸭、雁、骨顶、秋沙鸭要（18 岁以上）；光雁保护令期间也要；纪念版实体印花不算狩猎资格。青少年免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "16 岁以上打鸭雁要签名的联邦印花（土地主在自家农地打也要）；光雁保护令期间不用。DNR 资料没有写价格，向 USFWS 或邮局买。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Number",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：打鸭、雁、骨顶、鸽、丘鹬、沙锥、秧鸡都要，网上（GoOutdoorsIN.com）或电话登记，号码写在执照上，有效到当季最后一个候鸟季结束；光雁保护令期间不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "光雁保护令许可（Light Goose Conservation Order Permit）",
+        "nameEn": "Light Goose Conservation Order Permit",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费；2027 年 2 月 15 日–3 月 31 日用，另要狩猎执照和州水禽印花（不用联邦印花和 HIP）。12 月起网上申请、1 月初起各 FWA 可领。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "2026-27 规则手册：Waterfowl & Migratory Bird Regulations（鸭雁分区季节、限额、HIP、印花、预约水禽猎）",
+        "url": "https://www.eregulations.com/indiana/hunting/waterfowl-migratory-bird-regulations",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Indiana DNR：Hunting & Trapping Seasons（2026 年 4 月–2027 年 3 月季节表 PDF，2026-12-11 修订；披肩榛鸡 Suspended）",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/files/fw-hunting_trapping_seasons.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Indiana DNR：Waterfowl & Migratory Game Bird Hunting（North / Central / South 分区界线、执照和印花、无毒弹、Ohio River 规定）",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/waterfowl-and-migratory-game-birds",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "2026-27 规则手册：License Prices（居民 / 非居民执照和印花价格，新增短尾猫狩猎执照）",
+        "url": "https://www.eregulations.com/indiana/hunting/license-prices",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Indiana DNR：Light Goose Conservation Order Permits（2027 年 2 月 15 日–3 月 31 日、免费许可）",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/waterfowl-and-migratory-game-birds/migratory-gamebird-seasons-and-regulations/light-goose-conservation-order-permits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "rosss-goose",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "细嘴雁和雪雁一起算浅色雁：雁季每天 20 只、不限持有；2027 年 2 月 15 日–3 月 31 日光雁保护令（免费许可，不限量）。",
+    "seasonsZh": "2026–27 年（加拿大雁、浅色雁、黑雁，按区）：\n- **北区**：9 月 5–13 日、10 月 24 日–11 月 1 日、11 月 21 日–2027 年 2 月 14 日\n- **中区**：9 月 5–13 日、10 月 31 日–11 月 8 日、11 月 21 日–2027 年 2 月 14 日\n- **南区**：9 月 1–13 日、11 月 7–11 日、11 月 21 日–2027 年 2 月 14 日\n- **白额雁**（各区）：11 月 21 日–2027 年 2 月 14 日\n- **光雁保护令**（雪雁、细嘴雁，全州）：2027 年 2 月 15 日–3 月 31 日",
+    "bagLimitZh": "- 常规季每天 20 只（浅色雁合计），不限持有\n- 保护令期间不限量",
+    "tagFees": [
+      {
+        "nameZh": "年度狩猎执照（Annual Hunting，只管小型猎物）",
+        "nameEn": "Annual Hunting License",
+        "residentFee": 20,
+        "nonresidentFee": 90,
+        "noteZh": "「The general hunting license is for hunting small game species only and does not allow for harvesting deer」：打小型猎物、高地鸟、候鸟、乌鸦、毛皮动物（狩猎）和短尾猫（另加短尾猫执照）都要它；**鹿和火鸡不用它**（鹿执照、火鸡执照本身就是狩猎执照）。非居民青少年（17 岁以下）$20。非居民采集蛙和龟也必须有它。4 月 1 日–次年 3 月 31 日有效。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天狩猎执照（Five-day Hunting）",
+        "nameEn": "Nonresident Five-day Hunting License",
+        "nonresidentFee": 50,
+        "noteZh": "只卖非居民，代替年度狩猎执照打小型猎物、鸟和毛皮动物（短尾猫狩猎也认）；非居民青少年也可买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "州水禽印花（Waterfowl Stamp Privilege）",
+        "nameEn": "Indiana Waterfowl Stamp Privilege",
+        "residentFee": 11,
+        "nonresidentFee": 11,
+        "noteZh": "打鸭、雁、骨顶、秋沙鸭要（18 岁以上）；光雁保护令期间也要；纪念版实体印花不算狩猎资格。青少年免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "16 岁以上打鸭雁要签名的联邦印花（土地主在自家农地打也要）；光雁保护令期间不用。DNR 资料没有写价格，向 USFWS 或邮局买。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Number",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：打鸭、雁、骨顶、鸽、丘鹬、沙锥、秧鸡都要，网上（GoOutdoorsIN.com）或电话登记，号码写在执照上，有效到当季最后一个候鸟季结束；光雁保护令期间不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "光雁保护令许可（Light Goose Conservation Order Permit）",
+        "nameEn": "Light Goose Conservation Order Permit",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费；2027 年 2 月 15 日–3 月 31 日用，另要狩猎执照和州水禽印花（不用联邦印花和 HIP）。12 月起网上申请、1 月初起各 FWA 可领。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "2026-27 规则手册：Waterfowl & Migratory Bird Regulations（鸭雁分区季节、限额、HIP、印花、预约水禽猎）",
+        "url": "https://www.eregulations.com/indiana/hunting/waterfowl-migratory-bird-regulations",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Indiana DNR：Hunting & Trapping Seasons（2026 年 4 月–2027 年 3 月季节表 PDF，2026-12-11 修订；披肩榛鸡 Suspended）",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/files/fw-hunting_trapping_seasons.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Indiana DNR：Waterfowl & Migratory Game Bird Hunting（North / Central / South 分区界线、执照和印花、无毒弹、Ohio River 规定）",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/waterfowl-and-migratory-game-birds",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "2026-27 规则手册：License Prices（居民 / 非居民执照和印花价格，新增短尾猫狩猎执照）",
+        "url": "https://www.eregulations.com/indiana/hunting/license-prices",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Indiana DNR：Light Goose Conservation Order Permits（2027 年 2 月 15 日–3 月 31 日、免费许可）",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/waterfowl-and-migratory-game-birds/migratory-gamebird-seasons-and-regulations/light-goose-conservation-order-permits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "mourning-dove",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "哀鸽三段季（9 月 1 日–10 月 18 日、11 月 1–29 日、12 月 19–31 日），和白翅哀鸽合计每天 15 只；要狩猎执照 + 猎鸟栖地印花 + HIP，DNR 地产上要用无毒弹。7 个 FWA 和部分猎鸟栖地的开季鸽田要抽预约猎（$1，7 月申请）。",
+    "seasonsZh": "2026 年：\n- 9 月 1 日–10 月 18 日\n- 11 月 1–29 日\n- 12 月 19–31 日\n- 日出前半小时到日落",
+    "bagLimitZh": "- 和白翅哀鸽合计每天 15 只",
+    "tagFees": [
+      {
+        "nameZh": "年度狩猎执照（Annual Hunting，只管小型猎物）",
+        "nameEn": "Annual Hunting License",
+        "residentFee": 20,
+        "nonresidentFee": 90,
+        "noteZh": "「The general hunting license is for hunting small game species only and does not allow for harvesting deer」：打小型猎物、高地鸟、候鸟、乌鸦、毛皮动物（狩猎）和短尾猫（另加短尾猫执照）都要它；**鹿和火鸡不用它**（鹿执照、火鸡执照本身就是狩猎执照）。非居民青少年（17 岁以下）$20。非居民采集蛙和龟也必须有它。4 月 1 日–次年 3 月 31 日有效。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天狩猎执照（Five-day Hunting）",
+        "nameEn": "Nonresident Five-day Hunting License",
+        "nonresidentFee": 50,
+        "noteZh": "只卖非居民，代替年度狩猎执照打小型猎物、鸟和毛皮动物（短尾猫狩猎也认）；非居民青少年也可买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "猎鸟栖地印花（Game Bird Habitat Stamp Privilege）",
+        "nameEn": "Game Bird Habitat Stamp Privilege",
+        "residentFee": 11,
+        "nonresidentFee": 11,
+        "noteZh": "打火鸡、哀鸽、山齿鹑、环颈雉都要（另加执照），年度印花 4 月 1 日–次年 3 月 31 日有效；居民和非居民青少年免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Number",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：打鸭、雁、骨顶、鸽、丘鹬、沙锥、秧鸡都要，网上（GoOutdoorsIN.com）或电话登记，号码写在执照上，有效到当季最后一个候鸟季结束；光雁保护令期间不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "预约狩猎申请技术费（Reserved Hunt Application）",
+        "nameEn": "Reserved Hunt Application Tech Fee",
+        "residentFee": 1,
+        "nonresidentFee": 1,
+        "noteZh": "「A $1 tech fee is charged for each hunt application」；只能在 Activity Hub（GoOutdoorsIN.com）网上申请，**申请前要先买好该物种、该季节的执照**（和印花）。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "2026-27 规则手册：Waterfowl & Migratory Bird Regulations（鸭雁分区季节、限额、HIP、印花、预约水禽猎）",
+        "url": "https://www.eregulations.com/indiana/hunting/waterfowl-migratory-bird-regulations",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Indiana DNR：Hunting & Trapping Seasons（2026 年 4 月–2027 年 3 月季节表 PDF，2026-12-11 修订；披肩榛鸡 Suspended）",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/files/fw-hunting_trapping_seasons.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "2026-27 规则手册：License Prices（居民 / 非居民执照和印花价格，新增短尾猫狩猎执照）",
+        "url": "https://www.eregulations.com/indiana/hunting/license-prices",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Indiana DNR：Reserved Hunt Information（2026 年预约狩猎名单、申请期、$1 技术费、「preference points … squared」、2024 / 2025 年抽签数字）",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/reserved-hunts",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "white-winged-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "白翅哀鸽和哀鸽同季，合计每天 15 只（印第安纳偶见）。",
+    "seasonsZh": "同哀鸽季",
+    "bagLimitZh": "- 和哀鸽合计每天 15 只",
+    "tagFees": [
+      {
+        "nameZh": "年度狩猎执照（Annual Hunting，只管小型猎物）",
+        "nameEn": "Annual Hunting License",
+        "residentFee": 20,
+        "nonresidentFee": 90,
+        "noteZh": "「The general hunting license is for hunting small game species only and does not allow for harvesting deer」：打小型猎物、高地鸟、候鸟、乌鸦、毛皮动物（狩猎）和短尾猫（另加短尾猫执照）都要它；**鹿和火鸡不用它**（鹿执照、火鸡执照本身就是狩猎执照）。非居民青少年（17 岁以下）$20。非居民采集蛙和龟也必须有它。4 月 1 日–次年 3 月 31 日有效。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天狩猎执照（Five-day Hunting）",
+        "nameEn": "Nonresident Five-day Hunting License",
+        "nonresidentFee": 50,
+        "noteZh": "只卖非居民，代替年度狩猎执照打小型猎物、鸟和毛皮动物（短尾猫狩猎也认）；非居民青少年也可买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "猎鸟栖地印花（Game Bird Habitat Stamp Privilege）",
+        "nameEn": "Game Bird Habitat Stamp Privilege",
+        "residentFee": 11,
+        "nonresidentFee": 11,
+        "noteZh": "打火鸡、哀鸽、山齿鹑、环颈雉都要（另加执照），年度印花 4 月 1 日–次年 3 月 31 日有效；居民和非居民青少年免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Number",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：打鸭、雁、骨顶、鸽、丘鹬、沙锥、秧鸡都要，网上（GoOutdoorsIN.com）或电话登记，号码写在执照上，有效到当季最后一个候鸟季结束；光雁保护令期间不用。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "2026-27 规则手册：Waterfowl & Migratory Bird Regulations（鸭雁分区季节、限额、HIP、印花、预约水禽猎）",
+        "url": "https://www.eregulations.com/indiana/hunting/waterfowl-migratory-bird-regulations",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Indiana DNR：Hunting & Trapping Seasons（2026 年 4 月–2027 年 3 月季节表 PDF，2026-12-11 修订；披肩榛鸡 Suspended）",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/files/fw-hunting_trapping_seasons.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-woodcock",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "小丘鹬 10 月 15 日–11 月 28 日，每天 3 只；狩猎执照 + HIP；要穿橙色。部分猎鸟栖地和 IPLA 的高地鸟预约猎包括丘鹬。",
+    "seasonsZh": "2026 年：10 月 15 日–11 月 28 日",
+    "bagLimitZh": "- 每天 3 只",
+    "tagFees": [
+      {
+        "nameZh": "年度狩猎执照（Annual Hunting，只管小型猎物）",
+        "nameEn": "Annual Hunting License",
+        "residentFee": 20,
+        "nonresidentFee": 90,
+        "noteZh": "「The general hunting license is for hunting small game species only and does not allow for harvesting deer」：打小型猎物、高地鸟、候鸟、乌鸦、毛皮动物（狩猎）和短尾猫（另加短尾猫执照）都要它；**鹿和火鸡不用它**（鹿执照、火鸡执照本身就是狩猎执照）。非居民青少年（17 岁以下）$20。非居民采集蛙和龟也必须有它。4 月 1 日–次年 3 月 31 日有效。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天狩猎执照（Five-day Hunting）",
+        "nameEn": "Nonresident Five-day Hunting License",
+        "nonresidentFee": 50,
+        "noteZh": "只卖非居民，代替年度狩猎执照打小型猎物、鸟和毛皮动物（短尾猫狩猎也认）；非居民青少年也可买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Number",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：打鸭、雁、骨顶、鸽、丘鹬、沙锥、秧鸡都要，网上（GoOutdoorsIN.com）或电话登记，号码写在执照上，有效到当季最后一个候鸟季结束；光雁保护令期间不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "预约狩猎申请技术费（Reserved Hunt Application）",
+        "nameEn": "Reserved Hunt Application Tech Fee",
+        "residentFee": 1,
+        "nonresidentFee": 1,
+        "noteZh": "「A $1 tech fee is charged for each hunt application」；只能在 Activity Hub（GoOutdoorsIN.com）网上申请，**申请前要先买好该物种、该季节的执照**（和印花）。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "2026-27 规则手册：Waterfowl & Migratory Bird Regulations（鸭雁分区季节、限额、HIP、印花、预约水禽猎）",
+        "url": "https://www.eregulations.com/indiana/hunting/waterfowl-migratory-bird-regulations",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Indiana DNR：Hunting & Trapping Seasons（2026 年 4 月–2027 年 3 月季节表 PDF，2026-12-11 修订；披肩榛鸡 Suspended）",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/files/fw-hunting_trapping_seasons.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "2026-27 规则手册：General Information（限额、狩猎时间、橙色衣物、无人机、公共猎区、违规处罚）",
+        "url": "https://www.eregulations.com/indiana/hunting/general-information",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "wilsons-snipe",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "威氏沙锥 9 月 1 日–12 月 16 日，每天 8 只；狩猎执照 + HIP。",
+    "seasonsZh": "2026 年：9 月 1 日–12 月 16 日",
+    "bagLimitZh": "- 每天 8 只",
+    "tagFees": [
+      {
+        "nameZh": "年度狩猎执照（Annual Hunting，只管小型猎物）",
+        "nameEn": "Annual Hunting License",
+        "residentFee": 20,
+        "nonresidentFee": 90,
+        "noteZh": "「The general hunting license is for hunting small game species only and does not allow for harvesting deer」：打小型猎物、高地鸟、候鸟、乌鸦、毛皮动物（狩猎）和短尾猫（另加短尾猫执照）都要它；**鹿和火鸡不用它**（鹿执照、火鸡执照本身就是狩猎执照）。非居民青少年（17 岁以下）$20。非居民采集蛙和龟也必须有它。4 月 1 日–次年 3 月 31 日有效。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天狩猎执照（Five-day Hunting）",
+        "nameEn": "Nonresident Five-day Hunting License",
+        "nonresidentFee": 50,
+        "noteZh": "只卖非居民，代替年度狩猎执照打小型猎物、鸟和毛皮动物（短尾猫狩猎也认）；非居民青少年也可买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Number",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：打鸭、雁、骨顶、鸽、丘鹬、沙锥、秧鸡都要，网上（GoOutdoorsIN.com）或电话登记，号码写在执照上，有效到当季最后一个候鸟季结束；光雁保护令期间不用。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "2026-27 规则手册：Waterfowl & Migratory Bird Regulations（鸭雁分区季节、限额、HIP、印花、预约水禽猎）",
+        "url": "https://www.eregulations.com/indiana/hunting/waterfowl-migratory-bird-regulations",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Indiana DNR：Hunting & Trapping Seasons（2026 年 4 月–2027 年 3 月季节表 PDF，2026-12-11 修订；披肩榛鸡 Suspended）",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/files/fw-hunting_trapping_seasons.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "rails",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "秧鸡**只开放索拉秧鸡**：9 月 1 日–11 月 9 日，每天 25 只；狩猎执照 + HIP。季节表没有列弗吉尼亚秧鸡和王秧鸡。",
+    "seasonsZh": "2026 年：索拉秧鸡 9 月 1 日–11 月 9 日",
+    "bagLimitZh": "- 索拉秧鸡每天 25 只",
+    "tagFees": [
+      {
+        "nameZh": "年度狩猎执照（Annual Hunting，只管小型猎物）",
+        "nameEn": "Annual Hunting License",
+        "residentFee": 20,
+        "nonresidentFee": 90,
+        "noteZh": "「The general hunting license is for hunting small game species only and does not allow for harvesting deer」：打小型猎物、高地鸟、候鸟、乌鸦、毛皮动物（狩猎）和短尾猫（另加短尾猫执照）都要它；**鹿和火鸡不用它**（鹿执照、火鸡执照本身就是狩猎执照）。非居民青少年（17 岁以下）$20。非居民采集蛙和龟也必须有它。4 月 1 日–次年 3 月 31 日有效。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天狩猎执照（Five-day Hunting）",
+        "nameEn": "Nonresident Five-day Hunting License",
+        "nonresidentFee": 50,
+        "noteZh": "只卖非居民，代替年度狩猎执照打小型猎物、鸟和毛皮动物（短尾猫狩猎也认）；非居民青少年也可买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Number",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：打鸭、雁、骨顶、鸽、丘鹬、沙锥、秧鸡都要，网上（GoOutdoorsIN.com）或电话登记，号码写在执照上，有效到当季最后一个候鸟季结束；光雁保护令期间不用。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "2026-27 规则手册：Waterfowl & Migratory Bird Regulations（鸭雁分区季节、限额、HIP、印花、预约水禽猎）",
+        "url": "https://www.eregulations.com/indiana/hunting/waterfowl-migratory-bird-regulations",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Indiana DNR：Hunting & Trapping Seasons（2026 年 4 月–2027 年 3 月季节表 PDF，2026-12-11 修订；披肩榛鸡 Suspended）",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/files/fw-hunting_trapping_seasons.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-crow",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "乌鸦两段季，不限量，只要狩猎执照（不用印花和 HIP）；造成损害时可按联邦规定在季外控制。",
+    "seasonsZh": "2026–27 年：\n- 7 月 1 日–8 月 15 日\n- 12 月 13 日–2027 年 2 月 28 日",
+    "bagLimitZh": "- 不限",
+    "tagFees": [
+      {
+        "nameZh": "年度狩猎执照（Annual Hunting，只管小型猎物）",
+        "nameEn": "Annual Hunting License",
+        "residentFee": 20,
+        "nonresidentFee": 90,
+        "noteZh": "「The general hunting license is for hunting small game species only and does not allow for harvesting deer」：打小型猎物、高地鸟、候鸟、乌鸦、毛皮动物（狩猎）和短尾猫（另加短尾猫执照）都要它；**鹿和火鸡不用它**（鹿执照、火鸡执照本身就是狩猎执照）。非居民青少年（17 岁以下）$20。非居民采集蛙和龟也必须有它。4 月 1 日–次年 3 月 31 日有效。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天狩猎执照（Five-day Hunting）",
+        "nameEn": "Nonresident Five-day Hunting License",
+        "nonresidentFee": 50,
+        "noteZh": "只卖非居民，代替年度狩猎执照打小型猎物、鸟和毛皮动物（短尾猫狩猎也认）；非居民青少年也可买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "2026-27 规则手册：Gamebirds（雉鸡、山齿鹑、放养雉鸡猎、猎鸟栖地预约猎、乌鸦、可随时射杀的外来鸟）",
+        "url": "https://www.eregulations.com/indiana/hunting/gamebirds",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Indiana DNR：Hunting & Trapping Seasons（2026 年 4 月–2027 年 3 月季节表 PDF，2026-12-11 修订；披肩榛鸡 Suspended）",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/files/fw-hunting_trapping_seasons.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "ring-necked-pheasant",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw",
+      "otc-quota"
+    ],
+    "summaryZh": "野生环颈雉 11 月 1 日–12 月 15 日，**只限公鸡**，每天 2 只；狩猎执照 + 猎鸟栖地印花，要穿橙色。另有：**放养雉鸡猎**（put-and-take，6 个 FWA，感恩节前 9 天）是 $30 + $1 的先到先得预约（不是抽签）；猎鸟栖地青少年雉鸡和高地鸟是预约猎抽签；非居民在私人射猎场可只买 $20 射猎场执照。",
+    "seasonsZh": "2026 年：\n- 全州：11 月 1 日–12 月 15 日（只限公鸡）\n- 放养雉鸡猎（Atterbury、Glendale、J.E. Roush Lake、Pigeon River、Tri-County、Winamac）：11 月 21–29 日",
+    "bagLimitZh": "- 野生：每天 2 只公鸡，持有 4 只\n- 放养猎：每个位置 2 只任意性别（Pigeon River 和 Winamac 只限公鸡）",
+    "tagFees": [
+      {
+        "nameZh": "年度狩猎执照（Annual Hunting，只管小型猎物）",
+        "nameEn": "Annual Hunting License",
+        "residentFee": 20,
+        "nonresidentFee": 90,
+        "noteZh": "「The general hunting license is for hunting small game species only and does not allow for harvesting deer」：打小型猎物、高地鸟、候鸟、乌鸦、毛皮动物（狩猎）和短尾猫（另加短尾猫执照）都要它；**鹿和火鸡不用它**（鹿执照、火鸡执照本身就是狩猎执照）。非居民青少年（17 岁以下）$20。非居民采集蛙和龟也必须有它。4 月 1 日–次年 3 月 31 日有效。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天狩猎执照（Five-day Hunting）",
+        "nameEn": "Nonresident Five-day Hunting License",
+        "nonresidentFee": 50,
+        "noteZh": "只卖非居民，代替年度狩猎执照打小型猎物、鸟和毛皮动物（短尾猫狩猎也认）；非居民青少年也可买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "猎鸟栖地印花（Game Bird Habitat Stamp Privilege）",
+        "nameEn": "Game Bird Habitat Stamp Privilege",
+        "residentFee": 11,
+        "nonresidentFee": 11,
+        "noteZh": "打火鸡、哀鸽、山齿鹑、环颈雉都要（另加执照），年度印花 4 月 1 日–次年 3 月 31 日有效；居民和非居民青少年免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "放养雉鸡猎预约（Put-and-Take Pheasant Reservation）",
+        "nameEn": "Put-and-Take Pheasant Reservation",
+        "residentFee": 30,
+        "nonresidentFee": 30,
+        "noteZh": "每个位置 $30 + $1 技术费，先到先得（不是抽签），可转让、不退款；每批开卖每人最多 20 个。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "预约狩猎申请技术费（Reserved Hunt Application）",
+        "nameEn": "Reserved Hunt Application Tech Fee",
+        "residentFee": 1,
+        "nonresidentFee": 1,
+        "noteZh": "「A $1 tech fee is charged for each hunt application」；只能在 Activity Hub（GoOutdoorsIN.com）网上申请，**申请前要先买好该物种、该季节的执照**（和印花）。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民私人射猎场执照（Private Shooting Preserve）",
+        "nameEn": "Nonresident Private Shooting Preserve License",
+        "nonresidentFee": 20,
+        "noteZh": "非居民在私人射猎场打山齿鹑、环颈雉或水禽用（另加适用印花），青少年 $12；有效到其后的 4 月 30 日。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "2026-27 规则手册：Gamebirds（雉鸡、山齿鹑、放养雉鸡猎、猎鸟栖地预约猎、乌鸦、可随时射杀的外来鸟）",
+        "url": "https://www.eregulations.com/indiana/hunting/gamebirds",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Indiana DNR：Hunting & Trapping Seasons（2026 年 4 月–2027 年 3 月季节表 PDF，2026-12-11 修订；披肩榛鸡 Suspended）",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/files/fw-hunting_trapping_seasons.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Indiana DNR：2026 Put-and-take Pheasant Hunts（$30 + $1，先到先得，9 月 9 / 16 / 23 日分批开卖）",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/files/hunts/fw-2026-pt-hunt.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Indiana DNR：2026 Youth Pheasant Draw — Game Bird Areas 说明（Benton、Jasper、Newton、Warren、White 县 33 处）",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/files/hunts/gba/fw-2026-Gamebird-Area-Youth.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "2026-27 规则手册：License Information（居民定义、猎人教育、学徒执照、豁免、非居民土地主、射猎场执照）",
+        "url": "https://www.eregulations.com/indiana/hunting/license-information",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "bobwhite-quail",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "山齿鹑按 I-74 分南北：北部 11 月 1 日–12 月 15 日每天 4 只（北区 FWA、Mississinewa 和 Salamonie 2 只），南部 11 月 1 日–2027 年 1 月 10 日每天 8 只（南区 FWA 和 Patoka Lake 4 只）；狩猎执照 + 猎鸟栖地印花，要穿橙色。",
+    "seasonsZh": "2026–27 年：\n- I-74 以北：11 月 1 日–12 月 15 日\n- I-74 以南：11 月 1 日–2027 年 1 月 10 日",
+    "bagLimitZh": "- I-74 以北每天 4 只（部分 DNR 地产 2 只）\n- I-74 以南每天 8 只（部分 DNR 地产 4 只）\n- 持有量为日限额的 2 倍",
+    "tagFees": [
+      {
+        "nameZh": "年度狩猎执照（Annual Hunting，只管小型猎物）",
+        "nameEn": "Annual Hunting License",
+        "residentFee": 20,
+        "nonresidentFee": 90,
+        "noteZh": "「The general hunting license is for hunting small game species only and does not allow for harvesting deer」：打小型猎物、高地鸟、候鸟、乌鸦、毛皮动物（狩猎）和短尾猫（另加短尾猫执照）都要它；**鹿和火鸡不用它**（鹿执照、火鸡执照本身就是狩猎执照）。非居民青少年（17 岁以下）$20。非居民采集蛙和龟也必须有它。4 月 1 日–次年 3 月 31 日有效。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天狩猎执照（Five-day Hunting）",
+        "nameEn": "Nonresident Five-day Hunting License",
+        "nonresidentFee": 50,
+        "noteZh": "只卖非居民，代替年度狩猎执照打小型猎物、鸟和毛皮动物（短尾猫狩猎也认）；非居民青少年也可买。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "猎鸟栖地印花（Game Bird Habitat Stamp Privilege）",
+        "nameEn": "Game Bird Habitat Stamp Privilege",
+        "residentFee": 11,
+        "nonresidentFee": 11,
+        "noteZh": "打火鸡、哀鸽、山齿鹑、环颈雉都要（另加执照），年度印花 4 月 1 日–次年 3 月 31 日有效；居民和非居民青少年免。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "预约狩猎申请技术费（Reserved Hunt Application）",
+        "nameEn": "Reserved Hunt Application Tech Fee",
+        "residentFee": 1,
+        "nonresidentFee": 1,
+        "noteZh": "「A $1 tech fee is charged for each hunt application」；只能在 Activity Hub（GoOutdoorsIN.com）网上申请，**申请前要先买好该物种、该季节的执照**（和印花）。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民私人射猎场执照（Private Shooting Preserve）",
+        "nameEn": "Nonresident Private Shooting Preserve License",
+        "nonresidentFee": 20,
+        "noteZh": "非居民在私人射猎场打山齿鹑、环颈雉或水禽用（另加适用印花），青少年 $12；有效到其后的 4 月 30 日。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "2026-27 规则手册：Gamebirds（雉鸡、山齿鹑、放养雉鸡猎、猎鸟栖地预约猎、乌鸦、可随时射杀的外来鸟）",
+        "url": "https://www.eregulations.com/indiana/hunting/gamebirds",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Indiana DNR：Hunting & Trapping Seasons（2026 年 4 月–2027 年 3 月季节表 PDF，2026-12-11 修订；披肩榛鸡 Suspended）",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/files/fw-hunting_trapping_seasons.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "monk-parakeet",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "和尚鹦鹉是外来鸟：「English sparrows, European starlings, monk parakeets, and feral pigeons (except homing pigeons) may be killed at any time without a permit from DNR」。印第安纳几乎没有野外种群，没有实际狩猎意义。",
+    "seasonsZh": "- 全年",
+    "bagLimitZh": "- 不限",
+    "sources": [
+      {
+        "label": "2026-27 规则手册：Gamebirds（雉鸡、山齿鹑、放养雉鸡猎、猎鸟栖地预约猎、乌鸦、可随时射杀的外来鸟）",
+        "url": "https://www.eregulations.com/indiana/hunting/gamebirds",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "ruffed-grouse",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "披肩榛鸡在印第安纳**没有猎季**：DNR 季节表写「Ruffed Grouse — Suspended」。",
+    "sources": [
+      {
+        "label": "Indiana DNR：Hunting & Trapping Seasons（2026 年 4 月–2027 年 3 月季节表 PDF，2026-12-11 修订；披肩榛鸡 Suspended）",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/files/fw-hunting_trapping_seasons.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "sandhill-crane",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "沙丘鹤在印第安纳**没有猎季**：州的季节表和规则手册都没有开放。",
+    "sources": [
+      {
+        "label": "Indiana DNR：Hunting & Trapping Seasons（2026 年 4 月–2027 年 3 月季节表 PDF，2026-12-11 修订；披肩榛鸡 Suspended）",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/files/fw-hunting_trapping_seasons.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "2026-27 规则手册：Waterfowl & Migratory Bird Regulations（鸭雁分区季节、限额、HIP、印花、预约水禽猎）",
+        "url": "https://www.eregulations.com/indiana/hunting/waterfowl-migratory-bird-regulations",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "gallinules",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "黑水鸡类在印第安纳**没有猎季**：DNR 候鸟名单写到「Moorhens」，但季节表只开放索拉秧鸡，没有黑水鸡的季节。",
+    "sources": [
+      {
+        "label": "Indiana DNR：Hunting & Trapping Seasons（2026 年 4 月–2027 年 3 月季节表 PDF，2026-12-11 修订；披肩榛鸡 Suspended）",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/files/fw-hunting_trapping_seasons.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Indiana DNR：Waterfowl & Migratory Game Bird Hunting（North / Central / South 分区界线、执照和印花、无毒弹、Ohio River 规定）",
+        "url": "https://www.in.gov/dnr/fish-and-wildlife/hunting-and-trapping/waterfowl-and-migratory-game-birds",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  }
+]
