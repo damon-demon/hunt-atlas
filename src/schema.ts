@@ -41,7 +41,9 @@ const drawStats = z
     randomWeight: z.literal('points+1').optional(),
     pool: z.enum(['all', 'resident', 'nonresident']).optional(),
     weighting: z.enum(['squared-points', 'points']).optional(),
-    weightFormula: z.enum(['one-plus-squared', 'doubled-then-cubed']).optional(),
+    weightFormula: z.enum(['one-plus-squared', 'doubled-then-cubed', 'cubed']).optional(),
+    tiers: z.array(z.object({ minPoints: z.number(), share: z.number().min(0).max(1).optional() })).optional(),
+    tierCarry: z.boolean().optional(),
     randomPool: z.literal('no-points').optional(),
     noteZh: z.string().optional(),
   })

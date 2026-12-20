@@ -208,8 +208,18 @@ export interface DrawStats {
    * with this application. Applicants who didn't buy a point (in `applicants` but not in `byPoints`) weigh 1.
    * 'doubled-then-cubed': North Dakota — "Existing Bonus Points * Multiplier + 1 (the current year's application)", points
    * "doubled" in years 2–4 and "cubed" from year 5: chances = 1 at 0 points, 1 + 2P at 1–3, 1 + P³ at 4+ (P = points held).
+   * 'cubed': weight = (points held + 1)³ — South Dakota: names entered "once for the current application, and once for each
+   * year of preference" and GFP "will cube the number of times a person's name is in the draw".
    */
-  weightFormula?: 'one-plus-squared' | 'doubled-then-cubed';
+  weightFormula?: 'one-plus-squared' | 'doubled-then-cubed' | 'cubed';
+  /**
+   * Ordered preference pools inside a weighted draw (South Dakota): tier i is offered `share` × tags plus what earlier tiers
+   * left (no `share` = everything still unissued), drawn by weight among applicants holding ≥ `minPoints` who haven't drawn.
+   * Deer/antelope/turkey: 2+ → 1+ → 0+, each taking all that's left; Black Hills elk 10+ / 2+ / 0+ with fixed shares.
+   * `tierCarry: false` = losers of a tier don't enter later tiers (only applicants below the earlier tiers' minimums do).
+   */
+  tiers?: { minPoints: number; share?: number }[];
+  tierCarry?: boolean;
   /**
    * Who the random share (1 − preferenceShare) is drawn among. Default: everyone the points round left.
    * 'no-points': only applicants outside the point table — Montana's nonresident combination licenses give 25% "to applicants

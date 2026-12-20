@@ -1,0 +1,1333 @@
+{
+  "code": "SD",
+  "nameZh": "南达科他州",
+  "nameEn": "South Dakota",
+  "agency": {
+    "name": "South Dakota Game, Fish and Parks",
+    "url": "https://gfp.sd.gov"
+  },
+  "licenseYear": "2026-27",
+  "center": [
+    44.4,
+    -100.25
+  ],
+  "zoom": 7,
+  "mapNoteZh": "猎区是南达科他州狩猎、渔业和公园局（GFP）划的狩猎单元（Hunting Unit），用 GFP 2026 年抽签和许可系统里印的单元编号表示：狩猎代码去掉最后两位许可类型就是单元，例如 02A01 → 02A，LC101 → LC1，CU111 → CU1，00A86 → 00A。每个季节有自己的一套单元，同一个编号在不同季节是不同的地方（West River 鹿 02A、叉角羚 02A、火鸡 02A 各不相同）。地图上的单元边界是按南达科他州行政法规（ARSD 第 41:06 篇）里每个单元的文字描述重新画的：整县或几个县组成的单元用美国人口普查局 TIGER/Line 2025 的县界拼出；县内沿公路或河流划分的单元用 TIGER 的公路、河流线切开；扣除的保护区、州立公园、国家公园和国家森林边界用美国地质调查局 PAD-US 4.1 的公开数据。春季火鸡用 2026 年春季有效的规定文本（2024 年 11 月 11 日生效的版本），秋季火鸡用 2026 年秋季有效的文本。2026 年抽签名单里的单元有 53 个没有画：有的边界沿开放数据里没有的线（测量地段线、某一段州属土地或公路名称对不上），有的规定里的道路和河流在开放数据里接不上，Black Hills 一带的单元边界沿大量森林道路、市界和公园边界，这次没有重画；凡是不能按文字准确画出的单元，宁可不画，也不用近似边界代替。没画的单元：West River 鹿 21B、27A、27B、27L、35A、35C、35L；East River 鹿 13A、13L、36A；Black Hills 鹿 BH1；叉角羚 21A；Black Hills 马鹿（全部单元）；Black Hills 射弓马鹿（全部单元）；草原马鹿 15A、27A、49A、WRA；大角羊（全部单元）；春季火鸡 27A、58B、BH1；秋季火鸡 BH1。这些单元在地图上不显示，具体范围以 GFP 的狩猎规定为准。鹿枪猎分 West River（密苏里河以西）草原单元、East River（以东）单元、Black Hills 单元和三处国家野生动物保护区单元（Sand Lake、Lacreek、Waubay；同一保护区的几个编号画的都是整个保护区，Lacreek 保护区内具体开放哪些地方由保护区规定）；射弓鹿和前装枪鹿全州一个单元 ST1，射弓鹿也可买只限 West River（WR1）或 East River（ER1）的许可，ST1 和 WR1 都不含 Custer 州立公园，特别公鹿许可也用 WR1、ER1（这三个单元来自 GFP 公开的射弓、前装枪鹿单元图层）；青少年、导师带猎和学徒猎人鹿许可只分两个区：03（西部 12 个单元，限任意无角鹿）和 13（其余地区，但不含东南部 11 个单元，限无角白尾鹿）。Lower Brule 保留地西边的鹿 45D 和叉角羚 45B 按规定从保留地西北角量 18、20、19、1.5 英里画出，规定的里程和保留地西南角差约 540 米。Custer 州立公园（CU1）的鹿、马鹿、叉角羚、大角羊、春季火鸡和野牛都单独抽签，公园不属于周围的任何单元。非居民水禽许可分 6 个单元：00A（东南部 5 个县，整季有效）、00B（00A 以外的全州，两段 5 天）；00V、00X、00Y、00Z 是连续 3 天的许可，其中 00V、00X、00Z 只能在私人土地上打猎。小天鹅只在东部 35 个县开放（00A）。美洲狮许可只发给本州居民，没有画区；山羊（Mountain Goat）不发许可。野鸭的 High Plains / Low Plains 各区和雁类 Unit 1、Unit 2 有不少边界沿公路划定，地图上没有画。印第安保留地、Badlands 国家公园和其他联邦、州属土地除规定写明扣除的以外都没有从单元里扣掉，能否在这些地方打猎、需要什么许可，以管理单位和部落的规定为准。各图层的单元名单都已和 2026 年抽签名单逐一核对。为了加载快做了简化：只删减了多余的点，相邻单元共用的边界简化后仍然重合，与重画的边界最多差约 14 米。边界以 GFP 的狩猎规定和 ARSD 第 41:06 篇的文字描述为准。",
+  "licenses": [
+    {
+      "id": "habitat-stamp",
+      "nameZh": "栖息地印花（Habitat Stamp）",
+      "nameEn": "Habitat Stamp",
+      "residentFee": 10,
+      "nonresidentFee": 25,
+      "noteZh": "18 岁以上打猎、钓鱼、诱捕都要先有，每个执照年买一次（「A person is not required to purchase more than one habitat stamp within a license year」）。**不用买**的情况：一日执照、指导小型猎物执照、青少年执照、狩猎场执照、土地主执照、只买优先积分。",
+      "group": "license",
+      "stage": "always",
+      "required": true
+    },
+    {
+      "id": "res-combination",
+      "nameZh": "居民组合执照（Combination License）",
+      "nameEn": "Resident Combination License",
+      "residentFee": 60,
+      "noteZh": "居民 18 岁以上：钓鱼（含蛙和龟）+ 小型猎物（雉鸡、松鸡、山鹑、鹌鹑、棉尾兔、树松鼠）+ 有害动物执照的全部物种；不含诱捕毛皮动物。65 岁以上买老年组合执照 $43。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "ring-necked-pheasant",
+        "gray-partridge",
+        "chukar",
+        "bobwhite-quail",
+        "sharp-tailed-grouse",
+        "greater-prairie-chicken",
+        "ruffed-grouse",
+        "cottontail-rabbit",
+        "tree-squirrel",
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "skunk",
+        "raccoon",
+        "american-badger",
+        "opossum",
+        "jackrabbit",
+        "prairie-dog",
+        "ground-squirrel",
+        "groundhog",
+        "porcupine",
+        "american-crow",
+        "mourning-dove",
+        "wilsons-snipe",
+        "sandhill-crane",
+        "american-bullfrog",
+        "common-snapping-turtle",
+        "spiny-softshell-turtle"
+      ],
+      "optional": true
+    },
+    {
+      "id": "small-game",
+      "nameZh": "小型猎物执照（Small Game License）",
+      "nameEn": "Small Game License",
+      "residentFee": 36,
+      "nonresidentFee": 142,
+      "noteZh": "打雉鸡、松鸡类、灰山鹑、石鸡、鹌鹑、棉尾兔、树松鼠要有，同时含有害动物执照的权限（非居民不含浣熊和獾）。居民一年有效；居民 1 日小型猎物 $15（不用栖息地印花，只能打一天的限额）。**非居民 $142，只在两段各连续 5 天有效**：买的时候就要填好两段的开始日期（两段可以连着），开始前可以网上或到代售点改（代售点最多收 $8），一年可以买不止一张；也能在注册狩猎场用到 1 月 31 日。非居民打沙丘鹤、哀鸽、沙锥都用它（沙丘鹤也可用任何非居民水禽执照）。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "ring-necked-pheasant",
+        "gray-partridge",
+        "chukar",
+        "bobwhite-quail",
+        "sharp-tailed-grouse",
+        "greater-prairie-chicken",
+        "ruffed-grouse",
+        "cottontail-rabbit",
+        "tree-squirrel",
+        "mourning-dove",
+        "wilsons-snipe",
+        "sandhill-crane"
+      ]
+    },
+    {
+      "id": "youth-small-game",
+      "nameZh": "青少年 / 指导小型猎物执照（Youth / Mentored Small Game）",
+      "nameEn": "Youth / Mentored Small Game License",
+      "residentFee": 5,
+      "nonresidentFee": 10,
+      "noteZh": "青少年 12–17 岁；指导执照 16 岁以下、由不带枪的成年人陪同。非居民的也是两段 5 天。两种都不用栖息地印花。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "ring-necked-pheasant",
+        "gray-partridge",
+        "chukar",
+        "bobwhite-quail",
+        "sharp-tailed-grouse",
+        "greater-prairie-chicken",
+        "ruffed-grouse",
+        "cottontail-rabbit",
+        "tree-squirrel"
+      ],
+      "optional": true
+    },
+    {
+      "id": "nr-shooting-preserve",
+      "nameZh": "非居民狩猎场执照（Shooting Preserve）",
+      "nameEn": "Nonresident Shooting Preserve License",
+      "nonresidentFee": 146,
+      "noteZh": "只在注册的私人狩猎场（9 月 1 日–3 月 31 日开放）有效：全季 $146、5 天 $96、1 天 $50；非居民小型猎物执照也能在狩猎场用到 1 月 31 日。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "ring-necked-pheasant",
+        "gray-partridge",
+        "chukar",
+        "bobwhite-quail"
+      ],
+      "optional": true
+    },
+    {
+      "id": "predator-varmint",
+      "nameZh": "有害动物执照（Predator/Varmint License）",
+      "nameEn": "Predator/Varmint License",
+      "residentFee": 6,
+      "nonresidentFee": 46,
+      "noteZh": "只能打（不能诱捕）：郊狼、赤狐、灰狐、臭鼬、草原犬鼠、长耳大野兔、地松鼠和囊鼠、乌鸦、豪猪、旱獭（居民另含浣熊、獾、负鼠、花栗鼠）。任何居民狩猎执照、毛皮动物执照或任何非居民狩猎执照（狩猎场执照除外）都已含这些权限；**大型猎物执照持有人留着执照上半截可以打到 1 月 31 日**。居民 18 岁以下不用执照。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "skunk",
+        "raccoon",
+        "american-badger",
+        "opossum",
+        "jackrabbit",
+        "prairie-dog",
+        "ground-squirrel",
+        "groundhog",
+        "porcupine",
+        "american-crow"
+      ],
+      "optional": true
+    },
+    {
+      "id": "furbearer",
+      "nameZh": "毛皮动物执照（Furbearer License）",
+      "nameEn": "Furbearer License",
+      "residentFee": 31,
+      "nonresidentFee": 325,
+      "noteZh": "诱捕所有毛皮动物都要；打（射）短尾猫、负鼠、水貂、鼬、河狸、麝鼠（居民还有水獭）也要。**非居民 $325、只能申请**；非居民射浣熊和獾也必须有它，而且只能在规定时间：浣熊、河狸、麝鼠 12 月 1 日–3 月 15 日，短尾猫 1 月 9 日–2 月 15 日，水貂和鼬 12 月 1 日–1 月 31 日。水獭只限居民。居民 18 岁以下不用执照。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "skunk",
+        "raccoon",
+        "american-badger",
+        "opossum",
+        "jackrabbit",
+        "bobcat",
+        "mink",
+        "weasel",
+        "beaver",
+        "muskrat",
+        "river-otter"
+      ]
+    },
+    {
+      "id": "migratory-cert",
+      "nameZh": "州候鸟证书（State Migratory Bird Certificate）",
+      "nameEn": "State Migratory Bird Certificate",
+      "residentFee": 5,
+      "nonresidentFee": 5,
+      "noteZh": "打鸭、雁、骨顶、小天鹅、沙丘鹤、哀鸽、沙锥都要（7 月 1 日–次年 6 月 30 日有效）。买的时候要选整季用哪种鸭限额：传统限额或「三鸭」限额。**证书本身不能让非居民打水禽**，非居民还要非居民水禽执照。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "snow-goose",
+        "rosss-goose",
+        "brant",
+        "american-coot",
+        "tundra-swan",
+        "sandhill-crane",
+        "mourning-dove",
+        "wilsons-snipe"
+      ]
+    },
+    {
+      "id": "duck-stamp",
+      "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+      "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+      "residentFee": 25,
+      "nonresidentFee": 25,
+      "noteZh": "16 岁以上打鸭、雁、小天鹅、秋沙鸭要有（2026 年 7 月 1 日–2027 年 6 月 30 日有效）；打沙丘鹤、哀鸽、沙锥、骨顶，春季光雁保护令季和 8 月加拿大雁管理性捕获不需要。GFP 网上代售电子印花 $29。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "snow-goose",
+        "rosss-goose",
+        "brant",
+        "american-coot",
+        "tundra-swan"
+      ]
+    },
+    {
+      "id": "nr-waterfowl",
+      "nameZh": "非居民水禽执照（Nonresident Waterfowl License，抽签）",
+      "nameEn": "Nonresident Waterfowl License",
+      "nonresidentFee": 145,
+      "noteZh": "**非居民打鸭、雁只能靠抽签**：一年共 4,200 张，分六个单元。**00B**（下面五个单元以外的全州）3,950 张、两段各 5 天；**00A**（Bon Homme、Charles Mix、Clay、Union、Yankton 五县）250 张、整季有效；两种都是公共和私人土地都能用，$145。另有 3 天执照（$106）：00V 550 张、00X 750 张、00Z 300 张**只限私人土地**（不含 GFP 租赁的公众狩猎地和道路用地），00Y（东北九县）500 张公共和私人土地都能用。有优先积分；11 月 1 日前每人只能有 1 张，10 月 31 日以后没卖完的先到先得、不限张数。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "snow-goose",
+        "rosss-goose",
+        "brant",
+        "american-coot"
+      ]
+    },
+    {
+      "id": "nr-waterfowl-3day",
+      "nameZh": "非居民 3 天水禽执照（抽签）",
+      "nameEn": "Nonresident Waterfowl License (3-day)",
+      "nonresidentFee": 106,
+      "noteZh": "单元 00V（Brown、Campbell、Edmunds、Faulk、McPherson、Walworth）、00X（Hughes、Lyman、Potter、Stanley、Sully）、00Z（其余县）只限私人土地；00Y（Clark、Codington、Day、Deuel、Grant、Hamlin、Marshall、Roberts、Spink）公共和私人土地都能用。连续 3 天，打猎前要定开始日期。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "snow-goose",
+        "rosss-goose",
+        "brant",
+        "american-coot"
+      ],
+      "optional": true
+    },
+    {
+      "id": "nr-early-goose",
+      "nameZh": "非居民早季加拿大雁执照（Early Fall Canada Goose）",
+      "nameEn": "Nonresident Early Fall Canada Goose License",
+      "nonresidentFee": 51,
+      "noteZh": "直接买（2026 年 7 月 21 日起）；只在 9 月 1–30 日、只在加拿大雁 1 区有效（非居民这时不能在 2 区打雁）。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "geese"
+      ],
+      "optional": true
+    },
+    {
+      "id": "nr-light-goose",
+      "nameZh": "非居民春季光雁执照（Spring Light Goose）",
+      "nameEn": "Nonresident Spring Light Goose License",
+      "nonresidentFee": 61,
+      "noteZh": "春季光雁保护令季全州有效，已含州候鸟证书；12–17 岁 $21。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "snow-goose",
+        "rosss-goose"
+      ],
+      "optional": true
+    },
+    {
+      "id": "canada-goose",
+      "nameZh": "加拿大雁特别执照（Canada Goose）",
+      "nameEn": "Canada Goose License",
+      "residentFee": 21,
+      "nonresidentFee": 51,
+      "noteZh": "GFP 价格表单列的加拿大雁执照（居民 $21 / 非居民 $51；非居民就是上面的早季执照）。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "geese"
+      ],
+      "optional": true
+    },
+    {
+      "id": "tundra-swan",
+      "nameZh": "小天鹅执照（Tundra Swan，抽签）",
+      "nameEn": "Tundra Swan License",
+      "residentFee": 21,
+      "nonresidentFee": 40,
+      "noteZh": "抽签，每季最多 1,300 张，**非居民最多 200 张**；每张 1 只，每人最多 2 张。2026-27 季 10 月 3 日–1 月 8 日，只在东部指定县。另须候鸟证书和联邦印花；非居民还要有效的非居民水禽执照才能在相应单元和日期打。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "tundra-swan"
+      ]
+    },
+    {
+      "id": "deer-firearm",
+      "nameZh": "鹿枪猎执照（West River / East River / Black Hills / 保护区）",
+      "nameEn": "Firearm Deer License",
+      "residentFee": 45,
+      "nonresidentFee": 375,
+      "noteZh": "抽签，按单元 × 执照类型（例如 35A-01 any deer）。一头任意鹿或任意白尾鹿居民 $45 / 非居民 $375；一任意 + 一无角 $60 / $425；一头无角 $24 / $100；两三头无角 $36 / $150。**非居民只能报 West River、Black Hills、保护区三个季**，名额是另加的、最多为各单元居民数的 8%（例如 2026 年 West River 35A 任意鹿 居民 275 / 非居民 22，Black Hills 白尾公鹿 2,750 / 220）；East River 鹿非居民要等第四轮之后的剩余执照。抽中才扣款。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer"
+      ]
+    },
+    {
+      "id": "deer-archery",
+      "nameZh": "鹿弓猎执照（Archery Deer）",
+      "nameEn": "Archery Deer License",
+      "residentFee": 45,
+      "nonresidentFee": 375,
+      "noteZh": "**居民直接买、不限量**（任意鹿 $45、无角白尾鹿 $24）。**非居民**：只限私人土地的任意公鹿（ADN-ST1）直接买、不限量；公共和私人土地都能用的任意公鹿（ADNP-ST1）**2,200 张抽签**（2026 年 5 月 13 日–6 月 9 日申请，有优先积分）；无角白尾鹿 $100 直接买。每人最多 2 张弓猎鹿执照。2026 年季节 9 月 1 日–2027 年 1 月 1 日；Custer State Park 不开放弓猎鹿。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "deer-muzzleloader",
+      "nameZh": "前装枪鹿执照（Muzzleloader，只限居民）",
+      "nameEn": "Muzzleloader Deer License",
+      "residentFee": 45,
+      "noteZh": "居民抽签（和鹿枪猎同一组申请）：任意鹿 $45、无角白尾鹿 $24；季节 2026 年 12 月 1 日–2027 年 1 月 1 日、全州，不能用瞄准镜。非居民只能买第四轮以后的剩余执照（无角白尾鹿 $100）。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "deer-csp",
+      "nameZh": "Custer State Park 鹿执照（只限居民）",
+      "nameEn": "Custer State Park Deer License",
+      "residentFee": 156,
+      "noteZh": "居民抽签：任意白尾鹿 $156（2026 年 25 张，拿过能打公鹿的 CSP 鹿执照 9 年内不能再报）；无角白尾鹿 $30、可年年报。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "special-buck",
+      "nameZh": "特别公鹿执照（Special Buck）",
+      "nameEn": "Special Buck License",
+      "residentFee": 200,
+      "nonresidentFee": 650,
+      "noteZh": "**只限私人土地**（不含 Walk-In、CHAP 等 GFP 租赁地），申请时要填同意你去打的土地主姓名和电话；West River 任意鹿、任意白尾鹿各 居民 500 / 非居民 500 张，East River 任意鹿居民 500 张（非居民不能报）。2026 年 3 月 11 日–4 月 14 日申请。抽中的非居民当年前四轮不能再报 West River 鹿。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "youth-mentored-deer",
+      "nameZh": "青少年 / 指导 / 学徒鹿执照",
+      "nameEn": "Youth / Mentored / Apprentice Deer License",
+      "residentFee": 5,
+      "nonresidentFee": 10,
+      "noteZh": "青少年鹿（12–17 岁）和指导鹿（15 岁以下）居民 $5、非居民 $10，限一头无角鹿或无角白尾鹿；学徒鹿只限居民 $5（18 岁以上、10 年内没有过鹿执照）。2026 年 9 月 12 日–2027 年 1 月 1 日。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "antelope",
+      "nameZh": "叉角羚执照（Firearm / Archery Antelope）",
+      "nameEn": "Antelope License",
+      "residentFee": 45,
+      "nonresidentFee": 375,
+      "noteZh": "一头公叉角羚。**枪猎**抽签（2026 年 6 月 16 日–7 月 7 日申请，季节 10 月 3–18 日），非居民名额另加、每单元 1–7 张。**弓猎**：居民直接买、不限量；非居民只限私人土地的（ARN-ST1）直接买、不限量，公共+私人土地的（ARNP-ST1）450 张抽签。弓猎季 8 月 15 日–10 月 2 日、10 月 19–31 日（枪猎季期间关闭）。特别叉角羚（只限私人土地）居民 $200 / 非居民 $650，用枪猎叉角羚的积分；Custer State Park 叉角羚居民 $156、9 年等待。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "pronghorn"
+      ]
+    },
+    {
+      "id": "elk-app",
+      "nameZh": "马鹿 / 大角羊申请费（只限居民）",
+      "nameEn": "Elk / Bighorn Sheep Application Fee",
+      "residentFee": 10,
+      "noteZh": "每报一个季收 $10，不退；没抽中自动得 1 分（免费）。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "elk",
+        "rocky-mountain-bighorn-sheep"
+      ]
+    },
+    {
+      "id": "elk",
+      "nameZh": "马鹿执照（只限居民）",
+      "nameEn": "Elk License",
+      "residentFee": 195,
+      "noteZh": "**只限居民**（ARSD 41:06:01:15：「Only a resident of the state may apply for a license」）。任意马鹿 $195、无角马鹿 $127；Custer State Park 任意马鹿 $306、无角 $206。2026 年 4 月 15 日–5 月 19 日申请；用积分抽中 Black Hills、草原、弓猎和 CSP 无角马鹿后 9 年不能再报同一季，CSP 枪猎和早季弓猎终身一次。2026 年新设的 East River 草原单元（ERA）任意马鹿居民直接买、不限量。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "elk"
+      ]
+    },
+    {
+      "id": "bighorn",
+      "nameZh": "大角羊执照（只限居民）",
+      "nameEn": "Bighorn Sheep License",
+      "residentFee": 300,
+      "noteZh": "**只限居民、终身一次**；Black Hills 2026 年 BH2 3 张、BH4 2 张（$300），Custer State Park 2 张（$506）；不接受组队。另有 1 张由非营利组织拍卖（居民限制条款写明拍卖执照除外）。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "rocky-mountain-bighorn-sheep"
+      ]
+    },
+    {
+      "id": "mountain-lion",
+      "nameZh": "美洲狮执照（只限居民）",
+      "nameEn": "Mountain Lion License",
+      "residentFee": 30,
+      "noteZh": "**只限居民**，直接买、不限量；2027 年执照 2026 年 12 月 1 日–2027 年 12 月 25 日卖。每季 1 只；带犬在 Black Hills 指定区要另抽免费准入许可。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "mountain-lion"
+      ]
+    },
+    {
+      "id": "turkey-spring",
+      "nameZh": "春季火鸡执照（草原 / Black Hills / 弓猎）",
+      "nameEn": "Spring Turkey License",
+      "residentFee": 28,
+      "nonresidentFee": 121,
+      "noteZh": "一只公火鸡 居民 $28 / 非居民 $121（草原两只 $40 / $151）。**草原单元抽签**，非居民只能报密苏里河以西的单元、名额另加；东部单元非居民只能买第二轮以后剩的。**Black Hills**：居民直接买、不限量；非居民要抽签（2026 年 2,225 张）。**弓猎春季火鸡**居民和非居民都直接买、不限量。Custer State Park 只限居民（100 张）。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "wild-turkey"
+      ]
+    },
+    {
+      "id": "turkey-fall",
+      "nameZh": "秋季火鸡执照（草原 / Black Hills）",
+      "nameEn": "Fall Turkey License",
+      "residentFee": 20,
+      "nonresidentFee": 106,
+      "noteZh": "一只任意火鸡 居民 $20 / 非居民 $106（两只 $25 / $131）；抽签（2026 年 8 月 11 日–9 月 2 日申请），季节 11 月 1 日–1 月 31 日。非居民名额另加，只在西部单元和 Black Hills（BH1 居民 100 / 非居民 8）；东部单元非居民只能买第二轮以后剩的。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "optional": true
+    },
+    {
+      "id": "bison",
+      "nameZh": "Custer State Park 野牛执照（抽签）",
+      "nameEn": "Custer State Park Bison License",
+      "residentFee": 6506,
+      "nonresidentFee": 6506,
+      "noteZh": "战利品公野牛 $6,506、非战利品公野牛 $3,256（居民和非居民同价，抽中才收）；由公园工作人员陪同。ARSD：战利品每季最多 15 张、非战利品最多 30 张，**第一轮至少 60% 给居民**。不接受组队。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "bison"
+      ]
+    },
+    {
+      "id": "pref-point",
+      "nameZh": "优先积分（只买分）",
+      "nameEn": "Preference Point",
+      "residentFee": 5,
+      "nonresidentFee": 20,
+      "noteZh": "鹿、叉角羚、火鸡、小天鹅、非居民水禽等**要自己买分**：第一轮第一志愿没中时在申请上勾选买分，或 9 月 15 日–12 月 15 日在账户里买，每季每年 1 分。马鹿、大角羊、山羊和免费准入许可没中自动得分、不收费。（GFP 野牛页写非居民 $10，与积分价格表和 ARSD 的 $20 不一致。）",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer",
+        "pronghorn",
+        "wild-turkey",
+        "tundra-swan",
+        "bison",
+        "ducks",
+        "geese",
+        "snow-goose",
+        "rosss-goose",
+        "brant",
+        "american-coot"
+      ],
+      "optional": true
+    },
+    {
+      "id": "license-return",
+      "nameZh": "退执照手续费",
+      "nameEn": "License Return Fee",
+      "residentFee": 10,
+      "nonresidentFee": 30,
+      "noteZh": "2026 年新规：大型猎物和非居民水禽 8 月 1 日前（春季火鸡 4 月 1 日前）退回抽中的执照收 $10 / $30，积分恢复，但当年同一季的后续抽签不能再报。",
+      "group": "other",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer",
+        "pronghorn",
+        "elk",
+        "wild-turkey",
+        "ducks",
+        "geese",
+        "snow-goose",
+        "rosss-goose",
+        "brant",
+        "american-coot"
+      ],
+      "optional": true
+    },
+    {
+      "id": "fishing",
+      "nameZh": "钓鱼执照（打牛蛙、龟用）",
+      "nameEn": "Fishing License",
+      "residentFee": 31,
+      "nonresidentFee": 80,
+      "noteZh": "牛蛙和龟按钓鱼执照管：居民年票 $31（1 日 $10、65 岁以上 $17），非居民年票 $80（1 日 $26、3 日 $45）；18 岁以下不用。居民组合执照也含钓鱼。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "american-bullfrog",
+        "common-snapping-turtle",
+        "spiny-softshell-turtle"
+      ],
+      "optional": true
+    }
+  ],
+  "feesNoteZh": "价格来自 GFP「License Types & Costs」页和 2026 年狩猎和诱捕手册（2026-12-19 查），标星号的执照已含州法规定的 $6 附加费，不含代售点手续费。**2026 年执照有效期 2025 年 12 月 15 日–2027 年 1 月 31 日**；2027 年执照 2026 年 12 月 15 日起已开卖（有效到 2028 年 1 月 31 日，价格可能调整，2027 钓鱼手册列的价格未变）。每个人先要 **栖息地印花**（居民 $10 / 非居民 $25，18 岁以上，每年一次），再买对应物种的执照。抽签执照（鹿、叉角羚、马鹿、大角羊、火鸡、小天鹅、非居民水禽、野牛）抽中才扣款；马鹿和大角羊每季 $10 申请费不退。非居民小型猎物执照是两段各 5 天，非居民水禽执照抽签、10 天 / 整季 / 3 天。",
+  "pointSystem": {
+    "type": "hybrid",
+    "summaryZh": "南达科他用**立方优先积分 + 按分数分池**：名字放进抽签的次数是（积分 + 1），再「cube」——机会 = （积分 + 1）³；但先抽土地主池（居民执照的 50%）、再 2 分以上池（剩下的执照几乎都先给它）、再 1 分、再 0 分（马鹿是土地主 50% → 10 分以上 30% → 2 分以上 15% → 0 分以上 5%，Custer State Park 马鹿 15 分以上 → 10 分以上 → 0 分以上；每个池加上前一池剩下的执照）。只用在第一轮第一志愿；鹿、叉角羚、火鸡、水禽的分**要自己买**（居民 $5 / 非居民 $20），马鹿、大角羊没中自动得分；用积分中签清零，不申请不清零。非居民名额另加、最多 8%，马鹿、大角羊、美洲狮只限居民。",
+    "headlineZh": "立方优先积分（机会 = （分 + 1）³）+ 2 分以上 / 1 分 / 0 分分池；分要自己买；非居民名额另加 ≤8%；2027 年申请日期大多未公布。",
+    "explainZh": "**优先积分：立方加权 + 按分数分池（GFP「Preference Points」页）**\n- **公式（原文）**：「GFP will cube the number of times a person's name is in the draw before the draw is run.」名字放进抽签的次数是「once for the current application, and once for each year of preference represented by the group application」，所以**机会 = （积分 + 1）³**，积分 = 申请前已有的分：0 分 1 份、1 分 8 份、2 分 27 份、3 分 64 份、5 分 216 份、9 分 1,000 份。GFP 同时说明：「This does not change the drawing to a true top down preference point system」——高分只是机会大，不保证。\n- **分池**：立方只在各个池**里面**起作用。鹿、叉角羚、火鸡：土地主池（居民执照的 50%）→ **2 分以上池**（「50% of all licenses available, and any remaining licenses from the landowner pool」，实际上剩下的全部执照都先给它）→ 1 分池 → 0 分池（1 分池的人全部中了才轮到 0 分）→ 第二志愿。马鹿：土地主 50% → 10 分以上 30% → 2 分以上 15% → 0 分以上 5%；Custer State Park 马鹿：15 分以上 34% → 10 分以上 33% → 0 分以上 33%。每个池加上前一个池剩下的执照，前一池没中的人带到下一池再抽。\n- **只用在第一轮第一志愿**：「Accrued preference points are required to be used for any season during the first draw, first choice selection」；第二志愿和以后各轮可以选用不用积分。\n- **怎么得分**：「One point may be purchased each year the applicant is unsuccessful」——鹿、叉角羚、火鸡、小天鹅、非居民水禽、野牛**不会自动给分**（「Preference points are not awarded automatically if unsuccessful」），要在申请时勾选买分，或在 9 月 15 日–12 月 15 日到账户里买（居民 $5 / 非居民 $20），每季每年 1 分；也可以只报「只买积分」单元。马鹿、大角羊、山羊和免费准入许可没中**自动得 1 分、免费**（ARSD 41:06:01:10）。10 岁起可以买分；15 岁以下第一次报综合鹿抽签另送 1 分。\n- **保留和清零**：「Purchased preference points are automatically credited to an application, even if you do not apply for the applicable season the following year」——不申请也不清零，GFP 没写过期规定。「If a person chooses to use their preference points, and they are successful in drawing that license, they will lose all accumulated preference points for that season」；不用积分中签不清零。积分按「季」记（例如 West River 鹿、Black Hills 鹿、春季草原火鸡各一笔），不能转让。\n- **组队**：最多 6 人（马鹿最多 2 人，大角羊、山羊、野牛不接受组队）；「doing so gives all applicants the lowest preference point balance represented within the entire group」——全队按分最少的人算。居民和非居民可以组队，但「residents who apply with nonresidents will have a diminished chance of drawing a first-choice license」。\n\n**非居民**\n- 每个鹿、叉角羚、火鸡单元的非居民名额是**另加的**、最多为该单元居民数的 8%（ARSD 41:06:01:14：West River 鹿、Black Hills 鹿、保护区鹿、叉角羚、西部草原春季火鸡、Black Hills 秋季火鸡），在同一次抽签里有自己的分池，不和居民竞争。\n- 非居民第一轮最多报 West River、Black Hills、保护区三个枪猎鹿季中的 2 个；East River、前装枪、Custer State Park 鹿第 1–4 轮只限居民。\n- **只限居民**：马鹿、大角羊、山羊、美洲狮、水獭，以及 Custer State Park 的鹿、马鹿、叉角羚、大角羊、春季火鸡。**非居民也能报**：Custer State Park 野牛（第一轮至少 60% 给居民）。\n- 非居民自己的抽签：非居民水禽（4,200 张）、非居民弓猎鹿公共 + 私人（2,200 张）、非居民弓猎叉角羚公共 + 私人（450 张）、非居民 Black Hills 春季火鸡（最多 2,225 张）。\n\n**土地主优先**\n- 「One-half of the resident licenses are set aside for the first choice in the first drawing for residents who qualify for landowner preference」（Black Hills、West River、East River 鹿，叉角羚，春秋季火鸡；不含特别公鹿和特别叉角羚）。条件：在第一志愿单元经营至少 160 英亩私人土地（马鹿 240 英亩、且有 500 个马鹿使用日）。**非居民土地主不能享受土地主优先**，但可买 West River 鹿和枪猎叉角羚的「只在自己土地」执照（East River 要抽签）。对非居民和没有土地的居民来说，土地主没用完的执照会落到 2 分以上池。\n\n**统计表怎么看**（license.gooutdoorssouthdakota.com 的 Draw Statistics，2022–2026 年，按季、轮次和单元 + 执照类型查）\n- 第一张表是**分池结果**：每个池（居民土地主、居民 2 分以上 / 1 分 / 0 分、第二志愿、非居民 2 分以上 / 1 分 / 0 分……）一行，列出该池可用执照数、合格申请人数、发出执照数和剩余执照数。合格人数是累计的（前面池没中的人在后面的池又算一次），所以各行人数加起来不等于申请人数。\n- 第二张表是**按积分分**：土地主、居民非土地主、非居民三组，每个积分档一行，列出申请人数和中签人数；这些是该单元的**第一志愿**申请人，**积分是申请前已有的分**（0 = 第一次报）。\n\n**申请期**（GFP 申请表；「All applications close at 8 a.m. Central Time on date of deadline」）\n- **2027 年只公布了美洲狮**（带犬准入许可 2026 年 11 月 5 日–12 月 3 日，执照 2026 年 12 月 1 日起卖）。其余 2027 年日期 GFP 还没公布（2026-12-19 查），下面是 2026 年的（都已过）：\n- 春季火鸡 1 月 14 日–2 月 11 日；特别公鹿 3 月 11 日–4 月 14 日；马鹿土地主优先 3 月 12 日–4 月 2 日；**马鹿、大角羊 4 月 15 日–5 月 19 日**；非居民弓猎鹿 5 月 13 日–6 月 9 日；**非居民水禽 5 月 19 日–6 月 8 日**；**综合鹿 5 月 27 日–6 月 23 日**（第 2 轮 7 月 8–22 日、第 3 轮 7 月 29 日–8 月 12 日、第 4 轮 8 月 18 日–9 月 1 日，9 月 9 日起剩余执照）；小天鹅 6 月 17 日–7 月 1 日；叉角羚 6 月 16 日–7 月 7 日；野牛 8 月 6 日截止；秋季火鸡 8 月 11 日–9 月 2 日。GFP「Key Dates」页列的部分开始日期和申请表不同（例如非居民水禽写 5 月 26 日、马鹿 4 月 22 日），截止日相同。",
+    "rows": [
+      {
+        "speciesZh": "鹿枪猎：West River、Black Hills、保护区（Refuge）",
+        "speciesIds": [
+          "mule-deer",
+          "whitetail-deer"
+        ],
+        "choices": "同一个「综合鹿抽签」（2026 年 5 月 27 日–6 月 23 日）：居民第一轮最多报 6 个枪猎鹿季中的 2 个，**非居民最多报这 3 个季中的 2 个**；每个季一份申请、第一和第二志愿（单元 + 执照类型）。之后还有第 2、3、4 轮，再剩下的 9 月 9 日起居民和非居民先到先得",
+        "firstRoundZh": "只有第一志愿用积分。先抽土地主池（居民执照的 50%），再按积分分池依次抽：2 分以上池（剩下的全部执照先给它）→ 1 分池 → 0 分池（「No licenses will be issued to an applicant in the 0+ Preference Pool unless all applicants in the 1+ Preference Pool have been issued a license」）→ 第二志愿；每个池里按「（积分 + 1）的立方」加权随机",
+        "splitZh": "实际是分层的优先 + 池内立方加权：2026 年 West River 35A 任意鹿居民 275 张，土地主用了 24 张，2 分以上 132 人里中 129 个，1 分 202 人中 122 个，0 分 231 人一个没中",
+        "nonresidentZh": "**非居民名额另加，最多为各单元居民数的 8%**（ARSD 41:06:01:14），在同一次抽签里有自己的 2 分以上 / 1 分 / 0 分池。35A 任意鹿非居民 22 张、274 人报：0–4 分几乎全落空，中签的多在 5–13 分（2 分 38 人中 1 个，7 分 22 人中 7 个，10 分 4 人中 3 个）。非居民也买分（$20）",
+        "resetZh": "用积分抽中第一志愿就清零（只清这个季的分）；没中且买了分才加 1 分（「Preference points are not awarded automatically if unsuccessful」）。买的分不会过期，不申请也保留。退回执照（8 月 1 日前，收 $10 / $30）积分恢复"
+      },
+      {
+        "speciesZh": "鹿枪猎：East River、前装枪、Custer State Park",
+        "speciesIds": [
+          "mule-deer",
+          "whitetail-deer"
+        ],
+        "choices": "同一个综合鹿抽签；居民按单元 + 执照类型报",
+        "firstRoundZh": "规则同上（土地主 50% → 2 分以上 → 1 分 → 0 分，池内立方加权）；Custer State Park 没有土地主池",
+        "splitZh": "East River 很多无角鹿执照 0 分就能中；Custer State Park 任意白尾鹿 2026 年只有 25 张",
+        "nonresidentZh": "**第 1–4 轮只限居民**（「Nonresidents may not apply for any East River, Muzzleloader, or Custer State Park」）；East River 和前装枪第四轮后剩下的执照非居民可以先到先得；Custer State Park 不对非居民开放",
+        "resetZh": "同上；Custer State Park 拿过能打公鹿的执照 9 年内不能再报"
+      },
+      {
+        "speciesZh": "特别公鹿（Special Buck，只限私人土地）",
+        "speciesIds": [
+          "mule-deer",
+          "whitetail-deer"
+        ],
+        "choices": "每人一份申请，2026 年 3 月 11 日–4 月 14 日；先抽 East River，再抽 West River",
+        "firstRoundZh": "按积分分池、池内立方加权；**没有土地主优先池**",
+        "splitZh": "West River 任意鹿、任意白尾鹿各 居民 500 / 非居民 500 张；East River 居民 500 张",
+        "nonresidentZh": "**非居民和居民各 1,000 张（West River）**，$650，必须有土地主同意；East River 只限居民",
+        "resetZh": "同鹿枪猎（每个季分开记分）"
+      },
+      {
+        "speciesZh": "非居民弓猎鹿（公共 + 私人土地，ADNP-ST1）",
+        "speciesIds": [
+          "mule-deer",
+          "whitetail-deer"
+        ],
+        "choices": "全州任意公鹿一种，2026 年 5 月 13 日–6 月 9 日申请；之后 Good Earth 州立公园等准入许可另抽",
+        "firstRoundZh": "按积分分池、池内立方加权",
+        "splitZh": "2026 年 2,200 张",
+        "nonresidentZh": "**只给非居民**；只限私人土地的任意公鹿弓猎（ADN-ST1）和无角白尾鹿弓猎不用抽、直接买、不限量。居民弓猎全部直接买",
+        "resetZh": "中签清零；没中可买分（$20）"
+      },
+      {
+        "speciesZh": "叉角羚：枪猎、特别叉角羚、Custer State Park、非居民弓猎",
+        "speciesIds": [
+          "pronghorn"
+        ],
+        "choices": "2026 年 6 月 16 日–7 月 7 日申请；枪猎按单元（27 个），特别叉角羚只限私人土地，非居民弓猎公共 + 私人一种（ARNP-ST1）",
+        "firstRoundZh": "同鹿（土地主 50% → 2 分以上 → 1 分 → 0 分，池内立方加权）；特别叉角羚用枪猎叉角羚的积分（「Firearms Antelope season preference points can be used for the Special Antelope drawing」）",
+        "splitZh": "2026 年枪猎例如 27A 居民 350 张、15B 250 张；Custer State Park 抽中后 9 年不能再报",
+        "nonresidentZh": "非居民名额另加（每单元 1–7 张）；非居民弓猎公共 + 私人 450 张抽签，只限私人土地的直接买、不限量；Custer State Park 只限居民",
+        "resetZh": "同鹿"
+      },
+      {
+        "speciesZh": "火鸡：春季草原、秋季草原、非居民 Black Hills 春季、Custer State Park",
+        "speciesIds": [
+          "wild-turkey"
+        ],
+        "choices": "春季草原每人一份申请（2026 年 1 月 14 日–2 月 11 日，第二轮 2 月 18 日–3 月 4 日，第三轮 3 月 10–24 日）；秋季 8 月 11 日–9 月 2 日（再两轮）；非居民 Black Hills 和 Custer State Park 1 月 14 日–2 月 11 日",
+        "firstRoundZh": "同鹿（土地主 50% → 2 分以上 → 1 分 → 0 分，池内立方加权）；春季、秋季、非居民 Black Hills 各自记分",
+        "splitZh": "多数草原单元执照不难；Black Hills 春季居民直接买、不限量，弓猎春季火鸡居民和非居民都不限量",
+        "nonresidentZh": "春季：非居民只能报密苏里河以西的草原单元（名额另加），东部单元只能买第二轮以后剩的；**非居民 Black Hills 春季要抽签（最多 2,225 张）**；秋季非居民只在西部单元和 Black Hills 有名额；Custer State Park 只限居民",
+        "resetZh": "同鹿；春季火鸡 4 月 1 日前退执照积分恢复"
+      },
+      {
+        "speciesZh": "马鹿：Black Hills 步枪、Black Hills 弓猎、草原、Custer State Park",
+        "speciesIds": [
+          "elk"
+        ],
+        "choices": "2026 年 4 月 15 日–5 月 19 日申请；六个季按顺序抽：CSP 无角 → CSP 早季弓猎 → Black Hills → 草原 → 弓猎 → CSP 枪猎；每人一年只能有 1 张马鹿执照；组队最多 2 人",
+        "firstRoundZh": "土地主池 50% → **10 分以上池 30%** → 2 分以上池 15% → 0 分以上池 5%（每池加上前面剩下的，没中的人带到下一个池），池内立方加权；Custer State Park 没有土地主池：15 分以上 34% → 10 分以上 33% → 0 分以上 33%",
+        "splitZh": "2026 年 Black Hills H1A 任意马鹿：土地主池 40 张只用了 3 张，10 分以上池 61 张 / 425 人，2 分以上池 12 张 / 1,098 人，0 分以上池 4 张 / 1,369 人——这个单元要 10 分以上才有像样的机会",
+        "nonresidentZh": "**只限居民**（ARSD 41:06:01:15(1)）",
+        "resetZh": "没中**自动得 1 分、免费**；用积分抽中 Black Hills、草原、弓猎、CSP 无角马鹿后 9 年不能再报同一季；CSP 枪猎和早季弓猎终身一次"
+      },
+      {
+        "speciesZh": "大角羊（和已关闭的山羊）",
+        "speciesIds": [
+          "rocky-mountain-bighorn-sheep",
+          "mountain-goat"
+        ],
+        "choices": "和马鹿同期申请（2026 年 4 月 15 日–5 月 19 日）；Black Hills 和 Custer State Park 两个季；不接受组队",
+        "firstRoundZh": "按积分分池、池内立方加权（GFP 统计表有 Black Hills Bighorn Sheep、Custer Bighorn Sheep 两个季）",
+        "splitZh": "2026 年 BH2 3 张、BH4 2 张、Custer State Park 2 张；另有 1 张拍卖执照",
+        "nonresidentZh": "**只限居民**（拍卖执照除外）；**山羊**规则仍在，但「No licenses may be issued in Unit BMG-BG1」，最后一次抽签是 2022 年",
+        "resetZh": "没中自动得 1 分；**终身一次**（「All bighorn sheep seasons and units are considered a once-in-a-lifetime opportunity」）"
+      },
+      {
+        "speciesZh": "Custer State Park 野牛（战利品 / 非战利品）",
+        "speciesIds": [
+          "bison"
+        ],
+        "choices": "每季一份申请，2026 年 8 月 6 日截止；不接受组队",
+        "firstRoundZh": "按 ARSD 41:06:01:10 的积分办法（同上，池内立方加权）；GFP 页面写「Any leftovers after the first draw will be available in a second draw to all applicants」",
+        "splitZh": "战利品最多 15 张、非战利品最多 30 张（GFP 页面列的张数前后不一致：战利品 7 + 4 张 / 8 张，非战利品 15 + 10 张 / 13 张）",
+        "nonresidentZh": "居民和非居民都能报，**第一轮至少 60% 给居民**（ARSD 41:06:42:02、41:06:60:02），其余居民和非居民一起抽",
+        "resetZh": "没中且买了分才得分（GFP 页写非居民 $10）"
+      },
+      {
+        "speciesZh": "非居民水禽（00A、00B、00V、00X、00Y、00Z）",
+        "speciesIds": [
+          "ducks",
+          "geese",
+          "snow-goose",
+          "rosss-goose",
+          "brant",
+          "american-coot"
+        ],
+        "choices": "每人一份申请、一个单元；2026 年第一轮 5 月 19 日–6 月 8 日，第二轮 6 月 23 日–7 月 14 日，8 月 3 日起剩余执照先到先得到 2027 年 2 月 15 日",
+        "firstRoundZh": "非居民 2 分以上池 → 1 分池 → 0 分池，池内立方加权",
+        "splitZh": "2026 年 00A（整季、东南五县）250 张：2 分 6 人、1 分 69 人全中，0 分 260 人中 175 个；00B 3,950 张最好抽",
+        "nonresidentZh": "**只给非居民**，一年 4,200 张（ARSD 41:06:16:11）；11 月 1 日前每人只能有 1 张，10 月 31 日后没卖完的不限张数",
+        "resetZh": "没中可买分（$20）；中签清零；8 月 1 日前退执照积分恢复"
+      },
+      {
+        "speciesZh": "小天鹅",
+        "speciesIds": [
+          "tundra-swan"
+        ],
+        "choices": "每人一份申请（2026 年 6 月 17 日–7 月 1 日）",
+        "firstRoundZh": "按积分分池、池内立方加权；居民和非居民同一次抽签",
+        "splitZh": "最多 1,300 张",
+        "nonresidentZh": "**非居民最多 200 张**（ARSD 41:06:16:09.01）；非居民还要非居民水禽执照",
+        "resetZh": "买分 $5 / $20；不适用土地主优先"
+      },
+      {
+        "speciesZh": "免费准入许可（弓猎鹿 / 叉角羚 / 火鸡准入许可、美洲狮带犬许可）",
+        "speciesIds": [
+          "mule-deer",
+          "whitetail-deer",
+          "pronghorn",
+          "wild-turkey",
+          "mountain-lion"
+        ],
+        "choices": "例如 35L、27L、Good Earth 州立公园、Adams Homestead 的弓猎准入许可，美洲狮 Black Hills 带犬许可（2027 季 5 段 × 3 个，2026 年 11 月 5 日–12 月 3 日申请）",
+        "firstRoundZh": "按积分加权随机",
+        "splitZh": "名额很少（例如 Good Earth 春季火鸡弓猎 5 个）",
+        "nonresidentZh": "多数只给已有相应执照的人；美洲狮只限居民",
+        "resetZh": "「Preference points for access permits can only be obtained by applying and being unsuccessful」——没中自动得分、免费"
+      }
+    ],
+    "keyPointsZh": [
+      "**积分是立方加权、按分数分池**：机会 = （积分 + 1）³，但先抽 2 分以上池（几乎所有执照都先给它），再 1 分、再 0 分；马鹿另有 10 分以上池。只用在第一轮第一志愿。",
+      "**分要自己买**：鹿、叉角羚、火鸡、小天鹅、非居民水禽没中不会自动给分，要勾选买分（居民 $5 / 非居民 $20，每季每年 1 分，9 月 15 日–12 月 15 日也能补买）；马鹿、大角羊没中自动得分。买的分不过期。",
+      "**非居民名额另加、最多 8%**：West River 鹿、Black Hills 鹿、保护区鹿、叉角羚、西部春季火鸡、Black Hills 秋季火鸡；在同一次抽签里有自己的分池。热门的 West River 任意鹿非居民要 5 分以上。",
+      "**非居民鹿的现实路线**：只限私人土地的弓猎任意公鹿直接买、不限量（$375，要自己找土地主许可）；公共 + 私人土地弓猎 2,200 张抽签；West River 特别公鹿（只限私人土地）非居民 1,000 张、$650。",
+      "**只限居民**：马鹿、大角羊、山羊、美洲狮、水獭和 Custer State Park 的鹿 / 马鹿 / 叉角羚 / 火鸡；野牛非居民也能报。",
+      "**非居民打鸟**：雉鸡等小型猎物买非居民小型猎物执照（$142，两段各 5 天）；**10 月 10–12 日居民专属雉鸡季**期间非居民不能在公共土地（含 Walk-In、CREP）打雉鸡；水禽只能抽签（4,200 张，6 月初截止）。",
+      "**Walk-In Areas 超过 140 万英亩**：GFP 租的私人土地，不用再问土地主，只能步行；夜猎、诱捕、钓鱼要土地主许可。其他私人土地一律要许可（Black Hills 防火区南部除外）。",
+      "**2027 年申请日期大多还没公布**（只有美洲狮）；2026 年的顺序：春季火鸡 2 月中、马鹿 / 大角羊 5 月 19 日、非居民水禽 6 月 8 日、综合鹿 6 月 23 日、叉角羚 7 月 7 日、秋季火鸡 9 月 2 日。"
+    ]
+  },
+  "deadlines": [
+    {
+      "id": "sd-2027-lion-season-open",
+      "titleZh": "2027 美洲狮季开始（Black Hills 防火区）",
+      "date": "2026-12-26",
+      "speciesIds": [
+        "mountain-lion"
+      ],
+      "noteZh": "只限居民。Black Hills 防火区 2026 年 12 月 26 日–2027 年 4 月 30 日（达到 60 只或 40 只母狮提前关闭）；防火区以外 2026 年 12 月 26 日–2027 年 12 月 25 日。2027 年执照 2026 年 12 月 1 日起卖、不限量；带犬准入许可已于 12 月 3 日截止。",
+      "url": "https://gfp.sd.gov/userdocs/docs/mountainlion.pdf"
+    },
+    {
+      "id": "sd-2027-deer-archery-close",
+      "titleZh": "鹿弓猎、前装枪鹿、青少年 / 指导 / 学徒鹿季结束",
+      "date": "2027-01-01",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer"
+      ],
+      "noteZh": "弓猎 2026 年 9 月 1 日–2027 年 1 月 1 日（ARSD 41:06:22:01 和非居民弓猎鹿申请表；手册末尾的季节总表印的是 1 月 17 日，以规则为准）；前装枪 12 月 1 日–1 月 1 日；青少年 / 指导 / 学徒 9 月 12 日–1 月 1 日。",
+      "url": "https://gfp.sd.gov/userdocs/docs/nonresident-archery-deer-app.pdf"
+    },
+    {
+      "id": "sd-2027-swan-close",
+      "titleZh": "小天鹅、浅色雁季结束",
+      "date": "2027-01-08",
+      "speciesIds": [
+        "tundra-swan",
+        "snow-goose",
+        "rosss-goose"
+      ],
+      "noteZh": "小天鹅 10 月 3 日–1 月 8 日（抽签）；秋季浅色雁 9 月 26 日–1 月 8 日。",
+      "url": "https://gfp.sd.gov/userdocs/docs/nonresidentwaterfowl_.pdf"
+    },
+    {
+      "id": "sd-2027-trophy-bison-close",
+      "titleZh": "Custer State Park 战利品野牛季结束",
+      "date": "2027-01-15",
+      "speciesIds": [
+        "bison"
+      ],
+      "noteZh": "「open for sixty-one days, beginning on the third Monday in November」：2026 年 11 月 16 日–2027 年 1 月 15 日，每人连续 2 天，由公园人员陪同。",
+      "url": "https://sdlegislature.gov/Rules/Administrative/41:06"
+    },
+    {
+      "id": "sd-2027-license-year-end",
+      "titleZh": "2026 年执照到期；雉鸡、高地鸟、秋季火鸡、水貂和鼬季结束",
+      "date": "2027-01-31",
+      "speciesIds": [
+        "ring-necked-pheasant",
+        "gray-partridge",
+        "chukar",
+        "bobwhite-quail",
+        "sharp-tailed-grouse",
+        "greater-prairie-chicken",
+        "ruffed-grouse",
+        "wild-turkey",
+        "mink",
+        "weasel",
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "skunk",
+        "raccoon",
+        "american-badger",
+        "opossum",
+        "jackrabbit",
+        "prairie-dog",
+        "ground-squirrel",
+        "groundhog",
+        "porcupine",
+        "american-crow"
+      ],
+      "noteZh": "2026 年执照（含栖息地印花）有效到 2027 年 1 月 31 日，2027 年执照 2026 年 12 月 15 日起已开卖。雉鸡 10 月 17 日–1 月 31 日；松鸡类、山鹑 9 月 19 日–1 月 31 日；秋季火鸡 11 月 1 日–1 月 31 日；水貂和鼬 11 月 1 日–1 月 31 日（非居民 12 月 1 日起、只能诱捕）。大型猎物执照兼打有害动物到 1 月 31 日。",
+      "url": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf"
+    },
+    {
+      "id": "sd-2027-bobcat-close",
+      "titleZh": "短尾猫季结束；非居民水禽剩余执照停售",
+      "date": "2027-02-15",
+      "speciesIds": [
+        "bobcat",
+        "ducks",
+        "geese",
+        "snow-goose",
+        "rosss-goose",
+        "brant",
+        "american-coot"
+      ],
+      "noteZh": "短尾猫 12 月 26 日–2 月 15 日（非居民 1 月 9 日起），5 天内整只送检。加拿大雁 2 区到 2 月 14 日；非居民水禽剩余执照卖到 2 月 15 日上午 8 点。",
+      "url": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf"
+    },
+    {
+      "id": "sd-2027-nr-furbearer-close",
+      "titleZh": "非居民浣熊、河狸、麝鼠截止",
+      "date": "2027-03-15",
+      "speciesIds": [
+        "raccoon",
+        "beaver",
+        "muskrat"
+      ],
+      "noteZh": "非居民（须有非居民毛皮动物执照）只能在 2026 年 12 月 1 日–2027 年 3 月 15 日取浣熊、河狸、麝鼠（ARSD 41:08:01:12）。居民浣熊、河狸全年。",
+      "url": "https://sdlegislature.gov/Rules/Administrative/41:08:01"
+    },
+    {
+      "id": "sd-2027-rabbit-squirrel-close",
+      "titleZh": "棉尾兔、树松鼠季结束",
+      "date": "2027-03-31",
+      "speciesIds": [
+        "cottontail-rabbit",
+        "tree-squirrel"
+      ],
+      "noteZh": "9 月 1 日–3 月 31 日，棉尾兔每日 10 只、树松鼠每日 5 只。",
+      "url": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf"
+    },
+    {
+      "id": "sd-2027-lion-bh-close",
+      "titleZh": "Black Hills 美洲狮季结束；Custer State Park 郊狼季结束",
+      "date": "2027-04-30",
+      "speciesIds": [
+        "mountain-lion",
+        "coyote",
+        "muskrat"
+      ],
+      "noteZh": "Black Hills 防火区美洲狮季到 4 月 30 日（达到限额提前关）；Custer State Park 郊狼 11 月 1 日–4 月 30 日；Black Hills 和 East River 麝鼠 11 月 1 日–4 月 30 日。",
+      "url": "https://gfp.sd.gov/userdocs/docs/mountainlion.pdf"
+    },
+    {
+      "id": "sd-2026-pref-point-purchase",
+      "titleZh": "2026 年只买优先积分截止（已过）",
+      "date": "2026-12-15",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer",
+        "pronghorn",
+        "wild-turkey",
+        "tundra-swan",
+        "ducks",
+        "geese",
+        "snow-goose",
+        "rosss-goose",
+        "brant",
+        "american-coot"
+      ],
+      "noteZh": "「Preference points will be available for purchase September 15-December 15」——当年第一轮第一志愿没中的季可补买 1 分（居民 $5 / 非居民 $20）。",
+      "url": "https://gfp.sd.gov/preference-points/"
+    },
+    {
+      "id": "sd-2026-lion-access-permit",
+      "titleZh": "2027 季美洲狮带犬准入许可申请截止（已过）",
+      "date": "2026-12-03",
+      "speciesIds": [
+        "mountain-lion"
+      ],
+      "noteZh": "只限居民；2026 年 11 月 5 日–12 月 3 日上午 8 点申请，12 月 4 日出结果；5 段 × 每段 3 个许可（12 月 26 日–4 月 9 日）。",
+      "url": "https://gfp.sd.gov/userdocs/docs/mountainlion.pdf"
+    },
+    {
+      "id": "sd-2026-spring-turkey",
+      "titleZh": "2026 春季火鸡第一轮截止（已过）",
+      "date": "2026-02-11",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "草原单元、非居民 Black Hills、Custer State Park 都是 1 月 14 日–2 月 11 日上午 8 点；第二轮 2 月 18 日–3 月 4 日，第三轮 3 月 10–24 日，3 月 26 日起剩余执照。2027 年日期未公布。",
+      "url": "https://gfp.sd.gov/userdocs/docs/2026springturkey-prairie-app.pdf"
+    },
+    {
+      "id": "sd-2026-special-buck",
+      "titleZh": "2026 特别公鹿第一轮截止（已过）",
+      "date": "2026-04-14",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer"
+      ],
+      "noteZh": "3 月 11 日–4 月 14 日；West River 第二轮 4 月 16 日–5 月 14 日。2027 年日期未公布。",
+      "url": "https://gfp.sd.gov/userdocs/docs/2026specialbuck-app.pdf"
+    },
+    {
+      "id": "sd-2026-elk-sheep",
+      "titleZh": "2026 马鹿、大角羊抽签截止（已过）",
+      "date": "2026-05-19",
+      "speciesIds": [
+        "elk",
+        "rocky-mountain-bighorn-sheep"
+      ],
+      "noteZh": "只限居民；4 月 15 日–5 月 19 日上午 8 点，5 月 27 日出结果；马鹿第二轮 5 月 28 日–6 月 11 日。2027 年日期未公布。",
+      "url": "https://gfp.sd.gov/userdocs/docs/2026elk.pdf"
+    },
+    {
+      "id": "sd-2026-nr-waterfowl",
+      "titleZh": "2026 非居民水禽第一轮截止（已过）",
+      "date": "2026-06-08",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "snow-goose",
+        "rosss-goose",
+        "brant",
+        "american-coot"
+      ],
+      "noteZh": "5 月 19 日–6 月 8 日上午 8 点（GFP Key Dates 页写 5 月 26 日开始），6 月 10 日出结果；第二轮 6 月 23 日–7 月 14 日；8 月 3 日起剩余执照先到先得。2027 年日期未公布。",
+      "url": "https://gfp.sd.gov/userdocs/docs/nonresidentwaterfowl_.pdf"
+    },
+    {
+      "id": "sd-2026-nr-archery-deer",
+      "titleZh": "2026 非居民弓猎鹿（公共 + 私人土地）截止（已过）",
+      "date": "2026-06-09",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer"
+      ],
+      "noteZh": "ADNP-ST1，2,200 张；5 月 13 日–6 月 9 日。只限私人土地的 ADN-ST1 6 月 10 日起直接买。2027 年日期未公布。",
+      "url": "https://gfp.sd.gov/userdocs/docs/nonresident-archery-deer-app.pdf"
+    },
+    {
+      "id": "sd-2026-deer",
+      "titleZh": "2026 综合鹿抽签第一轮截止（已过）",
+      "date": "2026-06-23",
+      "speciesIds": [
+        "mule-deer",
+        "whitetail-deer"
+      ],
+      "noteZh": "West River、East River、Black Hills、Custer State Park、前装枪、保护区鹿；5 月 27 日–6 月 23 日上午 8 点，7 月 2 日出结果。第 2 轮 7 月 22 日、第 3 轮 8 月 12 日、第 4 轮 9 月 1 日截止。2027 年日期未公布。",
+      "url": "https://gfp.sd.gov/userdocs/docs/combined-deer-app.pdf"
+    },
+    {
+      "id": "sd-2026-tundra-swan",
+      "titleZh": "2026 小天鹅抽签截止（已过）",
+      "date": "2026-07-01",
+      "speciesIds": [
+        "tundra-swan"
+      ],
+      "noteZh": "6 月 17 日–7 月 1 日（GFP Key Dates）；最多 1,300 张，非居民最多 200 张。",
+      "url": "https://gfp.sd.gov/events/keydates/"
+    },
+    {
+      "id": "sd-2026-antelope",
+      "titleZh": "2026 叉角羚抽签截止（已过）",
+      "date": "2026-07-07",
+      "speciesIds": [
+        "pronghorn"
+      ],
+      "noteZh": "枪猎、特别叉角羚、Custer State Park、非居民弓猎（公共 + 私人）都是 6 月 16 日–7 月 7 日；枪猎第二轮 7 月 9–23 日。2027 年日期未公布。",
+      "url": "https://gfp.sd.gov/userdocs/docs/firearmsantelope.pdf"
+    },
+    {
+      "id": "sd-2026-bison",
+      "titleZh": "2026 Custer State Park 野牛抽签截止（已过）",
+      "date": "2026-08-06",
+      "speciesIds": [
+        "bison"
+      ],
+      "noteZh": "战利品和非战利品；居民和非居民都能报（GFP 野牛页：「Deadline: August 6, 8 a.m. Central Time」）。",
+      "url": "https://gfp.sd.gov/trophy-buffalo/"
+    },
+    {
+      "id": "sd-2026-fall-turkey",
+      "titleZh": "2026 秋季火鸡第一轮截止（已过）",
+      "date": "2026-09-02",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "8 月 11 日–9 月 2 日；第二轮 9 月 11–22 日，第三轮 9 月 29 日–10 月 13 日，10 月 15 日起剩余执照。2027 年日期未公布。",
+      "url": "https://gfp.sd.gov/userdocs/docs/fallturkey-app.pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "nonresident-draw",
+      "essential": true,
+      "titleZh": "非居民在南达科他能打什么、怎么拿执照",
+      "summaryZh": "马鹿、大角羊、山羊、美洲狮和 Custer State Park 的鹿、马鹿、叉角羚、火鸡只限居民；非居民鹿、叉角羚、火鸡的名额另加、最多 8%；弓猎鹿和叉角羚（只限私人土地）直接买；水禽只能抽签。",
+      "bodyZh": "- **只限居民**：马鹿（ARSD 41:06:01:15：「Only a resident of the state may apply for a license」）、大角羊和山羊（「any resident who has not been previously issued a … license in this state」）、美洲狮（「Only a resident may apply for a mountain lion hunting license」）、水獭，以及 Custer State Park 的鹿、马鹿、叉角羚、大角羊、春季火鸡。手册：「All elk, bighorn sheep, mountain lion, mountain goat and Custer State Park seasons are resident only」（但 GFP 野牛页和 ARSD 都允许非居民报 Custer State Park 野牛）。\n- **鹿枪猎**：非居民第一轮最多报 West River、Black Hills、保护区三个季中的 2 个；名额是另加的，ARSD 41:06:01:14：「may not exceed eight percent of the licenses established in each unit」。East River、前装枪、Custer State Park 鹿：「Nonresidents may not apply」，第四轮后剩下的才能先到先得。\n- **弓猎鹿**：只限私人土地的任意公鹿（ADN-ST1）**直接买、不限量**（$375）；公共 + 私人土地任意公鹿（ADNP-ST1）2,200 张抽签；无角白尾鹿 $100 直接买；每人最多 2 张。持 ADNP 执照可再抽 35L、27L 等准入许可。\n- **特别公鹿**：West River 非居民 1,000 张（$650），只限私人土地、要填土地主姓名电话。\n- **叉角羚**：枪猎非居民名额另加（每单元 1–7 张）；弓猎只限私人土地的直接买，公共 + 私人 450 张抽签。\n- **火鸡**：春季草原只能报密苏里河以西的单元；Black Hills 春季非居民抽签（最多 2,225 张，居民不限量直接买）；弓猎春季火鸡不限量直接买；秋季只在西部单元和 Black Hills 有非居民名额。\n- **鸟类**：小型猎物执照两段各 5 天（$142）；水禽只能抽签（4,200 张），见「非居民水禽执照」。\n- **其他途径**：Hunt for Habitat 抽奖（ARSD 41:06:62：最多 10 张大型猎物执照，「Both residents and nonresidents are eligible」，可无限次报名、不得积分）；大角羊有 1 张拍卖执照，马鹿有 1 张非营利组织抽奖执照。",
+      "url": "https://gfp.sd.gov/nonresident-license-information/"
+    },
+    {
+      "id": "application-dates",
+      "titleZh": "抽签申请时间（2027 年大多未公布）",
+      "summaryZh": "2027 年只公布了美洲狮；2026 年的顺序是春季火鸡（2 月 11 日）→ 特别公鹿（4 月 14 日）→ 马鹿 / 大角羊（5 月 19 日）→ 非居民水禽（6 月 8 日）→ 非居民弓猎鹿（6 月 9 日）→ 综合鹿（6 月 23 日）→ 小天鹅（7 月 1 日）→ 叉角羚（7 月 7 日）→ 野牛（8 月 6 日）→ 秋季火鸡（9 月 2 日）。",
+      "bodyZh": "- 全部网上申请，「All applications close at 8 a.m. Central Time on date of deadline」；抽中才扣执照费（马鹿、大角羊每季 $10 申请费不退）。\n- **2027 年**（2026-12-19 查）：只有美洲狮申请表已公布（带犬准入许可 2026 年 11 月 5 日–12 月 3 日，执照 2026 年 12 月 1 日–2027 年 12 月 25 日）。其余要等 GFP 发 2027 年申请表，通常和 2026 年同一时段。\n- **2026 年**（申请表日期）：春季火鸡 1 月 14 日–2 月 11 日（第 2 轮 2 月 18 日–3 月 4 日，第 3 轮 3 月 10–24 日）；特别公鹿 3 月 11 日–4 月 14 日；马鹿土地主优先 3 月 12 日–4 月 2 日；马鹿和大角羊 4 月 15 日–5 月 19 日；非居民弓猎鹿 5 月 13 日–6 月 9 日；非居民水禽 5 月 19 日–6 月 8 日（第 2 轮 6 月 23 日–7 月 14 日）；综合鹿 5 月 27 日–6 月 23 日（第 2 轮 7 月 8–22 日，第 3 轮 7 月 29 日–8 月 12 日，第 4 轮 8 月 18 日–9 月 1 日，9 月 9 日起剩余执照）；小天鹅 6 月 17 日–7 月 1 日；叉角羚 6 月 16 日–7 月 7 日；野牛 8 月 6 日截止；秋季火鸡 8 月 11 日–9 月 2 日。\n- GFP「Key Dates」页列的部分开始日期和申请表不同（非居民水禽 5 月 26 日、马鹿 / 大角羊 4 月 22 日、非居民弓猎鹿 5 月 20 日、秋季火鸡 8 月 18 日），截止日一样。\n- **只买积分**：9 月 15 日–12 月 15 日。",
+      "url": "https://gfp.sd.gov/events/keydates/"
+    },
+    {
+      "id": "nr-waterfowl",
+      "essential": true,
+      "titleZh": "非居民水禽执照（抽签，六个单元）",
+      "summaryZh": "非居民打鸭雁只能抽签：一年 4,200 张，00B（大部分州）两段各 5 天、00A（东南五县）整季、四个 3 天单元（三个只限私人土地）；11 月 1 日前每人 1 张，之后剩余不限。",
+      "bodyZh": "- ARSD 41:06:16:11：「four thousand two hundred special nonresident waterfowl licenses」。2026 年：**00A**（Bon Homme、Charles Mix、Clay、Union、Yankton）250 张，整季，$145；**00B**（其余县，不含 00A）3,950 张，两段各 5 天，$145；3 天执照 $106：**00V**（Brown、Campbell、Edmunds、Faulk、McPherson、Walworth）550 张、**00X**（Hughes、Lyman、Potter、Stanley、Sully）750 张、**00Z**（其余县）300 张，**只限私人土地**（「not valid on private property leased by GFP for public hunting or on public highways or other rights-of-way」），**00Y**（Clark、Codington、Day、Deuel、Grant、Hamlin、Marshall、Roberts、Spink）500 张，公共和私人土地。\n- 「Licensed waterfowl hunters may only hunt within the unit designated on their license」；限天数的执照打猎前要定开始日期，开始前可改。\n- 一人一份申请、一个单元；有优先积分（非居民 2 分以上 / 1 分 / 0 分池，立方加权）。2026 年 00A：2 分、1 分全中，0 分 260 人中 175 个。第二轮后、8 月 3 日起剩余执照先到先得；「a person may purchase only one nonresident waterfowl license for the fall-winter general waterfowl season each year. If nonresident waterfowl licenses remain unsold after October 31, an unlimited number … first-come, first-served」（ARSD 41:06:16:11.01）。\n- 还要：州候鸟证书（$5，选传统或三鸭限额）、联邦候鸟印花（16 岁以上）、栖息地印花。\n- 不用抽的：早季加拿大雁（$51，9 月 1–30 日，只在 1 区）、春季光雁保护令（$61）、青少年水禽周末（9 月 12–13 日，$5，100 张）、现役军人 3 天执照（只限私人土地）。\n- 非居民水禽执照也能打郊狼、狐、臭鼬、草原犬鼠、负鼠等不受保护物种到 1 月 31 日。",
+      "url": "https://gfp.sd.gov/userdocs/docs/nonresidentwaterfowl_.pdf"
+    },
+    {
+      "id": "nr-small-game",
+      "essential": true,
+      "titleZh": "非居民小型猎物执照和居民专属雉鸡季",
+      "summaryZh": "非居民打雉鸡等买小型猎物执照（$142，两段各连续 5 天，可买多张）；10 月 10–12 日的居民专属雉鸡季非居民不能在公共土地（含 Walk-In、CREP）打雉鸡。",
+      "bodyZh": "- 「The Small Game License, Youth Small Game License, and Mentored Small Game License is valid for two periods of five consecutive days. Starting dates must be chosen for BOTH periods when the license is purchased」；开始前可在网上或代售点改日期（代售点最多收 $8）；「Nonresidents may buy more than one Small Game License」。\n- 含：雉鸡、松鸡类、灰山鹑、鹌鹑、沙丘鹤、棉尾兔、树松鼠，有害动物执照的物种，注册狩猎场（到 1 月 31 日）。哀鸽、沙锥也用它（另须候鸟证书）。\n- **2026 年雉鸡**：常规季 10 月 17 日–2027 年 1 月 31 日，上午 10 点（中部时间）开枪，每日 3 只公鸡、持有 15 只；青少年季 9 月 26 日–10 月 4 日（居民和非居民青少年）；**居民专属季 10 月 10–12 日只在公共土地**（含 Walk-In Areas、CREP、WPA、国家草原、州学校土地等，持有 9 只）。\n- 12–17 岁非居民青少年小型猎物 $10、16 岁以下指导执照 $10，也是两段 5 天。",
+      "url": "https://gfp.sd.gov/nonresident-license-information/"
+    },
+    {
+      "id": "access-walk-in",
+      "essential": true,
+      "titleZh": "Walk-In Areas、CREP、CHAP 和公共土地",
+      "summaryZh": "南达科他约 80% 是私人土地；GFP 租的 Walk-In Areas（超过 140 万英亩）不用再问土地主、只能步行；CREP 全年开放；CHAP 要登记。公共土地有 GPA、WPA、国家森林和草原、BLM、州学校土地。",
+      "bodyZh": "- **Walk-In Areas（WIA）**：GFP 租来对公众开放的私人农牧场，「No permission is needed to hunt WIAs and driving is prohibited on WIAs except on designated trails marked with signs」；超过 140 万英亩。钓鱼、夜猎、诱捕要土地主许可；打水禽要无毒弹；GFP 租赁地上不能设诱饵点；捡鹿角要许可。\n- **CREP**（James River 和 Big Sioux 流域）：「Open year round to public hunting and fishing access」；诱捕和夜猎要许可。\n- **CHAP**：土地主控制每天人数、物种、季节和方法，要填登记单投进检查箱、自己留半张。**EHAP**（马鹿）要直接联系土地主。另有 Cooperative Management Areas 和 Lower Oahe 水禽通道地。\n- **公共土地**：GPA 约 730 处、28.1 万多英亩；联邦 WPA 1,000 处、约 15 万英亩；USFS 超过 200 万英亩（Black Hills 和 Custer 国家森林，Buffalo Gap、Fort Pierre、Grand River 国家草原）；BLM 27.4 万英亩；州学校和公共土地 75 万多英亩（要合法进入，不能穿越私人土地，不能在未收割的庄稼里打，不能开车离开道路）。在 GPA、WIA、CREP、CHAP 和联邦土地上电动自行车不能离开道路。\n- **地图**：GFP Public Hunting Atlas（互动地图，每年 8 月初出纸本）。\n- **居民专属雉鸡季**（10 月 10–12 日）公共土地只给居民。",
+      "url": "https://gfp.sd.gov/hunting-areas/"
+    },
+    {
+      "id": "private-land-road",
+      "titleZh": "私人土地许可、擅入和道路用地",
+      "summaryZh": "进私人土地打猎或诱捕必须有土地主或承租人许可（Black Hills 防火区 I-90 以南、SD 79 以西除外，那里只有贴牌或被告知不行才不能进）；非州际公路的道路用地可步行打小型猎物和水禽，但有很多限制。",
+      "bodyZh": "- 「No person may hunt or trap any species of game, including unprotected species, on private land without permission from the owner or lessee except in that part of the Black Hills Fire Protection District south of Interstate 90 and west of SD Hwy 79」。擅入定罪会被吊销狩猎资格 1 年（10 年内再犯 2 年）。\n- **道路用地**（州际公路除外）：可以在路边用地内**步行**打小型猎物（哀鸽除外）和水禽，猎物须从道路用地起飞或飞过道路用地；大型猎物只有火鸡可以（霰弹枪或弓）。有人住的住宅、教堂、学校和牲畜周围 660 英尺内只有其主人（或有书面许可的人）可以开枪；车要尽量靠右停，离车 50 码内开枪要关所有车门并熄火。从道路用地飞进联邦保护区或部落土地上空的鸟不能打。掉进私人土地的猎物可以不带枪步行去捡。雉鸡青少年季、居民专属季和哀鸽有额外限制；铁路用地不算道路用地。\n- 不能用车追赶、拦截大型猎物、小型猎物和候鸟；不能用无人机协助猎取或找回猎物——唯一例外是在私人土地上、经土地主许可、9–11 月以外用无人机找有害动物。\n- **保留地**：州执照在保留地内的私有（deeded）土地有效，在部落信托土地上无效（「State licenses are not valid on tribal trust lands, unless authorized by the tribal council」），要问各部落。",
+      "url": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf"
+    },
+    {
+      "id": "once-in-a-lifetime",
+      "titleZh": "终身一次和 9 年等待",
+      "summaryZh": "大角羊、山羊终身一次；Custer State Park 马鹿（枪猎、早季弓猎）终身一次；用积分抽中 Black Hills / 草原 / 弓猎马鹿后 9 年不能再报；Custer State Park 能打公鹿的鹿执照和叉角羚 9 年等待。",
+      "bodyZh": "- **大角羊**：「All bighorn sheep seasons and units are considered a once-in-a-lifetime opportunity」；**山羊**同样只给「any resident who has not been previously issued a mountain goat license in this state」（但目前不发执照）。\n- **马鹿**：ARSD 41:06:01:15(2)：用积分在第一或第二轮抽中某个马鹿季的人「may not apply for a license under this chapter for the next nine years」；Custer State Park 枪猎和早季弓猎马鹿拿过就不能再报（ARSD 41:06:07:02）。每人每年只能有 1 张马鹿执照。\n- **Custer State Park**：拿过能打公鹿的 CSP 鹿执照 9 年内不能再报（无角白尾鹿年年可报）；CSP 叉角羚抽中后 9 年不能再报。\n- **野牛、美洲狮**：没有终身限制；美洲狮每季 1 只。",
+      "url": "https://sdlegislature.gov/Rules/Administrative/41:06:01"
+    },
+    {
+      "id": "landowner-preference",
+      "titleZh": "土地主优先和土地主执照",
+      "summaryZh": "有资格的居民土地主在鹿、叉角羚、火鸡第一轮第一志愿先分走居民执照的 50%；非居民土地主没有优先，但能买 West River 鹿和枪猎叉角羚的「只在自己土地」执照。",
+      "bodyZh": "- 「One-half of the resident licenses are set aside for the first choice in the first drawing for residents who qualify for landowner preference in select seasons」：Black Hills、West River、East River 鹿（不含特别公鹿），叉角羚（不含特别叉角羚），春秋季火鸡；马鹿另有 50% 土地主池。\n- 条件：在第一志愿单元「operate at least 160 acres of private land」（马鹿 240 英亩、且上个申请期以来至少 500 个马鹿使用日）。小天鹅、大角羊、35L / 27L 等公共土地单元不适用。\n- 「Nonresident landowners do not qualify for landowner preference but may qualify for some deer season landowner-own-land licenses」：West River 鹿和枪猎叉角羚直接买，East River 鹿要抽签（2026 年 9 月 10–24 日）。\n- 土地主池没用完的执照转到 2 分以上池（2026 年 Black Hills H1A 任意马鹿土地主池 40 张只用了 3 张）。",
+      "url": "https://gfp.sd.gov/images/Licensing/Landowner%20Preference%20Reference.pdf"
+    },
+    {
+      "id": "hunter-education",
+      "titleZh": "猎人教育（HuntSAFE）、最低年龄和指导狩猎",
+      "summaryZh": "12–15 岁必须有 HuntSAFE 证书（16 岁以下要参加现场课）；16 岁以上不强制；非居民 16 岁以下要填猎人教育证号或以前的狩猎执照。大型猎物最低 12 岁（年底前满 12 岁），指导执照例外。",
+      "bodyZh": "- 「The HuntSAFE certification is required for persons age 12 through 15」；16 岁以上可以只上网课，16 岁以下网课后还要参加现场 Field Day。不要求弓猎教育。\n- 非居民 16 岁以下申请时要提供「the certificate number from their hunter safety card, or a current or previous hunting license issued to them from any state」。\n- 最低年龄：春季火鸡 12 岁，其他大型猎物当年 12 月 31 日前满 12 岁；生日在 9 月 1 日–12 月 31 日的可从 9 月 1 日起打。\n- **指导狩猎（Mentored）**：15 岁以下、居民和非居民都可以，由不带枪、已完成猎人教育的成年人（18 岁以上）在一臂距离内陪同；每个物种每年 1 张；指导鹿限一头无角鹿或无角白尾鹿。**青少年鹿**（12–17 岁，居民和非居民）同样只限无角。**学徒鹿**只限居民（18 岁以上、10 年内没有过鹿执照）。",
+      "url": "https://gfp.sd.gov/hunter-education/"
+    },
+    {
+      "id": "residency",
+      "titleZh": "居民资格",
+      "summaryZh": "申请前在南达科他连续住满 90 天、不在别处声称居民身份，并已把驾照和车辆登记转到南达科他。",
+      "bodyZh": "- 「Have a domicile within this state for at least 90 consecutive days immediately preceding the date of application for, purchasing, or attempting to purchase any hunting, fishing, or trapping license」，不在别的州或国家声称居民身份或享受居民狩猎权，且「Prior to any application for any license, transfer to SD the person's driver's license and motor vehicle registrations」。只有邮寄地址、房产、生意或工作不足以证明居民身份。\n- 买居民执照要有南达科他驾照或州身份证。\n- 居民身份终止：买了别州的居民狩猎 / 钓鱼执照、在别处登记投票、拿别州驾照、搬走，或「Resides in any other state, territory, or country for an aggregate of 180 or more days in a calendar year」。\n- 例外：在外服役、上大学、驻扎在南达科他的现役军人及配偶、全日制学生（住满 30 天）等。",
+      "url": "https://gfp.sd.gov/images/Licensing/Residency%20and%20Age%20Requirements%20Reference.pdf"
+    },
+    {
+      "id": "hunter-orange",
+      "titleZh": "橙色或粉色衣物",
+      "summaryZh": "用枪打大型猎物（火鸡、美洲狮除外）必须穿至少一件荧光橙或荧光粉的上身外衣。",
+      "bodyZh": "- 「Any person hunting any big game animal, except turkey or mountain lion, with a firearm shall wear in a visible manner one or more fluorescent orange or fluorescent pink exterior garments. The exterior garment shall be a hat, cap, shirt, jacket, vest, coverall, or poncho worn above the waist.」\n- 青少年雉鸡季建议所有人穿橙色或粉色。",
+      "url": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf"
+    },
+    {
+      "id": "tagging",
+      "titleZh": "标签、运输和检查",
+      "summaryZh": "大型猎物的锁扣标签要签名、剪掉月日，在把猎物拖到路边、营地或装车前绑好；大角羊、美洲狮 24 小时内送检，短尾猫和水獭也要送检。",
+      "bodyZh": "- 「The tag you receive with your license must be signed, dated, and securely attached to the big game animal at the time it is brought to a road or into any hunting camp, farmyard, or residence or before it is placed in or on a vehicle」；有蹄类绑在后腿或角基，美洲狮、火鸡、天鹅绑在腿上。\n- 运输：须带着贴了标签的腿或角，以及头或带外生殖器的后腿；持「any deer / any elk」执照的只要带标签的腿或角。火鸡要带胡须、腿和脚（任意火鸡执照可不带胡须）。\n- **送检**：美洲狮「must be presented to a department representative within twenty-four hours of harvest」（Black Hills 防火区内到 Rapid City 办公室）；大角羊 24 小时内；短尾猫 5 天内整只送检、上标签；水獭先打电话报告再送检领 CITES 标签。\n- 大型猎物不能用电子诱鸣（美洲狮可以）；8 月 1 日–2 月 1 日和 3 月 15 日–5 月 31 日不能设诱饵点，GFP 土地和租赁地上任何时候都不能。",
+      "url": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf"
+    },
+    {
+      "id": "cwd-carcass",
+      "titleZh": "慢性消耗病（CWD）和鹿 / 马鹿胴体",
+      "summaryZh": "鹿或马鹿胴体运出收获的县，剩下的骨架等必须交垃圾处理商或许可填埋场；不能丢在公共土地或路沟。外州带进来的同样处理，路过南达科他的不受限。",
+      "bodyZh": "- 「If any portion of the deer or elk carcass is transported from the county of harvest, hunters must dispose all carcass remains with a waste management provider, if an allowable trash item, or with a permitted landfill」；加工商和标本师一律如此。\n- 「Returning carcass remains to public lands and using road ditches to dispose of carcass remains is illegal」。\n- 「Deer or elk carcasses passing through South Dakota are exempt from any carcass disposal regulations」。\n- GFP 建议把用不上的部分尽量留在收获地点隐蔽处；不能丢在路沟、未经许可的私人土地或收获地以外的公共土地。CWD 检出地区见 GFP 网站（gfp.sd.gov/chronic-wasting-disease）。",
+      "url": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf"
+    },
+    {
+      "id": "furbearers",
+      "titleZh": "毛皮动物：季节和非居民限制",
+      "summaryZh": "郊狼、狐、獾、浣熊、臭鼬、负鼠、长耳大野兔全年；短尾猫 12 月 26 日–2 月 15 日；水貂和鼬 11 月 1 日–1 月 31 日；水獭只限居民。非居民要 $325 毛皮动物执照，浣熊、河狸、麝鼠、短尾猫、水貂和鼬只能在规定时间取。",
+      "bodyZh": "- 2026-27 季：水貂、鼬 11 月 1 日–1 月 31 日；麝鼠 West River 全年、Black Hills 和 East River 11 月 1 日–4 月 30 日（4 月 1 日–8 月 31 日只有土地主等可射）；河狸全年（Black Hills 防火区关闭）；水獭 11 月 1 日–12 月 31 日、东部 32 县、每人 1 只、全州 30 只、只限居民；短尾猫 12 月 26 日–2 月 15 日（East River 和 Black Hills 每季 1 只，West River 不限）；赤狐、灰狐、獾、浣熊、臭鼬、负鼠、长耳大野兔、郊狼全年；狼关闭。\n- **非居民**（ARSD 41:08:01:12）：「a nonresident may not take any mink or weasel from February first through November thirtieth; or take any muskrat, beaver, or raccoon from March sixteenth through November thirtieth; or take any bobcat from February sixteenth through the Friday preceding the second Saturday of January」——2026-27 季即浣熊、河狸、麝鼠 12 月 1 日–3 月 15 日，短尾猫 1 月 9 日–2 月 15 日，水貂和鼬 12 月 1 日–1 月 31 日（手册：只能诱捕）。非居民诱捕任何毛皮动物、射浣熊和獾都要非居民毛皮动物执照（$325，只能申请）。\n- 居民 18 岁以下打有害动物和诱捕毛皮动物不用执照；居民在 4 月 1 日–8 月 31 日诱捕浣熊、臭鼬、獾、负鼠、长耳大野兔、狐、郊狼不用毛皮动物执照；居民土地主在自己的地上不用执照。\n- 在 WIA、CHAP、CREP 诱捕要土地主许可。",
+      "url": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf"
+    },
+    {
+      "id": "predators-night",
+      "titleZh": "有害动物和夜猎",
+      "summaryZh": "郊狼、狐、臭鼬、草原犬鼠、长耳大野兔、地松鼠、豪猪、旱獭、乌鸦用有害动物执照（居民 $6 / 非居民 $46）或任何狩猎执照；大型猎物执照兼打到 1 月 31 日。夜猎只能在规定日期、地点和口径下用夜视或灯光。",
+      "bodyZh": "- 「Nonresidents may hunt prairie dog, jackrabbit, gopher, ground squirrel, crow, porcupine, marmot, red fox, grey fox, coyotes, and skunks if they possess a Predator/Varmint License or any valid South Dakota Hunting or Furbearer License (other than nonresident shooting preserve)」；非居民射浣熊、獾要非居民毛皮动物执照。\n- 「Big game licenses allow the licensee to hunt prairie dog, jackrabbit, gopher, ground squirrel, crow, porcupine, marmot, red fox, grey fox, coyotes, skunks, opossum, and other unprotected species through Jan. 31」（要留着执照上半截）。\n- **夜猎**：1 月 1 日–8 月 31 日在公共土地和 GFP 租赁地上可以用夜视（不能用灯）打长耳大野兔、郊狼、狐、浣熊、负鼠、獾、臭鼬、啮齿类和当季的河狸，在私人土地上可以用夜视和灯光（全年），都只能用霰弹枪或子弹直径小于 .312 英寸的枪。9 月 1 日–1 月 31 日晚 10 点到日出不能用探照灯找动物（土地主和最多两位客人在自己地上除外）。\n- 车上开枪：郊狼、长耳大野兔、啮齿类、臭鼬、獾、浣熊、狐可以从停着的车上打（私人土地上的仍要许可）。\n- Custer State Park 郊狼只在 11 月 1 日–4 月 30 日，离公共道路和建筑 200 码内不能开枪；草原犬鼠在 Buffalo Gap 国家草原 Conata Basin 等处全年禁猎。",
+      "url": "https://gfp.sd.gov/nonresident-license-information/"
+    },
+    {
+      "id": "prohibited-species",
+      "titleZh": "受保护、不开放的物种",
+      "summaryZh": "狼、草原狐（迅狐）、黑足鼬、美洲貂、渔貂受保护；山羊规则在但不发执照；没有黑熊季。",
+      "bodyZh": "- 「No person may take pine (Pacific) marten, black-footed ferret, swift fox, fisher, or wolves. If any of these protected species are accidentally caught the animal must be released alive」。\n- **灰狼**：2022 年起重新受联邦《濒危物种法》保护，GFP 没有管理权，只能在危及人身安全时射杀；南达科他没有定居的狼群。\n- **山羊**：ARSD 41:06:29:03「No licenses may be issued in Unit BMG-BG1」。\n- 除英国麻雀（家麻雀）、原鸽、欧椋鸟、欧亚领斑鸠等外，非狩猎鸟类不能打。",
+      "url": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf"
+    },
+    {
+      "id": "custer-state-park",
+      "titleZh": "Custer State Park 的狩猎",
+      "summaryZh": "Custer State Park 有自己的鹿、马鹿、叉角羚、大角羊、春季火鸡、美洲狮带犬许可和野牛季，除野牛外都只限居民；野牛由公园人员陪同。",
+      "bodyZh": "- 鹿（任意白尾鹿 $156，2026 年 25 张）、马鹿（任意 $306，CU1 / CU2 无角）、叉角羚（$156）、大角羊（$506，2 张）、春季火鸡（100 张）都只限居民，各有终身一次或 9 年等待（见上）。不开放弓猎鹿。\n- **野牛**（ARSD 41:06:42、41:06:60）：战利品 11 月第三个周一起 61 天（2026 年 11 月 16 日–2027 年 1 月 15 日）、每人连续 2 天；非战利品 10 月第一个周一起 40 天（2026 年 10 月 5 日–11 月 13 日）、每人 1 天；「All licensees shall be accompanied by an authorized Custer State Park official while hunting」；步枪至少 .270、枪口能量 2,200 英尺磅。\n- 郊狼 11 月 1 日–4 月 30 日。",
+      "url": "https://gfp.sd.gov/trophy-buffalo/"
+    },
+    {
+      "id": "nonresident-tips",
+      "titleZh": "给非居民（加州）的提示",
+      "summaryZh": "先算清楚要买什么：栖息地印花 $25 + 物种执照；鹿、叉角羚、火鸡记得每年勾选买分（$20）；最容易的是只限私人土地的弓猎鹿 / 叉角羚、雉鸡和 00B 水禽。",
+      "bodyZh": "- **积分要买**：非居民每季每年 $20，没中时在申请上勾选或 9 月 15 日–12 月 15 日补买，不然不会加分；分不过期。\n- **好拿的**：只限私人土地的弓猎任意公鹿和弓猎叉角羚直接买、不限量（要自己找土地主许可）；雉鸡（非居民小型猎物执照，避开 10 月 10–12 日居民专属季）；水禽 00B 3,950 张最好抽；Black Hills 春季火鸡非居民 2,225 张。\n- **难拿的**：West River 热门单元任意鹿非居民名额只有十几、二十几张，要 5 分以上；野牛名额很少。\n- **土地**：Walk-In Areas 超过 140 万英亩，出发前用 GFP Public Hunting Atlas 查；其他私人土地都要许可。\n- **时间**：2027 年申请表还没出，按 2026 年时间准备：春季火鸡 2 月中、非居民水禽 6 月初、综合鹿和非居民弓猎鹿 6 月上中旬、叉角羚 7 月初。",
+      "url": "https://gfp.sd.gov/preference-points/"
+    }
+  ],
+  "sources": [
+    {
+      "label": "GFP：Preference Points（立方优先积分、分池抽签顺序、积分怎么买、保留和清零、组队）",
+      "url": "https://gfp.sd.gov/preference-points/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP：Hunting & Fishing Licenses（抽签规则、每季可报几个、组队、土地主优先、退执照）",
+      "url": "https://gfp.sd.gov/hunt-fish-license/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP Preference Points and Fees Reference（PDF：积分价格 居民 $5 / 非居民 $20、买分期限、申请费）",
+      "url": "https://gfp.sd.gov/images/Licensing/Preference%20Points%20and%20Fees%20Reference.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP Landowner Preference Reference（PDF：土地主优先 50%、160 / 240 英亩条件）",
+      "url": "https://gfp.sd.gov/images/Licensing/Landowner%20Preference%20Reference.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP Applicant Information Reference（PDF：申请须知）",
+      "url": "https://gfp.sd.gov/images/Licensing/Applicant%20Information%20Reference.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP Residency and Age Requirements Reference（PDF：居民资格 90 天、最低年龄）",
+      "url": "https://gfp.sd.gov/images/Licensing/Residency%20and%20Age%20Requirements%20Reference.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP：License Types & Costs（2026 各执照价格和权限，含 $6 附加费）",
+      "url": "https://gfp.sd.gov/license-types/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP：Nonresident License Information（非居民栖息地印花、小型猎物两段 5 天、候鸟证书、毛皮动物执照、大型猎物执照兼打有害动物）",
+      "url": "https://gfp.sd.gov/nonresident-license-information/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP：Resident License Information（居民执照说明）",
+      "url": "https://gfp.sd.gov/resident-license/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP 2026 South Dakota Hunting and Trapping Handbook（PDF：执照要求表、各季日期和限额、毛皮动物季节和非居民限制、Walk-In / CREP / CHAP、道路用地、擅入、橙色衣物、CWD 胴体规定）",
+      "url": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP 2026 Big Game Regulations（PDF：大型猎物季节总表）",
+      "url": "https://gfp.sd.gov/userdocs/docs/2026biggameregs.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP 2026 Deer Application（PDF：West River / East River / Black Hills / Custer State Park / 前装枪 / 保护区鹿的抽签日期、各单元居民和非居民执照数）",
+      "url": "https://gfp.sd.gov/userdocs/docs/combined-deer-app.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP 2026 Nonresident Archery Deer Information（PDF：公共+私人土地 ADNP-ST1 2,200 张抽签、私人土地 ADN-ST1 不限量）",
+      "url": "https://gfp.sd.gov/userdocs/docs/nonresident-archery-deer-app.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP 2026 Special Buck Application Information（PDF：West River 居民 / 非居民各 1,000 张、East River 居民 500 张，只限私人土地）",
+      "url": "https://gfp.sd.gov/userdocs/docs/2026specialbuck-app.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP 2026 Antelope Firearms Application（PDF：各单元居民 / 非居民执照数、特别叉角羚、Custer State Park）",
+      "url": "https://gfp.sd.gov/userdocs/docs/firearmsantelope.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP 2026 Archery Antelope Application（PDF：居民弓猎不限量、非居民公共+私人 450 张抽签、私人土地不限量）",
+      "url": "https://gfp.sd.gov/userdocs/docs/archeryantelope.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP 2026 Elk Information（PDF：抽签日期、六个马鹿季的抽签顺序、9 年等待、每单元执照数）",
+      "url": "https://gfp.sd.gov/userdocs/docs/2026elk.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP Prairie East River Area Elk（PDF：2026 新设 East River 草原马鹿单元，居民不限量直接买）",
+      "url": "https://gfp.sd.gov/userdocs/docs/elkprairieera.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP 2026 Bighorn Sheep Information（PDF：BH2 3 张、BH4 2 张、Custer State Park 2 张，终身一次）",
+      "url": "https://gfp.sd.gov/userdocs/docs/2026bhsheep.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP 2027 Mountain Lion Application（PDF：2026 年 12 月 1 日起卖、Black Hills 季 2026-12-26 至 2027-04-30、带犬许可抽签）",
+      "url": "https://gfp.sd.gov/userdocs/docs/mountainlion.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP 2026 Spring Turkey Prairie Application（PDF：三轮抽签日期、各单元居民 / 非居民执照数）",
+      "url": "https://gfp.sd.gov/userdocs/docs/2026springturkey-prairie-app.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP 2026 Spring Turkey Archery, Black Hills, Custer State Park and Mentored Application（PDF：非居民 Black Hills 抽签 2,225 张）",
+      "url": "https://gfp.sd.gov/userdocs/docs/2026springturkey-ast_bst_cst_mst-app.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP 2026 Fall Turkey Application（PDF：三轮抽签日期、各单元居民 / 非居民执照数）",
+      "url": "https://gfp.sd.gov/userdocs/docs/fallturkey-app.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP 2026 Nonresident Waterfowl Application（PDF：六个非居民水禽单元、执照数、抽签日期、季节）",
+      "url": "https://gfp.sd.gov/userdocs/docs/nonresidentwaterfowl_.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP：Nonresident Waterfowl（非居民水禽执照页面）",
+      "url": "https://gfp.sd.gov/nonresident-waterfowl/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP Mentored Hunt Application（PDF：学徒 / 指导 / 青少年鹿）",
+      "url": "https://gfp.sd.gov/userdocs/docs/apprentice-mentor-youth-deer-app.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP：Youth & Mentored Hunting（青少年和指导狩猎）",
+      "url": "https://gfp.sd.gov/youth-mentored/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP：Hunter Education（HuntSAFE：12–15 岁必须，16 岁以下要现场课）",
+      "url": "https://gfp.sd.gov/hunter-education/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP：Trophy Bison（Custer State Park 战利品野牛：居民和非居民都可申请、$6,506、8 月 6 日截止）",
+      "url": "https://gfp.sd.gov/trophy-buffalo/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP：Non-Trophy Bison（Custer State Park 非战利品野牛：居民和非居民都可申请、$3,256）",
+      "url": "https://gfp.sd.gov/nontrophy-buffalo/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP：Hunting Areas（Walk-In Areas、CREP、CHAP、EHAP、GPA、WPA、BLM、国家森林和草原、州学校土地）",
+      "url": "https://gfp.sd.gov/hunting-areas/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP South Dakota Public Hunting Atlas（互动地图：所有对公众开放的公共和租赁土地）",
+      "url": "https://experience.arcgis.com/experience/381c89fee7744feeb2cfce60fb1a715e",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP Draw Statistics（2022–2026 年各季、各轮、各单元的分池结果和按积分的申请 / 中签人数）",
+      "url": "https://license.gooutdoorssouthdakota.com/License/DrawStatistics",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP：Draw Statistics（抽签统计入口）",
+      "url": "https://gfp.sd.gov/draw-stats/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP：Key Dates（各季节和申请日期总表）",
+      "url": "https://gfp.sd.gov/events/keydates/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "ARSD 41:06:01（大型猎物抽签总则：41:06:01:09 申请限制、:10 优先积分和土地主优先、:14 非居民 8%、:15 马鹿只限居民、:16 只买积分）",
+      "url": "https://sdlegislature.gov/Rules/Administrative/41:06:01",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "ARSD Article 41:06（各季规则：41:06:07 Custer State Park 9 年等待、41:06:16 小天鹅和非居民水禽、41:06:22 弓猎鹿、41:06:29 山羊、41:06:42 / 60 野牛、41:06:56 大角羊、41:06:61 美洲狮、41:06:62 Hunt for Habitat）",
+      "url": "https://sdlegislature.gov/Rules/Administrative/41:06",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "ARSD 41:08:01（毛皮动物季节；41:08:01:12 非居民限制）",
+      "url": "https://sdlegislature.gov/Rules/Administrative/41:08:01",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "GFP 2027 South Dakota Fishing Handbook（PDF：龟、牛蛙规定，2027 执照期 2026-12-15 至 2028-01-31）",
+      "url": "https://gfp.sd.gov/UserDocs/nav/FishingHandbook_2027_WEB.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "USFWS：Buy a Duck Stamp or E-Stamp（联邦候鸟狩猎和保育印花）",
+      "url": "https://www.fws.gov/service/buy-duck-stamp-or-e-stamp",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "verifiedAt": "2026-12-19"
+}

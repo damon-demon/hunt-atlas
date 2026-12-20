@@ -11,9 +11,13 @@ import type { DrawStats } from '../types';
 export interface CreepModel {
   retention: number;
   newEntrants: number;
-  basis: 'fitted' | 'pooled';
+  /** `static`: everyone else's points stay as this year's (only yours rise); used where it backtested better than the flow. */
+  basis: 'fitted' | 'pooled' | 'static';
   pairs: number; // year pairs the fit used
 }
+
+/** This year's field held fixed: next year looks like this year, and only your own points change. */
+export const staticModel = (): CreepModel => ({ retention: 1, newEntrants: 0, basis: 'static', pairs: 0 });
 
 const clamp01 = (n: number) => Math.max(0, Math.min(1, n));
 const key = (p: number) => Math.round(p * 10) / 10;
@@ -39,8 +43,16 @@ const sqWeight = (p: number) => (p + SQUARED_OFFSET) ** 2;
 const onePlusSq = (p: number) => 1 + (p + 1) ** 2;
 /** North Dakota: 1 chance at 0 points, 1 + 2P at 1–3 points, 1 + P³ from 4 (P = points held before applying). */
 const doubledThenCubed = (p: number) => (p <= 0 ? 1 : p <= 3 ? 1 + 2 * p : 1 + p ** 3);
+/** South Dakota: (points + 1)³. */
+const cubed = (p: number) => (p + 1) ** 3;
 const weightOf = (d: DrawStats) =>
-  d.weightFormula === 'one-plus-squared' ? onePlusSq : d.weightFormula === 'doubled-then-cubed' ? doubledThenCubed : sqWeight;
+  d.weightFormula === 'one-plus-squared'
+    ? onePlusSq
+    : d.weightFormula === 'doubled-then-cubed'
+      ? doubledThenCubed
+      : d.weightFormula === 'cubed'
+        ? cubed
+        : sqWeight;
 /** Applicants missing from the point table (Montana: didn't buy a point) still hold one chance. */
 function weightedRows(d: DrawStats, rows: { points: number; applicants: number }[]) {
   if (d.weightFormula !== 'one-plus-squared' || d.applicants === undefined) return rows;
@@ -79,12 +91,56 @@ function cachedLambda(d: DrawStats, solve: () => number): number {
   return lam;
 }
 
+/**
+ * Ordered preference pools (DrawStats.tiers): each tier's λ, solved over the applicants still eligible after earlier tiers.
+ * A level's odds = 1 − Π over the tiers it enters of (1 − tier odds).
+ */
+type Tier = { minPoints: number; maxPoints: number; lam: number };
+const tierCache = new WeakMap<DrawStats, Tier[]>();
+function tierLambdas(d: DrawStats, rows: { points: number; applicants: number }[], w: (p: number) => number): Tier[] {
+  let out = tierCache.get(d);
+  if (out) return out;
+  out = [];
+  const tags = d.tags!;
+  const carry = d.tierCarry !== false;
+  const left = new Map(rows.map((r) => [r.points, r.applicants]));
+  let issued = 0;
+  let pending = 0; // offered to earlier tiers but not taken
+  let prevMin = Infinity;
+  for (const t of d.tiers!) {
+    const budget = Math.max(0, Math.min(tags - issued, t.share === undefined ? tags - issued : t.share * tags + pending));
+    const maxPoints = carry ? Infinity : prevMin;
+    const elig = rows
+      .filter((r) => r.points >= t.minPoints && r.points < maxPoints)
+      .map((r) => ({ points: r.points, applicants: left.get(r.points) ?? 0 }))
+      .filter((r) => r.applicants > 0);
+    const lam = solveLambda(elig, budget, w);
+    let got = 0;
+    for (const r of elig) {
+      const q = oddsAt(lam, w(r.points));
+      got += r.applicants * q;
+      left.set(r.points, r.applicants * (1 - q));
+    }
+    issued += got;
+    pending = budget - got;
+    out.push({ minPoints: t.minPoints, maxPoints, lam });
+    prevMin = Math.min(prevMin, t.minPoints);
+  }
+  tierCache.set(d, out);
+  return out;
+}
+
 /** Per-level outcome of one drawing: points-round fraction and overall odds. Same rules as estimateDrawOdds. */
 function outcome(d: DrawStats, p: number): { pref: number; odds: number } | undefined {
   if (!usable(d)) return undefined;
   const rows = rowsOf(d);
   if (d.weighting === 'squared-points') {
     const w = weightOf(d);
+    if (d.tiers?.length) {
+      let miss = 1;
+      for (const t of tierLambdas(d, rows, w)) if (p >= t.minPoints && p < t.maxPoints) miss *= 1 - oddsAt(t.lam, w(p));
+      return { pref: 0, odds: clamp01(1 - miss) };
+    }
     return { pref: 0, odds: oddsAt(cachedLambda(d, () => solveLambda(weightedRows(d, rows), d.tags!, w)), w(p)) };
   }
   if (d.weighting === 'points') return undefined; // formula unknown: no per-level model
@@ -221,6 +277,7 @@ export function pooledModel(current: DrawStats, others: DrawStats[][]): CreepMod
 
 /** Next year's projected applicant distribution (same tags and rules). */
 export function projectNext(d: DrawStats, m: CreepModel): DrawStats {
+  if (m.basis === 'static') return { ...d, year: d.year + 1 };
   const rows = [...carried(d)].map(([points, n]) => ({ points, applicants: n * m.retention }));
   rows.push({ points: 0, applicants: m.newEntrants });
   const byPoints = rows.filter((r) => r.applicants > 0).sort((a, b) => b.points - a.points);
@@ -233,6 +290,8 @@ export function projectNext(d: DrawStats, m: CreepModel): DrawStats {
     pool: d.pool,
     weighting: d.weighting,
     weightFormula: d.weightFormula,
+    tiers: d.tiers,
+    tierCarry: d.tierCarry,
     randomPool: d.randomPool,
     byPoints,
     applicants: byPoints.reduce((s, r) => s + r.applicants, 0),

@@ -1,8 +1,8 @@
 import { useMemo, useState } from 'react';
-import type { Hunt } from '../types';
+import type { DrawStats, Hunt } from '../types';
 import { seriesFor, useHistory, type History } from '../lib/history';
 import { accessFor, drawFor, pointKey, type Residency } from '../lib/scoring';
-import { fitCreep, fitDrift, observedCutoff, pooledModel, projectYears, projectYearsDrift, type CreepModel, type DriftModel } from '../lib/creep';
+import { fitCreep, fitDrift, observedCutoff, pooledModel, projectYears, projectYearsDrift, staticModel, type CreepModel, type DriftModel } from '../lib/creep';
 import { pct } from '../lib/format';
 
 const CUT = '#2A6FB0';
@@ -20,11 +20,23 @@ const DRIFT_STATES = new Set(['OR', 'UT', 'WY']);
  */
 const NR_TREND: Record<string, 'resident' | 'pool'> = { OR: 'resident', UT: 'pool', WY: 'pool' };
 
+/**
+ * Weighted draws where holding this year's field fixed (only your points rise) beat the applicant-flow model 1–3 drawings
+ * ahead: per-level odds error, applicant-weighted, without knowing next year's licenses. Rows: [1 yr, 3 yr, 3-yr bias]
+ * and the flow model's [1 yr, 3 yr], in percentage points. MT 2019–2026 FWP tables; SD 2022–2026 GFP Draw Statistics.
+ * The flow model assumes every loser carries a point forward; in these states many applicants skip buying one.
+ */
+const STATIC_FIT: Record<string, { src: string; resident: number[]; nonresident: number[]; flow: Record<Residency, number[]> }> = {
+  MT: { src: '2019–2026 年 FWP 各积分档抽签结果', resident: [3.3, 4.9, 3.5], nonresident: [8.9, 13.2, 9.9], flow: { resident: [3.8, 6.0], nonresident: [14.8, 32.1] } },
+  SD: { src: '2022–2026 年 GFP Draw Statistics', resident: [3.8, 8.6, 6.7], nonresident: [7.0, 12.8, -4.2], flow: { resident: [5.4, 15.3], nonresident: [9.7, 17.5] } },
+};
+
 function modelFor(h: Hunt, hist: History, residency: Residency, pool: Hunt[]): Forecast | undefined {
   const cur = drawFor(h, residency);
   const key = pointKey(h);
   // Pool hunts this residency draws for (WY general licenses: residents buy them, nonresidents draw).
   const same = pool.filter((x) => accessFor(x, residency) === 'draw' && pointKey(x) === key && drawFor(x, residency));
+  if (STATIC_FIT[h.state]) return cur && { kind: 'fit', m: staticModel() };
   if (DRIFT_STATES.has(h.state)) {
     if (!cur) return undefined;
     // The hunt's own resident trend, shrunk toward similar hunts. Nonresidents are ranked in the same drawing but
@@ -141,6 +153,28 @@ const DRIFT_TEXT: Record<string, { cutoff: string; backtest: string; whyNotFlow:
     whyNotFlow: 'WGFD 把分数线以下的人合并成一行，“申请人流动”模型拿不到逐分数据，回测也不比这个准，所以这里不用。',
   },
 };
+/** The weighted draw's chance formula as a clause (empty for points-order draws). */
+function weightRule(d: DrawStats): string {
+  if (d.weighting !== 'squared-points') return '';
+  if (d.weightFormula === 'one-plus-squared') return '，抽签机会数 = 1 +（积分 + 1）²（含申请时买的 1 分）';
+  if (d.weightFormula === 'doubled-then-cubed') return '，抽签机会数：0 分 1 次，1–3 分 1 + 2×积分，4 分起 1 + 积分³';
+  if (d.weightFormula === 'cubed') return `，抽签机会数 =（积分 + 1）³${d.tiers?.length ? `，按 ${d.tiers.map((t) => `${t.minPoints}+`).join(' → ')} 分档依次抽` : ''}`;
+  return '，抽签权重 =（积分 + 1）²';
+}
+
+function StaticText({ state, year, residency, rule }: { state: string; year: number; residency: Residency; rule: string }) {
+  const f = STATIC_FIT[state];
+  const [a, b, bias] = f[residency];
+  const [fa, fb] = f.flow[residency];
+  const who = residency === 'nonresident' ? '外州' : '本州';
+  const lean = bias >= 0.5 ? `偏乐观约 ${Math.round(bias)} 个点` : bias <= -0.5 ? `偏保守约 ${Math.round(-bias)} 个点` : '基本不偏';
+  return (
+    <>
+      模型：其他申请人按 {year} 年各积分档人数不变，只有你每年没抽中 +1 分（要记得每年买分）{rule}；名额和规则按 {year} 年不变。回测（{f.src}，{who}）：1 年后各积分档中签率平均差约 {a.toFixed(1)} 个百分点，3 年后约 {b.toFixed(1)} 个（{lean}）。“申请人流动”模型（没抽中的人都 +1 分继续申请）在这里更差（1 年后 {fa.toFixed(1)}，3 年后 {fb.toFixed(1)}），所以不用。
+    </>
+  );
+}
+
 const fmtCut = (c: number) => (Math.abs(c - Math.round(c)) < 0.05 ? String(Math.round(c)) : c.toFixed(1));
 
 function errorFor(h: Hunt, f: Forecast, residency: Residency): ((k: number) => number) | undefined {
@@ -232,7 +266,7 @@ export function CreepPanel({ hunt, points, residency, pool }: Props) {
     <section className="creep" aria-labelledby="creep-h">
       <h3 id="creep-h">积分膨胀预测</h3>
       <p className="creep-lede">
-        {weighted && <>{d.weightFormula === 'doubled-then-cubed' ? '积分加权抽签' : '积分平方加权抽签'}，没有分数线。</>}
+        {weighted && <>{d.weightFormula === 'doubled-then-cubed' ? '积分加权抽签' : d.weightFormula === 'cubed' ? '积分立方加权抽签' : '积分平方加权抽签'}，没有分数线。</>}
         {next.cutoff !== undefined && (
           <>
             {next.year} 年预计分数线 <b>{fmtCut(next.cutoff)} 分</b>
@@ -301,9 +335,11 @@ export function CreepPanel({ hunt, points, residency, pool }: Props) {
       )}
 
       <p className="chart-sub">
-        {model.kind === 'fit' ? (
+        {model.kind === 'fit' && model.m.basis === 'static' ? (
+          <StaticText state={hunt.state} year={d.year} residency={residency} rule={weightRule(d)} />
+        ) : model.kind === 'fit' ? (
           <>
-            模型：没抽中的人每年 +1 分{weighted ? (d.weightFormula === 'one-plus-squared' ? '，抽签机会数 = 1 +（积分 + 1）²（含申请时买的 1 分）' : d.weightFormula === 'doubled-then-cubed' ? '，抽签机会数：0 分 1 次，1–3 分 1 + 2×积分，4 分起 1 + 积分³' : '，抽签权重 =（积分 + 1）²') : ''}
+            模型：没抽中的人每年 +1 分{weightRule(d)}
             {d.randomWeight && d.preferenceShare !== undefined
               ? `，${d.preferenceShare > 0 ? `约 ${Math.round(d.preferenceShare * 100)}% 名额按积分从高到低发，其余` : '名额全部'}随机抽，每人有“积分 + 1”个抽签号、取最小的一个`
               : ''}

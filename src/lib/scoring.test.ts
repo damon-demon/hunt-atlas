@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { Hunt } from '../types';
 import { DEFAULT_WEIGHTS, drawFor, estimateDrawOdds, scoreHunts, pointKey } from './scoring';
-import { levelOdds } from './creep';
+import { levelOdds, projectYears, staticModel } from './creep';
 
 const base: Hunt = {
   id: 'h',
@@ -221,6 +221,39 @@ describe('squared-points lottery', () => {
     expect(estimateDrawOdds(thin, 4)! / estimateDrawOdds(thin, 0)!).toBeCloseTo(65, 0);
     expect(estimateDrawOdds(nd, 4)! / estimateDrawOdds(nd, 3)!).toBeGreaterThan(5);
     expect(apps.reduce((s, a, p) => s + a * levelOdds(draw, p)!, 0)).toBeCloseTo(159, 3);
+  });
+  it("South Dakota's tiered pools: 2+ first, then 1+, then 0+; (P + 1)³ inside a tier; fixed shares can strand high points", () => {
+    const sd = (byPoints: { points: number; applicants: number }[], tags: number, tiers: { minPoints: number; share?: number }[], tierCarry?: boolean) => ({
+      year: 2026,
+      tags,
+      applicants: byPoints.reduce((s, r) => s + r.applicants, 0),
+      weighting: 'squared-points' as const,
+      weightFormula: 'cubed' as const,
+      tiers,
+      tierCarry,
+      byPoints,
+    });
+    const deer = sd([{ points: 0, applicants: 100 }, { points: 1, applicants: 20 }, { points: 2, applicants: 5 }], 10, [{ minPoints: 2 }, { minPoints: 1 }, { minPoints: 0 }]);
+    expect(levelOdds(deer, 2)).toBe(1);
+    expect(levelOdds(deer, 1)).toBeCloseTo(0.25, 6);
+    expect(levelOdds(deer, 0)).toBe(0);
+    // Oversubscribed 2+ tier: weight 4³ vs 3³ among the 2+ holders only.
+    const hot = sd([{ points: 0, applicants: 1000 }, { points: 2, applicants: 100000 }, { points: 3, applicants: 1 }], 1, [{ minPoints: 2 }, { minPoints: 1 }, { minPoints: 0 }]);
+    expect(levelOdds(hot, 3)! / levelOdds(hot, 2)!).toBeCloseTo(64 / 27, 2);
+    expect(levelOdds(hot, 0)).toBe(0);
+    // Elk-style shares without carry-down: the 0+ tier's share goes to 0-point holders even while 10-point holders miss.
+    const elk = sd([{ points: 0, applicants: 50 }, { points: 10, applicants: 50 }], 20, [{ minPoints: 10, share: 0.5 }, { minPoints: 0 }], false);
+    expect(levelOdds(elk, 10)).toBeCloseTo(0.2, 6);
+    expect(levelOdds(elk, 0)).toBeCloseTo(0.2, 6);
+    expect(levelOdds({ ...elk, tierCarry: undefined }, 10)!).toBeGreaterThan(0.3);
+  });
+
+  it('static-field forecast: the field stays as this year, only your points rise', () => {
+    const d = { year: 2026, tags: 10, applicants: 125, weighting: 'squared-points' as const, weightFormula: 'cubed' as const, tiers: [{ minPoints: 2 }, { minPoints: 1 }, { minPoints: 0 }], byPoints: [{ points: 0, applicants: 100 }, { points: 1, applicants: 20 }, { points: 2, applicants: 5 }] };
+    const proj = projectYears(d, staticModel(), 0, 3);
+    expect(proj.map((r) => r.year)).toEqual([2027, 2028, 2029]);
+    expect(proj.map((r) => r.odds)).toEqual([0, 0.25, 1].map((x, k) => levelOdds(d, k) ?? x));
+    expect(proj[2].cumulative).toBe(1);
   });
 });
 

@@ -1,0 +1,1239 @@
+[
+  {
+    "speciesId": "ducks",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "鸭（含秋沙鸭）分四个鸭区：**High Plains**（西部，10 月 10 日起）、**Low Plains North** 和 **Middle**（9 月 26 日起）、**Low Plains South**（东南，10 月 24 日起）。居民用小型猎物执照直接打；**非居民必须先抽中非居民水禽执照**（00A、00B、00V、00X、00Y、00Z 六个单元，2026 年 5 月 19 日–6 月 8 日申请），只在执照的单元和天数内有效。都要州候鸟证书（选传统或三只鸭选项）、联邦印花（16 岁以上）和栖息地印花，必须用无毒弹。东部是草原壶穴（Prairie Pothole）湿地区；2025 年全州约 15,100 人打到 21.8 万只。",
+    "seasonsZh": "2026–27 年：\n- **青少年水禽**（18 岁以下）：9 月 12–13 日，全州\n- **Low Plains North / Middle**：9 月 26 日–12 月 8 日\n- **High Plains**（西部）：10 月 10 日–2027 年 1 月 14 日\n- **Low Plains South**（东南）：10 月 24 日–2027 年 1 月 5 日\n- 非居民只在抽中的执照单元和天数内",
+    "bagLimitZh": "- **传统选项**：每天 6 只（含秋沙鸭），其中绿头鸭最多 5（母的最多 2）、林鸳鸯 3、斑背潜鸭 1、红头潜鸭 2、帆背潜鸭 2、针尾鸭 3；各鸭区季初 9 天另加 2 只蓝翅鸭\n- **三只鸭选项**：每天 3 只任意鸭，不加蓝翅鸭（买候鸟证书时选，整季不能换）\n- 骨顶每天 15 只\n- 持有量为日袋数的 3 倍",
+    "tagFees": [
+      {
+        "nameZh": "居民小型猎物执照（打水禽用）",
+        "nameEn": "Small Game License (resident)",
+        "residentFee": 36,
+        "nonresidentFee": 0,
+        "noteZh": "居民打鸭、雁、天鹅、鹤、鸽、沙锥用小型猎物执照 $36（或组合执照 $60、1 天执照 $15、12–17 岁 $5）。**非居民不适用**：非居民小型猎物执照不能打水禽，非居民要抽非居民水禽执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民水禽执照（Nonresident Waterfowl License，抽签）",
+        "nameEn": "Nonresident Waterfowl License",
+        "residentFee": 0,
+        "nonresidentFee": 145,
+        "noteZh": "**只限非居民、只能抽签**：00A（整季）和 00B（两段 5 天）$145；00V、00X、00Y、00Z（连续 3 天）$106。中签才扣款。11 月 1 日前每人 1 张，之后剩余执照不限、先到先得。居民不需要（填 $0）。",
+        "group": "license",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "州候鸟证书（State Migratory Bird Certificate）",
+        "nameEn": "State Migratory Bird Certificate",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "打鸭、雁、骨顶、天鹅、沙丘鹤、鸽、沙锥都要有（7 月 1 日–次年 6 月 30 日有效）；买时选传统或三只鸭的鸭袋数选项，整季不能换。不再含在非居民水禽执照里。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦水禽印花（Federal Waterfowl Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 29,
+        "nonresidentFee": 29,
+        "noteZh": "16 岁以上打鸭、雁、天鹅、秋沙鸭要有（GFP 网上电子印花 $29）；打骨顶、鹤、鸽、沙锥，春季光雁保护令和 8 月管理性捕获不要。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "购买积分（非居民水禽）",
+        "nameEn": "Preference Point (Nonresident Waterfowl)",
+        "nonresidentFee": 20,
+        "noteZh": "第一轮第一志愿没抽中时可以买 1 分（$20；申请时勾选或 9 月 15 日–12 月 15 日买），不会自动给。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "duck-zones",
+    "sources": [
+      {
+        "label": "GFP 2026 South Dakota Hunting and Trapping Handbook（执照和价格 p.8–23、非居民水禽单元 p.23–24、高地鸟 p.27–29、鸭区和雁区 p.31–34、其他季节 p.46、公路路权 p.65、无毒弹和向导 p.72–74、公共土地和保护区 p.84–85）",
+        "url": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Key Dates（2026 年各季节日期和申请日期）",
+        "url": "https://gfp.sd.gov/events/keydates/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP 2026 Nonresident Waterfowl 申请说明（抽签日期、各单元名额、价格、每人限 1 张、日期规定、季节）",
+        "url": "https://gfp.sd.gov/userdocs/docs/nonresidentwaterfowl_.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Ducks（鸭区边界和袋数）",
+        "url": "https://gfp.sd.gov/ducks/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Three-Duck Limit Option（买候鸟证书时选传统或三只鸭选项）",
+        "url": "https://gfp.sd.gov/three-duck-limit/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "ARSD 41:06:16:11（非居民水禽执照名额、单元和私人土地限制）",
+        "url": "https://sdlegislature.gov/Rules/Administrative/41:06:16:11",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "ARSD 41:06:16:11.01（非居民水禽执照每人 1 张，10 月 31 日后剩余不限）",
+        "url": "https://sdlegislature.gov/Rules/Administrative/41:06:16:11.01",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP 2025 年猎获报告：DUCKS（全州和各非居民执照单元的猎人、出猎日、猎获，2026-07-06 修订）",
+        "url": "https://gfp.sd.gov/images/Harvest_Reports/DUCKS.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "american-coot",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "骨顶和鸭同季、同鸭区，每天 15 只、持有 45 只。居民用小型猎物执照直接打；**非居民必须先抽中非居民水禽执照**（00A、00B、00V、00X、00Y、00Z 六个单元，2026 年 5 月 19 日–6 月 8 日申请），只在执照的单元和天数内有效。都要州候鸟证书（选传统或三只鸭选项；打骨顶不要联邦印花）和栖息地印花，必须用无毒弹。",
+    "seasonsZh": "2026–27 年：\n- **青少年水禽**（18 岁以下）：9 月 12–13 日，全州\n- **Low Plains North / Middle**：9 月 26 日–12 月 8 日\n- **High Plains**（西部）：10 月 10 日–2027 年 1 月 14 日\n- **Low Plains South**（东南）：10 月 24 日–2027 年 1 月 5 日\n- 非居民只在抽中的执照单元和天数内",
+    "bagLimitZh": "- 每天 15 只，持有 45 只",
+    "tagFees": [
+      {
+        "nameZh": "居民小型猎物执照（打水禽用）",
+        "nameEn": "Small Game License (resident)",
+        "residentFee": 36,
+        "nonresidentFee": 0,
+        "noteZh": "居民打鸭、雁、天鹅、鹤、鸽、沙锥用小型猎物执照 $36（或组合执照 $60、1 天执照 $15、12–17 岁 $5）。**非居民不适用**：非居民小型猎物执照不能打水禽，非居民要抽非居民水禽执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民水禽执照（Nonresident Waterfowl License，抽签）",
+        "nameEn": "Nonresident Waterfowl License",
+        "residentFee": 0,
+        "nonresidentFee": 145,
+        "noteZh": "**只限非居民、只能抽签**：00A（整季）和 00B（两段 5 天）$145；00V、00X、00Y、00Z（连续 3 天）$106。中签才扣款。11 月 1 日前每人 1 张，之后剩余执照不限、先到先得。居民不需要（填 $0）。",
+        "group": "license",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "州候鸟证书（State Migratory Bird Certificate）",
+        "nameEn": "State Migratory Bird Certificate",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "打鸭、雁、骨顶、天鹅、沙丘鹤、鸽、沙锥都要有（7 月 1 日–次年 6 月 30 日有效）；买时选传统或三只鸭的鸭袋数选项，整季不能换。不再含在非居民水禽执照里。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "购买积分（非居民水禽）",
+        "nameEn": "Preference Point (Nonresident Waterfowl)",
+        "nonresidentFee": 20,
+        "noteZh": "第一轮第一志愿没抽中时可以买 1 分（$20；申请时勾选或 9 月 15 日–12 月 15 日买），不会自动给。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "duck-zones",
+    "sources": [
+      {
+        "label": "GFP 2026 South Dakota Hunting and Trapping Handbook（执照和价格 p.8–23、非居民水禽单元 p.23–24、高地鸟 p.27–29、鸭区和雁区 p.31–34、其他季节 p.46、公路路权 p.65、无毒弹和向导 p.72–74、公共土地和保护区 p.84–85）",
+        "url": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Key Dates（2026 年各季节日期和申请日期）",
+        "url": "https://gfp.sd.gov/events/keydates/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP 2026 Nonresident Waterfowl 申请说明（抽签日期、各单元名额、价格、每人限 1 张、日期规定、季节）",
+        "url": "https://gfp.sd.gov/userdocs/docs/nonresidentwaterfowl_.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Ducks（鸭区边界和袋数）",
+        "url": "https://gfp.sd.gov/ducks/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Three-Duck Limit Option（买候鸟证书时选传统或三只鸭选项）",
+        "url": "https://gfp.sd.gov/three-duck-limit/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "ARSD 41:06:16:11（非居民水禽执照名额、单元和私人土地限制）",
+        "url": "https://sdlegislature.gov/Rules/Administrative/41:06:16:11",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "ARSD 41:06:16:11.01（非居民水禽执照每人 1 张，10 月 31 日后剩余不限）",
+        "url": "https://sdlegislature.gov/Rules/Administrative/41:06:16:11.01",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "geese",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "雁分三类各算季节和袋数：**加拿大雁**（含小加拿大雁和黑雁）按 **Unit 1**（大部分州，9 月 1 日–12 月 16 日）和 **Unit 2**（西部和密苏里河沿岸，11 月 2 日–2027 年 2 月 14 日）；**白额雁**和**光雁**（雪雁、蓝雁、罗斯雁）全州一季；另有 8 月居民专属的管理性捕获和春季光雁保护令。非居民打秋季雁要抽中非居民水禽执照；**9 月早季可以直接买 $51 的非居民早季加拿大雁执照**（只限 Unit 1，不限量，不算在 1 张非居民水禽执照里）。都要州候鸟证书、联邦印花（16 岁以上）、无毒弹。",
+    "seasonsZh": "2026–27 年：\n- **8 月管理性捕获**（只限居民，部分县）：8 月 15–31 日\n- **加拿大雁 Unit 1**：9 月 1–30 日（早季；非居民可买早季执照）、10 月 1 日–12 月 16 日\n- **加拿大雁 Unit 2**：11 月 2 日–2027 年 2 月 14 日\n- **白额雁**：全州 9 月 26 日–12 月 8 日\n- **光雁**：全州 9 月 26 日–2027 年 1 月 8 日\n- **春季光雁保护令**：按规则从 Unit 2 关闭次日到 5 月 15 日，即 2027 年 2 月 15 日–5 月 15 日（本站推算，GFP 还没公布）",
+    "bagLimitZh": "- 加拿大雁：Unit 1 每天 8 只、Unit 2 每天 4 只，持有 3 倍；8 月管理性捕获每天 8 只、持有不限\n- 白额雁每天 3 只、持有 9 只\n- 光雁每天 50 只，持有不限；保护令期间不限",
+    "tagFees": [
+      {
+        "nameZh": "居民小型猎物执照（打水禽用）",
+        "nameEn": "Small Game License (resident)",
+        "residentFee": 36,
+        "nonresidentFee": 0,
+        "noteZh": "居民打鸭、雁、天鹅、鹤、鸽、沙锥用小型猎物执照 $36（或组合执照 $60、1 天执照 $15、12–17 岁 $5）。**非居民不适用**：非居民小型猎物执照不能打水禽，非居民要抽非居民水禽执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民水禽执照（Nonresident Waterfowl License，抽签）",
+        "nameEn": "Nonresident Waterfowl License",
+        "residentFee": 0,
+        "nonresidentFee": 145,
+        "noteZh": "**只限非居民、只能抽签**：00A（整季）和 00B（两段 5 天）$145；00V、00X、00Y、00Z（连续 3 天）$106。中签才扣款。11 月 1 日前每人 1 张，之后剩余执照不限、先到先得。居民不需要（填 $0）。",
+        "group": "license",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "州候鸟证书（State Migratory Bird Certificate）",
+        "nameEn": "State Migratory Bird Certificate",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "打鸭、雁、骨顶、天鹅、沙丘鹤、鸽、沙锥都要有（7 月 1 日–次年 6 月 30 日有效）；买时选传统或三只鸭的鸭袋数选项，整季不能换。不再含在非居民水禽执照里。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦水禽印花（Federal Waterfowl Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 29,
+        "nonresidentFee": 29,
+        "noteZh": "16 岁以上打鸭、雁、天鹅、秋沙鸭要有（GFP 网上电子印花 $29）；打骨顶、鹤、鸽、沙锥，春季光雁保护令和 8 月管理性捕获不要。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "购买积分（非居民水禽）",
+        "nameEn": "Preference Point (Nonresident Waterfowl)",
+        "nonresidentFee": 20,
+        "noteZh": "第一轮第一志愿没抽中时可以买 1 分（$20；申请时勾选或 9 月 15 日–12 月 15 日买），不会自动给。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 9 月加拿大雁执照（Nonresident Early Fall Canada Goose）",
+        "nameEn": "Nonresident Early Fall Canada Goose License",
+        "nonresidentFee": 51,
+        "noteZh": "只限非居民：2026 年 7 月 21 日起直接买、不限量，只在 9 月 1–30 日的 Unit 1 打加拿大雁，**不算在 11 月 1 日前 1 张非居民水禽执照里**（还要候鸟证书和联邦印花）。居民用小型猎物执照。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "goose-units",
+    "sources": [
+      {
+        "label": "GFP 2026 South Dakota Hunting and Trapping Handbook（执照和价格 p.8–23、非居民水禽单元 p.23–24、高地鸟 p.27–29、鸭区和雁区 p.31–34、其他季节 p.46、公路路权 p.65、无毒弹和向导 p.72–74、公共土地和保护区 p.84–85）",
+        "url": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Goose（加拿大雁 Unit 1 / Unit 2、光雁、8 月管理性捕获）",
+        "url": "https://gfp.sd.gov/goose/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Key Dates（2026 年各季节日期和申请日期）",
+        "url": "https://gfp.sd.gov/events/keydates/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "ARSD 41:06:16:07（雁季、光雁保护令、8 月管理性捕获、Unit 1 / Unit 2）",
+        "url": "https://sdlegislature.gov/Rules/Administrative/41:06:16:07",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP 2026 Nonresident Waterfowl 申请说明（抽签日期、各单元名额、价格、每人限 1 张、日期规定、季节）",
+        "url": "https://gfp.sd.gov/userdocs/docs/nonresidentwaterfowl_.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP 2026 Nonresident Early Fall Goose（9 月加拿大雁非居民执照：直接买、不限量、$51、只限 Unit 1）",
+        "url": "https://gfp.sd.gov/userdocs/docs/nonresidentearlyfallgoose-app.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "ARSD 41:06:16:11（非居民水禽执照名额、单元和私人土地限制）",
+        "url": "https://sdlegislature.gov/Rules/Administrative/41:06:16:11",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP 2025 年猎获报告：CANADA GEESE ALL SEASONS（加拿大雁全季合计和各非居民单元）",
+        "url": "https://gfp.sd.gov/images/Harvest_Reports/CANADA%20GEESE%20ALL%20SEASONS.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "brant",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "黑雁算作加拿大雁（GFP：「Includes brant and cackling geese」），同 Unit 1 / Unit 2 季节和每天 8 / 4 只的加拿大雁袋数；南达科他很少见。非居民须抽中非居民水禽执照（9 月早季可买 $51 早季执照）。",
+    "seasonsZh": "- 同加拿大雁：Unit 1 9 月 1 日–12 月 16 日；Unit 2 11 月 2 日–2027 年 2 月 14 日",
+    "bagLimitZh": "- 算在加拿大雁袋数里（Unit 1 每天 8、Unit 2 每天 4）",
+    "tagFees": [
+      {
+        "nameZh": "居民小型猎物执照（打水禽用）",
+        "nameEn": "Small Game License (resident)",
+        "residentFee": 36,
+        "nonresidentFee": 0,
+        "noteZh": "居民打鸭、雁、天鹅、鹤、鸽、沙锥用小型猎物执照 $36（或组合执照 $60、1 天执照 $15、12–17 岁 $5）。**非居民不适用**：非居民小型猎物执照不能打水禽，非居民要抽非居民水禽执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民水禽执照（Nonresident Waterfowl License，抽签）",
+        "nameEn": "Nonresident Waterfowl License",
+        "residentFee": 0,
+        "nonresidentFee": 145,
+        "noteZh": "**只限非居民、只能抽签**：00A（整季）和 00B（两段 5 天）$145；00V、00X、00Y、00Z（连续 3 天）$106。中签才扣款。11 月 1 日前每人 1 张，之后剩余执照不限、先到先得。居民不需要（填 $0）。",
+        "group": "license",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "州候鸟证书（State Migratory Bird Certificate）",
+        "nameEn": "State Migratory Bird Certificate",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "打鸭、雁、骨顶、天鹅、沙丘鹤、鸽、沙锥都要有（7 月 1 日–次年 6 月 30 日有效）；买时选传统或三只鸭的鸭袋数选项，整季不能换。不再含在非居民水禽执照里。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦水禽印花（Federal Waterfowl Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 29,
+        "nonresidentFee": 29,
+        "noteZh": "16 岁以上打鸭、雁、天鹅、秋沙鸭要有（GFP 网上电子印花 $29）；打骨顶、鹤、鸽、沙锥，春季光雁保护令和 8 月管理性捕获不要。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "购买积分（非居民水禽）",
+        "nameEn": "Preference Point (Nonresident Waterfowl)",
+        "nonresidentFee": 20,
+        "noteZh": "第一轮第一志愿没抽中时可以买 1 分（$20；申请时勾选或 9 月 15 日–12 月 15 日买），不会自动给。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 9 月加拿大雁执照（Nonresident Early Fall Canada Goose）",
+        "nameEn": "Nonresident Early Fall Canada Goose License",
+        "nonresidentFee": 51,
+        "noteZh": "只限非居民：2026 年 7 月 21 日起直接买、不限量，只在 9 月 1–30 日的 Unit 1 打加拿大雁，**不算在 11 月 1 日前 1 张非居民水禽执照里**（还要候鸟证书和联邦印花）。居民用小型猎物执照。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "goose-units",
+    "sources": [
+      {
+        "label": "GFP 2026 South Dakota Hunting and Trapping Handbook（执照和价格 p.8–23、非居民水禽单元 p.23–24、高地鸟 p.27–29、鸭区和雁区 p.31–34、其他季节 p.46、公路路权 p.65、无毒弹和向导 p.72–74、公共土地和保护区 p.84–85）",
+        "url": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Goose（加拿大雁 Unit 1 / Unit 2、光雁、8 月管理性捕获）",
+        "url": "https://gfp.sd.gov/goose/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Key Dates（2026 年各季节日期和申请日期）",
+        "url": "https://gfp.sd.gov/events/keydates/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "ARSD 41:06:16:07（雁季、光雁保护令、8 月管理性捕获、Unit 1 / Unit 2）",
+        "url": "https://sdlegislature.gov/Rules/Administrative/41:06:16:07",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "snow-goose",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "雪雁（含蓝色型）属光雁：秋季全州 9 月 26 日–2027 年 1 月 8 日，每天 50 只、持有不限（非居民要抽中非居民水禽执照）。**春季光雁保护令**不限袋数，可用装 3 发以上的霰弹枪和电子诱鸟器，射猎到日落后半小时，不要联邦印花；**非居民直接买 $61 保护令执照**（不用抽签）。2027 年保护令按规则是 2 月 15 日–5 月 15 日（本站推算）；2026 年春季全州打了 15.6 万只，非居民 3,643 人。",
+    "seasonsZh": "- **秋季**：全州 2026 年 9 月 26 日–2027 年 1 月 8 日\n- **春季保护令**：2027 年 2 月 15 日–5 月 15 日（推算；2026 年为 2 月 16 日–5 月 15 日）",
+    "bagLimitZh": "- 秋季每天 50 只，持有不限\n- 保护令期间不限",
+    "tagFees": [
+      {
+        "nameZh": "居民小型猎物执照（打水禽用）",
+        "nameEn": "Small Game License (resident)",
+        "residentFee": 36,
+        "nonresidentFee": 0,
+        "noteZh": "居民打鸭、雁、天鹅、鹤、鸽、沙锥用小型猎物执照 $36（或组合执照 $60、1 天执照 $15、12–17 岁 $5）。**非居民不适用**：非居民小型猎物执照不能打水禽，非居民要抽非居民水禽执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民水禽执照（Nonresident Waterfowl License，抽签）",
+        "nameEn": "Nonresident Waterfowl License",
+        "residentFee": 0,
+        "nonresidentFee": 145,
+        "noteZh": "**只限非居民、只能抽签**：00A（整季）和 00B（两段 5 天）$145；00V、00X、00Y、00Z（连续 3 天）$106。中签才扣款。11 月 1 日前每人 1 张，之后剩余执照不限、先到先得。居民不需要（填 $0）。",
+        "group": "license",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "州候鸟证书（State Migratory Bird Certificate）",
+        "nameEn": "State Migratory Bird Certificate",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "打鸭、雁、骨顶、天鹅、沙丘鹤、鸽、沙锥都要有（7 月 1 日–次年 6 月 30 日有效）；买时选传统或三只鸭的鸭袋数选项，整季不能换。不再含在非居民水禽执照里。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦水禽印花（Federal Waterfowl Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 29,
+        "nonresidentFee": 29,
+        "noteZh": "16 岁以上打鸭、雁、天鹅、秋沙鸭要有（GFP 网上电子印花 $29）；打骨顶、鹤、鸽、沙锥，春季光雁保护令和 8 月管理性捕获不要。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "购买积分（非居民水禽）",
+        "nameEn": "Preference Point (Nonresident Waterfowl)",
+        "nonresidentFee": 20,
+        "noteZh": "第一轮第一志愿没抽中时可以买 1 分（$20；申请时勾选或 9 月 15 日–12 月 15 日买），不会自动给。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民春季光雁保护令执照（Spring Light Goose Conservation Order）",
+        "nameEn": "Nonresident Spring Light Goose Conservation Order License",
+        "nonresidentFee": 61,
+        "noteZh": "只限非居民（12–17 岁 $21）：直接买，只在春季保护令期间打光雁，不要联邦印花，不算在非居民水禽执照里；2027 年价格以 2027 年执照为准。居民用小型猎物执照加候鸟证书。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "GFP 2026 South Dakota Hunting and Trapping Handbook（执照和价格 p.8–23、非居民水禽单元 p.23–24、高地鸟 p.27–29、鸭区和雁区 p.31–34、其他季节 p.46、公路路权 p.65、无毒弹和向导 p.72–74、公共土地和保护区 p.84–85）",
+        "url": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Goose（加拿大雁 Unit 1 / Unit 2、光雁、8 月管理性捕获）",
+        "url": "https://gfp.sd.gov/goose/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Key Dates（2026 年各季节日期和申请日期）",
+        "url": "https://gfp.sd.gov/events/keydates/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "ARSD 41:06:16:07（雁季、光雁保护令、8 月管理性捕获、Unit 1 / Unit 2）",
+        "url": "https://sdlegislature.gov/Rules/Administrative/41:06:16:07",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP 2026 年猎获报告：SNOW GEESE CONSERVATION ORDER（2026 年春季光雁保护令，2026-09-08 修订）",
+        "url": "https://gfp.sd.gov/images/Harvest_Reports/SNOW%20GEESE%20CONSERVATION%20ORDER.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP 2025 年猎获报告：SNOW GEESE REGULAR SEASON（秋季光雁）",
+        "url": "https://gfp.sd.gov/images/Harvest_Reports/SNOW%20GEESE%20REGULAR%20SEASON.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "rosss-goose",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "罗斯雁和雪雁同属光雁，同季同袋数：秋季全州 9 月 26 日–2027 年 1 月 8 日，每天 50 只（光雁合计）、持有不限；春季保护令不限，非居民直接买 $61 保护令执照。",
+    "seasonsZh": "- **秋季**：全州 2026 年 9 月 26 日–2027 年 1 月 8 日\n- **春季保护令**：2027 年 2 月 15 日–5 月 15 日（推算）",
+    "bagLimitZh": "- 光雁合计每天 50 只，持有不限\n- 保护令期间不限",
+    "tagFees": [
+      {
+        "nameZh": "居民小型猎物执照（打水禽用）",
+        "nameEn": "Small Game License (resident)",
+        "residentFee": 36,
+        "nonresidentFee": 0,
+        "noteZh": "居民打鸭、雁、天鹅、鹤、鸽、沙锥用小型猎物执照 $36（或组合执照 $60、1 天执照 $15、12–17 岁 $5）。**非居民不适用**：非居民小型猎物执照不能打水禽，非居民要抽非居民水禽执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民水禽执照（Nonresident Waterfowl License，抽签）",
+        "nameEn": "Nonresident Waterfowl License",
+        "residentFee": 0,
+        "nonresidentFee": 145,
+        "noteZh": "**只限非居民、只能抽签**：00A（整季）和 00B（两段 5 天）$145；00V、00X、00Y、00Z（连续 3 天）$106。中签才扣款。11 月 1 日前每人 1 张，之后剩余执照不限、先到先得。居民不需要（填 $0）。",
+        "group": "license",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "州候鸟证书（State Migratory Bird Certificate）",
+        "nameEn": "State Migratory Bird Certificate",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "打鸭、雁、骨顶、天鹅、沙丘鹤、鸽、沙锥都要有（7 月 1 日–次年 6 月 30 日有效）；买时选传统或三只鸭的鸭袋数选项，整季不能换。不再含在非居民水禽执照里。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦水禽印花（Federal Waterfowl Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 29,
+        "nonresidentFee": 29,
+        "noteZh": "16 岁以上打鸭、雁、天鹅、秋沙鸭要有（GFP 网上电子印花 $29）；打骨顶、鹤、鸽、沙锥，春季光雁保护令和 8 月管理性捕获不要。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "购买积分（非居民水禽）",
+        "nameEn": "Preference Point (Nonresident Waterfowl)",
+        "nonresidentFee": 20,
+        "noteZh": "第一轮第一志愿没抽中时可以买 1 分（$20；申请时勾选或 9 月 15 日–12 月 15 日买），不会自动给。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民春季光雁保护令执照（Spring Light Goose Conservation Order）",
+        "nameEn": "Nonresident Spring Light Goose Conservation Order License",
+        "nonresidentFee": 61,
+        "noteZh": "只限非居民（12–17 岁 $21）：直接买，只在春季保护令期间打光雁，不要联邦印花，不算在非居民水禽执照里；2027 年价格以 2027 年执照为准。居民用小型猎物执照加候鸟证书。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "GFP 2026 South Dakota Hunting and Trapping Handbook（执照和价格 p.8–23、非居民水禽单元 p.23–24、高地鸟 p.27–29、鸭区和雁区 p.31–34、其他季节 p.46、公路路权 p.65、无毒弹和向导 p.72–74、公共土地和保护区 p.84–85）",
+        "url": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Goose（加拿大雁 Unit 1 / Unit 2、光雁、8 月管理性捕获）",
+        "url": "https://gfp.sd.gov/goose/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Key Dates（2026 年各季节日期和申请日期）",
+        "url": "https://gfp.sd.gov/events/keydates/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "ARSD 41:06:16:07（雁季、光雁保护令、8 月管理性捕获、Unit 1 / Unit 2）",
+        "url": "https://sdlegislature.gov/Rules/Administrative/41:06:16:07",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "tundra-swan",
+    "status": "limited",
+    "access": [
+      "draw"
+    ],
+    "summaryZh": "小天鹅只能抽签：东部 35 个县，2026 年 10 月 3 日–2027 年 1 月 8 日；**居民 1,100 张、非居民 200 张**分开抽，每张 1 只、每人最多 2 张。居民年年抽不满（2026 年第一轮 803 人全中）；**非居民 2026 年 258 人抢 200 张，0 分约 74%**。**非居民还须持有 00B、00V、00X 或 00Y 非居民水禽执照**，只能在那张执照的单元和日期内打天鹅。有积分（三个积分池、立方加权）。2025 年成功率 18%。",
+    "seasonsZh": "- 东部 35 县：2026 年 10 月 3 日–2027 年 1 月 8 日\n- 2026 年抽签：第一轮 6 月 10 日–7 月 1 日、第二轮 8 月 19 日–9 月 3 日、剩余 9 月 10 日起先到先得；2027 年日期未公布",
+    "bagLimitZh": "- 每张许可 1 只，每人最多 2 张，打到后立即挂标签",
+    "tagFees": [
+      {
+        "nameZh": "居民小型猎物执照（打水禽用）",
+        "nameEn": "Small Game License (resident)",
+        "residentFee": 36,
+        "nonresidentFee": 0,
+        "noteZh": "居民打鸭、雁、天鹅、鹤、鸽、沙锥用小型猎物执照 $36（或组合执照 $60、1 天执照 $15、12–17 岁 $5）。**非居民不适用**：非居民小型猎物执照不能打水禽，非居民要抽非居民水禽执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民水禽执照（Nonresident Waterfowl License，抽签）",
+        "nameEn": "Nonresident Waterfowl License",
+        "residentFee": 0,
+        "nonresidentFee": 145,
+        "noteZh": "**只限非居民、只能抽签**：00A（整季）和 00B（两段 5 天）$145；00V、00X、00Y、00Z（连续 3 天）$106。中签才扣款。11 月 1 日前每人 1 张，之后剩余执照不限、先到先得。居民不需要（填 $0）。",
+        "group": "license",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "州候鸟证书（State Migratory Bird Certificate）",
+        "nameEn": "State Migratory Bird Certificate",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "打鸭、雁、骨顶、天鹅、沙丘鹤、鸽、沙锥都要有（7 月 1 日–次年 6 月 30 日有效）；买时选传统或三只鸭的鸭袋数选项，整季不能换。不再含在非居民水禽执照里。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦水禽印花（Federal Waterfowl Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 29,
+        "nonresidentFee": 29,
+        "noteZh": "16 岁以上打鸭、雁、天鹅、秋沙鸭要有（GFP 网上电子印花 $29）；打骨顶、鹤、鸽、沙锥，春季光雁保护令和 8 月管理性捕获不要。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "天鹅许可（Tundra Swan Permit，抽签）",
+        "nameEn": "Tundra Swan Permit",
+        "residentFee": 21,
+        "nonresidentFee": 40,
+        "noteZh": "只能抽签：居民 $21、非居民 $40，中签才扣款；每张 1 只，每人最多 2 张（第二张只能在第二轮以后拿）。**非居民还须持有 00B、00V、00X 或 00Y 非居民水禽执照**，只能在那张执照的单元和日期内打天鹅。",
+        "group": "tag",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "购买积分（天鹅）",
+        "nameEn": "Preference Point (Tundra Swan)",
+        "residentFee": 5,
+        "nonresidentFee": 20,
+        "noteZh": "第一轮第一志愿没抽中时可以买 1 分（居民 $5、非居民 $20），不会自动给。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "tundra-swan-units",
+    "sources": [
+      {
+        "label": "GFP 2026 South Dakota Hunting and Trapping Handbook（执照和价格 p.8–23、非居民水禽单元 p.23–24、高地鸟 p.27–29、鸭区和雁区 p.31–34、其他季节 p.46、公路路权 p.65、无毒弹和向导 p.72–74、公共土地和保护区 p.84–85）",
+        "url": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP 2026 Tundra Swan Permit 申请说明（抽签日期、居民 1,100 / 非居民 200 张、价格、非居民须有的水禽执照）",
+        "url": "https://gfp.sd.gov/UserDocs/nav/TundraSwan_permit.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Tundra Swan（开放县、每张 1 只、每人最多 2 张）",
+        "url": "https://gfp.sd.gov/tundra-swan/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "ARSD 41:06:16:09.01（天鹅季、开放县、最多 1,300 张其中非居民最多 200 张、第二轮和剩余）",
+        "url": "https://sdlegislature.gov/Rules/Administrative/41:06:16:09.01",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP / Go Outdoors South Dakota：Draw Statistics（2022–2026 年各轮 Draw Results 和 Draw Preference Breakdown 表）",
+        "url": "https://license.gooutdoorssouthdakota.com/License/DrawStatistics",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Preference Points（积分购买、三个积分池、立方加权、组队规则）",
+        "url": "https://gfp.sd.gov/preference-points/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP 2025 年猎获报告：TUNDRA SWAN（售出执照、猎获、成功率，2026-02-12 修订）",
+        "url": "https://gfp.sd.gov/images/Harvest_Reports/TUNDRA%20SWAN.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Key Dates（2026 年各季节日期和申请日期）",
+        "url": "https://gfp.sd.gov/events/keydates/",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "sandhill-crane",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "沙丘鹤 2026 年 9 月 26 日–11 月 22 日，只在西部开放（SD 25 号—SD 34 号—US 81 号公路一线以西），每天 3 只、持有 9 只；直接打，不用抽签和单独的鹤许可。**非居民用非居民小型猎物执照（$142，两段 5 天）或已抽中的非居民水禽执照（只在有效期内）**；都要州候鸟证书，不要联邦印花；必须用无毒弹。小心濒危的美洲鹤。",
+    "seasonsZh": "- 西部开放区：2026 年 9 月 26 日–11 月 22 日（58 天）",
+    "bagLimitZh": "- 每天 3 只、持有 9 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（打鹤；非居民也可用水禽执照）",
+        "nameEn": "Small Game License",
+        "residentFee": 36,
+        "nonresidentFee": 142,
+        "noteZh": "居民小型猎物执照 $36。非居民用小型猎物执照 $142（两段 5 天内）；**已抽中的非居民水禽执照也可以打鹤**（只在执照有效期内，不用再买小型猎物执照）。不要联邦印花。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "州候鸟证书（State Migratory Bird Certificate）",
+        "nameEn": "State Migratory Bird Certificate",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "打鸭、雁、骨顶、天鹅、沙丘鹤、鸽、沙锥都要有（7 月 1 日–次年 6 月 30 日有效）；买时选传统或三只鸭的鸭袋数选项，整季不能换。不再含在非居民水禽执照里。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GFP 2026 South Dakota Hunting and Trapping Handbook（执照和价格 p.8–23、非居民水禽单元 p.23–24、高地鸟 p.27–29、鸭区和雁区 p.31–34、其他季节 p.46、公路路权 p.65、无毒弹和向导 p.72–74、公共土地和保护区 p.84–85）",
+        "url": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Sandhill Crane（开放区和执照）",
+        "url": "https://gfp.sd.gov/sandhill-crane/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Key Dates（2026 年各季节日期和申请日期）",
+        "url": "https://gfp.sd.gov/events/keydates/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "USFWS：Status and Harvests of Sandhill Cranes 2026（表 1：2025–26 季中部大陆种群各州猎获、猎人、出猎日）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-09/status-and-harvests-of-sandhill-cranes-2026.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "mourning-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "哀鸽全州 9 月 1 日–11 月 9 日，每天 15 只、持有 45 只；须有小型猎物执照（**非居民 $142，两段 5 天**）和州候鸟证书，不要联邦印花。只能打飞着的鸽，霰弹枪最多 3 发，公路路权和大部分州立公园 / 游憩区不能打鸽。灰斑鸠全年可打、不限数量。",
+    "seasonsZh": "- 全州 2026 年 9 月 1 日–11 月 9 日",
+    "bagLimitZh": "- 每天 15 只、持有 45 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 36,
+        "nonresidentFee": 142,
+        "noteZh": "居民 $36（或组合执照 $60、1 天执照 $15、12–17 岁 $5）。**非居民 $142，只在两段、每段连续 5 天内有效**（买时两个开始日期都要填，开始前可改），一年可以买多张。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "州候鸟证书（State Migratory Bird Certificate）",
+        "nameEn": "State Migratory Bird Certificate",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "打鸭、雁、骨顶、天鹅、沙丘鹤、鸽、沙锥都要有（7 月 1 日–次年 6 月 30 日有效）；买时选传统或三只鸭的鸭袋数选项，整季不能换。不再含在非居民水禽执照里。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GFP 2026 South Dakota Hunting and Trapping Handbook（执照和价格 p.8–23、非居民水禽单元 p.23–24、高地鸟 p.27–29、鸭区和雁区 p.31–34、其他季节 p.46、公路路权 p.65、无毒弹和向导 p.72–74、公共土地和保护区 p.84–85）",
+        "url": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Mourning Dove（限制和灰斑鸠）",
+        "url": "https://gfp.sd.gov/mourning-dove/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Key Dates（2026 年各季节日期和申请日期）",
+        "url": "https://gfp.sd.gov/events/keydates/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP 2025 年猎获报告：Statewide Combined Harvest（灰山鹑、草原松鸡、哀鸽等的猎人、出猎日、猎获，2026-07-28 修订）",
+        "url": "https://gfp.sd.gov/images/Harvest_Reports/Statewide%20Combined%20Harvest.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "eurasian-collared-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "灰斑鸠在南达科他全年可打，不限每天袋数和持有量（GFP 哀鸽页：「open to hunting year-round without a daily or possession limit」）；本站列在哀鸽条目里。须有狩猎执照（非居民小型猎物执照 $142，两段 5 天）。",
+    "seasonsZh": "- 全年",
+    "bagLimitZh": "- 不限",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 36,
+        "nonresidentFee": 142,
+        "noteZh": "居民 $36（或组合执照 $60、1 天执照 $15、12–17 岁 $5）。**非居民 $142，只在两段、每段连续 5 天内有效**（买时两个开始日期都要填，开始前可改），一年可以买多张。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GFP：Mourning Dove（限制和灰斑鸠）",
+        "url": "https://gfp.sd.gov/mourning-dove/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP 2026 South Dakota Hunting and Trapping Handbook（执照和价格 p.8–23、非居民水禽单元 p.23–24、高地鸟 p.27–29、鸭区和雁区 p.31–34、其他季节 p.46、公路路权 p.65、无毒弹和向导 p.72–74、公共土地和保护区 p.84–85）",
+        "url": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "wilsons-snipe",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "沙锥全州 9 月 1 日–10 月 31 日，每天 5 只、持有 15 只；须有小型猎物执照（非居民 $142，两段 5 天）、州候鸟证书，必须用无毒弹，不要联邦印花。",
+    "seasonsZh": "- 全州 2026 年 9 月 1 日–10 月 31 日",
+    "bagLimitZh": "- 每天 5 只、持有 15 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 36,
+        "nonresidentFee": 142,
+        "noteZh": "居民 $36（或组合执照 $60、1 天执照 $15、12–17 岁 $5）。**非居民 $142，只在两段、每段连续 5 天内有效**（买时两个开始日期都要填，开始前可改），一年可以买多张。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "州候鸟证书（State Migratory Bird Certificate）",
+        "nameEn": "State Migratory Bird Certificate",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "打鸭、雁、骨顶、天鹅、沙丘鹤、鸽、沙锥都要有（7 月 1 日–次年 6 月 30 日有效）；买时选传统或三只鸭的鸭袋数选项，整季不能换。不再含在非居民水禽执照里。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GFP 2026 South Dakota Hunting and Trapping Handbook（执照和价格 p.8–23、非居民水禽单元 p.23–24、高地鸟 p.27–29、鸭区和雁区 p.31–34、其他季节 p.46、公路路权 p.65、无毒弹和向导 p.72–74、公共土地和保护区 p.84–85）",
+        "url": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Snipe",
+        "url": "https://gfp.sd.gov/snipe/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Key Dates（2026 年各季节日期和申请日期）",
+        "url": "https://gfp.sd.gov/events/keydates/",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "american-crow",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "乌鸦全州两季：9 月 1 日–10 月 31 日和 3 月 1 日–4 月 30 日（ARSD 41:06:39:01 固定日期），不限数量、射猎时间不限，可用电子诱鸟器和步枪。居民任何狩猎执照；非居民任何非居民狩猎执照（最便宜的是 Predator/Varmint $46）。",
+    "seasonsZh": "- 秋季 2026 年 9 月 1 日–10 月 31 日\n- 春季 2027 年 3 月 1 日–4 月 30 日",
+    "bagLimitZh": "- 不限",
+    "tagFees": [
+      {
+        "nameZh": "任何狩猎执照（打乌鸦）",
+        "nameEn": "Any Hunting License",
+        "residentFee": 36,
+        "nonresidentFee": 46,
+        "noteZh": "居民任何狩猎或毛皮动物执照（16 岁以下有猎人教育合格证的不用）；非居民任何非居民狩猎执照，最便宜的是非居民 Predator/Varmint 执照 $46（这里按它算），小型猎物或水禽执照也行。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GFP 2026 South Dakota Hunting and Trapping Handbook（执照和价格 p.8–23、非居民水禽单元 p.23–24、高地鸟 p.27–29、鸭区和雁区 p.31–34、其他季节 p.46、公路路权 p.65、无毒弹和向导 p.72–74、公共土地和保护区 p.84–85）",
+        "url": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：American Crow",
+        "url": "https://gfp.sd.gov/american-crow/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Key Dates（2026 年各季节日期和申请日期）",
+        "url": "https://gfp.sd.gov/events/keydates/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "ARSD 41:06:39:01（乌鸦季节）",
+        "url": "https://sdlegislature.gov/Rules/Administrative/41:06:39:01",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "ring-necked-pheasant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "雉鸡常规季全州 2026 年 10 月 17 日–2027 年 1 月 31 日，每天 3 只公鸡、持有 15 只，**每天上午 10 点（中部时间）才开打**。之前有居民和非居民青少年季（9 月 26 日–10 月 4 日）和**只限居民、只在公共土地的开季（10 月 10–12 日）**。**非居民须买非居民小型猎物执照（$142，两段各连续 5 天，买时定日期，一年可买多张）**，不用抽签。2025 年全州 139,650 人打到 135 万只（非居民 82,574 人、76.8 万只），最多的县 Brown、Beadle、Brule、Spink、Tripp。",
+    "seasonsZh": "2026–27 年：\n- **青少年**（12–17 岁，居民和非居民）：9 月 26 日–10 月 4 日\n- **只限居民**（只在公共土地）：10 月 10–12 日\n- **常规季**：10 月 17 日–2027 年 1 月 31 日（个别猎鸟保护区 12 月起）",
+    "bagLimitZh": "- 每天 3 只公雉鸡，持有 15 只（居民专属季持有 9 只）",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 36,
+        "nonresidentFee": 142,
+        "noteZh": "居民 $36（或组合执照 $60、1 天执照 $15、12–17 岁 $5）。**非居民 $142，只在两段、每段连续 5 天内有效**（买时两个开始日期都要填，开始前可改），一年可以买多张。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GFP 2026 South Dakota Hunting and Trapping Handbook（执照和价格 p.8–23、非居民水禽单元 p.23–24、高地鸟 p.27–29、鸭区和雁区 p.31–34、其他季节 p.46、公路路权 p.65、无毒弹和向导 p.72–74、公共土地和保护区 p.84–85）",
+        "url": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Pheasant（非居民小型猎物执照两段 5 天、青少年季）",
+        "url": "https://gfp.sd.gov/pheasant/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Key Dates（2026 年各季节日期和申请日期）",
+        "url": "https://gfp.sd.gov/events/keydates/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP 2025 年猎获报告：PHEASANT（全州、居民专属季、青少年季，2026-04-20 修订）",
+        "url": "https://gfp.sd.gov/images/Harvest_Reports/PHEASANT.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Hunting Areas（Public Hunting Atlas、Walk-In Area、CREP、CHAP、GPA、WPA、州学校土地等）",
+        "url": "https://gfp.sd.gov/hunting-areas/",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "sharp-tailed-grouse",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "尖尾松鸡和草原松鸡、披肩榛鸡同一季：全州 2026 年 9 月 19 日–2027 年 1 月 31 日，三种合计每天 3 只、持有 15 只，日出到日落。主要在中西部草原（国家草原等大片草地）。非居民用小型猎物执照（$142，两段 5 天）。2025 年全州草原松鸡类（两种合计）17,049 人打到 53,422 只。",
+    "seasonsZh": "- 全州 2026 年 9 月 19 日–2027 年 1 月 31 日",
+    "bagLimitZh": "- 和草原松鸡、披肩榛鸡合计每天 3 只、持有 15 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 36,
+        "nonresidentFee": 142,
+        "noteZh": "居民 $36（或组合执照 $60、1 天执照 $15、12–17 岁 $5）。**非居民 $142，只在两段、每段连续 5 天内有效**（买时两个开始日期都要填，开始前可改），一年可以买多张。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GFP 2026 South Dakota Hunting and Trapping Handbook（执照和价格 p.8–23、非居民水禽单元 p.23–24、高地鸟 p.27–29、鸭区和雁区 p.31–34、其他季节 p.46、公路路权 p.65、无毒弹和向导 p.72–74、公共土地和保护区 p.84–85）",
+        "url": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Sharp-tailed Grouse and Greater Prairie-chicken",
+        "url": "https://gfp.sd.gov/prairie-grouse/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Key Dates（2026 年各季节日期和申请日期）",
+        "url": "https://gfp.sd.gov/events/keydates/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP 2025 年猎获报告：Statewide Combined Harvest（灰山鹑、草原松鸡、哀鸽等的猎人、出猎日、猎获，2026-07-28 修订）",
+        "url": "https://gfp.sd.gov/images/Harvest_Reports/Statewide%20Combined%20Harvest.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "greater-prairie-chicken",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "草原松鸡和尖尾松鸡同季同袋数：全州 2026 年 9 月 19 日–2027 年 1 月 31 日，合计每天 3 只、持有 15 只；分布在中部草原（Fort Pierre 国家草原一带常和尖尾松鸡混群）。非居民用小型猎物执照（$142，两段 5 天）。",
+    "seasonsZh": "- 全州 2026 年 9 月 19 日–2027 年 1 月 31 日",
+    "bagLimitZh": "- 和尖尾松鸡、披肩榛鸡合计每天 3 只、持有 15 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 36,
+        "nonresidentFee": 142,
+        "noteZh": "居民 $36（或组合执照 $60、1 天执照 $15、12–17 岁 $5）。**非居民 $142，只在两段、每段连续 5 天内有效**（买时两个开始日期都要填，开始前可改），一年可以买多张。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GFP 2026 South Dakota Hunting and Trapping Handbook（执照和价格 p.8–23、非居民水禽单元 p.23–24、高地鸟 p.27–29、鸭区和雁区 p.31–34、其他季节 p.46、公路路权 p.65、无毒弹和向导 p.72–74、公共土地和保护区 p.84–85）",
+        "url": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Sharp-tailed Grouse and Greater Prairie-chicken",
+        "url": "https://gfp.sd.gov/prairie-grouse/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Key Dates（2026 年各季节日期和申请日期）",
+        "url": "https://gfp.sd.gov/events/keydates/",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "ruffed-grouse",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "披肩榛鸡法定全州开放（和草原松鸡类同季：9 月 19 日–2027 年 1 月 31 日，合计每天 3 只、持有 15 只），但 GFP 说在南达科他**只分布在 Black Hills 国家森林**（北部白杨林最多）。非居民用小型猎物执照（$142，两段 5 天）。GFP 没有披肩榛鸡的猎获数据。",
+    "seasonsZh": "- 全州（实际只在 Black Hills）2026 年 9 月 19 日–2027 年 1 月 31 日",
+    "bagLimitZh": "- 和草原松鸡类合计每天 3 只、持有 15 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 36,
+        "nonresidentFee": 142,
+        "noteZh": "居民 $36（或组合执照 $60、1 天执照 $15、12–17 岁 $5）。**非居民 $142，只在两段、每段连续 5 天内有效**（买时两个开始日期都要填，开始前可改），一年可以买多张。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GFP 2026 South Dakota Hunting and Trapping Handbook（执照和价格 p.8–23、非居民水禽单元 p.23–24、高地鸟 p.27–29、鸭区和雁区 p.31–34、其他季节 p.46、公路路权 p.65、无毒弹和向导 p.72–74、公共土地和保护区 p.84–85）",
+        "url": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Ruffed Grouse（只在 Black Hills 国家森林有）",
+        "url": "https://gfp.sd.gov/ruffed-grouse/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Key Dates（2026 年各季节日期和申请日期）",
+        "url": "https://gfp.sd.gov/events/keydates/",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "gray-partridge",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "灰山鹑和石鸡同季：全州 2026 年 9 月 19 日–2027 年 1 月 31 日，合计每天 5 只、持有 15 只，日出到日落。非居民用小型猎物执照（$142，两段 5 天）。多是打雉鸡时顺带碰到（2025 年约 0.29 只/天）。",
+    "seasonsZh": "- 全州 2026 年 9 月 19 日–2027 年 1 月 31 日",
+    "bagLimitZh": "- 和石鸡合计每天 5 只、持有 15 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 36,
+        "nonresidentFee": 142,
+        "noteZh": "居民 $36（或组合执照 $60、1 天执照 $15、12–17 岁 $5）。**非居民 $142，只在两段、每段连续 5 天内有效**（买时两个开始日期都要填，开始前可改），一年可以买多张。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GFP 2026 South Dakota Hunting and Trapping Handbook（执照和价格 p.8–23、非居民水禽单元 p.23–24、高地鸟 p.27–29、鸭区和雁区 p.31–34、其他季节 p.46、公路路权 p.65、无毒弹和向导 p.72–74、公共土地和保护区 p.84–85）",
+        "url": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Gray Partridge and Chukar",
+        "url": "https://gfp.sd.gov/partridge/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Key Dates（2026 年各季节日期和申请日期）",
+        "url": "https://gfp.sd.gov/events/keydates/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP 2025 年猎获报告：Statewide Combined Harvest（灰山鹑、草原松鸡、哀鸽等的猎人、出猎日、猎获，2026-07-28 修订）",
+        "url": "https://gfp.sd.gov/images/Harvest_Reports/Statewide%20Combined%20Harvest.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "chukar",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "石鸡和灰山鹑同季同袋数（9 月 19 日–2027 年 1 月 31 日，合计每天 5 只），但 GFP 说「No wild populations of chukar are known to persist in the state」，偶尔碰到的是放养逃逸的。",
+    "seasonsZh": "- 全州 2026 年 9 月 19 日–2027 年 1 月 31 日",
+    "bagLimitZh": "- 和灰山鹑合计每天 5 只、持有 15 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 36,
+        "nonresidentFee": 142,
+        "noteZh": "居民 $36（或组合执照 $60、1 天执照 $15、12–17 岁 $5）。**非居民 $142，只在两段、每段连续 5 天内有效**（买时两个开始日期都要填，开始前可改），一年可以买多张。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GFP 2026 South Dakota Hunting and Trapping Handbook（执照和价格 p.8–23、非居民水禽单元 p.23–24、高地鸟 p.27–29、鸭区和雁区 p.31–34、其他季节 p.46、公路路权 p.65、无毒弹和向导 p.72–74、公共土地和保护区 p.84–85）",
+        "url": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Gray Partridge and Chukar",
+        "url": "https://gfp.sd.gov/partridge/",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "bobwhite-quail",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "山齿鹑全州 2026 年 10 月 17 日–2027 年 1 月 31 日，每天 5 只、持有 15 只；GFP 说南达科他在分布区最北端，野生鹌鹑只在州的东南角。非居民用小型猎物执照（$142，两段 5 天）。没有猎获数据。",
+    "seasonsZh": "- 全州 2026 年 10 月 17 日–2027 年 1 月 31 日",
+    "bagLimitZh": "- 每天 5 只、持有 15 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 36,
+        "nonresidentFee": 142,
+        "noteZh": "居民 $36（或组合执照 $60、1 天执照 $15、12–17 岁 $5）。**非居民 $142，只在两段、每段连续 5 天内有效**（买时两个开始日期都要填，开始前可改），一年可以买多张。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GFP 2026 South Dakota Hunting and Trapping Handbook（执照和价格 p.8–23、非居民水禽单元 p.23–24、高地鸟 p.27–29、鸭区和雁区 p.31–34、其他季节 p.46、公路路权 p.65、无毒弹和向导 p.72–74、公共土地和保护区 p.84–85）",
+        "url": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Quail",
+        "url": "https://gfp.sd.gov/quail/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Key Dates（2026 年各季节日期和申请日期）",
+        "url": "https://gfp.sd.gov/events/keydates/",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "greater-sage-grouse",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "艾草松鸡季节关闭（手册：「GREATER SAGE GROUSE — SEASON CLOSED」，ARSD 41:06:10:01）。现在只在 Butte、Harding 两县有；GFP 要连续两年各 lek 合计至少 300 只雄鸟才考虑重开（只限居民、抽签），2024 年 17 个 lek 只数到 94 只雄鸟。最后一季是 2016 年。",
+    "sources": [
+      {
+        "label": "GFP 2026 South Dakota Hunting and Trapping Handbook（执照和价格 p.8–23、非居民水禽单元 p.23–24、高地鸟 p.27–29、鸭区和雁区 p.31–34、其他季节 p.46、公路路权 p.65、无毒弹和向导 p.72–74、公共土地和保护区 p.84–85）",
+        "url": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP：Sage Grouse（季节关闭）",
+        "url": "https://gfp.sd.gov/sage-grouse/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "GFP 猎获报告：Sage Grouse（最后一季 2016 年）",
+        "url": "https://gfp.sd.gov/UserDocs/Sage_Grouse.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  }
+]

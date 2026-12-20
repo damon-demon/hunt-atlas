@@ -1,0 +1,1541 @@
+{
+  "mapNoteZh": "猎区是南达科他州狩猎、渔业和公园局（GFP）划的狩猎单元（Hunting Unit），用 GFP 2026 年抽签和许可系统里印的单元编号表示：狩猎代码去掉最后两位许可类型就是单元，例如 02A01 → 02A，LC101 → LC1，CU111 → CU1，00A86 → 00A。每个季节有自己的一套单元，同一个编号在不同季节是不同的地方（West River 鹿 02A、叉角羚 02A、火鸡 02A 各不相同）。地图上的单元边界是按南达科他州行政法规（ARSD 第 41:06 篇）里每个单元的文字描述重新画的：整县或几个县组成的单元用美国人口普查局 TIGER/Line 2025 的县界拼出；县内沿公路或河流划分的单元用 TIGER 的公路、河流线切开；扣除的保护区、州立公园、国家公园和国家森林边界用美国地质调查局 PAD-US 4.1 的公开数据。春季火鸡用 2026 年春季有效的规定文本（2024 年 11 月 11 日生效的版本），秋季火鸡用 2026 年秋季有效的文本。2026 年抽签名单里的单元有 53 个没有画：有的边界沿开放数据里没有的线（测量地段线、某一段州属土地或公路名称对不上），有的规定里的道路和河流在开放数据里接不上，Black Hills 一带的单元边界沿大量森林道路、市界和公园边界，这次没有重画；凡是不能按文字准确画出的单元，宁可不画，也不用近似边界代替。没画的单元：West River 鹿 21B、27A、27B、27L、35A、35C、35L；East River 鹿 13A、13L、36A；Black Hills 鹿 BH1；叉角羚 21A；Black Hills 马鹿（全部单元）；Black Hills 射弓马鹿（全部单元）；草原马鹿 15A、27A、49A、WRA；大角羊（全部单元）；春季火鸡 27A、58B、BH1；秋季火鸡 BH1。这些单元在地图上不显示，具体范围以 GFP 的狩猎规定为准。鹿枪猎分 West River（密苏里河以西）草原单元、East River（以东）单元、Black Hills 单元和三处国家野生动物保护区单元（Sand Lake、Lacreek、Waubay；同一保护区的几个编号画的都是整个保护区，Lacreek 保护区内具体开放哪些地方由保护区规定）；射弓鹿和前装枪鹿全州一个单元 ST1，射弓鹿也可买只限 West River（WR1）或 East River（ER1）的许可，ST1 和 WR1 都不含 Custer 州立公园，特别公鹿许可也用 WR1、ER1（这三个单元来自 GFP 公开的射弓、前装枪鹿单元图层）；青少年、导师带猎和学徒猎人鹿许可只分两个区：03（西部 12 个单元，限任意无角鹿）和 13（其余地区，但不含东南部 11 个单元，限无角白尾鹿）。Lower Brule 保留地西边的鹿 45D 和叉角羚 45B 按规定从保留地西北角量 18、20、19、1.5 英里画出，规定的里程和保留地西南角差约 540 米。Custer 州立公园（CU1）的鹿、马鹿、叉角羚、大角羊、春季火鸡和野牛都单独抽签，公园不属于周围的任何单元。非居民水禽许可分 6 个单元：00A（东南部 5 个县，整季有效）、00B（00A 以外的全州，两段 5 天）；00V、00X、00Y、00Z 是连续 3 天的许可，其中 00V、00X、00Z 只能在私人土地上打猎。小天鹅只在东部 35 个县开放（00A）。美洲狮许可只发给本州居民，没有画区；山羊（Mountain Goat）不发许可。野鸭的 High Plains / Low Plains 各区和雁类 Unit 1、Unit 2 有不少边界沿公路划定，地图上没有画。印第安保留地、Badlands 国家公园和其他联邦、州属土地除规定写明扣除的以外都没有从单元里扣掉，能否在这些地方打猎、需要什么许可，以管理单位和部落的规定为准。各图层的单元名单都已和 2026 年抽签名单逐一核对。为了加载快做了简化：只删减了多余的点，相邻单元共用的边界简化后仍然重合，与重画的边界最多差约 14 米。边界以 GFP 的狩猎规定和 ARSD 第 41:06 篇的文字描述为准。",
+  "layers": [
+    {
+      "layer": "deer-west-river",
+      "nameZh": "West River 鹿猎区（West River Deer Unit，西河枪猎季）",
+      "file": "deer-west-river.geojson",
+      "source": {
+        "label": "ARSD 41:06:20:02 West River prairie deer season, open units (South Dakota Administrative Rules)",
+        "url": "https://sdlegislature.gov/Rules/Administrative/41:06:20:02",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau TIGER/Line Shapefiles 2025, South Dakota: county subdivisions (dissolved to counties), and all lines / faces / feature names of the counties split by roads or rivers",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "USGS Protected Areas Database of the United States (PAD-US) 4.1, public feature services (fee and proclamation boundaries)",
+          "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "USGS PAD-US 4.1, proclamation and other planning boundaries (national park and forest boundaries)",
+          "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Proclamation_and_Other_Planning_Boundaries_PADUS/FeatureServer/0",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "GFP Draw Statistics, Year 2026, first drawing: West River Deer (unit list check)",
+          "url": "https://license.gooutdoorssouthdakota.com/License/DrawStatistics",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "GFP \"Hunting Units\" web map (gfp.sd.gov/maps; for comparison, not a geometry source)",
+          "url": "https://experience.arcgis.com/experience/eab1f1f8a7c34cd89b9777c6e786f08b",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "02A",
+          "name": "Unit 02A – Pennington and Meade counties within Interstate 90, 160th Avenue / Meade County Road 21 (New Underwood Road), the Belle Fourche River, the Cheyenne River and the east Pennington County line"
+        },
+        {
+          "zoneId": "02C",
+          "name": "Unit 02C – Pennington County south of Interstate 90 and east of the Cheyenne River"
+        },
+        {
+          "zoneId": "11A",
+          "name": "Unit 11A – Bennett County north of U.S. Highway 18"
+        },
+        {
+          "zoneId": "11B",
+          "name": "Unit 11B – Bennett County south of U.S. Highway 18, excluding Lacreek National Wildlife Refuge"
+        },
+        {
+          "zoneId": "15A",
+          "name": "Unit 15A – Butte County except Unit 15B"
+        },
+        {
+          "zoneId": "15B",
+          "name": "Unit 15B – Butte County south of U.S. Highway 212 and west of State Highway 79, and Lawrence County north of Interstate 90"
+        },
+        {
+          "zoneId": "20A",
+          "name": "Unit 20A – Corson County"
+        },
+        {
+          "zoneId": "21A",
+          "name": "Unit 21A – Custer County east of State Highway 79 and Pennington County south of Interstate 90 between State Highway 79 and the Cheyenne River"
+        },
+        {
+          "zoneId": "24A",
+          "name": "Unit 24A – Dewey County except Unit 24B"
+        },
+        {
+          "zoneId": "24B",
+          "name": "Unit 24B – Little Moreau Recreation Area and Game Production Area (Dewey County)"
+        },
+        {
+          "zoneId": "30A",
+          "name": "Unit 30A – Gregory County"
+        },
+        {
+          "zoneId": "30B",
+          "name": "Unit 30B – Gregory County"
+        },
+        {
+          "zoneId": "31A",
+          "name": "Unit 31A – Haakon County"
+        },
+        {
+          "zoneId": "39A",
+          "name": "Unit 39A – Jackson County north of the White River, excluding Badlands National Park"
+        },
+        {
+          "zoneId": "39B",
+          "name": "Unit 39B – Jackson County south of the White River"
+        },
+        {
+          "zoneId": "41A",
+          "name": "Unit 41A – Jones County except Unit 45D"
+        },
+        {
+          "zoneId": "45A",
+          "name": "Unit 45A – Lyman County except Units 45B, 45C and 45D"
+        },
+        {
+          "zoneId": "45B",
+          "name": "Unit 45B – Lyman County east of State Highway 47, except Unit 45C"
+        },
+        {
+          "zoneId": "45C",
+          "name": "Unit 45C – Lower Brule Indian Reservation (Lyman and Stanley counties)"
+        },
+        {
+          "zoneId": "45D",
+          "name": "Unit 45D – Lyman, Stanley and Jones counties within the line 18 miles west, 20 miles south and 19 miles east of the Lower Brule Reservation’s northwest corner"
+        },
+        {
+          "zoneId": "49A",
+          "name": "Unit 49A – Meade County east of Interstate 90, south of U.S. Highway 212 and west of Meade County Roads 23, 23-28 and 21, and Pennington County west of 160th Avenue and north of Interstate 90"
+        },
+        {
+          "zoneId": "49B",
+          "name": "Unit 49B – Meade County south of U.S. Highway 212, east of Meade County Roads 21, 23 and 23-28 and north of the Belle Fourche River"
+        },
+        {
+          "zoneId": "50A",
+          "name": "Unit 50A – Mellette County"
+        },
+        {
+          "zoneId": "53A",
+          "name": "Unit 53A – Perkins County north of State Highway 20"
+        },
+        {
+          "zoneId": "53C",
+          "name": "Unit 53C – Perkins County south of State Highway 20 and Meade County north of U.S. Highway 212"
+        },
+        {
+          "zoneId": "58A",
+          "name": "Unit 58A – Stanley County except Units 45C and 45D"
+        },
+        {
+          "zoneId": "58D",
+          "name": "Unit 58D – Stanley County except Units 45C and 45D, including the Oahe Downstream Recreation Area below Oahe Dam (wheelchair-user licences)"
+        },
+        {
+          "zoneId": "60A",
+          "name": "Unit 60A – Tripp County"
+        },
+        {
+          "zoneId": "64A",
+          "name": "Unit 64A – Ziebach County"
+        },
+        {
+          "zoneId": "65A",
+          "name": "Unit 65A – Oglala Lakota County"
+        },
+        {
+          "zoneId": "67A",
+          "name": "Unit 67A – Todd County"
+        }
+      ],
+      "method": "Unit boundaries drawn from the ARSD unit descriptions with Census TIGER/Line 2025 and USGS PAD-US 4.1",
+      "missingZones": [
+        {
+          "zoneId": "21B",
+          "reason": "boundary follows section lines (T6S R7E) and Custer County Road 101 - no open survey-line data"
+        },
+        {
+          "zoneId": "27A",
+          "reason": "boundary follows section lines (T6S R7E) - no open survey-line data"
+        },
+        {
+          "zoneId": "27B",
+          "reason": "defined as Fall River County except 27A and 27L, which cannot be drawn"
+        },
+        {
+          "zoneId": "27L",
+          "reason": "Hill Ranch Game Production Area and adjoining Forest Service / Bureau of Reclamation lands - no open polygon"
+        },
+        {
+          "zoneId": "35A",
+          "reason": "excludes the parts of Custer National Forest in 35L, which cannot be drawn"
+        },
+        {
+          "zoneId": "35C",
+          "reason": "excludes the parts of Custer National Forest in 35L, which cannot be drawn"
+        },
+        {
+          "zoneId": "35L",
+          "reason": "Custer National Forest in Harding County except West Short Pines and the SD part of Long Pines - the open forest polygon does not name its parts"
+        }
+      ]
+    },
+    {
+      "layer": "deer-east-river",
+      "nameZh": "East River 鹿猎区（East River Deer Unit，东河枪猎季）",
+      "file": "deer-east-river.geojson",
+      "source": {
+        "label": "ARSD 41:06:21:02 East River deer season, open units (South Dakota Administrative Rules)",
+        "url": "https://sdlegislature.gov/Rules/Administrative/41:06:21:02",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau TIGER/Line Shapefiles 2025, South Dakota: county subdivisions (dissolved to counties), and all lines / faces / feature names of the counties split by roads or rivers",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "USGS Protected Areas Database of the United States (PAD-US) 4.1, public feature services (fee and proclamation boundaries)",
+          "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "GFP Draw Statistics, Year 2026, first drawing: East River Deer (unit list check)",
+          "url": "https://license.gooutdoorssouthdakota.com/License/DrawStatistics",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "GFP \"Hunting Units\" web map (gfp.sd.gov/maps; for comparison, not a geometry source)",
+          "url": "https://experience.arcgis.com/experience/eab1f1f8a7c34cd89b9777c6e786f08b",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "01A",
+          "name": "Unit 01A – Minnehaha County"
+        },
+        {
+          "zoneId": "03A",
+          "name": "Unit 03A – Brown County, excluding Sand Lake National Wildlife Refuge"
+        },
+        {
+          "zoneId": "04A",
+          "name": "Unit 04A – Beadle County"
+        },
+        {
+          "zoneId": "05A",
+          "name": "Unit 05A – Codington County"
+        },
+        {
+          "zoneId": "06A",
+          "name": "Unit 06A – Brookings County"
+        },
+        {
+          "zoneId": "07A",
+          "name": "Unit 07A – Yankton County"
+        },
+        {
+          "zoneId": "08A",
+          "name": "Unit 08A – Davison County"
+        },
+        {
+          "zoneId": "10A",
+          "name": "Unit 10A – Aurora County"
+        },
+        {
+          "zoneId": "12A",
+          "name": "Unit 12A – Bon Homme County"
+        },
+        {
+          "zoneId": "14A",
+          "name": "Unit 14A – Buffalo County, excluding the Pease Game Production Area (Unit 13L)"
+        },
+        {
+          "zoneId": "16A",
+          "name": "Unit 16A – Campbell County"
+        },
+        {
+          "zoneId": "17A",
+          "name": "Unit 17A – Charles Mix County, excluding Lake Andes National Wildlife Refuge"
+        },
+        {
+          "zoneId": "18A",
+          "name": "Unit 18A – Clark County"
+        },
+        {
+          "zoneId": "19A",
+          "name": "Unit 19A – Clay County"
+        },
+        {
+          "zoneId": "22A",
+          "name": "Unit 22A – Day County, excluding Waubay National Wildlife Refuge"
+        },
+        {
+          "zoneId": "23A",
+          "name": "Unit 23A – Deuel County"
+        },
+        {
+          "zoneId": "25A",
+          "name": "Unit 25A – Douglas County"
+        },
+        {
+          "zoneId": "26A",
+          "name": "Unit 26A – Edmunds County"
+        },
+        {
+          "zoneId": "28A",
+          "name": "Unit 28A – Faulk County"
+        },
+        {
+          "zoneId": "29A",
+          "name": "Unit 29A – Grant County"
+        },
+        {
+          "zoneId": "32A",
+          "name": "Unit 32A – Hamlin County"
+        },
+        {
+          "zoneId": "33A",
+          "name": "Unit 33A – Hand County"
+        },
+        {
+          "zoneId": "34A",
+          "name": "Unit 34A – Hanson County"
+        },
+        {
+          "zoneId": "37A",
+          "name": "Unit 37A – Hutchinson County"
+        },
+        {
+          "zoneId": "38A",
+          "name": "Unit 38A – Hyde County"
+        },
+        {
+          "zoneId": "40A",
+          "name": "Unit 40A – Jerauld County"
+        },
+        {
+          "zoneId": "42A",
+          "name": "Unit 42A – Kingsbury County"
+        },
+        {
+          "zoneId": "43A",
+          "name": "Unit 43A – Lake County"
+        },
+        {
+          "zoneId": "44A",
+          "name": "Unit 44A – Lincoln County, excluding Newton Hills State Park"
+        },
+        {
+          "zoneId": "46A",
+          "name": "Unit 46A – McCook County"
+        },
+        {
+          "zoneId": "47A",
+          "name": "Unit 47A – McPherson County"
+        },
+        {
+          "zoneId": "48A",
+          "name": "Unit 48A – Marshall County"
+        },
+        {
+          "zoneId": "51A",
+          "name": "Unit 51A – Miner County"
+        },
+        {
+          "zoneId": "52A",
+          "name": "Unit 52A – Moody County"
+        },
+        {
+          "zoneId": "54A",
+          "name": "Unit 54A – Potter County"
+        },
+        {
+          "zoneId": "55A",
+          "name": "Unit 55A – Roberts County"
+        },
+        {
+          "zoneId": "56A",
+          "name": "Unit 56A – Sanborn County"
+        },
+        {
+          "zoneId": "57A",
+          "name": "Unit 57A – Spink County"
+        },
+        {
+          "zoneId": "59A",
+          "name": "Unit 59A – Sully County west of U.S. Highway 83"
+        },
+        {
+          "zoneId": "59B",
+          "name": "Unit 59B – Sully County east of U.S. Highway 83"
+        },
+        {
+          "zoneId": "61A",
+          "name": "Unit 61A – Turner County"
+        },
+        {
+          "zoneId": "62A",
+          "name": "Unit 62A – Union County"
+        },
+        {
+          "zoneId": "63A",
+          "name": "Unit 63A – Walworth County"
+        }
+      ],
+      "method": "Unit boundaries drawn from the ARSD unit descriptions with Census TIGER/Line 2025 and USGS PAD-US 4.1",
+      "missingZones": [
+        {
+          "zoneId": "13A",
+          "reason": "Brule County except Unit 13L, which cannot be drawn"
+        },
+        {
+          "zoneId": "13L",
+          "reason": "Brule Bottoms and Boyer Game Production Areas plus Corps of Engineers land cut by 240th Street, 342nd Avenue, 255th Street, Canyon Road and a line west from 256th Street - the Corps land parts cannot be drawn from open data"
+        },
+        {
+          "zoneId": "36A",
+          "reason": "Hughes County except Farm Island, LaFramboise Island and \"the strip of department land from the entrance to Farm Island west through the city of Pierre\" - that strip is not identifiable in open land data"
+        }
+      ]
+    },
+    {
+      "layer": "deer-refuge",
+      "nameZh": "国家野生动物保护区鹿猎区（Refuge Deer Unit：Sand Lake、Lacreek、Waubay）",
+      "file": "deer-refuge.geojson",
+      "source": {
+        "label": "ARSD 41:06:36:02 Sand Lake open units (also 41:06:36:02.01 Lacreek, 41:06:36:02.02 Waubay) (South Dakota Administrative Rules)",
+        "url": "https://sdlegislature.gov/Rules/Administrative/41:06:36:02",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "USGS Protected Areas Database of the United States (PAD-US) 4.1, public feature services (fee and proclamation boundaries)",
+          "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "GFP Draw Statistics, Year 2026, first drawing: Refuge Deer (unit list check)",
+          "url": "https://license.gooutdoorssouthdakota.com/License/DrawStatistics",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "GFP \"Hunting Units\" web map (gfp.sd.gov/maps; for comparison, not a geometry source)",
+          "url": "https://experience.arcgis.com/experience/eab1f1f8a7c34cd89b9777c6e786f08b",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "LC1",
+          "name": "Unit LC1 – Lacreek National Wildlife Refuge (the refuge sets the open hunt areas within it)"
+        },
+        {
+          "zoneId": "LC2",
+          "name": "Unit LC2 – Lacreek National Wildlife Refuge (the refuge sets the open hunt areas within it)"
+        },
+        {
+          "zoneId": "SL1",
+          "name": "Unit SL1 – Sand Lake National Wildlife Refuge"
+        },
+        {
+          "zoneId": "SL2",
+          "name": "Unit SL2 – Sand Lake National Wildlife Refuge"
+        },
+        {
+          "zoneId": "SL4",
+          "name": "Unit SL4 – Sand Lake National Wildlife Refuge"
+        },
+        {
+          "zoneId": "SL5",
+          "name": "Unit SL5 – Sand Lake National Wildlife Refuge"
+        },
+        {
+          "zoneId": "WA1",
+          "name": "Unit WA1 – Waubay National Wildlife Refuge"
+        },
+        {
+          "zoneId": "WA3",
+          "name": "Unit WA3 – Waubay National Wildlife Refuge"
+        }
+      ],
+      "method": "Unit boundaries drawn from the ARSD unit descriptions with Census TIGER/Line 2025 and USGS PAD-US 4.1"
+    },
+    {
+      "layer": "deer-areas",
+      "nameZh": "射弓 / 前装枪 / 特别公鹿猎区（ST1 全州、WR1 西河、ER1 东河）",
+      "file": "deer-areas.geojson",
+      "source": {
+        "label": "GFP GIS: hosted layer \"Deer_Archery_Muzzle_Boundaries\" (units ST1, WR1, ER1)",
+        "url": "https://services.arcgis.com/jWPBXspaQsJStWX8/arcgis/rest/services/Deer_Archery_Muzzle_Boundaries/FeatureServer/9",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "ARSD 41:06:22:01.01 archery deer season, open units (South Dakota Administrative Rules)",
+          "url": "https://sdlegislature.gov/Rules/Administrative/41:06:22:01.01",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "ARSD 41:06:45:02 muzzleloading deer season, open units (South Dakota Administrative Rules)",
+          "url": "https://sdlegislature.gov/Rules/Administrative/41:06:45:02",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "GFP Draw Statistics, Year 2026, first drawing: Muzzleloader Deer, Nonresident Archery Deer, West River Special Buck, East River Special Buck, East River Nonresident Landowner-Own-Land (unit list check)",
+          "url": "https://license.gooutdoorssouthdakota.com/License/DrawStatistics",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "GFP \"Hunting Units\" web map (gfp.sd.gov/maps; for comparison, not a geometry source)",
+          "url": "https://experience.arcgis.com/experience/eab1f1f8a7c34cd89b9777c6e786f08b",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "ER1",
+          "name": "Unit ER1 – East River (counties east of the Missouri River)"
+        },
+        {
+          "zoneId": "ST1",
+          "name": "Unit ST1 – statewide, excluding Custer State Park"
+        },
+        {
+          "zoneId": "WR1",
+          "name": "Unit WR1 – West River (counties west of the Missouri River), excluding Custer State Park"
+        }
+      ]
+    },
+    {
+      "layer": "deer-youth-areas",
+      "nameZh": "青少年 / 导师带猎 / 学徒猎人鹿许可有效区（Youth、Mentored、Apprentice Deer：03、13）",
+      "file": "deer-youth-areas.geojson",
+      "source": {
+        "label": "ARSD 41:06:63:03 youth deer season, open units (South Dakota Administrative Rules)",
+        "url": "https://sdlegislature.gov/Rules/Administrative/41:06:63:03",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "ARSD 41:06:20:02 West River prairie deer season, open units (South Dakota Administrative Rules)",
+          "url": "https://sdlegislature.gov/Rules/Administrative/41:06:20:02",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "ARSD 41:06:21:02 East River deer season, open units (South Dakota Administrative Rules)",
+          "url": "https://sdlegislature.gov/Rules/Administrative/41:06:21:02",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "U.S. Census Bureau TIGER/Line Shapefiles 2025, South Dakota: county subdivisions (dissolved to counties), and all lines / faces / feature names of the counties split by roads or rivers",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "USGS Protected Areas Database of the United States (PAD-US) 4.1, public feature services (fee and proclamation boundaries)",
+          "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "USGS PAD-US 4.1, proclamation and other planning boundaries (national park and forest boundaries)",
+          "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Proclamation_and_Other_Planning_Boundaries_PADUS/FeatureServer/0",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "GFP \"Hunting Units\" web map (gfp.sd.gov/maps; for comparison, not a geometry source)",
+          "url": "https://experience.arcgis.com/experience/eab1f1f8a7c34cd89b9777c6e786f08b",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "03",
+          "name": "Unit 03 – West River deer units 02A, 15A, 15B, 31A, 35A, 35C, 35L, 49A, 49B, 53A, 53C and 64A"
+        },
+        {
+          "zoneId": "13",
+          "name": "Unit 13 – the rest of the state, excluding East River deer units 07A, 07B, 08A, 12A, 12B, 19A, 34A, 37A, 44A, 61A and 62A"
+        }
+      ],
+      "method": "Unit boundaries drawn from the ARSD unit descriptions with Census TIGER/Line 2025 and USGS PAD-US 4.1"
+    },
+    {
+      "layer": "antelope-units",
+      "nameZh": "叉角羚猎区（Prairie Antelope Unit，枪猎和射弓共用）",
+      "file": "antelope-units.geojson",
+      "source": {
+        "label": "ARSD 41:06:23:02 antelope season, open units (South Dakota Administrative Rules)",
+        "url": "https://sdlegislature.gov/Rules/Administrative/41:06:23:02",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau TIGER/Line Shapefiles 2025, South Dakota: county subdivisions (dissolved to counties), and all lines / faces / feature names of the counties split by roads or rivers",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "USGS Protected Areas Database of the United States (PAD-US) 4.1, public feature services (fee and proclamation boundaries)",
+          "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "USGS PAD-US 4.1, proclamation and other planning boundaries (national park and forest boundaries)",
+          "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Proclamation_and_Other_Planning_Boundaries_PADUS/FeatureServer/0",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "ARSD 41:06:24:02 archery antelope season, open units (South Dakota Administrative Rules)",
+          "url": "https://sdlegislature.gov/Rules/Administrative/41:06:24:02",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "GFP Draw Statistics, Year 2026, first drawing: Prairie Antelope (unit list check)",
+          "url": "https://license.gooutdoorssouthdakota.com/License/DrawStatistics",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "GFP \"Hunting Units\" web map (gfp.sd.gov/maps; for comparison, not a geometry source)",
+          "url": "https://experience.arcgis.com/experience/9a0da2bfeac74672b57fc3c9d3215166",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "02A",
+          "name": "Unit 02A – Pennington County east of the Cheyenne River"
+        },
+        {
+          "zoneId": "11A",
+          "name": "Unit 11A – Bennett and Oglala Lakota counties"
+        },
+        {
+          "zoneId": "15A",
+          "name": "Unit 15A – Butte County north of U.S. Highway 212 and west of U.S. Highway 85"
+        },
+        {
+          "zoneId": "15B",
+          "name": "Unit 15B – Butte County except Unit 15A, and Lawrence County north of Interstate 90"
+        },
+        {
+          "zoneId": "20A",
+          "name": "Unit 20A – Corson County"
+        },
+        {
+          "zoneId": "24A",
+          "name": "Unit 24A – Dewey County"
+        },
+        {
+          "zoneId": "27A",
+          "name": "Unit 27A – Fall River County and Custer County south of U.S. Highway 16 and west of U.S. Highway 385"
+        },
+        {
+          "zoneId": "31A",
+          "name": "Unit 31A – Haakon County"
+        },
+        {
+          "zoneId": "35A",
+          "name": "Unit 35A – Harding County west of U.S. Highway 85"
+        },
+        {
+          "zoneId": "35B",
+          "name": "Unit 35B – Harding County east of U.S. Highway 85"
+        },
+        {
+          "zoneId": "36A",
+          "name": "Unit 36A – Hughes County"
+        },
+        {
+          "zoneId": "38A",
+          "name": "Unit 38A – Buffalo, Hand and Hyde counties"
+        },
+        {
+          "zoneId": "39A",
+          "name": "Unit 39A – Jackson County"
+        },
+        {
+          "zoneId": "41A",
+          "name": "Unit 41A – Jones County except Unit 45B"
+        },
+        {
+          "zoneId": "45A",
+          "name": "Unit 45A – Lyman County except Corps of Engineers land and Unit 45B"
+        },
+        {
+          "zoneId": "45B",
+          "name": "Unit 45B – Lyman, Stanley and Jones counties within the line 18 miles west, 20 miles south and 19 miles east of the Lower Brule Reservation’s northwest corner"
+        },
+        {
+          "zoneId": "49A",
+          "name": "Unit 49A – Meade County north of State Highway 34 and south of U.S. Highway 212"
+        },
+        {
+          "zoneId": "49B",
+          "name": "Unit 49B – Meade County east of Interstate 90 and south of State Highway 34, and Pennington County north and east of Interstate 90 and west of the Cheyenne River"
+        },
+        {
+          "zoneId": "50A",
+          "name": "Unit 50A – Mellette and Todd counties"
+        },
+        {
+          "zoneId": "53A",
+          "name": "Unit 53A – Perkins County north of State Highway 20"
+        },
+        {
+          "zoneId": "53B",
+          "name": "Unit 53B – Perkins County south of State Highway 20 and Meade County north of U.S. Highway 212"
+        },
+        {
+          "zoneId": "58A",
+          "name": "Unit 58A – Stanley County except Unit 45B"
+        },
+        {
+          "zoneId": "59A",
+          "name": "Unit 59A – Sully County"
+        },
+        {
+          "zoneId": "60A",
+          "name": "Unit 60A – Tripp County"
+        },
+        {
+          "zoneId": "63A",
+          "name": "Unit 63A – Campbell, Potter and Walworth counties"
+        },
+        {
+          "zoneId": "64A",
+          "name": "Unit 64A – Ziebach County"
+        }
+      ],
+      "method": "Unit boundaries drawn from the ARSD unit descriptions with Census TIGER/Line 2025 and USGS PAD-US 4.1",
+      "missingZones": [
+        {
+          "zoneId": "21A",
+          "reason": "Custer County east of U.S. Highway 385 and the east boundaries of Wind Cave National Park and Custer State Park, and Pennington County south of Interstate 90 east of the Black Hills National Forest and U.S. Highway 16 - not rebuilt (its Pennington part, read literally, also overlaps Unit 02A east of the Cheyenne)"
+        }
+      ]
+    },
+    {
+      "layer": "elk-prairie",
+      "nameZh": "草原马鹿猎区（Prairie Elk Unit）",
+      "file": "elk-prairie.geojson",
+      "source": {
+        "label": "ARSD 41:06:59:02 prairie elk season, open units (South Dakota Administrative Rules)",
+        "url": "https://sdlegislature.gov/Rules/Administrative/41:06:59:02",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau TIGER/Line Shapefiles 2025, South Dakota: county subdivisions (dissolved to counties), and all lines / faces / feature names of the counties split by roads or rivers",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "GFP Draw Statistics, Year 2026, first drawing: Prairie Elk (unit list check)",
+          "url": "https://license.gooutdoorssouthdakota.com/License/DrawStatistics",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "GFP \"Hunting Units\" web map (gfp.sd.gov/maps; for comparison, not a geometry source)",
+          "url": "https://experience.arcgis.com/experience/bfdaf6908845480a88781302af47505b",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "09A",
+          "name": "Unit 09A – Lawrence and Butte counties within U.S. Highways 85 and 212, Whitewood Valley Road and Interstate 90"
+        },
+        {
+          "zoneId": "11B",
+          "name": "Unit 11B – Bennett County, Jackson County south of State Highway 44 and BIA Highway 2, and Mellette County south of State Highway 44 and west of U.S. Highway 83 (licence units 11A - 11F)"
+        },
+        {
+          "zoneId": "35A",
+          "name": "Unit 35A – Harding County west of U.S. Highway 85 (licence units 35A, 35C, 35D)"
+        },
+        {
+          "zoneId": "35B",
+          "name": "Unit 35B – Harding County east of U.S. Highway 85 (licence units 35B, 35E, 35F)"
+        },
+        {
+          "zoneId": "ERA",
+          "name": "Unit ERA – East River (east of the Missouri River), excluding the Crow Creek Reservation"
+        }
+      ],
+      "method": "Unit boundaries drawn from the ARSD unit descriptions with Census TIGER/Line 2025 and USGS PAD-US 4.1",
+      "missingZones": [
+        {
+          "zoneId": "15A",
+          "reason": "Butte County south of Sourdough Road and west of U.S. 85: Sourdough Road in the open road data stops about 2.5 km short of the Wyoming line, where the unit line begins"
+        },
+        {
+          "zoneId": "27A",
+          "reason": "Fall River County except Black Hills elk units H3 and H4, which are not rebuilt"
+        },
+        {
+          "zoneId": "49A",
+          "reason": "Meade County within Interstate 90, Elk Creek, Ricard, Tilford, Middle Alkali and Alkali roads and SD 34 - the open road data has no road named Alkali Road (only Little and Middle Alkali roads)"
+        },
+        {
+          "zoneId": "WRA",
+          "reason": "West River except the other prairie elk units, Custer State Park and the Black Hills elk units, which are not all rebuilt"
+        }
+      ]
+    },
+    {
+      "layer": "turkey-prairie-spring",
+      "nameZh": "春季火鸡猎区（Spring Turkey Unit）",
+      "file": "turkey-prairie-spring.geojson",
+      "source": {
+        "label": "ARSD 41:06:13:02 spring turkey season, open units - archived text effective 2024-11-11 (in force for the 2026 spring season)",
+        "url": "https://sdlegislature.gov/api/Rules/Archived/16580.pdf",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau TIGER/Line Shapefiles 2025, South Dakota: county subdivisions (dissolved to counties), and all lines / faces / feature names of the counties split by roads or rivers",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "USGS Protected Areas Database of the United States (PAD-US) 4.1, public feature services (fee and proclamation boundaries)",
+          "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "USGS PAD-US 4.1, proclamation and other planning boundaries (national park and forest boundaries)",
+          "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Proclamation_and_Other_Planning_Boundaries_PADUS/FeatureServer/0",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "GFP Draw Statistics, Year 2026, first drawing: Prairie Spring Turkey, Nonresident Black Hills Spring Turkey (unit list check)",
+          "url": "https://license.gooutdoorssouthdakota.com/License/DrawStatistics",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "GFP \"Hunting Units\" web map (gfp.sd.gov/maps; for comparison, not a geometry source)",
+          "url": "https://experience.arcgis.com/experience/ecf60ddc6b274dc1b3ef2d8192bc43e5",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "01A",
+          "name": "Unit 01A – Minnehaha County"
+        },
+        {
+          "zoneId": "02A",
+          "name": "Unit 02A – Pennington County east of the Cheyenne River"
+        },
+        {
+          "zoneId": "06A",
+          "name": "Unit 06A – Brookings County"
+        },
+        {
+          "zoneId": "07A",
+          "name": "Unit 07A – Yankton County"
+        },
+        {
+          "zoneId": "08A",
+          "name": "Unit 08A – Davison and Hanson counties (second Saturday of April - April 30)"
+        },
+        {
+          "zoneId": "08B",
+          "name": "Unit 08B – Davison and Hanson counties (May 1 - 31)"
+        },
+        {
+          "zoneId": "10A",
+          "name": "Unit 10A – Aurora and Douglas counties"
+        },
+        {
+          "zoneId": "11A",
+          "name": "Unit 11A – Bennett County"
+        },
+        {
+          "zoneId": "12A",
+          "name": "Unit 12A – Bon Homme County"
+        },
+        {
+          "zoneId": "13A",
+          "name": "Unit 13A – Brule and Buffalo counties"
+        },
+        {
+          "zoneId": "15A",
+          "name": "Unit 15A – Butte County and Lawrence County north of Interstate 90"
+        },
+        {
+          "zoneId": "16A",
+          "name": "Unit 16A – Campbell and Walworth counties"
+        },
+        {
+          "zoneId": "17A",
+          "name": "Unit 17A – Charles Mix County"
+        },
+        {
+          "zoneId": "19A",
+          "name": "Unit 19A – Clay County"
+        },
+        {
+          "zoneId": "20A",
+          "name": "Unit 20A – Corson County"
+        },
+        {
+          "zoneId": "21A",
+          "name": "Unit 21A – Custer County east of State Highway 79 and Pennington County south of Interstate 90 between State Highway 79 and the Cheyenne River"
+        },
+        {
+          "zoneId": "22A",
+          "name": "Unit 22A – Day and Codington counties"
+        },
+        {
+          "zoneId": "23A",
+          "name": "Unit 23A – Deuel County"
+        },
+        {
+          "zoneId": "24A",
+          "name": "Unit 24A – Dewey and Ziebach counties"
+        },
+        {
+          "zoneId": "29A",
+          "name": "Unit 29A – Grant County"
+        },
+        {
+          "zoneId": "30A",
+          "name": "Unit 30A – Gregory County"
+        },
+        {
+          "zoneId": "31A",
+          "name": "Unit 31A – Haakon County"
+        },
+        {
+          "zoneId": "32A",
+          "name": "Unit 32A – Hamlin and Clark counties"
+        },
+        {
+          "zoneId": "35A",
+          "name": "Unit 35A – Harding County"
+        },
+        {
+          "zoneId": "36A",
+          "name": "Unit 36A – Hughes County"
+        },
+        {
+          "zoneId": "37A",
+          "name": "Unit 37A – Hutchinson County"
+        },
+        {
+          "zoneId": "39A",
+          "name": "Unit 39A – Jackson County"
+        },
+        {
+          "zoneId": "40A",
+          "name": "Unit 40A – Beadle, Hand and Jerauld counties"
+        },
+        {
+          "zoneId": "41A",
+          "name": "Unit 41A – Jones County"
+        },
+        {
+          "zoneId": "44A",
+          "name": "Unit 44A – Lincoln County (second Saturday of April - April 30)"
+        },
+        {
+          "zoneId": "44B",
+          "name": "Unit 44B – Lincoln County (May 1 - 31)"
+        },
+        {
+          "zoneId": "45A",
+          "name": "Unit 45A – Lyman County"
+        },
+        {
+          "zoneId": "48A",
+          "name": "Unit 48A – Marshall and Roberts counties"
+        },
+        {
+          "zoneId": "49A",
+          "name": "Unit 49A – Meade County except Units BH1 and 53A, and Pennington County north of Interstate 90 and west of the Cheyenne River"
+        },
+        {
+          "zoneId": "50A",
+          "name": "Unit 50A – Mellette County"
+        },
+        {
+          "zoneId": "52A",
+          "name": "Unit 52A – Moody County"
+        },
+        {
+          "zoneId": "53A",
+          "name": "Unit 53A – Perkins County and Meade County north of U.S. Highway 212"
+        },
+        {
+          "zoneId": "56A",
+          "name": "Unit 56A – Sanborn County"
+        },
+        {
+          "zoneId": "58A",
+          "name": "Unit 58A – Stanley County"
+        },
+        {
+          "zoneId": "60A",
+          "name": "Unit 60A – Tripp County"
+        },
+        {
+          "zoneId": "61A",
+          "name": "Unit 61A – Turner County"
+        },
+        {
+          "zoneId": "62A",
+          "name": "Unit 62A – Union County"
+        },
+        {
+          "zoneId": "65A",
+          "name": "Unit 65A – Oglala Lakota County"
+        },
+        {
+          "zoneId": "67A",
+          "name": "Unit 67A – Todd County"
+        }
+      ],
+      "method": "Unit boundaries drawn from the ARSD unit descriptions with Census TIGER/Line 2025 and USGS PAD-US 4.1",
+      "missingZones": [
+        {
+          "zoneId": "27A",
+          "reason": "Fall River County except Unit BH1, which cannot be drawn (its Fall River County line runs along the Cheyenne River \"to its junction with State Highway 79\", but in the open road and stream data State Highway 79 ends at U.S. Highway 18/385 about 1.7 km from the river, so the line between them is undefined)"
+        },
+        {
+          "zoneId": "58B",
+          "reason": "Oahe Downstream Recreation Area Corps land east and southeast of Powerhouse Road, bounded by the emergency spillway canal - the Corps land and the canal are not in open polygon data"
+        },
+        {
+          "zoneId": "BH1",
+          "reason": "Black Hills unit: its Fall River County line runs along the Cheyenne River \"to its junction with State Highway 79\", but in the open road and stream data State Highway 79 ends at U.S. Highway 18/385 about 1.7 km from the river, so the line between them is undefined"
+        }
+      ]
+    },
+    {
+      "layer": "turkey-prairie-fall",
+      "nameZh": "秋季火鸡猎区（Fall Turkey Unit）",
+      "file": "turkey-prairie-fall.geojson",
+      "source": {
+        "label": "ARSD 41:06:14:02.01 fall turkey season, prairie units (= the units of 41:06:13:02) (South Dakota Administrative Rules)",
+        "url": "https://sdlegislature.gov/Rules/Administrative/41:06:14:02.01",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "ARSD 41:06:13:02 spring turkey season, open units (current text) (South Dakota Administrative Rules)",
+          "url": "https://sdlegislature.gov/Rules/Administrative/41:06:13:02",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "ARSD 41:06:14:02 fall turkey season, Black Hills unit (South Dakota Administrative Rules)",
+          "url": "https://sdlegislature.gov/Rules/Administrative/41:06:14:02",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "U.S. Census Bureau TIGER/Line Shapefiles 2025, South Dakota: county subdivisions (dissolved to counties), and all lines / faces / feature names of the counties split by roads or rivers",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "USGS Protected Areas Database of the United States (PAD-US) 4.1, public feature services (fee and proclamation boundaries)",
+          "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "USGS PAD-US 4.1, proclamation and other planning boundaries (national park and forest boundaries)",
+          "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Proclamation_and_Other_Planning_Boundaries_PADUS/FeatureServer/0",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "GFP Draw Statistics, Year 2026, first drawing: Prairie Fall Turkey (unit list check)",
+          "url": "https://license.gooutdoorssouthdakota.com/License/DrawStatistics",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "GFP \"Hunting Units\" web map (gfp.sd.gov/maps; for comparison, not a geometry source)",
+          "url": "https://experience.arcgis.com/experience/ecf60ddc6b274dc1b3ef2d8192bc43e5",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "01A",
+          "name": "Unit 01A – Minnehaha County"
+        },
+        {
+          "zoneId": "02A",
+          "name": "Unit 02A – Pennington County east of the Cheyenne River"
+        },
+        {
+          "zoneId": "06A",
+          "name": "Unit 06A – Brookings County"
+        },
+        {
+          "zoneId": "07A",
+          "name": "Unit 07A – Yankton County"
+        },
+        {
+          "zoneId": "08A",
+          "name": "Unit 08A – Davison and Hanson counties"
+        },
+        {
+          "zoneId": "10A",
+          "name": "Unit 10A – Aurora and Douglas counties"
+        },
+        {
+          "zoneId": "12A",
+          "name": "Unit 12A – Bon Homme County"
+        },
+        {
+          "zoneId": "13A",
+          "name": "Unit 13A – Brule and Buffalo counties"
+        },
+        {
+          "zoneId": "15A",
+          "name": "Unit 15A – Butte County and Lawrence County north of Interstate 90"
+        },
+        {
+          "zoneId": "17A",
+          "name": "Unit 17A – Charles Mix County"
+        },
+        {
+          "zoneId": "21A",
+          "name": "Unit 21A – Custer County east of State Highway 79 and Pennington County south of Interstate 90 between State Highway 79 and the Cheyenne River"
+        },
+        {
+          "zoneId": "24A",
+          "name": "Unit 24A – Dewey and Ziebach counties"
+        },
+        {
+          "zoneId": "29A",
+          "name": "Unit 29A – Grant County"
+        },
+        {
+          "zoneId": "31A",
+          "name": "Unit 31A – Haakon County"
+        },
+        {
+          "zoneId": "35A",
+          "name": "Unit 35A – Harding County"
+        },
+        {
+          "zoneId": "36A",
+          "name": "Unit 36A – Hughes County"
+        },
+        {
+          "zoneId": "39A",
+          "name": "Unit 39A – Jackson County"
+        },
+        {
+          "zoneId": "45A",
+          "name": "Unit 45A – Lyman County"
+        },
+        {
+          "zoneId": "48A",
+          "name": "Unit 48A – Marshall and Roberts counties"
+        },
+        {
+          "zoneId": "49A",
+          "name": "Unit 49A – Meade County except the Black Hills and Unit 53A parts, and Pennington County north of Interstate 90 and west of the Cheyenne River"
+        },
+        {
+          "zoneId": "52A",
+          "name": "Unit 52A – Moody County"
+        },
+        {
+          "zoneId": "53A",
+          "name": "Unit 53A – Perkins County and Meade County north of U.S. Highway 212"
+        },
+        {
+          "zoneId": "58A",
+          "name": "Unit 58A – Stanley County"
+        },
+        {
+          "zoneId": "60A",
+          "name": "Unit 60A – Tripp County"
+        }
+      ],
+      "method": "Unit boundaries drawn from the ARSD unit descriptions with Census TIGER/Line 2025 and USGS PAD-US 4.1",
+      "missingZones": [
+        {
+          "zoneId": "BH1",
+          "reason": "fall Black Hills unit (Custer and Fall River counties within U.S. 385, SD 89, Pilger Mountain Road, Dewey Road, the Wyoming line, U.S. 18, the Cheyenne River and SD 79): its Fall River County line runs along the Cheyenne River \"to its junction with State Highway 79\", but in the open road and stream data State Highway 79 ends at U.S. Highway 18/385 about 1.7 km from the river, so the line between them is undefined"
+        }
+      ]
+    },
+    {
+      "layer": "custer-state-park",
+      "nameZh": "Custer 州立公园（Custer State Park，CU1）",
+      "file": "custer-state-park.geojson",
+      "source": {
+        "label": "USGS PAD-US 4.1: Custer State Park (fee boundary)",
+        "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "ARSD 41:06:41:04 Custer State Park deer season, open area (South Dakota Administrative Rules)",
+          "url": "https://sdlegislature.gov/Rules/Administrative/41:06:41:04",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "GFP Draw Statistics, Year 2026, first drawing: Custer Deer, Custer Elk, Custer Early Archery Elk, Custer Antelope, Custer Bighorn Sheep, Custer Spring Turkey (unit list check)",
+          "url": "https://license.gooutdoorssouthdakota.com/License/DrawStatistics",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "GFP \"Hunting Units\" web map (gfp.sd.gov/maps; for comparison, not a geometry source)",
+          "url": "https://experience.arcgis.com/experience/eab1f1f8a7c34cd89b9777c6e786f08b",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "CU1",
+          "name": "Unit CU1 – Custer State Park"
+        }
+      ],
+      "method": "Unit boundaries drawn from the ARSD unit descriptions with Census TIGER/Line 2025 and USGS PAD-US 4.1"
+    },
+    {
+      "layer": "nr-waterfowl-units",
+      "nameZh": "非居民水禽许可单元（Nonresident Waterfowl License Unit）",
+      "file": "nr-waterfowl-units.geojson",
+      "source": {
+        "label": "South Dakota Bureau of Information and Telecommunications: county boundaries (SD GIS \"Boundary_County\")",
+        "url": "https://sdgis.sd.gov/host/rest/services/Hosted/Boundary_County/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "ARSD 41:06:16:11 nonresident waterfowl licenses, open units (South Dakota Administrative Rules)",
+          "url": "https://sdlegislature.gov/Rules/Administrative/41:06:16:11",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "GFP Draw Statistics, Year 2026, first drawing: Nonresident Waterfowl (unit list check)",
+          "url": "https://license.gooutdoorssouthdakota.com/License/DrawStatistics",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "GFP: Nonresident Waterfowl (unit list and licence validity)",
+          "url": "https://gfp.sd.gov/nonresident-waterfowl/",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "GFP \"Hunting Units\" web map (gfp.sd.gov/maps; for comparison, not a geometry source)",
+          "url": "https://experience.arcgis.com/experience/34ffc6b72c81468ea18780bf6180c38b",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "00A",
+          "name": "Unit 00A – Bon Homme, Charles Mix, Clay, Union and Yankton counties (licence valid for the whole season)"
+        },
+        {
+          "zoneId": "00B",
+          "name": "Unit 00B – all counties not in Unit 00A (two 5-day periods)"
+        },
+        {
+          "zoneId": "00V",
+          "name": "Unit 00V – Brown, Campbell, Edmunds, Faulk, McPherson and Walworth counties (private land only, 3 days)"
+        },
+        {
+          "zoneId": "00X",
+          "name": "Unit 00X – Hughes, Lyman, Potter, Stanley and Sully counties (private land only, 3 days)"
+        },
+        {
+          "zoneId": "00Y",
+          "name": "Unit 00Y – Clark, Codington, Day, Deuel, Grant, Hamlin, Marshall, Roberts and Spink counties (3 days)"
+        },
+        {
+          "zoneId": "00Z",
+          "name": "Unit 00Z – statewide except the counties of Units 00A, 00V, 00X and 00Y (private land only, 3 days)"
+        }
+      ]
+    },
+    {
+      "layer": "tundra-swan-units",
+      "nameZh": "小天鹅开放县（Tundra Swan Unit 00A）",
+      "file": "tundra-swan-units.geojson",
+      "source": {
+        "label": "South Dakota Bureau of Information and Telecommunications: county boundaries (SD GIS \"Boundary_County\")",
+        "url": "https://sdgis.sd.gov/host/rest/services/Hosted/Boundary_County/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "ARSD 41:06:16:09.01 tundra swan season, open units (South Dakota Administrative Rules)",
+          "url": "https://sdlegislature.gov/Rules/Administrative/41:06:16:09.01",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "GFP Draw Statistics, Year 2026, first drawing: Tundra Swan (unit list check)",
+          "url": "https://license.gooutdoorssouthdakota.com/License/DrawStatistics",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "GFP \"Hunting Units\" web map (gfp.sd.gov/maps; for comparison, not a geometry source)",
+          "url": "https://experience.arcgis.com/experience/34ffc6b72c81468ea18780bf6180c38b",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "00A",
+          "name": "Unit 00A – tundra swan: Aurora, Beadle, Brookings, Brown, Brule, Buffalo, Campbell, Clark, Codington, Davison, Day, Deuel, Edmunds, Faulk, Grant, Hamlin, Hand, Hanson, Hughes, Hyde, Jerauld, Kingsbury, Lake, Marshall, McCook, McPherson, Miner, Minnehaha, Moody, Potter, Roberts, Sanborn, Spink, Sully and Walworth counties"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "deer-black-hills",
+      "nameZh": "Black Hills 鹿猎区（Black Hills Deer Unit BH1）",
+      "source": {
+        "label": "ARSD 41:06:19:02 Black Hills deer season, open unit (South Dakota Administrative Rules)",
+        "url": "https://sdlegislature.gov/Rules/Administrative/41:06:19:02",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "GFP Draw Statistics, Year 2026, first drawing: Black Hills Deer (unit list check)",
+          "url": "https://license.gooutdoorssouthdakota.com/License/DrawStatistics",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "GFP \"Hunting Units\" web map (gfp.sd.gov/maps; for comparison, not a geometry source)",
+          "url": "https://experience.arcgis.com/experience/eab1f1f8a7c34cd89b9777c6e786f08b",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "BH1",
+          "reason": "Black Hills deer unit: its line follows the Rapid City limits, the Black Hills National Forest, Custer State Park and Wind Cave National Park boundaries and Fall River / Custer county roads 18, 333, 12, 317, 715 and 769 - not rebuilt"
+        }
+      ]
+    },
+    {
+      "layer": "elk-black-hills",
+      "nameZh": "Black Hills 马鹿猎区（Black Hills Elk Unit，枪猎季）",
+      "source": {
+        "label": "ARSD 41:06:26:02 Black Hills elk season, open units (South Dakota Administrative Rules)",
+        "url": "https://sdlegislature.gov/Rules/Administrative/41:06:26:02",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "GFP Draw Statistics, Year 2026, first drawing: Black Hills Elk (unit list check)",
+          "url": "https://license.gooutdoorssouthdakota.com/License/DrawStatistics",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "GFP \"Hunting Units\" web map (gfp.sd.gov/maps; for comparison, not a geometry source)",
+          "url": "https://experience.arcgis.com/experience/bfdaf6908845480a88781302af47505b",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "H1A",
+          "reason": "Black Hills elk units: lines along Forest Service and county roads (41:06:26) - not rebuilt"
+        },
+        {
+          "zoneId": "H1B",
+          "reason": "Black Hills elk units: lines along Forest Service and county roads (41:06:26) - not rebuilt"
+        },
+        {
+          "zoneId": "H2A",
+          "reason": "Black Hills elk units: lines along Forest Service and county roads (41:06:26) - not rebuilt"
+        },
+        {
+          "zoneId": "H2B",
+          "reason": "Black Hills elk units: lines along Forest Service and county roads (41:06:26) - not rebuilt"
+        },
+        {
+          "zoneId": "H2C",
+          "reason": "Black Hills elk units: lines along Forest Service and county roads (41:06:26) - not rebuilt"
+        },
+        {
+          "zoneId": "H2E",
+          "reason": "Black Hills elk units: lines along Forest Service and county roads (41:06:26) - not rebuilt"
+        },
+        {
+          "zoneId": "H2F",
+          "reason": "Black Hills elk units: lines along Forest Service and county roads (41:06:26) - not rebuilt"
+        },
+        {
+          "zoneId": "H2G",
+          "reason": "Black Hills elk units: lines along Forest Service and county roads (41:06:26) - not rebuilt"
+        },
+        {
+          "zoneId": "H2H",
+          "reason": "Black Hills elk units: lines along Forest Service and county roads (41:06:26) - not rebuilt"
+        },
+        {
+          "zoneId": "H2I",
+          "reason": "Black Hills elk units: lines along Forest Service and county roads (41:06:26) - not rebuilt"
+        },
+        {
+          "zoneId": "H2J",
+          "reason": "Black Hills elk units: lines along Forest Service and county roads (41:06:26) - not rebuilt"
+        },
+        {
+          "zoneId": "H3A",
+          "reason": "Black Hills elk units: lines along Forest Service and county roads (41:06:26) - not rebuilt"
+        },
+        {
+          "zoneId": "H3B",
+          "reason": "Black Hills elk units: lines along Forest Service and county roads (41:06:26) - not rebuilt"
+        },
+        {
+          "zoneId": "H3C",
+          "reason": "Black Hills elk units: lines along Forest Service and county roads (41:06:26) - not rebuilt"
+        },
+        {
+          "zoneId": "H3D",
+          "reason": "Black Hills elk units: lines along Forest Service and county roads (41:06:26) - not rebuilt"
+        },
+        {
+          "zoneId": "H3E",
+          "reason": "Black Hills elk units: lines along Forest Service and county roads (41:06:26) - not rebuilt"
+        },
+        {
+          "zoneId": "H3F",
+          "reason": "Black Hills elk units: lines along Forest Service and county roads (41:06:26) - not rebuilt"
+        },
+        {
+          "zoneId": "H3G",
+          "reason": "Black Hills elk units: lines along Forest Service and county roads (41:06:26) - not rebuilt"
+        },
+        {
+          "zoneId": "H4A",
+          "reason": "Black Hills elk units: lines along Forest Service and county roads (41:06:26) - not rebuilt"
+        },
+        {
+          "zoneId": "H4B",
+          "reason": "Black Hills elk units: lines along Forest Service and county roads (41:06:26) - not rebuilt"
+        },
+        {
+          "zoneId": "H5A",
+          "reason": "Black Hills elk units: lines along Forest Service and county roads (41:06:26) - not rebuilt"
+        },
+        {
+          "zoneId": "H7A",
+          "reason": "Black Hills elk units: lines along Forest Service and county roads (41:06:26) - not rebuilt"
+        },
+        {
+          "zoneId": "H7B",
+          "reason": "Black Hills elk units: lines along Forest Service and county roads (41:06:26) - not rebuilt"
+        },
+        {
+          "zoneId": "H9A",
+          "reason": "Black Hills elk units: lines along Forest Service and county roads (41:06:26) - not rebuilt"
+        },
+        {
+          "zoneId": "H9B",
+          "reason": "Black Hills elk units: lines along Forest Service and county roads (41:06:26) - not rebuilt"
+        }
+      ]
+    },
+    {
+      "layer": "elk-black-hills-archery",
+      "nameZh": "Black Hills 马鹿射弓猎区（Black Hills Archery Elk Unit）",
+      "source": {
+        "label": "ARSD 41:06:43:02 archery elk season, open units (South Dakota Administrative Rules)",
+        "url": "https://sdlegislature.gov/Rules/Administrative/41:06:43:02",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "GFP Draw Statistics, Year 2026, first drawing: Black Hills Archery Elk (unit list check)",
+          "url": "https://license.gooutdoorssouthdakota.com/License/DrawStatistics",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "GFP \"Hunting Units\" web map (gfp.sd.gov/maps; for comparison, not a geometry source)",
+          "url": "https://experience.arcgis.com/experience/bfdaf6908845480a88781302af47505b",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "H1A",
+          "reason": "Black Hills archery elk units = Black Hills elk units, not rebuilt"
+        },
+        {
+          "zoneId": "H2A",
+          "reason": "Black Hills archery elk units = Black Hills elk units, not rebuilt"
+        },
+        {
+          "zoneId": "H3A",
+          "reason": "Black Hills archery elk units = Black Hills elk units, not rebuilt"
+        },
+        {
+          "zoneId": "H4A",
+          "reason": "Black Hills archery elk units = Black Hills elk units, not rebuilt"
+        },
+        {
+          "zoneId": "H5A",
+          "reason": "Black Hills archery elk units = Black Hills elk units, not rebuilt"
+        },
+        {
+          "zoneId": "H7A",
+          "reason": "Black Hills archery elk units = Black Hills elk units, not rebuilt"
+        }
+      ]
+    },
+    {
+      "layer": "bighorn-units",
+      "nameZh": "大角羊猎区（Black Hills Bighorn Sheep Unit）",
+      "source": {
+        "label": "ARSD 41:06:56:02 Black Hills bighorn sheep season, open units (South Dakota Administrative Rules)",
+        "url": "https://sdlegislature.gov/Rules/Administrative/41:06:56:02",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "GFP Draw Statistics, Year 2026, first drawing: Black Hills Bighorn Sheep (unit list check)",
+          "url": "https://license.gooutdoorssouthdakota.com/License/DrawStatistics",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "GFP \"Hunting Units\" web map (gfp.sd.gov/maps; for comparison, not a geometry source)",
+          "url": "https://experience.arcgis.com/experience/675f973e1065450699b024286fe9fd02",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "BH2",
+          "reason": "bighorn units: lines along Forest Service roads (Mann, Pass Creek, Richardson Cutoff, Pleasant Valley, Pilger Mountain, county roads 15/16) and Elk Vale Road - not rebuilt"
+        },
+        {
+          "zoneId": "BH4",
+          "reason": "bighorn units: lines along Forest Service roads (Mann, Pass Creek, Richardson Cutoff, Pleasant Valley, Pilger Mountain, county roads 15/16) and Elk Vale Road - not rebuilt"
+        }
+      ]
+    }
+  ]
+}

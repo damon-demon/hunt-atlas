@@ -170,7 +170,7 @@ export function StatePage() {
                 {ps.rows.map((r) => (
                   <tr key={r.speciesZh}>
                     <th scope="row">{r.speciesZh}</th>
-                    <td>{r.choices}</td>
+                    <td><Inline text={r.choices} /></td>
                     <td><Inline text={r.firstRoundZh} /></td>
                     <td><Inline text={r.splitZh} /></td>
                     <td><Inline text={r.nonresidentZh} /></td>

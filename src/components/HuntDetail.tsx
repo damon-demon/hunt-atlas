@@ -97,6 +97,8 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, pool, 
                   ? (d.byPoints?.length ?? 0) > 0 && d.weighting === 'squared-points'
                     ? d.weightFormula === 'one-plus-squared'
                       ? `积分平方加权抽签（申请时再买 1 分，机会数 = 1 + 分数²）· 按你现有的 ${points ?? 0} 分 · 用 ${d.year} 年各积分档申请人数推算`
+                      : d.weightFormula === 'cubed'
+                        ? `积分立方加权${d.tiers?.length ? `、分档抽签（${d.tiers.map((t) => `${t.minPoints} 分以上`).join(' → ')}）` : ''}，档内机会数 =（分数 + 1）³ · 按你的 ${points ?? 0} 分 · 用 ${d.year} 年各积分档申请人数推算`
                       : d.weightFormula === 'doubled-then-cubed'
                         ? `积分加权抽签（机会数：0 分 1 次，1–3 分 1 + 2×分数，4 分起 1 + 分数³）· 按你的 ${points ?? 0} 分 · 用 ${d.year} 年各积分档申请人数推算`
                         : `积分平方加权抽签 · 按你的 ${points ?? 0} 分 · ${d.year} 年数据`
