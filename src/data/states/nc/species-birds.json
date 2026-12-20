@@ -1,0 +1,1271 @@
+[
+  {
+    "speciesId": "ducks",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "野鸭**直接买执照就能打**：非居民狩猎执照 $124（或 10 天 $99）+ 州水禽特权 $18 + 免费 HIP + 联邦印花（北卡规则摘要印 $29）= **$171**（$146）。2026–27 年按 I-95 分内陆区和沿海区，三段到 2027 年 1 月 30 日；每天 6 只（绿头鸭 4、林鸳鸯 3、针尾鸭 3、黑鸭 2 等），黑鸭和斑鸭 11 月 21 日前关闭，丑鸭关闭；9 月 10–19 日 U.S. 17 以东有九月水鸭季。**周日不准打候鸟**，只准无毒弹。Game land 上的水禽围堰和鸭棚多要许可猎（早季 / 11 月项目 9 月 1 日、12 月 10 月 1 日、1 月 11 月 1 日截止，$8），Mattamuskeet NWR 在 Recreation.gov 抽。",
+    "seasonsZh": "2026–27 年：\n- **内陆区**（I-95 以西）：10 月 15–17 日、11 月 7–28 日、12 月 18 日–2027 年 1 月 30 日\n- **沿海区**（I-95 以东）：10 月 23–24 日、11 月 7–28 日、12 月 17 日–2027 年 1 月 30 日\n- **九月水鸭季**（绿翅、蓝翅、桂红鸭，只在 U.S. 17 以东）：9 月 10–19 日，每天 6 只\n- **青少年 / 退伍军人和军人水禽日**：12 月 5 日、2 月 6 日\n- 黑鸭和斑鸭 11 月 21 日前关闭；周日不准打",
+    "bagLimitZh": "- 每天 6 只，其中：海鸭 4（海番鸭 ≤3、绒鸭 ≤3 且母的 1、长尾鸭 ≤3）、绿头鸭 4（母 2）、林鸳鸯 3、针尾鸭 3、黑鸭 2、美洲潜鸭 2、帆背潜鸭 2、斑鸭 1、草黄树鸭 1\n- 斑背潜鸭：1 月 8 日前每天 1 只，之后 2 只\n- 秋沙鸭每天 5 只（棕胁秋沙鸭 ≤2）\n- 持有量为日限额的 3 倍\n- 丑鸭关闭",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（State Hunting，年度）",
+        "nameEn": "State Hunting License (annual)",
+        "residentFee": 32,
+        "nonresidentFee": 124,
+        "noteZh": "居民 $32，**非居民 $124**；「Statewide hunting during a license term. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——包括在 game land 上打猎，**不含**大型猎物（鹿、熊、火鸡）、州水禽特权和联邦印花。从购买日起 12 个月有效（不是按猎季或自然年）。邻州互惠价：佐治亚居民 $100、南卡罗来纳 $125、田纳西 $110、弗吉尼亚 $110（加州居民按标准非居民价 $124）。只想打几天可以改买 10 天执照（非居民 $99）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "10 天州狩猎执照（只限非居民）",
+        "nameEn": "State Hunting 10-Day License (nonresident)",
+        "nonresidentFee": 99,
+        "noteZh": "**非居民 $99**：「Statewide hunting for nonresidents during the 10 day period specified on the license. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——可以代替年度执照（$124），同样要另买大型猎物 / 水禽特权。互惠价：佐治亚 $74、南卡罗来纳 $75、田纳西 $88、弗吉尼亚 $110。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "州水禽狩猎特权（Migratory Waterfowl Hunting License）",
+        "nameEn": "Migratory Waterfowl Hunting License (state)",
+        "residentFee": 18,
+        "nonresidentFee": 18,
+        "noteZh": "居民和非居民都是 $18：「Needed to hunt waterfowl. A state hunting license and HIP Certification is also required.」打鸭、雁、黑雁、骨顶、小天鹅要（哀鸽、丘鹬、沙锥、秧鸡、水鸡只要 HIP）；规则摘要：「Each waterfowl hunter 16 years of age and older must carry on their person a license having the North Carolina Waterfowl Privilege」。居民 Comprehensive / Sportsman 和终身 Sportsman 已含。**申请小天鹅许可前就要有它。**",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 认证（免费）",
+        "nameEn": "HIP Certification (Harvest Information Program)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：「Needed to hunt migratory game birds (waterfowl, doves, rails, gallinule, snipe and woodcock)」；终身执照持有人也要；「HIP Certification may be obtained July 1 to April 1 and expires June 30 of each year」。免执照的人不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 29,
+        "nonresidentFee": 29,
+        "noteZh": "**北卡罗来纳 2026–27 规则摘要印的是 $29**（居民和非居民同价）：「Required to hunt waterfowl」，每年 7 月 1 日–4 月 1 日可以在 NCWRC 的售票渠道买电子印花，「valid through the first June 30 that occurs after the date of issuance」，3 月 10 日–6 月 30 日邮寄实体印花。16 岁以上打水禽要带。**对照**：肯塔基 2026–27 水禽指南印 $25，阿拉巴马和南卡罗来纳 2026–27 指南印 $30，佐治亚、西弗吉尼亚没印价格，USFWS 印花页也没写价格——各州印的不一致，以实际售价为准。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "许可猎申请费（每个项目）",
+        "nameEn": "Permit Hunt Application Fee",
+        "residentFee": 8,
+        "nonresidentFee": 8,
+        "noteZh": "「Unless otherwise specified, there is a $8 nonrefundable fee for each permit hunt application except for disabled hunts」；居民和非居民同价，不退。Permit Hunt Book 每个一般 / 青少年项目都印「Cost: $8.00」。另外每笔订单可能加 $5 手续费。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "残障猎人许可猎申请费（每笔交易）",
+        "nameEn": "Disabled Permit Hunt Application Fee",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "「Disabled sportsmen will be charged a $10 nonrefundable fee that covers all disabled hunts applied for in one transaction」；要有终身残障执照（只限居民）或免费的 Disabled Sportsman Hunt Certification（居民和非居民都免费）+ 有效狩猎执照。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则摘要第 71–75 页：乌鸦、候鸟（HIP、联邦印花、州水禽特权、各季节和限额、小天鹅、浅色雁、青少年和退伍军人日）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则摘要第 8–20 页：居住身份、免执照、猎人教育、执照类型和价格（居民 / 非居民 / 邻州互惠价、特权执照、印花、HIP）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "NCWRC：2026-2027 Season Dates at a Glance（全部狩猎和诱捕季一页表）",
+        "url": "https://www.ncwildlife.gov/regulations/2026-2027-season-dates-glance/download?attachment",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "NCWRC：Waterfowl Hunting",
+        "url": "https://www.ncwildlife.gov/hunting/waterfowl-hunting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "USFWS：Federal Duck Stamp（16 岁以上打水禽要有当年的联邦印花或电子印花）",
+        "url": "https://www.fws.gov/program/federal-duck-stamp",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "NCWRC：Permit Hunt Book 2026-2027（286 个许可猎项目：截止日期、费用、组队人数、志愿数、名额）",
+        "url": "https://www.ncwildlife.gov/license/permit-hunt-book/open",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "USFWS：Mattamuskeet National Wildlife Refuge — Hunting（Recreation.gov 许可，每人每次 $15）",
+        "url": "https://www.fws.gov/refuge/mattamuskeet/visit-us/activities/hunting",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "sea-ducks",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "海鸭（海番鸭、绒鸭、长尾鸭）和沿海区同季：10 月 23–24 日、11 月 7–28 日、12 月 17 日–2027 年 1 月 30 日，每天最多 4 只（海番鸭 ≤3、绒鸭 ≤3 且母的只 1、长尾鸭 ≤3），算在每天 6 只鸭里。在指定的 Sea Duck Area（大西洋和 U.S. 64 以南离岸至少 800 码的水域）可以从开动的机动船上补打受伤的海鸭。丑鸭关闭。执照和印花同鸭。",
+    "seasonsZh": "2026–27 年：10 月 23–24 日、11 月 7–28 日、12 月 17 日–2027 年 1 月 30 日",
+    "bagLimitZh": "- 每天 4 只海鸭（海番鸭 ≤3、绒鸭 ≤3 且母的 1、长尾鸭 ≤3），算在 6 只鸭里\n- 丑鸭关闭",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（State Hunting，年度）",
+        "nameEn": "State Hunting License (annual)",
+        "residentFee": 32,
+        "nonresidentFee": 124,
+        "noteZh": "居民 $32，**非居民 $124**；「Statewide hunting during a license term. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——包括在 game land 上打猎，**不含**大型猎物（鹿、熊、火鸡）、州水禽特权和联邦印花。从购买日起 12 个月有效（不是按猎季或自然年）。邻州互惠价：佐治亚居民 $100、南卡罗来纳 $125、田纳西 $110、弗吉尼亚 $110（加州居民按标准非居民价 $124）。只想打几天可以改买 10 天执照（非居民 $99）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "10 天州狩猎执照（只限非居民）",
+        "nameEn": "State Hunting 10-Day License (nonresident)",
+        "nonresidentFee": 99,
+        "noteZh": "**非居民 $99**：「Statewide hunting for nonresidents during the 10 day period specified on the license. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——可以代替年度执照（$124），同样要另买大型猎物 / 水禽特权。互惠价：佐治亚 $74、南卡罗来纳 $75、田纳西 $88、弗吉尼亚 $110。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "州水禽狩猎特权（Migratory Waterfowl Hunting License）",
+        "nameEn": "Migratory Waterfowl Hunting License (state)",
+        "residentFee": 18,
+        "nonresidentFee": 18,
+        "noteZh": "居民和非居民都是 $18：「Needed to hunt waterfowl. A state hunting license and HIP Certification is also required.」打鸭、雁、黑雁、骨顶、小天鹅要（哀鸽、丘鹬、沙锥、秧鸡、水鸡只要 HIP）；规则摘要：「Each waterfowl hunter 16 years of age and older must carry on their person a license having the North Carolina Waterfowl Privilege」。居民 Comprehensive / Sportsman 和终身 Sportsman 已含。**申请小天鹅许可前就要有它。**",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 认证（免费）",
+        "nameEn": "HIP Certification (Harvest Information Program)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：「Needed to hunt migratory game birds (waterfowl, doves, rails, gallinule, snipe and woodcock)」；终身执照持有人也要；「HIP Certification may be obtained July 1 to April 1 and expires June 30 of each year」。免执照的人不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 29,
+        "nonresidentFee": 29,
+        "noteZh": "**北卡罗来纳 2026–27 规则摘要印的是 $29**（居民和非居民同价）：「Required to hunt waterfowl」，每年 7 月 1 日–4 月 1 日可以在 NCWRC 的售票渠道买电子印花，「valid through the first June 30 that occurs after the date of issuance」，3 月 10 日–6 月 30 日邮寄实体印花。16 岁以上打水禽要带。**对照**：肯塔基 2026–27 水禽指南印 $25，阿拉巴马和南卡罗来纳 2026–27 指南印 $30，佐治亚、西弗吉尼亚没印价格，USFWS 印花页也没写价格——各州印的不一致，以实际售价为准。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则摘要第 71–75 页：乌鸦、候鸟（HIP、联邦印花、州水禽特权、各季节和限额、小天鹅、浅色雁、青少年和退伍军人日）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "15A NCAC 10B（狩猎和诱捕规则，含 .0105 小天鹅许可「selected at random by computer」、.0121 不算野鸟的外来鸟、.0223 野猪）",
+        "url": "http://reports.oah.state.nc.us/ncac/title%2015a%20-%20environmental%20quality/chapter%2010%20-%20wildlife%20resources%20and%20water%20safety/subchapter%20b/subchapter%20b%20rules.html",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "harlequin-duck",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "2026–27 规则摘要鸭限额：「The season on harlequin ducks is closed」——北卡不能打丑鸭（大西洋路线全线关闭）。",
+    "sources": [
+      {
+        "label": "规则摘要第 71–75 页：乌鸦、候鸟（HIP、联邦印花、州水禽特权、各季节和限额、小天鹅、浅色雁、青少年和退伍军人日）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-coot",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "美洲骨顶和鸭同季（按内陆区 / 沿海区），每天 15 只；要狩猎执照 + 州水禽特权 + HIP + 联邦印花。",
+    "seasonsZh": "2026–27 年：和鸭同季（内陆区 / 沿海区）",
+    "bagLimitZh": "- 每天 15 只（持有 45）",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（State Hunting，年度）",
+        "nameEn": "State Hunting License (annual)",
+        "residentFee": 32,
+        "nonresidentFee": 124,
+        "noteZh": "居民 $32，**非居民 $124**；「Statewide hunting during a license term. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——包括在 game land 上打猎，**不含**大型猎物（鹿、熊、火鸡）、州水禽特权和联邦印花。从购买日起 12 个月有效（不是按猎季或自然年）。邻州互惠价：佐治亚居民 $100、南卡罗来纳 $125、田纳西 $110、弗吉尼亚 $110（加州居民按标准非居民价 $124）。只想打几天可以改买 10 天执照（非居民 $99）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "10 天州狩猎执照（只限非居民）",
+        "nameEn": "State Hunting 10-Day License (nonresident)",
+        "nonresidentFee": 99,
+        "noteZh": "**非居民 $99**：「Statewide hunting for nonresidents during the 10 day period specified on the license. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——可以代替年度执照（$124），同样要另买大型猎物 / 水禽特权。互惠价：佐治亚 $74、南卡罗来纳 $75、田纳西 $88、弗吉尼亚 $110。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "州水禽狩猎特权（Migratory Waterfowl Hunting License）",
+        "nameEn": "Migratory Waterfowl Hunting License (state)",
+        "residentFee": 18,
+        "nonresidentFee": 18,
+        "noteZh": "居民和非居民都是 $18：「Needed to hunt waterfowl. A state hunting license and HIP Certification is also required.」打鸭、雁、黑雁、骨顶、小天鹅要（哀鸽、丘鹬、沙锥、秧鸡、水鸡只要 HIP）；规则摘要：「Each waterfowl hunter 16 years of age and older must carry on their person a license having the North Carolina Waterfowl Privilege」。居民 Comprehensive / Sportsman 和终身 Sportsman 已含。**申请小天鹅许可前就要有它。**",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 认证（免费）",
+        "nameEn": "HIP Certification (Harvest Information Program)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：「Needed to hunt migratory game birds (waterfowl, doves, rails, gallinule, snipe and woodcock)」；终身执照持有人也要；「HIP Certification may be obtained July 1 to April 1 and expires June 30 of each year」。免执照的人不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 29,
+        "nonresidentFee": 29,
+        "noteZh": "**北卡罗来纳 2026–27 规则摘要印的是 $29**（居民和非居民同价）：「Required to hunt waterfowl」，每年 7 月 1 日–4 月 1 日可以在 NCWRC 的售票渠道买电子印花，「valid through the first June 30 that occurs after the date of issuance」，3 月 10 日–6 月 30 日邮寄实体印花。16 岁以上打水禽要带。**对照**：肯塔基 2026–27 水禽指南印 $25，阿拉巴马和南卡罗来纳 2026–27 指南印 $30，佐治亚、西弗吉尼亚没印价格，USFWS 印花页也没写价格——各州印的不一致，以实际售价为准。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则摘要第 71–75 页：乌鸦、候鸟（HIP、联邦印花、州水禽特权、各季节和限额、小天鹅、浅色雁、青少年和退伍军人日）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则摘要第 8–20 页：居住身份、免执照、猎人教育、执照类型和价格（居民 / 非居民 / 邻州互惠价、特权执照、印花、HIP）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "NCWRC：2026-2027 Season Dates at a Glance（全部狩猎和诱捕季一页表）",
+        "url": "https://www.ncwildlife.gov/regulations/2026-2027-season-dates-glance/download?attachment",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "NCWRC：Waterfowl Hunting",
+        "url": "https://www.ncwildlife.gov/hunting/waterfowl-hunting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "USFWS：Federal Duck Stamp（16 岁以上打水禽要有当年的联邦印花或电子印花）",
+        "url": "https://www.fws.gov/program/federal-duck-stamp",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "geese",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "加拿大雁：9 月 1–30 日全州九月季（每天 15 只），之后分**留居种群雁区**（10 月 15 日起三段到 2027 年 2 月 6 日，每天 5 只）和**东北雁区**（12 月 28 日–1 月 30 日，2026–27 年每天 2 只）；白额雁和加拿大雁合计。浅色雁 11 月 7 日–3 月 10 日、黑雁 12 月 28 日–1 月 30 日。执照和印花同鸭；周日不准打。",
+    "seasonsZh": "2026–27 年：\n- **九月加拿大雁**（全州）：9 月 1–30 日，每天 15 只（U.S. 17 以西可延长射击时间、用不加塞的枪和电子诱鸣器）\n- **留居种群雁区**：10 月 15–24 日、11 月 7 日–12 月 5 日、12 月 17 日–2027 年 2 月 6 日\n- **东北雁区**：12 月 28 日–2027 年 1 月 30 日\n- **浅色雁**（雪雁、细嘴雁）：11 月 7 日–2027 年 3 月 10 日\n- **黑雁**：12 月 28 日–2027 年 1 月 30 日",
+    "bagLimitZh": "- 加拿大雁 + 白额雁：留居种群雁区每天 5 只，东北雁区每天 2 只（九月季 15 只）\n- 浅色雁每天 25 只，不限持有量\n- 黑雁每天 1 只",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（State Hunting，年度）",
+        "nameEn": "State Hunting License (annual)",
+        "residentFee": 32,
+        "nonresidentFee": 124,
+        "noteZh": "居民 $32，**非居民 $124**；「Statewide hunting during a license term. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——包括在 game land 上打猎，**不含**大型猎物（鹿、熊、火鸡）、州水禽特权和联邦印花。从购买日起 12 个月有效（不是按猎季或自然年）。邻州互惠价：佐治亚居民 $100、南卡罗来纳 $125、田纳西 $110、弗吉尼亚 $110（加州居民按标准非居民价 $124）。只想打几天可以改买 10 天执照（非居民 $99）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "10 天州狩猎执照（只限非居民）",
+        "nameEn": "State Hunting 10-Day License (nonresident)",
+        "nonresidentFee": 99,
+        "noteZh": "**非居民 $99**：「Statewide hunting for nonresidents during the 10 day period specified on the license. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——可以代替年度执照（$124），同样要另买大型猎物 / 水禽特权。互惠价：佐治亚 $74、南卡罗来纳 $75、田纳西 $88、弗吉尼亚 $110。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "州水禽狩猎特权（Migratory Waterfowl Hunting License）",
+        "nameEn": "Migratory Waterfowl Hunting License (state)",
+        "residentFee": 18,
+        "nonresidentFee": 18,
+        "noteZh": "居民和非居民都是 $18：「Needed to hunt waterfowl. A state hunting license and HIP Certification is also required.」打鸭、雁、黑雁、骨顶、小天鹅要（哀鸽、丘鹬、沙锥、秧鸡、水鸡只要 HIP）；规则摘要：「Each waterfowl hunter 16 years of age and older must carry on their person a license having the North Carolina Waterfowl Privilege」。居民 Comprehensive / Sportsman 和终身 Sportsman 已含。**申请小天鹅许可前就要有它。**",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 认证（免费）",
+        "nameEn": "HIP Certification (Harvest Information Program)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：「Needed to hunt migratory game birds (waterfowl, doves, rails, gallinule, snipe and woodcock)」；终身执照持有人也要；「HIP Certification may be obtained July 1 to April 1 and expires June 30 of each year」。免执照的人不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 29,
+        "nonresidentFee": 29,
+        "noteZh": "**北卡罗来纳 2026–27 规则摘要印的是 $29**（居民和非居民同价）：「Required to hunt waterfowl」，每年 7 月 1 日–4 月 1 日可以在 NCWRC 的售票渠道买电子印花，「valid through the first June 30 that occurs after the date of issuance」，3 月 10 日–6 月 30 日邮寄实体印花。16 岁以上打水禽要带。**对照**：肯塔基 2026–27 水禽指南印 $25，阿拉巴马和南卡罗来纳 2026–27 指南印 $30，佐治亚、西弗吉尼亚没印价格，USFWS 印花页也没写价格——各州印的不一致，以实际售价为准。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "许可猎申请费（每个项目）",
+        "nameEn": "Permit Hunt Application Fee",
+        "residentFee": 8,
+        "nonresidentFee": 8,
+        "noteZh": "「Unless otherwise specified, there is a $8 nonrefundable fee for each permit hunt application except for disabled hunts」；居民和非居民同价，不退。Permit Hunt Book 每个一般 / 青少年项目都印「Cost: $8.00」。另外每笔订单可能加 $5 手续费。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则摘要第 71–75 页：乌鸦、候鸟（HIP、联邦印花、州水禽特权、各季节和限额、小天鹅、浅色雁、青少年和退伍军人日）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则摘要第 8–20 页：居住身份、免执照、猎人教育、执照类型和价格（居民 / 非居民 / 邻州互惠价、特权执照、印花、HIP）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "NCWRC：2026-2027 Season Dates at a Glance（全部狩猎和诱捕季一页表）",
+        "url": "https://www.ncwildlife.gov/regulations/2026-2027-season-dates-glance/download?attachment",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "NCWRC：Waterfowl Hunting",
+        "url": "https://www.ncwildlife.gov/hunting/waterfowl-hunting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "USFWS：Federal Duck Stamp（16 岁以上打水禽要有当年的联邦印花或电子印花）",
+        "url": "https://www.fws.gov/program/federal-duck-stamp",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "snow-goose",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "浅色雁（「LIGHT GEESE (INCLUDES SNOW GEESE AND ROSS’S GEESE)」）常规季 11 月 7 日–2027 年 3 月 10 日，每天 25 只、不限持有量；2 月 6 日其他水禽季结束后可以用不加塞的枪和电子诱鸣器。**2027 年的浅色雁保护令暂停**，2026–27 年不用保护令许可。执照和印花同鸭。",
+    "seasonsZh": "2026–27 年：11 月 7 日–2027 年 3 月 10 日（2 月 6 日后放宽方法）；保护令 2027 年暂停",
+    "bagLimitZh": "- 每天 25 只，不限持有量",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（State Hunting，年度）",
+        "nameEn": "State Hunting License (annual)",
+        "residentFee": 32,
+        "nonresidentFee": 124,
+        "noteZh": "居民 $32，**非居民 $124**；「Statewide hunting during a license term. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——包括在 game land 上打猎，**不含**大型猎物（鹿、熊、火鸡）、州水禽特权和联邦印花。从购买日起 12 个月有效（不是按猎季或自然年）。邻州互惠价：佐治亚居民 $100、南卡罗来纳 $125、田纳西 $110、弗吉尼亚 $110（加州居民按标准非居民价 $124）。只想打几天可以改买 10 天执照（非居民 $99）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "10 天州狩猎执照（只限非居民）",
+        "nameEn": "State Hunting 10-Day License (nonresident)",
+        "nonresidentFee": 99,
+        "noteZh": "**非居民 $99**：「Statewide hunting for nonresidents during the 10 day period specified on the license. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——可以代替年度执照（$124），同样要另买大型猎物 / 水禽特权。互惠价：佐治亚 $74、南卡罗来纳 $75、田纳西 $88、弗吉尼亚 $110。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "州水禽狩猎特权（Migratory Waterfowl Hunting License）",
+        "nameEn": "Migratory Waterfowl Hunting License (state)",
+        "residentFee": 18,
+        "nonresidentFee": 18,
+        "noteZh": "居民和非居民都是 $18：「Needed to hunt waterfowl. A state hunting license and HIP Certification is also required.」打鸭、雁、黑雁、骨顶、小天鹅要（哀鸽、丘鹬、沙锥、秧鸡、水鸡只要 HIP）；规则摘要：「Each waterfowl hunter 16 years of age and older must carry on their person a license having the North Carolina Waterfowl Privilege」。居民 Comprehensive / Sportsman 和终身 Sportsman 已含。**申请小天鹅许可前就要有它。**",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 认证（免费）",
+        "nameEn": "HIP Certification (Harvest Information Program)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：「Needed to hunt migratory game birds (waterfowl, doves, rails, gallinule, snipe and woodcock)」；终身执照持有人也要；「HIP Certification may be obtained July 1 to April 1 and expires June 30 of each year」。免执照的人不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 29,
+        "nonresidentFee": 29,
+        "noteZh": "**北卡罗来纳 2026–27 规则摘要印的是 $29**（居民和非居民同价）：「Required to hunt waterfowl」，每年 7 月 1 日–4 月 1 日可以在 NCWRC 的售票渠道买电子印花，「valid through the first June 30 that occurs after the date of issuance」，3 月 10 日–6 月 30 日邮寄实体印花。16 岁以上打水禽要带。**对照**：肯塔基 2026–27 水禽指南印 $25，阿拉巴马和南卡罗来纳 2026–27 指南印 $30，佐治亚、西弗吉尼亚没印价格，USFWS 印花页也没写价格——各州印的不一致，以实际售价为准。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则摘要第 71–75 页：乌鸦、候鸟（HIP、联邦印花、州水禽特权、各季节和限额、小天鹅、浅色雁、青少年和退伍军人日）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "NCWRC：Light Goose Conservation Order Status（2027 年暂停）",
+        "url": "https://www.ncwildlife.gov/hunt/regulations/light-goose-conservation-order-status",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则摘要第 8–20 页：居住身份、免执照、猎人教育、执照类型和价格（居民 / 非居民 / 邻州互惠价、特权执照、印花、HIP）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "greater-white-fronted-goose",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "2026–27 规则摘要把白额雁写在加拿大雁一栏（「CANADA GEESE (ALSO INCLUDES WHITE-FRONTED GEESE)」）：留居种群雁区 10 月 15–24 日、11 月 7 日–12 月 5 日、12 月 17 日–2 月 6 日每天合计 5 只，东北雁区 12 月 28 日–1 月 30 日每天合计 2 只。执照和印花同鸭。白额雁在北卡只有零星个体。",
+    "seasonsZh": "2026–27 年：\n- **九月加拿大雁**（全州）：9 月 1–30 日，每天 15 只（U.S. 17 以西可延长射击时间、用不加塞的枪和电子诱鸣器）\n- **留居种群雁区**：10 月 15–24 日、11 月 7 日–12 月 5 日、12 月 17 日–2027 年 2 月 6 日\n- **东北雁区**：12 月 28 日–2027 年 1 月 30 日\n- **浅色雁**（雪雁、细嘴雁）：11 月 7 日–2027 年 3 月 10 日\n- **黑雁**：12 月 28 日–2027 年 1 月 30 日",
+    "bagLimitZh": "- 加拿大雁 + 白额雁：留居种群雁区每天 5 只，东北雁区每天 2 只（九月季 15 只）\n- 浅色雁每天 25 只，不限持有量\n- 黑雁每天 1 只",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（State Hunting，年度）",
+        "nameEn": "State Hunting License (annual)",
+        "residentFee": 32,
+        "nonresidentFee": 124,
+        "noteZh": "居民 $32，**非居民 $124**；「Statewide hunting during a license term. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——包括在 game land 上打猎，**不含**大型猎物（鹿、熊、火鸡）、州水禽特权和联邦印花。从购买日起 12 个月有效（不是按猎季或自然年）。邻州互惠价：佐治亚居民 $100、南卡罗来纳 $125、田纳西 $110、弗吉尼亚 $110（加州居民按标准非居民价 $124）。只想打几天可以改买 10 天执照（非居民 $99）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "10 天州狩猎执照（只限非居民）",
+        "nameEn": "State Hunting 10-Day License (nonresident)",
+        "nonresidentFee": 99,
+        "noteZh": "**非居民 $99**：「Statewide hunting for nonresidents during the 10 day period specified on the license. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——可以代替年度执照（$124），同样要另买大型猎物 / 水禽特权。互惠价：佐治亚 $74、南卡罗来纳 $75、田纳西 $88、弗吉尼亚 $110。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "州水禽狩猎特权（Migratory Waterfowl Hunting License）",
+        "nameEn": "Migratory Waterfowl Hunting License (state)",
+        "residentFee": 18,
+        "nonresidentFee": 18,
+        "noteZh": "居民和非居民都是 $18：「Needed to hunt waterfowl. A state hunting license and HIP Certification is also required.」打鸭、雁、黑雁、骨顶、小天鹅要（哀鸽、丘鹬、沙锥、秧鸡、水鸡只要 HIP）；规则摘要：「Each waterfowl hunter 16 years of age and older must carry on their person a license having the North Carolina Waterfowl Privilege」。居民 Comprehensive / Sportsman 和终身 Sportsman 已含。**申请小天鹅许可前就要有它。**",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 认证（免费）",
+        "nameEn": "HIP Certification (Harvest Information Program)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：「Needed to hunt migratory game birds (waterfowl, doves, rails, gallinule, snipe and woodcock)」；终身执照持有人也要；「HIP Certification may be obtained July 1 to April 1 and expires June 30 of each year」。免执照的人不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 29,
+        "nonresidentFee": 29,
+        "noteZh": "**北卡罗来纳 2026–27 规则摘要印的是 $29**（居民和非居民同价）：「Required to hunt waterfowl」，每年 7 月 1 日–4 月 1 日可以在 NCWRC 的售票渠道买电子印花，「valid through the first June 30 that occurs after the date of issuance」，3 月 10 日–6 月 30 日邮寄实体印花。16 岁以上打水禽要带。**对照**：肯塔基 2026–27 水禽指南印 $25，阿拉巴马和南卡罗来纳 2026–27 指南印 $30，佐治亚、西弗吉尼亚没印价格，USFWS 印花页也没写价格——各州印的不一致，以实际售价为准。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则摘要第 71–75 页：乌鸦、候鸟（HIP、联邦印花、州水禽特权、各季节和限额、小天鹅、浅色雁、青少年和退伍军人日）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则摘要第 8–20 页：居住身份、免执照、猎人教育、执照类型和价格（居民 / 非居民 / 邻州互惠价、特权执照、印花、HIP）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "brant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "黑雁 12 月 28 日–2027 年 1 月 30 日，每天 1 只；执照和印花同鸭。",
+    "seasonsZh": "2026–27 年：12 月 28 日–2027 年 1 月 30 日",
+    "bagLimitZh": "- 每天 1 只（持有 3）",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（State Hunting，年度）",
+        "nameEn": "State Hunting License (annual)",
+        "residentFee": 32,
+        "nonresidentFee": 124,
+        "noteZh": "居民 $32，**非居民 $124**；「Statewide hunting during a license term. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——包括在 game land 上打猎，**不含**大型猎物（鹿、熊、火鸡）、州水禽特权和联邦印花。从购买日起 12 个月有效（不是按猎季或自然年）。邻州互惠价：佐治亚居民 $100、南卡罗来纳 $125、田纳西 $110、弗吉尼亚 $110（加州居民按标准非居民价 $124）。只想打几天可以改买 10 天执照（非居民 $99）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "10 天州狩猎执照（只限非居民）",
+        "nameEn": "State Hunting 10-Day License (nonresident)",
+        "nonresidentFee": 99,
+        "noteZh": "**非居民 $99**：「Statewide hunting for nonresidents during the 10 day period specified on the license. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——可以代替年度执照（$124），同样要另买大型猎物 / 水禽特权。互惠价：佐治亚 $74、南卡罗来纳 $75、田纳西 $88、弗吉尼亚 $110。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "州水禽狩猎特权（Migratory Waterfowl Hunting License）",
+        "nameEn": "Migratory Waterfowl Hunting License (state)",
+        "residentFee": 18,
+        "nonresidentFee": 18,
+        "noteZh": "居民和非居民都是 $18：「Needed to hunt waterfowl. A state hunting license and HIP Certification is also required.」打鸭、雁、黑雁、骨顶、小天鹅要（哀鸽、丘鹬、沙锥、秧鸡、水鸡只要 HIP）；规则摘要：「Each waterfowl hunter 16 years of age and older must carry on their person a license having the North Carolina Waterfowl Privilege」。居民 Comprehensive / Sportsman 和终身 Sportsman 已含。**申请小天鹅许可前就要有它。**",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 认证（免费）",
+        "nameEn": "HIP Certification (Harvest Information Program)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：「Needed to hunt migratory game birds (waterfowl, doves, rails, gallinule, snipe and woodcock)」；终身执照持有人也要；「HIP Certification may be obtained July 1 to April 1 and expires June 30 of each year」。免执照的人不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 29,
+        "nonresidentFee": 29,
+        "noteZh": "**北卡罗来纳 2026–27 规则摘要印的是 $29**（居民和非居民同价）：「Required to hunt waterfowl」，每年 7 月 1 日–4 月 1 日可以在 NCWRC 的售票渠道买电子印花，「valid through the first June 30 that occurs after the date of issuance」，3 月 10 日–6 月 30 日邮寄实体印花。16 岁以上打水禽要带。**对照**：肯塔基 2026–27 水禽指南印 $25，阿拉巴马和南卡罗来纳 2026–27 指南印 $30，佐治亚、西弗吉尼亚没印价格，USFWS 印花页也没写价格——各州印的不一致，以实际售价为准。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则摘要第 71–75 页：乌鸦、候鸟（HIP、联邦印花、州水禽特权、各季节和限额、小天鹅、浅色雁、青少年和退伍军人日）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则摘要第 8–20 页：居住身份、免执照、猎人教育、执照类型和价格（居民 / 非居民 / 邻州互惠价、特权执照、印花、HIP）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "tundra-swan",
+    "status": "limited",
+    "access": [
+      "draw"
+    ],
+    "summaryZh": "小天鹅**只能凭许可打**：全州 4,853 张许可，2026–27 年 11 月 7 日–2027 年 1 月 30 日，每证 1 只。**9 月 1 日前报**，$10，每组 1–5 人；**申请时就要有北卡狩猎执照和州水禽特权（不论居住身份）**。50% 的许可先给有优先积分的组（没中的人每年加 1 分），其余随机；2025–26 年 8,992 人申请，非居民平均拿到约 12%。青少年和退伍军人水禽日也要许可。打到后要剪许可、挂标签；周日不准打。",
+    "seasonsZh": "2026–27 年：11 月 7 日–2027 年 1 月 30 日（许可）；2027–28 年许可预计 9 月 1 日截止",
+    "bagLimitZh": "- 每证 1 只（每季 1 只）",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（State Hunting，年度）",
+        "nameEn": "State Hunting License (annual)",
+        "residentFee": 32,
+        "nonresidentFee": 124,
+        "noteZh": "居民 $32，**非居民 $124**；「Statewide hunting during a license term. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——包括在 game land 上打猎，**不含**大型猎物（鹿、熊、火鸡）、州水禽特权和联邦印花。从购买日起 12 个月有效（不是按猎季或自然年）。邻州互惠价：佐治亚居民 $100、南卡罗来纳 $125、田纳西 $110、弗吉尼亚 $110（加州居民按标准非居民价 $124）。只想打几天可以改买 10 天执照（非居民 $99）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "10 天州狩猎执照（只限非居民）",
+        "nameEn": "State Hunting 10-Day License (nonresident)",
+        "nonresidentFee": 99,
+        "noteZh": "**非居民 $99**：「Statewide hunting for nonresidents during the 10 day period specified on the license. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——可以代替年度执照（$124），同样要另买大型猎物 / 水禽特权。互惠价：佐治亚 $74、南卡罗来纳 $75、田纳西 $88、弗吉尼亚 $110。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "州水禽狩猎特权（Migratory Waterfowl Hunting License）",
+        "nameEn": "Migratory Waterfowl Hunting License (state)",
+        "residentFee": 18,
+        "nonresidentFee": 18,
+        "noteZh": "居民和非居民都是 $18：「Needed to hunt waterfowl. A state hunting license and HIP Certification is also required.」打鸭、雁、黑雁、骨顶、小天鹅要（哀鸽、丘鹬、沙锥、秧鸡、水鸡只要 HIP）；规则摘要：「Each waterfowl hunter 16 years of age and older must carry on their person a license having the North Carolina Waterfowl Privilege」。居民 Comprehensive / Sportsman 和终身 Sportsman 已含。**申请小天鹅许可前就要有它。**",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 认证（免费）",
+        "nameEn": "HIP Certification (Harvest Information Program)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：「Needed to hunt migratory game birds (waterfowl, doves, rails, gallinule, snipe and woodcock)」；终身执照持有人也要；「HIP Certification may be obtained July 1 to April 1 and expires June 30 of each year」。免执照的人不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 29,
+        "nonresidentFee": 29,
+        "noteZh": "**北卡罗来纳 2026–27 规则摘要印的是 $29**（居民和非居民同价）：「Required to hunt waterfowl」，每年 7 月 1 日–4 月 1 日可以在 NCWRC 的售票渠道买电子印花，「valid through the first June 30 that occurs after the date of issuance」，3 月 10 日–6 月 30 日邮寄实体印花。16 岁以上打水禽要带。**对照**：肯塔基 2026–27 水禽指南印 $25，阿拉巴马和南卡罗来纳 2026–27 指南印 $30，佐治亚、西弗吉尼亚没印价格，USFWS 印花页也没写价格——各州印的不一致，以实际售价为准。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "小天鹅许可申请费",
+        "nameEn": "Tundra Swan Permit Application",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "Permit Hunt Book：小天鹅「Statewide (4853)」项目「Cost: $10.00」；9 月 1 日截止，每组 1–5 人。申请时就要有北卡狩猎执照和州水禽特权（「regardless of residency」）。",
+        "group": "application",
+        "stage": "apply"
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则摘要第 71–75 页：乌鸦、候鸟（HIP、联邦印花、州水禽特权、各季节和限额、小天鹅、浅色雁、青少年和退伍军人日）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "NCWRC：Permit Hunting Opportunities（许可猎规则、组队、Sandhills 猎犬猎鹿 FAQ、小天鹅 FAQ 和优先积分制度）",
+        "url": "https://www.ncwildlife.gov/hunt/license-types-and-fees/permit-hunting-opportunities",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "NCWRC：Permit Hunt Book 2026-2027（286 个许可猎项目：截止日期、费用、组队人数、志愿数、名额）",
+        "url": "https://www.ncwildlife.gov/license/permit-hunt-book/open",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "15A NCAC 10B（狩猎和诱捕规则，含 .0105 小天鹅许可「selected at random by computer」、.0121 不算野鸟的外来鸟、.0223 野猪）",
+        "url": "http://reports.oah.state.nc.us/ncac/title%2015a%20-%20environmental%20quality/chapter%2010%20-%20wildlife%20resources%20and%20water%20safety/subchapter%20b/subchapter%20b%20rules.html",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "gallinules",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "水鸡（美洲黑水鸡、紫青水鸡）9 月 5 日–11 月 25 日，每天合计 15 只；鹰猎另有 12 月 5 日–1 月 9 日。要狩猎执照 + HIP（不用水禽特权和联邦印花）。",
+    "seasonsZh": "2026–27 年：9 月 5 日–11 月 25 日",
+    "bagLimitZh": "- 每天 15 只（两种合计）",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（State Hunting，年度）",
+        "nameEn": "State Hunting License (annual)",
+        "residentFee": 32,
+        "nonresidentFee": 124,
+        "noteZh": "居民 $32，**非居民 $124**；「Statewide hunting during a license term. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——包括在 game land 上打猎，**不含**大型猎物（鹿、熊、火鸡）、州水禽特权和联邦印花。从购买日起 12 个月有效（不是按猎季或自然年）。邻州互惠价：佐治亚居民 $100、南卡罗来纳 $125、田纳西 $110、弗吉尼亚 $110（加州居民按标准非居民价 $124）。只想打几天可以改买 10 天执照（非居民 $99）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "10 天州狩猎执照（只限非居民）",
+        "nameEn": "State Hunting 10-Day License (nonresident)",
+        "nonresidentFee": 99,
+        "noteZh": "**非居民 $99**：「Statewide hunting for nonresidents during the 10 day period specified on the license. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——可以代替年度执照（$124），同样要另买大型猎物 / 水禽特权。互惠价：佐治亚 $74、南卡罗来纳 $75、田纳西 $88、弗吉尼亚 $110。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "HIP 认证（免费）",
+        "nameEn": "HIP Certification (Harvest Information Program)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：「Needed to hunt migratory game birds (waterfowl, doves, rails, gallinule, snipe and woodcock)」；终身执照持有人也要；「HIP Certification may be obtained July 1 to April 1 and expires June 30 of each year」。免执照的人不用。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则摘要第 71–75 页：乌鸦、候鸟（HIP、联邦印花、州水禽特权、各季节和限额、小天鹅、浅色雁、青少年和退伍军人日）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则摘要第 8–20 页：居住身份、免执照、猎人教育、执照类型和价格（居民 / 非居民 / 邻州互惠价、特权执照、印花、HIP）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "rails",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "秧鸡 9 月 5 日–11 月 25 日：王秧鸡和长嘴秧鸡合计每天 15 只，弗吉尼亚秧鸡和索拉秧鸡合计每天 25 只。要狩猎执照 + HIP。",
+    "seasonsZh": "2026–27 年：9 月 5 日–11 月 25 日",
+    "bagLimitZh": "- 王秧鸡 + 长嘴秧鸡每天 15 只\n- 弗吉尼亚秧鸡 + 索拉秧鸡每天 25 只",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（State Hunting，年度）",
+        "nameEn": "State Hunting License (annual)",
+        "residentFee": 32,
+        "nonresidentFee": 124,
+        "noteZh": "居民 $32，**非居民 $124**；「Statewide hunting during a license term. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——包括在 game land 上打猎，**不含**大型猎物（鹿、熊、火鸡）、州水禽特权和联邦印花。从购买日起 12 个月有效（不是按猎季或自然年）。邻州互惠价：佐治亚居民 $100、南卡罗来纳 $125、田纳西 $110、弗吉尼亚 $110（加州居民按标准非居民价 $124）。只想打几天可以改买 10 天执照（非居民 $99）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "10 天州狩猎执照（只限非居民）",
+        "nameEn": "State Hunting 10-Day License (nonresident)",
+        "nonresidentFee": 99,
+        "noteZh": "**非居民 $99**：「Statewide hunting for nonresidents during the 10 day period specified on the license. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——可以代替年度执照（$124），同样要另买大型猎物 / 水禽特权。互惠价：佐治亚 $74、南卡罗来纳 $75、田纳西 $88、弗吉尼亚 $110。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "HIP 认证（免费）",
+        "nameEn": "HIP Certification (Harvest Information Program)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：「Needed to hunt migratory game birds (waterfowl, doves, rails, gallinule, snipe and woodcock)」；终身执照持有人也要；「HIP Certification may be obtained July 1 to April 1 and expires June 30 of each year」。免执照的人不用。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则摘要第 71–75 页：乌鸦、候鸟（HIP、联邦印花、州水禽特权、各季节和限额、小天鹅、浅色雁、青少年和退伍军人日）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则摘要第 8–20 页：居住身份、免执照、猎人教育、执照类型和价格（居民 / 非居民 / 邻州互惠价、特权执照、印花、HIP）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "mourning-dove",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "哀鸽**直接买执照就能打**：非居民狩猎执照 $124（或 10 天 $99）+ 免费 HIP。2026–27 年三段：9 月 5 日–10 月 10 日、11 月 7–28 日、12 月 16 日–2027 年 1 月 30 日，和白翅哀鸽合计每天 15 只；周日不准打。部分 game land 的鸽场要许可猎（2026 年 8 月 10 日截止，$8）。",
+    "seasonsZh": "2026–27 年：9 月 5 日–10 月 10 日、11 月 7–28 日、12 月 16 日–2027 年 1 月 30 日",
+    "bagLimitZh": "- 每天 15 只（哀鸽 + 白翅哀鸽合计）",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（State Hunting，年度）",
+        "nameEn": "State Hunting License (annual)",
+        "residentFee": 32,
+        "nonresidentFee": 124,
+        "noteZh": "居民 $32，**非居民 $124**；「Statewide hunting during a license term. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——包括在 game land 上打猎，**不含**大型猎物（鹿、熊、火鸡）、州水禽特权和联邦印花。从购买日起 12 个月有效（不是按猎季或自然年）。邻州互惠价：佐治亚居民 $100、南卡罗来纳 $125、田纳西 $110、弗吉尼亚 $110（加州居民按标准非居民价 $124）。只想打几天可以改买 10 天执照（非居民 $99）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "10 天州狩猎执照（只限非居民）",
+        "nameEn": "State Hunting 10-Day License (nonresident)",
+        "nonresidentFee": 99,
+        "noteZh": "**非居民 $99**：「Statewide hunting for nonresidents during the 10 day period specified on the license. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——可以代替年度执照（$124），同样要另买大型猎物 / 水禽特权。互惠价：佐治亚 $74、南卡罗来纳 $75、田纳西 $88、弗吉尼亚 $110。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "HIP 认证（免费）",
+        "nameEn": "HIP Certification (Harvest Information Program)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：「Needed to hunt migratory game birds (waterfowl, doves, rails, gallinule, snipe and woodcock)」；终身执照持有人也要；「HIP Certification may be obtained July 1 to April 1 and expires June 30 of each year」。免执照的人不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "许可猎申请费（每个项目）",
+        "nameEn": "Permit Hunt Application Fee",
+        "residentFee": 8,
+        "nonresidentFee": 8,
+        "noteZh": "「Unless otherwise specified, there is a $8 nonrefundable fee for each permit hunt application except for disabled hunts」；居民和非居民同价，不退。Permit Hunt Book 每个一般 / 青少年项目都印「Cost: $8.00」。另外每笔订单可能加 $5 手续费。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "残障猎人许可猎申请费（每笔交易）",
+        "nameEn": "Disabled Permit Hunt Application Fee",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "「Disabled sportsmen will be charged a $10 nonrefundable fee that covers all disabled hunts applied for in one transaction」；要有终身残障执照（只限居民）或免费的 Disabled Sportsman Hunt Certification（居民和非居民都免费）+ 有效狩猎执照。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则摘要第 71–75 页：乌鸦、候鸟（HIP、联邦印花、州水禽特权、各季节和限额、小天鹅、浅色雁、青少年和退伍军人日）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则摘要第 8–20 页：居住身份、免执照、猎人教育、执照类型和价格（居民 / 非居民 / 邻州互惠价、特权执照、印花、HIP）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "NCWRC：Permit Hunt Book 2026-2027（286 个许可猎项目：截止日期、费用、组队人数、志愿数、名额）",
+        "url": "https://www.ncwildlife.gov/license/permit-hunt-book/open",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "white-winged-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "规则摘要的鸽季写明「DOVE (INCLUDES MOURNING DOVE AND WHITE-WINGED DOVE)」：和哀鸽同季、合计每天 15 只。要狩猎执照 + HIP。",
+    "seasonsZh": "2026–27 年：9 月 5 日–10 月 10 日、11 月 7–28 日、12 月 16 日–2027 年 1 月 30 日",
+    "bagLimitZh": "- 每天 15 只（和哀鸽合计）",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（State Hunting，年度）",
+        "nameEn": "State Hunting License (annual)",
+        "residentFee": 32,
+        "nonresidentFee": 124,
+        "noteZh": "居民 $32，**非居民 $124**；「Statewide hunting during a license term. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——包括在 game land 上打猎，**不含**大型猎物（鹿、熊、火鸡）、州水禽特权和联邦印花。从购买日起 12 个月有效（不是按猎季或自然年）。邻州互惠价：佐治亚居民 $100、南卡罗来纳 $125、田纳西 $110、弗吉尼亚 $110（加州居民按标准非居民价 $124）。只想打几天可以改买 10 天执照（非居民 $99）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "10 天州狩猎执照（只限非居民）",
+        "nameEn": "State Hunting 10-Day License (nonresident)",
+        "nonresidentFee": 99,
+        "noteZh": "**非居民 $99**：「Statewide hunting for nonresidents during the 10 day period specified on the license. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——可以代替年度执照（$124），同样要另买大型猎物 / 水禽特权。互惠价：佐治亚 $74、南卡罗来纳 $75、田纳西 $88、弗吉尼亚 $110。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "HIP 认证（免费）",
+        "nameEn": "HIP Certification (Harvest Information Program)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：「Needed to hunt migratory game birds (waterfowl, doves, rails, gallinule, snipe and woodcock)」；终身执照持有人也要；「HIP Certification may be obtained July 1 to April 1 and expires June 30 of each year」。免执照的人不用。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则摘要第 71–75 页：乌鸦、候鸟（HIP、联邦印花、州水禽特权、各季节和限额、小天鹅、浅色雁、青少年和退伍军人日）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "eurasian-collared-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "灰斑鸠是外来种：15A NCAC 10B .0121 把它（和家麻雀、原鸽、疣鼻天鹅、欧椋鸟）「excluded from the definition of 'wild birds'」，规则摘要也说它不受联邦候鸟法保护——NCWRC **没有季节和限额**。规则没写打它要不要执照，带上狩猎执照最稳妥；周日的枪支时段限制和私有地许可照样适用。",
+    "seasonsZh": "- NCWRC 不设季节",
+    "bagLimitZh": "- 不限量",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（State Hunting，年度）",
+        "nameEn": "State Hunting License (annual)",
+        "residentFee": 32,
+        "nonresidentFee": 124,
+        "noteZh": "居民 $32，**非居民 $124**；「Statewide hunting during a license term. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——包括在 game land 上打猎，**不含**大型猎物（鹿、熊、火鸡）、州水禽特权和联邦印花。从购买日起 12 个月有效（不是按猎季或自然年）。邻州互惠价：佐治亚居民 $100、南卡罗来纳 $125、田纳西 $110、弗吉尼亚 $110（加州居民按标准非居民价 $124）。只想打几天可以改买 10 天执照（非居民 $99）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "10 天州狩猎执照（只限非居民）",
+        "nameEn": "State Hunting 10-Day License (nonresident)",
+        "nonresidentFee": 99,
+        "noteZh": "**非居民 $99**：「Statewide hunting for nonresidents during the 10 day period specified on the license. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——可以代替年度执照（$124），同样要另买大型猎物 / 水禽特权。互惠价：佐治亚 $74、南卡罗来纳 $75、田纳西 $88、弗吉尼亚 $110。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "15A NCAC 10B（狩猎和诱捕规则，含 .0105 小天鹅许可「selected at random by computer」、.0121 不算野鸟的外来鸟、.0223 野猪）",
+        "url": "http://reports.oah.state.nc.us/ncac/title%2015a%20-%20environmental%20quality/chapter%2010%20-%20wildlife%20resources%20and%20water%20safety/subchapter%20b/subchapter%20b%20rules.html",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "2026–2027 North Carolina Inland Fishing, Hunting & Trapping Regulations Digest（NCWRC 官方规则摘要，「Effective August 1, 2026 to July 31, 2027」）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-woodcock",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "小丘鹬 12 月 10 日–2027 年 1 月 30 日，每天 3 只；要狩猎执照 + HIP。",
+    "seasonsZh": "2026–27 年：12 月 10 日–2027 年 1 月 30 日",
+    "bagLimitZh": "- 每天 3 只（持有 9）",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（State Hunting，年度）",
+        "nameEn": "State Hunting License (annual)",
+        "residentFee": 32,
+        "nonresidentFee": 124,
+        "noteZh": "居民 $32，**非居民 $124**；「Statewide hunting during a license term. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——包括在 game land 上打猎，**不含**大型猎物（鹿、熊、火鸡）、州水禽特权和联邦印花。从购买日起 12 个月有效（不是按猎季或自然年）。邻州互惠价：佐治亚居民 $100、南卡罗来纳 $125、田纳西 $110、弗吉尼亚 $110（加州居民按标准非居民价 $124）。只想打几天可以改买 10 天执照（非居民 $99）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "10 天州狩猎执照（只限非居民）",
+        "nameEn": "State Hunting 10-Day License (nonresident)",
+        "nonresidentFee": 99,
+        "noteZh": "**非居民 $99**：「Statewide hunting for nonresidents during the 10 day period specified on the license. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——可以代替年度执照（$124），同样要另买大型猎物 / 水禽特权。互惠价：佐治亚 $74、南卡罗来纳 $75、田纳西 $88、弗吉尼亚 $110。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "HIP 认证（免费）",
+        "nameEn": "HIP Certification (Harvest Information Program)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：「Needed to hunt migratory game birds (waterfowl, doves, rails, gallinule, snipe and woodcock)」；终身执照持有人也要；「HIP Certification may be obtained July 1 to April 1 and expires June 30 of each year」。免执照的人不用。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则摘要第 71–75 页：乌鸦、候鸟（HIP、联邦印花、州水禽特权、各季节和限额、小天鹅、浅色雁、青少年和退伍军人日）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则摘要第 8–20 页：居住身份、免执照、猎人教育、执照类型和价格（居民 / 非居民 / 邻州互惠价、特权执照、印花、HIP）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "wilsons-snipe",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "威氏沙锥 10 月 27 日–2027 年 2 月 27 日，每天 8 只；要狩猎执照 + HIP。",
+    "seasonsZh": "2026–27 年：10 月 27 日–2027 年 2 月 27 日",
+    "bagLimitZh": "- 每天 8 只（持有 24）",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（State Hunting，年度）",
+        "nameEn": "State Hunting License (annual)",
+        "residentFee": 32,
+        "nonresidentFee": 124,
+        "noteZh": "居民 $32，**非居民 $124**；「Statewide hunting during a license term. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——包括在 game land 上打猎，**不含**大型猎物（鹿、熊、火鸡）、州水禽特权和联邦印花。从购买日起 12 个月有效（不是按猎季或自然年）。邻州互惠价：佐治亚居民 $100、南卡罗来纳 $125、田纳西 $110、弗吉尼亚 $110（加州居民按标准非居民价 $124）。只想打几天可以改买 10 天执照（非居民 $99）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "10 天州狩猎执照（只限非居民）",
+        "nameEn": "State Hunting 10-Day License (nonresident)",
+        "nonresidentFee": 99,
+        "noteZh": "**非居民 $99**：「Statewide hunting for nonresidents during the 10 day period specified on the license. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——可以代替年度执照（$124），同样要另买大型猎物 / 水禽特权。互惠价：佐治亚 $74、南卡罗来纳 $75、田纳西 $88、弗吉尼亚 $110。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "HIP 认证（免费）",
+        "nameEn": "HIP Certification (Harvest Information Program)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：「Needed to hunt migratory game birds (waterfowl, doves, rails, gallinule, snipe and woodcock)」；终身执照持有人也要；「HIP Certification may be obtained July 1 to April 1 and expires June 30 of each year」。免执照的人不用。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则摘要第 71–75 页：乌鸦、候鸟（HIP、联邦印花、州水禽特权、各季节和限额、小天鹅、浅色雁、青少年和退伍军人日）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则摘要第 8–20 页：居住身份、免执照、猎人教育、执照类型和价格（居民 / 非居民 / 邻州互惠价、特权执照、印花、HIP）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-crow",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "短嘴鸦 2026 年 8 月 1 日–2027 年 2 月 27 日和 2027 年 6 月 2 日–7 月 31 日，**只在每周三、五、六**（和劳动节、感恩节、圣诞、元旦、马丁·路德·金日、独立日，周日除外），不限量；可以用电子诱鸣器。只要狩猎执照。",
+    "seasonsZh": "- 2026 年 8 月 1 日–2027 年 2 月 27 日\n- 2027 年 6 月 2 日–7 月 31 日\n- 只在周三、五、六和指定节日",
+    "bagLimitZh": "- 不限量",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（State Hunting，年度）",
+        "nameEn": "State Hunting License (annual)",
+        "residentFee": 32,
+        "nonresidentFee": 124,
+        "noteZh": "居民 $32，**非居民 $124**；「Statewide hunting during a license term. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——包括在 game land 上打猎，**不含**大型猎物（鹿、熊、火鸡）、州水禽特权和联邦印花。从购买日起 12 个月有效（不是按猎季或自然年）。邻州互惠价：佐治亚居民 $100、南卡罗来纳 $125、田纳西 $110、弗吉尼亚 $110（加州居民按标准非居民价 $124）。只想打几天可以改买 10 天执照（非居民 $99）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "10 天州狩猎执照（只限非居民）",
+        "nameEn": "State Hunting 10-Day License (nonresident)",
+        "nonresidentFee": 99,
+        "noteZh": "**非居民 $99**：「Statewide hunting for nonresidents during the 10 day period specified on the license. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——可以代替年度执照（$124），同样要另买大型猎物 / 水禽特权。互惠价：佐治亚 $74、南卡罗来纳 $75、田纳西 $88、弗吉尼亚 $110。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则摘要第 71–75 页：乌鸦、候鸟（HIP、联邦印花、州水禽特权、各季节和限额、小天鹅、浅色雁、青少年和退伍军人日）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则摘要第 52–58 页：诱捕规定、一般狩猎规定（周日、射击时间、橙色衣物、带猎犬、诱饵、外州鹿科胴体）、大型猎物报告",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "bobwhite-quail",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "山齿鹑 11 月 21 日–2027 年 2 月 28 日，每天 6 只（持有 12）；用枪打要戴猎人橙。只要狩猎执照（或 10 天版）。Voice of America Game Land 的鹌鹑要许可猎（10 月 1 日截止）；持证管控狩猎场 10 月 1 日–3 月 31 日打人工饲养的鸟、不限量（$28 狩猎场执照或任何狩猎执照）。",
+    "seasonsZh": "2026–27 年：11 月 21 日–2027 年 2 月 28 日",
+    "bagLimitZh": "- 每天 6 只、持有 12",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（State Hunting，年度）",
+        "nameEn": "State Hunting License (annual)",
+        "residentFee": 32,
+        "nonresidentFee": 124,
+        "noteZh": "居民 $32，**非居民 $124**；「Statewide hunting during a license term. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——包括在 game land 上打猎，**不含**大型猎物（鹿、熊、火鸡）、州水禽特权和联邦印花。从购买日起 12 个月有效（不是按猎季或自然年）。邻州互惠价：佐治亚居民 $100、南卡罗来纳 $125、田纳西 $110、弗吉尼亚 $110（加州居民按标准非居民价 $124）。只想打几天可以改买 10 天执照（非居民 $99）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "10 天州狩猎执照（只限非居民）",
+        "nameEn": "State Hunting 10-Day License (nonresident)",
+        "nonresidentFee": 99,
+        "noteZh": "**非居民 $99**：「Statewide hunting for nonresidents during the 10 day period specified on the license. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——可以代替年度执照（$124），同样要另买大型猎物 / 水禽特权。互惠价：佐治亚 $74、南卡罗来纳 $75、田纳西 $88、弗吉尼亚 $110。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "管控狩猎场执照（Controlled Hunting Preserve）",
+        "nameEn": "Controlled Hunting Preserve Hunting License",
+        "residentFee": 28,
+        "nonresidentFee": 28,
+        "noteZh": "居民和非居民都是 $28：只在持证的狩猎场打狐、郊狼和人工饲养的石鸡、匈牙利山鹑和猎鸟，「regardless of residency」；已有狩猎执照的人不用。狩猎场季节 10 月 1 日–3 月 31 日，不限量。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "许可猎申请费（每个项目）",
+        "nameEn": "Permit Hunt Application Fee",
+        "residentFee": 8,
+        "nonresidentFee": 8,
+        "noteZh": "「Unless otherwise specified, there is a $8 nonrefundable fee for each permit hunt application except for disabled hunts」；居民和非居民同价，不退。Permit Hunt Book 每个一般 / 青少年项目都印「Cost: $8.00」。另外每笔订单可能加 $5 手续费。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则摘要第 69–70 页：Small Game and Other Seasons（松鼠、兔、鹌鹑、榛鸡、雉鸡、浣熊、狐、郊狼、野猪、河狸）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则摘要第 8–20 页：居住身份、免执照、猎人教育、执照类型和价格（居民 / 非居民 / 邻州互惠价、特权执照、印花、HIP）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "NCWRC：Permit Hunt Book 2026-2027（286 个许可猎项目：截止日期、费用、组队人数、志愿数、名额）",
+        "url": "https://www.ncwildlife.gov/license/permit-hunt-book/open",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "ruffed-grouse",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "披肩榛鸡 10 月 12 日–2027 年 2 月 28 日，每天 3 只、持有 6、全季 30 只；用枪打要戴猎人橙。只要狩猎执照。",
+    "seasonsZh": "2026–27 年：10 月 12 日–2027 年 2 月 28 日",
+    "bagLimitZh": "- 每天 3 只、持有 6、全季 30 只",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（State Hunting，年度）",
+        "nameEn": "State Hunting License (annual)",
+        "residentFee": 32,
+        "nonresidentFee": 124,
+        "noteZh": "居民 $32，**非居民 $124**；「Statewide hunting during a license term. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——包括在 game land 上打猎，**不含**大型猎物（鹿、熊、火鸡）、州水禽特权和联邦印花。从购买日起 12 个月有效（不是按猎季或自然年）。邻州互惠价：佐治亚居民 $100、南卡罗来纳 $125、田纳西 $110、弗吉尼亚 $110（加州居民按标准非居民价 $124）。只想打几天可以改买 10 天执照（非居民 $99）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "10 天州狩猎执照（只限非居民）",
+        "nameEn": "State Hunting 10-Day License (nonresident)",
+        "nonresidentFee": 99,
+        "noteZh": "**非居民 $99**：「Statewide hunting for nonresidents during the 10 day period specified on the license. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——可以代替年度执照（$124），同样要另买大型猎物 / 水禽特权。互惠价：佐治亚 $74、南卡罗来纳 $75、田纳西 $88、弗吉尼亚 $110。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则摘要第 69–70 页：Small Game and Other Seasons（松鼠、兔、鹌鹑、榛鸡、雉鸡、浣熊、狐、郊狼、野猪、河狸）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则摘要第 8–20 页：居住身份、免执照、猎人教育、执照类型和价格（居民 / 非居民 / 邻州互惠价、特权执照、印花、HIP）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "ring-necked-pheasant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "环颈雉：Carteret、Dare、Hyde 三县的堰洲岛 11 月 21 日–2 月 28 日只限公鸡（每天 3、持有 6、全季 30）；其余地方 9 月 5 日–2 月 28 日不分公母、不限量。只要狩猎执照；管控狩猎场另有规定。",
+    "seasonsZh": "- 堰洲岛（Carteret、Dare、Hyde）：11 月 21 日–2027 年 2 月 28 日，只限公鸡\n- 全州其余地方：9 月 5 日–2027 年 2 月 28 日，不分公母",
+    "bagLimitZh": "- 堰洲岛：每天 3 只、持有 6、全季 30\n- 其余地方：不限量",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（State Hunting，年度）",
+        "nameEn": "State Hunting License (annual)",
+        "residentFee": 32,
+        "nonresidentFee": 124,
+        "noteZh": "居民 $32，**非居民 $124**；「Statewide hunting during a license term. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——包括在 game land 上打猎，**不含**大型猎物（鹿、熊、火鸡）、州水禽特权和联邦印花。从购买日起 12 个月有效（不是按猎季或自然年）。邻州互惠价：佐治亚居民 $100、南卡罗来纳 $125、田纳西 $110、弗吉尼亚 $110（加州居民按标准非居民价 $124）。只想打几天可以改买 10 天执照（非居民 $99）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "10 天州狩猎执照（只限非居民）",
+        "nameEn": "State Hunting 10-Day License (nonresident)",
+        "nonresidentFee": 99,
+        "noteZh": "**非居民 $99**：「Statewide hunting for nonresidents during the 10 day period specified on the license. License includes hunting on game lands. It does not include big game hunting, the state waterfowl privilege, or the Federal Duck Stamp.」——可以代替年度执照（$124），同样要另买大型猎物 / 水禽特权。互惠价：佐治亚 $74、南卡罗来纳 $75、田纳西 $88、弗吉尼亚 $110。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "管控狩猎场执照（Controlled Hunting Preserve）",
+        "nameEn": "Controlled Hunting Preserve Hunting License",
+        "residentFee": 28,
+        "nonresidentFee": 28,
+        "noteZh": "居民和非居民都是 $28：只在持证的狩猎场打狐、郊狼和人工饲养的石鸡、匈牙利山鹑和猎鸟，「regardless of residency」；已有狩猎执照的人不用。狩猎场季节 10 月 1 日–3 月 31 日，不限量。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "规则摘要第 69–70 页：Small Game and Other Seasons（松鼠、兔、鹌鹑、榛鸡、雉鸡、浣熊、狐、郊狼、野猪、河狸）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "规则摘要第 8–20 页：居住身份、免执照、猎人教育、执照类型和价格（居民 / 非居民 / 邻州互惠价、特权执照、印花、HIP）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  }
+]

@@ -1,0 +1,1287 @@
+{
+  "mapNoteZh": "北卡罗来纳州共 6 个地图层，边界来自北卡罗来纳州野生动物资源委员会（NCWRC）ArcGIS Online 上的官方 GIS 数据（县界、Game Land 公共狩猎地和 Game Land 地块图层），以及美国地质调查局 PAD-US 4.1 的国家野生动物保护区、Tuttle 州教育林和 Mecklenburg 县自然保护区边界；规定里只用文字描述的县内分界线用美国人口普查局 TIGER/Line 2025 公开数据沿 NCWRC 写明的公路和河流切开；没有从 PDF 地图或图片描图。县界：100 个县。鹿季分区：按 NCWRC 2026-27 法规摘要（Regulations Digest）鹿季表的县名单合并，共 11 区（东北、东南、中部、西北四区，东南和西北两个 CWD 管理区，西部按无角鹿季分五组）；其中 * 区单独一区（Buncombe 县 N.C. 191 以东、French Broad 河和 Swannanoa 河以南、U.S. 25 以西、N.C. 280 以北，以及 Henderson 县 N.C. 191 以东、N.C. 280 西北，无角鹿可在全部有角鹿季日期猎取）；N.C. 191 和 French Broad 河并不相交，这个角按最短的 TIGER 线（约 0.8 公里）连上。熊季分区：按熊季表的季节组合并，再按能否带猎犬分开，共 14 区（Alamance 和 Orange 县沿 I-85、Wake 县沿 N.C. 98、Anson 县沿 N.C. 742 切开；Pamlico 县按地方法规禁止带猎犬；沿海 2 区的 Camden、Chowan、Pasquotank 三县按地方法规 11 月 13 日开季，单独一区）。公共狩猎地：NCWRC 的全部 95 个 Game Land（与法规摘要的 Game Land 索引一致，约 211 万英亩），加上有许可狩猎的 Currituck 和 Mattamuskeet 国家野生动物保护区、Turnbull Creek 和 Tuttle 州教育林、Mecklenburg 县的 Cowan's Ford、Latta、McDowell、Stevens Creek 四个保护区。指定熊管理区：22 个（Pisgah 分 1、2 两个狩猎区，共 23 块）；Daniel Boone、Dare、Mount Mitchell、Panthertown - Bonas Defeat、Pisgah 和 Standing Indian 只能凭许可猎熊，其余禁止猎熊。CWD 区：管理区为 Cumberland、Forsyth、Sampson、Stokes、Surry、Wilkes、Yadkin 七县，监测区为 Edgecombe（主要监测区）和 Halifax、Martin、Pitt（次要监测区），与 NCWRC 的 CWD 图层一致。没有画：Game Land 内的地块和分区（tract、unit、湿地围堰、猎鸭棚、抽签狩猎的分区）、Mountain Island 州教育林、Belews Creek、Warrior Creek 休闲区（都没有官方边界）、城镇弓猎区、水禽分区（I-95 两侧的鸭季分区、加拿大雁分区、U.S. 17 以东的九月水鸭季）和没有狩猎数据的其他国家野生动物保护区。为了加载快做了简化：只删减多余的点，相邻分区共用的边界简化后仍重合，边界最多偏离约 26 米；很小的地块和岛会被省略。边界以 NCWRC 的规定和现场标示为准。",
+  "center": [
+    35.3,
+    -79.6
+  ],
+  "zoom": 7,
+  "layers": [
+    {
+      "layer": "counties",
+      "nameZh": "县界（100 个县：按县的规则，如带猎犬猎熊、CWD 区、地方法规等）",
+      "file": "counties.geojson",
+      "source": {
+        "label": "NCWRC ArcGIS Online (org ncwildlife.gov), \"CountyBoundaryShoreline\" (NC State and County Boundary data set sourced from NCDOT, USGS and licensed surveys, clipped to the shoreline; 100 counties, field NAME)",
+        "url": "https://services1.arcgis.com/YfqBAUM5nWR3yhGP/arcgis/rest/services/CountyBoundaryShoreline/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "NCWRC, 2026-27 North Carolina Inland Fishing, Hunting & Trapping Regulations Digest (\"Effective August 1, 2026 to July 31, 2027\"; PDF linked from the NCWRC regulations page via eRegulations), Big Game - Bear, \"Bear Hunting Seasons\" table (printed page 60: Mountain, Piedmont and Coastal Bear Management Unit seasons by county) and \"Hunting Bear with Dogs\" (printed page 61)",
+          "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "alamance",
+          "name": "Alamance County"
+        },
+        {
+          "zoneId": "alexander",
+          "name": "Alexander County"
+        },
+        {
+          "zoneId": "alleghany",
+          "name": "Alleghany County"
+        },
+        {
+          "zoneId": "anson",
+          "name": "Anson County"
+        },
+        {
+          "zoneId": "ashe",
+          "name": "Ashe County"
+        },
+        {
+          "zoneId": "avery",
+          "name": "Avery County"
+        },
+        {
+          "zoneId": "beaufort",
+          "name": "Beaufort County"
+        },
+        {
+          "zoneId": "bertie",
+          "name": "Bertie County"
+        },
+        {
+          "zoneId": "bladen",
+          "name": "Bladen County"
+        },
+        {
+          "zoneId": "brunswick",
+          "name": "Brunswick County"
+        },
+        {
+          "zoneId": "buncombe",
+          "name": "Buncombe County"
+        },
+        {
+          "zoneId": "burke",
+          "name": "Burke County"
+        },
+        {
+          "zoneId": "cabarrus",
+          "name": "Cabarrus County"
+        },
+        {
+          "zoneId": "caldwell",
+          "name": "Caldwell County"
+        },
+        {
+          "zoneId": "camden",
+          "name": "Camden County"
+        },
+        {
+          "zoneId": "carteret",
+          "name": "Carteret County"
+        },
+        {
+          "zoneId": "caswell",
+          "name": "Caswell County"
+        },
+        {
+          "zoneId": "catawba",
+          "name": "Catawba County"
+        },
+        {
+          "zoneId": "chatham",
+          "name": "Chatham County"
+        },
+        {
+          "zoneId": "cherokee",
+          "name": "Cherokee County"
+        },
+        {
+          "zoneId": "chowan",
+          "name": "Chowan County"
+        },
+        {
+          "zoneId": "clay",
+          "name": "Clay County"
+        },
+        {
+          "zoneId": "cleveland",
+          "name": "Cleveland County"
+        },
+        {
+          "zoneId": "columbus",
+          "name": "Columbus County"
+        },
+        {
+          "zoneId": "craven",
+          "name": "Craven County"
+        },
+        {
+          "zoneId": "cumberland",
+          "name": "Cumberland County"
+        },
+        {
+          "zoneId": "currituck",
+          "name": "Currituck County"
+        },
+        {
+          "zoneId": "dare",
+          "name": "Dare County"
+        },
+        {
+          "zoneId": "davidson",
+          "name": "Davidson County"
+        },
+        {
+          "zoneId": "davie",
+          "name": "Davie County"
+        },
+        {
+          "zoneId": "duplin",
+          "name": "Duplin County"
+        },
+        {
+          "zoneId": "durham",
+          "name": "Durham County"
+        },
+        {
+          "zoneId": "edgecombe",
+          "name": "Edgecombe County"
+        },
+        {
+          "zoneId": "forsyth",
+          "name": "Forsyth County"
+        },
+        {
+          "zoneId": "franklin",
+          "name": "Franklin County"
+        },
+        {
+          "zoneId": "gaston",
+          "name": "Gaston County"
+        },
+        {
+          "zoneId": "gates",
+          "name": "Gates County"
+        },
+        {
+          "zoneId": "graham",
+          "name": "Graham County"
+        },
+        {
+          "zoneId": "granville",
+          "name": "Granville County"
+        },
+        {
+          "zoneId": "greene",
+          "name": "Greene County"
+        },
+        {
+          "zoneId": "guilford",
+          "name": "Guilford County"
+        },
+        {
+          "zoneId": "halifax",
+          "name": "Halifax County"
+        },
+        {
+          "zoneId": "harnett",
+          "name": "Harnett County"
+        },
+        {
+          "zoneId": "haywood",
+          "name": "Haywood County"
+        },
+        {
+          "zoneId": "henderson",
+          "name": "Henderson County"
+        },
+        {
+          "zoneId": "hertford",
+          "name": "Hertford County"
+        },
+        {
+          "zoneId": "hoke",
+          "name": "Hoke County"
+        },
+        {
+          "zoneId": "hyde",
+          "name": "Hyde County"
+        },
+        {
+          "zoneId": "iredell",
+          "name": "Iredell County"
+        },
+        {
+          "zoneId": "jackson",
+          "name": "Jackson County"
+        },
+        {
+          "zoneId": "johnston",
+          "name": "Johnston County"
+        },
+        {
+          "zoneId": "jones",
+          "name": "Jones County"
+        },
+        {
+          "zoneId": "lee",
+          "name": "Lee County"
+        },
+        {
+          "zoneId": "lenoir",
+          "name": "Lenoir County"
+        },
+        {
+          "zoneId": "lincoln",
+          "name": "Lincoln County"
+        },
+        {
+          "zoneId": "macon",
+          "name": "Macon County"
+        },
+        {
+          "zoneId": "madison",
+          "name": "Madison County"
+        },
+        {
+          "zoneId": "martin",
+          "name": "Martin County"
+        },
+        {
+          "zoneId": "mcdowell",
+          "name": "McDowell County"
+        },
+        {
+          "zoneId": "mecklenburg",
+          "name": "Mecklenburg County"
+        },
+        {
+          "zoneId": "mitchell",
+          "name": "Mitchell County"
+        },
+        {
+          "zoneId": "montgomery",
+          "name": "Montgomery County"
+        },
+        {
+          "zoneId": "moore",
+          "name": "Moore County"
+        },
+        {
+          "zoneId": "nash",
+          "name": "Nash County"
+        },
+        {
+          "zoneId": "new-hanover",
+          "name": "New Hanover County"
+        },
+        {
+          "zoneId": "northampton",
+          "name": "Northampton County"
+        },
+        {
+          "zoneId": "onslow",
+          "name": "Onslow County"
+        },
+        {
+          "zoneId": "orange",
+          "name": "Orange County"
+        },
+        {
+          "zoneId": "pamlico",
+          "name": "Pamlico County"
+        },
+        {
+          "zoneId": "pasquotank",
+          "name": "Pasquotank County"
+        },
+        {
+          "zoneId": "pender",
+          "name": "Pender County"
+        },
+        {
+          "zoneId": "perquimans",
+          "name": "Perquimans County"
+        },
+        {
+          "zoneId": "person",
+          "name": "Person County"
+        },
+        {
+          "zoneId": "pitt",
+          "name": "Pitt County"
+        },
+        {
+          "zoneId": "polk",
+          "name": "Polk County"
+        },
+        {
+          "zoneId": "randolph",
+          "name": "Randolph County"
+        },
+        {
+          "zoneId": "richmond",
+          "name": "Richmond County"
+        },
+        {
+          "zoneId": "robeson",
+          "name": "Robeson County"
+        },
+        {
+          "zoneId": "rockingham",
+          "name": "Rockingham County"
+        },
+        {
+          "zoneId": "rowan",
+          "name": "Rowan County"
+        },
+        {
+          "zoneId": "rutherford",
+          "name": "Rutherford County"
+        },
+        {
+          "zoneId": "sampson",
+          "name": "Sampson County"
+        },
+        {
+          "zoneId": "scotland",
+          "name": "Scotland County"
+        },
+        {
+          "zoneId": "stanly",
+          "name": "Stanly County"
+        },
+        {
+          "zoneId": "stokes",
+          "name": "Stokes County"
+        },
+        {
+          "zoneId": "surry",
+          "name": "Surry County"
+        },
+        {
+          "zoneId": "swain",
+          "name": "Swain County"
+        },
+        {
+          "zoneId": "transylvania",
+          "name": "Transylvania County"
+        },
+        {
+          "zoneId": "tyrrell",
+          "name": "Tyrrell County"
+        },
+        {
+          "zoneId": "union",
+          "name": "Union County"
+        },
+        {
+          "zoneId": "vance",
+          "name": "Vance County"
+        },
+        {
+          "zoneId": "wake",
+          "name": "Wake County"
+        },
+        {
+          "zoneId": "warren",
+          "name": "Warren County"
+        },
+        {
+          "zoneId": "washington",
+          "name": "Washington County"
+        },
+        {
+          "zoneId": "watauga",
+          "name": "Watauga County"
+        },
+        {
+          "zoneId": "wayne",
+          "name": "Wayne County"
+        },
+        {
+          "zoneId": "wilkes",
+          "name": "Wilkes County"
+        },
+        {
+          "zoneId": "wilson",
+          "name": "Wilson County"
+        },
+        {
+          "zoneId": "yadkin",
+          "name": "Yadkin County"
+        },
+        {
+          "zoneId": "yancey",
+          "name": "Yancey County"
+        }
+      ]
+    },
+    {
+      "layer": "deer-zones",
+      "nameZh": "鹿季分区（2026-27：东北、东南、中部、西北、西部五区和两个 CWD 管理区；西部按无角鹿季不同分 5 组，含 Buncombe / Henderson 两县 N.C. 191 以东的 * 区）",
+      "file": "deer-zones.geojson",
+      "source": {
+        "label": "NCWRC, 2026-27 North Carolina Inland Fishing, Hunting & Trapping Regulations Digest (\"Effective August 1, 2026 to July 31, 2027\"; PDF linked from the NCWRC regulations page via eRegulations), Big Game - Deer, \"Deer Hunting Seasons\" table (printed page 62: zones, counties, archery / blackpowder / gun antlered and antlerless dates; footnote * on the Buncombe and Henderson area)",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "NCWRC ArcGIS Online (org ncwildlife.gov), \"CountyBoundaryShoreline\" (NC State and County Boundary data set sourced from NCDOT, USGS and licensed surveys, clipped to the shoreline; 100 counties, field NAME)",
+          "url": "https://services1.arcgis.com/YfqBAUM5nWR3yhGP/arcgis/rest/services/CountyBoundaryShoreline/FeatureServer/0",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line Shapefiles 2025 (edges, faces and feature names of Alamance, Anson, Buncombe, Henderson, Orange and Wake counties; roads and rivers named in the NCWRC texts)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "central",
+          "name": "Central Zone"
+        },
+        {
+          "zoneId": "northeastern",
+          "name": "Northeastern Zone"
+        },
+        {
+          "zoneId": "northwestern",
+          "name": "Northwestern Zone"
+        },
+        {
+          "zoneId": "northwestern-cwd-management-area",
+          "name": "Northwestern CWD Management Area (Forsyth, Stokes, Surry, Wilkes, Yadkin)"
+        },
+        {
+          "zoneId": "southeastern",
+          "name": "Southeastern Zone"
+        },
+        {
+          "zoneId": "southeastern-cwd-management-area",
+          "name": "Southeastern CWD Management Area (Cumberland, Sampson)"
+        },
+        {
+          "zoneId": "western-avery-burke-caldwell-madison-mitchell-yancey",
+          "name": "Western Zone: Avery, Burke, Caldwell, Madison, Mitchell, Yancey"
+        },
+        {
+          "zoneId": "western-buncombe-henderson-antlerless-area",
+          "name": "Western Zone: * area of Buncombe and Henderson (east of N.C. 191; antlerless deer on all days of the antlered seasons)"
+        },
+        {
+          "zoneId": "western-buncombe-henderson-mcdowell",
+          "name": "Western Zone: Buncombe, Henderson, McDowell (outside the * area of Buncombe and Henderson)"
+        },
+        {
+          "zoneId": "western-cherokee-clay-haywood-jackson-macon-swain-transylvania",
+          "name": "Western Zone: Cherokee, Clay, Haywood, Jackson, Macon, Swain, Transylvania"
+        },
+        {
+          "zoneId": "western-graham",
+          "name": "Western Zone: Graham"
+        }
+      ]
+    },
+    {
+      "layer": "bear-zones",
+      "nameZh": "熊季分区（山区、皮埃蒙特三组、沿海五区；按能否带猎犬再分，共 14 区）",
+      "file": "bear-zones.geojson",
+      "source": {
+        "label": "NCWRC, 2026-27 North Carolina Inland Fishing, Hunting & Trapping Regulations Digest (\"Effective August 1, 2026 to July 31, 2027\"; PDF linked from the NCWRC regulations page via eRegulations), Big Game - Bear, \"Bear Hunting Seasons\" table (printed page 60: Mountain, Piedmont and Coastal Bear Management Unit seasons by county) and \"Hunting Bear with Dogs\" (printed page 61)",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "NCWRC ArcGIS Online (org ncwildlife.gov), \"CountyBoundaryShoreline\" (NC State and County Boundary data set sourced from NCDOT, USGS and licensed surveys, clipped to the shoreline; 100 counties, field NAME)",
+          "url": "https://services1.arcgis.com/YfqBAUM5nWR3yhGP/arcgis/rest/services/CountyBoundaryShoreline/FeatureServer/0",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line Shapefiles 2025 (edges, faces and feature names of Alamance, Anson, Buncombe, Henderson, Orange and Wake counties; roads and rivers named in the NCWRC texts)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "coastal-zone-1",
+          "name": "Coastal Bear Management Unit Zone 1 (Dare, Hyde, Tyrrell)"
+        },
+        {
+          "zoneId": "coastal-zone-2-camden-chowan-pasquotank",
+          "name": "Coastal Bear Management Unit Zone 2: Camden, Chowan, Pasquotank (season opens Nov. 13 per local law)"
+        },
+        {
+          "zoneId": "coastal-zone-2-currituck-gates-perquimans",
+          "name": "Coastal Bear Management Unit Zone 2: Currituck, Gates, Perquimans"
+        },
+        {
+          "zoneId": "coastal-zone-3",
+          "name": "Coastal Bear Management Unit Zone 3 (Beaufort, Bertie, Craven, Hertford, Jones, Martin, Washington)"
+        },
+        {
+          "zoneId": "coastal-zone-4",
+          "name": "Coastal Bear Management Unit Zone 4 (Edgecombe, Greene, Halifax, Lenoir, Nash, Northampton, Pitt, Wayne, Wilson)"
+        },
+        {
+          "zoneId": "coastal-zone-5-dogs-allowed",
+          "name": "Coastal Bear Management Unit Zone 5 (Bladen, Brunswick, Carteret, Columbus, Cumberland, Duplin, New Hanover, Onslow, Pender, Robeson, Sampson): bear dogs allowed"
+        },
+        {
+          "zoneId": "coastal-zone-5-dogs-prohibited",
+          "name": "Coastal Bear Management Unit Zone 5: Pamlico (bear dogs prohibited per local law)"
+        },
+        {
+          "zoneId": "mountain",
+          "name": "Mountain Bear Management Unit (in and west of Surry, Wilkes, Caldwell, Burke, Cleveland)"
+        },
+        {
+          "zoneId": "piedmont-central-dogs-allowed",
+          "name": "Piedmont Bear Management Unit, Alamance - Union group (Caswell, Durham, Granville, Person, Alamance and Orange north of I-85, Anson east of N.C. 742): bear dogs allowed"
+        },
+        {
+          "zoneId": "piedmont-central-dogs-prohibited",
+          "name": "Piedmont Bear Management Unit, Alamance - Union group (Cabarrus, Chatham, Davidson, Guilford, Lee, Mecklenburg, Montgomery, Randolph, Rockingham, Rowan, Stanly, Union, Alamance and Orange south of I-85, Anson west of N.C. 742): bear dogs prohibited"
+        },
+        {
+          "zoneId": "piedmont-east-dogs-allowed",
+          "name": "Piedmont Bear Management Unit, Franklin - Warren group (Franklin, Harnett, Hoke, Johnston, Moore, Richmond, Scotland, Vance, Warren, Wake north of N.C. 98): bear dogs allowed"
+        },
+        {
+          "zoneId": "piedmont-east-dogs-prohibited",
+          "name": "Piedmont Bear Management Unit, Franklin - Warren group: Wake south of N.C. 98 (bear dogs prohibited)"
+        },
+        {
+          "zoneId": "piedmont-west-dogs-allowed",
+          "name": "Piedmont Bear Management Unit, Alexander - Yadkin group (Alexander, Catawba, Iredell, Stokes, Yadkin): bear dogs allowed"
+        },
+        {
+          "zoneId": "piedmont-west-dogs-prohibited",
+          "name": "Piedmont Bear Management Unit, Alexander - Yadkin group (Davie, Forsyth, Gaston, Lincoln): bear dogs prohibited"
+        }
+      ]
+    },
+    {
+      "layer": "game-lands",
+      "nameZh": "公共狩猎地（NCWRC 的 95 个 Game Land，以及有抽签狩猎的国家野生动物保护区、州教育林和 Mecklenburg 县自然保护区）",
+      "file": "game-lands.geojson",
+      "source": {
+        "label": "NCWRC ArcGIS Online, \"NCWRC Game Lands - general\" (game land boundaries, one feature per game land; field GML_HAB)",
+        "url": "https://services1.arcgis.com/YfqBAUM5nWR3yhGP/arcgis/rest/services/gamelands_general/FeatureServer/21",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "NCWRC, 2026-27 North Carolina Inland Fishing, Hunting & Trapping Regulations Digest (\"Effective August 1, 2026 to July 31, 2027\"; PDF linked from the NCWRC regulations page via eRegulations), Game Lands Information, \"Index to Game Land Map\" (printed pages 82-83: 95 game lands by region with their designations)",
+          "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "NCWRC ArcGIS Online, \"NCWRC Game Lands - detail\" (game land tracts with GML_TYPE, GML_TRACT, GML_DESIG; GML_TYPE \"Bear Management Area\" = the Designated Bear Management Areas)",
+          "url": "https://services1.arcgis.com/YfqBAUM5nWR3yhGP/arcgis/rest/services/gamelands_detail/FeatureServer/22",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "USGS Protected Areas Database of the United States (PAD-US) 4.1, public feature service \"Manager Name\" (fee ownership: national wildlife refuges, Tuttle State Forest, Mecklenburg County open space)",
+          "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "alligator-river",
+          "name": "Alligator River Game Land"
+        },
+        {
+          "zoneId": "angola-bay",
+          "name": "Angola Bay Game Land"
+        },
+        {
+          "zoneId": "bachelor-bay",
+          "name": "Bachelor Bay Game Land"
+        },
+        {
+          "zoneId": "bertie-county",
+          "name": "Bertie County Game Land"
+        },
+        {
+          "zoneId": "bladen-lakes-state-forest",
+          "name": "Bladen Lakes State Forest Game Land"
+        },
+        {
+          "zoneId": "brinkleyville",
+          "name": "Brinkleyville Game Land"
+        },
+        {
+          "zoneId": "buckhorn",
+          "name": "Buckhorn Game Land"
+        },
+        {
+          "zoneId": "buckridge",
+          "name": "Buckridge Game Land"
+        },
+        {
+          "zoneId": "buffalo-cove",
+          "name": "Buffalo Cove Game Land"
+        },
+        {
+          "zoneId": "bullard-and-branch",
+          "name": "Bullard and Branch Hunting Preserve Game Land"
+        },
+        {
+          "zoneId": "butner-falls-of-neuse",
+          "name": "Butner-Falls of Neuse Game Land"
+        },
+        {
+          "zoneId": "buxton-woods",
+          "name": "Buxton Woods Game Land"
+        },
+        {
+          "zoneId": "cape-fear-river-wetlands",
+          "name": "Cape Fear River Wetlands Game Land"
+        },
+        {
+          "zoneId": "carteret-county",
+          "name": "Carteret County Game Land"
+        },
+        {
+          "zoneId": "chatham",
+          "name": "Chatham Game Land"
+        },
+        {
+          "zoneId": "chowan-swamp",
+          "name": "Chowan Swamp Game Land"
+        },
+        {
+          "zoneId": "cold-mountain",
+          "name": "Cold Mountain Game Land"
+        },
+        {
+          "zoneId": "columbus-county",
+          "name": "Columbus County Game Land"
+        },
+        {
+          "zoneId": "cowans-ford-wildlife-refuge",
+          "name": "Cowan's Ford Wildlife Refuge (Mecklenburg County Park and Recreation)"
+        },
+        {
+          "zoneId": "croatan-national-forest",
+          "name": "Croatan National Forest Game Land"
+        },
+        {
+          "zoneId": "currituck-banks",
+          "name": "Currituck Banks Game Land"
+        },
+        {
+          "zoneId": "currituck-nwr",
+          "name": "Currituck National Wildlife Refuge"
+        },
+        {
+          "zoneId": "dan-river",
+          "name": "Dan River Game Land"
+        },
+        {
+          "zoneId": "dare",
+          "name": "Dare Game Land"
+        },
+        {
+          "zoneId": "dover-bay",
+          "name": "Dover Bay Game Land"
+        },
+        {
+          "zoneId": "dupont-state-forest",
+          "name": "DuPont State Forest Game Land"
+        },
+        {
+          "zoneId": "elk-knob",
+          "name": "Elk Knob Game Land"
+        },
+        {
+          "zoneId": "embro",
+          "name": "Embro Game Land"
+        },
+        {
+          "zoneId": "goose-creek",
+          "name": "Goose Creek Game Land"
+        },
+        {
+          "zoneId": "green-river",
+          "name": "Green River Game Land"
+        },
+        {
+          "zoneId": "green-swamp",
+          "name": "Green Swamp Game Land"
+        },
+        {
+          "zoneId": "gull-rock",
+          "name": "Gull Rock Game Land"
+        },
+        {
+          "zoneId": "harris",
+          "name": "Harris Game Land"
+        },
+        {
+          "zoneId": "headwaters-state-forest",
+          "name": "Headwaters State Forest Game Land"
+        },
+        {
+          "zoneId": "hill-farm",
+          "name": "Hill Farm Game Land"
+        },
+        {
+          "zoneId": "holly-shelter",
+          "name": "Holly Shelter Game Land"
+        },
+        {
+          "zoneId": "hyco",
+          "name": "Hyco Game Land"
+        },
+        {
+          "zoneId": "j-morgan-futch",
+          "name": "J. Morgan Futch Game Land"
+        },
+        {
+          "zoneId": "johns-river",
+          "name": "Johns River Game Land"
+        },
+        {
+          "zoneId": "jordan",
+          "name": "Jordan Game Land"
+        },
+        {
+          "zoneId": "juniper-creek",
+          "name": "Juniper Creek Game Land"
+        },
+        {
+          "zoneId": "kerr-scott",
+          "name": "Kerr Scott Game Land"
+        },
+        {
+          "zoneId": "kings-creek",
+          "name": "Kings Creek Game Land"
+        },
+        {
+          "zoneId": "lantern-acres",
+          "name": "Lantern Acres Game Land"
+        },
+        {
+          "zoneId": "latta-nature-preserve",
+          "name": "Latta Nature Preserve (Mecklenburg County Park and Recreation)"
+        },
+        {
+          "zoneId": "lee",
+          "name": "Lee Game Land"
+        },
+        {
+          "zoneId": "light-ground-pocosin",
+          "name": "Light Ground Pocosin Game Land"
+        },
+        {
+          "zoneId": "linwood",
+          "name": "Linwood Game Land"
+        },
+        {
+          "zoneId": "little-fork-state-forest",
+          "name": "Little Fork State Forest Game Land"
+        },
+        {
+          "zoneId": "lower-fishing-creek",
+          "name": "Lower Fishing Creek Game Land"
+        },
+        {
+          "zoneId": "lower-roanoke-river-wetlands",
+          "name": "Lower Roanoke River Wetlands Game Land (incl. the Roanoke River NWR tracts in the game land)"
+        },
+        {
+          "zoneId": "mattamuskeet-nwr",
+          "name": "Mattamuskeet National Wildlife Refuge"
+        },
+        {
+          "zoneId": "mayo",
+          "name": "Mayo Game Land"
+        },
+        {
+          "zoneId": "mcdowell-nature-preserve",
+          "name": "McDowell Nature Preserve (Mecklenburg County Park and Recreation)"
+        },
+        {
+          "zoneId": "mitchell-river",
+          "name": "Mitchell River Game Land"
+        },
+        {
+          "zoneId": "nantahala-national-forest",
+          "name": "Nantahala National Forest Game Land"
+        },
+        {
+          "zoneId": "needmore",
+          "name": "Needmore Game Land"
+        },
+        {
+          "zoneId": "neuse-river",
+          "name": "Neuse River Game Land"
+        },
+        {
+          "zoneId": "new-lake",
+          "name": "New Lake Game Land"
+        },
+        {
+          "zoneId": "nicholson-creek",
+          "name": "Nicholson Creek Game Land"
+        },
+        {
+          "zoneId": "north-bend",
+          "name": "North Bend Game Land"
+        },
+        {
+          "zoneId": "north-river",
+          "name": "North River Game Land"
+        },
+        {
+          "zoneId": "northwest-river-marsh",
+          "name": "Northwest River Marsh Game Land"
+        },
+        {
+          "zoneId": "paynes-branch",
+          "name": "Paynes Branch Game Land"
+        },
+        {
+          "zoneId": "pee-dee-river",
+          "name": "Pee Dee River Game Land"
+        },
+        {
+          "zoneId": "perkins",
+          "name": "Perkins Game Land"
+        },
+        {
+          "zoneId": "pisgah-national-forest",
+          "name": "Pisgah National Forest Game Land"
+        },
+        {
+          "zoneId": "pisgah-wrc",
+          "name": "Pisgah WRC Game Land"
+        },
+        {
+          "zoneId": "pond-mountain",
+          "name": "Pond Mountain Game Land"
+        },
+        {
+          "zoneId": "pungo-river",
+          "name": "Pungo River Game Land"
+        },
+        {
+          "zoneId": "r-wayne-bailey-caswell",
+          "name": "R. Wayne Bailey - Caswell Game Land"
+        },
+        {
+          "zoneId": "rhodes-pond",
+          "name": "Rhodes Pond Game Land"
+        },
+        {
+          "zoneId": "roanoke-island-marshes",
+          "name": "Roanoke Island Marshes Game Land"
+        },
+        {
+          "zoneId": "rockfish-creek",
+          "name": "Rockfish Creek Game Land"
+        },
+        {
+          "zoneId": "rocky-run",
+          "name": "Rocky Run Game Land"
+        },
+        {
+          "zoneId": "sampson",
+          "name": "Sampson Game Land"
+        },
+        {
+          "zoneId": "sandhills",
+          "name": "Sandhills Game Land"
+        },
+        {
+          "zoneId": "sandy-creek",
+          "name": "Sandy Creek Game Land"
+        },
+        {
+          "zoneId": "sandy-mush",
+          "name": "Sandy Mush Game Land"
+        },
+        {
+          "zoneId": "second-creek",
+          "name": "Second Creek Game Land"
+        },
+        {
+          "zoneId": "shocco-creek",
+          "name": "Shocco Creek Game Land"
+        },
+        {
+          "zoneId": "south-mountains",
+          "name": "South Mountains Game Land"
+        },
+        {
+          "zoneId": "stevens-creek-nature-preserve",
+          "name": "Steven's Creek Nature Preserve (Mecklenburg County Park and Recreation)"
+        },
+        {
+          "zoneId": "stones-creek",
+          "name": "Stones Creek Game Land"
+        },
+        {
+          "zoneId": "suggs-mill-pond",
+          "name": "Suggs Mill Pond Game Land"
+        },
+        {
+          "zoneId": "sutton-lake",
+          "name": "Sutton Lake Game Land"
+        },
+        {
+          "zoneId": "tar-river",
+          "name": "Tar River Game Land"
+        },
+        {
+          "zoneId": "texas-plantation",
+          "name": "Texas Plantation Game Land"
+        },
+        {
+          "zoneId": "three-top-mountain",
+          "name": "Three Top Mountain Game Land"
+        },
+        {
+          "zoneId": "thurmond-chatham",
+          "name": "Thurmond Chatham Game Land"
+        },
+        {
+          "zoneId": "tillery",
+          "name": "Tillery Game Land"
+        },
+        {
+          "zoneId": "toxaway",
+          "name": "Toxaway Game Land"
+        },
+        {
+          "zoneId": "turnbull-creek-educational-state-forest",
+          "name": "Turnbull Creek Educational State Forest"
+        },
+        {
+          "zoneId": "tuttle-educational-state-forest",
+          "name": "Tuttle Educational State Forest"
+        },
+        {
+          "zoneId": "upper-roanoke-river-wetlands",
+          "name": "Upper Roanoke River Wetlands Game Land"
+        },
+        {
+          "zoneId": "uwharrie-national-forest",
+          "name": "Uwharrie National Forest Game Land"
+        },
+        {
+          "zoneId": "van-swamp",
+          "name": "Van Swamp Game Land"
+        },
+        {
+          "zoneId": "vance",
+          "name": "Vance Game Land"
+        },
+        {
+          "zoneId": "voice-of-america",
+          "name": "Voice of America Game Land"
+        },
+        {
+          "zoneId": "white-oak-river",
+          "name": "White Oak River Game Land"
+        },
+        {
+          "zoneId": "whitehall-plantation",
+          "name": "Whitehall Plantation Game Land"
+        },
+        {
+          "zoneId": "william-h-silver",
+          "name": "William H. Silver Game Land"
+        },
+        {
+          "zoneId": "yadkin-river",
+          "name": "Yadkin River Game Land"
+        }
+      ]
+    },
+    {
+      "layer": "bear-management-areas",
+      "nameZh": "指定熊管理区（Designated Bear Management Areas，22 个；Pisgah 按狩猎区分两块；标 * 的只能凭许可猎熊，其余禁止猎熊）",
+      "file": "bear-management-areas.geojson",
+      "source": {
+        "label": "NCWRC ArcGIS Online, \"NCWRC Game Lands - detail\" (game land tracts with GML_TYPE, GML_TRACT, GML_DESIG; GML_TYPE \"Bear Management Area\" = the Designated Bear Management Areas)",
+        "url": "https://services1.arcgis.com/YfqBAUM5nWR3yhGP/arcgis/rest/services/gamelands_detail/FeatureServer/22",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "NCWRC, 2026-27 North Carolina Inland Fishing, Hunting & Trapping Regulations Digest (\"Effective August 1, 2026 to July 31, 2027\"; PDF linked from the NCWRC regulations page via eRegulations), \"Designated Bear Management Areas\" list under the 2026-2027 Bear Seasons map (printed page 61: 22 areas; \"*Bear hunting by permit only on these areas. It is unlawful to hunt bear on other Designated Bear Management Areas.\")",
+          "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "bachelor-bay",
+          "name": "Bachelor Bay Designated Bear Management Area (bear hunting prohibited)"
+        },
+        {
+          "zoneId": "columbus-county",
+          "name": "Columbus County Designated Bear Management Area (bear hunting prohibited)"
+        },
+        {
+          "zoneId": "croatan",
+          "name": "Croatan Designated Bear Management Area (bear hunting prohibited)"
+        },
+        {
+          "zoneId": "daniel-boone",
+          "name": "Daniel Boone Designated Bear Management Area (bear hunting by permit only)"
+        },
+        {
+          "zoneId": "dare",
+          "name": "Dare Designated Bear Management Area (bear hunting by permit only)"
+        },
+        {
+          "zoneId": "fires-creek",
+          "name": "Fires Creek Designated Bear Management Area (bear hunting prohibited)"
+        },
+        {
+          "zoneId": "flat-top",
+          "name": "Flat Top Designated Bear Management Area (bear hunting prohibited)"
+        },
+        {
+          "zoneId": "green-swamp",
+          "name": "Green Swamp Designated Bear Management Area (bear hunting prohibited)"
+        },
+        {
+          "zoneId": "gull-rock",
+          "name": "Gull Rock Designated Bear Management Area (bear hunting prohibited)"
+        },
+        {
+          "zoneId": "harmon-den",
+          "name": "Harmon Den Designated Bear Management Area (bear hunting prohibited)"
+        },
+        {
+          "zoneId": "juniper-creek",
+          "name": "Juniper Creek Designated Bear Management Area (bear hunting prohibited)"
+        },
+        {
+          "zoneId": "mount-mitchell",
+          "name": "Mount Mitchell Designated Bear Management Area (bear hunting by permit only)"
+        },
+        {
+          "zoneId": "north-river",
+          "name": "North River Designated Bear Management Area (bear hunting prohibited)"
+        },
+        {
+          "zoneId": "panthertown-bonas-defeat",
+          "name": "Panthertown - Bonas Defeat Designated Bear Management Area (bear hunting by permit only)"
+        },
+        {
+          "zoneId": "pisgah-zone-1",
+          "name": "Pisgah Designated Bear Management Area, Hunt Zone 1 (bear hunting by permit only)"
+        },
+        {
+          "zoneId": "pisgah-zone-2",
+          "name": "Pisgah Designated Bear Management Area, Hunt Zone 2 (bear hunting by permit only)"
+        },
+        {
+          "zoneId": "pungo-river",
+          "name": "Pungo River Designated Bear Management Area (bear hunting prohibited)"
+        },
+        {
+          "zoneId": "rich-mountain",
+          "name": "Rich Mountain Designated Bear Management Area (bear hunting prohibited)"
+        },
+        {
+          "zoneId": "sherwood",
+          "name": "Sherwood Designated Bear Management Area (bear hunting prohibited)"
+        },
+        {
+          "zoneId": "standing-indian",
+          "name": "Standing Indian Designated Bear Management Area (bear hunting by permit only)"
+        },
+        {
+          "zoneId": "suggs-mill-pond",
+          "name": "Suggs Mill Pond Designated Bear Management Area (bear hunting prohibited)"
+        },
+        {
+          "zoneId": "thurmond-chatham",
+          "name": "Thurmond Chatham Designated Bear Management Area (bear hunting prohibited)"
+        },
+        {
+          "zoneId": "wayah",
+          "name": "Wayah Designated Bear Management Area (bear hunting prohibited)"
+        }
+      ]
+    },
+    {
+      "layer": "cwd-areas",
+      "nameZh": "CWD（慢性消耗病）管理区和监测区（2026-27：管理区 7 个县，监测区 4 个县）",
+      "file": "cwd-areas.geojson",
+      "source": {
+        "label": "NCWRC, 2026-27 North Carolina Inland Fishing, Hunting & Trapping Regulations Digest (\"Effective August 1, 2026 to July 31, 2027\"; PDF linked from the NCWRC regulations page via eRegulations), \"Chronic Wasting Disease Management and Surveillance Areas and Special Regulations\" (printed page 67)",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "NCWRC ArcGIS Online (org ncwildlife.gov), \"CountyBoundaryShoreline\" (NC State and County Boundary data set sourced from NCDOT, USGS and licensed surveys, clipped to the shoreline; 100 counties, field NAME)",
+          "url": "https://services1.arcgis.com/YfqBAUM5nWR3yhGP/arcgis/rest/services/CountyBoundaryShoreline/FeatureServer/0",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "NCWRC ArcGIS Online, \"NCWRC CWD Surveillance Areas Current Season View\" (SeasonCD 2026-2027; ZoneCD Management Area / Primary Surveillance Area (PSA) / Secondary Surveillance Area (SSA); field BoundaryTXT)",
+          "url": "https://services1.arcgis.com/YfqBAUM5nWR3yhGP/arcgis/rest/services/NCWRC_CWD_Surveillance_Areas_Current_Season_View/FeatureServer/10",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "cwd-management-area",
+          "name": "CWD Management Area (Cumberland, Forsyth, Sampson, Stokes, Surry, Wilkes, Yadkin)"
+        },
+        {
+          "zoneId": "cwd-primary-surveillance-area",
+          "name": "CWD Surveillance Area: Primary Surveillance Area (Edgecombe)"
+        },
+        {
+          "zoneId": "cwd-secondary-surveillance-area",
+          "name": "CWD Surveillance Area: Secondary Surveillance Area (Halifax, Martin, Pitt)"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "game-lands",
+      "nameZh": "没有官方边界的抽签狩猎地",
+      "source": {
+        "label": "NCWRC, 2026-27 Permit Hunt Book (hunt items by game land / hunt area)",
+        "url": "https://www.ncwildlife.gov/license/permit-hunt-book/open",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "NCWRC ArcGIS Online, \"NCWRC Game Lands - general\" (game land boundaries, one feature per game land; field GML_HAB)",
+          "url": "https://services1.arcgis.com/YfqBAUM5nWR3yhGP/arcgis/rest/services/gamelands_general/FeatureServer/21",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "USGS Protected Areas Database of the United States (PAD-US) 4.1, public feature service \"Manager Name\" (fee ownership: national wildlife refuges, Tuttle State Forest, Mecklenburg County open space)",
+          "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "mountain-island-educational-state-forest",
+          "reason": "\"Mountain Island Educational State Forest - Either-Sex Deer\" (Permit Hunt Book 2026-27, youth hunt); no boundary in the NCWRC game land layers or PAD-US 4.1 (no tracing); no zoneIds"
+        },
+        {
+          "zoneId": "belews-creek",
+          "reason": "\"Belews Creek - Either-Sex Deer\" (Permit Hunt Book 2026-27, youth hunt, hunt area \"Belews Creek\"); no boundary in the NCWRC game land layers or PAD-US 4.1; no zoneIds"
+        },
+        {
+          "zoneId": "warrior-creek-recreational-area",
+          "reason": "\"Warrior Creek Recreational Area - Either-Sex Deer\" (Permit Hunt Book 2026-27, youth hunt; a park at W. Kerr Scott Reservoir, U.S. Army Corps of Engineers); PAD-US has the reservoir lands but not the park; no zoneIds"
+        }
+      ]
+    },
+    {
+      "layer": "game-lands",
+      "nameZh": "Game Land 内的地块和分区、没有狩猎的国家野生动物保护区",
+      "source": {
+        "label": "NCWRC, 2026-27 Permit Hunt Book (hunt items by game land / hunt area)",
+        "url": "https://www.ncwildlife.gov/license/permit-hunt-book/open",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "NCWRC ArcGIS Online, \"NCWRC Game Lands - detail\" (game land tracts with GML_TYPE, GML_TRACT, GML_DESIG; GML_TYPE \"Bear Management Area\" = the Designated Bear Management Areas)",
+          "url": "https://services1.arcgis.com/YfqBAUM5nWR3yhGP/arcgis/rest/services/gamelands_detail/FeatureServer/22",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "USGS Protected Areas Database of the United States (PAD-US) 4.1, public feature service \"Manager Name\" (fee ownership: national wildlife refuges, Tuttle State Forest, Mecklenburg County open space)",
+          "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: the tracts, units, impoundments, blinds and permit-hunt zones inside a game land (e.g. Johns River Corpening Bridge / Loop Road / Lower Creek units, DuPont Hunt Units 1-2, the Lower / Upper Roanoke River tracts, Chowan Swamp / Holly Shelter / Suggs Mill Pond zones 1-4, J. Morgan Futch and Spring Creek blinds, Salters Creek, Willow Point, Parker Farm, Bate Bay River tracts) are not drawn in round 1 (NCWRC's detail layer names many tracts but not all match the Permit Hunt Book): use the game land id; national wildlife refuges without hunts in this data (Alligator River, Pocosin Lakes, Mackay Island, Swanquarter, Great Dismal Swamp, Pea Island, Cedar Island, Pee Dee) are not drawn"
+        }
+      ]
+    },
+    {
+      "layer": "deer-zones",
+      "nameZh": "城镇弓猎区",
+      "source": {
+        "label": "NCWRC, 2026-27 North Carolina Inland Fishing, Hunting & Trapping Regulations Digest (\"Effective August 1, 2026 to July 31, 2027\"; PDF linked from the NCWRC regulations page via eRegulations), Big Game - Deer, Urban Archery Season (printed page 65; eRegulations copy: \"Hunting during the Urban Archery Season is allowed ONLY in participating municipalities\")",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "urban-archery-municipalities",
+          "reason": "Urban Archery Season (Jan. 9 - Feb. 14, 2027) \"is allowed ONLY in participating municipalities\" (list on printed page 65); NCWRC publishes no boundary layer; no zoneIds"
+        }
+      ]
+    },
+    {
+      "layer": "waterfowl-zones",
+      "nameZh": "水禽分区（鸭季分区、加拿大雁分区）",
+      "source": {
+        "label": "NCWRC, 2026-27 North Carolina Inland Fishing, Hunting & Trapping Regulations Digest (\"Effective August 1, 2026 to July 31, 2027\"; PDF linked from the NCWRC regulations page via eRegulations), Migratory Game Birds, \"North Carolina Duck Zones\" and the Canada goose zone map (printed page 74: \"Inland Zone All counties and parts of counties west of Interstate 95\"; Bertie County \"Northeast Hunt Zone that portion north and east of a line formed by N.C. 45 ... to U.S. 17 in Midway to U.S. 13 in Windsor\")",
+        "url": "https://www.eregulations.com/assets/docs/guides/26NCAB_LR2_2026-07-28-191846_hsin.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "duck-zones",
+          "reason": "duck zones (\"Inland Zone: All counties and parts of counties west of Interstate 95\"; \"Coastal Zone: All counties and parts of counties east of Interstate 95\", printed page 74) are not drawn in round 1 (the I-95 line is not cut); use `[]` (statewide) and name the zone in the notes"
+        },
+        {
+          "zoneId": "goose-zones",
+          "reason": "Canada goose zones (Resident Population Zone / Northeast Hunt Zone, printed page 74: the county list is shown only on the Digest map; Bertie is split by N.C. 45 / U.S. 17 / U.S. 13) are not drawn in round 1; use `[]` and name the zone in the notes"
+        }
+      ]
+    },
+    {
+      "layer": "waterfowl-zones",
+      "nameZh": "U.S. 17 以东的九月水鸭季区",
+      "source": {
+        "label": "NCWRC, \"State Wildlife Agency Announces 2026-2027 North Carolina Migratory Game Bird Seasons\" (news release, April 30, 2026; the linked proclamation: \"September Teal September 10 - September 19 (East of U.S. 17 only)\")",
+        "url": "https://www.ncwildlife.gov/news/press-releases/2026/04/30/state-wildlife-agency-announces-2026-2027-north-carolina-migratory-game-bird-seasons",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "NCWRC, 2026-27 Permit Hunt Book (hunt items by game land / hunt area)",
+          "url": "https://www.ncwildlife.gov/license/permit-hunt-book/open",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "east-of-us-17",
+          "reason": "the September teal area (\"East of U.S. 17 only\"), the September Canada goose west-of-U.S. 17 rules and the Permit Hunt Book hunt area \"East of U.S. 17\" (Falconry Unit - Peregrine Falcon-Migrant) are not drawn in round 1 (the U.S. 17 line is not cut); use `[]`"
+        }
+      ]
+    }
+  ]
+}
