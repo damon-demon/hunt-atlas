@@ -105,6 +105,8 @@ export function HuntDetail({ s, points, zoneCenter, businesses, siblings, pool, 
                     : (d.byPoints?.length ?? 0) > 0
                       ? `积分加权抽签 · 按你的 ${points ?? 0} 分 · ${d.year} 年这一积分档的实际中签率`
                       : `按积分加权的随机抽签 · 没公布各积分档数据，这是所有申请人的平均中签率（积分少的人更低）· ${counts}`
+                  : d.pointsUnpublished
+                    ? `偏好积分抽签（分高先中）· 没公布各积分档数据，这是所有申请人的平均中签率（积分少的人更低）· ${counts}`
                   : !usesPoints
                     ? `随机抽签，不看积分 · 单次申请的中签率 · ${counts}`
                     : d.randomPool === 'no-points'

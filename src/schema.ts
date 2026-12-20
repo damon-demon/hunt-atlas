@@ -45,6 +45,7 @@ const drawStats = z
     tiers: z.array(z.object({ minPoints: z.number(), share: z.number().min(0).max(1).optional() })).optional(),
     tierCarry: z.boolean().optional(),
     randomPool: z.literal('no-points').optional(),
+    pointsUnpublished: z.boolean().optional(),
     noteZh: z.string().optional(),
   })
   .strict();

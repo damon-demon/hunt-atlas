@@ -1,0 +1,806 @@
+{
+  "code": "IA",
+  "nameZh": "艾奥瓦州",
+  "nameEn": "Iowa",
+  "agency": {
+    "name": "Iowa Department of Natural Resources (Iowa DNR)",
+    "url": "https://www.iowadnr.gov/"
+  },
+  "licenseYear": "2026-27",
+  "center": [
+    42.0,
+    -93.4
+  ],
+  "zoom": 7,
+  "mapNoteZh": "艾奥瓦州的地图层来自艾奥瓦州自然资源部（DNR）在 ArcGIS Online 上公开的狩猎地图数据（DNR 狩猎地图集 Hunting Atlas 用的「狩猎规定和分区」图层和保护区图层）以及 DNR 的县界图层，共 10 层：非居民鹿区（Zone 1–10，非居民的鹿许可按区和季节（枪猎或射弓）抽签发放，与 2026 年抽签统计表的区号一致）；春季火鸡区（Zone 4–8，没有 1–3 区；本州居民的春季火鸡许可全州有效，非居民按区和季节抽签；州行政法规 IAC 571—98.10 以公路划定：4 区在 I-80 以南、US 59 以东，5 区在 US 20 以南、US 59 以西，6 区在 US 63 以东、I-80 以北，7 区在 US 20、US 59、I-80 和 US 63 之间，8 区在 US 20 以北、US 63 以西）；秋季火鸡区（Zone 4–9，只限本州居民，非居民不能买秋季火鸡许可；春季的 8 区在秋季分成 8 区和 9 区）；本州居民鹿区（Zone A / Zone B，2026 年新设：Zone B 是 Crawford、Ida、Lyon、O'Brien、Plymouth、Shelby、Sioux、Woodbury 8 个县，其余各县都是 Zone A；按规定书的县名单用县界拼出）；水禽分区（North、Central、South，野鸭和雁共用，适用 2026 年秋到 2030 年春：North 区在从南达科他州界沿 I-29 到 US 20、再沿 US 20 到伊利诺伊州界一线以北；South 区是 I-29 以西和 92 号州道以南；其余是 Central 区）；禁猎加拿大雁的地区（规定书第 23 页编号 1、2、4、7、8、9、11、14、16，分布在 12 个县，只禁猎加拿大雁，以现场标示为准）；披肩榛鸡猎区（东北部，以 US 63、US 20、US 151 和 13、64 号州道为界）；短尾猫分区（按规定书的县名单用县界拼出：26 个县每人每县限 1 只，31 个县每人每县最多 3 只，其余各县不开放）；县界（99 个县，用于按县发的鹿许可配额等）；野生动物保护区和水禽保护区（规定书第 19 页名单上的 36 处，另加 DNR 图层里有、名单上没有的 3 处；开放季节以规定为准）。DNR 图层里相邻两块之间有 106 条窄缝（共约 12 平方千米，多数宽 20–60 米，最宽约 180 米），按美国人口普查局 TIGER/Line 2025 的公路线判断哪一侧沿着分界公路，把窄缝并入另一侧，使每一层都没有空隙；五块只标了「禁猎加拿大雁」的区域补上四周一致的分区。在 Early 到 Fort Dodge 之间（Sac、Calhoun、Webster 县），地图按 DNR 图层把火鸡春季 7/8 区（秋季 7/9 区）的分界画在经过 Sac City 和 Rockwell City 的旧 US 20 路线（现在是县道）上，而州法规条文写的是「US 20」，如果按今天的 US 20 划分，约 328 平方千米会从 8 区（秋季 9 区）归入 7 区，在这一带打猎请以 DNR 的说明为准。Sioux City 市区里火鸡 5/8 区的分界 DNR 沿 Business US 20 穿城画，Bremer 县北端 US 63 旁有约 3 公里沿县道画，这两处也照 DNR 的线画，都是很小的区域。没有画的：都市加拿大雁区（Des Moines、Cedar Rapids-Iowa City、Waterloo-Cedar Falls 的九月加拿大雁特别季，DNR 只公布地图图片）；规定书保护区名单上的 Henderson（Dickinson 县）和 Chichaqua Area（Polk 县）两处在 DNR 图层里没有边界；鹿种群管理区的特别狩猎（DNR 网页列出的地点）；公共狩猎地（DNR、县保护委员会和联邦管理的狩猎地以及 IHAP 私人开放地块，共 1,850 块，没有哪个猎季按单块地划区，查找请用 DNR 的 Hunting Atlas）。雉鸡、鹌鹑、灰山鹑、兔、松鼠、哀鸽、丘鹬、沙锥、秧鸡和九月小水鸭都是全州一个季，没有分区。为了加载快做了简化：只删减多余的点，相邻区共用的边界简化后仍完全重合，与 DNR 原图最多差约 14 米。边界以 DNR 的规定和州行政法规的文字为准；DNR 的 GIS 数据按现状提供。",
+  "licenses": [
+    {
+      "id": "hunting-habitat",
+      "nameZh": "狩猎执照 + 栖息地费（Hunting / Habitat）",
+      "nameEn": "Hunting License + Wildlife Habitat Fee",
+      "residentFee": 36.5,
+      "nonresidentFee": 151,
+      "noteZh": "16 岁以上打猎物（毛皮动物除外）都要**狩猎执照**，并交**野生动物栖息地费**（居民 16–64 岁、非居民 16 岁以上）。非居民：狩猎执照 $137 + 栖息地费 $15.50，合买 $151；16–17 岁狩猎执照 $33.50（含栖息地费 $47）；**2027 年 1 月 1 日起开卖，2028 年 1 月 10 日到期**。居民：$23 + $15.50，合买 $36.50（65 岁以上只要 $23 狩猎执照，或 $64 终身执照；3 年含栖息地费 $105.75），2026 年 12 月 15 日起卖 2027 年执照。16 岁以下在持证成年人直接监督下不用狩猎执照和栖息地费（打鹿、火鸡仍要鹿 / 火鸡执照）。**2027 年起非居民年度狩猎执照打雉鸡、鹑、山鹑、榛鸡、鸽、兔、松鼠只限买时选定的两段 7 天**（见规则）。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey",
+        "ring-necked-pheasant",
+        "bobwhite-quail",
+        "gray-partridge",
+        "ruffed-grouse",
+        "mourning-dove",
+        "eurasian-collared-dove",
+        "cottontail-rabbit",
+        "tree-squirrel",
+        "ducks",
+        "geese",
+        "brant",
+        "snow-goose",
+        "rosss-goose",
+        "american-coot",
+        "rails",
+        "wilsons-snipe",
+        "american-woodcock",
+        "american-crow",
+        "coyote",
+        "groundhog"
+      ]
+    },
+    {
+      "id": "hunting",
+      "nameZh": "狩猎执照（单买）",
+      "nameEn": "Hunting License",
+      "residentFee": 23,
+      "nonresidentFee": 137,
+      "noteZh": "不含栖息地费：居民 65 岁以上（不用交栖息地费）可以只买这个；终身狩猎执照（65 岁以上居民）$64。非居民 16–17 岁 $33.50。",
+      "group": "license",
+      "stage": "buy",
+      "optional": true
+    },
+    {
+      "id": "habitat",
+      "nameZh": "野生动物栖息地费（Wildlife Habitat Fee）",
+      "nameEn": "Wildlife Habitat Fee",
+      "residentFee": 15.5,
+      "nonresidentFee": 15.5,
+      "noteZh": "「Iowa residents age 16 to 64, and nonresidents age 16 and older, who are required to have a hunting or furharvester license must pay the wildlife habitat fee to hunt or trap.」单买和合买价格见狩猎执照。",
+      "group": "license",
+      "stage": "buy",
+      "optional": true
+    },
+    {
+      "id": "nr-5-day",
+      "nameZh": "非居民 5 天狩猎执照（5-day Hunting）",
+      "nameEn": "Nonresident 5-day Hunting License",
+      "nonresidentFee": 80.5,
+      "noteZh": "18 岁以上，**不能用于鹿和火鸡季**；含栖息地费 $94。2027 年起是两段 7 天以外的选择：「The nonresident five-day hunting license may be purchased independently or in conjunction with a nonresident annual hunting license」（IAC 571—96.10(5)）。公共土地的居民专用期照样适用。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "ring-necked-pheasant",
+        "bobwhite-quail",
+        "gray-partridge",
+        "ruffed-grouse",
+        "mourning-dove",
+        "eurasian-collared-dove",
+        "cottontail-rabbit",
+        "tree-squirrel",
+        "ducks",
+        "geese",
+        "brant",
+        "snow-goose",
+        "rosss-goose",
+        "american-coot",
+        "rails",
+        "wilsons-snipe",
+        "american-woodcock",
+        "american-crow",
+        "coyote",
+        "groundhog"
+      ],
+      "optional": true
+    },
+    {
+      "id": "apprentice",
+      "nameZh": "学徒狩猎执照（Apprentice License）",
+      "nameEn": "Apprentice Hunting License",
+      "residentFee": 36.5,
+      "nonresidentFee": 151,
+      "noteZh": "16 岁以上、没有猎人教育证书的人，在 18 岁以上持证导师的直接监督下打猎；**一生只能买两次**，含栖息地费（规则手册居民价印 $36.00）。**非居民学徒执照不能用于鹿和火鸡**。",
+      "group": "license",
+      "stage": "buy",
+      "optional": true
+    },
+    {
+      "id": "migratory-fee",
+      "nameZh": "艾奥瓦候鸟费（Migratory Game Bird Fee）",
+      "nameEn": "Iowa Migratory Game Bird Fee",
+      "residentFee": 12.5,
+      "nonresidentFee": 12.5,
+      "noteZh": "16 岁以上打雁、黑雁、鸭、沙锥、秧鸡、丘鹬、黑水鸡、骨顶都要交（「The fee must be paid even if a Hunting License is not required」）；**打鸽、乌鸦不用**。规则手册居民和非居民都印 $12.50（= 法规 $10.50 + 手续费），DNR 非居民执照页写 $12.00。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "brant",
+        "snow-goose",
+        "rosss-goose",
+        "american-coot",
+        "rails",
+        "wilsons-snipe",
+        "american-woodcock"
+      ]
+    },
+    {
+      "id": "duck-stamp",
+      "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+      "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+      "residentFee": 31,
+      "nonresidentFee": 31,
+      "noteZh": "16 岁以上打水禽（鸭、雁）要随身带并在印花上签名（「The Stamp is required even if a Hunting License is not required」）；电子印花整季有效，实体印花之后寄到。$31 是艾奥瓦规则手册印的价格。春季光雁保护行动不用。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "brant",
+        "snow-goose",
+        "rosss-goose"
+      ]
+    },
+    {
+      "id": "hip",
+      "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+      "nameEn": "Harvest Information Program Registration",
+      "residentFee": 0,
+      "nonresidentFee": 0,
+      "noteZh": "所有持证打候鸟（鸽、鸭、雁、骨顶、丘鹬、秧鸡、沙锥）的猎人每年都要登记，免费：用 Go Outdoors Iowa App 或 DNR 水禽网页的链接；把确认号写在执照上、打印或截屏备查。不用狩猎执照的青少年不用登记。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "brant",
+        "snow-goose",
+        "rosss-goose",
+        "american-coot",
+        "rails",
+        "wilsons-snipe",
+        "american-woodcock",
+        "mourning-dove",
+        "eurasian-collared-dove"
+      ]
+    },
+    {
+      "id": "fur-harvester",
+      "nameZh": "毛皮采收执照 + 栖息地费（Fur Harvester / Habitat）",
+      "nameEn": "Fur Harvester License + Wildlife Habitat Fee",
+      "residentFee": 40.75,
+      "nonresidentFee": 259,
+      "noteZh": "16 岁以上**猎或诱捕毛皮动物（含浣熊）都要毛皮采收执照**（「A Hunting License is not needed to hunt furbearers」），另交栖息地费（16–64 岁）。居民 16 岁以上 $27、16 岁以下 $7.75，含栖息地费 $40.75；**非居民 $259，而且只有你所在州也卖非居民毛皮采收 / 诱捕执照给艾奥瓦居民时才能买**（「only if their state of residence also sells a nonresident Furharvester/Trapping License to Iowa residents」）。郊狼和土拨鼠用狩猎执照或毛皮采收执照都可以打。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "raccoon",
+        "red-fox",
+        "gray-fox",
+        "american-badger",
+        "opossum",
+        "skunk",
+        "weasel",
+        "bobcat",
+        "beaver",
+        "mink",
+        "muskrat",
+        "river-otter",
+        "coyote",
+        "groundhog"
+      ],
+      "optional": true
+    },
+    {
+      "id": "res-general-deer",
+      "nameZh": "居民一般鹿执照（General Deer，只限居民）",
+      "nameEn": "Resident General Deer License",
+      "residentFee": 34.5,
+      "noteZh": "**居民直接买、不用抽签**：2026 年 8 月 15 日上午 9 点起卖（早季前装枪限 7,500 张），每人最多 2 张一般鹿执照（1 张弓猎 + 1 张枪猎季，Zone A 或 Zone B 任选）；Zone A 任意性别，Zone B 只准打至少一支角分叉的公鹿。另有 Zone B 县限量任意鹿执照（先到先得，每人 1 张）。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ]
+    },
+    {
+      "id": "res-antlerless",
+      "nameZh": "居民无角鹿执照（Antlerless-only，按县限量）",
+      "nameEn": "Resident County Antlerless-only License",
+      "residentFee": 29.75,
+      "noteZh": "第一张 $29.75、之后每张 $15.50；按县限额先到先得，9 月 15 日前每人最多 1 张，之后不限到配额卖完；只能在买时选的县和季节用。1 月无角鹿季也用县剩余配额。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "lot",
+      "nameZh": "居民土地主 / 租户鹿和火鸡执照（Landowner-Tenant）",
+      "nameEn": "Resident Landowner-Tenant Deer and Turkey Licenses",
+      "residentFee": 2,
+      "noteZh": "只限在艾奥瓦经营 2 英亩以上农场单元的**居民**土地主、租户和同住家属，先在 DNR 登记，只在自己的农场单元有效：每个农场单元 1 张任意性别鹿 $2、1 张无角鹿 $2、2 张减价无角鹿各 $15.50、春秋火鸡各 1 张 $1。「Nonresident landowners and tenants are not eligible for these licenses」。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey"
+      ],
+      "optional": true
+    },
+    {
+      "id": "nr-general-deer",
+      "nameZh": "非居民一般鹿执照 + 强制无角鹿执照（General Deer，抽签）",
+      "nameEn": "Nonresident General Deer + Mandatory Antlerless-only License",
+      "nonresidentFee": 522.5,
+      "noteZh": "**非居民只能抽签**：2027 年 5 月 1 日–6 月 6 日申请，选 1 个非居民鹿区（1–10）+ 1 个季节（Regular Gun 1、Regular Gun 2、弓猎、前装枪、残障猎人季）。「A MANDATORY Antlerless-only license will be issued with each General deer license, except in Zone 1 and Zone 3」：1 区和 3 区只有一般鹿执照 $365.75，其他区合买 $522.50（青少年 $523）。申请时连狩猎执照和栖息地费（$151）一起全额预付，没中签退款（$63 积分费、代写费、管理费和网上申请费不退）；另收「application fee based on a percentage of total license cost」，金额 DNR 没公布。",
+      "group": "tag",
+      "stage": "apply",
+      "speciesIds": [
+        "whitetail-deer"
+      ]
+    },
+    {
+      "id": "nr-point",
+      "nameZh": "非居民优先积分（Preference Point，鹿或火鸡）",
+      "nameEn": "Nonresident Preference Point",
+      "nonresidentFee": 63,
+      "noteZh": "**没中签时强制收取**（「assessed a mandatory, nonrefundable $63 preference point fee」）；不想申请的人也可以在申请期内只买 1 分（鹿 5 月 1 日–6 月 6 日、火鸡 1 月 1–31 日，只能网上买，另加申请手续费）。鹿和火鸡各自一笔分。DNR 常见问题还写着旧价 $60.50；法规费用 $61（IAC 571—15.10）+ $1.50 管理费 + $0.50 代写费 = $63。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey"
+      ],
+      "optional": true
+    },
+    {
+      "id": "nr-antlerless",
+      "nameZh": "非居民无角鹿执照（Antlerless-only，按县）",
+      "nameEn": "Nonresident Optional Antlerless-only License",
+      "nonresidentFee": 279.5,
+      "noteZh": "不抽签、不影响积分：2027 年 7 月 31 日早上 6 点（中部夏令时）起网上先到先得，按县限额，只能用于 Regular Gun 1、Regular Gun 2 或残障猎人季，只在选定的县和季节有效；已有非居民一般鹿执照的人不能买。在艾奥瓦有农场的非居民土地主优先买（土地主执照同价 $279.50，只在自己的农场单元有效，要提前 5 个工作日交宣誓书）。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "nr-holiday",
+      "nameZh": "非居民节日无角鹿执照（Holiday Antlerless-only）",
+      "nameEn": "Nonresident Holiday Antlerless-only License",
+      "nonresidentFee": 95,
+      "noteZh": "非居民无角鹿配额没卖完时，**没有其他非居民鹿执照的人**可以在代售点柜台买（不能网上买）：2026 年 12 月 15 日起卖，12 月 24 日–2027 年 1 月 2 日有效；2027 年是 12 月 15 日起卖，12 月 24 日–2028 年 1 月 2 日。只能用前装枪、弓或手枪。还要非居民狩猎执照 + 栖息地费。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "turkey",
+      "nameZh": "春季火鸡执照（居民直接买 / 非居民抽签）",
+      "nameEn": "Spring Wild Turkey License",
+      "residentFee": 29.75,
+      "nonresidentFee": 124.75,
+      "noteZh": "**居民直接买、全州有效**（2026 年 12 月 15 日起卖，最多 2 张；秋季也 $29.75，枪 / 弓按区限量）。**非居民只能抽春季**：2027 年 1 月 1–31 日申请，1 个区（4–8）+ 1 个时段，或前装霰弹枪专用执照（全州 150 张）；申请时连狩猎执照和栖息地费一起预付（DNR 写「The total for applying for a turkey tag will be $277.00 plus applicable fees」），没中签 6–8 周后退款（$63 积分费不退）。**非居民不能打秋季火鸡**。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "wild-turkey"
+      ]
+    },
+    {
+      "id": "fishing",
+      "nameZh": "钓鱼执照（采龟、捉蛙用）",
+      "nameEn": "Fishing License",
+      "residentFee": 23,
+      "nonresidentFee": 50,
+      "noteZh": "采龟、捉蛙要有钓鱼执照（「You need a fishing license to take frogs」；Iowa Code 483A.28：钓鱼执照可持有活龟 100 磅或去壳龟肉 50 磅）。居民 $23（3 年 $65、7 天 $16、1 天 $10.75）；非居民 $50（7 天 $39、3 天 $21、1 天 $12.50），2027 年非居民执照 1 月 1 日起卖。16 岁以下不用。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "american-bullfrog",
+        "common-snapping-turtle",
+        "painted-turtle",
+        "smooth-softshell-turtle",
+        "spiny-softshell-turtle"
+      ],
+      "optional": true
+    }
+  ],
+  "feesNoteZh": "价格来自 DNR 执照页（居民 2027 年执照 2026 年 12 月 15 日开卖、非居民 2027 年 1 月 1 日开卖）和 2026-27 年规则手册（2026-12-20 查），已含 $1.50 管理费和 $0.50 代写费（鹿另含 $1 鹿费）；非居民抽签另收按执照总价比例算的申请手续费，DNR 没公布金额。年度执照、印花和费用都在 **1 月 10 日**到期（2026 年非居民执照 2027 年 1 月 10 日到期）。每个猎人先要 **狩猎执照 + 栖息地费**（非居民 $151），毛皮动物改用毛皮采收执照（非居民 $259，有对等条件），龟和蛙用钓鱼执照。**居民的鹿和火鸡执照都直接买；非居民鹿（5 月 1 日–6 月 6 日）和春季火鸡（1 月 1–31 日）只能抽签，申请时全额预付、没中退款，只扣 $63 积分费。**",
+  "pointSystem": {
+    "type": "preference",
+    "summaryZh": "艾奥瓦只有**非居民**要抽签：非居民鹿（10 个区 × 季节，全州 6,000 张）和非居民春季火鸡（4–8 区 × 4 个时段），都是**纯优先积分**——分最多的一档先发、逐档往下、档内随机，没中自动加 1 分并收 $63，拿到执照清零，不申请不清零。鹿的枪猎和弓猎共用一笔分。居民的鹿和火鸡执照都直接买。",
+    "headlineZh": "只有非居民抽：鹿 2027 年 5 月 1 日–6 月 6 日、春季火鸡 1 月 1–31 日；纯优先积分（高分先中、没中加 1 分收 $63、中签清零）；居民直接买。",
+    "explainZh": "**纯优先积分（DNR 叫「preference point」），只用于非居民**\n- **谁要抽**：只有**非居民一般鹿执照**（10 个非居民鹿区 × 季节）和**非居民春季火鸡执照**（4–8 区 × 4 个时段，加全州 150 张前装霰弹枪专用执照）。居民的鹿和火鸡执照都直接买（部分按县或按区限量、先到先得），没有抽签和积分。\n- **怎么抽**：IAC 571—106.8(3)：「The first drawing for any-deer licenses each year will be made from the pool of applicants with the most preference points. If licenses are still available after the first drawing, subsequent drawings will be made from pools of applicants with successively fewer preference points and continue until the any-deer license quota is reached or all applicants have received licenses」；Iowa Code 483A.8(3)\"e\" 同样规定。火鸡（IAC 571—98.13(2)、指南）：「The first license drawing each year will be made from the pool of applicants with the most preference points and continue to pools with successively fewer points」。也就是**高分档全部发完才轮到下一档，只在最后一档里随机**；没有随机池、没有加权。\n- **只能报一个**：DNR 常见问题「May I apply for more than one season or zone? No, you can only choose one season and one zone.」\n- **一笔分通用**：鹿指南「You may use your preference points in any zone or season the next time you apply」——**枪猎和弓猎共用一笔鹿积分**，任何区都能用；火鸡「Preference points may be used in any zone or season」。鹿和火鸡是两笔分（不同法条、不同申请期）。\n- **怎么得分**：没中签自动加 1 分，同时强制收 $63（「Hunters unsuccessful in the General deer license drawing will be given one preference point AND assessed a mandatory, nonrefundable $63 preference point fee」）；不想申请也可以在申请期内买 1 分（鹿 5 月 1 日–6 月 6 日、火鸡 1 月 1–31 日，$63 + 申请手续费，只能网上买，每年 1 分）。IAC 106.8(4)：同一年不能既买分又申请。\n- **保留和清零**：「Preference points will not accrue in a year in which you fail to apply or purchase a preference point, but you will retain any preference points previously earned」；DNR：「Preference points do not expire」。拿到**一般鹿执照**（抽中或买剩余执照）就清零，买非居民无角鹿执照不清零；拿到春季火鸡执照（抽中或剩余）清零。没中签的人 4 周内买到剩余执照，退回积分费（IAC 106.8(3)、98.13(2)）。\n- **组队**：鹿和火鸡都最多 15 人，「all members of a group will be assigned the preference point(s) of the member with the fewest points. All members of a group will be accepted or rejected together」。DNR 举例：三人分别 2、1、3 分，全队按 1 分抽。组长先申请拿组号，其他人各自申请时填组号。\n\n**非居民鹿名额（2027 年，和 2026 年相同）**\n- 全州 6,000 张一般鹿执照，分到 10 个区，每区最多 35% 给弓猎（全州 2,099 张）：1 区 90 / 弓 31、2 区 90 / 31、3 区 560 / 196、4 区 1,280 / 448、5 区 1,600 / 560、6 区 800 / 280、7 区 360 / 126、8 区 240 / 84、9 区 880 / 308、10 区 100 / 35。\n- 「If the Bow quota is reached first, General deer licenses will continue to be issued for firearm seasons until the zone quota is reached」——统计表里枪猎名额 = 区名额 − 弓猎发出数。\n- 2026 年共收到 10,319 份申请（每个组员算一份）；没抽中的弓猎申请 2,444 份。没发完的执照 7 月 31 日起网上先到先得（2026 年只有 3 区枪猎剩 2 张）。\n\n**非居民春季火鸡名额（2027 年）**\n- 枪 / 弓合用执照每个时段：4 区 262、5 区 55、6 区 165、7 区 35、8 区 20（共 2,148 张）；前装霰弹枪专用 150 张（全州，任选区和时段）。法定上限 2,300 张（Iowa Code 483A.7(3)\"a\"）。\n- 2026 年申请数（指南括号里）：4 区 347 / 474 / 402 / 536（四个时段）、5 区 64 / 72 / 96 / 89、6 区 132 / 172 / 141 / 211、7 区 11 / 29 / 20 / 26、8 区 24 / 26 / 28 / 49、前装霰弹枪专用 105。**7 区四个时段、6 区第 1 和第 3 时段、前装霰弹枪专用的申请数都少于名额。** DNR 不发火鸡按积分档的统计。没发完的执照 2027 年 2 月 13 日早上 6 点起网上卖。\n\n**统计表怎么看（Nonresident Deer Draw Statistics）**\n- DNR 只发 2026 年一年：每个区分 **GUN**（所有枪猎季合在一起：Regular Gun 1、Regular Gun 2、前装枪、残障猎人季）和 **BOW**，列出 0、1 … 6、7+ 分**中签的人数**（组队按全队最低分算），以及名额、申请数、发出数、剩余数。**每档的申请人数没有印**。\n- 「% Successful with 0 Points」= 0 分中签人数 ÷ **该区该季全部申请数**，不是 0 分申请人的中签率（例：1 区枪猎 25 / 95 = 26%）。\n- 「Persons who have only purchased preference points (PPs) and have not entered into the drawing are not figured into the drawing statistics … PPs are neither zone nor season specific」：只买分的人不在表里，他们第二年可能报任何区，是看不见的竞争者。\n- 因为是纯优先：最低中签档以上的各档全部中签（申请人 = 中签人）；最低档是 0 分时，0 分申请人 = 申请数 − 上面各档中签数。最低中签档：枪猎 1、2、3、7、8、9、10 区 0 分（3 区 362 份全中），4、5、6 区 1 分；弓猎 1、3、8、10 区 1 分，2、7、9 区 3 分，**4、5、6 区 5 分**。\n\n**申请期（2027）**\n- **春季火鸡**：2027 年 1 月 1–31 日（规则：1 月 1 日到 1 月最后一个周日；IAC 98.13(1) 还写 12 月 15 日开始，DNR 2027 指南、规则手册和网页都是 1 月 1 日）；只买分同期；2 月 13 日起卖剩余执照。\n- **鹿**：2027 年 5 月 1 日早上 6 点（中部夏令时）–6 月 6 日（规则：5 月第一个周六到 6 月第一个周日）；只买分同期；7 月 31 日早上 6 点起卖剩余一般鹿执照、按县无角鹿执照和土地主无角鹿执照；12 月 15 日起柜台卖节日无角鹿执照。\n- 申请和查结果都在 DNR 执照系统（Go Outdoors Iowa）里完成，本站不抓取它，个人积分余额也只能在那里查。",
+    "rows": [
+      {
+        "speciesZh": "白尾鹿：非居民一般鹿执照（10 个非居民鹿区 × 枪猎 / 弓猎）",
+        "speciesIds": [
+          "whitetail-deer"
+        ],
+        "choices": "1 个区 + 1 个季节（Regular Gun 1、Regular Gun 2、弓猎、前装枪或残障猎人季），不能报第二志愿；个人或最多 15 人组队。2027 年 5 月 1 日–6 月 6 日；申请时预付执照、狩猎执照和栖息地费（多数区共 $673.50），没中退款",
+        "firstRoundZh": "纯优先：分最多的一档先全部发，逐档往下，最后一档里随机；弓猎名额（每区 35%）先满时剩下的名额继续发给枪猎季。没发完的 7 月 31 日起网上先到先得",
+        "splitZh": "没有随机池：2026 年 10,319 份申请抢 6,000 张；枪猎 4、5、6 区要 1 分，弓猎 2、7、9 区要 3 分、4、5、6 区要 5 分，其余区 0–1 分就有机会",
+        "nonresidentZh": "**只给非居民**（居民直接买）；全州 6,000 张、每区最多 35% 弓猎；1 区和 3 区不附强制无角鹿执照",
+        "resetZh": "没中自动加 1 分并收 $63；也可只买 1 分；拿到一般鹿执照（含剩余执照）清零；买无角鹿执照不清零；不申请不清零、不过期；枪猎和弓猎共用一笔"
+      },
+      {
+        "speciesZh": "野火鸡：非居民春季执照（4–8 区 × 4 个时段，+ 前装霰弹枪专用）",
+        "speciesIds": [
+          "wild-turkey"
+        ],
+        "choices": "1 个区 + 1 个时段（每人一年 1 张春季执照，不能打青少年季）；或前装霰弹枪专用执照（全州 150 张，任选区和时段）；最多 15 人组队。2027 年 1 月 1–31 日",
+        "firstRoundZh": "纯优先：分最多的一档先发，逐档往下，档内随机。没发完的 2027 年 2 月 13 日早上 6 点起网上卖",
+        "splitZh": "没有随机池；DNR 不发按积分档的统计。2027 年共 2,148 张枪 / 弓执照：4 区每时段 262、5 区 55、6 区 165、7 区 35、8 区 20；2026 年 7 区、6 区第 1 和第 3 时段、前装霰弹枪专用的申请数都少于名额",
+        "nonresidentZh": "**只给非居民**（居民直接买）；非居民不能打秋季火鸡；法定非居民上限 2,300 张（含 150 张前装霰弹枪）",
+        "resetZh": "没中加 1 分并收 $63；也可在 1 月只买 1 分；拿到春季火鸡执照（含剩余执照）清零；不申请不清零"
+      }
+    ],
+    "keyPointsZh": [
+      "**非居民鹿只能抽签**：2027 年 5 月 1 日–6 月 6 日，选 1 个非居民鹿区 + 1 个季节；全州 6,000 张一般鹿执照（每区最多 35% 弓猎），2026 年 10,319 份申请。",
+      "**纯优先积分**：分最多的一档先全部中，最后一档随机；没中自动加 1 分（收 $63），拿到一般鹿执照清零；枪猎和弓猎共用一笔分，任何区都能用。",
+      "**2026 年要几分**：枪猎 4、5、6 区 1 分，其他区 0 分就有人中（3 区全中）；弓猎 1、3、8、10 区 1 分，2、7、9 区 3 分，4、5、6 区 5 分。只买分的人不在统计里。",
+      "**钱先全付**：申请时就付执照 + 狩猎执照 + 栖息地费（多数区 $673.50，1 区和 3 区 $516.75），没中退款，只扣 $63 积分费和手续费。",
+      "**非居民春季火鸡**：2027 年 1 月 1–31 日，4–8 区 × 4 个时段共 2,148 张 + 前装霰弹枪专用 150 张；2026 年 7 区和前装霰弹枪专用都没报满，2 月 13 日起卖剩余执照。非居民不能打秋季火鸡。",
+      "**组队最多 15 人**，按全队最低分抽，一起中或一起不中；没中的组员可以各自买剩余执照。",
+      "**不抽签的非居民鹿执照**：按县无角鹿执照（$279.50，7 月 31 日起先到先得，只限两个常规枪季和残障季）和节日无角鹿执照（$95，12 月 15 日起柜台买，12 月 24 日–1 月 2 日）。",
+      "**2027 年起非居民打雉鸡、鹑、兔、松鼠等小型猎物**：每张年度执照只有买时选定的两段 7 天，公共土地上雉鸡季头 7 天和 10 月第三个周六–11 月第三个周六（兔、松鼠、榛鸡）只限居民。"
+    ]
+  },
+  "deadlines": [
+    {
+      "id": "ia-2026-nr-holiday-deer",
+      "titleZh": "非居民节日无角鹿季开始",
+      "date": "2026-12-24",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "2026 年 12 月 24 日–2027 年 1 月 2 日；非居民无角鹿配额没卖完时，没有其他非居民鹿执照的人 12 月 15 日起可在代售点柜台买（$95，加非居民狩猎执照 + 栖息地费 $151），只能用前装枪、弓或手枪。",
+      "url": "https://www.iowadnr.gov/media/1700/download?inline"
+    },
+    {
+      "id": "ia-2027-nr-licenses-turkey-open",
+      "titleZh": "2027 年非居民执照开卖、非居民春季火鸡开始申请、小型猎物新规生效",
+      "date": "2027-01-01",
+      "speciesIds": [
+        "wild-turkey",
+        "ring-necked-pheasant",
+        "bobwhite-quail",
+        "gray-partridge",
+        "ruffed-grouse",
+        "mourning-dove",
+        "eurasian-collared-dove",
+        "cottontail-rabbit",
+        "tree-squirrel"
+      ],
+      "noteZh": "非居民 2027 年狩猎执照 1 月 1 日起卖（2028 年 1 月 10 日到期）；**从这天起买非居民年度狩猎执照要选两段 7 天**作为打雉鸡、鹑、山鹑、榛鸡、鸽、兔、松鼠的日期（不打小型猎物也要选，DNR 建议选 2027 年 12 月 28 日–2028 年 1 月 3 日和 1 月 4–10 日，开始前可打 515-725-8200 改）。春季火鸡申请和只买分同日开始。",
+      "url": "https://www.iowadnr.gov/things-do/hunting-trapping/hunting-licenses-fees/nonresident-hunting-licenses"
+    },
+    {
+      "id": "ia-2027-pheasant-deer-close",
+      "titleZh": "雉鸡季、鹿弓猎晚段和晚季前装枪结束；2026 年执照到期",
+      "date": "2027-01-10",
+      "speciesIds": [
+        "ring-necked-pheasant",
+        "whitetail-deer"
+      ],
+      "noteZh": "雉鸡 2026 年 10 月 31 日–2027 年 1 月 10 日（每天 8:00–16:30，每日 3 只公鸡）；鹿弓猎晚段和晚季前装枪 12 月 21 日–1 月 10 日。「annual licenses, stamps and fees expire on January 10」——之后打猎要换 2027 年执照。居民 1 月无角鹿季 1 月 11–24 日（参与的县）。"
+    },
+    {
+      "id": "ia-2027-goose-close",
+      "titleZh": "南区雁季结束",
+      "date": "2027-01-23",
+      "speciesIds": [
+        "geese",
+        "brant",
+        "snow-goose",
+        "rosss-goose"
+      ],
+      "noteZh": "暗色雁和光雁第三段：北区到 1 月 9 日、中区到 1 月 16 日、南区到 1 月 23 日。光雁保护行动 2027 年 1 月 24 日–5 月 1 日接着开始（雪雁、细嘴雁，不用联邦印花、不限只数）。"
+    },
+    {
+      "id": "ia-2027-nr-turkey-deadline",
+      "titleZh": "2027 非居民春季火鸡申请截止",
+      "date": "2027-01-31",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "1 月 1–31 日（1 月最后一个周日）；选 1 个区（4–8）+ 1 个时段，或前装霰弹枪专用；只买分（$63）也在这期间。同日结束的还有鹑、灰山鹑、披肩榛鸡和松鼠季。",
+      "url": "https://www.iowadnr.gov/media/1720/download?inline"
+    },
+    {
+      "id": "ia-2027-nr-turkey-excess",
+      "titleZh": "非居民春季火鸡剩余执照开卖",
+      "date": "2027-02-13",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "早上 6 点起只在网上卖，到配额卖完或该时段最后一天；抽签结果在这之前用电子邮件通知。2026 年 7 区四个时段、6 区第 1 和第 3 时段、前装霰弹枪专用的申请数少于名额。买到剩余执照积分清零。",
+      "url": "https://www.iowadnr.gov/media/1720/download?inline"
+    },
+    {
+      "id": "ia-2027-rabbit-fur-close",
+      "titleZh": "棉尾兔季和毛皮动物季结束",
+      "date": "2027-02-28",
+      "speciesIds": [
+        "cottontail-rabbit",
+        "raccoon",
+        "red-fox",
+        "gray-fox",
+        "american-badger",
+        "opossum",
+        "skunk",
+        "weasel",
+        "bobcat",
+        "mink",
+        "muskrat",
+        "river-otter"
+      ],
+      "noteZh": "棉尾兔 2026 年 9 月 5 日–2027 年 2 月 28 日；毛皮动物 11 月 7 日–2 月 28 日（河狸到 4 月 15 日；郊狼、土拨鼠和私人土地上的浣熊全年）。"
+    },
+    {
+      "id": "ia-2027-spring-turkey-open",
+      "titleZh": "2027 春季火鸡季开始",
+      "date": "2027-04-12",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "青少年季（只限居民）4 月 9–11 日；时段 1 4 月 12–15 日、2 4 月 16–20 日、3 4 月 21–27 日、4 4 月 28 日–5 月 16 日；居民只用弓执照 4 月 12 日–5 月 16 日。每张执照 1 只有胡须或雄性火鸡。"
+    },
+    {
+      "id": "ia-2027-nr-deer-open",
+      "titleZh": "2027 非居民鹿开始申请",
+      "date": "2027-05-01",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "早上 6 点（中部夏令时）起，到 6 月 6 日；只买分（$63）同期。光雁保护行动同日结束。",
+      "url": "https://www.iowadnr.gov/media/1704/download?inline"
+    },
+    {
+      "id": "ia-2027-spring-turkey-close",
+      "titleZh": "2027 春季火鸡季结束",
+      "date": "2027-05-16",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "时段 4（4 月 28 日–5 月 16 日）和居民只用弓执照的最后一天。"
+    },
+    {
+      "id": "ia-2027-nr-deer-draw-deadline",
+      "titleZh": "2027 非居民鹿申请截止",
+      "date": "2027-06-06",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "5 月 1 日–6 月 6 日（6 月第一个周日）。选 1 个非居民鹿区（1–10）+ 1 个季节；个人或最多 15 人组队（按最低分）；申请时预付执照、狩猎执照和栖息地费，没中退款、扣 $63 积分费并加 1 分。不申请的人这期间也可只买 1 分。",
+      "url": "https://www.iowadnr.gov/media/1704/download?inline"
+    },
+    {
+      "id": "ia-2027-nr-deer-excess",
+      "titleZh": "非居民剩余鹿执照和无角鹿执照开卖",
+      "date": "2027-07-31",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "早上 6 点（中部夏令时）起只在网上先到先得：没发完的一般鹿执照（到配额卖完或开季前 10 天，买到清零积分）、按县无角鹿执照（$279.50，只限两个常规枪季和残障猎人季，不影响积分）和非居民土地主无角鹿执照。按县配额 7 月公布。",
+      "url": "https://www.iowadnr.gov/media/1704/download?inline"
+    },
+    {
+      "id": "ia-2027-nr-bow-open",
+      "titleZh": "2027 非居民鹿弓猎季开始",
+      "date": "2027-10-01",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "非居民 2027 年季节：弓猎 10 月 1 日–12 月 3 日和 12 月 20 日–2028 年 1 月 10 日；残障猎人季 9 月 18 日–10 月 3 日；Regular Gun 1 12 月 4–8 日、Regular Gun 2 12 月 11–19 日；前装枪 12 月 20 日–2028 年 1 月 10 日。",
+      "url": "https://www.iowadnr.gov/media/1704/download?inline"
+    },
+    {
+      "id": "ia-2027-nr-small-game-blackout",
+      "titleZh": "公共土地居民专用期开始（非居民不能打兔、松鼠、榛鸡）",
+      "date": "2027-10-16",
+      "speciesIds": [
+        "cottontail-rabbit",
+        "tree-squirrel",
+        "ruffed-grouse"
+      ],
+      "noteZh": "2027 年 10 月 16 日–11 月 20 日（10 月第三个周六–11 月第三个周六），公共土地上非居民不能打兔、松鼠和榛鸡；雉鸡季头 7 天（10 月 30 日–11 月 5 日）公共土地上非居民不能打任何小型猎物。私人土地不受影响。",
+      "url": "https://www.iowadnr.gov/things-do/hunting-trapping/hunting-licenses-fees/nonresident-hunting-licenses"
+    },
+    {
+      "id": "ia-2027-nr-holiday-sale",
+      "titleZh": "2027 非居民节日无角鹿执照开卖",
+      "date": "2027-12-15",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "非居民无角鹿配额有剩时，没有其他非居民鹿执照的人可在代售点柜台买（$95），12 月 24 日–2028 年 1 月 2 日有效；只能用前装枪、弓或手枪。",
+      "url": "https://www.iowadnr.gov/media/1704/download?inline"
+    }
+  ],
+  "rules": [
+    {
+      "id": "nonresident-draw",
+      "essential": true,
+      "titleZh": "非居民在艾奥瓦能打什么、怎么拿执照",
+      "summaryZh": "**鹿和春季火鸡非居民只能抽签**（鹿 5 月 1 日–6 月 6 日、火鸡 1 月 1–31 日，纯优先积分）；按县无角鹿和节日无角鹿执照先到先得；秋季火鸡只限居民。小型猎物、水禽、毛皮动物直接买执照（毛皮动物有对等条件），2027 年起小型猎物只限选定的两段 7 天。",
+      "bodyZh": "- **鹿（抽签）**：全州 6,000 张非居民一般鹿执照，分 10 个非居民鹿区，每区最多 35% 弓猎；选 1 个区 + 1 个季节（Regular Gun 1、Regular Gun 2、弓猎、前装枪、残障猎人季）。除 1 区和 3 区外每张都强制附 1 张无角鹿执照（合买 $522.50）。每人每年只能有 1 张非居民一般鹿执照，同一年不能同时持有居民和非居民鹿执照。\n- **鹿（不抽签）**：按县无角鹿执照（$279.50，7 月 31 日起网上先到先得，只限两个常规枪季和残障季，不影响积分）；节日无角鹿执照（$95，12 月 15 日起柜台买，12 月 24 日–1 月 2 日，只能用前装枪、弓或手枪）。\n- **春季火鸡（抽签）**：4–8 区 × 4 个时段共 2,148 张 + 全州 150 张前装霰弹枪专用；每人 1 张。**不能打青少年季，也不能打秋季火鸡**（「Nonresidents are not eligible for fall turkey hunting licenses」）。\n- **土地不给居民资格**：「Owning land in Iowa does not confer residency」——非居民土地主不能拿免费或 $2 的土地主 / 租户执照，只能优先买 $279.50 的土地主无角鹿执照（只在自己的农场单元有效）。在自己经营的农地上打小型猎物和毛皮动物不用执照（规则手册：「Resident and nonresident owners and tenants that farm agricultural land in Iowa … do not need licenses to hunt and trap small game and furbearers on such lands」）。\n- **小型猎物和候鸟**：非居民狩猎执照 + 栖息地费 $151（或 5 天执照 $80.50 / 含栖息地费 $94）；**2027 年起年度执照打雉鸡、鹑、山鹑、榛鸡、鸽、兔、松鼠只限买时选定的两段 7 天**，公共土地另有居民专用期（见下一条）。鸭雁另交候鸟费、联邦候鸟印花和 HIP，不受两段 7 天限制。\n- **毛皮动物**：毛皮采收执照 + 栖息地费 $259，**只有你所在的州也卖非居民毛皮采收 / 诱捕执照给艾奥瓦居民时才能买**（加州是否符合请先向 DNR 确认）；郊狼和土拨鼠用狩猎执照也能打。\n- **非居民不能**：组猎（「Party hunting is not allowed by nonresidents」，每个人只能打、只能标自己执照上的鹿）；在执照以外的区、季节、县或农场单元打；带或用别人的执照和标签。\n- **没有狩猎季**：灰狼、斑臭鼬（civet cat）、长耳大野兔、天鹅和沙丘鹤；美洲狮和黑熊在艾奥瓦法典里没有法律地位，也没有狩猎季。",
+      "url": "https://www.iowadnr.gov/things-do/hunting-trapping/hunting-licenses-fees/nonresident-hunting-licenses"
+    },
+    {
+      "id": "application-dates",
+      "essential": true,
+      "titleZh": "2027 年非居民申请期和开卖日",
+      "summaryZh": "春季火鸡 2027 年 1 月 1–31 日（剩余执照 2 月 13 日）；鹿 5 月 1 日–6 月 6 日（剩余执照和按县无角鹿 7 月 31 日、节日无角鹿 12 月 15 日）；只买分同期；全部在 DNR 网上执照系统申请。",
+      "bodyZh": "- **春季火鸡**：2027 年 1 月 1–31 日（1 月 1 日到 1 月最后一个周日，24 小时可申请；IAC 571—98.13(1) 还写 12 月 15 日开始，以 DNR 2027 指南和规则手册的 1 月 1 日为准）。只买分 1 月 1–31 日。剩余执照 **2 月 13 日早上 6 点**起只在网上卖。执照 3 月寄出，没中签 6–8 周后退款。\n- **鹿**：2027 年 **5 月 1 日早上 6 点（中部夏令时）–6 月 6 日**（「always the first Saturday in May through the first Sunday in June」）。只买分同期。抽签结果在剩余执照开卖前用电子邮件通知、电话不提供；执照寄出（DNR 指南写 8 月、网页写 7 月）。\n- **7 月 31 日早上 6 点**：剩余一般鹿执照（网上先到先得，到卖完或开季前 10 天）、按县无角鹿执照、非居民土地主无角鹿执照（土地主宣誓书至少提前 5 个工作日交到 DNR）。\n- **12 月 15 日**：节日无角鹿执照（只在代售点柜台卖）。\n- **退款方式两处说法不同**：DNR 非居民执照页说退款寄支票、不退回信用卡；2027 鹿指南说「Refund checks will no longer be issued」、退回信用卡 / 借记卡。$63 积分费、代写费、管理费和网上申请费都不退。\n- 残障猎人季和残障人士十字弓许可要先向 DNR 交资格申请；非居民土地主宣誓书同样。\n- 申请、查结果和查积分都在 DNR 的 Go Outdoors Iowa 执照系统里，本站没有抓取。",
+      "url": "https://www.iowadnr.gov/things-do/hunting-trapping/hunting-licenses-fees/nonresident-hunting-licenses"
+    },
+    {
+      "id": "nr-small-game-2027",
+      "essential": true,
+      "titleZh": "2027 年起非居民小型猎物：两段 7 天 + 公共土地居民专用期",
+      "summaryZh": "2027 年 1 月 1 日起，非居民每张年度狩猎执照打雉鸡、鹑、山鹑、榛鸡、鸽、兔、松鼠只限买时选定的两段 7 天（最多 14 天，可连着）；公共土地上雉鸡季头 7 天（2027 年 10 月 30 日–11 月 5 日）不能打任何小型猎物，10 月 16 日–11 月 20 日不能打兔、松鼠、榛鸡。鹿、火鸡、水禽不受影响。",
+      "bodyZh": "- IAC 571—96.10（ARC 0696D，2027 年 1 月 1 日生效）：「Nonresident small game hunters purchasing a nonresident annual hunting license shall be limited to two 7-day periods totaling not more than 14 days per annual license purchased. Multiple nonresident annual hunting licenses may be purchased.」两段要在买执照时指定，可以连着，要在这些物种的季节内；开始前可以打 DNR（515-725-8200）更改。\n- **适用物种**：雉鸡、鹑、山鹑、榛鸡、鸽（含灰斑鸠）、兔、松鼠。**不影响**鹿、火鸡和水禽；规则也没有列乌鸦、郊狼、土拨鼠、丘鹬、沙锥和秧鸡。\n- **不打小型猎物也要选**：「all nonresidents purchasing an annual hunting license must choose their two seven-day periods at the time of purchase」；不确定就选最后两段（DNR 建议 2027 年 12 月 28 日–2028 年 1 月 3 日和 1 月 4–10 日）。\n- **公共土地居民专用期**（「Resident-only dates apply to lands open to public hunting」）：①雉鸡季头 7 天（2027 年 10 月 30 日–11 月 5 日）公共土地上非居民不能打任何小型猎物；②10 月第三个周六到 11 月第三个周六（2027 年 10 月 16 日–11 月 20 日）公共土地上非居民不能打兔、松鼠和榛鸡。私人土地不受这两条限制，但仍只能在选定的两段 7 天里打。\n- **想多打几天**：再买一张年度执照（再得两段 7 天，$151），或买 5 天执照（$80.50，含栖息地费 $94；「may be purchased independently or in conjunction with a nonresident annual hunting license」）。\n- 2026-27 年规则手册还没有写这条新规（它印刷在规则通过之前）；日期和条文以 DNR 非居民执照页、2027 年非居民鹿 / 火鸡指南和 IAC 571—96.10 为准。2026 年的非居民执照 2027 年 1 月 10 日到期。",
+      "url": "https://www.iowadnr.gov/things-do/hunting-trapping/hunting-licenses-fees/nonresident-hunting-licenses"
+    },
+    {
+      "id": "licenses-basics",
+      "essential": true,
+      "titleZh": "执照怎么组合：狩猎执照 + 栖息地费",
+      "summaryZh": "16 岁以上打猎物先要狩猎执照和栖息地费（非居民合买 $151，居民 $36.50），再按物种加鹿 / 火鸡执照、候鸟费 + 联邦印花 + HIP；毛皮动物改用毛皮采收执照；年度执照 1 月 10 日到期。",
+      "bodyZh": "- **狩猎执照**：所有居民和非居民 16 岁以上都要（「required to have a valid Hunting License on their person … while hunting game or participating in the hunt」——赶鸟、找猎物、带狗也算参加狩猎）。**栖息地费**：居民 16–64 岁、非居民 16 岁以上。\n- **鹿和火鸡**：另要鹿或火鸡执照；非居民一定要同时有非居民狩猎执照和栖息地费。16 岁以下免狩猎执照的人打鹿、火鸡仍要鹿 / 火鸡执照。\n- **候鸟**：打雁、黑雁、鸭、沙锥、秧鸡、丘鹬、黑水鸡、骨顶要交艾奥瓦候鸟费（$12.50）；鸭雁另要联邦候鸟印花（16 岁以上，签名）；所有候鸟（含鸽）都要 HIP 登记。\n- **毛皮动物**：毛皮采收执照（「A Hunting License is not needed to hunt furbearers」），郊狼、土拨鼠用狩猎执照或毛皮采收执照都行。\n- **执照年**：「annual licenses, stamps and fees expire on January 10」；居民下一年执照 12 月 15 日起卖，非居民 1 月 1 日起卖。\n- **16 岁以下**：在持证父母、监护人或其他成年人直接监督下不用狩猎执照、栖息地费和候鸟费（每个无证青少年要有一个持证成年人陪同）；12–15 岁居民有猎人教育证书、持狩猎执照可以单独打。\n- **买执照**：DNR 网站、Go Outdoors Iowa App 或代售点；实体鹿和火鸡标签要寄送，网上卖鹿和火鸡执照在开季前两周停止。DNR 要收社会安全号码（州法要求，不印在执照上）。",
+      "url": "https://www.iowadnr.gov/media/1700/download?inline"
+    },
+    {
+      "id": "private-land",
+      "essential": true,
+      "titleZh": "私人土地：先拿许可；建筑和饲养场 200 码内不能开枪",
+      "summaryZh": "艾奥瓦几乎都是私人土地：进地打猎要有土地主的明确许可；有人住或有牲畜的建筑、饲养场 200 码内不能开枪（除非主人同意）；铁路用地算私人土地；公路用地上不能对着路面开枪。",
+      "bodyZh": "- **擅入**：「“Trespass” means entering property without the express permission of the owner, lessee or person in lawful possession, with the intent to … hunt, fish or trap on the property, including the act of taking or attempting to take a deer which is on or in the property by a person who is outside the property」——从地外打地里的鹿也算。公路用地不算擅入，**铁路用地算私人土地**。\n- **例外**：单个不带枪的人可以走最直接的路线去取合法打伤或打死、落在别人地里的猎物或毛皮动物（不是整队人）。\n- **200 码**：「You cannot discharge a firearm, or shoot or attempt to shoot, a game or furbearing animal within 200 yards of a building inhabited by people or domestic livestock or a feedlot unless the owner or tenant has given consent」；牧场、干草地和放牧的农田不算饲养场。2004 年 5 月 14 日以后才在公共狩猎地旁建的建筑不受这条保护。\n- **公路**：不能在公路（含路肩）上或对着公路开步枪；不能对着路面开独头弹霰弹枪和手枪；猎鹿时不能从公路上开步枪、前装枪或手枪，**美国 30 号公路以北**也不能从公路上开独头弹霰弹枪。不能对着水面开步枪。\n- **妨碍狩猎**违法；土地主或租户可以要求查看你的执照。\n- **IHAP 私人地**（约 32,000 英亩）：9 月 1 日–5 月 31 日不用联系土地主就能步行进去打（见公共土地一条）。",
+      "url": "https://www.iowadnr.gov/media/1700/download?inline"
+    },
+    {
+      "id": "public-land",
+      "titleZh": "公共土地：狩猎地图集、WMA 和 IHAP",
+      "summaryZh": "DNR 狩猎地图集共 763,810 英亩对公众开放（DNR 野生动物管理区 41 万多英亩）；IHAP 私人地 3 万多英亩、57 个县，9 月 1 日–5 月 31 日步行进入；树架开季前后各 7 天可留、要挂金属牌；2027 年起非居民在公共土地上有小型猎物居民专用期。",
+      "bodyZh": "- **地图集**：DNR 交互式狩猎地图集显示所有对公众开放的土地，共 763,810 英亩；DNR 野生动物局管理的 WMA 超过 41 万英亩。可下载 KMZ。\n- **IHAP（Iowa Habitat and Access Program）**：政府付钱给私人土地主开放步行狩猎，超过 3 万英亩、57 个县（IHAP 页面写「over 32,000 acres」），**9 月 1 日–5 月 31 日**；只能在 IHAP 地块内步行打猎，不能开车进、不能开门、不能进相邻土地，要避开牲畜和建筑；其他活动都禁止。部分县的 IHAP 地要用无毒弹。\n- **树架**：WMA 上不能建永久树架、不能往树上钉钉子或金属物；鹿和火鸡用的树架可以从开季前 7 天留到季节结束后 7 天，**要挂写有 DNR 客户号的金属牌**、从地面看得见。\n- **掩体和诱子**：只能用当地植物搭（柳树以外不能砍树）；便携掩体和诱子日落后 1 小时到午夜不能留在 WMA 上；先到先用。\n- **机动车**：WMA 上限制使用机动车（含 ATV、雪地车、电动自行车）；行动不便的人可用轮椅类设备，其他代步工具要先联系管理员。\n- **狗**：「All dogs are prohibited on all state-owned game management areas between March 15 and July 15 of each year」（指定训练区除外）；把 6 个月以上的狗带进艾奥瓦要随身带狂犬病等疫苗的健康证明。\n- **保护区**：州野生动物保护区和水禽保护区按规定关闭；9 个加拿大雁禁猎区（规则手册第 23 页）只禁打加拿大雁；国家野生动物保护区部分关闭，规则另见 USFWS。标「restricted area」的地方不能进。\n- **非居民**：2027 年起公共土地上的小型猎物居民专用期见「2027 年起非居民小型猎物」一条。",
+      "url": "https://www.iowadnr.gov/things-do/hunting-trapping/where-hunt"
+    },
+    {
+      "id": "hunter-education",
+      "titleZh": "猎人教育",
+      "summaryZh": "1972 年 1 月 1 日以后出生的居民和非居民买狩猎执照前要完成猎人教育（外州证书也认）；没证书可买学徒执照（一生两次，非居民学徒执照不能打鹿和火鸡）。",
+      "bodyZh": "- 「Resident and nonresident hunters born after Jan. 1, 1972, must satisfactorily complete a hunter education course in order to obtain a hunting license」；外州或部分外国的猎人教育证书也认，第一次买艾奥瓦执照时要出示（非居民申请鹿、火鸡时没有证书记录不受理，可能要把证书发给 Go Outdoors Iowa 客服）。\n- 11 岁可上课，证书 12 岁生日起生效；12 岁以下居民可以买鹿和火鸡执照，但要在持证成年人的直接控制下打猎。\n- **学徒执照**（16 岁以上）：在 18 岁以上持证导师直接监督下打猎、不用先上课；一生只能买两次。**非居民学徒执照不能用于鹿和火鸡**。\n- 打猎时发生涉枪或树架坠落、造成人身伤害或 $100 以上财产损失的事故，12 小时内报告。",
+      "url": "https://www.iowadnr.gov/media/1700/download?inline"
+    },
+    {
+      "id": "residency",
+      "titleZh": "居民资格",
+      "summaryZh": "在艾奥瓦以主要住所实际居住满 90 天、并有艾奥瓦驾照或身份证才算居民；拥有土地不算；不能同时持有别州的居民执照、驾照或投票登记。",
+      "bodyZh": "- 「Has physically resided in this state as the person’s principal and primary residence or domicile for a period of not less than 90 consecutive days immediately before applying for or purchasing a resident license, and has an Iowa driver’s license or non-operators ID」；为打猎、钓鱼、诱捕临时居住不算。\n- 也算居民：在艾奥瓦全日制上学的学生；父母一方是艾奥瓦居民、在外州上学的 25 岁以下全日制学生；父母是艾奥瓦居民的 18 岁以下非居民（鹿指南写 16–18 岁）；符合条件的现役军人。\n- **不能双重居民**：持有别州或别国的有效居民狩猎 / 钓鱼 / 诱捕执照、驾照、投票登记、宅地免税、公共救助等，都不能买艾奥瓦居民执照。\n- **拥有土地不给居民资格**；以前买过非居民执照、后来搬来的人要先交表格更改身份（代售点不能改，可能要两周）。",
+      "url": "https://www.iowadnr.gov/media/1700/download?inline"
+    },
+    {
+      "id": "blaze-orange",
+      "titleZh": "橙色衣物（blaze orange）",
+      "summaryZh": "任何用枪的鹿季都要穿一件纯橙色外衣（只戴橙帽不够），常规霰弹枪鹿季用的掩体要露出 144 平方英寸橙色；打雉鸡、鹑、灰山鹑、披肩榛鸡至少一件 50% 以上纯橙色的衣帽。",
+      "bodyZh": "- **鹿**：「To hunt deer with a firearm in any season you must wear one of the following articles of external, visible, solid blaze orange clothing: vest, jacket, coat, sweatshirt, sweater, shirt or coveralls. An orange hat alone is not sufficient.」\n- **鹿掩体**：常规霰弹枪鹿季（Regular Gun 1、2）用人造材料的掩体，要有至少 144 平方英寸、四面都看得见的纯橙色标记，人也要照样穿橙色。天然地形或用天然 / 农作物植物遮挡不算掩体。\n- **高地鸟**：「To hunt pheasant, quail, gray partridge and ruffed grouse you must wear at least one of the following articles of visible, external apparel with at least 50 percent of its surface area solid blaze orange in color: hat, cap, vest, coat, jacket, sweatshirt, shirt or coveralls.」\n- 火鸡、水禽、兔和松鼠没有橙色要求（在枪猎鹿季期间出门仍建议穿）。",
+      "url": "https://www.iowadnr.gov/media/1700/download?inline"
+    },
+    {
+      "id": "deer-methods",
+      "titleZh": "猎鹿武器：独头弹霰弹枪、前装枪、直壁弹步枪、弓",
+      "summaryZh": "枪猎季可用 10 / 12 / 16 / 20 号独头弹霰弹枪、.44–.775 前装枪、.350–.500 口径且枪口能量 500 英尺磅以上的步枪和手枪（手枪枪管至少 4 英寸）；弓不限拉力、箭至少 18 英寸；十字弓只限残障许可、居民晚季前装枪和 65 岁以上居民。",
+      "bodyZh": "- **霰弹枪**：「10-, 12-, 16-, and 20-gauge shotguns shooting single slugs only」。\n- **前装枪**：前装步枪、滑膛枪、手枪、左轮，口径 .44–.775 英寸、单弹丸；**不准电子点火**；可用 in-line、可装瞄准镜。\n- **步枪**：直壁弹或其他中心发火弹、扩张弹头、弹径 .350–.500 英寸、公布或算出的枪口能量 500 英尺磅以上，**只能在青少年季、残障猎人季和两个常规枪季（Regular Gun 1、2）用**（常用合规弹：.350 Legend、.450 Bushmaster、.45-70 Govt、.444 Marlin、.44 Magnum 等）。1 月无角鹿季可用 .223–.500 中心发火步枪。\n- **手枪**：枪管至少 4 英寸，弹的要求同步枪；20 岁以下用手枪要有 21 岁以上持证人全程直接监督。\n- **弓**：长弓、反曲弓、复合弓，宽头箭，没有最低拉力，箭至少 18 英寸；弓猎时身上不能带手枪（除非有手枪季未用标签或持枪许可）。\n- **十字弓**：弓猎季不准用，除非上肢残障者向 DNR 申请许可；居民可在晚季前装枪季用；65 岁以上居民可买弓猎季十字弓无角鹿执照。手枪式单手十字弓禁止。\n- **其他**：不能用狗猎鹿（受伤鹿可用拴 50 英尺绳的狗追踪）；禁止用家畜、诱饵、无线电、汽车、飞机、无人机、电子叫声；激光瞄具违法。",
+      "url": "https://www.iowadnr.gov/media/1700/download?inline"
+    },
+    {
+      "id": "tagging-reporting",
+      "titleZh": "标签、收获报告和组猎",
+      "summaryZh": "打到鹿或火鸡先挂标签，**第二天午夜前报告收获**（App、短信、网上或电话），带角鹿要报主梁长度；非居民和居民 Zone B 都不能组猎，每人只能打自己执照的鹿。",
+      "bodyZh": "- 「Hunters who harvest a deer or wild turkey must report the harvest to the DNR by midnight on the day after it is tagged, or before taking it to a locker or taxidermist, or before processing it for consumption, or before transporting it out-of-state, whichever occurs first」——**带出州之前也要先报**。\n- 报告方式：Go Outdoors Iowa App、把登记号发短信到 1-800-771-4692、DNR 网站、标签上的免费电话或代售点；得到的确认号写在收获报告标签上，挂在鹿腿上。没打到不用报。\n- **带角鹿**要报每支角主梁的长度（鹿标签背面印有 7 英寸尺）。\n- 现场分解：先挂运输标签、再报告并挂收获报告标签，然后才能切；不能把可食用的肉留在野外。火鸡运输时挂标签的腿要连着胴体。\n- **组猎**：居民只能在 Zone A 的 Regular Gun 1、2 季和 1 月无角鹿季组猎；**Zone B 不能组猎**；**非居民任何季节都不能组猎**（IAC 571—106.13(2)\"b\"），青少年标签也不行。持鹿执照的人只能在自己执照的季节帮别人。",
+      "url": "https://www.iowadnr.gov/media/1700/download?inline"
+    },
+    {
+      "id": "cwd",
+      "titleZh": "慢性消耗病（CWD）和胴体",
+      "summaryZh": "艾奥瓦 2013 年首次在野鹿发现 CWD，2025-26 年已扩到 39 个县；免费检测（DNR 监测，18 个月以上的鹿）或 $25 自送检测；从 CWD 地区（包括加州等 30 多个州）带鹿科动物进艾奥瓦只能带去骨肉、干净的头骨板和角、干净的皮。",
+      "bodyZh": "- **现状**：CWD 2013 年首次在 Allamakee 县的野鹿中发现；DNR 2025-26 年鹿报告列出 39 个县发现过，当季新增 Buchanan、Butler、Crawford、Delaware、Linn、Marion、Mills、Plymouth、Scott、Warren 县。\n- **检测**：①DNR 监测计划：联系当地野生动物人员或把鹿头（下颌下至少留 2 英寸脖子）放进 DNR 冷柜，18 个月以上的鹿免费，按县有样本配额；②Hunter Submission Pathway：通过艾奥瓦州立大学兽医诊断实验室，任何鹿科动物全年可送，**$25** 化验费。\n- **处理**：可以随生活垃圾处理（先问垃圾公司），不行就留在打猎的地方；不要把胴体运到别处丢弃。DNR 建议不要用饲料或盐块吸引鹿。\n- **从外州带入**：「If you take a deer, elk, moose or caribou in a CWD endemic area, you may bring back only the boned out meat, skin (cape) and antlers. Antlers may be attached only to a clean skull plate from which all brain and connective tissue has been removed」；规则手册列出的 CWD 州包括**加州**、明尼苏达、南达科他等。\n- **带回加州**：把艾奥瓦的鹿带回家要另查加州 CDFW 的入境规定（艾奥瓦是 CWD 州）。",
+      "url": "https://www.iowadnr.gov/media/9775/download?inline"
+    },
+    {
+      "id": "baiting-electronics",
+      "titleZh": "诱饵、电子设备和无人机",
+      "summaryZh": "猎鹿和火鸡禁止用诱饵（包括盐块和矿物块）；打猎时不能用手机、对讲机或能传图的相机协调猎人或报告猎物位置；禁止用无人机；火鸡不能用活诱子、狗（春季）和电子叫声。",
+      "bodyZh": "- **诱饵**：「“Bait” means grain, fruit, vegetables, nuts, hay, salt, mineral blocks, or any other natural food materials, commercial products containing natural food materials, or by-products of such materials transported to or placed in an area for the purpose of attracting wildlife」；正常农业活动放的饲料不算。猎鹿、猎火鸡都不能用诱饵。候鸟按联邦诱饵规则（鸽和水禽的规定不同）。\n- **手机、对讲机**：「You cannot use a one or two-way mobile radio transmitter, including cell phones and cellular trail cameras capable of sending images or video while actively hunting, to communicate the location or direction of game … or to coordinate the movement of other hunters」；猎郊狼可用对讲机（两个霰弹枪鹿季除外），带狗的人可用单向追踪器。\n- **无人机**：「The use of drones while hunting is not allowed」；也不能从飞机或雪地车上猎。\n- **灯光**：不能用聚光灯照野外找猎物（狗把浣熊等赶上树后除外）；郊狼可用装在枪或瞄准镜上的红外光源，但前装枪、弓和霰弹枪鹿季期间不行。\n- **火鸡**：不能用活诱子、狗（春季；秋季可用狗）、马、无线电、机动车、诱饵、录音或电子放大的火鸡叫声。",
+      "url": "https://www.iowadnr.gov/media/1700/download?inline"
+    },
+    {
+      "id": "waterfowl-rules",
+      "titleZh": "水禽和候鸟：分区、印花、无毒弹",
+      "summaryZh": "鸭雁分北 / 中 / 南三区（2026 年秋–2030 年春）；要狩猎执照 + 栖息地费 + 候鸟费 + 联邦印花 + HIP；鸭、雁、秧鸡、沙锥、骨顶只能用无毒弹；光雁保护行动 2027 年 1 月 24 日–5 月 1 日不用联邦印花、不限只数。",
+      "bodyZh": "- **分区**：北 / 中 / 南三区按规则手册的文字边界（北区：从南达科他州界沿 I-29、再沿 US 20 以北；南区：I-29 以西和 IA 92 以南；其余是中区；2026 年秋–2030 年春不变）；九月小水鸭、鸽、沙锥、秧鸡、丘鹬全州同季。\n- **执照**：狩猎执照 + 栖息地费；**艾奥瓦候鸟费**（打雁、黑雁、鸭、沙锥、秧鸡、丘鹬、黑水鸡、骨顶，16 岁以上）；**联邦候鸟印花**（打水禽，16 岁以上，签名）；**HIP**（所有候鸟，含鸽）。\n- **无毒弹**：「No person may take ducks, geese (including brant), rails, snipe, or coots while possessing shot … other than approved nontoxic shot」；另外规则手册第 20 页列出的州和联邦地块上打高地鸟（部分也含火鸡）要无毒弹，**所有联邦水禽繁殖区（WPA）打任何猎物（含火鸡）都要无毒弹**；猎鹿全州可用铅弹头。\n- **枪**：打候鸟的霰弹枪最多装 3 发（鸽也要加塞）；光雁保护行动可用不加塞的枪和电子叫声。\n- **加拿大雁**：常规季首段每日最多 2 只、之后 3 只（暗色雁合计 5 只）；9 个加拿大雁禁猎区（12 个县的部分地方：Emmet、Clay / Palo Alto、Worth / Winnebago、Guthrie、Adams、Monona / Woodbury、Jackson、Bremer、Union）只禁打加拿大雁。得梅因、Cedar Rapids / Iowa City、Cedar Falls / Waterloo 周边另有 9 月 12–20 日的城市加拿大雁季（每日 5 只，DNR 只发了地图图片）。\n- **青少年水禽日**：只限 15 岁以下居民，由持证成年人陪同（青少年不用执照、印花和费用）。\n- **天鹅受保护**：误打黑嘴天鹅或沙丘鹤要赔 $1,500；国家野生动物保护区部分关闭，规则另见 USFWS。",
+      "url": "https://www.iowadnr.gov/media/1700/download?inline"
+    },
+    {
+      "id": "furbearers",
+      "titleZh": "毛皮动物：执照、短尾猫和水獭",
+      "summaryZh": "猎或诱捕毛皮动物（含浣熊）要毛皮采收执照；非居民 $259 且有对等条件；短尾猫每季每人最多 3 只、按县限额、部分县关闭，水獭每季 3 只，两者 7 天内找执法官领 CITES 标签；水貂、麝鼠、河狸、水獭禁止用霰弹枪和鱼叉。",
+      "bodyZh": "- **执照**：16 岁以上居民和非居民都要毛皮采收执照，16–64 岁另交栖息地费；非居民只有本州也卖非居民诱捕执照给艾奥瓦居民才能买。16 岁以下跟持证成年人一起诱捕不用执照。在自己经营的农地上打 / 诱捕毛皮动物的居民和非居民土地主、租户不用执照。\n- **季节**：负鼠、獾、水貂、条纹臭鼬、麝鼠、赤狐、灰狐、鼬 2026 年 11 月 7 日–2027 年 2 月 28 日，不限只数；河狸到 4 月 15 日；短尾猫和水獭到 2 月 28 日；浣熊私人土地全年（季外只能用笼式或防狗陷阱）、公共土地 11 月 7 日–2 月 28 日；郊狼、土拨鼠全年（诱捕郊狼 11 月 7 日–2 月 28 日）。**灰狼和斑臭鼬（civet cat）全年关闭。**\n- **短尾猫**：每个毛皮采收者每季最多 3 只（猎和诱捕合计）；灰色县每人每县 1 只、红色县每人每县最多 3 只，其余县关闭（见短尾猫限额图层）。**水獭**每季 3 只。两种都要在 7 天内联系执法官领 CITES 标签；季外或关闭区误捕的要放生或交给 DNR。\n- **方法**：水貂、麝鼠、河狸、水獭「Taking by shotgun or spear is prohibited」；夹子和套索要挂写姓名地址或 DNR 客户号的金属牌；陆地上的夹子不能带锯齿、内宽不超过 7 英寸；诱饵外露 20 英尺内不能下夹（全州陆地和三条河流走廊的水上）；公路用地上的限制见规则手册。\n- 2023-24 年 14,968 名持证毛皮采收者；毛皮商报告收购浣熊 59,807、河狸 12,297、麝鼠 11,218、条纹臭鼬 1,736、郊狼 1,585、负鼠 1,590、水獭 1,218、短尾猫 1,078、水貂 681、赤狐 543、獾 179、鼬 6，灰狐 0（1930 年有记录以来第一次）。",
+      "url": "https://www.iowadnr.gov/media/1700/download?inline"
+    },
+    {
+      "id": "turtles-frogs",
+      "titleZh": "龟和蛙：用钓鱼执照",
+      "summaryZh": "采龟、捉蛙要钓鱼执照（非居民 $50），自用不能卖；拟鳄龟全年、每日 4 只，鳖类和锦龟 7 月 16 日–5 月 14 日各每日 1 只；蛙全年、每日 48 只（牛蛙 12 只）；**在艾奥瓦捉的蛙不能带出州**。",
+      "bodyZh": "- **龟（IAC 571—86）**：刺鳖、滑鳖和锦龟 7 月 16 日–5 月 14 日；拟鳄龟休闲采集全年。每日：拟鳄龟 4 只、两种鳖合计 1 只、锦龟 1 只。方法只限手抓、龟钩、龟笼（最后一圈要有直径至少 7½ 英寸的逃生口，只能有一个漏斗口）和钓具；龟笼要露出水面、至少 72 小时清一次，挂写姓名地址执照号的标签。不能挑选替换，不能采龟蛋。\n- **休闲持有上限**：「a maximum of one hundred pounds of live turtles or fifty pounds of dressed turtles」（Iowa Code 483A.28）；持钓鱼执照采的龟不能卖。\n- **蛙（IAC 571—81）**：全年；牛蛙每日和持有都是 12 只，其他蛙每日 48 只、持有 96 只；**crawfish frog（受威胁物种）不能捉**。「You need a fishing license to take frogs」；不能用步枪打水里的蛙；不能挡住蛙进出水的路；**「You cannot transport any frogs, taken in Iowa, out of state」**。\n- **钓鱼执照**：居民 $23、非居民 $50（7 天 $39、3 天 $21、1 天 $12.50）；16 岁以下不用。",
+      "url": "https://www.iowadnr.gov/things-do/fishing/regulations-laws"
+    },
+    {
+      "id": "prohibited-species",
+      "titleZh": "不能打的物种",
+      "summaryZh": "灰狼、斑臭鼬（civet cat）、长耳大野兔全年关闭；天鹅和沙丘鹤不能打；crawfish frog 受保护；美洲狮和黑熊在艾奥瓦法典里没有法律地位、也没有狩猎季。",
+      "bodyZh": "- **灰狼**：「CONTINUOUS CLOSED SEASON: Gray Wolf, Civet Cat (Spotted Skunk)」；DNR：灰狼在艾奥瓦法典里是受州保护的毛皮动物，常年关闭（另受联邦濒危物种法保护）。\n- **斑臭鼬（civet cat）**：常年关闭，和可以打的条纹臭鼬分清。\n- **长耳大野兔（jackrabbit）**：「Rabbit (Jack) CLOSED」。\n- **天鹅、沙丘鹤**：没有狩猎季；误打黑嘴天鹅或沙丘鹤赔偿 $1,500。\n- **美洲狮、黑熊**：DNR 大型食肉动物报告：「Currently the mountain lion has no legal status in the Iowa Code」「Black bears, like mountain lions/cougars, have no legal status in Iowa」——偶尔从外州游荡进来，没有狩猎季或执照，本站不列为可猎物种。\n- **受威胁 / 濒危物种**：赔偿每只 $1,000；crawfish frog 不能捉。\n- **野猪**：「Feral hogs are not native to Iowa and releasing pigs intentionally to hunt is illegal」；DNR 鼓励猎人报告目击（规则手册没有给野猪定狩猎季或限额）。",
+      "url": "https://www.iowadnr.gov/media/1700/download?inline"
+    },
+    {
+      "id": "nonresident-tips",
+      "titleZh": "给非居民（加州）猎人的提示",
+      "summaryZh": "想打大白尾鹿就每年 5 月 1 日–6 月 6 日报非居民鹿（或只买分），热门区弓猎要 5 分；春季火鸡 1 月报，7 区等几乎不用分；进私人地一定先拿许可；2027 年起打雉鸡先想好两段 7 天。",
+      "bodyZh": "- **白尾鹿**：2025-26 年非居民 6,055 张一般鹿执照登记 2,725 头（2,617 头带角公鹿），报告成功率 45%；无角鹿执照 8,110 张、成功率 22%。全州登记收获 101,919 头。热门的南部和东南部区（4、5、6 区）2026 年弓猎要 5 分、枪猎要 1 分；1、3、8、10 区弓猎 1 分，枪猎多数区 0 分就有人中。分不过期，可以每年只买分（$63）。\n- **季节选择**：非居民一般鹿执照只对一个季节有效；2027 年弓猎 10 月 1 日–12 月 3 日和 12 月 20 日–2028 年 1 月 10 日（发情期在弓猎季里），Regular Gun 1 12 月 4–8 日、Regular Gun 2 12 月 11–19 日。2025-26 年居民一般鹿执照成功率：Regular Gun 1 36%、Regular Gun 2 30%、弓猎 27%、晚季前装枪 21%。\n- **步枪**：只能用 .350–.500 的直壁弹步枪（如 .350 Legend、.450 Bushmaster），常用的 .30-06、.270 等瓶颈弹不合法。\n- **火鸡**：2024 年春季非居民 2,345 张执照，成功率 54.7%（居民 25.7%）。2026 年 7 区四个时段、6 区第 1 和第 3 时段都没报满，前装霰弹枪专用 105 人报 150 张。\n- **土地**：公共土地只有约 76 万英亩，几乎都要靠私人土地主许可；IHAP 地 9 月 1 日–5 月 31 日可直接步行进入。\n- **雉鸡**：2024 年非居民约 14,567 人打了 84,373 只；2027 年起记得在买执照时选好两段 7 天，并避开公共土地的居民专用期（2027 年 10 月 30 日–11 月 5 日）。\n- **带狗**：6 个月以上的狗要带狂犬病等疫苗的健康证明；3 月 15 日–7 月 15 日州属猎区禁止带狗。\n- **CWD**：把鹿带回加州前先查加州的入境规定，艾奥瓦是 CWD 州。",
+      "url": "https://www.iowadnr.gov/things-do/hunting-trapping/hunting-licenses-fees/nonresident-hunting-licenses"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Iowa DNR 2026-2027 Iowa Hunting, Trapping & Migratory Game Bird Regulations（狩猎、诱捕和候鸟规则手册：执照价格、季节、限额、土地和武器规则）",
+      "url": "https://www.iowadnr.gov/media/1700/download?inline",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "Iowa DNR 2027 Nonresident Iowa Deer Application Instructions（2027 年非居民鹿申请指南：申请期、季节、各区名额、2026 年申请数、费用、组队、积分、武器）",
+      "url": "https://www.iowadnr.gov/media/1704/download?inline",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "Iowa DNR 2027 Nonresident Spring Turkey Hunting（2027 年非居民春季火鸡指南：申请期、各区各时段名额和 2026 年申请数、积分、组队、武器）",
+      "url": "https://www.iowadnr.gov/media/1720/download?inline",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "Iowa DNR Nonresident Deer Draw Statistics（2026 年非居民鹿抽签：各区枪猎 / 弓猎各积分档的中签人数、名额、申请数、剩余执照）",
+      "url": "https://www.iowadnr.gov/media/1698/download?inline",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "Iowa DNR：Nonresident Hunting Licenses（2027 年非居民执照价格、两段 7 天小型猎物期和居民专用期、抽签退款、常见问题）",
+      "url": "https://www.iowadnr.gov/things-do/hunting-trapping/hunting-licenses-fees/nonresident-hunting-licenses",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "Iowa DNR：Hunting Licenses & Fees（2027 年居民执照价格，2026 年 12 月 15 日开卖）",
+      "url": "https://www.iowadnr.gov/things-do/hunting-trapping/hunting-licenses-fees",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "Iowa DNR：Deer Hunting",
+      "url": "https://www.iowadnr.gov/things-do/hunting-trapping/types-hunting-trapping/deer-hunting",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "Iowa DNR：Turkey Hunting",
+      "url": "https://www.iowadnr.gov/things-do/hunting-trapping/types-hunting-trapping/turkey-hunting",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "Iowa DNR White-tailed Deer Program Report 2025-2026（各季执照、猎人、登记收获和成功率，含非居民；CWD 监测）",
+      "url": "https://www.iowadnr.gov/media/9773/download?inline",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "Iowa DNR：Chronic Wasting Disease (CWD) — A Guide for Iowa's Hunters（检测途径和费用、胴体处理、从 CWD 地区带入的限制）",
+      "url": "https://www.iowadnr.gov/media/9775/download?inline",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "Iowa DNR 2023-2024 Wild Turkeys（春季火鸡执照数、收获和成功率，含 2024 年春季和非居民）",
+      "url": "https://www.iowadnr.gov/media/1737/download?inline",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "Iowa DNR：Iowa Upland Game Population and Harvest Surveys（2025 年版：2024 年小型猎物调查的猎人数和收获，含非居民）",
+      "url": "https://www.iowadnr.gov/media/9848/download?inline",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "Iowa DNR 2023-2024 Waterfowl Program Report（含 USFWS 艾奥瓦鸭雁收获和活跃猎人估计）",
+      "url": "https://www.iowadnr.gov/media/1734/download?inline",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "Iowa DNR：Trends in Iowa Furbearer Populations and Harvest 2023-2024（毛皮商报告的收购量、毛皮采收执照数）",
+      "url": "https://www.iowadnr.gov/media/1736/download?inline",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "Iowa DNR：Status of Large Carnivores in Iowa（美洲狮、黑熊、灰狼在艾奥瓦的法律地位）",
+      "url": "https://www.iowadnr.gov/media/1733/download?inline",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "Iowa DNR：Where to Hunt（公共狩猎地 763,810 英亩、WMA、IHAP）",
+      "url": "https://www.iowadnr.gov/things-do/hunting-trapping/where-hunt",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "Iowa DNR：Iowa Habitat and Access Program (IHAP)（私人土地步行狩猎，9 月 1 日–5 月 31 日）",
+      "url": "https://www.iowadnr.gov/things-do/hunting-trapping/where-hunt/ihap",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "Iowa DNR：Fishing Licenses & Permit Fees（2027 年钓鱼执照价格）",
+      "url": "https://www.iowadnr.gov/things-do/fishing/fishing-licenses",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "Iowa DNR：Fishing Regulations & Laws（蛙类季节、限额和规则）",
+      "url": "https://www.iowadnr.gov/things-do/fishing/regulations-laws",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "Iowa Administrative Code 571—106 Deer Hunting（106.6–106.8 非居民鹿执照、名额、抽签和优先积分；106.13 组猎）",
+      "url": "https://www.legis.iowa.gov/docs/iac/chapter/571.106.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "Iowa Administrative Code 571—98 Wild Turkey Hunting（98.9–98.13 非居民春季火鸡名额、抽签和优先积分）",
+      "url": "https://www.legis.iowa.gov/docs/iac/chapter/571.98.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "Iowa Administrative Code 571—96 Small Game Hunting（96.10 非居民小型猎物：两段 7 天、公共土地居民专用期，ARC 0696D，2027 年 1 月 1 日生效）",
+      "url": "https://www.legis.iowa.gov/docs/iac/chapter/571.96.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "Iowa Administrative Code 571—15 General License Regulations（15.10 执照费表、15.4 每件 $1.50 管理费）",
+      "url": "https://www.legis.iowa.gov/docs/iac/chapter/571.15.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "Iowa Administrative Code 571—86 Turtles（龟的季节、方法、每日限额）",
+      "url": "https://www.legis.iowa.gov/docs/iac/chapter/571.86.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "Iowa Administrative Code 571—81 Fishing Regulations（蛙的季节和限额）",
+      "url": "https://www.legis.iowa.gov/docs/iac/chapter/571.81.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "Iowa Code 2027 ch. 483A（执照和费用：483A.7 非居民火鸡、483A.8 非居民鹿的名额和优先积分、483A.28 龟、483A.12 代写费）",
+      "url": "https://www.legis.iowa.gov/docs/code/483A.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "verifiedAt": "2026-12-20"
+}

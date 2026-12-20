@@ -1,0 +1,1002 @@
+{
+  "mapNoteZh": "艾奥瓦州的地图层来自艾奥瓦州自然资源部（DNR）在 ArcGIS Online 上公开的狩猎地图数据（DNR 狩猎地图集 Hunting Atlas 用的「狩猎规定和分区」图层和保护区图层）以及 DNR 的县界图层，共 10 层：非居民鹿区（Zone 1–10，非居民的鹿许可按区和季节（枪猎或射弓）抽签发放，与 2026 年抽签统计表的区号一致）；春季火鸡区（Zone 4–8，没有 1–3 区；本州居民的春季火鸡许可全州有效，非居民按区和季节抽签；州行政法规 IAC 571—98.10 以公路划定：4 区在 I-80 以南、US 59 以东，5 区在 US 20 以南、US 59 以西，6 区在 US 63 以东、I-80 以北，7 区在 US 20、US 59、I-80 和 US 63 之间，8 区在 US 20 以北、US 63 以西）；秋季火鸡区（Zone 4–9，只限本州居民，非居民不能买秋季火鸡许可；春季的 8 区在秋季分成 8 区和 9 区）；本州居民鹿区（Zone A / Zone B，2026 年新设：Zone B 是 Crawford、Ida、Lyon、O'Brien、Plymouth、Shelby、Sioux、Woodbury 8 个县，其余各县都是 Zone A；按规定书的县名单用县界拼出）；水禽分区（North、Central、South，野鸭和雁共用，适用 2026 年秋到 2030 年春：North 区在从南达科他州界沿 I-29 到 US 20、再沿 US 20 到伊利诺伊州界一线以北；South 区是 I-29 以西和 92 号州道以南；其余是 Central 区）；禁猎加拿大雁的地区（规定书第 23 页编号 1、2、4、7、8、9、11、14、16，分布在 12 个县，只禁猎加拿大雁，以现场标示为准）；披肩榛鸡猎区（东北部，以 US 63、US 20、US 151 和 13、64 号州道为界）；短尾猫分区（按规定书的县名单用县界拼出：26 个县每人每县限 1 只，31 个县每人每县最多 3 只，其余各县不开放）；县界（99 个县，用于按县发的鹿许可配额等）；野生动物保护区和水禽保护区（规定书第 19 页名单上的 36 处，另加 DNR 图层里有、名单上没有的 3 处；开放季节以规定为准）。DNR 图层里相邻两块之间有 106 条窄缝（共约 12 平方千米，多数宽 20–60 米，最宽约 180 米），按美国人口普查局 TIGER/Line 2025 的公路线判断哪一侧沿着分界公路，把窄缝并入另一侧，使每一层都没有空隙；五块只标了「禁猎加拿大雁」的区域补上四周一致的分区。在 Early 到 Fort Dodge 之间（Sac、Calhoun、Webster 县），地图按 DNR 图层把火鸡春季 7/8 区（秋季 7/9 区）的分界画在经过 Sac City 和 Rockwell City 的旧 US 20 路线（现在是县道）上，而州法规条文写的是「US 20」，如果按今天的 US 20 划分，约 328 平方千米会从 8 区（秋季 9 区）归入 7 区，在这一带打猎请以 DNR 的说明为准。Sioux City 市区里火鸡 5/8 区的分界 DNR 沿 Business US 20 穿城画，Bremer 县北端 US 63 旁有约 3 公里沿县道画，这两处也照 DNR 的线画，都是很小的区域。没有画的：都市加拿大雁区（Des Moines、Cedar Rapids-Iowa City、Waterloo-Cedar Falls 的九月加拿大雁特别季，DNR 只公布地图图片）；规定书保护区名单上的 Henderson（Dickinson 县）和 Chichaqua Area（Polk 县）两处在 DNR 图层里没有边界；鹿种群管理区的特别狩猎（DNR 网页列出的地点）；公共狩猎地（DNR、县保护委员会和联邦管理的狩猎地以及 IHAP 私人开放地块，共 1,850 块，没有哪个猎季按单块地划区，查找请用 DNR 的 Hunting Atlas）。雉鸡、鹌鹑、灰山鹑、兔、松鼠、哀鸽、丘鹬、沙锥、秧鸡和九月小水鸭都是全州一个季，没有分区。为了加载快做了简化：只删减多余的点，相邻区共用的边界简化后仍完全重合，与 DNR 原图最多差约 14 米。边界以 DNR 的规定和州行政法规的文字为准；DNR 的 GIS 数据按现状提供。",
+  "center": [
+    42.0,
+    -93.4
+  ],
+  "zoom": 7,
+  "layers": [
+    {
+      "layer": "nonresident-deer-zones",
+      "nameZh": "非居民鹿区（Nonresident Deer Zone 1–10，非居民鹿许可抽签按区和季节发）",
+      "file": "nonresident-deer-zones.geojson",
+      "source": {
+        "label": "Iowa DNR GIS (ArcGIS Online): Atlas_Web_Application, layer 3 \"Hunting Regulations/Zones\" (DNR hunting atlas popup \"Hunting Regulation & Zone Information\")",
+        "url": "https://services2.arcgis.com/r6iFVcMJeA4kB4GC/arcgis/rest/services/Atlas_Web_Application/FeatureServer/3",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Iowa DNR, Nonresident Deer Application Guide (\"License quotas and zones\", zones 1-10)",
+          "url": "https://www.iowadnr.gov/media/1704/download?inline",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Iowa DNR, Nonresident Deer Draw Statistics (2026 drawing, zones 1-10)",
+          "url": "https://www.iowadnr.gov/media/1698/download?inline",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Nonresident Deer Zone 1"
+        },
+        {
+          "zoneId": "2",
+          "name": "Nonresident Deer Zone 2"
+        },
+        {
+          "zoneId": "3",
+          "name": "Nonresident Deer Zone 3"
+        },
+        {
+          "zoneId": "4",
+          "name": "Nonresident Deer Zone 4"
+        },
+        {
+          "zoneId": "5",
+          "name": "Nonresident Deer Zone 5"
+        },
+        {
+          "zoneId": "6",
+          "name": "Nonresident Deer Zone 6"
+        },
+        {
+          "zoneId": "7",
+          "name": "Nonresident Deer Zone 7"
+        },
+        {
+          "zoneId": "8",
+          "name": "Nonresident Deer Zone 8"
+        },
+        {
+          "zoneId": "9",
+          "name": "Nonresident Deer Zone 9"
+        },
+        {
+          "zoneId": "10",
+          "name": "Nonresident Deer Zone 10"
+        }
+      ]
+    },
+    {
+      "layer": "nonresident-turkey-zones",
+      "nameZh": "春季火鸡区（Spring Turkey Zone 4–8，非居民春季火鸡许可抽签按区和季节发）",
+      "file": "nonresident-turkey-zones.geojson",
+      "source": {
+        "label": "Iowa DNR GIS (ArcGIS Online): Atlas_Web_Application, layer 3 \"Hunting Regulations/Zones\" (DNR hunting atlas popup \"Hunting Regulation & Zone Information\")",
+        "url": "https://services2.arcgis.com/r6iFVcMJeA4kB4GC/arcgis/rest/services/Atlas_Web_Application/FeatureServer/3",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Iowa DNR, 2027 Nonresident Spring Turkey Application Guide (quota table \"ZONE 4 … ZONE 8\")",
+          "url": "https://www.iowadnr.gov/media/1720/download?inline",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "4",
+          "name": "Spring Turkey Zone 4"
+        },
+        {
+          "zoneId": "5",
+          "name": "Spring Turkey Zone 5"
+        },
+        {
+          "zoneId": "6",
+          "name": "Spring Turkey Zone 6"
+        },
+        {
+          "zoneId": "7",
+          "name": "Spring Turkey Zone 7"
+        },
+        {
+          "zoneId": "8",
+          "name": "Spring Turkey Zone 8"
+        }
+      ]
+    },
+    {
+      "layer": "fall-turkey-zones",
+      "nameZh": "秋季火鸡区（Fall Turkey Zone 4–9，只限本州居民）",
+      "file": "fall-turkey-zones.geojson",
+      "source": {
+        "label": "Iowa DNR GIS (ArcGIS Online): Atlas_Web_Application, layer 3 \"Hunting Regulations/Zones\" (DNR hunting atlas popup \"Hunting Regulation & Zone Information\")",
+        "url": "https://services2.arcgis.com/r6iFVcMJeA4kB4GC/arcgis/rest/services/Atlas_Web_Application/FeatureServer/3",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Iowa DNR, Iowa Hunting, Trapping & Migratory Game Bird Regulations 2026-2027: \"2026 Fall Wild Turkey Hunting Information\", gun/bow zone quotas 4-9, p. 11",
+          "url": "https://www.iowadnr.gov/media/1700/download?inline",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "4",
+          "name": "Fall Turkey Zone 4"
+        },
+        {
+          "zoneId": "5",
+          "name": "Fall Turkey Zone 5"
+        },
+        {
+          "zoneId": "6",
+          "name": "Fall Turkey Zone 6"
+        },
+        {
+          "zoneId": "7",
+          "name": "Fall Turkey Zone 7"
+        },
+        {
+          "zoneId": "8",
+          "name": "Fall Turkey Zone 8"
+        },
+        {
+          "zoneId": "9",
+          "name": "Fall Turkey Zone 9"
+        }
+      ]
+    },
+    {
+      "layer": "resident-deer-zones",
+      "nameZh": "本州居民鹿区（Zone A / Zone B，2026 年新设）",
+      "file": "resident-deer-zones.geojson",
+      "source": {
+        "label": "Iowa DNR, Iowa Hunting, Trapping & Migratory Game Bird Regulations 2026-2027: \"Deer Seasons Highlights & Changes\" (Zone B counties: Crawford, Ida, Lyon, O'Brien, Plymouth, Shelby, Sioux, Woodbury; \"All other counties not in ZONE B, are in ZONE A\"), p. 7",
+        "url": "https://www.iowadnr.gov/media/1700/download?inline",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Iowa DNR GIS (ArcGIS Online): CountyBoundary (99 counties); county names from the State of Iowa county boundaries layer (geoservices.iowa.gov, revenue/iowa_counties), joined by FIPS code",
+          "url": "https://services2.arcgis.com/r6iFVcMJeA4kB4GC/arcgis/rest/services/CountyBoundary/FeatureServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "a",
+          "name": "Resident Deer Zone A – all counties not in Zone B"
+        },
+        {
+          "zoneId": "b",
+          "name": "Resident Deer Zone B – Crawford, Ida, Lyon, O'Brien, Plymouth, Shelby, Sioux and Woodbury counties"
+        }
+      ]
+    },
+    {
+      "layer": "waterfowl-zones",
+      "nameZh": "水禽分区（Duck & Goose Hunting Zones：North、Central、South，野鸭和雁共用）",
+      "file": "waterfowl-zones.geojson",
+      "source": {
+        "label": "Iowa DNR GIS (ArcGIS Online): Atlas_Web_Application, layer 3 \"Hunting Regulations/Zones\" (DNR hunting atlas popup \"Hunting Regulation & Zone Information\")",
+        "url": "https://services2.arcgis.com/r6iFVcMJeA4kB4GC/arcgis/rest/services/Atlas_Web_Application/FeatureServer/3",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Iowa DNR, Iowa Hunting, Trapping & Migratory Game Bird Regulations 2026-2027: \"Duck & Goose Hunting Zones\" (zone descriptions for the fall 2026 through spring 2030 seasons), p. 21",
+          "url": "https://www.iowadnr.gov/media/1700/download?inline",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "U.S. Census Bureau TIGER/Line Shapefiles 2025, Iowa primary and secondary roads (check of the road-described zone lines only, not a geometry source)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/PRISECROADS/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "central",
+          "name": "Central Zone – the remainder of the state"
+        },
+        {
+          "zoneId": "north",
+          "name": "North Zone – north of I-29 (from the South Dakota line) and U.S. 20"
+        },
+        {
+          "zoneId": "south",
+          "name": "South Zone – west of I-29 and south of Iowa 92"
+        }
+      ]
+    },
+    {
+      "layer": "canada-goose-closed-areas",
+      "nameZh": "禁猎加拿大雁的地区（Areas Closed to Canada Goose Hunting，编号同规定书）",
+      "file": "canada-goose-closed-areas.geojson",
+      "source": {
+        "label": "Iowa DNR GIS (ArcGIS Online): Atlas_Web_Application, layer 3 \"Hunting Regulations/Zones\" (DNR hunting atlas popup \"Hunting Regulation & Zone Information\")",
+        "url": "https://services2.arcgis.com/r6iFVcMJeA4kB4GC/arcgis/rest/services/Atlas_Web_Application/FeatureServer/3",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Iowa DNR, Iowa Hunting, Trapping & Migratory Game Bird Regulations 2026-2027: \"Areas closed to Canada goose hunting\" (closed in posted portions of 12 counties; areas 1, 2, 4, 7, 8, 9, 11, 14, 16), p. 23",
+          "url": "https://www.iowadnr.gov/media/1700/download?inline",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Canada goose closed area 1 – Emmet County"
+        },
+        {
+          "zoneId": "2",
+          "name": "Canada goose closed area 2 – Clay / Palo Alto counties"
+        },
+        {
+          "zoneId": "4",
+          "name": "Canada goose closed area 4 – Worth / Winnebago counties"
+        },
+        {
+          "zoneId": "7",
+          "name": "Canada goose closed area 7 – Guthrie County"
+        },
+        {
+          "zoneId": "8",
+          "name": "Canada goose closed area 8 – Adams County"
+        },
+        {
+          "zoneId": "9",
+          "name": "Canada goose closed area 9 – Monona / Woodbury counties"
+        },
+        {
+          "zoneId": "11",
+          "name": "Canada goose closed area 11 – Jackson County"
+        },
+        {
+          "zoneId": "14",
+          "name": "Canada goose closed area 14 – Bremer County"
+        },
+        {
+          "zoneId": "16",
+          "name": "Canada goose closed area 16 – Union County"
+        }
+      ]
+    },
+    {
+      "layer": "ruffed-grouse-zone",
+      "nameZh": "披肩榛鸡猎区（Ruffed Grouse Hunting Zone，东北部）",
+      "file": "ruffed-grouse-zone.geojson",
+      "source": {
+        "label": "Iowa DNR GIS (ArcGIS Online): Atlas_Web_Application, layer 3 \"Hunting Regulations/Zones\" (DNR hunting atlas popup \"Hunting Regulation & Zone Information\")",
+        "url": "https://services2.arcgis.com/r6iFVcMJeA4kB4GC/arcgis/rest/services/Atlas_Web_Application/FeatureServer/3",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Iowa DNR, Iowa Hunting, Trapping & Migratory Game Bird Regulations 2026-2027: \"Ruffed Grouse Hunting Zone\" (\"that portion of northeast Iowa bordered by U.S. Highways 63, 20 and 151, and Iowa Highways 13 and 64\"), p. 8",
+          "url": "https://www.iowadnr.gov/media/1700/download?inline",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "U.S. Census Bureau TIGER/Line Shapefiles 2025, Iowa primary and secondary roads (check of the road-described zone lines only, not a geometry source)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/PRISECROADS/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "northeast",
+          "name": "Ruffed Grouse Hunting Zone – northeast Iowa bordered by U.S. 63, 20 and 151 and Iowa 13 and 64"
+        }
+      ]
+    },
+    {
+      "layer": "bobcat-zones",
+      "nameZh": "短尾猫分区（Bobcat：每县 1 只、每县最多 3 只、不开放）",
+      "file": "bobcat-zones.geojson",
+      "source": {
+        "label": "Iowa DNR, Iowa Hunting, Trapping & Migratory Game Bird Regulations 2026-2027: \"Bobcat Hunting & Trapping\" (county lists for the 1-bobcat and 3-bobcat counties; \"Bobcat season in shaded counties only\"), p. 33-34",
+        "url": "https://www.iowadnr.gov/media/1700/download?inline",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Iowa DNR GIS (ArcGIS Online): CountyBoundary (99 counties); county names from the State of Iowa county boundaries layer (geoservices.iowa.gov, revenue/iowa_counties), joined by FIPS code",
+          "url": "https://services2.arcgis.com/r6iFVcMJeA4kB4GC/arcgis/rest/services/CountyBoundary/FeatureServer/0",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Iowa DNR GIS (ArcGIS Online): Atlas_Web_Application, layer 3 \"Hunting Regulations/Zones\" (DNR hunting atlas popup \"Hunting Regulation & Zone Information\")",
+          "url": "https://services2.arcgis.com/r6iFVcMJeA4kB4GC/arcgis/rest/services/Atlas_Web_Application/FeatureServer/3",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Bobcat: 1 bobcat per person per county (26 counties)"
+        },
+        {
+          "zoneId": "3",
+          "name": "Bobcat: up to 3 bobcats per person per county (31 counties)"
+        },
+        {
+          "zoneId": "closed",
+          "name": "Bobcat: no season (all other counties)"
+        }
+      ]
+    },
+    {
+      "layer": "counties",
+      "nameZh": "县界（Counties，99 个县：按县的鹿许可配额等）",
+      "file": "counties.geojson",
+      "source": {
+        "label": "Iowa DNR GIS (ArcGIS Online): CountyBoundary (99 counties); county names from the State of Iowa county boundaries layer (geoservices.iowa.gov, revenue/iowa_counties), joined by FIPS code",
+        "url": "https://services2.arcgis.com/r6iFVcMJeA4kB4GC/arcgis/rest/services/CountyBoundary/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Iowa DNR, Iowa Hunting, Trapping & Migratory Game Bird Regulations 2026-2027: county antlerless quotas (Zone A) and county any-deer quotas (Zone B), p. 7",
+          "url": "https://www.iowadnr.gov/media/1700/download?inline",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "adair",
+          "name": "Adair County"
+        },
+        {
+          "zoneId": "adams",
+          "name": "Adams County"
+        },
+        {
+          "zoneId": "allamakee",
+          "name": "Allamakee County"
+        },
+        {
+          "zoneId": "appanoose",
+          "name": "Appanoose County"
+        },
+        {
+          "zoneId": "audubon",
+          "name": "Audubon County"
+        },
+        {
+          "zoneId": "benton",
+          "name": "Benton County"
+        },
+        {
+          "zoneId": "black-hawk",
+          "name": "Black Hawk County"
+        },
+        {
+          "zoneId": "boone",
+          "name": "Boone County"
+        },
+        {
+          "zoneId": "bremer",
+          "name": "Bremer County"
+        },
+        {
+          "zoneId": "buchanan",
+          "name": "Buchanan County"
+        },
+        {
+          "zoneId": "buena-vista",
+          "name": "Buena Vista County"
+        },
+        {
+          "zoneId": "butler",
+          "name": "Butler County"
+        },
+        {
+          "zoneId": "calhoun",
+          "name": "Calhoun County"
+        },
+        {
+          "zoneId": "carroll",
+          "name": "Carroll County"
+        },
+        {
+          "zoneId": "cass",
+          "name": "Cass County"
+        },
+        {
+          "zoneId": "cedar",
+          "name": "Cedar County"
+        },
+        {
+          "zoneId": "cerro-gordo",
+          "name": "Cerro Gordo County"
+        },
+        {
+          "zoneId": "cherokee",
+          "name": "Cherokee County"
+        },
+        {
+          "zoneId": "chickasaw",
+          "name": "Chickasaw County"
+        },
+        {
+          "zoneId": "clarke",
+          "name": "Clarke County"
+        },
+        {
+          "zoneId": "clay",
+          "name": "Clay County"
+        },
+        {
+          "zoneId": "clayton",
+          "name": "Clayton County"
+        },
+        {
+          "zoneId": "clinton",
+          "name": "Clinton County"
+        },
+        {
+          "zoneId": "crawford",
+          "name": "Crawford County"
+        },
+        {
+          "zoneId": "dallas",
+          "name": "Dallas County"
+        },
+        {
+          "zoneId": "davis",
+          "name": "Davis County"
+        },
+        {
+          "zoneId": "decatur",
+          "name": "Decatur County"
+        },
+        {
+          "zoneId": "delaware",
+          "name": "Delaware County"
+        },
+        {
+          "zoneId": "des-moines",
+          "name": "Des Moines County"
+        },
+        {
+          "zoneId": "dickinson",
+          "name": "Dickinson County"
+        },
+        {
+          "zoneId": "dubuque",
+          "name": "Dubuque County"
+        },
+        {
+          "zoneId": "emmet",
+          "name": "Emmet County"
+        },
+        {
+          "zoneId": "fayette",
+          "name": "Fayette County"
+        },
+        {
+          "zoneId": "floyd",
+          "name": "Floyd County"
+        },
+        {
+          "zoneId": "franklin",
+          "name": "Franklin County"
+        },
+        {
+          "zoneId": "fremont",
+          "name": "Fremont County"
+        },
+        {
+          "zoneId": "greene",
+          "name": "Greene County"
+        },
+        {
+          "zoneId": "grundy",
+          "name": "Grundy County"
+        },
+        {
+          "zoneId": "guthrie",
+          "name": "Guthrie County"
+        },
+        {
+          "zoneId": "hamilton",
+          "name": "Hamilton County"
+        },
+        {
+          "zoneId": "hancock",
+          "name": "Hancock County"
+        },
+        {
+          "zoneId": "hardin",
+          "name": "Hardin County"
+        },
+        {
+          "zoneId": "harrison",
+          "name": "Harrison County"
+        },
+        {
+          "zoneId": "henry",
+          "name": "Henry County"
+        },
+        {
+          "zoneId": "howard",
+          "name": "Howard County"
+        },
+        {
+          "zoneId": "humboldt",
+          "name": "Humboldt County"
+        },
+        {
+          "zoneId": "ida",
+          "name": "Ida County"
+        },
+        {
+          "zoneId": "iowa",
+          "name": "Iowa County"
+        },
+        {
+          "zoneId": "jackson",
+          "name": "Jackson County"
+        },
+        {
+          "zoneId": "jasper",
+          "name": "Jasper County"
+        },
+        {
+          "zoneId": "jefferson",
+          "name": "Jefferson County"
+        },
+        {
+          "zoneId": "johnson",
+          "name": "Johnson County"
+        },
+        {
+          "zoneId": "jones",
+          "name": "Jones County"
+        },
+        {
+          "zoneId": "keokuk",
+          "name": "Keokuk County"
+        },
+        {
+          "zoneId": "kossuth",
+          "name": "Kossuth County"
+        },
+        {
+          "zoneId": "lee",
+          "name": "Lee County"
+        },
+        {
+          "zoneId": "linn",
+          "name": "Linn County"
+        },
+        {
+          "zoneId": "louisa",
+          "name": "Louisa County"
+        },
+        {
+          "zoneId": "lucas",
+          "name": "Lucas County"
+        },
+        {
+          "zoneId": "lyon",
+          "name": "Lyon County"
+        },
+        {
+          "zoneId": "madison",
+          "name": "Madison County"
+        },
+        {
+          "zoneId": "mahaska",
+          "name": "Mahaska County"
+        },
+        {
+          "zoneId": "marion",
+          "name": "Marion County"
+        },
+        {
+          "zoneId": "marshall",
+          "name": "Marshall County"
+        },
+        {
+          "zoneId": "mills",
+          "name": "Mills County"
+        },
+        {
+          "zoneId": "mitchell",
+          "name": "Mitchell County"
+        },
+        {
+          "zoneId": "monona",
+          "name": "Monona County"
+        },
+        {
+          "zoneId": "monroe",
+          "name": "Monroe County"
+        },
+        {
+          "zoneId": "montgomery",
+          "name": "Montgomery County"
+        },
+        {
+          "zoneId": "muscatine",
+          "name": "Muscatine County"
+        },
+        {
+          "zoneId": "obrien",
+          "name": "O'Brien County"
+        },
+        {
+          "zoneId": "osceola",
+          "name": "Osceola County"
+        },
+        {
+          "zoneId": "page",
+          "name": "Page County"
+        },
+        {
+          "zoneId": "palo-alto",
+          "name": "Palo Alto County"
+        },
+        {
+          "zoneId": "plymouth",
+          "name": "Plymouth County"
+        },
+        {
+          "zoneId": "pocahontas",
+          "name": "Pocahontas County"
+        },
+        {
+          "zoneId": "polk",
+          "name": "Polk County"
+        },
+        {
+          "zoneId": "pottawattamie",
+          "name": "Pottawattamie County"
+        },
+        {
+          "zoneId": "poweshiek",
+          "name": "Poweshiek County"
+        },
+        {
+          "zoneId": "ringgold",
+          "name": "Ringgold County"
+        },
+        {
+          "zoneId": "sac",
+          "name": "Sac County"
+        },
+        {
+          "zoneId": "scott",
+          "name": "Scott County"
+        },
+        {
+          "zoneId": "shelby",
+          "name": "Shelby County"
+        },
+        {
+          "zoneId": "sioux",
+          "name": "Sioux County"
+        },
+        {
+          "zoneId": "story",
+          "name": "Story County"
+        },
+        {
+          "zoneId": "tama",
+          "name": "Tama County"
+        },
+        {
+          "zoneId": "taylor",
+          "name": "Taylor County"
+        },
+        {
+          "zoneId": "union",
+          "name": "Union County"
+        },
+        {
+          "zoneId": "van-buren",
+          "name": "Van Buren County"
+        },
+        {
+          "zoneId": "wapello",
+          "name": "Wapello County"
+        },
+        {
+          "zoneId": "warren",
+          "name": "Warren County"
+        },
+        {
+          "zoneId": "washington",
+          "name": "Washington County"
+        },
+        {
+          "zoneId": "wayne",
+          "name": "Wayne County"
+        },
+        {
+          "zoneId": "webster",
+          "name": "Webster County"
+        },
+        {
+          "zoneId": "winnebago",
+          "name": "Winnebago County"
+        },
+        {
+          "zoneId": "winneshiek",
+          "name": "Winneshiek County"
+        },
+        {
+          "zoneId": "woodbury",
+          "name": "Woodbury County"
+        },
+        {
+          "zoneId": "worth",
+          "name": "Worth County"
+        },
+        {
+          "zoneId": "wright",
+          "name": "Wright County"
+        }
+      ]
+    },
+    {
+      "layer": "refuges",
+      "nameZh": "野生动物和水禽保护区（Wildlife and Waterfowl Refuges，开放季节见规定）",
+      "file": "refuges.geojson",
+      "source": {
+        "label": "Iowa DNR GIS (ArcGIS Online): Atlas_Web_Application, layer 1 \"Wildlife Refuges (Check for Season)\"",
+        "url": "https://services2.arcgis.com/r6iFVcMJeA4kB4GC/arcgis/rest/services/Atlas_Web_Application/FeatureServer/1",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Iowa DNR, Iowa Hunting, Trapping & Migratory Game Bird Regulations 2026-2027: \"Wildlife Refuges\" and \"Waterfowl Refuges\" lists, p. 19",
+          "url": "https://www.iowadnr.gov/media/1700/download?inline",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "allen-green-refuge",
+          "name": "Allen Green Refuge – wildlife refuge (Des Moines County)"
+        },
+        {
+          "zoneId": "bays-branch",
+          "name": "Bays Branch – waterfowl refuge (Guthrie County)"
+        },
+        {
+          "zoneId": "big-marsh",
+          "name": "Big Marsh – waterfowl refuge (Butler County)"
+        },
+        {
+          "zoneId": "colyn-area",
+          "name": "Colyn Area – wildlife refuge (Lucas County)"
+        },
+        {
+          "zoneId": "cory-marsh",
+          "name": "Cory Marsh – refuge in DNR's refuge layer (Dickinson County; not in the 2026-27 book's refuge lists)"
+        },
+        {
+          "zoneId": "crystal-hills",
+          "name": "Crystal Hills – wildlife refuge (Hancock County)"
+        },
+        {
+          "zoneId": "dunbar-slough",
+          "name": "Dunbar Slough – waterfowl refuge (Greene County)"
+        },
+        {
+          "zoneId": "eagle-flats",
+          "name": "Eagle Flats – waterfowl refuge (Hancock County)"
+        },
+        {
+          "zoneId": "eagle-lake",
+          "name": "Eagle Lake – waterfowl refuge (Hancock County)"
+        },
+        {
+          "zoneId": "elk-creek-marsh",
+          "name": "Elk Creek Marsh – waterfowl refuge (Worth County)"
+        },
+        {
+          "zoneId": "five-island-lake",
+          "name": "Five Island Lake – wildlife refuge (Palo Alto County)"
+        },
+        {
+          "zoneId": "forney-lake",
+          "name": "Forney Lake – waterfowl refuge (Fremont County)"
+        },
+        {
+          "zoneId": "gladys-black-eagle-refuge",
+          "name": "Gladys Black Eagle Refuge – wildlife refuge (Marion County)"
+        },
+        {
+          "zoneId": "green-island-area",
+          "name": "Green Island Area – waterfowl refuge (Jackson County)"
+        },
+        {
+          "zoneId": "green-valley-lake",
+          "name": "Green Valley Lake – wildlife refuge (Union County)"
+        },
+        {
+          "zoneId": "hawkeye-wildlife-area",
+          "name": "Hawkeye Wildlife Area – waterfowl refuge (Johnson County)"
+        },
+        {
+          "zoneId": "ingham-lake",
+          "name": "Ingham Lake – wildlife refuge (Emmet County)"
+        },
+        {
+          "zoneId": "jemmerson-slough-complex",
+          "name": "Jemmerson Slough Complex – waterfowl refuge (Dickinson County)"
+        },
+        {
+          "zoneId": "lake-icaria",
+          "name": "Lake Icaria – waterfowl refuge (Adams County)"
+        },
+        {
+          "zoneId": "lower-gar-lake-complex",
+          "name": "Lower Gar Lake Complex – wildlife refuge in DNR's refuge layer (Dickinson County; not in the 2026-27 book's refuge lists)"
+        },
+        {
+          "zoneId": "mccausland",
+          "name": "McCausland – waterfowl refuge (Scott County)"
+        },
+        {
+          "zoneId": "muskrat-slough",
+          "name": "Muskrat Slough – waterfowl refuge (Jones County)"
+        },
+        {
+          "zoneId": "otter-creek-marsh",
+          "name": "Otter Creek Marsh – waterfowl refuge (Tama County)"
+        },
+        {
+          "zoneId": "polk-city-refuge",
+          "name": "Polk City Refuge – wildlife refuge (Polk County)"
+        },
+        {
+          "zoneId": "pool-slough-wildlife-area",
+          "name": "Pool Slough Wildlife Area – waterfowl refuge (Allamakee County)"
+        },
+        {
+          "zoneId": "princeton-area",
+          "name": "Princeton Area – waterfowl refuge (Scott County)"
+        },
+        {
+          "zoneId": "rathbun-area",
+          "name": "Rathbun Area – waterfowl refuge (Appanoose, Lucas, Wayne counties): Bridgeview Refuge and Coffey Marsh Refuge"
+        },
+        {
+          "zoneId": "red-haw-wildlife-area",
+          "name": "Red Haw Wildlife Area – refuge in DNR's refuge layer (Lucas County; not in the 2026-27 book's refuge lists)"
+        },
+        {
+          "zoneId": "red-rock-area",
+          "name": "Red Rock Area – waterfowl refuge (Marion, Polk, Warren counties): Percy Refuge and Swan Refuge"
+        },
+        {
+          "zoneId": "rice-lake-area",
+          "name": "Rice Lake Area – waterfowl refuge (Winnebago County)"
+        },
+        {
+          "zoneId": "riverton-area",
+          "name": "Riverton Area – waterfowl refuge (Fremont County)"
+        },
+        {
+          "zoneId": "round-lake",
+          "name": "Round Lake – waterfowl refuge (Clay County)"
+        },
+        {
+          "zoneId": "sedan-bottoms",
+          "name": "Sedan Bottoms – waterfowl refuge (Appanoose County)"
+        },
+        {
+          "zoneId": "smith-area",
+          "name": "Smith Area – wildlife refuge (Pottawattamie County)"
+        },
+        {
+          "zoneId": "snyder-bend-lake",
+          "name": "Snyder Bend Lake – waterfowl refuge (Woodbury County)"
+        },
+        {
+          "zoneId": "south-twin-lake",
+          "name": "South Twin Lake – wildlife refuge (Calhoun County)"
+        },
+        {
+          "zoneId": "sweet-marsh",
+          "name": "Sweet Marsh – waterfowl refuge (Bremer County)"
+        },
+        {
+          "zoneId": "union-hills",
+          "name": "Union Hills – waterfowl refuge (Cerro Gordo County)"
+        },
+        {
+          "zoneId": "ventura-marsh",
+          "name": "Ventura Marsh – wildlife refuge (Cerro Gordo County)"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "henderson",
+          "reason": "Henderson (Dickinson County, wildlife refuge in the 2026-27 book's list, p. 19): no polygon in DNR's refuge layer - not drawn"
+        },
+        {
+          "zoneId": "chichaqua-area",
+          "reason": "Chichaqua Area (Polk County, waterfowl refuge in the 2026-27 book's list, p. 19): no polygon in DNR's refuge layer - not drawn"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "metro-canada-goose-zones",
+      "nameZh": "都市加拿大雁区（Metro Canada Goose Zones：九月加拿大雁特别季）",
+      "source": {
+        "label": "Iowa DNR, Iowa Hunting, Trapping & Migratory Game Bird Regulations 2026-2027: \"Metro Canada Goose Seasons\" (\"Only in designated areas around Des Moines, Cedar Rapids/Iowa City and Cedar Falls/Waterloo\"), p. 10 and 22",
+        "url": "https://www.iowadnr.gov/media/1700/download?inline",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Iowa DNR, Waterfowl hunting (metro Canada goose zone maps, waterfowl hunting map book)",
+          "url": "https://www.iowadnr.gov/waterfowl",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "des-moines",
+          "reason": "Des Moines metro Canada goose zone: DNR publishes the zone boundaries only as map images (waterfowl hunting map book); no open GIS layer or boundary text found - not drawn"
+        },
+        {
+          "zoneId": "cedar-rapids-iowa-city",
+          "reason": "Cedar Rapids-Iowa City metro Canada goose zone: DNR publishes the zone boundaries only as map images (waterfowl hunting map book); no open GIS layer or boundary text found - not drawn"
+        },
+        {
+          "zoneId": "waterloo-cedar-falls",
+          "reason": "Waterloo-Cedar Falls metro Canada goose zone: DNR publishes the zone boundaries only as map images (waterfowl hunting map book); no open GIS layer or boundary text found - not drawn"
+        }
+      ]
+    },
+    {
+      "layer": "public-hunting-areas",
+      "nameZh": "公共狩猎地（DNR、县保护委员会、联邦管理的狩猎地和 IHAP 开放地块）",
+      "source": {
+        "label": "Iowa DNR GIS (ArcGIS Online): Atlas_Web_Application, layer 2 \"Public Hunting Areas\" (1,850 polygons)",
+        "url": "https://services2.arcgis.com/r6iFVcMJeA4kB4GC/arcgis/rest/services/Atlas_Web_Application/FeatureServer/2",
+        "accessed": "2026-12-20"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "not built: 1,850 polygons (157,000 points) and no Iowa hunt is zoned by a single public area; DNR's Hunting Atlas is the place to look them up - not drawn"
+        }
+      ]
+    },
+    {
+      "layer": "deer-management-zones",
+      "nameZh": "鹿种群管理区特别狩猎（Deer Population Management Zone Hunts）",
+      "source": {
+        "label": "Iowa DNR, Deer management hunts (listed online; book p. 39)",
+        "url": "https://www.iowadnr.gov/things-do/hunting-trapping/types-hunting-trapping/deer-hunting/deer-management-hunts",
+        "accessed": "2026-12-20"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "hunts listed on a DNR web page (parks, refuges, cities); no zone layer built - not drawn"
+        }
+      ]
+    }
+  ]
+}

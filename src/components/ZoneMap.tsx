@@ -1,6 +1,6 @@
 import L, { type LeafletMouseEvent, type PathOptions } from 'leaflet';
 import 'leaflet/dist/leaflet.css';
-import { useEffect, useMemo } from 'react';
+import { type RefObject, useEffect, useMemo, useRef } from 'react';
 import { GeoJSON, LayersControl, MapContainer, Marker, Popup, TileLayer, useMap } from 'react-leaflet';
 import { Link } from 'react-router';
 import type { Feature, FeatureCollection, Geometry } from 'geojson';
@@ -50,9 +50,28 @@ interface Props {
   highlightId?: string; // drawn larger and on top
 }
 
+/**
+ * Layers are merged into one collection, so a later layer (e.g. counties) can cover the
+ * selected zone; restyling doesn't reorder paths, so raise it explicitly. Lives inside
+ * MapContainer (which mounts its children a render late), after the GeoJSON and keyed like
+ * it, so it runs after every (re-)add of the layer.
+ */
+function RaiseSelected({ geo, selected }: { geo: RefObject<L.GeoJSON | null>; selected?: string }) {
+  useEffect(() => {
+    if (!selected) return;
+    geo.current?.eachLayer((l) => {
+      const f = (l as L.Layer & { feature?: Feature<Geometry, ZoneProps> }).feature;
+      if (f?.properties.zoneId === selected) (l as L.Path).bringToFront();
+    });
+  }, [geo, selected]);
+  return null;
+}
+
 export function ZoneMap({ center, zoom, zones, scoreByZone, activeZones, selectedZone, onSelectZone, businesses, highlightId }: Props) {
   // GeoJSON data is immutable in react-leaflet: remount when the layer changes.
   const layerKey = useMemo(() => (zones ? zones.features.map((f) => f.properties.zoneId).join('|') : 'none'), [zones]);
+
+  const geoRef = useRef<L.GeoJSON | null>(null);
 
   const style = (f?: Feature<Geometry, ZoneProps>): PathOptions => {
     const id = f?.properties.zoneId ?? '';
@@ -90,6 +109,7 @@ export function ZoneMap({ center, zoom, zones, scoreByZone, activeZones, selecte
       {zones && (
         <GeoJSON
           key={layerKey}
+          ref={geoRef}
           data={zones}
           style={style as L.StyleFunction}
           eventHandlers={{
@@ -124,6 +144,7 @@ export function ZoneMap({ center, zoom, zones, scoreByZone, activeZones, selecte
           </Popup>
         </Marker>
       ))}
+      <RaiseSelected key={layerKey} geo={geoRef} selected={selectedZone} />
       <FitTo data={zones} selected={selectedZone} />
     </MapContainer>
   );

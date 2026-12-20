@@ -34,6 +34,7 @@ export function LotteryPanel({ hunt, residency }: Props) {
   // Also weighted draws with no per-point table (Oklahoma, Washington): only the yearly average per application is known.
   if (series.some((x) => x.preferenceShare !== undefined || x.byPoints?.length || (x.weighting && x.weighting !== 'points'))) return null;
   const weighted = series.some((x) => x.weighting === 'points');
+  const pref = series.some((x) => x.pointsUnpublished);
   const rows = series
     .map((d) => ({ d, r: rateOf(d) }))
     .filter((x): x is { d: DrawStats; r: number } => x.r !== undefined)
@@ -70,7 +71,7 @@ export function LotteryPanel({ hunt, residency }: Props) {
         {cur.d.year} 年{who}申请 {num(cur.d.applicants)} {weighted ? "份" : "人"}
         {cur.d.drawn !== undefined ? `，抽中 ${num(cur.d.drawn)} 人` : ''}，中签率 <b>{fmt(cur.r)}</b>
         {first.d.year < cur.d.year ? `（${first.d.year} 年 ${fmt(first.r)}）` : ''}。
-        {weighted ? '按积分加权（没中的人每年多一次机会），没有公布各积分档数据，这是每份申请的平均中签率' : '纯抽签、不攒分'}；按近 {recent.length} 年平均 {fmt(p)} 每年都申请{weighted ? '（不计积分增加的好处）' : ''}：3 年内至少抽中一次{' '}
+        {weighted ? '按积分加权（没中的人每年多一次机会），没有公布各积分档数据，这是每份申请的平均中签率' : pref ? '偏好积分抽签（分高先中），没有公布各积分档数据，这是所有申请人的平均中签率' : '纯抽签、不攒分'}；按近 {recent.length} 年平均 {fmt(p)} 每年都申请{weighted || pref ? '（不计积分增加的好处）' : ''}：3 年内至少抽中一次{' '}
         <b>{pct(within(3), 0)}</b> · 5 年内 <b>{pct(within(5), 0)}</b> · 10 年内 <b>{pct(within(10), 0)}</b>
       </p>
 

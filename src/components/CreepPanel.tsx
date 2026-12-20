@@ -36,12 +36,15 @@ const STATIC_FIT: Record<string, { src: string; resident: number[]; nonresident:
  * fitted: the field is held fixed instead. MN bear: 2016–2025 DNR minimum levels drawn, 15 BMUs, origins 2018–2024 —
  * static cutoff error 0.20 / 0.34 / 0.50 points 1 / 2 / 3 drawings ahead (bias −0.1 / −0.2 / −0.4: cutoffs creep up),
  * the pool's cutoff drift 0.30 / 0.46 / 0.58. The flow model (one per-level year pair) projects falling cutoffs.
+ * IA: one published year (2026), no backtest possible.
  */
 const STATIC_NOTE: Record<string, (h: Hunt) => string> = {
   MN: (h) =>
     h.pointPool === 'bear'
       ? '回测（2016–2025 年 DNR 黑熊状况报告，15 个配额区的最低中签级）：1 年后分数线平均差约 0.2 分，3 年后约 0.5 分（多数区分数线在慢慢涨，模型略偏乐观），比按历年分数线趋势外推（0.3 / 0.6 分）准。“申请人流动”模型不适用：熊积分全州通用、可以随时换区，另有 5,000 多人只攒分（Area 99），按单个配额区拟合会得出分数线逐年下降，和 2016–2025 年普遍上升相反。'
       : '鹿抽签只有 2024–2025 两年分档数据，没法回测；积分全州通用、可以随时换 DPA，按单个区拟合申请人流动不可靠，所以按今年的申请人分布不变来算。',
+  IA: () =>
+    'DNR 只公布了 2026 年一年的分档结果，没法回测；积分全州通用（各区、枪猎和弓猎共用一个积分），可以随时换区。只买分不申请的人不在 DNR 的统计里，他们以后申请时会把分数线推高，所以这个预测偏乐观。',
 };
 
 function modelFor(h: Hunt, hist: History, residency: Residency, pool: Hunt[]): Forecast | undefined {

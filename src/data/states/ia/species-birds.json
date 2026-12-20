@@ -1,0 +1,773 @@
+[
+  {
+    "speciesId": "ducks",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "鸭类（含秋沙鸭）分北、中、南三区，每区两段，2026 年北区 10 月 3 日开季、南区到 12 月 22 日；九月小水鸭 9 月 5–13 日全州。每日 6 只（绿头鸭 4 只含母 2 只、林鸳鸯 3、针尾鸭 3、红头潜鸭 2、北美黑鸭 2、帆背潜鸭 2，斑背潜鸭头 15 天 1 只、之后 2 只），秋沙鸭另 5 只。要狩猎执照 + 栖息地费 + 候鸟费 + 联邦印花 + HIP，只能用无毒弹；**非居民不受 2027 年小型猎物两段 7 天限制**。USFWS 估计 2023 年艾奥瓦打了约 14.3 万只鸭，约 11,200 名活跃成年猎人。",
+    "seasonsZh": "2026 年：\n- **九月小水鸭**：9 月 5–13 日，全州（只限蓝翅、绿翅、肉桂色小水鸭，日出到日落）\n- **青少年水禽日**（只限 15 岁以下居民）：北区 9 月 26–27 日、中区 10 月 3–4 日、南区 10 月 10–11 日\n- **北区**：10 月 3–9 日、10 月 17 日–12 月 8 日\n- **中区**：10 月 10–16 日、10 月 24 日–12 月 15 日\n- **南区**：10 月 17–23 日、10 月 31 日–12 月 22 日",
+    "bagLimitZh": "- 每日 6 只：绿头鸭 4 只（母鸭最多 2 只）、林鸳鸯 3、针尾鸭 3、红头潜鸭 2、北美黑鸭 2、帆背潜鸭 2；斑背潜鸭头 15 天 1 只、之后 2 只（北区 10 月 19 日、中区 10 月 26 日、南区 11 月 2 日起 2 只）\n- 九月小水鸭每日 6 只\n- 秋沙鸭每日 5 只（棕胁秋沙鸭最多 2 只）\n- 持有限额为每日限额的 3 倍",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照 + 栖息地费（Hunting / Habitat）",
+        "nameEn": "Hunting License + Wildlife Habitat Fee",
+        "residentFee": 36.5,
+        "nonresidentFee": 151,
+        "noteZh": "16 岁以上打猎物（毛皮动物除外）都要**狩猎执照**，并交**野生动物栖息地费**（居民 16–64 岁、非居民 16 岁以上）。非居民：狩猎执照 $137 + 栖息地费 $15.50，合买 $151；16–17 岁狩猎执照 $33.50（含栖息地费 $47）；**2027 年 1 月 1 日起开卖，2028 年 1 月 10 日到期**。居民：$23 + $15.50，合买 $36.50（65 岁以上只要 $23 狩猎执照，或 $64 终身执照；3 年含栖息地费 $105.75），2026 年 12 月 15 日起卖 2027 年执照。16 岁以下在持证成年人直接监督下不用狩猎执照和栖息地费（打鹿、火鸡仍要鹿 / 火鸡执照）。**2027 年起非居民年度狩猎执照打雉鸡、鹑、山鹑、榛鸡、鸽、兔、松鼠只限买时选定的两段 7 天**（见规则）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "艾奥瓦候鸟费（Migratory Game Bird Fee）",
+        "nameEn": "Iowa Migratory Game Bird Fee",
+        "residentFee": 12.5,
+        "nonresidentFee": 12.5,
+        "noteZh": "16 岁以上打雁、黑雁、鸭、沙锥、秧鸡、丘鹬、黑水鸡、骨顶都要交（「The fee must be paid even if a Hunting License is not required」）；**打鸽、乌鸦不用**。规则手册居民和非居民都印 $12.50（= 法规 $10.50 + 手续费），DNR 非居民执照页写 $12.00。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 31,
+        "nonresidentFee": 31,
+        "noteZh": "16 岁以上打水禽（鸭、雁）要随身带并在印花上签名（「The Stamp is required even if a Hunting License is not required」）；电子印花整季有效，实体印花之后寄到。$31 是艾奥瓦规则手册印的价格。春季光雁保护行动不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Registration",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "所有持证打候鸟（鸽、鸭、雁、骨顶、丘鹬、秧鸡、沙锥）的猎人每年都要登记，免费：用 Go Outdoors Iowa App 或 DNR 水禽网页的链接；把确认号写在执照上、打印或截屏备查。不用狩猎执照的青少年不用登记。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "Iowa DNR 2026-2027 Iowa Hunting, Trapping & Migratory Game Bird Regulations（狩猎、诱捕和候鸟规则手册：执照价格、季节、限额、土地和武器规则）",
+        "url": "https://www.iowadnr.gov/media/1700/download?inline",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Iowa DNR 2023-2024 Waterfowl Program Report（含 USFWS 艾奥瓦鸭雁收获和活跃猎人估计）",
+        "url": "https://www.iowadnr.gov/media/1734/download?inline",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-coot",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "美洲骨顶和鸭同区同季（北区 10 月 3–9 日、10 月 17 日–12 月 8 日；中区、南区各晚一周），每日 15 只。要狩猎执照 + 栖息地费 + 候鸟费 + HIP，只能用无毒弹。",
+    "seasonsZh": "2026 年：\n- **北区**：10 月 3–9 日、10 月 17 日–12 月 8 日\n- **中区**：10 月 10–16 日、10 月 24 日–12 月 15 日\n- **南区**：10 月 17–23 日、10 月 31 日–12 月 22 日",
+    "bagLimitZh": "- 每日 15 只，持有 45 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照 + 栖息地费（Hunting / Habitat）",
+        "nameEn": "Hunting License + Wildlife Habitat Fee",
+        "residentFee": 36.5,
+        "nonresidentFee": 151,
+        "noteZh": "16 岁以上打猎物（毛皮动物除外）都要**狩猎执照**，并交**野生动物栖息地费**（居民 16–64 岁、非居民 16 岁以上）。非居民：狩猎执照 $137 + 栖息地费 $15.50，合买 $151；16–17 岁狩猎执照 $33.50（含栖息地费 $47）；**2027 年 1 月 1 日起开卖，2028 年 1 月 10 日到期**。居民：$23 + $15.50，合买 $36.50（65 岁以上只要 $23 狩猎执照，或 $64 终身执照；3 年含栖息地费 $105.75），2026 年 12 月 15 日起卖 2027 年执照。16 岁以下在持证成年人直接监督下不用狩猎执照和栖息地费（打鹿、火鸡仍要鹿 / 火鸡执照）。**2027 年起非居民年度狩猎执照打雉鸡、鹑、山鹑、榛鸡、鸽、兔、松鼠只限买时选定的两段 7 天**（见规则）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "艾奥瓦候鸟费（Migratory Game Bird Fee）",
+        "nameEn": "Iowa Migratory Game Bird Fee",
+        "residentFee": 12.5,
+        "nonresidentFee": 12.5,
+        "noteZh": "16 岁以上打雁、黑雁、鸭、沙锥、秧鸡、丘鹬、黑水鸡、骨顶都要交（「The fee must be paid even if a Hunting License is not required」）；**打鸽、乌鸦不用**。规则手册居民和非居民都印 $12.50（= 法规 $10.50 + 手续费），DNR 非居民执照页写 $12.00。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Registration",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "所有持证打候鸟（鸽、鸭、雁、骨顶、丘鹬、秧鸡、沙锥）的猎人每年都要登记，免费：用 Go Outdoors Iowa App 或 DNR 水禽网页的链接；把确认号写在执照上、打印或截屏备查。不用狩猎执照的青少年不用登记。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "Iowa DNR 2026-2027 Iowa Hunting, Trapping & Migratory Game Bird Regulations（狩猎、诱捕和候鸟规则手册：执照价格、季节、限额、土地和武器规则）",
+        "url": "https://www.iowadnr.gov/media/1700/download?inline",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "geese",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "雁分北、中、南三区，每区三段：2026 年北区 9 月 26 日开季，南区到 2027 年 1 月 23 日；暗色雁（加拿大雁、白额雁、黑雁等）每日合计 5 只，其中加拿大雁首段最多 2 只、之后 3 只；光雁（雪雁、细嘴雁）20 只。城市周边另有 9 月加拿大雁季；9 个加拿大雁禁猎区只禁打加拿大雁。光雁保护行动 2027 年 1 月 24 日–5 月 1 日。要狩猎执照 + 栖息地费 + 候鸟费 + 联邦印花 + HIP，只能用无毒弹。USFWS 估计 2023 年艾奥瓦打了约 5.9 万只加拿大雁。",
+    "seasonsZh": "2026–27 年（暗色雁和光雁同季）：\n- **北区**：9 月 26 日–10 月 11 日、10 月 17 日–12 月 8 日、12 月 12 日–2027 年 1 月 9 日\n- **中区**：10 月 3–18 日、10 月 24 日–12 月 15 日、12 月 19 日–2027 年 1 月 16 日\n- **南区**：10 月 10–25 日、10 月 31 日–12 月 22 日、12 月 26 日–2027 年 1 月 23 日\n- **城市加拿大雁季**：9 月 12–20 日（得梅因、Cedar Rapids / Iowa City、Cedar Falls / Waterloo 周边，每日 5 只）",
+    "bagLimitZh": "- 暗色雁每日合计 5 只：加拿大雁首段最多 2 只，第二段起最多 3 只\n- 光雁（雪雁含蓝色型、细嘴雁）每日 20 只\n- 持有限额为每日限额的 3 倍（光雁不限持有）",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照 + 栖息地费（Hunting / Habitat）",
+        "nameEn": "Hunting License + Wildlife Habitat Fee",
+        "residentFee": 36.5,
+        "nonresidentFee": 151,
+        "noteZh": "16 岁以上打猎物（毛皮动物除外）都要**狩猎执照**，并交**野生动物栖息地费**（居民 16–64 岁、非居民 16 岁以上）。非居民：狩猎执照 $137 + 栖息地费 $15.50，合买 $151；16–17 岁狩猎执照 $33.50（含栖息地费 $47）；**2027 年 1 月 1 日起开卖，2028 年 1 月 10 日到期**。居民：$23 + $15.50，合买 $36.50（65 岁以上只要 $23 狩猎执照，或 $64 终身执照；3 年含栖息地费 $105.75），2026 年 12 月 15 日起卖 2027 年执照。16 岁以下在持证成年人直接监督下不用狩猎执照和栖息地费（打鹿、火鸡仍要鹿 / 火鸡执照）。**2027 年起非居民年度狩猎执照打雉鸡、鹑、山鹑、榛鸡、鸽、兔、松鼠只限买时选定的两段 7 天**（见规则）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "艾奥瓦候鸟费（Migratory Game Bird Fee）",
+        "nameEn": "Iowa Migratory Game Bird Fee",
+        "residentFee": 12.5,
+        "nonresidentFee": 12.5,
+        "noteZh": "16 岁以上打雁、黑雁、鸭、沙锥、秧鸡、丘鹬、黑水鸡、骨顶都要交（「The fee must be paid even if a Hunting License is not required」）；**打鸽、乌鸦不用**。规则手册居民和非居民都印 $12.50（= 法规 $10.50 + 手续费），DNR 非居民执照页写 $12.00。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 31,
+        "nonresidentFee": 31,
+        "noteZh": "16 岁以上打水禽（鸭、雁）要随身带并在印花上签名（「The Stamp is required even if a Hunting License is not required」）；电子印花整季有效，实体印花之后寄到。$31 是艾奥瓦规则手册印的价格。春季光雁保护行动不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Registration",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "所有持证打候鸟（鸽、鸭、雁、骨顶、丘鹬、秧鸡、沙锥）的猎人每年都要登记，免费：用 Go Outdoors Iowa App 或 DNR 水禽网页的链接；把确认号写在执照上、打印或截屏备查。不用狩猎执照的青少年不用登记。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "Iowa DNR 2026-2027 Iowa Hunting, Trapping & Migratory Game Bird Regulations（狩猎、诱捕和候鸟规则手册：执照价格、季节、限额、土地和武器规则）",
+        "url": "https://www.iowadnr.gov/media/1700/download?inline",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Iowa DNR 2023-2024 Waterfowl Program Report（含 USFWS 艾奥瓦鸭雁收获和活跃猎人估计）",
+        "url": "https://www.iowadnr.gov/media/1734/download?inline",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "brant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "黑雁在艾奥瓦很少见，算在暗色雁每日 5 只的合计限额里，季节同雁季（北 / 中 / 南区各三段）。执照要求同雁，只能用无毒弹。",
+    "seasonsZh": "- 同雁季（北区 9 月 26 日起，南区到 2027 年 1 月 23 日）",
+    "bagLimitZh": "- 和加拿大雁、白额雁等合计每日 5 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照 + 栖息地费（Hunting / Habitat）",
+        "nameEn": "Hunting License + Wildlife Habitat Fee",
+        "residentFee": 36.5,
+        "nonresidentFee": 151,
+        "noteZh": "16 岁以上打猎物（毛皮动物除外）都要**狩猎执照**，并交**野生动物栖息地费**（居民 16–64 岁、非居民 16 岁以上）。非居民：狩猎执照 $137 + 栖息地费 $15.50，合买 $151；16–17 岁狩猎执照 $33.50（含栖息地费 $47）；**2027 年 1 月 1 日起开卖，2028 年 1 月 10 日到期**。居民：$23 + $15.50，合买 $36.50（65 岁以上只要 $23 狩猎执照，或 $64 终身执照；3 年含栖息地费 $105.75），2026 年 12 月 15 日起卖 2027 年执照。16 岁以下在持证成年人直接监督下不用狩猎执照和栖息地费（打鹿、火鸡仍要鹿 / 火鸡执照）。**2027 年起非居民年度狩猎执照打雉鸡、鹑、山鹑、榛鸡、鸽、兔、松鼠只限买时选定的两段 7 天**（见规则）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "艾奥瓦候鸟费（Migratory Game Bird Fee）",
+        "nameEn": "Iowa Migratory Game Bird Fee",
+        "residentFee": 12.5,
+        "nonresidentFee": 12.5,
+        "noteZh": "16 岁以上打雁、黑雁、鸭、沙锥、秧鸡、丘鹬、黑水鸡、骨顶都要交（「The fee must be paid even if a Hunting License is not required」）；**打鸽、乌鸦不用**。规则手册居民和非居民都印 $12.50（= 法规 $10.50 + 手续费），DNR 非居民执照页写 $12.00。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 31,
+        "nonresidentFee": 31,
+        "noteZh": "16 岁以上打水禽（鸭、雁）要随身带并在印花上签名（「The Stamp is required even if a Hunting License is not required」）；电子印花整季有效，实体印花之后寄到。$31 是艾奥瓦规则手册印的价格。春季光雁保护行动不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Registration",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "所有持证打候鸟（鸽、鸭、雁、骨顶、丘鹬、秧鸡、沙锥）的猎人每年都要登记，免费：用 Go Outdoors Iowa App 或 DNR 水禽网页的链接；把确认号写在执照上、打印或截屏备查。不用狩猎执照的青少年不用登记。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "Iowa DNR 2026-2027 Iowa Hunting, Trapping & Migratory Game Bird Regulations（狩猎、诱捕和候鸟规则手册：执照价格、季节、限额、土地和武器规则）",
+        "url": "https://www.iowadnr.gov/media/1700/download?inline",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "snow-goose",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "雪雁（含蓝色型）秋季和雁同季，每日 20 只（和细嘴雁合计）、不限持有；**光雁保护行动 2027 年 1 月 24 日–5 月 1 日**只打光雁：要狩猎执照 + 栖息地费 + 候鸟费 + HIP，**不用联邦印花**，不限只数，可用电子叫声和不加塞的枪，射猎到日落后半小时。秋季要联邦印花，都只能用无毒弹。",
+    "seasonsZh": "2026–27 年：\n- **秋季**：同雁的北 / 中 / 南区（南区到 2027 年 1 月 23 日）\n- **光雁保护行动**：2027 年 1 月 24 日–5 月 1 日",
+    "bagLimitZh": "- 秋季和细嘴雁合计每日 20 只，不限持有\n- 保护行动期间不限只数",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照 + 栖息地费（Hunting / Habitat）",
+        "nameEn": "Hunting License + Wildlife Habitat Fee",
+        "residentFee": 36.5,
+        "nonresidentFee": 151,
+        "noteZh": "16 岁以上打猎物（毛皮动物除外）都要**狩猎执照**，并交**野生动物栖息地费**（居民 16–64 岁、非居民 16 岁以上）。非居民：狩猎执照 $137 + 栖息地费 $15.50，合买 $151；16–17 岁狩猎执照 $33.50（含栖息地费 $47）；**2027 年 1 月 1 日起开卖，2028 年 1 月 10 日到期**。居民：$23 + $15.50，合买 $36.50（65 岁以上只要 $23 狩猎执照，或 $64 终身执照；3 年含栖息地费 $105.75），2026 年 12 月 15 日起卖 2027 年执照。16 岁以下在持证成年人直接监督下不用狩猎执照和栖息地费（打鹿、火鸡仍要鹿 / 火鸡执照）。**2027 年起非居民年度狩猎执照打雉鸡、鹑、山鹑、榛鸡、鸽、兔、松鼠只限买时选定的两段 7 天**（见规则）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "艾奥瓦候鸟费（Migratory Game Bird Fee）",
+        "nameEn": "Iowa Migratory Game Bird Fee",
+        "residentFee": 12.5,
+        "nonresidentFee": 12.5,
+        "noteZh": "16 岁以上打雁、黑雁、鸭、沙锥、秧鸡、丘鹬、黑水鸡、骨顶都要交（「The fee must be paid even if a Hunting License is not required」）；**打鸽、乌鸦不用**。规则手册居民和非居民都印 $12.50（= 法规 $10.50 + 手续费），DNR 非居民执照页写 $12.00。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 31,
+        "nonresidentFee": 31,
+        "noteZh": "16 岁以上打水禽（鸭、雁）要随身带并在印花上签名（「The Stamp is required even if a Hunting License is not required」）；电子印花整季有效，实体印花之后寄到。$31 是艾奥瓦规则手册印的价格。春季光雁保护行动不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Registration",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "所有持证打候鸟（鸽、鸭、雁、骨顶、丘鹬、秧鸡、沙锥）的猎人每年都要登记，免费：用 Go Outdoors Iowa App 或 DNR 水禽网页的链接；把确认号写在执照上、打印或截屏备查。不用狩猎执照的青少年不用登记。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "Iowa DNR 2026-2027 Iowa Hunting, Trapping & Migratory Game Bird Regulations（狩猎、诱捕和候鸟规则手册：执照价格、季节、限额、土地和武器规则）",
+        "url": "https://www.iowadnr.gov/media/1700/download?inline",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Iowa DNR 2023-2024 Waterfowl Program Report（含 USFWS 艾奥瓦鸭雁收获和活跃猎人估计）",
+        "url": "https://www.iowadnr.gov/media/1734/download?inline",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "rosss-goose",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "细嘴雁和雪雁算一起：秋季每日合计 20 只、不限持有；2027 年 1 月 24 日–5 月 1 日光雁保护行动不用联邦印花、不限只数。",
+    "seasonsZh": "- 同雪雁（秋季各区雁季；光雁保护行动 2027 年 1 月 24 日–5 月 1 日）",
+    "bagLimitZh": "- 和雪雁合计每日 20 只（秋季）",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照 + 栖息地费（Hunting / Habitat）",
+        "nameEn": "Hunting License + Wildlife Habitat Fee",
+        "residentFee": 36.5,
+        "nonresidentFee": 151,
+        "noteZh": "16 岁以上打猎物（毛皮动物除外）都要**狩猎执照**，并交**野生动物栖息地费**（居民 16–64 岁、非居民 16 岁以上）。非居民：狩猎执照 $137 + 栖息地费 $15.50，合买 $151；16–17 岁狩猎执照 $33.50（含栖息地费 $47）；**2027 年 1 月 1 日起开卖，2028 年 1 月 10 日到期**。居民：$23 + $15.50，合买 $36.50（65 岁以上只要 $23 狩猎执照，或 $64 终身执照；3 年含栖息地费 $105.75），2026 年 12 月 15 日起卖 2027 年执照。16 岁以下在持证成年人直接监督下不用狩猎执照和栖息地费（打鹿、火鸡仍要鹿 / 火鸡执照）。**2027 年起非居民年度狩猎执照打雉鸡、鹑、山鹑、榛鸡、鸽、兔、松鼠只限买时选定的两段 7 天**（见规则）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "艾奥瓦候鸟费（Migratory Game Bird Fee）",
+        "nameEn": "Iowa Migratory Game Bird Fee",
+        "residentFee": 12.5,
+        "nonresidentFee": 12.5,
+        "noteZh": "16 岁以上打雁、黑雁、鸭、沙锥、秧鸡、丘鹬、黑水鸡、骨顶都要交（「The fee must be paid even if a Hunting License is not required」）；**打鸽、乌鸦不用**。规则手册居民和非居民都印 $12.50（= 法规 $10.50 + 手续费），DNR 非居民执照页写 $12.00。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 31,
+        "nonresidentFee": 31,
+        "noteZh": "16 岁以上打水禽（鸭、雁）要随身带并在印花上签名（「The Stamp is required even if a Hunting License is not required」）；电子印花整季有效，实体印花之后寄到。$31 是艾奥瓦规则手册印的价格。春季光雁保护行动不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Registration",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "所有持证打候鸟（鸽、鸭、雁、骨顶、丘鹬、秧鸡、沙锥）的猎人每年都要登记，免费：用 Go Outdoors Iowa App 或 DNR 水禽网页的链接；把确认号写在执照上、打印或截屏备查。不用狩猎执照的青少年不用登记。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "Iowa DNR 2026-2027 Iowa Hunting, Trapping & Migratory Game Bird Regulations（狩猎、诱捕和候鸟规则手册：执照价格、季节、限额、土地和武器规则）",
+        "url": "https://www.iowadnr.gov/media/1700/download?inline",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "mourning-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "哀鸽 2026 年 9 月 1 日–11 月 29 日全州，和灰斑鸠合计每日 15 只；要狩猎执照 + 栖息地费 + HIP（**不用候鸟费和印花**），枪要加塞（最多 3 发）。**非居民 2027 年起每张年度执照只能在买时选定的两段 7 天里打**，公共土地上雉鸡季头 7 天（2027 年 10 月 30 日–11 月 5 日）不能打。2024 年估计收获 142,992 只。",
+    "seasonsZh": "2026 年：\n- 9 月 1 日–11 月 29 日，全州",
+    "bagLimitZh": "- 和灰斑鸠合计每日 15 只，持有 45 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照 + 栖息地费（Hunting / Habitat）",
+        "nameEn": "Hunting License + Wildlife Habitat Fee",
+        "residentFee": 36.5,
+        "nonresidentFee": 151,
+        "noteZh": "16 岁以上打猎物（毛皮动物除外）都要**狩猎执照**，并交**野生动物栖息地费**（居民 16–64 岁、非居民 16 岁以上）。非居民：狩猎执照 $137 + 栖息地费 $15.50，合买 $151；16–17 岁狩猎执照 $33.50（含栖息地费 $47）；**2027 年 1 月 1 日起开卖，2028 年 1 月 10 日到期**。居民：$23 + $15.50，合买 $36.50（65 岁以上只要 $23 狩猎执照，或 $64 终身执照；3 年含栖息地费 $105.75），2026 年 12 月 15 日起卖 2027 年执照。16 岁以下在持证成年人直接监督下不用狩猎执照和栖息地费（打鹿、火鸡仍要鹿 / 火鸡执照）。**2027 年起非居民年度狩猎执照打雉鸡、鹑、山鹑、榛鸡、鸽、兔、松鼠只限买时选定的两段 7 天**（见规则）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Registration",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "所有持证打候鸟（鸽、鸭、雁、骨顶、丘鹬、秧鸡、沙锥）的猎人每年都要登记，免费：用 Go Outdoors Iowa App 或 DNR 水禽网页的链接；把确认号写在执照上、打印或截屏备查。不用狩猎执照的青少年不用登记。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Iowa DNR 2026-2027 Iowa Hunting, Trapping & Migratory Game Bird Regulations（狩猎、诱捕和候鸟规则手册：执照价格、季节、限额、土地和武器规则）",
+        "url": "https://www.iowadnr.gov/media/1700/download?inline",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Iowa DNR：Iowa Upland Game Population and Harvest Surveys（2025 年版：2024 年小型猎物调查的猎人数和收获，含非居民）",
+        "url": "https://www.iowadnr.gov/media/9848/download?inline",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Iowa Administrative Code 571—96 Small Game Hunting（96.10 非居民小型猎物：两段 7 天、公共土地居民专用期，ARC 0696D，2027 年 1 月 1 日生效）",
+        "url": "https://www.legis.iowa.gov/docs/iac/chapter/571.96.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "eurasian-collared-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "灰斑鸠和哀鸽同季（2026 年 9 月 1 日–11 月 29 日），算在每日 15 只的合计限额里；执照要求同哀鸽。**非居民 2027 年起每张年度执照只能在买时选定的两段 7 天里打**，公共土地上雉鸡季头 7 天（2027 年 10 月 30 日–11 月 5 日）不能打。",
+    "seasonsZh": "2026 年：\n- 9 月 1 日–11 月 29 日，全州",
+    "bagLimitZh": "- 和哀鸽合计每日 15 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照 + 栖息地费（Hunting / Habitat）",
+        "nameEn": "Hunting License + Wildlife Habitat Fee",
+        "residentFee": 36.5,
+        "nonresidentFee": 151,
+        "noteZh": "16 岁以上打猎物（毛皮动物除外）都要**狩猎执照**，并交**野生动物栖息地费**（居民 16–64 岁、非居民 16 岁以上）。非居民：狩猎执照 $137 + 栖息地费 $15.50，合买 $151；16–17 岁狩猎执照 $33.50（含栖息地费 $47）；**2027 年 1 月 1 日起开卖，2028 年 1 月 10 日到期**。居民：$23 + $15.50，合买 $36.50（65 岁以上只要 $23 狩猎执照，或 $64 终身执照；3 年含栖息地费 $105.75），2026 年 12 月 15 日起卖 2027 年执照。16 岁以下在持证成年人直接监督下不用狩猎执照和栖息地费（打鹿、火鸡仍要鹿 / 火鸡执照）。**2027 年起非居民年度狩猎执照打雉鸡、鹑、山鹑、榛鸡、鸽、兔、松鼠只限买时选定的两段 7 天**（见规则）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Registration",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "所有持证打候鸟（鸽、鸭、雁、骨顶、丘鹬、秧鸡、沙锥）的猎人每年都要登记，免费：用 Go Outdoors Iowa App 或 DNR 水禽网页的链接；把确认号写在执照上、打印或截屏备查。不用狩猎执照的青少年不用登记。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Iowa DNR 2026-2027 Iowa Hunting, Trapping & Migratory Game Bird Regulations（狩猎、诱捕和候鸟规则手册：执照价格、季节、限额、土地和武器规则）",
+        "url": "https://www.iowadnr.gov/media/1700/download?inline",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Iowa Administrative Code 571—96 Small Game Hunting（96.10 非居民小型猎物：两段 7 天、公共土地居民专用期，ARC 0696D，2027 年 1 月 1 日生效）",
+        "url": "https://www.legis.iowa.gov/docs/iac/chapter/571.96.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-woodcock",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "小丘鹬 2026 年 10 月 3 日–11 月 16 日全州，每日 3 只，日出到日落；要狩猎执照 + 栖息地费 + 候鸟费 + HIP。不在非居民两段 7 天的物种里。",
+    "seasonsZh": "2026 年：\n- 10 月 3 日–11 月 16 日，全州",
+    "bagLimitZh": "- 每日 3 只，持有 9 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照 + 栖息地费（Hunting / Habitat）",
+        "nameEn": "Hunting License + Wildlife Habitat Fee",
+        "residentFee": 36.5,
+        "nonresidentFee": 151,
+        "noteZh": "16 岁以上打猎物（毛皮动物除外）都要**狩猎执照**，并交**野生动物栖息地费**（居民 16–64 岁、非居民 16 岁以上）。非居民：狩猎执照 $137 + 栖息地费 $15.50，合买 $151；16–17 岁狩猎执照 $33.50（含栖息地费 $47）；**2027 年 1 月 1 日起开卖，2028 年 1 月 10 日到期**。居民：$23 + $15.50，合买 $36.50（65 岁以上只要 $23 狩猎执照，或 $64 终身执照；3 年含栖息地费 $105.75），2026 年 12 月 15 日起卖 2027 年执照。16 岁以下在持证成年人直接监督下不用狩猎执照和栖息地费（打鹿、火鸡仍要鹿 / 火鸡执照）。**2027 年起非居民年度狩猎执照打雉鸡、鹑、山鹑、榛鸡、鸽、兔、松鼠只限买时选定的两段 7 天**（见规则）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "艾奥瓦候鸟费（Migratory Game Bird Fee）",
+        "nameEn": "Iowa Migratory Game Bird Fee",
+        "residentFee": 12.5,
+        "nonresidentFee": 12.5,
+        "noteZh": "16 岁以上打雁、黑雁、鸭、沙锥、秧鸡、丘鹬、黑水鸡、骨顶都要交（「The fee must be paid even if a Hunting License is not required」）；**打鸽、乌鸦不用**。规则手册居民和非居民都印 $12.50（= 法规 $10.50 + 手续费），DNR 非居民执照页写 $12.00。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Registration",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "所有持证打候鸟（鸽、鸭、雁、骨顶、丘鹬、秧鸡、沙锥）的猎人每年都要登记，免费：用 Go Outdoors Iowa App 或 DNR 水禽网页的链接；把确认号写在执照上、打印或截屏备查。不用狩猎执照的青少年不用登记。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Iowa DNR 2026-2027 Iowa Hunting, Trapping & Migratory Game Bird Regulations（狩猎、诱捕和候鸟规则手册：执照价格、季节、限额、土地和武器规则）",
+        "url": "https://www.iowadnr.gov/media/1700/download?inline",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "wilsons-snipe",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "威氏沙锥 2026 年 9 月 5 日–11 月 30 日全州，每日 8 只；要狩猎执照 + 栖息地费 + 候鸟费 + HIP，只能用无毒弹。",
+    "seasonsZh": "2026 年：\n- 9 月 5 日–11 月 30 日，全州",
+    "bagLimitZh": "- 每日 8 只，持有 24 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照 + 栖息地费（Hunting / Habitat）",
+        "nameEn": "Hunting License + Wildlife Habitat Fee",
+        "residentFee": 36.5,
+        "nonresidentFee": 151,
+        "noteZh": "16 岁以上打猎物（毛皮动物除外）都要**狩猎执照**，并交**野生动物栖息地费**（居民 16–64 岁、非居民 16 岁以上）。非居民：狩猎执照 $137 + 栖息地费 $15.50，合买 $151；16–17 岁狩猎执照 $33.50（含栖息地费 $47）；**2027 年 1 月 1 日起开卖，2028 年 1 月 10 日到期**。居民：$23 + $15.50，合买 $36.50（65 岁以上只要 $23 狩猎执照，或 $64 终身执照；3 年含栖息地费 $105.75），2026 年 12 月 15 日起卖 2027 年执照。16 岁以下在持证成年人直接监督下不用狩猎执照和栖息地费（打鹿、火鸡仍要鹿 / 火鸡执照）。**2027 年起非居民年度狩猎执照打雉鸡、鹑、山鹑、榛鸡、鸽、兔、松鼠只限买时选定的两段 7 天**（见规则）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "艾奥瓦候鸟费（Migratory Game Bird Fee）",
+        "nameEn": "Iowa Migratory Game Bird Fee",
+        "residentFee": 12.5,
+        "nonresidentFee": 12.5,
+        "noteZh": "16 岁以上打雁、黑雁、鸭、沙锥、秧鸡、丘鹬、黑水鸡、骨顶都要交（「The fee must be paid even if a Hunting License is not required」）；**打鸽、乌鸦不用**。规则手册居民和非居民都印 $12.50（= 法规 $10.50 + 手续费），DNR 非居民执照页写 $12.00。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Registration",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "所有持证打候鸟（鸽、鸭、雁、骨顶、丘鹬、秧鸡、沙锥）的猎人每年都要登记，免费：用 Go Outdoors Iowa App 或 DNR 水禽网页的链接；把确认号写在执照上、打印或截屏备查。不用狩猎执照的青少年不用登记。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Iowa DNR 2026-2027 Iowa Hunting, Trapping & Migratory Game Bird Regulations（狩猎、诱捕和候鸟规则手册：执照价格、季节、限额、土地和武器规则）",
+        "url": "https://www.iowadnr.gov/media/1700/download?inline",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "rails",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "只有**黄脚秧鸡（sora）和弗吉尼亚秧鸡**可以打：2026 年 9 月 5 日–11 月 13 日全州，两种合计每日 12 只；要狩猎执照 + 栖息地费 + 候鸟费 + HIP，只能用无毒弹。",
+    "seasonsZh": "2026 年：\n- 9 月 5 日–11 月 13 日，全州",
+    "bagLimitZh": "- 黄脚秧鸡和弗吉尼亚秧鸡合计每日 12 只，持有 36 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照 + 栖息地费（Hunting / Habitat）",
+        "nameEn": "Hunting License + Wildlife Habitat Fee",
+        "residentFee": 36.5,
+        "nonresidentFee": 151,
+        "noteZh": "16 岁以上打猎物（毛皮动物除外）都要**狩猎执照**，并交**野生动物栖息地费**（居民 16–64 岁、非居民 16 岁以上）。非居民：狩猎执照 $137 + 栖息地费 $15.50，合买 $151；16–17 岁狩猎执照 $33.50（含栖息地费 $47）；**2027 年 1 月 1 日起开卖，2028 年 1 月 10 日到期**。居民：$23 + $15.50，合买 $36.50（65 岁以上只要 $23 狩猎执照，或 $64 终身执照；3 年含栖息地费 $105.75），2026 年 12 月 15 日起卖 2027 年执照。16 岁以下在持证成年人直接监督下不用狩猎执照和栖息地费（打鹿、火鸡仍要鹿 / 火鸡执照）。**2027 年起非居民年度狩猎执照打雉鸡、鹑、山鹑、榛鸡、鸽、兔、松鼠只限买时选定的两段 7 天**（见规则）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "艾奥瓦候鸟费（Migratory Game Bird Fee）",
+        "nameEn": "Iowa Migratory Game Bird Fee",
+        "residentFee": 12.5,
+        "nonresidentFee": 12.5,
+        "noteZh": "16 岁以上打雁、黑雁、鸭、沙锥、秧鸡、丘鹬、黑水鸡、骨顶都要交（「The fee must be paid even if a Hunting License is not required」）；**打鸽、乌鸦不用**。规则手册居民和非居民都印 $12.50（= 法规 $10.50 + 手续费），DNR 非居民执照页写 $12.00。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program Registration",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "所有持证打候鸟（鸽、鸭、雁、骨顶、丘鹬、秧鸡、沙锥）的猎人每年都要登记，免费：用 Go Outdoors Iowa App 或 DNR 水禽网页的链接；把确认号写在执照上、打印或截屏备查。不用狩猎执照的青少年不用登记。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Iowa DNR 2026-2027 Iowa Hunting, Trapping & Migratory Game Bird Regulations（狩猎、诱捕和候鸟规则手册：执照价格、季节、限额、土地和武器规则）",
+        "url": "https://www.iowadnr.gov/media/1700/download?inline",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-crow",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "短嘴鸦季节 2026 年 10 月 15 日–11 月 30 日和 2027 年 1 月 14 日–3 月 31 日，不限只数，射猎时间不限；要狩猎执照 + 栖息地费，**不用候鸟费和印花**。",
+    "seasonsZh": "2026–27 年：\n- 10 月 15 日–11 月 30 日\n- 2027 年 1 月 14 日–3 月 31 日",
+    "bagLimitZh": "- 不限只数",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照 + 栖息地费（Hunting / Habitat）",
+        "nameEn": "Hunting License + Wildlife Habitat Fee",
+        "residentFee": 36.5,
+        "nonresidentFee": 151,
+        "noteZh": "16 岁以上打猎物（毛皮动物除外）都要**狩猎执照**，并交**野生动物栖息地费**（居民 16–64 岁、非居民 16 岁以上）。非居民：狩猎执照 $137 + 栖息地费 $15.50，合买 $151；16–17 岁狩猎执照 $33.50（含栖息地费 $47）；**2027 年 1 月 1 日起开卖，2028 年 1 月 10 日到期**。居民：$23 + $15.50，合买 $36.50（65 岁以上只要 $23 狩猎执照，或 $64 终身执照；3 年含栖息地费 $105.75），2026 年 12 月 15 日起卖 2027 年执照。16 岁以下在持证成年人直接监督下不用狩猎执照和栖息地费（打鹿、火鸡仍要鹿 / 火鸡执照）。**2027 年起非居民年度狩猎执照打雉鸡、鹑、山鹑、榛鸡、鸽、兔、松鼠只限买时选定的两段 7 天**（见规则）。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Iowa DNR 2026-2027 Iowa Hunting, Trapping & Migratory Game Bird Regulations（狩猎、诱捕和候鸟规则手册：执照价格、季节、限额、土地和武器规则）",
+        "url": "https://www.iowadnr.gov/media/1700/download?inline",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "ring-necked-pheasant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "环颈雉是艾奥瓦最有名的高地鸟：2026 年 10 月 31 日–2027 年 1 月 10 日全州，**每天上午 8 点–下午 4 点 30 分**，每日 3 只公鸡；青少年季（15 岁以下居民）10 月 24–25 日。要狩猎执照 + 栖息地费，至少一件 50% 以上纯橙色的衣帽。**非居民 2027 年起每张年度执照只能在买时选定的两段 7 天里打**，公共土地上雉鸡季头 7 天（2027 年 10 月 30 日–11 月 5 日）不能打。2024 年估计收获 463,884 只，其中非居民约 14,567 人打了 84,373 只。",
+    "seasonsZh": "2026–27 年：\n- **青少年季**：10 月 24–25 日（15 岁以下居民，每日 1 只）\n- **常规季**：10 月 31 日–2027 年 1 月 10 日，全州（8:00–16:30）\n- **2027–28 年**：10 月 30 日开季（非居民公共土地 10 月 30 日–11 月 5 日不能打）",
+    "bagLimitZh": "- 每日 3 只公鸡，持有 12 只\n- 运输时要留一只脚、整只带羽毛的翅膀或头",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照 + 栖息地费（Hunting / Habitat）",
+        "nameEn": "Hunting License + Wildlife Habitat Fee",
+        "residentFee": 36.5,
+        "nonresidentFee": 151,
+        "noteZh": "16 岁以上打猎物（毛皮动物除外）都要**狩猎执照**，并交**野生动物栖息地费**（居民 16–64 岁、非居民 16 岁以上）。非居民：狩猎执照 $137 + 栖息地费 $15.50，合买 $151；16–17 岁狩猎执照 $33.50（含栖息地费 $47）；**2027 年 1 月 1 日起开卖，2028 年 1 月 10 日到期**。居民：$23 + $15.50，合买 $36.50（65 岁以上只要 $23 狩猎执照，或 $64 终身执照；3 年含栖息地费 $105.75），2026 年 12 月 15 日起卖 2027 年执照。16 岁以下在持证成年人直接监督下不用狩猎执照和栖息地费（打鹿、火鸡仍要鹿 / 火鸡执照）。**2027 年起非居民年度狩猎执照打雉鸡、鹑、山鹑、榛鸡、鸽、兔、松鼠只限买时选定的两段 7 天**（见规则）。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Iowa DNR 2026-2027 Iowa Hunting, Trapping & Migratory Game Bird Regulations（狩猎、诱捕和候鸟规则手册：执照价格、季节、限额、土地和武器规则）",
+        "url": "https://www.iowadnr.gov/media/1700/download?inline",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Iowa DNR：Iowa Upland Game Population and Harvest Surveys（2025 年版：2024 年小型猎物调查的猎人数和收获，含非居民）",
+        "url": "https://www.iowadnr.gov/media/9848/download?inline",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Iowa DNR：Nonresident Hunting Licenses（2027 年非居民执照价格、两段 7 天小型猎物期和居民专用期、抽签退款、常见问题）",
+        "url": "https://www.iowadnr.gov/things-do/hunting-trapping/hunting-licenses-fees/nonresident-hunting-licenses",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Iowa Administrative Code 571—96 Small Game Hunting（96.10 非居民小型猎物：两段 7 天、公共土地居民专用期，ARC 0696D，2027 年 1 月 1 日生效）",
+        "url": "https://www.legis.iowa.gov/docs/iac/chapter/571.96.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "ruffed-grouse",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "披肩榛鸡**只在东北部猎区**（US 63、20、151 号公路和 IA 13、64 号公路围起来的区域）：2026 年 10 月 3 日–2027 年 1 月 31 日，每日 3 只，日出到日落，要穿橙色。**非居民 2027 年起每张年度执照只能在买时选定的两段 7 天里打**，公共土地上雉鸡季头 7 天（2027 年 10 月 30 日–11 月 5 日）不能打，10 月第三个周六–11 月第三个周六（2027 年 10 月 16 日–11 月 20 日）公共土地上也不能打榛鸡。",
+    "seasonsZh": "2026–27 年：\n- 10 月 3 日–2027 年 1 月 31 日，东北部榛鸡猎区",
+    "bagLimitZh": "- 每日 3 只，持有 6 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照 + 栖息地费（Hunting / Habitat）",
+        "nameEn": "Hunting License + Wildlife Habitat Fee",
+        "residentFee": 36.5,
+        "nonresidentFee": 151,
+        "noteZh": "16 岁以上打猎物（毛皮动物除外）都要**狩猎执照**，并交**野生动物栖息地费**（居民 16–64 岁、非居民 16 岁以上）。非居民：狩猎执照 $137 + 栖息地费 $15.50，合买 $151；16–17 岁狩猎执照 $33.50（含栖息地费 $47）；**2027 年 1 月 1 日起开卖，2028 年 1 月 10 日到期**。居民：$23 + $15.50，合买 $36.50（65 岁以上只要 $23 狩猎执照，或 $64 终身执照；3 年含栖息地费 $105.75），2026 年 12 月 15 日起卖 2027 年执照。16 岁以下在持证成年人直接监督下不用狩猎执照和栖息地费（打鹿、火鸡仍要鹿 / 火鸡执照）。**2027 年起非居民年度狩猎执照打雉鸡、鹑、山鹑、榛鸡、鸽、兔、松鼠只限买时选定的两段 7 天**（见规则）。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "ruffed-grouse-zone",
+    "sources": [
+      {
+        "label": "Iowa DNR 2026-2027 Iowa Hunting, Trapping & Migratory Game Bird Regulations（狩猎、诱捕和候鸟规则手册：执照价格、季节、限额、土地和武器规则）",
+        "url": "https://www.iowadnr.gov/media/1700/download?inline",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Iowa DNR：Nonresident Hunting Licenses（2027 年非居民执照价格、两段 7 天小型猎物期和居民专用期、抽签退款、常见问题）",
+        "url": "https://www.iowadnr.gov/things-do/hunting-trapping/hunting-licenses-fees/nonresident-hunting-licenses",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Iowa Administrative Code 571—96 Small Game Hunting（96.10 非居民小型猎物：两段 7 天、公共土地居民专用期，ARC 0696D，2027 年 1 月 1 日生效）",
+        "url": "https://www.legis.iowa.gov/docs/iac/chapter/571.96.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "gray-partridge",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "灰山鹑（匈牙利山鹑）2026 年 10 月 10 日–2027 年 1 月 31 日全州，每天 8:00–16:30，每日 8 只；要狩猎执照 + 栖息地费，穿橙色。**非居民 2027 年起每张年度执照只能在买时选定的两段 7 天里打**，公共土地上雉鸡季头 7 天（2027 年 10 月 30 日–11 月 5 日）不能打。2024 年估计收获 1,346 只。",
+    "seasonsZh": "2026–27 年：\n- 10 月 10 日–2027 年 1 月 31 日，全州（8:00–16:30）",
+    "bagLimitZh": "- 每日 8 只，持有 16 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照 + 栖息地费（Hunting / Habitat）",
+        "nameEn": "Hunting License + Wildlife Habitat Fee",
+        "residentFee": 36.5,
+        "nonresidentFee": 151,
+        "noteZh": "16 岁以上打猎物（毛皮动物除外）都要**狩猎执照**，并交**野生动物栖息地费**（居民 16–64 岁、非居民 16 岁以上）。非居民：狩猎执照 $137 + 栖息地费 $15.50，合买 $151；16–17 岁狩猎执照 $33.50（含栖息地费 $47）；**2027 年 1 月 1 日起开卖，2028 年 1 月 10 日到期**。居民：$23 + $15.50，合买 $36.50（65 岁以上只要 $23 狩猎执照，或 $64 终身执照；3 年含栖息地费 $105.75），2026 年 12 月 15 日起卖 2027 年执照。16 岁以下在持证成年人直接监督下不用狩猎执照和栖息地费（打鹿、火鸡仍要鹿 / 火鸡执照）。**2027 年起非居民年度狩猎执照打雉鸡、鹑、山鹑、榛鸡、鸽、兔、松鼠只限买时选定的两段 7 天**（见规则）。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Iowa DNR 2026-2027 Iowa Hunting, Trapping & Migratory Game Bird Regulations（狩猎、诱捕和候鸟规则手册：执照价格、季节、限额、土地和武器规则）",
+        "url": "https://www.iowadnr.gov/media/1700/download?inline",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Iowa DNR：Iowa Upland Game Population and Harvest Surveys（2025 年版：2024 年小型猎物调查的猎人数和收获，含非居民）",
+        "url": "https://www.iowadnr.gov/media/9848/download?inline",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Iowa Administrative Code 571—96 Small Game Hunting（96.10 非居民小型猎物：两段 7 天、公共土地居民专用期，ARC 0696D，2027 年 1 月 1 日生效）",
+        "url": "https://www.legis.iowa.gov/docs/iac/chapter/571.96.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "bobwhite-quail",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "山齿鹑主要在南部：2026 年 10 月 31 日–2027 年 1 月 31 日全州，每天 8:00–16:30，每日 8 只；要狩猎执照 + 栖息地费，穿橙色。**非居民 2027 年起每张年度执照只能在买时选定的两段 7 天里打**，公共土地上雉鸡季头 7 天（2027 年 10 月 30 日–11 月 5 日）不能打。2024 年估计收获 27,575 只（非居民约 2,773 人打了 2,563 只）。",
+    "seasonsZh": "2026–27 年：\n- 10 月 31 日–2027 年 1 月 31 日，全州（8:00–16:30）",
+    "bagLimitZh": "- 每日 8 只，持有 16 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照 + 栖息地费（Hunting / Habitat）",
+        "nameEn": "Hunting License + Wildlife Habitat Fee",
+        "residentFee": 36.5,
+        "nonresidentFee": 151,
+        "noteZh": "16 岁以上打猎物（毛皮动物除外）都要**狩猎执照**，并交**野生动物栖息地费**（居民 16–64 岁、非居民 16 岁以上）。非居民：狩猎执照 $137 + 栖息地费 $15.50，合买 $151；16–17 岁狩猎执照 $33.50（含栖息地费 $47）；**2027 年 1 月 1 日起开卖，2028 年 1 月 10 日到期**。居民：$23 + $15.50，合买 $36.50（65 岁以上只要 $23 狩猎执照，或 $64 终身执照；3 年含栖息地费 $105.75），2026 年 12 月 15 日起卖 2027 年执照。16 岁以下在持证成年人直接监督下不用狩猎执照和栖息地费（打鹿、火鸡仍要鹿 / 火鸡执照）。**2027 年起非居民年度狩猎执照打雉鸡、鹑、山鹑、榛鸡、鸽、兔、松鼠只限买时选定的两段 7 天**（见规则）。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Iowa DNR 2026-2027 Iowa Hunting, Trapping & Migratory Game Bird Regulations（狩猎、诱捕和候鸟规则手册：执照价格、季节、限额、土地和武器规则）",
+        "url": "https://www.iowadnr.gov/media/1700/download?inline",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Iowa DNR：Iowa Upland Game Population and Harvest Surveys（2025 年版：2024 年小型猎物调查的猎人数和收获，含非居民）",
+        "url": "https://www.iowadnr.gov/media/9848/download?inline",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "Iowa Administrative Code 571—96 Small Game Hunting（96.10 非居民小型猎物：两段 7 天、公共土地居民专用期，ARC 0696D，2027 年 1 月 1 日生效）",
+        "url": "https://www.legis.iowa.gov/docs/iac/chapter/571.96.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  }
+]

@@ -227,6 +227,11 @@ export interface DrawStats {
    * Those applicants are in `applicants`/`drawn`/`tags` but not in `byPoints`.
    */
   randomPool?: 'no-points';
+  /**
+   * Points decide the order (highest first, random within a level) but the agency publishes no per-level numbers
+   * (Iowa nonresident turkey, Minnesota prairie chicken): the odds shown are tags ÷ applicants, lower at few points.
+   */
+  pointsUnpublished?: boolean;
   noteZh?: string;
 }
 
