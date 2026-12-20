@@ -1,0 +1,471 @@
+[
+  {
+    "speciesId": "whitetail-deer",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "白尾鹿遍布全州，是阿肯色最主要的大型猎物（2026-27 年截至 11 月 19 日已登记 128,632 头）。**非居民不用抽签**：买 $410 的年度全猎物执照（NBG，含 6 个鹿标签）就能按 20 个鹿区的季节直接打，全州限额 6 头、每区 4 头（带角公鹿最多 2 头）；只来几天的可买 3 天 $225 或 1 天 $100。季节从 8 月底的公鹿弓猎、9 月 26 日的弓猎，到 10 月的替代火器（前装枪和直壁弹步枪）和 11 月 14 日起的现代枪，按区到 11 月 22 日–12 月 28 日不等，外加 12 月 26–28 日假期猎。多数私人土地的公鹿要一侧至少 3 个角尖，东南三个区要 15 英寸内宽或 18 英寸主梁，CWD 管理区内不限。**只有部分 WMA 的枪猎季要抽 WMA 许可**（纯随机、$5、非居民可报，6 月申请）；部分区的现代枪季可用狗（非居民只在最后 9 天）；东部 16 处洪泛区涨水时关闭猎鹿。",
+    "seasonsZh": "2026–27 年（私人土地，按 20 个鹿区；WMA 另有规定）：\n- **早季只限公鹿弓猎**：8 月 29–31 日（全州）\n- **弓猎**：9 月 26 日–2027 年 2 月 28 日（全州）\n- **替代火器**（前装枪、直壁弹步枪）：10 月 17–25 日；另加 12 月 12–14 日（1、2、3、6、7、8、10、11 区）或 12 月 19–21 日（4A、5A、14、15 区）；9、12、13、16、16A、17 区只有 10 月一段；**4、5 区不开**\n- **青少年现代枪**：11 月 7–8 日、2027 年 1 月 2–3 日\n- **现代枪**：11 月 14 日起——4、5 区到 11 月 22 日；1、2、3、6、7、8、10、11 区到 12 月 6 日；4A、5A、14、15 区到 12 月 13 日；9、12、13 区到 12 月 20 日；16、16A、17 区到 12 月 28 日\n- **圣诞假期现代枪**：12 月 26–28 日（各区）",
+    "bagLimitZh": "- 全州合计 **6 头**；每个私人土地鹿区 **4 头，其中带角公鹿最多 2 头**（各区对弓猎和枪猎的无角鹿数另有上限，例如 4、5 区现代枪只能 1 头无角鹿）；WMA 3 头、带角公鹿最多 2 头\n- 纽扣公鹿（两角都短于 2 英寸）算无角鹿，要按 button buck 登记\n- 合法公鹿：多数私人土地一侧至少 3 个角尖；16、16A（Ashley 县除外）、17 区（Mississippi 县除外）内宽 15 英寸或主梁 18 英寸；CWD 管理区内不限；6–15 岁青少年不限\n- 非居民用狗猎鹿每年只能 1 头",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（居民 Sportsman's RS / 非居民年度全猎物 NBG）",
+        "nameEn": "Resident Sportsman's (RS) / Nonresident Annual All Game Hunting License (NBG)",
+        "residentFee": 25,
+        "nonresidentFee": 410,
+        "noteZh": "**居民 $25**（RS，含 6 个鹿标签、2 个火鸡标签、1 个熊标签）；**非居民 $410**（NBG，含 6 个鹿标签和小型猎物、毛皮动物狩猎权；熊、火鸡、短吻鳄、马鹿另加许可）。两者都在 6 月 30 日到期。只打鹿的非居民也可买 3 天（$225）或 1 天（$100）执照，同样含 6 个鹿标签。16 岁以下不用执照，但要领免费的青少年标签。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天狩猎执照（AG3，只限鹿）",
+        "nameEn": "Nonresident 3-Day Hunting License (AG3)",
+        "nonresidentFee": 225,
+        "noteZh": "「Entitles the holder to hunt deer for the three-day period specified. Six deer tags are included」。只打鹿、只来几天的非居民可替代 NBG；不含小型猎物、熊和火鸡。非居民短吻鳄助手至少要 3 天执照。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 1 天狩猎执照（AG1，只限鹿）",
+        "nameEn": "Nonresident 1-Day Hunting License (AG1)",
+        "nonresidentFee": 100,
+        "noteZh": "「Entitles the holder to hunt deer for a one-day period specified. Six deer tags are included」。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "抽签申请手续费（Special Hunt Permit application）",
+        "nameEn": "Permit Hunt Application Fee",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "每种许可猎每份申请 $5，不退：「Applications require a nonrefundable $5 application fee per hunt type. Successful applicants no longer have to pay for permits after the drawing」。WMA 鹿（6 月）、WMA 火鸡（1–2 月）、公共土地马鹿（5 月，只限居民）、公共土地短吻鳄（7 月，只限居民）、WMA 鸽场（8 月）和 WMA 鹌鹑猎都是 $5；WMA / WRICE 水禽周抽签的手续费 AGFC 页面没写。剩余 WMA 鹿许可每张 $5 先到先得。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民猎犬主许可（NDP）",
+        "nameEn": "Nonresident Hunting Dog Owner's Permit (NDP)",
+        "nonresidentFee": 100,
+        "noteZh": "非居民用狗猎鹿、追鹿或训练猎鹿犬要买（2026-27 年从 $20 涨到 $100），另要非居民鹿执照；只能在允许用狗的鹿区、常规现代枪季的最后 9 天用，每年用狗只能打 1 头鹿。",
+        "group": "other",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "租赁地 WMA 许可（Leased Lands Permit，LLP）",
+        "nameEn": "Leased Lands Permit (LLP)",
+        "residentFee": 75,
+        "nonresidentFee": 75,
+        "noteZh": "在 AGFC 向木材公司租下的 11 个 WMA（Big Timber、Casey Jones、Cedar Mountain、Cherokee、Jim Kress、Gum Flats、Howard County、Jack Mountain、Lafayette County、Lake Greeson、Provo）打猎、诱捕、露营要买，$75 一张通用（2026-27 年起合并为一张），另要狩猎执照；16 岁以下不用。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "青少年标签（6–15 岁，免费）",
+        "nameEn": "Youth Game Tags (YGT / YDTN / YBTN / YTTN)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "16 岁以下不用狩猎执照，但打鹿、火鸡、熊要领免费标签才能登记：居民 YGT；非居民 YDTN（鹿）、YBTN（熊）、YTTN（火鸡）。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "deer-zones",
+    "sources": [
+      {
+        "label": "AGFC：Deer Seasons and Limits by Zone（2026-27 年各鹿区季节、限额、合法公鹿、用狗）",
+        "url": "https://www.agfc.com/hunting/deer/deer-seasons-and-limits-by-zone/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "AGFC：Deer-specific Hunting Regulations（登记、合法公鹿、武器、橙色衣物、诱饵）",
+        "url": "https://www.agfc.com/hunting/deer/deer-specific-hunting-regulations/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "AGFC：Hunting License Descriptions and Fees（2026-27 年居民和非居民狩猎执照、许可、印花价格和说明）",
+        "url": "https://www.agfc.com/resources/licensing/hunting-license-descriptions-and-fees/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "AGFC：WMA Deer Hunt Permits（2026-27 年 WMA 鹿许可猎申请日程、规则、组队、手续费）",
+        "url": "https://www.agfc.com/education/wma-deer-hunt-permits/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "AGFC 新闻 2026-06-01：Apply for a WMA Deer Hunting Permit by July 1",
+        "url": "https://www.agfc.com/news/apply-for-a-wma-deer-hunting-permit-by-july-1-2/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "AGFC 新闻 2026-07-20：Missed the Draw? Leftover WMA Deer Permits Available July 22",
+        "url": "https://www.agfc.com/news/missed-the-draw-leftover-wma-deer-permits-available-july-22/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "AGFC 新闻 2026-11-20：Youth Deer Harvest Indicates Steady Foundation for Future（2026-27 年截至 11 月 19 日登记 128,632 头）",
+        "url": "https://www.agfc.com/news/youth-deer-harvest-indicates-steady-foundation-for-future/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "AGFC：New This Year 2026-27（2026-27 年新规定）",
+        "url": "https://www.agfc.com/regulations/new-this-year/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "AGFC 新闻 2026-04-17：AGFC adjusts fishing and hunting regulations, sets waterfowl season dates（2026-27 年规定修订和水禽季节）",
+        "url": "https://www.agfc.com/news/agfc-adjusts-fishing-and-hunting-regulations-sets-waterfowl-season-dates/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "AGFC：CWD-Related Wildlife/Hunting Regulations（CWD 管理区、胴体运输、喂食禁令、马鹿规定）",
+        "url": "https://www.agfc.com/hunting/deer/chronic-wasting-disease/cwd-related-wildlife-hunting-regulations/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "AGFC：2026-27 General WMA Regulations（WMA 通用规定：树架、车辆、WMA 保育许可、租赁地许可、用狗、小型猎物和毛皮动物季节）",
+        "url": "https://www.agfc.com/regulations/general-wma-regulations/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "AGFC：Flood Prone Zones（洪泛区涨水时关闭猎鹿）",
+        "url": "https://www.agfc.com/hunting/deer/flood-prone-zones/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "black-bear",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "黑熊的主要猎季在 1、2 熊区（9 月弓猎到 11 月现代枪）；3、4、5、5A 区只在 12 月开一周现代枪，6、7 区不开放。**非居民直接买**：NBG（$410）+ 非居民熊许可（$300，每年 1 张），每人每年 1 头任意性别。1、2 区 2026 年弓猎 9 月 9 日–11 月 30 日、替代火器 10 月 17–25 日、现代枪 11 月 14–30 日；1 区和南部各区有配额（1 区弓猎 450 头），满了当天收季，出猎前一晚打 833-345-0398 查。私人土地 1–5A 区可在季前 30 天起诱熊；不能打被狗追的熊。各区收获数只在 AGFC Drive 上的熊收获报告里。",
+    "seasonsZh": "2026 年：\n- **1、2 区**：弓猎 9 月 9 日–11 月 30 日；替代火器 10 月 17–25 日；青少年现代枪 11 月 7–8 日；现代枪 11 月 14–30 日（1 区配额满了提前收）\n- **3、4、5、5A 区**：只有现代枪 12 月 19–25 日（配额满了提前收）\n- **6、7 区**：不开放\n- 2026-27 年起 1、2 区弓猎定在最接近 9 月 11 日的周三开",
+    "bagLimitZh": "- 全州每人每年 **1 头**，任意性别，任何方法\n- 配额：1 区弓猎 450、替代火器 50、现代枪 50；2 区不设；3 区 5、4 区 25、5 区 10、5A 区 5（满了当天收季）",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（居民 Sportsman's RS / 非居民年度全猎物 NBG）",
+        "nameEn": "Resident Sportsman's (RS) / Nonresident Annual All Game Hunting License (NBG)",
+        "residentFee": 25,
+        "nonresidentFee": 410,
+        "noteZh": "**居民 $25**（RS，含 6 个鹿标签、2 个火鸡标签、1 个熊标签）；**非居民 $410**（NBG，含 6 个鹿标签和小型猎物、毛皮动物狩猎权；熊、火鸡、短吻鳄、马鹿另加许可）。两者都在 6 月 30 日到期。只打鹿的非居民也可买 3 天（$225）或 1 天（$100）执照，同样含 6 个鹿标签。16 岁以下不用执照，但要领免费的青少年标签。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "熊：居民标签含在执照里 / 非居民熊许可（NRB）",
+        "nameEn": "Resident bear tag (on license) / Nonresident Bear Permit (NRB)",
+        "residentFee": 0,
+        "nonresidentFee": 300,
+        "noteZh": "**居民**的熊标签自动含在居民狩猎执照（RS）里，不另收钱。**非居民** $300：「Entitles holder of Nonresident Annual Hunting License (NBG) to take one bear during open bear season … Limit one permit per year」；16 岁以下用免费的非居民青少年熊标签（YBTN）。",
+        "group": "tag",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "青少年标签（6–15 岁，免费）",
+        "nameEn": "Youth Game Tags (YGT / YDTN / YBTN / YTTN)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "16 岁以下不用狩猎执照，但打鹿、火鸡、熊要领免费标签才能登记：居民 YGT；非居民 YDTN（鹿）、YBTN（熊）、YTTN（火鸡）。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "bear-zones",
+    "sources": [
+      {
+        "label": "AGFC：Bear Seasons and Limits（2026 年各熊区季节和配额）",
+        "url": "https://www.agfc.com/hunting/more-game/bear/bear-seasons-and-limits/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "AGFC：Bear-specific Hunting Regulations（武器、登记、诱饵）",
+        "url": "https://www.agfc.com/hunting/more-game/bear/bear-specific-hunting-regulations/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "AGFC：Hunting License Descriptions and Fees（2026-27 年居民和非居民狩猎执照、许可、印花价格和说明）",
+        "url": "https://www.agfc.com/resources/licensing/hunting-license-descriptions-and-fees/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "AGFC：New This Year 2026-27（2026-27 年新规定）",
+        "url": "https://www.agfc.com/regulations/new-this-year/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "elk",
+    "status": "limited",
+    "access": [
+      "draw",
+      "otc-quota"
+    ],
+    "summaryZh": "1980 年代 AGFC 用 4 年从科罗拉多和内布拉斯加引回 112 头马鹿放在 Newton 县 Buffalo River 附近，主要在 Buffalo River 一带的核心马鹿区（Boone、Carroll、Madison、Newton、Searcy 五县）。**公共土地许可只限居民抽签**（2026 年网上 15 张 + 马鹿节现场 3 张，5 月 1 日–6 月 1 日申请）。**非居民**只能买 $300 的非居民马鹿许可（NRE，另要 NBG $410），在核心马鹿区的**私人土地**参加配额猎：2026 年配额 6 头公鹿、12 头无角鹿，满了提前收季，要自己取得土地主许可，每块土地最多 1 头公鹿。五县以外打鹿时遇到的马鹿可以用该季合法武器顺带打（每年 1 头任意性别；AGFC 新闻写弓、前装枪或 .24 以上现代枪）。所有马鹿都要登记并交 CWD 样本。",
+    "seasonsZh": "2026 年（2027 年待公布）：\n- **公共土地**（抽签，只限居民）：青少年 10 月 3–4 日、10 月 24–25 日；常规 10 月 5–9 日、10 月 26–30 日\n- **私人土地**（配额许可）：青少年 10 月 3–4 日、10 月 24–25 日（只准无角）；常规 10 月 5–9 日（任意性别，视配额）、10 月 26–30 日（只准无角）\n- **全州马鹿区**（五县以外）：鹿季期间用该季合法武器",
+    "bagLimitZh": "- 每人每年 **1 头**，任意性别（视配额）\n- 私人土地 2026 年配额：公鹿 6 头、无角 12 头；每块土地最多 1 头公鹿",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（居民 Sportsman's RS / 非居民年度全猎物 NBG）",
+        "nameEn": "Resident Sportsman's (RS) / Nonresident Annual All Game Hunting License (NBG)",
+        "residentFee": 25,
+        "nonresidentFee": 410,
+        "noteZh": "**居民 $25**（RS，含 6 个鹿标签、2 个火鸡标签、1 个熊标签）；**非居民 $410**（NBG，含 6 个鹿标签和小型猎物、毛皮动物狩猎权；熊、火鸡、短吻鳄、马鹿另加许可）。两者都在 6 月 30 日到期。只打鹿的非居民也可买 3 天（$225）或 1 天（$100）执照，同样含 6 个鹿标签。16 岁以下不用执照，但要领免费的青少年标签。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "私人土地马鹿许可（居民 PLE / 非居民 NRE）",
+        "nameEn": "Private Land Elk Permit (PLE) / Nonresident Elk Permit (NRE)",
+        "residentFee": 5,
+        "nonresidentFee": 300,
+        "noteZh": "**不抽签、配额猎**：只在核心马鹿区（Boone、Carroll、Madison、Newton、Searcy 五县）的私人土地，要先拿到土地主许可。居民 $5（PLE，另要 RS）；非居民 $300（NRE，另要 NBG），「Entitles holder of Nonresident Annual Hunting License (NBG) to take one elk during open private land elk season」。2026 年配额 6 头公鹿、12 头无角鹿，达到就提前收季，每晚打热线问；每块土地最多 1 头公鹿，每人每年 1 头。**公共土地马鹿抽签只限居民**（$5 手续费）。",
+        "group": "tag",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "公共土地马鹿抽签申请费（只限居民）",
+        "nameEn": "Public Land Elk Permit Application Fee",
+        "residentFee": 5,
+        "noteZh": "5 月 1 日–6 月 1 日，$5 不退；只限持 Resident Sportsman's 执照或终身许可的居民，6 岁以上，违规记分 18 分以上不能报。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "elk-zones",
+    "sources": [
+      {
+        "label": "AGFC：Elk（2026 年公共土地马鹿许可抽签、私人土地马鹿配额猎、全州马鹿区）",
+        "url": "https://www.agfc.com/hunting/more-game/elk/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "AGFC：Elk Season Dates and Bag Limits（2026 年马鹿季节；非居民不能用公共土地抽签许可）",
+        "url": "https://www.agfc.com/hunting/more-game/elk/season-dates-and-bag-limits/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "AGFC 新闻 2026-04-30：Apply for a 2026 Arkansas Elk Hunting Permit",
+        "url": "https://www.agfc.com/news/apply-for-a-2026-arkansas-elk-hunting-permit/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "AGFC：CWD-Related Wildlife/Hunting Regulations（CWD 管理区、胴体运输、喂食禁令、马鹿规定）",
+        "url": "https://www.agfc.com/hunting/deer/chronic-wasting-disease/cwd-related-wildlife-hunting-regulations/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "AGFC：Hunting License Descriptions and Fees（2026-27 年居民和非居民狩猎执照、许可、印花价格和说明）",
+        "url": "https://www.agfc.com/resources/licensing/hunting-license-descriptions-and-fees/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "wild-turkey",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "东部野火鸡遍布全州，2026 年春季登记 13,591 只，是 2006 年以来最多。**非居民直接买**：只打火鸡买 $325 的年度火鸡执照（NRTL），或在 NBG 上加 $100 的火鸡标签；**非居民整季只能 1 只**（居民 2 只）。2027 年季节已在 2026 年 12 月 17 日重设、提前一周：1 区 4 月 12 日–5 月 2 日、1A 区 4 月 12–20 日、2 和 3 区 4 月 5–25 日、2A 区 4 月 5–13 日，全州青少年 4 月 3–4 日。只准霰弹枪和弓，不准打母火鸡，只有青少年能打未成年公火鸡。多数 WMA 跟所在火鸡区同季，少数 WMA 要抽许可（纯随机、$5、非居民可报，约 1 月 15 日–2 月 15 日申请），每个 WMA 限 1 只。",
+    "seasonsZh": "2027 年（委员会 2026-12-17 重设，旧指南日期作废）：\n- **全州青少年**：4 月 3–4 日\n- **2、3 区**：4 月 5–25 日；**2A 区**：4 月 5–13 日\n- **1 区**：4 月 12 日–5 月 2 日；**1A 区**：4 月 12–20 日\n- 不需抽签的 WMA 跟所在火鸡区同季；WMA 许可猎日期以 AGFC 许可日程为准",
+    "bagLimitZh": "- 全州 2 只合法火鸡（有胡须的公火鸡；未成年公火鸡只限青少年）；**非居民（含青少年）整季 1 只**\n- 每区头 7 天最多 1 只；每天最多 1 只；1A、2A 区只能 1 只；每个 WMA 1 只\n- 任何人不准打母火鸡（含有胡须的母火鸡）",
+    "tagFees": [
+      {
+        "nameZh": "火鸡：居民 Sportsman's（含 2 个火鸡标签）/ 非居民年度火鸡执照 NRTL",
+        "nameEn": "Resident Sportsman's (RS) / Nonresident Annual Turkey Hunting License (NRTL)",
+        "residentFee": 25,
+        "nonresidentFee": 325,
+        "noteZh": "**居民** $25 的 RS 已含 2 个火鸡标签（火鸡标签不再单卖）。**非居民**最省是 $325 的年度火鸡执照（只能打火鸡、1 只）；已经买了 NBG（$410）的非居民改加 $100 的火鸡标签（NRTT）。非居民整季只能打 1 只。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民火鸡标签（NRTT）",
+        "nameEn": "Nonresident Turkey Tag (NRTT)",
+        "nonresidentFee": 100,
+        "noteZh": "「Entitles holder of Nonresident Annual Hunting License to take one turkey during open turkey season … Limit one permit per year」：已经有 NBG 的非居民加买这个打火鸡（AGFC 新闻里叫 Nonresident Turkey Permit，$100）。16 岁以下用免费的非居民青少年火鸡标签（YTTN）。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "抽签申请手续费（Special Hunt Permit application）",
+        "nameEn": "Permit Hunt Application Fee",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "每种许可猎每份申请 $5，不退：「Applications require a nonrefundable $5 application fee per hunt type. Successful applicants no longer have to pay for permits after the drawing」。WMA 鹿（6 月）、WMA 火鸡（1–2 月）、公共土地马鹿（5 月，只限居民）、公共土地短吻鳄（7 月，只限居民）、WMA 鸽场（8 月）和 WMA 鹌鹑猎都是 $5；WMA / WRICE 水禽周抽签的手续费 AGFC 页面没写。剩余 WMA 鹿许可每张 $5 先到先得。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "青少年标签（6–15 岁，免费）",
+        "nameEn": "Youth Game Tags (YGT / YDTN / YBTN / YTTN)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "16 岁以下不用狩猎执照，但打鹿、火鸡、熊要领免费标签才能登记：居民 YGT；非居民 YDTN（鹿）、YBTN（熊）、YTTN（火鸡）。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "turkey-zones",
+    "sources": [
+      {
+        "label": "AGFC 新闻 2026-12-17：Commission Resets Turkey Season Dates（2027 年春季火鸡新日期）",
+        "url": "https://www.agfc.com/news/commission-resets-turkey-season-dates/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "AGFC：Turkey Dates, Rules & Regulations（火鸡区、限额、非居民 1 只、猎法；页面日期是重设前的旧日期）",
+        "url": "https://www.agfc.com/hunting/turkey/turkey-dates-rules-regulations/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "AGFC：Turkey Permits（WMA 火鸡许可猎申请日程和规则，页面仍是 2026 年日程）",
+        "url": "https://www.agfc.com/hunting/turkey/turkey-permits/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "AGFC 新闻 2026-01-20：Apply for an Arkansas Public Land Turkey Hunting Permit by Feb. 15",
+        "url": "https://www.agfc.com/news/apply-for-an-arkansas-public-land-turkey-hunting-permit-by-feb-15/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "AGFC 新闻 2026-05-14：Arkansas Turkey Hunters Post Highest Harvest in 20 Years（2026 年春季登记 13,591 只）",
+        "url": "https://www.agfc.com/news/arkansas-turkey-hunters-post-highest-harvest-in-20-years/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "AGFC：Hunting License Descriptions and Fees（2026-27 年居民和非居民狩猎执照、许可、印花价格和说明）",
+        "url": "https://www.agfc.com/resources/licensing/hunting-license-descriptions-and-fees/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-alligator",
+    "status": "limited",
+    "access": [
+      "draw",
+      "otc-quota"
+    ],
+    "summaryZh": "美洲短吻鳄在阿肯色南部（AMZ 1–3：西南角、南部和东南部沿密西西比河）。只准夜猎，9 月最后两个周末（2026 年 9 月 18–21 日、25–28 日），每人每年 1 条 4 英尺以上。**公共水域许可只限居民抽签**（2026 年 7 月申请，9 处水域约 41 张）；**非居民只能在私人土地**：NBG（$410）+ 非居民短吻鳄许可（NRG $300），按区配额，配额满了收季，要土地主书面许可。2025 年全州打了 205 条（纪录），2026 年第一个周末 150 条，其中 127 条在私人土地。",
+    "seasonsZh": "2026 年（2027 年待公布）：\n- 9 月 18–21 日、9 月 25–28 日，只准夜间（周五日落后 30 分钟–周一日出前 30 分钟）\n- 季节在 9 月 28 日日出前或配额满的那晚结束（Millwood Lake 另有 9 条的收获配额）",
+    "bagLimitZh": "- 每张许可 / 每人每年 **1 条**，全长至少 4 英尺\n- 私人土地按 AMZ 配额，满了当天收季",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（居民 Sportsman's RS / 非居民年度全猎物 NBG）",
+        "nameEn": "Resident Sportsman's (RS) / Nonresident Annual All Game Hunting License (NBG)",
+        "residentFee": 25,
+        "nonresidentFee": 410,
+        "noteZh": "**居民 $25**（RS，含 6 个鹿标签、2 个火鸡标签、1 个熊标签）；**非居民 $410**（NBG，含 6 个鹿标签和小型猎物、毛皮动物狩猎权；熊、火鸡、短吻鳄、马鹿另加许可）。两者都在 6 月 30 日到期。只打鹿的非居民也可买 3 天（$225）或 1 天（$100）执照，同样含 6 个鹿标签。16 岁以下不用执照，但要领免费的青少年标签。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "私人土地短吻鳄许可（居民 PLA / 非居民 NRG）",
+        "nameEn": "Private Land Alligator Permit (PLA) / Nonresident Alligator Permit (NRG)",
+        "residentFee": 5,
+        "nonresidentFee": 300,
+        "noteZh": "**不抽签、配额猎**：只在短吻鳄管理区 AMZ 1、2、3 的私人土地（自己找土地主书面许可），每晚打热线问本区配额是否已满。居民：AGFC 只写「There is a $5 application fee」，要有居民大型猎物执照（RS）；**非居民** $300（NRG，另要 NBG）：「Non-residents are permitted to hunt alligators on private land ONLY」。16 岁以上，每人每年 1 条 4 英尺以上。**公共土地短吻鳄抽签只限居民**。",
+        "group": "tag",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "公共土地短吻鳄抽签申请费（只限居民）",
+        "nameEn": "Public Land Alligator Permit Application Fee",
+        "residentFee": 5,
+        "noteZh": "2026 年 7 月 1–31 日，$5 不退；只限居民，16 岁以上，违规记分 18 分以上不能报。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "alligator-zones",
+    "sources": [
+      {
+        "label": "AGFC：Alligator Season Dates, Rules & Regulations（2026 年季节、非居民只能在私人土地、猎法）",
+        "url": "https://www.agfc.com/hunting/more-game/alligator/season-dates/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "AGFC：Alligator Permit Application Schedule（2026 年公共土地短吻鳄许可：申请期、各水域名额、只限居民；私人土地配额猎）",
+        "url": "https://www.agfc.com/hunting/more-game/alligator/permit-application-schedule/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "AGFC 新闻 2026-07-06：Alligator Hunting Permit Applications Available",
+        "url": "https://www.agfc.com/news/alligator-hunting-permit-applications-available/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "AGFC 新闻 2026-09-22：Arkansas Alligator Hunters Harvest 150 Alligators in First Weekend Hunt（2025 年纪录 205 只）",
+        "url": "https://www.agfc.com/news/arkansas-alligator-hunters-harvest-150-alligators-in-first-weekend-hunt-62-opportunities-remain/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "AGFC：Hunting License Descriptions and Fees（2026-27 年居民和非居民狩猎执照、许可、印花价格和说明）",
+        "url": "https://www.agfc.com/resources/licensing/hunting-license-descriptions-and-fees/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "AGFC：New This Year 2026-27（2026-27 年新规定）",
+        "url": "https://www.agfc.com/regulations/new-this-year/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "wild-pig",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "野猪（feral hog）是 AGFC 认定的入侵有害动物。**私人土地**上土地主或经其许可的人全年可打、可诱捕；**公共土地**上只有在开放的熊、鹿、马鹿季、拿着该季合法武器打猎的人可以顺带打（要有相应执照），WMA 上不准用狗打野猪，部分 Natural Area WMA、Hot Springs State Forest WMA 和 Holla Bend NWR 不准打。活猪禁止运输和出售。AGFC 认为大规模诱捕比打猎更有效。",
+    "seasonsZh": "- **私人土地**：全年\n- **公共土地**：只在开放的熊、鹿、马鹿弓猎或枪猎季顺带",
+    "bagLimitZh": "- 不限只数",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（公共土地上按所猎的熊 / 鹿 / 马鹿季要求）",
+        "nameEn": "Resident Sportsman's (RS) / Nonresident Annual All Game Hunting License (NBG)",
+        "residentFee": 25,
+        "nonresidentFee": 410,
+        "noteZh": "公共土地上只能在猎熊、鹿、马鹿时顺带打，「Hunters must comply with all hunting license and permit requirements」；私人土地上的执照要求 AGFC 野猪页面没有写。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "AGFC：Feral Hogs（野猪：私人土地全年，公共土地只在猎熊、鹿、马鹿时顺带）",
+        "url": "https://www.agfc.com/hunting/more-game/feral-hogs/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "AGFC：2026-27 General WMA Regulations（WMA 通用规定：树架、车辆、WMA 保育许可、租赁地许可、用狗、小型猎物和毛皮动物季节）",
+        "url": "https://www.agfc.com/regulations/general-wma-regulations/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  }
+]

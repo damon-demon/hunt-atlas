@@ -1,0 +1,1137 @@
+{
+  "mapNoteZh": "阿肯色州的地图层都来自阿肯色州狩猎与渔业委员会（AGFC）公开的 ArcGIS 地图服务（gisec2.agfc.com），共 8 层：鹿区（私有地按区的鹿季：Zone 1–17，含 4A、5A、16A，共 20 个区。AGFC 图层标注为 2020-21 年起用的分区，2026-27 年鹿季页面列出的正是这 20 个区；按县核对，每个区涉及的 CWD 管理区县份都与 2026-27 年页面各区说明里列出的县一致，2026 年的规定修订和「今年新规」也没有提到改动分区界线，但 AGFC 网站上的新版分区图只有图片，界线若在县内有小的移动，这里核对不出来）；熊区（Zone 1–7，含 5A；2026 年 1–5 区和 5A 区开放，6、7 区不开放。注意：AGFC 的熊区图层在 Little Rock / North Little Rock 一带留有约 219 平方千米不属于任何熊区，地图照 AGFC 图层画，这块空白四周是 1、2、4、6、7 区，在那里猎熊请以 AGFC 的说明为准）；春季火鸡区（Zone 1、1A、2、2A、3；2027 年春季日期见 2026 年 12 月 17 日 AGFC 公告，该公告只改日期、没有改分区。AGFC 图层标注为 2026 年季，就是 2026 年起用的新分区（新增 1A、2A 区），与 2026-27 年页面上的分区图同一版。火鸡区按县界划分，只有 3 区是密西西比河大堤以内的河滩地，与鹿 17 区范围相同，切开了 Mississippi、Crittenden、Lee、Phillips、Arkansas、Desha、Chicot 七个县。AGFC 页面只有一句文字：分区按县界，例外是 Crittenden、Lee、Mississippi、Phillips 和 St. Francis 县大堤以内的部分，没有逐县列出各区。图层另把 Arkansas、Desha、Chicot 三县大堤以内的河滩地也划进 3 区；St. Francis 县不临密西西比河，图层里没有 3 区。地图照 AGFC 图层画；那三个县的河滩地即使按文字算 2 区，2027 年 2 区和 3 区的日期和限额相同，对 2027 年春季没有影响）；马鹿区（Core Elk Management Zone 是 Boone、Carroll、Madison、Newton、Searcy 五县，公共地抽签猎和私有地配额猎都在这里；其余地区是 Statewide Elk Zone，猎鹿时偶遇马鹿可猎一头）；短吻鳄管理区（AMZ 1–5，公共地许可和私有地猎鳄都只在 AMZ 1–3）；慢性消耗病（CWD）管理区（2026-27 年，32 个县，新增 Sevier 和 Grant 两县；区内分 Tier 1 / Tier 2 两级，AGFC 只在图片上标出，地图没有画分级）；洪泛区（Flood Prone Zones，16 处，多在东部三角洲：指定河流水位站涨到规定水位时这一区关闭猎鹿，其他狩猎不受影响，当天状态打 833-345-0398 或看 AGFC 网站）；野生动物管理区（WMA，138 处，即 AGFC 网站上每个 WMA 页面一处，用 AGFC 的 WMA 边界图层，图层持续更新到 2026 年 12 月）。鹿区图层里相邻区之间有几处极小的缝隙和重叠（合计不到 2 公顷），并入相邻的区，使各分区层没有缝隙和重叠（熊区 Little Rock 一带的空白除外）。没有画的：加拿大雁西北区（Northwest Canada Goose Zone 只出现在联邦候鸟狩猎框架里，AGFC 2026-27 年的加拿大雁季全州同一日期，没有分区）；CWD 管理区的 Tier 1 / Tier 2；Ozark National Forest WMA 等国家森林地（不在 AGFC 的 WMA 页面名单上）；猎鳄的公共水域（Millwood Lake、Lake Erling 等）；马鹿公共猎区（Buffalo National River 的指定区域、Richland Valley 马鹿保护区）；AGFC 图层里注明不开放公众进入的三处 WMA；WMA 和国家野生动物保护区自己的鹿报到区号（AGFC 只在 Google Drive 上提供 WMA Deer Zone Map）。野鸭、小水鸭、哀鸽、丘鹬、秧鸡、沙锥、鹌鹑、兔、松鼠、毛皮兽、野猪、乌鸦和雪雁保育令（Light Goose Conservation Order）都是全州一个季，没有分区。为了加载快做了简化：只删减多余的点，相邻区共用的边界简化后仍完全重合，分区层与 AGFC 原图最多差约 16 米（WMA 边界最多约 22 米）。边界以 AGFC 的规定为准；AGFC 的 GIS 数据按现状提供。",
+  "center": [
+    34.8,
+    -92.4
+  ],
+  "zoom": 7,
+  "layers": [
+    {
+      "layer": "deer-zones",
+      "nameZh": "鹿区（Deer Zone 1–17，含 4A、5A、16A；全州按区的鹿季和限额）",
+      "file": "deer-zones.geojson",
+      "source": {
+        "label": "AGFC ArcGIS server: WMD/Zones MapServer, layer 1 \"Deer Zones\"",
+        "url": "https://gisec2.agfc.com/arcgis/rest/services/WMD/Zones/MapServer/1",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "AGFC, Deer Seasons and Limits by Zone (\"2026-27 Deer Zone Map\"; season details for Deer Zones 1, 2, 3, 4, 4A, 5, 5A, 6-16, 16A, 17)",
+          "url": "https://www.agfc.com/hunting/deer/deer-seasons-and-limits-by-zone/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Deer Zone 1"
+        },
+        {
+          "zoneId": "2",
+          "name": "Deer Zone 2"
+        },
+        {
+          "zoneId": "3",
+          "name": "Deer Zone 3"
+        },
+        {
+          "zoneId": "4",
+          "name": "Deer Zone 4"
+        },
+        {
+          "zoneId": "4a",
+          "name": "Deer Zone 4A"
+        },
+        {
+          "zoneId": "5",
+          "name": "Deer Zone 5"
+        },
+        {
+          "zoneId": "5a",
+          "name": "Deer Zone 5A"
+        },
+        {
+          "zoneId": "6",
+          "name": "Deer Zone 6"
+        },
+        {
+          "zoneId": "7",
+          "name": "Deer Zone 7"
+        },
+        {
+          "zoneId": "8",
+          "name": "Deer Zone 8"
+        },
+        {
+          "zoneId": "9",
+          "name": "Deer Zone 9"
+        },
+        {
+          "zoneId": "10",
+          "name": "Deer Zone 10"
+        },
+        {
+          "zoneId": "11",
+          "name": "Deer Zone 11"
+        },
+        {
+          "zoneId": "12",
+          "name": "Deer Zone 12"
+        },
+        {
+          "zoneId": "13",
+          "name": "Deer Zone 13"
+        },
+        {
+          "zoneId": "14",
+          "name": "Deer Zone 14"
+        },
+        {
+          "zoneId": "15",
+          "name": "Deer Zone 15"
+        },
+        {
+          "zoneId": "16",
+          "name": "Deer Zone 16"
+        },
+        {
+          "zoneId": "16a",
+          "name": "Deer Zone 16A"
+        },
+        {
+          "zoneId": "17",
+          "name": "Deer Zone 17"
+        }
+      ]
+    },
+    {
+      "layer": "bear-zones",
+      "nameZh": "熊区（Bear Zone 1–7，含 5A；6、7 区不开放）",
+      "file": "bear-zones.geojson",
+      "source": {
+        "label": "AGFC ArcGIS server: WMD/Zones MapServer, layer 4 \"Bear Zones\"",
+        "url": "https://gisec2.agfc.com/arcgis/rest/services/WMD/Zones/MapServer/4",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "AGFC, Bear Seasons and Limits (\"2026 Bear Zone Map\"; Zones 1-5 and 5A open, \"All Remaining Bear Zones Closed to Hunting (Zones 6 and 7)\")",
+          "url": "https://www.agfc.com/hunting/more-game/bear/bear-seasons-and-limits/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Bear Zone 1"
+        },
+        {
+          "zoneId": "2",
+          "name": "Bear Zone 2"
+        },
+        {
+          "zoneId": "3",
+          "name": "Bear Zone 3"
+        },
+        {
+          "zoneId": "4",
+          "name": "Bear Zone 4"
+        },
+        {
+          "zoneId": "5",
+          "name": "Bear Zone 5"
+        },
+        {
+          "zoneId": "5a",
+          "name": "Bear Zone 5A"
+        },
+        {
+          "zoneId": "6",
+          "name": "Bear Zone 6"
+        },
+        {
+          "zoneId": "7",
+          "name": "Bear Zone 7"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "-",
+          "reason": "AGFC's bear-zone layer leaves ~219 km2 of Little Rock / North Little Rock (bbox [-92.4075, 34.6616, -92.1531, 34.8266]) out of every bear zone; drawn as AGFC has it (a hole)"
+        }
+      ]
+    },
+    {
+      "layer": "turkey-zones",
+      "nameZh": "春季火鸡区（Turkey Zone 1、1A、2、2A、3）",
+      "file": "turkey-zones.geojson",
+      "source": {
+        "label": "AGFC ArcGIS server: WMD/Zones MapServer, layer 3 \"Turkey Zones\"",
+        "url": "https://gisec2.agfc.com/arcgis/rest/services/WMD/Zones/MapServer/3",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "AGFC, Turkey Dates, Rules and Regulations (turkey zones 1, 1A, 2, 2A, 3)",
+          "url": "https://www.agfc.com/hunting/turkey/turkey-dates-rules-regulations/",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "AGFC news, \"Commission Resets Turkey Season Dates\" (2026-12-17: 2027 dates for Zone 1, Zone 1A, Zones 2 and 3, Zone 2A)",
+          "url": "https://www.agfc.com/news/commission-resets-turkey-season-dates/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Turkey Zone 1"
+        },
+        {
+          "zoneId": "1a",
+          "name": "Turkey Zone 1A"
+        },
+        {
+          "zoneId": "2",
+          "name": "Turkey Zone 2"
+        },
+        {
+          "zoneId": "2a",
+          "name": "Turkey Zone 2A"
+        },
+        {
+          "zoneId": "3",
+          "name": "Turkey Zone 3"
+        }
+      ]
+    },
+    {
+      "layer": "elk-zones",
+      "nameZh": "马鹿区（Core Elk Management Zone 五县 / Statewide Elk Zone 其余地区）",
+      "file": "elk-zones.geojson",
+      "source": {
+        "label": "AGFC ArcGIS server: WMD/Zones MapServer, layer 2 \"Elk Zones\"",
+        "url": "https://gisec2.agfc.com/arcgis/rest/services/WMD/Zones/MapServer/2",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "AGFC, Elk (\"Statewide Elk Management Zone Legend\"; \"Core Elk Management Zone (Boone, Carroll, Madison, Newton and Searcy counties)\")",
+          "url": "https://www.agfc.com/hunting/more-game/elk/",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "U.S. Census Bureau, 2024 cartographic boundary file, counties 1:500,000 (cb_2024_us_county_500k; used only to check the county-defined zones, not a geometry source)",
+          "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_county_500k.zip",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "core",
+          "name": "Core Elk Management Zone (Boone, Carroll, Madison, Newton and Searcy counties)"
+        },
+        {
+          "zoneId": "statewide",
+          "name": "Statewide Elk Zone (outside the Core Elk Management Zone)"
+        }
+      ]
+    },
+    {
+      "layer": "alligator-zones",
+      "nameZh": "短吻鳄管理区（Alligator Management Zone，AMZ 1–5；猎鳄只在 AMZ 1–3）",
+      "file": "alligator-zones.geojson",
+      "source": {
+        "label": "AGFC ArcGIS server: WMD/Zones MapServer, layer 5 \"Alligator Zones\"",
+        "url": "https://gisec2.agfc.com/arcgis/rest/services/WMD/Zones/MapServer/5",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "AGFC, Alligator Permit Application Schedule (\"Alligator Zone Map\"; public-land permits by AMZ 1-3; \"The Private Land Alligator Hunt takes place only in Alligator Management Zones 1, 2 and 3\")",
+          "url": "https://www.agfc.com/hunting/more-game/alligator/permit-application-schedule/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Alligator Management Zone (AMZ) 1"
+        },
+        {
+          "zoneId": "2",
+          "name": "Alligator Management Zone (AMZ) 2"
+        },
+        {
+          "zoneId": "3",
+          "name": "Alligator Management Zone (AMZ) 3"
+        },
+        {
+          "zoneId": "4",
+          "name": "Alligator Management Zone (AMZ) 4"
+        },
+        {
+          "zoneId": "5",
+          "name": "Alligator Management Zone (AMZ) 5"
+        }
+      ]
+    },
+    {
+      "layer": "cwd-zone",
+      "nameZh": "慢性消耗病管理区（CWD Management Zone，2026-27）",
+      "file": "cwd-zone.geojson",
+      "source": {
+        "label": "AGFC ArcGIS server: WMD/Zones MapServer, layer 10 \"CWD Management Zone\"",
+        "url": "https://gisec2.agfc.com/arcgis/rest/services/WMD/Zones/MapServer/10",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "AGFC, CWD-Related Wildlife Hunting Regulations (\"2026-27 CWD Management Zone\"; \"Sevier and Grant counties were added to Tier 2 of the CWD Management Zone\"; Tier 1 / Tier 2 shown on a map image only)",
+          "url": "https://www.agfc.com/hunting/deer/chronic-wasting-disease/cwd-related-wildlife-hunting-regulations/",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "AGFC, Deer Seasons and Limits by Zone (\"2026-27 Deer Zone Map\"; season details for Deer Zones 1, 2, 3, 4, 4A, 5, 5A, 6-16, 16A, 17)",
+          "url": "https://www.agfc.com/hunting/deer/deer-seasons-and-limits-by-zone/",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "U.S. Census Bureau, 2024 cartographic boundary file, counties 1:500,000 (cb_2024_us_county_500k; used only to check the county-defined zones, not a geometry source)",
+          "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_county_500k.zip",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "cwd",
+          "name": "CWD Management Zone (2026-27)"
+        }
+      ]
+    },
+    {
+      "layer": "flood-prone-zones",
+      "nameZh": "洪泛区（Flood Prone Zones：河水涨到规定水位时关闭猎鹿）",
+      "file": "flood-prone-zones.geojson",
+      "source": {
+        "label": "AGFC ArcGIS server: Wildlife/FloodproneZones MapServer, layer 1 \"Flood Prone Zone Status\" (16 areas; closing / reopening gauge levels in the layer's comments field)",
+        "url": "https://gisec2.agfc.com/arcgis/rest/services/Wildlife/FloodproneZones/MapServer/1",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "AGFC, Flood Prone Zones (\"Closure of flood prone regions is determined by Arkansas Game and Fish Commission personnel using gauges at each location every day by 3 p.m.\"; \"Flood Prone Zone closures only affect deer hunting in the zone closed.\")",
+          "url": "https://www.agfc.com/hunting/deer/flood-prone-zones/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "a",
+          "name": "Flood Prone Region A"
+        },
+        {
+          "zoneId": "b",
+          "name": "Flood Prone Region B"
+        },
+        {
+          "zoneId": "big-lake",
+          "name": "Big Lake WMA – flood prone zone"
+        },
+        {
+          "zoneId": "black-river",
+          "name": "Black River Flood Prone Region"
+        },
+        {
+          "zoneId": "c",
+          "name": "Flood Prone Region C"
+        },
+        {
+          "zoneId": "choctaw-island-east-unit",
+          "name": "Freddie Black Choctaw Island WMA Deer Research Area (East Unit) – flood prone zone"
+        },
+        {
+          "zoneId": "d",
+          "name": "Flood Prone Region D"
+        },
+        {
+          "zoneId": "e",
+          "name": "Flood Prone Region E"
+        },
+        {
+          "zoneId": "f",
+          "name": "Flood Prone Region F"
+        },
+        {
+          "zoneId": "g",
+          "name": "Flood Prone Region G"
+        },
+        {
+          "zoneId": "h",
+          "name": "Flood Prone Region H"
+        },
+        {
+          "zoneId": "henry-gray-hurricane-lake",
+          "name": "Henry Gray Hurricane Lake WMA – flood prone zone"
+        },
+        {
+          "zoneId": "i",
+          "name": "Flood Prone Region I"
+        },
+        {
+          "zoneId": "rex-hancock-black-swamp",
+          "name": "Rex Hancock Black Swamp WMA – flood prone zone"
+        },
+        {
+          "zoneId": "shirey-bay-rainey-brake",
+          "name": "Shirey Bay Rainey Brake Flood Prone Region"
+        },
+        {
+          "zoneId": "st-francis-river",
+          "name": "St. Francis River Flood Prone Region"
+        }
+      ]
+    },
+    {
+      "layer": "wmas",
+      "nameZh": "野生动物管理区（WMA，AGFC 管理或合作的公共狩猎地）",
+      "file": "wmas.geojson",
+      "source": {
+        "label": "AGFC ArcGIS server: GIS/wma_boundaries_app MapServer, layer 0 \"AGFC_WMA_Boundary\" (196 polygons, ftype \"Regulatory Boundary\")",
+        "url": "https://gisec2.agfc.com/arcgis/rest/services/GIS/wma_boundaries_app/MapServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "AGFC WMA pages (wma-sitemap.xml: 138 pages https://www.agfc.com/wma/<slug>/; page titles used as names)",
+          "url": "https://www.agfc.com/wma-sitemap.xml",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "alum-fork-natural-area-wma",
+          "name": "Alum Fork Natural Area WMA"
+        },
+        {
+          "zoneId": "bayou-des-arc-wma",
+          "name": "Bayou Des Arc WMA"
+        },
+        {
+          "zoneId": "bearcat-hollow-wma",
+          "name": "Bearcat Hollow WMA"
+        },
+        {
+          "zoneId": "beaver-lake-wma",
+          "name": "Kirk Dupps Beaver Lake WMA"
+        },
+        {
+          "zoneId": "bell-slough-wma",
+          "name": "Bell Slough WMA"
+        },
+        {
+          "zoneId": "benson-creek-natural-area-wma",
+          "name": "Benson Creek Natural Area WMA"
+        },
+        {
+          "zoneId": "beryl-anthony-lower-ouachita-wma",
+          "name": "Beryl Anthony Lower Ouachita WMA"
+        },
+        {
+          "zoneId": "big-lake-wma",
+          "name": "Big Lake WMA"
+        },
+        {
+          "zoneId": "big-timber-wma",
+          "name": "Big Timber WMA"
+        },
+        {
+          "zoneId": "blevins-wma",
+          "name": "Blevins WMA"
+        },
+        {
+          "zoneId": "blue-mountain-wma",
+          "name": "Blue Mountain WMA"
+        },
+        {
+          "zoneId": "brewer-lake-cypress-creek-wma",
+          "name": "Brewer Lake/Cypress Creek WMA"
+        },
+        {
+          "zoneId": "brushy-creek-wma",
+          "name": "Brushy Creek WMA"
+        },
+        {
+          "zoneId": "buck-island-wma",
+          "name": "Buck Island WMA"
+        },
+        {
+          "zoneId": "buffalo-national-river-wma",
+          "name": "Buffalo National River WMA"
+        },
+        {
+          "zoneId": "camp-robinson-wma",
+          "name": "Camp Robinson WMA"
+        },
+        {
+          "zoneId": "caney-creek-wma",
+          "name": "Caney Creek WMA"
+        },
+        {
+          "zoneId": "casey-jones-wma",
+          "name": "Casey Jones WMA"
+        },
+        {
+          "zoneId": "cattail-marsh-wma",
+          "name": "Cattail Marsh WMA"
+        },
+        {
+          "zoneId": "cedar-creek-wma",
+          "name": "Cedar Creek WMA"
+        },
+        {
+          "zoneId": "cedar-mountain-wma",
+          "name": "Cedar Mountain WMA"
+        },
+        {
+          "zoneId": "cherokee-prairie-natural-area-wma",
+          "name": "Cherokee Prairie Natural Area WMA"
+        },
+        {
+          "zoneId": "cherokee-wma",
+          "name": "Cherokee WMA"
+        },
+        {
+          "zoneId": "cove-creek-natural-area-wma",
+          "name": "Cove Creek Natural Area WMA"
+        },
+        {
+          "zoneId": "crossett-experimental-forest-wma",
+          "name": "Crossett Experimental Forest WMA"
+        },
+        {
+          "zoneId": "cut-off-creek-wma",
+          "name": "Cut-Off Creek WMA"
+        },
+        {
+          "zoneId": "cypress-bayou-wma",
+          "name": "Cypress Bayou WMA"
+        },
+        {
+          "zoneId": "dardanelle-wma",
+          "name": "Dardanelle WMA"
+        },
+        {
+          "zoneId": "dave-donaldson-black-river-wma",
+          "name": "Dave Donaldson Black River WMA"
+        },
+        {
+          "zoneId": "de-queen-lake-wma",
+          "name": "De Queen Lake WMA"
+        },
+        {
+          "zoneId": "degray-lake-wma",
+          "name": "DeGray Lake WMA"
+        },
+        {
+          "zoneId": "departee-creek-wma",
+          "name": "Departee Creek WMA"
+        },
+        {
+          "zoneId": "devils-eyebrow-natural-area-wma",
+          "name": "Devils Eyebrow Natural Area WMA"
+        },
+        {
+          "zoneId": "devils-knob-natural-area-wma",
+          "name": "Devil’s Knob Natural Area WMA"
+        },
+        {
+          "zoneId": "dr-lester-sitzes-iii-bois-darc-wma",
+          "name": "Dr. Lester Sitzes III Bois D’Arc WMA"
+        },
+        {
+          "zoneId": "earl-buss-bayou-deview-wma",
+          "name": "Earl Buss Bayou DeView WMA"
+        },
+        {
+          "zoneId": "ed-gordon-point-remove-wma",
+          "name": "Ed Gordon Point Remove WMA"
+        },
+        {
+          "zoneId": "electric-island-wma",
+          "name": "Electric Island WMA"
+        },
+        {
+          "zoneId": "ethel-wma",
+          "name": "Ethel WMA"
+        },
+        {
+          "zoneId": "falcon-bottoms-natural-area-wma",
+          "name": "Falcon Bottoms Natural Area WMA"
+        },
+        {
+          "zoneId": "fort-chaffee-wma",
+          "name": "Fort Chaffee WMA"
+        },
+        {
+          "zoneId": "foushee-cave-natural-area-wma",
+          "name": "Foushee Cave Natural Area WMA"
+        },
+        {
+          "zoneId": "freddie-black-choctaw-island-wma-deer-research-area-east-unit",
+          "name": "Freddie Black Choctaw Island WMA/Deer Research Area East Unit"
+        },
+        {
+          "zoneId": "freddie-black-choctaw-island-wma-deer-research-area-west-unit",
+          "name": "Freddie Black Choctaw Island WMA/Deer Research Area West Unit"
+        },
+        {
+          "zoneId": "frierson-wma",
+          "name": "Frierson WMA"
+        },
+        {
+          "zoneId": "frog-bayou-wma",
+          "name": "Frog Bayou WMA"
+        },
+        {
+          "zoneId": "galla-creek-wma",
+          "name": "Galla Creek WMA"
+        },
+        {
+          "zoneId": "garrett-hollow-natural-area-wma",
+          "name": "Garrett Hollow Natural Area WMA"
+        },
+        {
+          "zoneId": "gene-rush-wma",
+          "name": "Gene Rush WMA"
+        },
+        {
+          "zoneId": "george-h-dunklin-jr-bayou-meto-wma",
+          "name": "George H. Dunklin Jr. Bayou Meto WMA"
+        },
+        {
+          "zoneId": "goats-beard-bluff-natural-area-wma",
+          "name": "Goat’s Beard Bluff Natural Area WMA"
+        },
+        {
+          "zoneId": "greers-ferry-lake-wma",
+          "name": "Greers Ferry Lake WMA"
+        },
+        {
+          "zoneId": "gum-flats-wma",
+          "name": "Gum Flats WMA"
+        },
+        {
+          "zoneId": "h-e-flanagan-prairie-natural-area-wma",
+          "name": "H. E. Flanagan Prairie Natural Area WMA"
+        },
+        {
+          "zoneId": "hall-creek-barrens-natural-area-wma",
+          "name": "Hall Creek Barrens Natural Area WMA"
+        },
+        {
+          "zoneId": "harold-e-alexander-spring-river-wma",
+          "name": "Harold E. Alexander Spring River WMA"
+        },
+        {
+          "zoneId": "harris-brake-wma",
+          "name": "Harris Brake WMA"
+        },
+        {
+          "zoneId": "hell-creek-natural-area-wma",
+          "name": "Hell Creek Natural Area WMA"
+        },
+        {
+          "zoneId": "henry-gray-hurricane-lake-wma",
+          "name": "Henry Gray Hurricane Lake WMA"
+        },
+        {
+          "zoneId": "hobbs-state-park-conservation-area-wma",
+          "name": "Hobbs State Park Conservation Area WMA"
+        },
+        {
+          "zoneId": "holland-bottoms-wma",
+          "name": "Holland Bottoms WMA"
+        },
+        {
+          "zoneId": "hope-upland-wma",
+          "name": "Hope Upland WMA"
+        },
+        {
+          "zoneId": "hot-springs-state-forest-wma",
+          "name": "Hot Springs State Forest WMA"
+        },
+        {
+          "zoneId": "howard-county-wma",
+          "name": "Howard County WMA"
+        },
+        {
+          "zoneId": "howard-hensley-searcy-co-wma",
+          "name": "Howard Hensley – Searcy Co. WMA"
+        },
+        {
+          "zoneId": "iron-mountain-natural-area-wma",
+          "name": "Iron Mountain Natural Area WMA"
+        },
+        {
+          "zoneId": "j-perry-mikles-lick-creek-wma",
+          "name": "J. Perry Mikles Lick Creek WMA"
+        },
+        {
+          "zoneId": "jack-mountain-wma",
+          "name": "Jack Mountain WMA"
+        },
+        {
+          "zoneId": "jamestown-independence-county-wma",
+          "name": "Jamestown Independence County WMA"
+        },
+        {
+          "zoneId": "jim-kress-wma",
+          "name": "Jim Kress WMA"
+        },
+        {
+          "zoneId": "jones-point-wma",
+          "name": "Jones Point WMA"
+        },
+        {
+          "zoneId": "kingsland-prairie-natural-area-wma",
+          "name": "Kingsland Prairie Natural Area WMA"
+        },
+        {
+          "zoneId": "lafayette-county-wma",
+          "name": "Lafayette County WMA"
+        },
+        {
+          "zoneId": "lake-conway-wma",
+          "name": "Lake Conway WMA"
+        },
+        {
+          "zoneId": "lake-greeson-wma",
+          "name": "Lake Greeson WMA"
+        },
+        {
+          "zoneId": "lake-overcup-wma",
+          "name": "Lake Overcup WMA"
+        },
+        {
+          "zoneId": "lee-county-wma",
+          "name": "Lee County WMA"
+        },
+        {
+          "zoneId": "lee-creek-wma",
+          "name": "Lee Creek WMA"
+        },
+        {
+          "zoneId": "little-bayou-wma",
+          "name": "Little Bayou WMA"
+        },
+        {
+          "zoneId": "little-river-wma",
+          "name": "Little River WMA"
+        },
+        {
+          "zoneId": "loafers-glory-wma",
+          "name": "Loafer’s Glory WMA"
+        },
+        {
+          "zoneId": "longview-saline-natural-area-wma",
+          "name": "Longview Saline Natural Area WMA"
+        },
+        {
+          "zoneId": "maumelle-river-wma",
+          "name": "Maumelle River WMA"
+        },
+        {
+          "zoneId": "mcilroy-madison-county-wma",
+          "name": "McIlroy Madison County WMA"
+        },
+        {
+          "zoneId": "mike-freeze-wattensaw-wma",
+          "name": "Mike Freeze Wattensaw WMA"
+        },
+        {
+          "zoneId": "moro-big-pine-natural-area-wma",
+          "name": "Moro Big Pine Natural Area WMA"
+        },
+        {
+          "zoneId": "mount-magazine-wma",
+          "name": "Mount Magazine WMA"
+        },
+        {
+          "zoneId": "muddy-creek-wma",
+          "name": "Muddy Creek WMA"
+        },
+        {
+          "zoneId": "nacatoch-ravines-natural-area-wma",
+          "name": "Nacatoch Ravines Natural Area WMA"
+        },
+        {
+          "zoneId": "nimrod-lloyd-millwood-wma",
+          "name": "Nimrod Lloyd Millwood WMA"
+        },
+        {
+          "zoneId": "norfork-lake-wma",
+          "name": "Norfork Lake WMA"
+        },
+        {
+          "zoneId": "ozan-wma",
+          "name": "Ozan WMA"
+        },
+        {
+          "zoneId": "ozark-lake-wma",
+          "name": "Ozark Lake WMA"
+        },
+        {
+          "zoneId": "palmetto-flats-natural-area-wma",
+          "name": "Palmetto Flats Natural Area WMA"
+        },
+        {
+          "zoneId": "pat-fitts-oakwood-wma",
+          "name": "Pat Fitts Oakwood WMA"
+        },
+        {
+          "zoneId": "petit-jean-river-wma",
+          "name": "Petit Jean River WMA"
+        },
+        {
+          "zoneId": "pine-city-natural-area-wma",
+          "name": "Pine City Natural Area WMA"
+        },
+        {
+          "zoneId": "piney-creeks-wma",
+          "name": "Piney Creeks WMA"
+        },
+        {
+          "zoneId": "poison-springs-wma",
+          "name": "Poison Springs WMA"
+        },
+        {
+          "zoneId": "prairie-bayou-wma",
+          "name": "Prairie Bayou WMA"
+        },
+        {
+          "zoneId": "provo-wma",
+          "name": "Provo WMA"
+        },
+        {
+          "zoneId": "queen-wilhelmina-state-park-wma",
+          "name": "Queen Wilhelmina State Park WMA"
+        },
+        {
+          "zoneId": "railroad-prairie-natural-area-wma",
+          "name": "Railroad Prairie Natural Area WMA"
+        },
+        {
+          "zoneId": "rainey-wma",
+          "name": "Rainey WMA"
+        },
+        {
+          "zoneId": "rex-hancock-black-swamp-wma",
+          "name": "Rex Hancock Black Swamp WMA"
+        },
+        {
+          "zoneId": "rick-evans-grandview-prairie-wma",
+          "name": "Rick Evans Grandview Prairie WMA"
+        },
+        {
+          "zoneId": "ring-slough-wma",
+          "name": "Ring Slough WMA"
+        },
+        {
+          "zoneId": "river-bend-wma",
+          "name": "River Bend WMA"
+        },
+        {
+          "zoneId": "robert-l-hankins-mud-creek-wma",
+          "name": "Robert L. Hankins Mud Creek WMA"
+        },
+        {
+          "zoneId": "roth-prairie-natural-area-wma",
+          "name": "Roth Prairie Natural Area WMA"
+        },
+        {
+          "zoneId": "sandhills-natural-area-wma",
+          "name": "Sandhills Natural Area WMA"
+        },
+        {
+          "zoneId": "scott-henderson-gulf-mountain-wma",
+          "name": "Scott Henderson Gulf Mountain WMA"
+        },
+        {
+          "zoneId": "seven-devils-wma",
+          "name": "Seven Devils WMA"
+        },
+        {
+          "zoneId": "sheffield-nelson-dagmar-wma",
+          "name": "Sheffield Nelson Dagmar WMA"
+        },
+        {
+          "zoneId": "shirey-bay-rainey-brake-wma",
+          "name": "Shirey Bay Rainey Brake WMA"
+        },
+        {
+          "zoneId": "slippery-hollow-natural-area-wma",
+          "name": "Slippery Hollow Natural Area WMA"
+        },
+        {
+          "zoneId": "spring-bank-wma",
+          "name": "Spring Bank WMA"
+        },
+        {
+          "zoneId": "st-francis-national-forest-wma",
+          "name": "St. Francis National Forest WMA"
+        },
+        {
+          "zoneId": "st-francis-sunken-lands-wma",
+          "name": "St. Francis Sunken Lands WMA"
+        },
+        {
+          "zoneId": "stateline-sand-ponds-natural-area-wma",
+          "name": "Stateline Sand Ponds Natural Area WMA"
+        },
+        {
+          "zoneId": "steve-n-wilson-raft-creek-bottoms-wma",
+          "name": "Steve N. Wilson Raft Creek Bottoms WMA"
+        },
+        {
+          "zoneId": "stone-prairie-wma",
+          "name": "Stone Prairie WMA"
+        },
+        {
+          "zoneId": "sugarloaf-mountains-midland-peak-natural-area-wma",
+          "name": "Sugarloaf Mountains-Midland Peak Natural Area WMA"
+        },
+        {
+          "zoneId": "sulphur-river-wma",
+          "name": "Sulphur River WMA"
+        },
+        {
+          "zoneId": "sweden-creek-natural-area-wma",
+          "name": "Sweden Creek Natural Area WMA"
+        },
+        {
+          "zoneId": "sylamore-wma",
+          "name": "Sylamore WMA"
+        },
+        {
+          "zoneId": "terre-noire-natural-area-wma",
+          "name": "Terre Noire Natural Area WMA"
+        },
+        {
+          "zoneId": "trusten-holder-wma",
+          "name": "Trusten Holder WMA"
+        },
+        {
+          "zoneId": "two-bayou-creek-wma",
+          "name": "Two Bayou Creek WMA"
+        },
+        {
+          "zoneId": "u-of-a-pine-tree-experimental-station-wda",
+          "name": "U of A Pine Tree Experimental Station WDA"
+        },
+        {
+          "zoneId": "village-creek-wma",
+          "name": "Village Creek WMA"
+        },
+        {
+          "zoneId": "w-e-brewer-scatter-creek-wma",
+          "name": "W. E. Brewer Scatter Creek WMA"
+        },
+        {
+          "zoneId": "warren-prairie-natural-area-wma",
+          "name": "Warren Prairie Natural Area WMA"
+        },
+        {
+          "zoneId": "wedington-wma",
+          "name": "Wedington WMA"
+        },
+        {
+          "zoneId": "white-cliffs-natural-area-wma",
+          "name": "White Cliffs Natural Area WMA"
+        },
+        {
+          "zoneId": "white-rock-wma",
+          "name": "White Rock WMA"
+        },
+        {
+          "zoneId": "whitehall-wma",
+          "name": "Whitehall WMA"
+        },
+        {
+          "zoneId": "winona-wma",
+          "name": "Winona WMA"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "canada-goose-zone",
+      "nameZh": "加拿大雁西北区（Northwest Canada Goose Zone，联邦框架里的 22 个县）",
+      "source": {
+        "label": "AGFC, Waterfowl Dates, Rules and Regulations (2026-27 Canada goose seasons, one set of dates statewide)",
+        "url": "https://www.agfc.com/hunting/waterfowl/waterfowl-dates-rules-regulations/",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "USFWS MGBH Memorandum 2026-01 (2026-08-27), Canada goose zones, Mississippi Flyway, Arkansas: \"Northwest Zone: Baxter, Benton, Boone, Carroll, Conway, Crawford, Faulkner, Franklin, Johnson, Logan, Madison, Marion, Newton, Perry, Pope, Pulaski, Searcy, Sebastian, Scott, Van Buren, Washington, and Yell Counties\"",
+          "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "AGFC ArcGIS server: WMD/Zones MapServer, layer 9 \"Northwest Canada Goose Zone\"",
+          "url": "https://gisec2.agfc.com/arcgis/rest/services/WMD/Zones/MapServer/9",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "northwest",
+          "reason": "Northwest Canada Goose Zone: AGFC's 2026-27 waterfowl page gives one statewide Canada goose season (no zone); the zone survives only in the USFWS 2026 memo (22 counties) and AGFC's GIS layer 9, so no hunt uses it - not drawn"
+        }
+      ]
+    },
+    {
+      "layer": "cwd-tiers",
+      "nameZh": "CWD 管理区的 Tier 1 / Tier 2 分级（运输鹿和马鹿尸体的规定按分级）",
+      "source": {
+        "label": "AGFC, CWD-Related Wildlife Hunting Regulations (\"2026-27 CWD Management Zone\"; \"Sevier and Grant counties were added to Tier 2 of the CWD Management Zone\"; Tier 1 / Tier 2 shown on a map image only)",
+        "url": "https://www.agfc.com/hunting/deer/chronic-wasting-disease/cwd-related-wildlife-hunting-regulations/",
+        "accessed": "2026-12-20"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "tier-1",
+          "reason": "CWD Management Zone Tier 1: AGFC shows the tiers only on a map image (brown); its GIS layer has one CWD Management Zone polygon - not drawn"
+        },
+        {
+          "zoneId": "tier-2",
+          "reason": "CWD Management Zone Tier 2: AGFC shows the tiers only on a map image (tan); its GIS layer has one CWD Management Zone polygon - not drawn"
+        }
+      ]
+    },
+    {
+      "layer": "national-forest-wmas",
+      "nameZh": "国家森林 WMA（Ozark National Forest WMA 等，不在 AGFC 的 WMA 页面名单上）",
+      "source": {
+        "label": "AGFC ArcGIS server: APP_AGFC MapServer, layer 11 \"Ozark National Forest WMA (ONF)\" (query answers \"Requested operation is not supported by this service\")",
+        "url": "https://gisec2.agfc.com/arcgis/rest/services/APP_AGFC/MapServer/11",
+        "accessed": "2026-12-20"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "ozark-national-forest-wma",
+          "reason": "Ozark National Forest WMA: no /wma/ page in AGFC's WMA sitemap and AGFC's ONF layer does not answer queries - not drawn"
+        }
+      ]
+    },
+    {
+      "layer": "alligator-hunt-waters",
+      "nameZh": "公共水域猎鳄许可的水体（Millwood Lake、Little River、Lake Erling 等）",
+      "source": {
+        "label": "AGFC, Alligator Permit Application Schedule (\"Alligator Zone Map\"; public-land permits by AMZ 1-3; \"The Private Land Alligator Hunt takes place only in Alligator Management Zones 1, 2 and 3\")",
+        "url": "https://www.agfc.com/hunting/more-game/alligator/permit-application-schedule/",
+        "accessed": "2026-12-20"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "millwood-lake",
+          "reason": "Millwood Lake (public-land alligator permits, AMZ 1): no AGFC hunt-area layer; use alligator-zones (or wmas nimrod-lloyd-millwood-wma for the WMA part) - not drawn"
+        },
+        {
+          "zoneId": "little-river",
+          "reason": "Little River below Millwood Lake (public-land alligator permits, AMZ 1): no AGFC hunt-area layer; use alligator-zones - not drawn"
+        },
+        {
+          "zoneId": "lake-erling",
+          "reason": "Lake Erling (public-land alligator permits, AMZ 1): no AGFC hunt-area layer; use alligator-zones - not drawn"
+        },
+        {
+          "zoneId": "bragg-lake",
+          "reason": "Bragg Lake (public-land alligator permits, AMZ 2): no AGFC hunt-area layer; use alligator-zones - not drawn"
+        },
+        {
+          "zoneId": "lake-columbia",
+          "reason": "Lake Columbia (public-land alligator permits, AMZ 2): no AGFC hunt-area layer; use alligator-zones - not drawn"
+        },
+        {
+          "zoneId": "lower-arkansas-river-wetland-complex",
+          "reason": "Lower Arkansas River Wetland Complex (public-land alligator permits, AMZ 3): no AGFC hunt-area layer; use alligator-zones - not drawn"
+        },
+        {
+          "zoneId": "yellow-lake",
+          "reason": "Yellow Lake (Pine Bluff Arsenal) (public-land alligator permits, AMZ 3): no AGFC hunt-area layer; use alligator-zones - not drawn"
+        },
+        {
+          "zoneId": "delta-wetland-complex",
+          "reason": "Delta Wetland Complex (Lake Chicot, Wilson Brake Lake, Lake Wallace, Lake Enterprise, Grand Lake) (public-land alligator permits, AMZ 3): no AGFC hunt-area layer; use alligator-zones - not drawn"
+        }
+      ]
+    },
+    {
+      "layer": "elk-hunt-areas",
+      "nameZh": "公共地马鹿抽签猎区（Buffalo National River 的指定区域、Richland Valley 马鹿保护区）",
+      "source": {
+        "label": "AGFC, Elk (\"Statewide Elk Management Zone Legend\"; \"Core Elk Management Zone (Boone, Carroll, Madison, Newton and Searcy counties)\")",
+        "url": "https://www.agfc.com/hunting/more-game/elk/",
+        "accessed": "2026-12-20"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "buffalo-national-river-designated-areas",
+          "reason": "designated elk hunt areas of the Buffalo National River: no open AGFC layer; use elk-zones core (+ wmas buffalo-national-river-wma) - not drawn"
+        },
+        {
+          "zoneId": "richland-valley-sonny-varnell-elk-conservation-area",
+          "reason": "Richland Valley Sonny Varnell Elk Conservation Area: not in AGFC's WMA layer; use elk-zones core - not drawn"
+        }
+      ]
+    },
+    {
+      "layer": "wmas-no-public-access",
+      "nameZh": "AGFC 图层里注明“不开放公众进入”的三处 WMA",
+      "source": {
+        "label": "AGFC ArcGIS server: GIS/wma_boundaries_app MapServer, layer 0 \"AGFC_WMA_Boundary\" (196 polygons, ftype \"Regulatory Boundary\")",
+        "url": "https://gisec2.agfc.com/arcgis/rest/services/GIS/wma_boundaries_app/MapServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "big-creek-wma",
+          "reason": "Big Creek WMA (Monroe County, AGFC, 284 acres): AGFC GIS comment \"NO PUBLIC ACCESS DO NOT SHOW ON PUBLIC USE MAPS\", no WMA page - not drawn"
+        },
+        {
+          "zoneId": "smoke-hole-natural-area-wma",
+          "reason": "Smoke Hole Natural Area WMA (Stone County, ANHC, 454 acres): AGFC GIS comment \"NO PUBLIC ACCESS DO NOT SHOW ON PUBLIC USE MAPS\", no WMA page - not drawn"
+        },
+        {
+          "zoneId": "wittsburg-natural-area-wma",
+          "reason": "Wittsburg Natural Area WMA (Cross County, ANHC, 155 acres): AGFC GIS comment \"NO PUBLIC ACCESS DO NOT SHOW ON PUBLIC USE MAPS\", no WMA page - not drawn"
+        }
+      ]
+    },
+    {
+      "layer": "wma-deer-zones",
+      "nameZh": "WMA 和国家野生动物保护区自己的鹿报到区号（WMA Deer Zone Map）",
+      "source": {
+        "label": "AGFC, Deer hunting (\"For deer harvested on public lands, use this WMA Deer Zone Map for zone numbers.\" - a Google Drive file, not fetched)",
+        "url": "https://www.agfc.com/hunting/deer/",
+        "accessed": "2026-12-20"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "public-land deer are checked to WMA zone numbers on a \"WMA Deer Zone Map\" (Google Drive, not fetched); hunts on a WMA use wmas ids - not drawn"
+        }
+      ]
+    }
+  ]
+}

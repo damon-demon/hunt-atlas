@@ -335,6 +335,14 @@ main {
 }
 .state-tabs {
   margin: 0 0 14px;
+  /* 19+ states: wrap onto more rows instead of squeezing names into stacked characters. */
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  border-radius: 20px;
+}
+.state-tabs a {
+  white-space: nowrap;
 }
 .sources {
   margin-top: 18px;
@@ -1670,6 +1678,11 @@ legend {
 }
 .points-table td {
   font-size: 13.5px;
+}
+/* Keep short columns (e.g. "积分何时清零") readable when long text fills the others; .table-wrap scrolls on phones. */
+.points-table th,
+.points-table td {
+  min-width: 6em;
 }
 .keypoints {
   margin-top: 16px;
