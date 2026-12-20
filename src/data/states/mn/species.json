@@ -1,0 +1,1002 @@
+[
+  {
+    "speciesId": "whitetail-deer",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw",
+      "landowner"
+    ],
+    "summaryZh": "白尾鹿全州都有，是明尼苏达最主要的大型猎物（2025 年登记收获 186,368 头）。**枪猎、弓猎、前装枪执照都直接买、不限量**（居民 $34、非居民 $185，8 月 1 日起卖），每人每年各 1 张。130 个 DPA 按类别定限额：7 个只准公鹿、32 个「Lottery」区枪猎 / 前装枪要抽无角鹿许可（免费、优先积分，居民和非居民同池）、其余任意性别或 2 / 3 / 5 只限额（可加买奖励许可）。全州每人最多 5 头、公鹿 1 头；州立公园等地另有特别鹿猎抽签。2025 年枪猎成功率 32.4%、弓猎 22.7%、前装枪 20.1%。",
+    "seasonsZh": "2026 年：\n- **弓猎**：9 月 19 日–12 月 31 日，全州（Itasca 州立公园 DPA 287 除外）\n- **青少年鹿季**：10 月 15–18 日，全州（10–17 岁）\n- **早季无角鹿**：10 月 15–18 日，部分 DPA\n- **枪猎**：100 系列和 604、679、684 是 11 月 7–22 日；200 系列和 338、341、605、642–649、655、661、666、671、685 是 11 月 7–15 日；东南部晚季（338、341、605、642–649）11 月 21–29 日；都会区 DPA 601 是 11 月 7–29 日\n- **前装枪**：11 月 28 日–12 月 13 日，全州\n- **晚季 CWD 猎**：12 月 18–20 日（605、642、643、645–649、655）",
+    "bagLimitZh": "- 全州每人 5 头，公鹿 1 头（DPA 643、645–649、655 除外）；早季无角鹿和晚季 CWD 猎的鹿不算\n- 各 DPA：只准公鹿 / Lottery（没抽中只能打 1 头公鹿）/ 任意性别 1 只 / 2 只 / 3 只 / 5 只\n- 合法公鹿：至少一支角 3 英寸以上",
+    "tagFees": [
+      {
+        "nameZh": "鹿枪猎执照（Deer by Firearms）",
+        "nameEn": "Deer Firearms License",
+        "residentFee": 34,
+        "nonresidentFee": 185,
+        "noteZh": "直接买、不限量，8 月 1 日起卖；居民 13–17 岁 $5、10–12 岁免费（非居民同）。在「Lottery」类 DPA 只能打公鹿，除非抽中无角鹿许可：买执照时申报一个 Lottery DPA 就自动参加（2027 年 9 月 9 日截止，免费，优先积分；2025 年 11,832 张、38,917 份申请；2026 年没有剩余许可）。青少年（18 岁以下）在 Lottery 区可直接打任意性别。",
+        "group": "tag",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "鹿弓猎执照（Deer by Archery）",
+        "nameEn": "Deer Archery License",
+        "residentFee": 34,
+        "nonresidentFee": 185,
+        "noteZh": "直接买、不限量；除只准公鹿区外**全州任意性别**（Lottery 区也不用抽）；可用竖弓或十字弓。12–15 岁要 Firearms Safety 证书。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "鹿前装枪执照（Deer by Muzzleloader）",
+        "nameEn": "Deer Muzzleloader License",
+        "residentFee": 34,
+        "nonresidentFee": 185,
+        "noteZh": "直接买、不限量；季节 11 月 28 日–12 月 13 日全州。在 Lottery 区同样要抽前装枪无角鹿许可（2025 年 972 张、1,779 份申请）。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "鹿奖励许可（Bonus Permit）",
+        "nameEn": "Deer Bonus Permit",
+        "residentFee": 18,
+        "nonresidentFee": 91,
+        "noteZh": "在 2 / 3 / 5 只限额区多打无角鹿（不能打公鹿），弓、枪、前装枪季都能用；含 $1 鹿肉捐赠。600 系列部分 DPA 另有疾病管理无角鹿许可（价格表 $1.50，含手续费 $2.50）；早季无角鹿许可（居民 $8.50 / 非居民 $45）已经「no longer required」。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "特别鹿猎许可（Special Hunt）",
+        "nameEn": "Special Deer Hunt Permit",
+        "residentFee": 1,
+        "nonresidentFee": 1,
+        "noteZh": "州立公园、保护区、自然区等的特别枪猎 / 前装枪猎：抽签（优先积分，2026 年起和无角鹿分开记分），每种武器最多报 1 个，只收 $1 手续费；还要有对应的鹿执照。部分州立公园不限人数、不用许可。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "土地主鹿执照（Landowner）",
+        "nameEn": "Landowner Deer License",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：在 80 英亩以上农牧地的居民、租户和**非居民土地主**，只在自己的地上多打 1 头无角鹿（任意性别 / 2 / 3 / 5 只限额区），每人每年 1 张；开季第一个周末以外要允许公众打猎。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "deer-permit-areas",
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR：Deer hunting（季节、执照、无角鹿抽签）",
+        "url": "https://www.dnr.state.mn.us/hunting/deer/index.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR：Special deer hunts（州立公园、保护区等特别鹿猎和抽签）",
+        "url": "https://www.dnr.state.mn.us/hunting/deer/special-deer-hunts.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR：Hunting season dates（狩猎季和抽签截止日历：2027 年熊、青少年鹿、草原松鸡、无角鹿和特别鹿猎、春季火鸡 WMA 抽签）",
+        "url": "https://www.dnr.state.mn.us/hunting/seasons.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR：CWD hunts（晚季 CWD 猎、疾病管理许可 $2.50）",
+        "url": "https://www.dnr.state.mn.us/cwd/cwd-hunts.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR：2025 Minnesota Deer Harvest Report（2026 年 3 月：执照销售、收获、成功率、无角鹿和特别鹿猎抽签按优先档的结果）",
+        "url": "https://files.dnr.state.mn.us/wildlife/deer/reports/harvest/deerharvest_2025.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR：Deer harvest statistics（历年鹿收获报告）",
+        "url": "https://www.dnr.state.mn.us/mammals/deer/management/statistics.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minnesota Rules 6232.1800（无角鹿许可抽签：资格、截止、优先）",
+        "url": "https://www.revisor.mn.gov/rules/6232.1800/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minnesota Rules 6232.1600（特别鹿猎抽签）",
+        "url": "https://www.revisor.mn.gov/rules/6232.1600/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minnesota Statutes 97A.475（执照费：居民、非居民、附加费）",
+        "url": "https://www.revisor.mn.gov/statutes/cite/97A.475",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minnesota Statutes 97B.301（鹿执照）",
+        "url": "https://www.revisor.mn.gov/statutes/cite/97B.301",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "elk",
+    "status": "limited",
+    "access": [
+      "draw",
+      "landowner"
+    ],
+    "summaryZh": "**只限居民、终身一次**：只在西北角 Kittson、Marshall、Beltrami 县一带三个马鹿区（10 Grygla、20 Kittson 中部、30 Kittson 东北）开放，2026 年只有 **12 张**。随机抽签、没有积分，但法定 20% 名额（2026 年 2 张）给申请满 10 次、从没拿过执照的人；个人或 2 人小队申请（2 人共用 1 张执照）。申请 $4、执照 $287（DNR 页面含手续费 $5 / $288）；猎前要参加强制说明会。2027 年 5 月起接受申请。",
+    "seasonsZh": "2026 年（2027 年未公布）：\n- **任意性别**：A（10 区）1 张、C（20 区）1 张、E（30 区）1 张，9 月 12–20 日\n- **无角**：B（10 区）1 张、D（20 区）2 张、F（30 区）2 张，9 月 12–20 日；G（30 区）4 张，9 月 26 日–10 月 4 日",
+    "bagLimitZh": "- 每张执照 1 头（2 人小队共用），限执照上的季节、猎区和类型\n- 终身一次",
+    "tagFees": [
+      {
+        "nameZh": "马鹿申请费（只限居民）",
+        "nameEn": "Elk Application",
+        "residentFee": 4,
+        "noteZh": "每人 $4（DNR 页面含手续费 $5），不退；「A separate lottery will be conducted for each season」。只限居民（「A person is eligible for an elk license only if the person: (1) is a resident; and (2) has never been issued an elk license」）。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "马鹿执照（Elk，最多 2 人共用）",
+        "nameEn": "Elk License (party of up to two)",
+        "residentFee": 287,
+        "noteZh": "抽中后买，「for a party of not more than two persons, $287」（含手续费 $288）。中签但没买的人以后还能申请，并多记一次申请次数（10 次以上有 20% 保留名额）。另有最多 20% 名额给 160 英亩以上农地的土地主 / 租户。",
+        "group": "tag",
+        "stage": "if-drawn"
+      }
+    ],
+    "zoneLayer": "elk-zones",
+    "residentOnly": true,
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR：Elk hunting（2026 年马鹿季、执照数、申请规则、费用）",
+        "url": "https://www.dnr.state.mn.us/hunting/elk/index.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minnesota Statutes 97A.433（马鹿执照：只限居民、终身一次、申请满 10 次的 20% 名额）",
+        "url": "https://www.revisor.mn.gov/statutes/cite/97A.433",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minnesota Rules 6232.4500（马鹿抽签：随机、组队、截止）",
+        "url": "https://www.revisor.mn.gov/rules/6232.4500/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minnesota Statutes 97A.475（执照费：居民、非居民、附加费）",
+        "url": "https://www.revisor.mn.gov/statutes/cite/97A.475",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "black-bear",
+    "status": "open",
+    "access": [
+      "draw",
+      "otc",
+      "otc-quota"
+    ],
+    "summaryZh": "美洲黑熊在北部森林。北部 **15 个配额区**按优先积分抽签（2026 年 5,330 张；居民和非居民同池、没有非居民上限），热门区申请前要已有 4 分以上；**无配额区执照直接买、不限量**（几乎全是私人土地，2025 年卖出创纪录的 4,723 张）。居民 $44、非居民 $230，申请 $4；2027 年抽签 4 月开放、5 月 7 日截止（规则手册印 5 月 1 日）。可用诱饵（2026 年 8 月 14 日、2027 年 8 月 13 日起，每人最多 3 个登记诱饵站），不能用猎犬。2025 年收获 2,878 头，配额区成功率 45%、全州 31%。",
+    "seasonsZh": "2026 年：\n- **设诱饵**：8 月 14 日起\n- **熊季**：9 月 1 日–10 月 18 日（配额区限执照上的区；无配额区只在无配额区）\n- **2027**：抽签 4 月开放、5 月 7 日截止（规则手册印 5 月 1 日）；8 月 13 日起设诱饵；熊季 9 月 1 日–10 月 17 日",
+    "bagLimitZh": "- 每张执照 1 头（不能打一岁以下的幼熊）\n- 同一年最多 1 张配额区 + 1 张无配额区执照\n- 必须交牙齿样本",
+    "tagFees": [
+      {
+        "nameZh": "熊抽签申请费",
+        "nameEn": "Bear Application",
+        "residentFee": 4,
+        "nonresidentFee": 4,
+        "noteZh": "居民和非居民同一个抽签；第一、第二志愿各一个配额区，或选「Area 99」只攒 1 分。最多 4 人组队、按分最少的人。2027 年 5 月 7 日截止（规则手册印 5 月 1 日，保险起见早报）。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "熊执照（配额区）",
+        "nameEn": "Bear License (quota area)",
+        "residentFee": 44,
+        "nonresidentFee": 230,
+        "noteZh": "抽中后 6 月 1 日–8 月 1 日买（DNR 价格含手续费 $45 / $231；13–17 岁 $5、10–12 岁免费）；拿到后积分清零。没买的和剩余执照 8 月 1 日后第三个工作日中午起任何人先到先得（2026 年 8 月 5 日、886 张，「typically sell out in a matter of minutes」）。",
+        "group": "tag",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "无配额区熊执照（No Quota）",
+        "nameEn": "No Quota Bear License",
+        "residentFee": 44,
+        "nonresidentFee": 230,
+        "noteZh": "不用抽签、不限量，直接买；只在无配额区有效，买时要选打算猎的登记区块（按 DPA）。可以和配额区执照同一年各打 1 头，不影响抽签积分。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "熊诱饵桶附加费（只限居民）",
+        "nameEn": "Bear Bait Drum Surcharge",
+        "residentFee": 5,
+        "noteZh": "「A resident may use a drum on public land but must pay a $5 surcharge per drum」——非居民在公共土地上不能用桶。",
+        "group": "other",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "bear-permit-areas",
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR 2026 Bear Hunting Regulations（熊执照类型和价格、诱饵站、登记、用狗）",
+        "url": "https://files.dnr.state.mn.us/recreation/hunting/bear/bear-regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR：Status of Minnesota Black Bears, 2025（2026 年 2 月：申请人数、各单元配额、按优先档的中签率、收获和成功率）",
+        "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR：Bear hunting（2026 年各配额区执照数、剩余执照）",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/index.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR：Apply for a bear license（优先档、第二志愿、Area 99、军人优先）",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/apply.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR：Hunting season dates（狩猎季和抽签截止日历：2027 年熊、青少年鹿、草原松鸡、无角鹿和特别鹿猎、春季火鸡 WMA 抽签）",
+        "url": "https://www.dnr.state.mn.us/hunting/seasons.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minnesota Rules 6232.2900（熊配额区抽签：优先、组队、Area 99、剩余执照）",
+        "url": "https://www.revisor.mn.gov/rules/6232.2900/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minnesota Statutes 97B.405（熊执照抽签优先）",
+        "url": "https://www.revisor.mn.gov/statutes/cite/97B.405",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minnesota Statutes 97A.475（执照费：居民、非居民、附加费）",
+        "url": "https://www.revisor.mn.gov/statutes/cite/97A.475",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "wild-turkey",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "东部野火鸡分布在南部和中部，**执照不用抽签**：直接买（居民 $26、非居民 $96），春季 3 月 1 日起、秋季 8 月 1 日起卖，不用小型猎物执照；只有成年枪猎者想在春季 A 时段进 Carlos Avery 或 Whitewater WMA 要先抽签（$4，2027 年 2 月 12 日截止，居民和非居民同池）。春季成年人用枪要选一个时段（A–F，只在该时段和最后的 F 段打），只用弓的执照和 17 岁以下青少年全季全州；秋季全州、任意性别 1 只。不能用狗、诱饵和活诱子；只能用霰弹枪（10 号以下、4 号或更小的弹）、弓或十字弓。",
+    "seasonsZh": "2026–27 年：\n- **秋季**：2026 年 10 月 3 日–11 月 1 日，全州\n- **春季 2027**：A 4 月 14–20 日、B 4 月 21–27 日、C 4 月 28 日–5 月 4 日、D 5 月 5–11 日、E 5 月 12–18 日、F 5 月 19–31 日；只用弓 / 青少年 4 月 14 日–5 月 31 日",
+    "bagLimitZh": "- 春季每季 1 只有胡须的火鸡\n- 秋季 1 只任意性别\n- 24 小时内登记",
+    "tagFees": [
+      {
+        "nameZh": "火鸡执照（Turkey）",
+        "nameEn": "Wild Turkey License",
+        "residentFee": 26,
+        "nonresidentFee": 96,
+        "noteZh": "春季（枪猎选时段，或只用弓、全季）、秋季各一张，**不抽签**；不能同时买春季枪猎和只用弓的执照。13–17 岁 $5、13 岁以下免费；12 岁以上要 Firearms Safety 证书。可在任何许可区打（买时只问你主要在哪个区）。",
+        "group": "tag",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "春季火鸡 WMA 抽签申请费",
+        "nameEn": "Spring Turkey WMA Lottery Application",
+        "residentFee": 4,
+        "nonresidentFee": 4,
+        "noteZh": "只有 18 岁以上枪猎者想在春季 A 时段进入 Carlos Avery 或 Whitewater WMA 才要报；最多 4 人组队，按分最低的人；以前的春季火鸡积分转入。2027 年 2 月 12 日截止。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "turkey-permit-areas",
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR：Wild turkey hunting（2026 秋季火鸡、登记、方法）",
+        "url": "https://www.dnr.state.mn.us/hunting/turkey/index.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR：Turkey hunting questions & answers（春季火鸡执照直接买；Carlos Avery 和 Whitewater WMA 的 A 时段抽签、$4、组队、积分转入）",
+        "url": "https://www.dnr.state.mn.us/hunting/turkey/turkey-hunting-faq.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR：Hunting season dates（狩猎季和抽签截止日历：2027 年熊、青少年鹿、草原松鸡、无角鹿和特别鹿猎、春季火鸡 WMA 抽签）",
+        "url": "https://www.dnr.state.mn.us/hunting/seasons.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minnesota Statutes 97A.435（火鸡执照）",
+        "url": "https://www.revisor.mn.gov/statutes/cite/97A.435",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minnesota Statutes 97A.475（执照费：居民、非居民、附加费）",
+        "url": "https://www.revisor.mn.gov/statutes/cite/97A.475",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "moose",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "明尼苏达**没有州驼鹿狩猎季**（「There is no state moose hunting season」）；DNR 估计东北部约 3,700 头（2009 年约 8,000 头）。部落可能在自己的区域有驼鹿季，与州执照无关。",
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR：Moose（驼鹿种群和管理）",
+        "url": "https://www.dnr.state.mn.us/moose/index.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minnesota Statutes 97A.431（驼鹿执照）",
+        "url": "https://www.revisor.mn.gov/statutes/cite/97A.431",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "bobcat",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "短尾猫可以猎和诱捕：北区 12 月 12 日–1 月 17 日、南区 1 月 2–17 日，猎和诱捕合计每人 5 只、I-94 以南最多 1 只。要小型猎物执照（诱捕另要诱捕执照）；**非居民用枪猎要另买 $183 非居民浣熊 / 短尾猫执照**，诱捕只能在自己的土地上。毛皮和头要送 DNR 登记（2026 年起只交头）。",
+    "seasonsZh": "2026–27 年：\n- **北区**：2026 年 12 月 12 日–2027 年 1 月 17 日\n- **南区**：2027 年 1 月 2–17 日",
+    "bagLimitZh": "- 猎和诱捕合计每人 5 只，I-94 以南最多 1 只\n- 季节结束 48 小时内送检登记",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 22,
+        "nonresidentFee": 102,
+        "noteZh": "16 岁以上打小型猎物（高地鸟、水禽、鸽、丘鹬、沙锥、秧鸡、沙丘鹤、兔、树松鼠、狐等毛皮动物）都要有；居民 16 岁以下、非居民 16 岁以下不用。居民 16–17 岁 $5、65 岁以上 $13.50；非居民 16–17 岁 $5。**72 小时执照**居民 $19 / 非居民 $75，已含州水禽和雉鸡印花。执照年 3 月 1 日–次年 2 月底；价格不含 $1 手续费。居民也可买 Sports（钓鱼 + 小型猎物，$41）或 Super Sports（再加印花和 1 张鹿执照，$100）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民浣熊 / 短尾猫执照（Raccoon or Bobcat）",
+        "nameEn": "Nonresident Raccoon or Bobcat License",
+        "nonresidentFee": 183,
+        "noteZh": "非居民**用枪**猎浣熊或短尾猫要有，另要非居民小型猎物执照（「A nonresident must have a nonresident furbearer license and a nonresident small game license to take raccoon and bobcat by firearm」）；猎狐只要小型猎物执照，猎郊狼什么都不用。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "诱捕执照（Trapping License）",
+        "nameEn": "Trapping License",
+        "residentFee": 23,
+        "nonresidentFee": 84,
+        "noteZh": "诱捕毛皮动物要有，**另外还要小型猎物执照**。居民 13–17 岁 $5、65 岁以上 $11.50、13 岁以下不用；1989 年 12 月 31 日以后出生、以前没买过诱捕执照的人要有诱捕者教育证书或学徒验证。**非居民 $84，只能在自己在明尼苏达拥有的土地上诱捕**（「Nonresidents may trap only on land they own in Minnesota」）。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minnesota Statutes 97A.475（执照费：居民、非居民、附加费）",
+        "url": "https://www.revisor.mn.gov/statutes/cite/97A.475",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "coyote",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "郊狼在明尼苏达是**不受保护的动物**：全年可猎，居民和非居民都**不用执照**（「A small game license is not needed to take coyotes with a firearm」）。1 月 1 日–3 月 15 日可用灯光夜猎；WMA 上只能在 9 月 1 日–2 月底打（或正在猎其他受保护物种时）。诱捕郊狼仍要小型猎物和诱捕执照。",
+    "seasonsZh": "- 全年开放（WMA 上 9 月 1 日–2 月底）",
+    "bagLimitZh": "- 不限只数",
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "red-fox",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "赤狐猎和诱捕北区 10 月 17 日、南区 10 月 24 日–3 月 15 日，不限只数；要小型猎物执照（非居民也一样，不用非居民毛皮动物执照），诱捕另要诱捕执照（非居民只能在自己的土地上）。浣熊和狐可昼夜猎（开季当天 9 点前不行），1 月 1 日–3 月 15 日可用灯光猎狐。",
+    "seasonsZh": "2026–27 年：\n- **北区**：2026 年 10 月 17 日–2027 年 3 月 15 日\n- **南区**：2026 年 10 月 24 日–2027 年 3 月 15 日",
+    "bagLimitZh": "- 不限只数",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 22,
+        "nonresidentFee": 102,
+        "noteZh": "16 岁以上打小型猎物（高地鸟、水禽、鸽、丘鹬、沙锥、秧鸡、沙丘鹤、兔、树松鼠、狐等毛皮动物）都要有；居民 16 岁以下、非居民 16 岁以下不用。居民 16–17 岁 $5、65 岁以上 $13.50；非居民 16–17 岁 $5。**72 小时执照**居民 $19 / 非居民 $75，已含州水禽和雉鸡印花。执照年 3 月 1 日–次年 2 月底；价格不含 $1 手续费。居民也可买 Sports（钓鱼 + 小型猎物，$41）或 Super Sports（再加印花和 1 张鹿执照，$100）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "诱捕执照（Trapping License）",
+        "nameEn": "Trapping License",
+        "residentFee": 23,
+        "nonresidentFee": 84,
+        "noteZh": "诱捕毛皮动物要有，**另外还要小型猎物执照**。居民 13–17 岁 $5、65 岁以上 $11.50、13 岁以下不用；1989 年 12 月 31 日以后出生、以前没买过诱捕执照的人要有诱捕者教育证书或学徒验证。**非居民 $84，只能在自己在明尼苏达拥有的土地上诱捕**（「Nonresidents may trap only on land they own in Minnesota」）。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "gray-fox",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "灰狐和赤狐同一个季节：北区 10 月 17 日、南区 10 月 24 日–3 月 15 日，不限只数；要小型猎物执照，诱捕另要诱捕执照（非居民只能在自己的土地上）。",
+    "seasonsZh": "2026–27 年：\n- **北区**：2026 年 10 月 17 日–2027 年 3 月 15 日\n- **南区**：2026 年 10 月 24 日–2027 年 3 月 15 日",
+    "bagLimitZh": "- 不限只数",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 22,
+        "nonresidentFee": 102,
+        "noteZh": "16 岁以上打小型猎物（高地鸟、水禽、鸽、丘鹬、沙锥、秧鸡、沙丘鹤、兔、树松鼠、狐等毛皮动物）都要有；居民 16 岁以下、非居民 16 岁以下不用。居民 16–17 岁 $5、65 岁以上 $13.50；非居民 16–17 岁 $5。**72 小时执照**居民 $19 / 非居民 $75，已含州水禽和雉鸡印花。执照年 3 月 1 日–次年 2 月底；价格不含 $1 手续费。居民也可买 Sports（钓鱼 + 小型猎物，$41）或 Super Sports（再加印花和 1 张鹿执照，$100）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "诱捕执照（Trapping License）",
+        "nameEn": "Trapping License",
+        "residentFee": 23,
+        "nonresidentFee": 84,
+        "noteZh": "诱捕毛皮动物要有，**另外还要小型猎物执照**。居民 13–17 岁 $5、65 岁以上 $11.50、13 岁以下不用；1989 年 12 月 31 日以后出生、以前没买过诱捕执照的人要有诱捕者教育证书或学徒验证。**非居民 $84，只能在自己在明尼苏达拥有的土地上诱捕**（「Nonresidents may trap only on land they own in Minnesota」）。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "american-badger",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "美洲獾猎和诱捕北区 10 月 17 日、南区 10 月 24 日–3 月 15 日，不限只数；只能白天猎（开季当天 9 点起）。要小型猎物执照，诱捕另要诱捕执照（非居民只能在自己的土地上）。",
+    "seasonsZh": "2026–27 年：\n- **北区**：2026 年 10 月 17 日–2027 年 3 月 15 日\n- **南区**：2026 年 10 月 24 日–2027 年 3 月 15 日",
+    "bagLimitZh": "- 不限只数",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 22,
+        "nonresidentFee": 102,
+        "noteZh": "16 岁以上打小型猎物（高地鸟、水禽、鸽、丘鹬、沙锥、秧鸡、沙丘鹤、兔、树松鼠、狐等毛皮动物）都要有；居民 16 岁以下、非居民 16 岁以下不用。居民 16–17 岁 $5、65 岁以上 $13.50；非居民 16–17 岁 $5。**72 小时执照**居民 $19 / 非居民 $75，已含州水禽和雉鸡印花。执照年 3 月 1 日–次年 2 月底；价格不含 $1 手续费。居民也可买 Sports（钓鱼 + 小型猎物，$41）或 Super Sports（再加印花和 1 张鹿执照，$100）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "诱捕执照（Trapping License）",
+        "nameEn": "Trapping License",
+        "residentFee": 23,
+        "nonresidentFee": 84,
+        "noteZh": "诱捕毛皮动物要有，**另外还要小型猎物执照**。居民 13–17 岁 $5、65 岁以上 $11.50、13 岁以下不用；1989 年 12 月 31 日以后出生、以前没买过诱捕执照的人要有诱捕者教育证书或学徒验证。**非居民 $84，只能在自己在明尼苏达拥有的土地上诱捕**（「Nonresidents may trap only on land they own in Minnesota」）。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "raccoon",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "浣熊猎和诱捕北区 10 月 17 日、南区 10 月 24 日–3 月 15 日，不限只数，可昼夜猎：夜猎要步行，只有狗把浣熊逼上树或困住后才能用灯，步枪 / 手枪只能 .17 或 .22 边缘发火。要小型猎物执照；**非居民用枪猎另要 $183 执照**，诱捕只能在自己的土地上。禁猎期可以用狗追（不能打）。",
+    "seasonsZh": "2026–27 年：\n- **北区**：2026 年 10 月 17 日–2027 年 3 月 15 日\n- **南区**：2026 年 10 月 24 日–2027 年 3 月 15 日",
+    "bagLimitZh": "- 不限只数",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 22,
+        "nonresidentFee": 102,
+        "noteZh": "16 岁以上打小型猎物（高地鸟、水禽、鸽、丘鹬、沙锥、秧鸡、沙丘鹤、兔、树松鼠、狐等毛皮动物）都要有；居民 16 岁以下、非居民 16 岁以下不用。居民 16–17 岁 $5、65 岁以上 $13.50；非居民 16–17 岁 $5。**72 小时执照**居民 $19 / 非居民 $75，已含州水禽和雉鸡印花。执照年 3 月 1 日–次年 2 月底；价格不含 $1 手续费。居民也可买 Sports（钓鱼 + 小型猎物，$41）或 Super Sports（再加印花和 1 张鹿执照，$100）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民浣熊 / 短尾猫执照（Raccoon or Bobcat）",
+        "nameEn": "Nonresident Raccoon or Bobcat License",
+        "nonresidentFee": 183,
+        "noteZh": "非居民**用枪**猎浣熊或短尾猫要有，另要非居民小型猎物执照（「A nonresident must have a nonresident furbearer license and a nonresident small game license to take raccoon and bobcat by firearm」）；猎狐只要小型猎物执照，猎郊狼什么都不用。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "诱捕执照（Trapping License）",
+        "nameEn": "Trapping License",
+        "residentFee": 23,
+        "nonresidentFee": 84,
+        "noteZh": "诱捕毛皮动物要有，**另外还要小型猎物执照**。居民 13–17 岁 $5、65 岁以上 $11.50、13 岁以下不用；1989 年 12 月 31 日以后出生、以前没买过诱捕执照的人要有诱捕者教育证书或学徒验证。**非居民 $84，只能在自己在明尼苏达拥有的土地上诱捕**（「Nonresidents may trap only on land they own in Minnesota」）。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minnesota Statutes 97A.475（执照费：居民、非居民、附加费）",
+        "url": "https://www.revisor.mn.gov/statutes/cite/97A.475",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "opossum",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "北美负鼠猎和诱捕北区 10 月 17 日、南区 10 月 24 日–3 月 15 日，不限只数，只能白天猎；要小型猎物执照，诱捕另要诱捕执照（非居民只能在自己的土地上）。",
+    "seasonsZh": "2026–27 年：\n- **北区**：2026 年 10 月 17 日–2027 年 3 月 15 日\n- **南区**：2026 年 10 月 24 日–2027 年 3 月 15 日",
+    "bagLimitZh": "- 不限只数",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 22,
+        "nonresidentFee": 102,
+        "noteZh": "16 岁以上打小型猎物（高地鸟、水禽、鸽、丘鹬、沙锥、秧鸡、沙丘鹤、兔、树松鼠、狐等毛皮动物）都要有；居民 16 岁以下、非居民 16 岁以下不用。居民 16–17 岁 $5、65 岁以上 $13.50；非居民 16–17 岁 $5。**72 小时执照**居民 $19 / 非居民 $75，已含州水禽和雉鸡印花。执照年 3 月 1 日–次年 2 月底；价格不含 $1 手续费。居民也可买 Sports（钓鱼 + 小型猎物，$41）或 Super Sports（再加印花和 1 张鹿执照，$100）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "诱捕执照（Trapping License）",
+        "nameEn": "Trapping License",
+        "residentFee": 23,
+        "nonresidentFee": 84,
+        "noteZh": "诱捕毛皮动物要有，**另外还要小型猎物执照**。居民 13–17 岁 $5、65 岁以上 $11.50、13 岁以下不用；1989 年 12 月 31 日以后出生、以前没买过诱捕执照的人要有诱捕者教育证书或学徒验证。**非居民 $84，只能在自己在明尼苏达拥有的土地上诱捕**（「Nonresidents may trap only on land they own in Minnesota」）。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "skunk",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "**条纹臭鼬**是不受保护的动物，全年可猎、居民和非居民都不用执照（WMA 上 9 月 1 日–2 月底）；**斑臭鼬（「civet cat」）没有狩猎季**，不能打。",
+    "seasonsZh": "- 条纹臭鼬：全年\n- 斑臭鼬：不开放",
+    "bagLimitZh": "- 条纹臭鼬不限只数",
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "eastern-spotted-skunk",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "东部斑臭鼬（「civet cat」）在明尼苏达**没有狩猎季**（「There is no open season on ... spotted skunk」）；条纹臭鼬则不受保护、全年可打，打前要分清。",
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "weasel",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "长尾鼬和短尾鼬（白鼬）猎和诱捕北区 10 月 17 日、南区 10 月 24 日–3 月 15 日，不限只数，只能白天猎；要小型猎物执照，诱捕另要诱捕执照（非居民只能在自己的土地上）。",
+    "seasonsZh": "2026–27 年：\n- **北区**：2026 年 10 月 17 日–2027 年 3 月 15 日\n- **南区**：2026 年 10 月 24 日–2027 年 3 月 15 日",
+    "bagLimitZh": "- 不限只数",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 22,
+        "nonresidentFee": 102,
+        "noteZh": "16 岁以上打小型猎物（高地鸟、水禽、鸽、丘鹬、沙锥、秧鸡、沙丘鹤、兔、树松鼠、狐等毛皮动物）都要有；居民 16 岁以下、非居民 16 岁以下不用。居民 16–17 岁 $5、65 岁以上 $13.50；非居民 16–17 岁 $5。**72 小时执照**居民 $19 / 非居民 $75，已含州水禽和雉鸡印花。执照年 3 月 1 日–次年 2 月底；价格不含 $1 手续费。居民也可买 Sports（钓鱼 + 小型猎物，$41）或 Super Sports（再加印花和 1 张鹿执照，$100）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "诱捕执照（Trapping License）",
+        "nameEn": "Trapping License",
+        "residentFee": 23,
+        "nonresidentFee": 84,
+        "noteZh": "诱捕毛皮动物要有，**另外还要小型猎物执照**。居民 13–17 岁 $5、65 岁以上 $11.50、13 岁以下不用；1989 年 12 月 31 日以后出生、以前没买过诱捕执照的人要有诱捕者教育证书或学徒验证。**非居民 $84，只能在自己在明尼苏达拥有的土地上诱捕**（「Nonresidents may trap only on land they own in Minnesota」）。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "beaver",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "北美河狸**只能诱捕**（不能用枪或弓猎）：北区 10 月 24 日、南区 10 月 31 日–2027 年 5 月 15 日，不限只数；要小型猎物 + 诱捕执照（非居民只能在自己的土地上）。WMA 上要管理员许可。",
+    "seasonsZh": "2026–27 年：\n- **北区**：2026 年 10 月 24 日–2027 年 5 月 15 日\n- **南区**：2026 年 10 月 31 日–2027 年 5 月 15 日",
+    "bagLimitZh": "- 不限只数",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 22,
+        "nonresidentFee": 102,
+        "noteZh": "16 岁以上打小型猎物（高地鸟、水禽、鸽、丘鹬、沙锥、秧鸡、沙丘鹤、兔、树松鼠、狐等毛皮动物）都要有；居民 16 岁以下、非居民 16 岁以下不用。居民 16–17 岁 $5、65 岁以上 $13.50；非居民 16–17 岁 $5。**72 小时执照**居民 $19 / 非居民 $75，已含州水禽和雉鸡印花。执照年 3 月 1 日–次年 2 月底；价格不含 $1 手续费。居民也可买 Sports（钓鱼 + 小型猎物，$41）或 Super Sports（再加印花和 1 张鹿执照，$100）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "诱捕执照（Trapping License）",
+        "nameEn": "Trapping License",
+        "residentFee": 23,
+        "nonresidentFee": 84,
+        "noteZh": "诱捕毛皮动物要有，**另外还要小型猎物执照**。居民 13–17 岁 $5、65 岁以上 $11.50、13 岁以下不用；1989 年 12 月 31 日以后出生、以前没买过诱捕执照的人要有诱捕者教育证书或学徒验证。**非居民 $84，只能在自己在明尼苏达拥有的土地上诱捕**（「Nonresidents may trap only on land they own in Minnesota」）。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "mink",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "美洲水貂**只能诱捕**：北区 10 月 24 日、南区 10 月 31 日–2027 年 2 月 28 日，不限只数；要小型猎物 + 诱捕执照（非居民只能在自己的土地上）。",
+    "seasonsZh": "2026–27 年：\n- **北区**：2026 年 10 月 24 日–2027 年 2 月 28 日\n- **南区**：2026 年 10 月 31 日–2027 年 2 月 28 日",
+    "bagLimitZh": "- 不限只数",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 22,
+        "nonresidentFee": 102,
+        "noteZh": "16 岁以上打小型猎物（高地鸟、水禽、鸽、丘鹬、沙锥、秧鸡、沙丘鹤、兔、树松鼠、狐等毛皮动物）都要有；居民 16 岁以下、非居民 16 岁以下不用。居民 16–17 岁 $5、65 岁以上 $13.50；非居民 16–17 岁 $5。**72 小时执照**居民 $19 / 非居民 $75，已含州水禽和雉鸡印花。执照年 3 月 1 日–次年 2 月底；价格不含 $1 手续费。居民也可买 Sports（钓鱼 + 小型猎物，$41）或 Super Sports（再加印花和 1 张鹿执照，$100）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "诱捕执照（Trapping License）",
+        "nameEn": "Trapping License",
+        "residentFee": 23,
+        "nonresidentFee": 84,
+        "noteZh": "诱捕毛皮动物要有，**另外还要小型猎物执照**。居民 13–17 岁 $5、65 岁以上 $11.50、13 岁以下不用；1989 年 12 月 31 日以后出生、以前没买过诱捕执照的人要有诱捕者教育证书或学徒验证。**非居民 $84，只能在自己在明尼苏达拥有的土地上诱捕**（「Nonresidents may trap only on land they own in Minnesota」）。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "muskrat",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "麝鼠**只能诱捕**：北区 10 月 24 日、南区 10 月 31 日–2027 年 2 月 28 日，不限只数；要小型猎物 + 诱捕执照（非居民只能在自己的土地上）。",
+    "seasonsZh": "2026–27 年：\n- **北区**：2026 年 10 月 24 日–2027 年 2 月 28 日\n- **南区**：2026 年 10 月 31 日–2027 年 2 月 28 日",
+    "bagLimitZh": "- 不限只数",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 22,
+        "nonresidentFee": 102,
+        "noteZh": "16 岁以上打小型猎物（高地鸟、水禽、鸽、丘鹬、沙锥、秧鸡、沙丘鹤、兔、树松鼠、狐等毛皮动物）都要有；居民 16 岁以下、非居民 16 岁以下不用。居民 16–17 岁 $5、65 岁以上 $13.50；非居民 16–17 岁 $5。**72 小时执照**居民 $19 / 非居民 $75，已含州水禽和雉鸡印花。执照年 3 月 1 日–次年 2 月底；价格不含 $1 手续费。居民也可买 Sports（钓鱼 + 小型猎物，$41）或 Super Sports（再加印花和 1 张鹿执照，$100）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "诱捕执照（Trapping License）",
+        "nameEn": "Trapping License",
+        "residentFee": 23,
+        "nonresidentFee": 84,
+        "noteZh": "诱捕毛皮动物要有，**另外还要小型猎物执照**。居民 13–17 岁 $5、65 岁以上 $11.50、13 岁以下不用；1989 年 12 月 31 日以后出生、以前没买过诱捕执照的人要有诱捕者教育证书或学徒验证。**非居民 $84，只能在自己在明尼苏达拥有的土地上诱捕**（「Nonresidents may trap only on land they own in Minnesota」）。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "river-otter",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "北美水獭**只能诱捕**：北区 10 月 24 日、南区 10 月 31 日–2027 年 5 月 15 日，**全州每人 4 只**；要小型猎物 + 诱捕执照（非居民只能在自己的土地上）和免费的水獭验证券；毛皮 2027 年 5 月 17 日前送 DNR 登记。WMA 上要管理员许可。",
+    "seasonsZh": "2026–27 年：\n- **北区**：2026 年 10 月 24 日–2027 年 5 月 15 日\n- **南区**：2026 年 10 月 31 日–2027 年 5 月 15 日",
+    "bagLimitZh": "- 每人 4 只（全州）\n- 2027 年 5 月 17 日前登记",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 22,
+        "nonresidentFee": 102,
+        "noteZh": "16 岁以上打小型猎物（高地鸟、水禽、鸽、丘鹬、沙锥、秧鸡、沙丘鹤、兔、树松鼠、狐等毛皮动物）都要有；居民 16 岁以下、非居民 16 岁以下不用。居民 16–17 岁 $5、65 岁以上 $13.50；非居民 16–17 岁 $5。**72 小时执照**居民 $19 / 非居民 $75，已含州水禽和雉鸡印花。执照年 3 月 1 日–次年 2 月底；价格不含 $1 手续费。居民也可买 Sports（钓鱼 + 小型猎物，$41）或 Super Sports（再加印花和 1 张鹿执照，$100）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "诱捕执照（Trapping License）",
+        "nameEn": "Trapping License",
+        "residentFee": 23,
+        "nonresidentFee": 84,
+        "noteZh": "诱捕毛皮动物要有，**另外还要小型猎物执照**。居民 13–17 岁 $5、65 岁以上 $11.50、13 岁以下不用；1989 年 12 月 31 日以后出生、以前没买过诱捕执照的人要有诱捕者教育证书或学徒验证。**非居民 $84，只能在自己在明尼苏达拥有的土地上诱捕**（「Nonresidents may trap only on land they own in Minnesota」）。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "fisher",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "渔貂**只能诱捕**：北区 12 月 12–20 日、南区 2027 年 1 月 2–17 日；和美洲貂合计每人 2 只、I-94 以南最多 1 只渔貂。要小型猎物 + 诱捕执照（非居民只能在自己的土地上）和免费的渔貂 / 美洲貂验证券；毛皮和头在季节结束 48 小时内送 DNR 登记。",
+    "seasonsZh": "2026–27 年：\n- **北区**：2026 年 12 月 12–20 日（渔貂和美洲貂）\n- **南区**：2027 年 1 月 2–17 日（只有渔貂）",
+    "bagLimitZh": "- 渔貂和美洲貂合计 2 只（I-94 以南最多 1 只渔貂）",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 22,
+        "nonresidentFee": 102,
+        "noteZh": "16 岁以上打小型猎物（高地鸟、水禽、鸽、丘鹬、沙锥、秧鸡、沙丘鹤、兔、树松鼠、狐等毛皮动物）都要有；居民 16 岁以下、非居民 16 岁以下不用。居民 16–17 岁 $5、65 岁以上 $13.50；非居民 16–17 岁 $5。**72 小时执照**居民 $19 / 非居民 $75，已含州水禽和雉鸡印花。执照年 3 月 1 日–次年 2 月底；价格不含 $1 手续费。居民也可买 Sports（钓鱼 + 小型猎物，$41）或 Super Sports（再加印花和 1 张鹿执照，$100）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "诱捕执照（Trapping License）",
+        "nameEn": "Trapping License",
+        "residentFee": 23,
+        "nonresidentFee": 84,
+        "noteZh": "诱捕毛皮动物要有，**另外还要小型猎物执照**。居民 13–17 岁 $5、65 岁以上 $11.50、13 岁以下不用；1989 年 12 月 31 日以后出生、以前没买过诱捕执照的人要有诱捕者教育证书或学徒验证。**非居民 $84，只能在自己在明尼苏达拥有的土地上诱捕**（「Nonresidents may trap only on land they own in Minnesota」）。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "american-marten",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "美洲貂**只能诱捕**、只在北区：2026 年 12 月 12–20 日；和渔貂合计每人 2 只。要小型猎物 + 诱捕执照（非居民只能在自己的土地上）和免费验证券；毛皮和头在季节结束 48 小时内送 DNR 登记。东北部猞猁管理区对陷阱有额外限制。",
+    "seasonsZh": "2026–27 年：\n- **北区**：2026 年 12 月 12–20 日",
+    "bagLimitZh": "- 和渔貂合计 2 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 22,
+        "nonresidentFee": 102,
+        "noteZh": "16 岁以上打小型猎物（高地鸟、水禽、鸽、丘鹬、沙锥、秧鸡、沙丘鹤、兔、树松鼠、狐等毛皮动物）都要有；居民 16 岁以下、非居民 16 岁以下不用。居民 16–17 岁 $5、65 岁以上 $13.50；非居民 16–17 岁 $5。**72 小时执照**居民 $19 / 非居民 $75，已含州水禽和雉鸡印花。执照年 3 月 1 日–次年 2 月底；价格不含 $1 手续费。居民也可买 Sports（钓鱼 + 小型猎物，$41）或 Super Sports（再加印花和 1 张鹿执照，$100）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "诱捕执照（Trapping License）",
+        "nameEn": "Trapping License",
+        "residentFee": 23,
+        "nonresidentFee": 84,
+        "noteZh": "诱捕毛皮动物要有，**另外还要小型猎物执照**。居民 13–17 岁 $5、65 岁以上 $11.50、13 岁以下不用；1989 年 12 月 31 日以后出生、以前没买过诱捕执照的人要有诱捕者教育证书或学徒验证。**非居民 $84，只能在自己在明尼苏达拥有的土地上诱捕**（「Nonresidents may trap only on land they own in Minnesota」）。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "gray-wolf",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "灰狼**不能猎或诱捕**：「Effective Feb. 10, 2022, Minnesota's gray wolf once again became a federally protected threatened species. Under current federal guidelines, wolves may only be taken in defense of human life.」规则手册也写明没有狼的狩猎季。",
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR：Wolves（灰狼联邦受威胁物种状态）",
+        "url": "https://www.dnr.state.mn.us/wolves/index.html",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "canada-lynx",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "加拿大猞猁没有狩猎季；东北部「猞猁管理区」对陷阱和绳套有额外限制，误捕的猞猁不能拿走、要报告。",
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "mountain-lion",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "美洲狮（cougar）在明尼苏达没有狩猎季（「There is no open season on ... cougar」）。",
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  }
+]

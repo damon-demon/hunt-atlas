@@ -35,8 +35,12 @@ export const speciesById = new Map(species.map((s) => [s.id, s]));
 export const states: StateSummary[] = stateIndex;
 export const stateByCode = new Map(states.map((s) => [s.code, s]));
 
-/** stateSpecies.get('CA')?.get('elk') — brief rows: status, access, one-line summary, zone layer. */
+/** stateSpecies.get('CA')?.get('elk') — brief rows: status, access, zone layer (summaries: loadSummaries). */
 export const stateSpecies = new Map(states.map((s) => [s.code, new Map(s.species.map((x) => [x.speciesId, x]))]));
+
+let summariesP: Promise<Record<string, Record<string, string>>> | undefined;
+/** { [state]: { [speciesId]: summaryZh } } — the species page's per-state one-liners (lazy, cached; kept out of the main bundle). */
+export const loadSummaries = () => (summariesP ??= import('virtual:state-summaries').then((m) => m.default));
 
 /** A state's full state.json and species files. */
 export interface StateFull {

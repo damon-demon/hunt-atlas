@@ -1,0 +1,1534 @@
+{
+  "mapNoteZh": "明尼苏达州的地图层来自明尼苏达州自然资源部（DNR）公开的 GIS 边界数据（明尼苏达地理空间共享平台 Minnesota Geospatial Commons 上的 DNR 图层），以及按联邦和州规定的文字描述重新画的分区，共 8 层：黑熊许可区（15 个抽签的熊管理单元 BMU 12、13、14、22、24、25、27、28、31、41、45、46、47、51、53，加上不限额区；BMU 28 和 47 是 Leech Lake 保留地，BMU 53 是 Fond du Lac 保留地，BMU 22 是 Boundary Waters 荒野区，2025 年起含 Trout Lake 一块；红湖保留地 Red Lake Reservation 在 DNR 图层里单独一块，不属于任何州黑熊许可区；只买优先点的「BMU 99」不是地方，地图上没有）；鹿许可区（DPA，130 个，和 2026–27 年度规定书「2026 Bag Limits by Deer Permit Area Designation」表的名单和每区的限额类别逐一核对一致）；火鸡许可区（501–512，共 12 个；规定书说春季火鸡猎人只是被问最常去哪个许可区，并不限制只在该区打猎）；马鹿猎区（Zone 10 Grygla、Zone 20 Kittson 中部、Zone 30 Kittson 东北部；只限本州居民抽签；Zone 10 画的是 DNR 图层的主区，规定里可由 DNR 另外开放的 Grygla 副区没有画）；水禽分区（North、Central、South，野鸭和雁共用）和沙丘鹤猎区（西北区），这两层按美国鱼类及野生动物管理局（USFWS）2025–26 年度联邦狩猎框架里明尼苏达州的分区文字描述，沿美国人口普查局 TIGER/Line 2025 的公路线画出（North 区以北：从北达科他州界沿 210 号州道、23 号州道、39 号州道到 Oliver 桥的威斯康星州界；South 区以南：从南达科他州界沿 212 号国道、494 号州际公路南段和东段、94 号州际公路到威斯康星州界；沙丘鹤区：2 号国道、32 号和 92 号州道、几条县道和 1、11、310 号州道以西以北），州界用 DNR 图层的州轮廓，并和规定书里的分区图对照过；县界（87 个县，TIGER/Line 2025；例如 2026 年规定书列出的只准用霰弹枪猎鹿的县）；以及鹿特别狩猎地点（52 处：DNR 抽签的成人枪猎、成人前装枪和青少年枪猎特别狩猎所在的州立公园、科学与自然区、Vermillion Highlands 野生动物管理区、Rice Lake 国家野生动物保护区，以及 Camp Ripley；州立公园按州法规定的公园边界画，边界内可能有私人土地；Camp Ripley 用美国保护地数据库 PAD-US 的军事训练场边界，射弓许可由 Camp Ripley 自己发放，按 DPA 248 的规定）。没有画的：草原松鸡许可区（803A–813A，DNR 只公布地图图片）；尖尾松鸡的西北区和东中区（州规定只描述全州关闭的部分，两区的分界线只在地图图片上）；Whitewater 州立狩猎保护区、Lake Rebecca 和 Miesville Ravine 两个县级公园保护区（没有公开的边界数据）；Big Stone Lake 州立公园只画了整个公园，2026 年的前装枪特别狩猎只在其中的 Meadowbrook 区；城市自办的特别狩猎也没有画。雉鸡、披肩榛鸡、灰山鹑、丘鹬、哀鸽等全州一个季，没有分区。为了加载快做了简化：只删减多余的点，相邻区共用的边界简化后仍完全重合，与原图最多差约 15 米（鹿许可区约 34 米）；另外删掉了原图在艾奥瓦州界上一段约 370 米、面积为零的来回线。边界以 DNR 规定和联邦框架的文字为准；DNR 的 GIS 数据按现状提供。",
+  "center": [
+    46.4,
+    -93.4
+  ],
+  "zoom": 6,
+  "layers": [
+    {
+      "layer": "bear-permit-areas",
+      "nameZh": "黑熊许可区（Bear Permit Area：抽签的 BMU 和不限额区）",
+      "file": "bear-permit-areas.geojson",
+      "source": {
+        "label": "MN DNR GIS (Minnesota Geospatial Commons): Minnesota Bear Permit Area (bdry_bear_permit_areas, layer 0)",
+        "url": "https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_dnr/bdry_bear_permit_areas/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "MN DNR, Status of Minnesota Black Bears, 2025 (BMU list: \"There are currently 15 Bear Management Units (BMUs) where license sales are limited by a quota\")",
+          "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends.pdf",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "MN DNR, How to apply for a bear hunting license (quota areas and the no-quota area)",
+          "url": "https://www.dnr.state.mn.us/hunting/bear/apply.html",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "12",
+          "name": "Bear Management Unit (BMU) 12"
+        },
+        {
+          "zoneId": "13",
+          "name": "Bear Management Unit (BMU) 13"
+        },
+        {
+          "zoneId": "14",
+          "name": "Bear Management Unit (BMU) 14"
+        },
+        {
+          "zoneId": "22",
+          "name": "Bear Management Unit (BMU) 22"
+        },
+        {
+          "zoneId": "24",
+          "name": "Bear Management Unit (BMU) 24"
+        },
+        {
+          "zoneId": "25",
+          "name": "Bear Management Unit (BMU) 25"
+        },
+        {
+          "zoneId": "27",
+          "name": "Bear Management Unit (BMU) 27"
+        },
+        {
+          "zoneId": "28",
+          "name": "Bear Management Unit (BMU) 28"
+        },
+        {
+          "zoneId": "31",
+          "name": "Bear Management Unit (BMU) 31"
+        },
+        {
+          "zoneId": "41",
+          "name": "Bear Management Unit (BMU) 41"
+        },
+        {
+          "zoneId": "45",
+          "name": "Bear Management Unit (BMU) 45"
+        },
+        {
+          "zoneId": "46",
+          "name": "Bear Management Unit (BMU) 46"
+        },
+        {
+          "zoneId": "47",
+          "name": "Bear Management Unit (BMU) 47"
+        },
+        {
+          "zoneId": "51",
+          "name": "Bear Management Unit (BMU) 51"
+        },
+        {
+          "zoneId": "53",
+          "name": "Bear Management Unit (BMU) 53"
+        },
+        {
+          "zoneId": "no-quota",
+          "name": "No-quota area (bear licenses unlimited, over the counter)"
+        },
+        {
+          "zoneId": "red-lake-reservation",
+          "name": "Red Lake Reservation (not a state bear permit area)"
+        }
+      ]
+    },
+    {
+      "layer": "deer-permit-areas",
+      "nameZh": "鹿许可区（Deer Permit Area，DPA）",
+      "file": "deer-permit-areas.geojson",
+      "source": {
+        "label": "MN DNR GIS (Minnesota Geospatial Commons): Minnesota Deer Permit Areas (attributes \"July 2026 - June 2027\") (bdry_deer_permit_areas, layer 0)",
+        "url": "https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_dnr/bdry_deer_permit_areas/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "Minnesota DNR, 2026-27 Minnesota Hunting & Trapping Regulations (effective July 2026 through June 30, 2027): \"2026 Bag Limits by Deer Permit Area Designation\" (DPA list check)",
+          "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "101",
+          "name": "Deer Permit Area 101 (Two-deer limit, 2026)"
+        },
+        {
+          "zoneId": "104",
+          "name": "Deer Permit Area 104 (One-deer limit: antlerless permit lottery, 2026)"
+        },
+        {
+          "zoneId": "105",
+          "name": "Deer Permit Area 105 (Two-deer limit, 2026)"
+        },
+        {
+          "zoneId": "107",
+          "name": "Deer Permit Area 107 (One-deer limit: antlerless permit lottery, 2026)"
+        },
+        {
+          "zoneId": "109",
+          "name": "Deer Permit Area 109 (One-deer limit: antlerless permit lottery, 2026)"
+        },
+        {
+          "zoneId": "110",
+          "name": "Deer Permit Area 110 (One-deer limit: antlerless permit lottery, 2026)"
+        },
+        {
+          "zoneId": "111",
+          "name": "Deer Permit Area 111 (One-deer limit: antlerless permit lottery, 2026)"
+        },
+        {
+          "zoneId": "114",
+          "name": "Deer Permit Area 114 (One-deer limit: either sex, 2026)"
+        },
+        {
+          "zoneId": "117",
+          "name": "Deer Permit Area 117 (One-deer limit: either sex, 2026)"
+        },
+        {
+          "zoneId": "118",
+          "name": "Deer Permit Area 118 (One-deer limit: bucks only, 2026)"
+        },
+        {
+          "zoneId": "119",
+          "name": "Deer Permit Area 119 (One-deer limit: bucks only, 2026)"
+        },
+        {
+          "zoneId": "126",
+          "name": "Deer Permit Area 126 (One-deer limit: bucks only, 2026)"
+        },
+        {
+          "zoneId": "130",
+          "name": "Deer Permit Area 130 (One-deer limit: bucks only, 2026)"
+        },
+        {
+          "zoneId": "131",
+          "name": "Deer Permit Area 131 (One-deer limit: bucks only, 2026)"
+        },
+        {
+          "zoneId": "132",
+          "name": "Deer Permit Area 132 (One-deer limit: bucks only, 2026)"
+        },
+        {
+          "zoneId": "133",
+          "name": "Deer Permit Area 133 (One-deer limit: antlerless permit lottery, 2026)"
+        },
+        {
+          "zoneId": "152",
+          "name": "Deer Permit Area 152 (Two-deer limit, 2026)"
+        },
+        {
+          "zoneId": "153",
+          "name": "Deer Permit Area 153 (One-deer limit: antlerless permit lottery, 2026)"
+        },
+        {
+          "zoneId": "154",
+          "name": "Deer Permit Area 154 (One-deer limit: antlerless permit lottery, 2026)"
+        },
+        {
+          "zoneId": "155",
+          "name": "Deer Permit Area 155 (One-deer limit: antlerless permit lottery, 2026)"
+        },
+        {
+          "zoneId": "156",
+          "name": "Deer Permit Area 156 (One-deer limit: antlerless permit lottery, 2026)"
+        },
+        {
+          "zoneId": "157",
+          "name": "Deer Permit Area 157 (Two-deer limit, 2026)"
+        },
+        {
+          "zoneId": "159",
+          "name": "Deer Permit Area 159 (One-deer limit: either sex, 2026)"
+        },
+        {
+          "zoneId": "169",
+          "name": "Deer Permit Area 169 (One-deer limit: antlerless permit lottery, 2026)"
+        },
+        {
+          "zoneId": "171",
+          "name": "Deer Permit Area 171 (One-deer limit: antlerless permit lottery, 2026)"
+        },
+        {
+          "zoneId": "172",
+          "name": "Deer Permit Area 172 (One-deer limit: antlerless permit lottery, 2026)"
+        },
+        {
+          "zoneId": "173",
+          "name": "Deer Permit Area 173 (One-deer limit: antlerless permit lottery, 2026)"
+        },
+        {
+          "zoneId": "176",
+          "name": "Deer Permit Area 176 (One-deer limit: antlerless permit lottery, 2026)"
+        },
+        {
+          "zoneId": "177",
+          "name": "Deer Permit Area 177 (One-deer limit: antlerless permit lottery, 2026)"
+        },
+        {
+          "zoneId": "178",
+          "name": "Deer Permit Area 178 (One-deer limit: antlerless permit lottery, 2026)"
+        },
+        {
+          "zoneId": "181",
+          "name": "Deer Permit Area 181 (One-deer limit: antlerless permit lottery, 2026)"
+        },
+        {
+          "zoneId": "182",
+          "name": "Deer Permit Area 182 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "197",
+          "name": "Deer Permit Area 197 (One-deer limit: antlerless permit lottery, 2026)"
+        },
+        {
+          "zoneId": "199",
+          "name": "Deer Permit Area 199 (One-deer limit: antlerless permit lottery, 2026)"
+        },
+        {
+          "zoneId": "201",
+          "name": "Deer Permit Area 201 (Two-deer limit, 2026)"
+        },
+        {
+          "zoneId": "203",
+          "name": "Deer Permit Area 203 (One-deer limit: bucks only, 2026)"
+        },
+        {
+          "zoneId": "208",
+          "name": "Deer Permit Area 208 (One-deer limit: either sex, 2026)"
+        },
+        {
+          "zoneId": "209",
+          "name": "Deer Permit Area 209 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "210",
+          "name": "Deer Permit Area 210 (Two-deer limit, 2026)"
+        },
+        {
+          "zoneId": "213",
+          "name": "Deer Permit Area 213 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "214",
+          "name": "Deer Permit Area 214 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "215",
+          "name": "Deer Permit Area 215 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "218",
+          "name": "Deer Permit Area 218 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "219",
+          "name": "Deer Permit Area 219 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "221",
+          "name": "Deer Permit Area 221 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "222",
+          "name": "Deer Permit Area 222 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "223",
+          "name": "Deer Permit Area 223 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "224",
+          "name": "Deer Permit Area 224 (Two-deer limit, 2026)"
+        },
+        {
+          "zoneId": "225",
+          "name": "Deer Permit Area 225 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "227",
+          "name": "Deer Permit Area 227 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "229",
+          "name": "Deer Permit Area 229 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "230",
+          "name": "Deer Permit Area 230 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "232",
+          "name": "Deer Permit Area 232 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "233",
+          "name": "Deer Permit Area 233 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "234",
+          "name": "Deer Permit Area 234 (One-deer limit: antlerless permit lottery, 2026)"
+        },
+        {
+          "zoneId": "235",
+          "name": "Deer Permit Area 235 (One-deer limit: either sex, 2026)"
+        },
+        {
+          "zoneId": "236",
+          "name": "Deer Permit Area 236 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "237",
+          "name": "Deer Permit Area 237 (One-deer limit: antlerless permit lottery, 2026)"
+        },
+        {
+          "zoneId": "238",
+          "name": "Deer Permit Area 238 (One-deer limit: antlerless permit lottery, 2026)"
+        },
+        {
+          "zoneId": "239",
+          "name": "Deer Permit Area 239 (Two-deer limit, 2026)"
+        },
+        {
+          "zoneId": "240",
+          "name": "Deer Permit Area 240 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "241",
+          "name": "Deer Permit Area 241 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "246",
+          "name": "Deer Permit Area 246 (One-deer limit: either sex, 2026)"
+        },
+        {
+          "zoneId": "248",
+          "name": "Deer Permit Area 248 (Two-deer limit, 2026)"
+        },
+        {
+          "zoneId": "249",
+          "name": "Deer Permit Area 249 (Two-deer limit, 2026)"
+        },
+        {
+          "zoneId": "250",
+          "name": "Deer Permit Area 250 (One-deer limit: either sex, 2026)"
+        },
+        {
+          "zoneId": "251",
+          "name": "Deer Permit Area 251 (One-deer limit: either sex, 2026)"
+        },
+        {
+          "zoneId": "252",
+          "name": "Deer Permit Area 252 (One-deer limit: either sex, 2026)"
+        },
+        {
+          "zoneId": "253",
+          "name": "Deer Permit Area 253 (One-deer limit: either sex, 2026)"
+        },
+        {
+          "zoneId": "254",
+          "name": "Deer Permit Area 254 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "255",
+          "name": "Deer Permit Area 255 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "256",
+          "name": "Deer Permit Area 256 (Two-deer limit, 2026)"
+        },
+        {
+          "zoneId": "257",
+          "name": "Deer Permit Area 257 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "258",
+          "name": "Deer Permit Area 258 (One-deer limit: either sex, 2026)"
+        },
+        {
+          "zoneId": "259",
+          "name": "Deer Permit Area 259 (One-deer limit: antlerless permit lottery, 2026)"
+        },
+        {
+          "zoneId": "260",
+          "name": "Deer Permit Area 260 (One-deer limit: either sex, 2026)"
+        },
+        {
+          "zoneId": "262",
+          "name": "Deer Permit Area 262 (Two-deer limit, 2026)"
+        },
+        {
+          "zoneId": "263",
+          "name": "Deer Permit Area 263 (Two-deer limit, 2026)"
+        },
+        {
+          "zoneId": "264",
+          "name": "Deer Permit Area 264 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "265",
+          "name": "Deer Permit Area 265 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "267",
+          "name": "Deer Permit Area 267 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "268",
+          "name": "Deer Permit Area 268 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "269",
+          "name": "Deer Permit Area 269 (One-deer limit: either sex, 2026)"
+        },
+        {
+          "zoneId": "270",
+          "name": "Deer Permit Area 270 (One-deer limit: antlerless permit lottery, 2026)"
+        },
+        {
+          "zoneId": "272",
+          "name": "Deer Permit Area 272 (One-deer limit: antlerless permit lottery, 2026)"
+        },
+        {
+          "zoneId": "273",
+          "name": "Deer Permit Area 273 (Two-deer limit, 2026)"
+        },
+        {
+          "zoneId": "274",
+          "name": "Deer Permit Area 274 (One-deer limit: antlerless permit lottery, 2026)"
+        },
+        {
+          "zoneId": "275",
+          "name": "Deer Permit Area 275 (One-deer limit: either sex, 2026)"
+        },
+        {
+          "zoneId": "277",
+          "name": "Deer Permit Area 277 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "278",
+          "name": "Deer Permit Area 278 (One-deer limit: antlerless permit lottery, 2026)"
+        },
+        {
+          "zoneId": "279",
+          "name": "Deer Permit Area 279 (Two-deer limit, 2026)"
+        },
+        {
+          "zoneId": "280",
+          "name": "Deer Permit Area 280 (One-deer limit: antlerless permit lottery, 2026)"
+        },
+        {
+          "zoneId": "281",
+          "name": "Deer Permit Area 281 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "282",
+          "name": "Deer Permit Area 282 (One-deer limit: antlerless permit lottery, 2026)"
+        },
+        {
+          "zoneId": "283",
+          "name": "Deer Permit Area 283 (Two-deer limit, 2026)"
+        },
+        {
+          "zoneId": "284",
+          "name": "Deer Permit Area 284 (One-deer limit: either sex, 2026)"
+        },
+        {
+          "zoneId": "286",
+          "name": "Deer Permit Area 286 (One-deer limit: either sex, 2026)"
+        },
+        {
+          "zoneId": "287",
+          "name": "Deer Permit Area 287 (One-deer limit: either sex, 2026)"
+        },
+        {
+          "zoneId": "288",
+          "name": "Deer Permit Area 288 (One-deer limit: either sex, 2026)"
+        },
+        {
+          "zoneId": "289",
+          "name": "Deer Permit Area 289 (Two-deer limit, 2026)"
+        },
+        {
+          "zoneId": "290",
+          "name": "Deer Permit Area 290 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "291",
+          "name": "Deer Permit Area 291 (Two-deer limit, 2026)"
+        },
+        {
+          "zoneId": "292",
+          "name": "Deer Permit Area 292 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "293",
+          "name": "Deer Permit Area 293 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "294",
+          "name": "Deer Permit Area 294 (One-deer limit: either sex, 2026)"
+        },
+        {
+          "zoneId": "295",
+          "name": "Deer Permit Area 295 (One-deer limit: either sex, 2026)"
+        },
+        {
+          "zoneId": "296",
+          "name": "Deer Permit Area 296 (One-deer limit: either sex, 2026)"
+        },
+        {
+          "zoneId": "297",
+          "name": "Deer Permit Area 297 (One-deer limit: antlerless permit lottery, 2026)"
+        },
+        {
+          "zoneId": "298",
+          "name": "Deer Permit Area 298 (One-deer limit: antlerless permit lottery, 2026)"
+        },
+        {
+          "zoneId": "299",
+          "name": "Deer Permit Area 299 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "338",
+          "name": "Deer Permit Area 338 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "341",
+          "name": "Deer Permit Area 341 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "601",
+          "name": "Deer Permit Area 601 (Five-deer limit, 2026)"
+        },
+        {
+          "zoneId": "604",
+          "name": "Deer Permit Area 604 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "605",
+          "name": "Deer Permit Area 605 (Five-deer limit, 2026)"
+        },
+        {
+          "zoneId": "642",
+          "name": "Deer Permit Area 642 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "643",
+          "name": "Deer Permit Area 643 (Five-deer limit, 2026)"
+        },
+        {
+          "zoneId": "644",
+          "name": "Deer Permit Area 644 (Two-deer limit, 2026)"
+        },
+        {
+          "zoneId": "645",
+          "name": "Deer Permit Area 645 (Five-deer limit, 2026)"
+        },
+        {
+          "zoneId": "646",
+          "name": "Deer Permit Area 646 (Five-deer limit, 2026)"
+        },
+        {
+          "zoneId": "647",
+          "name": "Deer Permit Area 647 (Five-deer limit, 2026)"
+        },
+        {
+          "zoneId": "648",
+          "name": "Deer Permit Area 648 (Five-deer limit, 2026)"
+        },
+        {
+          "zoneId": "649",
+          "name": "Deer Permit Area 649 (Five-deer limit, 2026)"
+        },
+        {
+          "zoneId": "655",
+          "name": "Deer Permit Area 655 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "661",
+          "name": "Deer Permit Area 661 (Three-deer limit, 2026)"
+        },
+        {
+          "zoneId": "666",
+          "name": "Deer Permit Area 666 (One-deer limit: either sex, 2026)"
+        },
+        {
+          "zoneId": "671",
+          "name": "Deer Permit Area 671 (Two-deer limit, 2026)"
+        },
+        {
+          "zoneId": "679",
+          "name": "Deer Permit Area 679 (One-deer limit: either sex, 2026)"
+        },
+        {
+          "zoneId": "684",
+          "name": "Deer Permit Area 684 (One-deer limit: either sex, 2026)"
+        },
+        {
+          "zoneId": "685",
+          "name": "Deer Permit Area 685 (Three-deer limit, 2026)"
+        }
+      ]
+    },
+    {
+      "layer": "turkey-permit-areas",
+      "nameZh": "火鸡许可区（Turkey Permit Area）",
+      "file": "turkey-permit-areas.geojson",
+      "source": {
+        "label": "MN DNR GIS (Minnesota Geospatial Commons): Minnesota Turkey Permit Areas (bdry_turkey_permit_areas, layer 0)",
+        "url": "https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_dnr/bdry_turkey_permit_areas/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "Minnesota DNR, 2026-27 Minnesota Hunting & Trapping Regulations (effective July 2026 through June 30, 2027): Wild Turkey (\"A map of turkey permit areas is available online\")",
+          "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "501",
+          "name": "Turkey Permit Area 501"
+        },
+        {
+          "zoneId": "502",
+          "name": "Turkey Permit Area 502"
+        },
+        {
+          "zoneId": "503",
+          "name": "Turkey Permit Area 503"
+        },
+        {
+          "zoneId": "504",
+          "name": "Turkey Permit Area 504"
+        },
+        {
+          "zoneId": "505",
+          "name": "Turkey Permit Area 505"
+        },
+        {
+          "zoneId": "506",
+          "name": "Turkey Permit Area 506"
+        },
+        {
+          "zoneId": "507",
+          "name": "Turkey Permit Area 507"
+        },
+        {
+          "zoneId": "508",
+          "name": "Turkey Permit Area 508"
+        },
+        {
+          "zoneId": "509",
+          "name": "Turkey Permit Area 509"
+        },
+        {
+          "zoneId": "510",
+          "name": "Turkey Permit Area 510"
+        },
+        {
+          "zoneId": "511",
+          "name": "Turkey Permit Area 511"
+        },
+        {
+          "zoneId": "512",
+          "name": "Turkey Permit Area 512"
+        }
+      ]
+    },
+    {
+      "layer": "elk-zones",
+      "nameZh": "马鹿猎区（Elk Zone）",
+      "file": "elk-zones.geojson",
+      "source": {
+        "label": "MN DNR GIS (Minnesota Geospatial Commons): Minnesota Elk Zones, layer \"Mn Elk Zones\" (bdry_elk_zones, layer 0)",
+        "url": "https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_dnr/bdry_elk_zones/FeatureServer/0",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "MN DNR, Elk hunting: 2026 seasons by zone (10, 20, 30) and zone descriptions",
+          "url": "https://www.dnr.state.mn.us/hunting/elk/index.html",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "10",
+          "name": "Elk Zone 10 – Grygla"
+        },
+        {
+          "zoneId": "20",
+          "name": "Elk Zone 20 – Kittson County Central"
+        },
+        {
+          "zoneId": "30",
+          "name": "Elk Zone 30 – Kittson County Northeast"
+        }
+      ]
+    },
+    {
+      "layer": "waterfowl-zones",
+      "nameZh": "水禽分区（Duck and Goose Zones：North、Central、South，野鸭和雁共用）",
+      "file": "waterfowl-zones.geojson",
+      "source": {
+        "label": "USFWS, Migratory Bird Hunting; Final 2025-26 Frameworks for Migratory Bird Hunting Regulations (Federal Register 2025-15703, Aug. 18, 2025), Area, Unit, and Zone Descriptions: Minnesota",
+        "url": "https://www.federalregister.gov/documents/2025/08/18/2025-15703/migratory-bird-hunting-final-2025-26-frameworks-for-migratory-bird-hunting-regulations",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau TIGER/Line Shapefiles 2025, Minnesota primary and secondary roads (+ all roads with alternate names in Polk, Pennington, Marshall and Roseau counties)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "MN DNR GIS: Minnesota Bear Permit Area (bdry_bear_permit_areas), all 17 polygons dissolved = state outline",
+          "url": "https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_dnr/bdry_bear_permit_areas/FeatureServer/0",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "Minnesota DNR, 2026-27 Minnesota Hunting & Trapping Regulations (effective July 2026 through June 30, 2027): \"Regular Season Duck and Goose Zones\" map, p. 47 (for comparison, not a geometry source)",
+          "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "central",
+          "name": "Central Zone – between the North and South Zone lines"
+        },
+        {
+          "zoneId": "north",
+          "name": "North Zone – north of STH 210 (from the North Dakota line), STH 23 and STH 39 (to the Wisconsin line at the Oliver Bridge)"
+        },
+        {
+          "zoneId": "south",
+          "name": "South Zone – south of U.S. 212 (from the South Dakota line), I-494 and I-94 (to the Wisconsin line)"
+        }
+      ]
+    },
+    {
+      "layer": "sandhill-crane-zone",
+      "nameZh": "沙丘鹤猎区（Sandhill Crane Zone，西北区）",
+      "file": "sandhill-crane-zone.geojson",
+      "source": {
+        "label": "USFWS, Migratory Bird Hunting; Final 2025-26 Frameworks for Migratory Bird Hunting Regulations (Federal Register 2025-15703, Aug. 18, 2025), Area, Unit, and Zone Descriptions: Minnesota",
+        "url": "https://www.federalregister.gov/documents/2025/08/18/2025-15703/migratory-bird-hunting-final-2025-26-frameworks-for-migratory-bird-hunting-regulations",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau TIGER/Line Shapefiles 2025, Minnesota primary and secondary roads (+ all roads with alternate names in Polk, Pennington, Marshall and Roseau counties)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "MN DNR GIS: Minnesota Bear Permit Area (bdry_bear_permit_areas), all 17 polygons dissolved = state outline",
+          "url": "https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_dnr/bdry_bear_permit_areas/FeatureServer/0",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "Minnesota DNR, 2026-27 Minnesota Hunting & Trapping Regulations (effective July 2026 through June 30, 2027): \"Sandhill Crane Zone\" map, p. 59 (for comparison, not a geometry source)",
+          "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "northwest",
+          "name": "Sandhill Crane Zone (Northwest Zone) – west and north of U.S. 2, STH 32, STH 92, Polk CSAH 2, Pennington CSAH 27, STH 1, Pennington CSAH 28, Marshall CSAH 54, Roseau CSAH 9, STH 11 and STH 310"
+        }
+      ]
+    },
+    {
+      "layer": "counties",
+      "nameZh": "县界（Counties，按县的规定用，例如只准用霰弹枪的县）",
+      "file": "counties.geojson",
+      "source": {
+        "label": "U.S. Census Bureau TIGER/Line Shapefiles 2025, Minnesota county subdivisions (dissolved to the 87 counties); names from the 2025 Census Gazetteer",
+        "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUSUB/",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "Minnesota DNR, 2026-27 Minnesota Hunting & Trapping Regulations (effective July 2026 through June 30, 2027): \"Shotgun Zone Updates\" (counties with shotgun-only ordinances as of May 5, 2026), p. 94",
+          "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "aitkin",
+          "name": "Aitkin County"
+        },
+        {
+          "zoneId": "anoka",
+          "name": "Anoka County"
+        },
+        {
+          "zoneId": "becker",
+          "name": "Becker County"
+        },
+        {
+          "zoneId": "beltrami",
+          "name": "Beltrami County"
+        },
+        {
+          "zoneId": "benton",
+          "name": "Benton County"
+        },
+        {
+          "zoneId": "big-stone",
+          "name": "Big Stone County"
+        },
+        {
+          "zoneId": "blue-earth",
+          "name": "Blue Earth County"
+        },
+        {
+          "zoneId": "brown",
+          "name": "Brown County"
+        },
+        {
+          "zoneId": "carlton",
+          "name": "Carlton County"
+        },
+        {
+          "zoneId": "carver",
+          "name": "Carver County"
+        },
+        {
+          "zoneId": "cass",
+          "name": "Cass County"
+        },
+        {
+          "zoneId": "chippewa",
+          "name": "Chippewa County"
+        },
+        {
+          "zoneId": "chisago",
+          "name": "Chisago County"
+        },
+        {
+          "zoneId": "clay",
+          "name": "Clay County"
+        },
+        {
+          "zoneId": "clearwater",
+          "name": "Clearwater County"
+        },
+        {
+          "zoneId": "cook",
+          "name": "Cook County"
+        },
+        {
+          "zoneId": "cottonwood",
+          "name": "Cottonwood County"
+        },
+        {
+          "zoneId": "crow-wing",
+          "name": "Crow Wing County"
+        },
+        {
+          "zoneId": "dakota",
+          "name": "Dakota County"
+        },
+        {
+          "zoneId": "dodge",
+          "name": "Dodge County"
+        },
+        {
+          "zoneId": "douglas",
+          "name": "Douglas County"
+        },
+        {
+          "zoneId": "faribault",
+          "name": "Faribault County"
+        },
+        {
+          "zoneId": "fillmore",
+          "name": "Fillmore County"
+        },
+        {
+          "zoneId": "freeborn",
+          "name": "Freeborn County"
+        },
+        {
+          "zoneId": "goodhue",
+          "name": "Goodhue County"
+        },
+        {
+          "zoneId": "grant",
+          "name": "Grant County"
+        },
+        {
+          "zoneId": "hennepin",
+          "name": "Hennepin County"
+        },
+        {
+          "zoneId": "houston",
+          "name": "Houston County"
+        },
+        {
+          "zoneId": "hubbard",
+          "name": "Hubbard County"
+        },
+        {
+          "zoneId": "isanti",
+          "name": "Isanti County"
+        },
+        {
+          "zoneId": "itasca",
+          "name": "Itasca County"
+        },
+        {
+          "zoneId": "jackson",
+          "name": "Jackson County"
+        },
+        {
+          "zoneId": "kanabec",
+          "name": "Kanabec County"
+        },
+        {
+          "zoneId": "kandiyohi",
+          "name": "Kandiyohi County"
+        },
+        {
+          "zoneId": "kittson",
+          "name": "Kittson County"
+        },
+        {
+          "zoneId": "koochiching",
+          "name": "Koochiching County"
+        },
+        {
+          "zoneId": "lac-qui-parle",
+          "name": "Lac qui Parle County"
+        },
+        {
+          "zoneId": "lake",
+          "name": "Lake County"
+        },
+        {
+          "zoneId": "lake-of-the-woods",
+          "name": "Lake of the Woods County"
+        },
+        {
+          "zoneId": "le-sueur",
+          "name": "Le Sueur County"
+        },
+        {
+          "zoneId": "lincoln",
+          "name": "Lincoln County"
+        },
+        {
+          "zoneId": "lyon",
+          "name": "Lyon County"
+        },
+        {
+          "zoneId": "mahnomen",
+          "name": "Mahnomen County"
+        },
+        {
+          "zoneId": "marshall",
+          "name": "Marshall County"
+        },
+        {
+          "zoneId": "martin",
+          "name": "Martin County"
+        },
+        {
+          "zoneId": "mcleod",
+          "name": "McLeod County"
+        },
+        {
+          "zoneId": "meeker",
+          "name": "Meeker County"
+        },
+        {
+          "zoneId": "mille-lacs",
+          "name": "Mille Lacs County"
+        },
+        {
+          "zoneId": "morrison",
+          "name": "Morrison County"
+        },
+        {
+          "zoneId": "mower",
+          "name": "Mower County"
+        },
+        {
+          "zoneId": "murray",
+          "name": "Murray County"
+        },
+        {
+          "zoneId": "nicollet",
+          "name": "Nicollet County"
+        },
+        {
+          "zoneId": "nobles",
+          "name": "Nobles County"
+        },
+        {
+          "zoneId": "norman",
+          "name": "Norman County"
+        },
+        {
+          "zoneId": "olmsted",
+          "name": "Olmsted County"
+        },
+        {
+          "zoneId": "otter-tail",
+          "name": "Otter Tail County"
+        },
+        {
+          "zoneId": "pennington",
+          "name": "Pennington County"
+        },
+        {
+          "zoneId": "pine",
+          "name": "Pine County"
+        },
+        {
+          "zoneId": "pipestone",
+          "name": "Pipestone County"
+        },
+        {
+          "zoneId": "polk",
+          "name": "Polk County"
+        },
+        {
+          "zoneId": "pope",
+          "name": "Pope County"
+        },
+        {
+          "zoneId": "ramsey",
+          "name": "Ramsey County"
+        },
+        {
+          "zoneId": "red-lake",
+          "name": "Red Lake County"
+        },
+        {
+          "zoneId": "redwood",
+          "name": "Redwood County"
+        },
+        {
+          "zoneId": "renville",
+          "name": "Renville County"
+        },
+        {
+          "zoneId": "rice",
+          "name": "Rice County"
+        },
+        {
+          "zoneId": "rock",
+          "name": "Rock County"
+        },
+        {
+          "zoneId": "roseau",
+          "name": "Roseau County"
+        },
+        {
+          "zoneId": "scott",
+          "name": "Scott County"
+        },
+        {
+          "zoneId": "sherburne",
+          "name": "Sherburne County"
+        },
+        {
+          "zoneId": "sibley",
+          "name": "Sibley County"
+        },
+        {
+          "zoneId": "st-louis",
+          "name": "St. Louis County"
+        },
+        {
+          "zoneId": "stearns",
+          "name": "Stearns County"
+        },
+        {
+          "zoneId": "steele",
+          "name": "Steele County"
+        },
+        {
+          "zoneId": "stevens",
+          "name": "Stevens County"
+        },
+        {
+          "zoneId": "swift",
+          "name": "Swift County"
+        },
+        {
+          "zoneId": "todd",
+          "name": "Todd County"
+        },
+        {
+          "zoneId": "traverse",
+          "name": "Traverse County"
+        },
+        {
+          "zoneId": "wabasha",
+          "name": "Wabasha County"
+        },
+        {
+          "zoneId": "wadena",
+          "name": "Wadena County"
+        },
+        {
+          "zoneId": "waseca",
+          "name": "Waseca County"
+        },
+        {
+          "zoneId": "washington",
+          "name": "Washington County"
+        },
+        {
+          "zoneId": "watonwan",
+          "name": "Watonwan County"
+        },
+        {
+          "zoneId": "wilkin",
+          "name": "Wilkin County"
+        },
+        {
+          "zoneId": "winona",
+          "name": "Winona County"
+        },
+        {
+          "zoneId": "wright",
+          "name": "Wright County"
+        },
+        {
+          "zoneId": "yellow-medicine",
+          "name": "Yellow Medicine County"
+        }
+      ]
+    },
+    {
+      "layer": "special-hunt-areas",
+      "nameZh": "鹿特别狩猎地点（Special Deer Hunt Areas：州立公园、Camp Ripley、保护区等）",
+      "file": "special-hunt-areas.geojson",
+      "source": {
+        "label": "MN DNR, 2026 special deer hunts (hunt list)",
+        "url": "https://www.dnr.state.mn.us/hunting/deer/special-deer-hunts.html",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "MN DNR GIS (Minnesota Geospatial Commons): DNR Managed Areas, \"Dnr Stat Plan Areas\" (statutory state park boundaries) (bdry_dnr_managed_areas, layer 2)",
+          "url": "https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_dnr/bdry_dnr_managed_areas/FeatureServer/2",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "MN DNR GIS (Minnesota Geospatial Commons): Scientific and Natural Area Boundaries (bdry_scientific_and_nat_areas, layer 4)",
+          "url": "https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_dnr/bdry_scientific_and_nat_areas/FeatureServer/4",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "MN DNR GIS (Minnesota Geospatial Commons): DNR Wildlife Management Area Boundaries Publicly Accessible (bdry_dnr_wildlife_mgmt_areas_pub, layer 0)",
+          "url": "https://enterprise.gisdata.mn.gov/aghost/rest/services/us_mn_state_dnr/bdry_dnr_wildlife_mgmt_areas_pub/FeatureServer/0",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "USGS Protected Areas Database of the United States (PAD-US) 4.1: National Guard Camp Ripley (DoD MIRTA boundary)",
+          "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "USFWS, FWS National Hunt Units (Rice Lake National Wildlife Refuge)",
+          "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+          "accessed": "2026-12-19"
+        },
+        {
+          "label": "MN DNR, Camp Ripley archery season (permits from Camp Ripley; DPA 248 rules apply)",
+          "url": "https://www.dnr.state.mn.us/hunting/deer/camp-ripley-archery-hunts.html",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "afton-state-park",
+          "name": "Afton State Park"
+        },
+        {
+          "zoneId": "banning-state-park",
+          "name": "Banning State Park"
+        },
+        {
+          "zoneId": "beaver-creek-valley-state-park",
+          "name": "Beaver Creek Valley State Park"
+        },
+        {
+          "zoneId": "big-stone-lake-state-park",
+          "name": "Big Stone Lake State Park (whole park; the 2026 muzzleloader special hunt is in the Meadowbrook Area only)"
+        },
+        {
+          "zoneId": "blue-mounds-state-park",
+          "name": "Blue Mounds State Park"
+        },
+        {
+          "zoneId": "buffalo-river-state-park",
+          "name": "Buffalo River State Park"
+        },
+        {
+          "zoneId": "camden-state-park",
+          "name": "Camden State Park"
+        },
+        {
+          "zoneId": "camp-ripley",
+          "name": "Camp Ripley (Minnesota National Guard training site and state game refuge)"
+        },
+        {
+          "zoneId": "cascade-river-state-park",
+          "name": "Cascade River State Park"
+        },
+        {
+          "zoneId": "crow-wing-state-park",
+          "name": "Crow Wing State Park"
+        },
+        {
+          "zoneId": "forestville-mystery-cave-state-park",
+          "name": "Forestville Mystery Cave State Park"
+        },
+        {
+          "zoneId": "franz-jevne-state-park",
+          "name": "Franz Jevne State Park"
+        },
+        {
+          "zoneId": "frontenac-state-park",
+          "name": "Frontenac State Park"
+        },
+        {
+          "zoneId": "glacial-lakes-state-park",
+          "name": "Glacial Lakes State Park"
+        },
+        {
+          "zoneId": "gooseberry-falls-state-park",
+          "name": "Gooseberry Falls State Park"
+        },
+        {
+          "zoneId": "great-river-bluffs-state-park",
+          "name": "Great River Bluffs State Park (its special hunt also includes the Queen's Bluff SNA)"
+        },
+        {
+          "zoneId": "hayes-lake-state-park",
+          "name": "Hayes Lake State Park"
+        },
+        {
+          "zoneId": "itasca-state-park",
+          "name": "Itasca State Park (= Deer Permit Area 287)"
+        },
+        {
+          "zoneId": "jay-cooke-state-park",
+          "name": "Jay Cooke State Park"
+        },
+        {
+          "zoneId": "judge-cr-magney-state-park",
+          "name": "Judge C. R. Magney State Park"
+        },
+        {
+          "zoneId": "kilen-woods-state-park",
+          "name": "Kilen Woods State Park"
+        },
+        {
+          "zoneId": "kings-and-queens-bluff-sna",
+          "name": "Queen's Bluff Scientific and Natural Area (\"King's and Queen's Bluff SNA\" in the 2026 special hunt list)"
+        },
+        {
+          "zoneId": "lake-bemidji-state-park",
+          "name": "Lake Bemidji State Park"
+        },
+        {
+          "zoneId": "lake-bronson-state-park",
+          "name": "Lake Bronson State Park"
+        },
+        {
+          "zoneId": "lake-carlos-state-park",
+          "name": "Lake Carlos State Park"
+        },
+        {
+          "zoneId": "lake-louise-state-park",
+          "name": "Lake Louise State Park"
+        },
+        {
+          "zoneId": "lake-maria-state-park",
+          "name": "Lake Maria State Park"
+        },
+        {
+          "zoneId": "lake-shetek-state-park",
+          "name": "Lake Shetek State Park"
+        },
+        {
+          "zoneId": "lake-vermilion-soudan-underground-mine-state-park",
+          "name": "Lake Vermilion-Soudan Underground Mine State Park"
+        },
+        {
+          "zoneId": "maplewood-state-park",
+          "name": "Maplewood State Park"
+        },
+        {
+          "zoneId": "mccarthy-beach-state-park",
+          "name": "McCarthy Beach State Park"
+        },
+        {
+          "zoneId": "minneopa-state-park",
+          "name": "Minneopa State Park"
+        },
+        {
+          "zoneId": "myre-big-island-state-park",
+          "name": "Myre Big Island State Park"
+        },
+        {
+          "zoneId": "nerstrand-big-woods-state-park",
+          "name": "Nerstrand Big Woods State Park (its special hunt also includes the Prairie Creek Woods SNA)"
+        },
+        {
+          "zoneId": "old-mill-state-park",
+          "name": "Old Mill State Park"
+        },
+        {
+          "zoneId": "prairie-creek-woods-sna",
+          "name": "Prairie Creek Woods Scientific and Natural Area"
+        },
+        {
+          "zoneId": "rice-lake-national-wildlife-refuge",
+          "name": "Rice Lake National Wildlife Refuge (the refuge's three USFWS hunt units together: Unit A, Unit B managed deer hunt, closed area)"
+        },
+        {
+          "zoneId": "rice-lake-state-park",
+          "name": "Rice Lake State Park"
+        },
+        {
+          "zoneId": "sakatah-lake-state-park",
+          "name": "Sakatah Lake State Park"
+        },
+        {
+          "zoneId": "savanna-portage-state-park",
+          "name": "Savanna Portage State Park"
+        },
+        {
+          "zoneId": "scenic-state-park",
+          "name": "Scenic State Park"
+        },
+        {
+          "zoneId": "schoolcraft-state-park",
+          "name": "Schoolcraft State Park"
+        },
+        {
+          "zoneId": "sibley-state-park",
+          "name": "Sibley State Park"
+        },
+        {
+          "zoneId": "split-rock-lighthouse-state-park",
+          "name": "Split Rock Lighthouse State Park"
+        },
+        {
+          "zoneId": "st-croix-state-park",
+          "name": "St. Croix State Park"
+        },
+        {
+          "zoneId": "tettegouche-state-park",
+          "name": "Tettegouche State Park"
+        },
+        {
+          "zoneId": "vermillion-highlands",
+          "name": "Vermillion Highlands Research, Recreation and Wildlife Management Area"
+        },
+        {
+          "zoneId": "whitewater-state-park",
+          "name": "Whitewater State Park"
+        },
+        {
+          "zoneId": "wild-river-state-park",
+          "name": "Wild River State Park"
+        },
+        {
+          "zoneId": "william-obrien-state-park",
+          "name": "William O'Brien State Park"
+        },
+        {
+          "zoneId": "zippel-bay-state-park",
+          "name": "Zippel Bay State Park"
+        },
+        {
+          "zoneId": "zumbro-falls-woods-sna",
+          "name": "Zumbro Falls Woods Scientific and Natural Area"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "whitewater-state-game-refuge",
+          "reason": "Whitewater State Game Refuge (adult firearm special hunt 934): no open boundary layer of the refuge found (DNR publishes the Whitewater WMA, which is larger; PAD-US has no refuge polygon) - not drawn"
+        },
+        {
+          "zoneId": "lake-rebecca-park-reserve",
+          "reason": "Lake Rebecca Park Reserve (Three Rivers Park District, hunt 950): no DNR, PAD-US or federal polygon of the whole park reserve (PAD-US has only a 20-acre and a 199-acre piece) - not drawn"
+        },
+        {
+          "zoneId": "miesville-ravine-park-reserve",
+          "reason": "Miesville Ravine Park Reserve (Dakota County, hunts 917 and 943): not in the DNR layers or PAD-US - not drawn"
+        },
+        {
+          "zoneId": "big-stone-lake-meadowbrook-area",
+          "reason": "Big Stone Lake State Park, Meadowbrook Area (muzzleloader hunt 973 is \"Meadowbrook Area only\"): DNR publishes the park as one unit; only the whole park (big-stone-lake-state-park) is drawn"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "prairie-chicken-zones",
+      "nameZh": "草原松鸡许可区（Prairie Chicken Permit Area 803A–813A）",
+      "source": {
+        "label": "MN DNR, Prairie chicken hunting: 2026 licenses by permit area (803A-813A)",
+        "url": "https://www.dnr.state.mn.us/hunting/prairiechicken/index.html",
+        "accessed": "2026-12-19"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "803A",
+          "reason": "DNR publishes the prairie chicken permit areas only as a map image; no open boundary layer or boundary text found - not drawn"
+        },
+        {
+          "zoneId": "804A",
+          "reason": "DNR publishes the prairie chicken permit areas only as a map image; no open boundary layer or boundary text found - not drawn"
+        },
+        {
+          "zoneId": "805A",
+          "reason": "DNR publishes the prairie chicken permit areas only as a map image; no open boundary layer or boundary text found - not drawn"
+        },
+        {
+          "zoneId": "806A",
+          "reason": "DNR publishes the prairie chicken permit areas only as a map image; no open boundary layer or boundary text found - not drawn"
+        },
+        {
+          "zoneId": "807A",
+          "reason": "DNR publishes the prairie chicken permit areas only as a map image; no open boundary layer or boundary text found - not drawn"
+        },
+        {
+          "zoneId": "808A",
+          "reason": "DNR publishes the prairie chicken permit areas only as a map image; no open boundary layer or boundary text found - not drawn"
+        },
+        {
+          "zoneId": "809A",
+          "reason": "DNR publishes the prairie chicken permit areas only as a map image; no open boundary layer or boundary text found - not drawn"
+        },
+        {
+          "zoneId": "810A",
+          "reason": "DNR publishes the prairie chicken permit areas only as a map image; no open boundary layer or boundary text found - not drawn"
+        },
+        {
+          "zoneId": "811A",
+          "reason": "DNR publishes the prairie chicken permit areas only as a map image; no open boundary layer or boundary text found - not drawn"
+        },
+        {
+          "zoneId": "812A",
+          "reason": "DNR publishes the prairie chicken permit areas only as a map image; no open boundary layer or boundary text found - not drawn"
+        },
+        {
+          "zoneId": "813A",
+          "reason": "DNR publishes the prairie chicken permit areas only as a map image; no open boundary layer or boundary text found - not drawn"
+        }
+      ]
+    },
+    {
+      "layer": "sharp-tailed-grouse-zones",
+      "nameZh": "尖尾松鸡分区（Sharp-tailed Grouse：Northwest Zone 开放，East-central Zone 2026 年关闭）",
+      "source": {
+        "label": "Minn. R. 6234.0300 subp. 2 (sharp-tailed grouse open area)",
+        "url": "https://www.revisor.mn.gov/rules/6234.0300/",
+        "accessed": "2026-12-19"
+      },
+      "sources": [
+        {
+          "label": "MN DNR, Grouse hunting: 2026 seasons (sharp-tailed grouse northwest zone Sept. 19-Nov. 30, east-central zone closed)",
+          "url": "https://www.dnr.state.mn.us/hunting/grouse/index.html",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "northwest",
+          "reason": "Minn. R. 6234.0300 describes only the part of the state closed to sharp-tailed grouse; the line between the Northwest and East-central zones is only on DNR map images - not drawn"
+        },
+        {
+          "zoneId": "east-central",
+          "reason": "closed in 2026; same reason - not drawn"
+        }
+      ]
+    }
+  ]
+}

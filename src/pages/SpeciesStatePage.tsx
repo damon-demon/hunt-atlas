@@ -29,7 +29,7 @@ export function SpeciesStatePage() {
 
   const s = speciesById.get(id);
   const st = stateByCode.get(code);
-  const brief = stateSpeciesFor(id, code)?.ss; // status, access, summary, zone layer: no loading needed
+  const brief = stateSpeciesFor(id, code)?.ss; // status, access, zone layer: no loading needed (summary comes with the full state)
   const stateFull = useStateFull(code);
   const ssFull = stateFull ? fullStateSpeciesFor(stateFull, id, code)?.ss : undefined;
   const ss: (typeof brief & Partial<NonNullable<typeof ssFull>>) | undefined = ssFull ?? brief;
@@ -121,7 +121,7 @@ export function SpeciesStatePage() {
         <section className="panel ss-summary">
           <div>
             <h2>怎么打</h2>
-            <p><Inline text={ss.summaryZh} /></p>
+            {ss.summaryZh && <p><Inline text={ss.summaryZh} /></p>}
             {ss.bagLimitZh &&
               (ss.bagLimitZh.includes('\n') ? (
                 <div className="bag-md">

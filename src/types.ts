@@ -134,7 +134,7 @@ export interface StateInfo {
 }
 
 /** What pages need before a state's full files load (built at compile time by vite.config.ts `virtual:state-index`). */
-export type StateSpeciesBrief = Pick<StateSpecies, 'speciesId' | 'status' | 'access' | 'summaryZh' | 'zoneLayer' | 'residentOnly'>;
+export type StateSpeciesBrief = Pick<StateSpecies, 'speciesId' | 'status' | 'access' | 'zoneLayer' | 'residentOnly'> & { summaryZh?: string };
 export type StateSummary = Pick<StateInfo, 'code' | 'nameZh' | 'nameEn' | 'agency' | 'licenseYear' | 'center' | 'zoom' | 'mapNoteZh' | 'deadlines'> & {
   species: StateSpeciesBrief[];
 };

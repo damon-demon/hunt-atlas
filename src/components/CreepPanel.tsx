@@ -31,12 +31,25 @@ const STATIC_FIT: Record<string, { src: string; resident: number[]; nonresident:
   SD: { src: '2022–2026 年 GFP Draw Statistics', resident: [3.8, 8.6, 6.7], nonresident: [7.0, 12.8, -4.2], flow: { resident: [5.4, 15.3], nonresident: [9.7, 17.5] } },
 };
 
+/**
+ * Preference draws where points are statewide (applicants switch areas freely), so one area's applicant flow can't be
+ * fitted: the field is held fixed instead. MN bear: 2016–2025 DNR minimum levels drawn, 15 BMUs, origins 2018–2024 —
+ * static cutoff error 0.20 / 0.34 / 0.50 points 1 / 2 / 3 drawings ahead (bias −0.1 / −0.2 / −0.4: cutoffs creep up),
+ * the pool's cutoff drift 0.30 / 0.46 / 0.58. The flow model (one per-level year pair) projects falling cutoffs.
+ */
+const STATIC_NOTE: Record<string, (h: Hunt) => string> = {
+  MN: (h) =>
+    h.pointPool === 'bear'
+      ? '回测（2016–2025 年 DNR 黑熊状况报告，15 个配额区的最低中签级）：1 年后分数线平均差约 0.2 分，3 年后约 0.5 分（多数区分数线在慢慢涨，模型略偏乐观），比按历年分数线趋势外推（0.3 / 0.6 分）准。“申请人流动”模型不适用：熊积分全州通用、可以随时换区，另有 5,000 多人只攒分（Area 99），按单个配额区拟合会得出分数线逐年下降，和 2016–2025 年普遍上升相反。'
+      : '鹿抽签只有 2024–2025 两年分档数据，没法回测；积分全州通用、可以随时换 DPA，按单个区拟合申请人流动不可靠，所以按今年的申请人分布不变来算。',
+};
+
 function modelFor(h: Hunt, hist: History, residency: Residency, pool: Hunt[]): Forecast | undefined {
   const cur = drawFor(h, residency);
   const key = pointKey(h);
   // Pool hunts this residency draws for (WY general licenses: residents buy them, nonresidents draw).
   const same = pool.filter((x) => accessFor(x, residency) === 'draw' && pointKey(x) === key && drawFor(x, residency));
-  if (STATIC_FIT[h.state]) return cur && { kind: 'fit', m: staticModel() };
+  if (STATIC_FIT[h.state] || STATIC_NOTE[h.state]) return cur && { kind: 'fit', m: staticModel() };
   if (DRIFT_STATES.has(h.state)) {
     if (!cur) return undefined;
     // The hunt's own resident trend, shrunk toward similar hunts. Nonresidents are ranked in the same drawing but
@@ -162,7 +175,10 @@ function weightRule(d: DrawStats): string {
   return '，抽签权重 =（积分 + 1）²';
 }
 
-function StaticText({ state, year, residency, rule }: { state: string; year: number; residency: Residency; rule: string }) {
+function StaticText({ hunt, year, residency, rule }: { hunt: Hunt; year: number; residency: Residency; rule: string }) {
+  const state = hunt.state;
+  const note = STATIC_NOTE[state];
+  if (note) return <>模型：其他申请人按 {year} 年各积分档人数不变，只有你每年没抽中 +1 分{rule}；名额和规则按 {year} 年不变。{note(hunt)}</>;
   const f = STATIC_FIT[state];
   const [a, b, bias] = f[residency];
   const [fa, fb] = f.flow[residency];
@@ -336,7 +352,7 @@ export function CreepPanel({ hunt, points, residency, pool }: Props) {
 
       <p className="chart-sub">
         {model.kind === 'fit' && model.m.basis === 'static' ? (
-          <StaticText state={hunt.state} year={d.year} residency={residency} rule={weightRule(d)} />
+          <StaticText hunt={hunt} year={d.year} residency={residency} rule={weightRule(d)} />
         ) : model.kind === 'fit' ? (
           <>
             模型：没抽中的人每年 +1 分{weightRule(d)}

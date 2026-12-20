@@ -15,7 +15,13 @@ declare module 'virtual:hunt-index' {
 }
 
 declare module 'virtual:state-index' {
-  /** Per state: names, map view, deadlines and one-line species summaries (built from src/data/states/<code>/ by vite.config.ts). */
+  /** Per state: names, map view, deadlines and species status/access (built from src/data/states/<code>/ by vite.config.ts). */
   const index: import('./types').StateSummary[];
   export default index;
+}
+
+declare module 'virtual:state-summaries' {
+  /** { [state]: { [speciesId]: summaryZh } } — loaded lazily (vite.config.ts). */
+  const summaries: Record<string, Record<string, string>>;
+  export default summaries;
 }

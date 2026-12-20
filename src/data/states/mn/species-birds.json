@@ -1,0 +1,894 @@
+[
+  {
+    "speciesId": "ducks",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "鸭类（含秋沙鸭）分北、中、南三区，2026 年 9 月 26 日开季，北区连续到 11 月 24 日，中区和南区 10 月 4 日后停几天再开（到 11 月 29 日 / 12 月 6 日）；早季小水鸭 9 月 5–9 日。每日 6 只（绿头鸭 4 只含母 2 只、林鸳鸯 3、针尾鸭 3、红头潜鸭 2、帆背潜鸭 2、北美黑鸭 2，斑背潜鸭先 1 后 2），秋沙鸭另 5 只。要小型猎物执照 + 州水禽印花 + 联邦印花 + HIP（非居民也可买 $75 的 72 小时执照，含州印花），只能用无毒弹，不能在开阔水面打。",
+    "seasonsZh": "2026 年：\n- **早季小水鸭**：9 月 5–9 日，全州（只限蓝翅、绿翅、肉桂色小水鸭，日出起打）\n- **青少年水禽日**：9 月 12–13 日（17 岁以下，有不打猎的成年人陪同）\n- **北区**：9 月 26 日–11 月 24 日\n- **中区**：9 月 26 日–10 月 4 日、10 月 10 日–11 月 29 日\n- **南区**：9 月 26 日–10 月 4 日、10 月 17 日–12 月 6 日\n- **鹰猎**：上述日期加 12 月 12 日–2027 年 1 月 20 日",
+    "bagLimitZh": "- 每日 6 只：绿头鸭 4 只（母鸭最多 2 只）、林鸳鸯 3、针尾鸭 3、红头潜鸭 2、帆背潜鸭 2、北美黑鸭 2；斑背潜鸭北区 10 月 10 日前、中区 10 月 15 日前、南区 10 月 22 日前 1 只，之后 2 只\n- 早季小水鸭每日 6 只\n- 秋沙鸭每日 5 只（棕胁秋沙鸭最多 2 只）\n- 持有限额为每日限额的 3 倍",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 22,
+        "nonresidentFee": 102,
+        "noteZh": "16 岁以上打小型猎物（高地鸟、水禽、鸽、丘鹬、沙锥、秧鸡、沙丘鹤、兔、树松鼠、狐等毛皮动物）都要有；居民 16 岁以下、非居民 16 岁以下不用。居民 16–17 岁 $5、65 岁以上 $13.50；非居民 16–17 岁 $5。**72 小时执照**居民 $19 / 非居民 $75，已含州水禽和雉鸡印花。执照年 3 月 1 日–次年 2 月底；价格不含 $1 手续费。居民也可买 Sports（钓鱼 + 小型猎物，$41）或 Super Sports（再加印花和 1 张鹿执照，$100）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "州水禽印花（State Waterfowl Stamp）",
+        "nameEn": "State Waterfowl Stamp Validation",
+        "residentFee": 7.5,
+        "nonresidentFee": 7.5,
+        "noteZh": "打鸭、雁要有：居民 18–64 岁、**非居民 16 岁以上**；72 小时执照、Super Sports 已含；在自己土地上打水禽的人和 15 岁以下不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "16 岁以上打鸭、雁、秋沙鸭要有，7 月 1 日–次年 6 月 30 日有效；明尼苏达所有电子执照代售点、邮局、DNR 网站和 App 都能买电子印花（实体印花 3 月 10 日后寄出）。价格见 USFWS（本站查到的官方页面没有写金额）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（HIP Certification）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打水禽和候鸟（沙丘鹤除外）前要做 HIP 登记，买执照时回答「yes」即可，免费；执照上会印「HIP Certified」。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR：Waterfowl hunting（2026 年水禽季节、分区、限额）",
+        "url": "https://www.dnr.state.mn.us/hunting/waterfowl/index.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "USFWS：Buy a Duck Stamp or Electronic Duck Stamp（联邦候鸟印花，16 岁以上）",
+        "url": "https://www.fws.gov/service/buy-duck-stamp-or-electronic-duck-stamp-e-stamp",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "american-coot",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "美洲骨顶和鸭同一个分区季节（北区 9 月 26 日–11 月 24 日；中区、南区分两段），和黑水鸡合计每日 15 只。要小型猎物执照和 HIP（不用州水禽印花和联邦印花），只能用无毒弹。",
+    "seasonsZh": "2026 年：\n- **北区**：9 月 26 日–11 月 24 日\n- **中区**：9 月 26 日–10 月 4 日、10 月 10 日–11 月 29 日（手册骨顶一栏印 10 月 11 日–11 月 30 日，DNR 8 月 5 日勘误后网页为 10 月 10 日–11 月 29 日）\n- **南区**：9 月 26 日–10 月 4 日、10 月 17 日–12 月 6 日",
+    "bagLimitZh": "- 骨顶和黑水鸡合计每日 15 只，持有 45 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 22,
+        "nonresidentFee": 102,
+        "noteZh": "16 岁以上打小型猎物（高地鸟、水禽、鸽、丘鹬、沙锥、秧鸡、沙丘鹤、兔、树松鼠、狐等毛皮动物）都要有；居民 16 岁以下、非居民 16 岁以下不用。居民 16–17 岁 $5、65 岁以上 $13.50；非居民 16–17 岁 $5。**72 小时执照**居民 $19 / 非居民 $75，已含州水禽和雉鸡印花。执照年 3 月 1 日–次年 2 月底；价格不含 $1 手续费。居民也可买 Sports（钓鱼 + 小型猎物，$41）或 Super Sports（再加印花和 1 张鹿执照，$100）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（HIP Certification）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打水禽和候鸟（沙丘鹤除外）前要做 HIP 登记，买执照时回答「yes」即可，免费；执照上会印「HIP Certified」。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR：Waterfowl hunting（2026 年水禽季节、分区、限额）",
+        "url": "https://www.dnr.state.mn.us/hunting/waterfowl/index.html",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "gallinules",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "黑水鸡（common gallinule / moorhen）和美洲骨顶同季同限额：按鸭的北、中、南区季节，每日合计 15 只；要小型猎物执照和 HIP，只能用无毒弹。",
+    "seasonsZh": "2026 年：\n- 同骨顶（北区 9 月 26 日–11 月 24 日；中区、南区分两段）",
+    "bagLimitZh": "- 和骨顶合计每日 15 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 22,
+        "nonresidentFee": 102,
+        "noteZh": "16 岁以上打小型猎物（高地鸟、水禽、鸽、丘鹬、沙锥、秧鸡、沙丘鹤、兔、树松鼠、狐等毛皮动物）都要有；居民 16 岁以下、非居民 16 岁以下不用。居民 16–17 岁 $5、65 岁以上 $13.50；非居民 16–17 岁 $5。**72 小时执照**居民 $19 / 非居民 $75，已含州水禽和雉鸡印花。执照年 3 月 1 日–次年 2 月底；价格不含 $1 手续费。居民也可买 Sports（钓鱼 + 小型猎物，$41）或 Super Sports（再加印花和 1 张鹿执照，$100）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（HIP Certification）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打水禽和候鸟（沙丘鹤除外）前要做 HIP 登记，买执照时回答「yes」即可，免费；执照上会印「HIP Certified」。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR：Waterfowl hunting（2026 年水禽季节、分区、限额）",
+        "url": "https://www.dnr.state.mn.us/hunting/waterfowl/index.html",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "geese",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "雁分早季（9 月 5–20 日，全州，可以在水上打，不用特别许可）和常规季（北区 9 月 26 日–12 月 25 日；中区、南区分两段，南区到 2027 年 1 月 6 日）。加拿大雁、白额雁和黑雁每日合计 5 只，雪雁 / 细嘴雁 20 只。要小型猎物执照 + 州水禽印花 + 联邦印花 + HIP，只能用无毒弹。",
+    "seasonsZh": "2026–27 年：\n- **早季**：9 月 5–20 日，全州\n- **北区**：9 月 26 日–12 月 25 日\n- **中区**：9 月 26 日–10 月 4 日、10 月 10 日–12 月 30 日\n- **南区**：9 月 26 日–10 月 4 日、10 月 17 日–2027 年 1 月 6 日\n- **春季光雁保护行动**：2027 年 2–4 月（雪雁、细嘴雁，日期未公布）",
+    "bagLimitZh": "- 加拿大雁、白额雁、黑雁每日合计 5 只\n- 雪雁（含蓝色型）、细嘴雁每日 20 只\n- 持有限额为每日限额的 3 倍",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 22,
+        "nonresidentFee": 102,
+        "noteZh": "16 岁以上打小型猎物（高地鸟、水禽、鸽、丘鹬、沙锥、秧鸡、沙丘鹤、兔、树松鼠、狐等毛皮动物）都要有；居民 16 岁以下、非居民 16 岁以下不用。居民 16–17 岁 $5、65 岁以上 $13.50；非居民 16–17 岁 $5。**72 小时执照**居民 $19 / 非居民 $75，已含州水禽和雉鸡印花。执照年 3 月 1 日–次年 2 月底；价格不含 $1 手续费。居民也可买 Sports（钓鱼 + 小型猎物，$41）或 Super Sports（再加印花和 1 张鹿执照，$100）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "州水禽印花（State Waterfowl Stamp）",
+        "nameEn": "State Waterfowl Stamp Validation",
+        "residentFee": 7.5,
+        "nonresidentFee": 7.5,
+        "noteZh": "打鸭、雁要有：居民 18–64 岁、**非居民 16 岁以上**；72 小时执照、Super Sports 已含；在自己土地上打水禽的人和 15 岁以下不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "16 岁以上打鸭、雁、秋沙鸭要有，7 月 1 日–次年 6 月 30 日有效；明尼苏达所有电子执照代售点、邮局、DNR 网站和 App 都能买电子印花（实体印花 3 月 10 日后寄出）。价格见 USFWS（本站查到的官方页面没有写金额）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（HIP Certification）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打水禽和候鸟（沙丘鹤除外）前要做 HIP 登记，买执照时回答「yes」即可，免费；执照上会印「HIP Certified」。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR：Waterfowl hunting（2026 年水禽季节、分区、限额）",
+        "url": "https://www.dnr.state.mn.us/hunting/waterfowl/index.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "USFWS：Buy a Duck Stamp or Electronic Duck Stamp（联邦候鸟印花，16 岁以上）",
+        "url": "https://www.fws.gov/service/buy-duck-stamp-or-electronic-duck-stamp-e-stamp",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "brant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "黑雁在明尼苏达很少见，和加拿大雁、白额雁算同一个每日 5 只的合计限额，季节同雁季（早季 9 月 5–20 日、各区常规季）。执照要求同雁。",
+    "seasonsZh": "- 同雁季（早季 9 月 5–20 日；北区 9 月 26 日–12 月 25 日；中区、南区分两段）",
+    "bagLimitZh": "- 和加拿大雁、白额雁合计每日 5 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 22,
+        "nonresidentFee": 102,
+        "noteZh": "16 岁以上打小型猎物（高地鸟、水禽、鸽、丘鹬、沙锥、秧鸡、沙丘鹤、兔、树松鼠、狐等毛皮动物）都要有；居民 16 岁以下、非居民 16 岁以下不用。居民 16–17 岁 $5、65 岁以上 $13.50；非居民 16–17 岁 $5。**72 小时执照**居民 $19 / 非居民 $75，已含州水禽和雉鸡印花。执照年 3 月 1 日–次年 2 月底；价格不含 $1 手续费。居民也可买 Sports（钓鱼 + 小型猎物，$41）或 Super Sports（再加印花和 1 张鹿执照，$100）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "州水禽印花（State Waterfowl Stamp）",
+        "nameEn": "State Waterfowl Stamp Validation",
+        "residentFee": 7.5,
+        "nonresidentFee": 7.5,
+        "noteZh": "打鸭、雁要有：居民 18–64 岁、**非居民 16 岁以上**；72 小时执照、Super Sports 已含；在自己土地上打水禽的人和 15 岁以下不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "16 岁以上打鸭、雁、秋沙鸭要有，7 月 1 日–次年 6 月 30 日有效；明尼苏达所有电子执照代售点、邮局、DNR 网站和 App 都能买电子印花（实体印花 3 月 10 日后寄出）。价格见 USFWS（本站查到的官方页面没有写金额）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（HIP Certification）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打水禽和候鸟（沙丘鹤除外）前要做 HIP 登记，买执照时回答「yes」即可，免费；执照上会印「HIP Certified」。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR：Waterfowl hunting（2026 年水禽季节、分区、限额）",
+        "url": "https://www.dnr.state.mn.us/hunting/waterfowl/index.html",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "snow-goose",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "雪雁（含蓝色型）在秋季早季和常规季每日 20 只；2027 年 2–4 月还有**春季光雁保护行动**（要 $2.50 光雁保护许可，具体日期和规则 DNR 还没公布）。秋季要小型猎物执照 + 州水禽印花 + 联邦印花 + HIP，只能用无毒弹。",
+    "seasonsZh": "2026–27 年：\n- **早季**：9 月 5–20 日\n- **常规季**：同雁的北 / 中 / 南区\n- **春季保护行动**：2027 年 2–4 月",
+    "bagLimitZh": "- 雪雁和细嘴雁合计每日 20 只（秋季）",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 22,
+        "nonresidentFee": 102,
+        "noteZh": "16 岁以上打小型猎物（高地鸟、水禽、鸽、丘鹬、沙锥、秧鸡、沙丘鹤、兔、树松鼠、狐等毛皮动物）都要有；居民 16 岁以下、非居民 16 岁以下不用。居民 16–17 岁 $5、65 岁以上 $13.50；非居民 16–17 岁 $5。**72 小时执照**居民 $19 / 非居民 $75，已含州水禽和雉鸡印花。执照年 3 月 1 日–次年 2 月底；价格不含 $1 手续费。居民也可买 Sports（钓鱼 + 小型猎物，$41）或 Super Sports（再加印花和 1 张鹿执照，$100）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "州水禽印花（State Waterfowl Stamp）",
+        "nameEn": "State Waterfowl Stamp Validation",
+        "residentFee": 7.5,
+        "nonresidentFee": 7.5,
+        "noteZh": "打鸭、雁要有：居民 18–64 岁、**非居民 16 岁以上**；72 小时执照、Super Sports 已含；在自己土地上打水禽的人和 15 岁以下不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "16 岁以上打鸭、雁、秋沙鸭要有，7 月 1 日–次年 6 月 30 日有效；明尼苏达所有电子执照代售点、邮局、DNR 网站和 App 都能买电子印花（实体印花 3 月 10 日后寄出）。价格见 USFWS（本站查到的官方页面没有写金额）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（HIP Certification）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打水禽和候鸟（沙丘鹤除外）前要做 HIP 登记，买执照时回答「yes」即可，免费；执照上会印「HIP Certified」。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "春季光雁保护许可",
+        "nameEn": "Spring Light Goose Conservation Permit",
+        "residentFee": 2.5,
+        "nonresidentFee": 2.5,
+        "noteZh": "春季保护行动期间要随身带；日期未公布。",
+        "group": "validation",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR：Waterfowl hunting（2026 年水禽季节、分区、限额）",
+        "url": "https://www.dnr.state.mn.us/hunting/waterfowl/index.html",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "rosss-goose",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "细嘴雁和雪雁合计每日 20 只，季节同雁季；2027 年 2–4 月春季光雁保护行动也包括细嘴雁（要 $2.50 许可）。",
+    "seasonsZh": "- 同雪雁（早季 9 月 5–20 日、各区常规季、2027 年 2–4 月保护行动）",
+    "bagLimitZh": "- 和雪雁合计每日 20 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 22,
+        "nonresidentFee": 102,
+        "noteZh": "16 岁以上打小型猎物（高地鸟、水禽、鸽、丘鹬、沙锥、秧鸡、沙丘鹤、兔、树松鼠、狐等毛皮动物）都要有；居民 16 岁以下、非居民 16 岁以下不用。居民 16–17 岁 $5、65 岁以上 $13.50；非居民 16–17 岁 $5。**72 小时执照**居民 $19 / 非居民 $75，已含州水禽和雉鸡印花。执照年 3 月 1 日–次年 2 月底；价格不含 $1 手续费。居民也可买 Sports（钓鱼 + 小型猎物，$41）或 Super Sports（再加印花和 1 张鹿执照，$100）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "州水禽印花（State Waterfowl Stamp）",
+        "nameEn": "State Waterfowl Stamp Validation",
+        "residentFee": 7.5,
+        "nonresidentFee": 7.5,
+        "noteZh": "打鸭、雁要有：居民 18–64 岁、**非居民 16 岁以上**；72 小时执照、Super Sports 已含；在自己土地上打水禽的人和 15 岁以下不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "16 岁以上打鸭、雁、秋沙鸭要有，7 月 1 日–次年 6 月 30 日有效；明尼苏达所有电子执照代售点、邮局、DNR 网站和 App 都能买电子印花（实体印花 3 月 10 日后寄出）。价格见 USFWS（本站查到的官方页面没有写金额）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（HIP Certification）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打水禽和候鸟（沙丘鹤除外）前要做 HIP 登记，买执照时回答「yes」即可，免费；执照上会印「HIP Certified」。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR：Waterfowl hunting（2026 年水禽季节、分区、限额）",
+        "url": "https://www.dnr.state.mn.us/hunting/waterfowl/index.html",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "sandhill-crane",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "沙丘鹤**只能在西北沙丘鹤区**打：2026 年 9 月 12 日–10 月 18 日，每日 2 只、持有 6 只。要小型猎物执照 + $3 沙丘鹤许可（居民和非居民都要）；不用州印花、不用 HIP；只能用无毒弹。",
+    "seasonsZh": "2026 年：\n- **西北沙丘鹤区**：9 月 12 日–10 月 18 日",
+    "bagLimitZh": "- 每日 2 只，持有 6 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 22,
+        "nonresidentFee": 102,
+        "noteZh": "16 岁以上打小型猎物（高地鸟、水禽、鸽、丘鹬、沙锥、秧鸡、沙丘鹤、兔、树松鼠、狐等毛皮动物）都要有；居民 16 岁以下、非居民 16 岁以下不用。居民 16–17 岁 $5、65 岁以上 $13.50；非居民 16–17 岁 $5。**72 小时执照**居民 $19 / 非居民 $75，已含州水禽和雉鸡印花。执照年 3 月 1 日–次年 2 月底；价格不含 $1 手续费。居民也可买 Sports（钓鱼 + 小型猎物，$41）或 Super Sports（再加印花和 1 张鹿执照，$100）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "沙丘鹤许可（Sandhill Crane Permit）",
+        "nameEn": "Sandhill Crane Permit",
+        "residentFee": 3,
+        "nonresidentFee": 3,
+        "noteZh": "「Sandhill Crane Permit ($3): all hunters」。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "sandhill-crane-zone",
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minnesota Statutes 97A.475（执照费：居民、非居民、附加费）",
+        "url": "https://www.revisor.mn.gov/statutes/cite/97A.475",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "mourning-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "哀鸽 2026 年 9 月 1 日–11 月 29 日全州，每日 15 只、持有 45 只；要小型猎物执照和 HIP（不用印花）。",
+    "seasonsZh": "2026 年：\n- 9 月 1 日–11 月 29 日，全州",
+    "bagLimitZh": "- 每日 15 只，持有 45 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 22,
+        "nonresidentFee": 102,
+        "noteZh": "16 岁以上打小型猎物（高地鸟、水禽、鸽、丘鹬、沙锥、秧鸡、沙丘鹤、兔、树松鼠、狐等毛皮动物）都要有；居民 16 岁以下、非居民 16 岁以下不用。居民 16–17 岁 $5、65 岁以上 $13.50；非居民 16–17 岁 $5。**72 小时执照**居民 $19 / 非居民 $75，已含州水禽和雉鸡印花。执照年 3 月 1 日–次年 2 月底；价格不含 $1 手续费。居民也可买 Sports（钓鱼 + 小型猎物，$41）或 Super Sports（再加印花和 1 张鹿执照，$100）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（HIP Certification）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打水禽和候鸟（沙丘鹤除外）前要做 HIP 登记，买执照时回答「yes」即可，免费；执照上会印「HIP Certified」。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "eurasian-collared-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "灰斑鸠在明尼苏达是**不受保护的鸟**（「Unprotected birds include ... Eurasian collared dove」），全年可打、不限只数，居民和非居民都不用执照；WMA 上只能在 9 月 1 日–2 月底打。打前要和哀鸽分清（哀鸽有季节和限额）。",
+    "seasonsZh": "- 全年（WMA 上 9 月 1 日–2 月底）",
+    "bagLimitZh": "- 不限只数",
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "monk-parakeet",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "和尚鹦鹉在明尼苏达是**不受保护的鸟**，全年可打、不用执照（规则手册：「Unprotected birds include ... monk parakeets. These birds may be taken at any time」）；实际野外很少见。",
+    "seasonsZh": "- 全年（WMA 上 9 月 1 日–2 月底）",
+    "bagLimitZh": "- 不限只数",
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "american-woodcock",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "小丘鹬 2026 年 9 月 19 日–11 月 2 日全州，每日 3 只、持有 9 只；要小型猎物执照和 HIP。",
+    "seasonsZh": "2026 年：\n- 9 月 19 日–11 月 2 日，全州",
+    "bagLimitZh": "- 每日 3 只，持有 9 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 22,
+        "nonresidentFee": 102,
+        "noteZh": "16 岁以上打小型猎物（高地鸟、水禽、鸽、丘鹬、沙锥、秧鸡、沙丘鹤、兔、树松鼠、狐等毛皮动物）都要有；居民 16 岁以下、非居民 16 岁以下不用。居民 16–17 岁 $5、65 岁以上 $13.50；非居民 16–17 岁 $5。**72 小时执照**居民 $19 / 非居民 $75，已含州水禽和雉鸡印花。执照年 3 月 1 日–次年 2 月底；价格不含 $1 手续费。居民也可买 Sports（钓鱼 + 小型猎物，$41）或 Super Sports（再加印花和 1 张鹿执照，$100）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（HIP Certification）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打水禽和候鸟（沙丘鹤除外）前要做 HIP 登记，买执照时回答「yes」即可，免费；执照上会印「HIP Certified」。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "wilsons-snipe",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "威氏沙锥 2026 年 9 月 1 日–12 月 16 日全州，每日 8 只、持有 24 只；要小型猎物执照和 HIP。",
+    "seasonsZh": "2026 年：\n- 9 月 1 日–12 月 16 日，全州",
+    "bagLimitZh": "- 每日 8 只，持有 24 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 22,
+        "nonresidentFee": 102,
+        "noteZh": "16 岁以上打小型猎物（高地鸟、水禽、鸽、丘鹬、沙锥、秧鸡、沙丘鹤、兔、树松鼠、狐等毛皮动物）都要有；居民 16 岁以下、非居民 16 岁以下不用。居民 16–17 岁 $5、65 岁以上 $13.50；非居民 16–17 岁 $5。**72 小时执照**居民 $19 / 非居民 $75，已含州水禽和雉鸡印花。执照年 3 月 1 日–次年 2 月底；价格不含 $1 手续费。居民也可买 Sports（钓鱼 + 小型猎物，$41）或 Super Sports（再加印花和 1 张鹿执照，$100）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（HIP Certification）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打水禽和候鸟（沙丘鹤除外）前要做 HIP 登记，买执照时回答「yes」即可，免费；执照上会印「HIP Certified」。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "rails",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "只有**黄脚秧鸡（sora）和弗吉尼亚秧鸡**可以打：2026 年 9 月 1 日–11 月 9 日全州，两种合计每日 25 只、持有 75 只；要小型猎物执照和 HIP，不能在开阔水面打。",
+    "seasonsZh": "2026 年：\n- 9 月 1 日–11 月 9 日，全州",
+    "bagLimitZh": "- 黄脚秧鸡和弗吉尼亚秧鸡合计每日 25 只，持有 75 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 22,
+        "nonresidentFee": 102,
+        "noteZh": "16 岁以上打小型猎物（高地鸟、水禽、鸽、丘鹬、沙锥、秧鸡、沙丘鹤、兔、树松鼠、狐等毛皮动物）都要有；居民 16 岁以下、非居民 16 岁以下不用。居民 16–17 岁 $5、65 岁以上 $13.50；非居民 16–17 岁 $5。**72 小时执照**居民 $19 / 非居民 $75，已含州水禽和雉鸡印花。执照年 3 月 1 日–次年 2 月底；价格不含 $1 手续费。居民也可买 Sports（钓鱼 + 小型猎物，$41）或 Super Sports（再加印花和 1 张鹿执照，$100）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（HIP Certification）",
+        "nameEn": "Harvest Information Program Certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "打水禽和候鸟（沙丘鹤除外）前要做 HIP 登记，买执照时回答「yes」即可，免费；执照上会印「HIP Certified」。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "american-crow",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "短嘴鸦季节 9 月 1 日–10 月 31 日、12 月 15–31 日、1 月 1–15 日、3 月 1–31 日，不限只数；「Crows can be taken without a license during the hunting season or anytime they are causing or about to cause damage」，可以用电子叫声。",
+    "seasonsZh": "2026–27 年：\n- 9 月 1 日–10 月 31 日\n- 12 月 15–31 日、2027 年 1 月 1–15 日\n- 2027 年 3 月 1–31 日",
+    "bagLimitZh": "- 不限只数",
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "ring-necked-pheasant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "环颈雉主要在南部和西部农区：2026 年 10 月 10 日–2027 年 1 月 3 日全州，**每天上午 9 点起**；每日 2 只公鸡（12 月 1 日起 3 只）。要小型猎物执照 + 雉鸡印花（非居民 18 岁以上；72 小时执照已含，$75）。",
+    "seasonsZh": "2026–27 年：\n- 10 月 10 日–2027 年 1 月 3 日，全州（上午 9 点–日落）",
+    "bagLimitZh": "- 每日 2 只公鸡，持有 6 只\n- 12 月 1 日起每日 3 只，持有 9 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 22,
+        "nonresidentFee": 102,
+        "noteZh": "16 岁以上打小型猎物（高地鸟、水禽、鸽、丘鹬、沙锥、秧鸡、沙丘鹤、兔、树松鼠、狐等毛皮动物）都要有；居民 16 岁以下、非居民 16 岁以下不用。居民 16–17 岁 $5、65 岁以上 $13.50；非居民 16–17 岁 $5。**72 小时执照**居民 $19 / 非居民 $75，已含州水禽和雉鸡印花。执照年 3 月 1 日–次年 2 月底；价格不含 $1 手续费。居民也可买 Sports（钓鱼 + 小型猎物，$41）或 Super Sports（再加印花和 1 张鹿执照，$100）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "州雉鸡印花（Pheasant Stamp）",
+        "nameEn": "State Pheasant Stamp Validation",
+        "residentFee": 7.5,
+        "nonresidentFee": 7.5,
+        "noteZh": "居民 18–64 岁、非居民 18 岁以上打雉鸡要有；居民 65 岁以上、16–17 岁不用；72 小时执照、Super Sports 已含；在自己居住的土地上打雉鸡的居民不用。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "ruffed-grouse",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "披肩榛鸡是北部森林的主要高地鸟：2026 年 9 月 19 日–2027 年 1 月 3 日全州，和枞树鸡合计每日 5 只（枞树鸡最多 2 只）、持有 10 只；要小型猎物执照。",
+    "seasonsZh": "2026–27 年：\n- 9 月 19 日–2027 年 1 月 3 日，全州",
+    "bagLimitZh": "- 和枞树鸡合计每日 5 只（枞树鸡最多 2），持有 10 只（枞树鸡最多 4）",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 22,
+        "nonresidentFee": 102,
+        "noteZh": "16 岁以上打小型猎物（高地鸟、水禽、鸽、丘鹬、沙锥、秧鸡、沙丘鹤、兔、树松鼠、狐等毛皮动物）都要有；居民 16 岁以下、非居民 16 岁以下不用。居民 16–17 岁 $5、65 岁以上 $13.50；非居民 16–17 岁 $5。**72 小时执照**居民 $19 / 非居民 $75，已含州水禽和雉鸡印花。执照年 3 月 1 日–次年 2 月底；价格不含 $1 手续费。居民也可买 Sports（钓鱼 + 小型猎物，$41）或 Super Sports（再加印花和 1 张鹿执照，$100）。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "spruce-grouse",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "枞树鸡在东北部针叶林：和披肩榛鸡同季（2026 年 9 月 19 日–2027 年 1 月 3 日），每日最多 2 只、持有最多 4 只（算在榛鸡合计 5 / 10 只里）；要小型猎物执照。",
+    "seasonsZh": "2026–27 年：\n- 9 月 19 日–2027 年 1 月 3 日",
+    "bagLimitZh": "- 每日 2 只、持有 4 只（算在榛鸡合计限额里）",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 22,
+        "nonresidentFee": 102,
+        "noteZh": "16 岁以上打小型猎物（高地鸟、水禽、鸽、丘鹬、沙锥、秧鸡、沙丘鹤、兔、树松鼠、狐等毛皮动物）都要有；居民 16 岁以下、非居民 16 岁以下不用。居民 16–17 岁 $5、65 岁以上 $13.50；非居民 16–17 岁 $5。**72 小时执照**居民 $19 / 非居民 $75，已含州水禽和雉鸡印花。执照年 3 月 1 日–次年 2 月底；价格不含 $1 手续费。居民也可买 Sports（钓鱼 + 小型猎物，$41）或 Super Sports（再加印花和 1 张鹿执照，$100）。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "sharp-tailed-grouse",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "尖尾松鸡**只在西北区开放**（东中部区关闭）：2026 年 9 月 19 日–11 月 30 日，每日 3 只、持有 6 只；要小型猎物执照。西北区和东中部区的分界 DNR 只发了地图图片，本站地图不画。",
+    "seasonsZh": "2026 年：\n- **西北区**：9 月 19 日–11 月 30 日\n- **东中部区**：关闭",
+    "bagLimitZh": "- 每日 3 只，持有 6 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 22,
+        "nonresidentFee": 102,
+        "noteZh": "16 岁以上打小型猎物（高地鸟、水禽、鸽、丘鹬、沙锥、秧鸡、沙丘鹤、兔、树松鼠、狐等毛皮动物）都要有；居民 16 岁以下、非居民 16 岁以下不用。居民 16–17 岁 $5、65 岁以上 $13.50；非居民 16–17 岁 $5。**72 小时执照**居民 $19 / 非居民 $75，已含州水禽和雉鸡印花。执照年 3 月 1 日–次年 2 月底；价格不含 $1 手续费。居民也可买 Sports（钓鱼 + 小型猎物，$41）或 Super Sports（再加印花和 1 张鹿执照，$100）。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "greater-prairie-chicken",
+    "status": "limited",
+    "access": [
+      "draw"
+    ],
+    "summaryZh": "**只限居民**、抽签：西部 11 个许可区（803A–813A），2026 年共 117 张，9 月 26 日–10 月 4 日，每人 2 只。优先积分抽签（最多 4 人组队，按分最低者），每区最多 20% 给 40 英亩以上草原的土地主 / 租户；申请 $4、执照 $23，不用小型猎物执照。2027 年 8 月 20 日截止。",
+    "seasonsZh": "2026 年：\n- 9 月 26 日–10 月 4 日（许可区 803A–813A）",
+    "bagLimitZh": "- 每季 2 只",
+    "tagFees": [
+      {
+        "nameZh": "草原松鸡申请费（只限居民）",
+        "nameEn": "Prairie Chicken Application",
+        "residentFee": 4,
+        "noteZh": "「Prairie chicken licenses are distributed by lottery only to Minnesota residents. No small game license is required.」",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "草原松鸡执照（只限居民）",
+        "nameEn": "Prairie Chicken License",
+        "residentFee": 23,
+        "noteZh": "抽中后买；2026 年各区 5–20 张。13 岁以下的青少年要由有证书的父母陪同。",
+        "group": "tag",
+        "stage": "if-drawn"
+      }
+    ],
+    "residentOnly": true,
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR：Prairie chicken hunting（2026 年草原松鸡许可区、执照数、抽签）",
+        "url": "https://www.dnr.state.mn.us/hunting/prairiechicken/index.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR：Hunting season dates（狩猎季和抽签截止日历：2027 年熊、青少年鹿、草原松鸡、无角鹿和特别鹿猎、春季火鸡 WMA 抽签）",
+        "url": "https://www.dnr.state.mn.us/hunting/seasons.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minnesota Statutes 97A.475（执照费：居民、非居民、附加费）",
+        "url": "https://www.revisor.mn.gov/statutes/cite/97A.475",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "gray-partridge",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "灰山鹑（Hungarian partridge）在西部和南部农区：2026 年 9 月 19 日–2027 年 1 月 3 日全州，每日 5 只、持有 10 只；要小型猎物执照。",
+    "seasonsZh": "2026–27 年：\n- 9 月 19 日–2027 年 1 月 3 日，全州",
+    "bagLimitZh": "- 每日 5 只，持有 10 只",
+    "tagFees": [
+      {
+        "nameZh": "小型猎物执照（Small Game License）",
+        "nameEn": "Small Game License",
+        "residentFee": 22,
+        "nonresidentFee": 102,
+        "noteZh": "16 岁以上打小型猎物（高地鸟、水禽、鸽、丘鹬、沙锥、秧鸡、沙丘鹤、兔、树松鼠、狐等毛皮动物）都要有；居民 16 岁以下、非居民 16 岁以下不用。居民 16–17 岁 $5、65 岁以上 $13.50；非居民 16–17 岁 $5。**72 小时执照**居民 $19 / 非居民 $75，已含州水禽和雉鸡印花。执照年 3 月 1 日–次年 2 月底；价格不含 $1 手续费。居民也可买 Sports（钓鱼 + 小型猎物，$41）或 Super Sports（再加印花和 1 张鹿执照，$100）。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "bobwhite-quail",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "山齿鹑在明尼苏达**受保护、不能打**（「Most bird species, including bobwhite quail ... may not be taken」）；其他鹌鹑（例如放养的）和石鸡则不受保护。",
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "speciesId": "tundra-swan",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "小天鹅和黑嘴天鹅在明尼苏达都**不是合法猎物**（「Both tundra and trumpeter swans are found in Minnesota and are not legal game birds」）；打雪雁时要分清。",
+    "sources": [
+      {
+        "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  }
+]

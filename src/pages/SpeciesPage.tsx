@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { Inline } from '../components/Markdown';
 import { Link, useNavigate, useParams } from 'react-router';
 import type { Eating } from '../types';
-import { categories, coveredStatesFor, eatingRating, huntCount, loadEating, membersOf, speciesById, stateByCode, stateSpeciesFor } from '../data';
+import { categories, coveredStatesFor, eatingRating, huntCount, loadEating, loadSummaries, membersOf, speciesById, stateByCode, stateSpeciesFor } from '../data';
 import { SpeciesCard } from '../components/SpeciesCard';
 import { EatingSection } from '../components/Eating';
 import { StateNotes } from '../components/StateNotes';
@@ -25,10 +25,25 @@ function useEating(id: string): Eating | undefined {
   return e?.speciesId === id ? e : undefined;
 }
 
+function useSummaries(): Record<string, Record<string, string>> | undefined {
+  const [m, setM] = useState<Record<string, Record<string, string>>>();
+  useEffect(() => {
+    let live = true;
+    loadSummaries().then((x) => {
+      if (live) setM(x);
+    });
+    return () => {
+      live = false;
+    };
+  }, []);
+  return m;
+}
+
 export function SpeciesPage() {
   const { id = '' } = useParams();
   const navigate = useNavigate();
   const eating = useEating(id);
+  const summaries = useSummaries();
   const s = speciesById.get(id);
   if (!s) return <Empty title="没有这个物种">换一个试试：<Link to="/">返回物种列表</Link></Empty>;
   const cat = categories.find((c) => c.id === s.category);
@@ -140,7 +155,7 @@ export function SpeciesPage() {
                     <b>{st?.nameZh ?? code}</b>
                     <span>
                       {viaGroup && <small className="via">按{viaGroup.nameZh}统一管理 · </small>}
-                      <Inline text={ss.summaryZh} />
+                      <Inline text={summaries?.[code]?.[ss.speciesId] ?? ''} />
                     </span>
                   </span>
                   <span className="state-chips">

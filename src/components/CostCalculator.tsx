@@ -99,7 +99,7 @@ export function CostCalculator({ st, list }: { st: StateInfo; list: StateSpecies
           </div>
         )}
       </div>
-      {missingPrice && <p className="hint">有项目没有{resident ? '居民' : '外州'}价格（不对这类人开放），合计已跳过。</p>}
+      {missingPrice && <p className="hint">有项目没有{resident ? '居民' : '外州'}价格（不对这类人开放，或官方没公布价格），合计已跳过。</p>}
       {optional.length > 0 && (
         <p className="calc-optional">
           <b>看情况：</b>

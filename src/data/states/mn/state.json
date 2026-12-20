@@ -1,0 +1,900 @@
+{
+  "code": "MN",
+  "nameZh": "明尼苏达州",
+  "nameEn": "Minnesota",
+  "agency": {
+    "name": "Minnesota Department of Natural Resources (MN DNR)",
+    "url": "https://www.dnr.state.mn.us/"
+  },
+  "licenseYear": "2026-27",
+  "center": [
+    46.4,
+    -93.4
+  ],
+  "zoom": 6,
+  "mapNoteZh": "明尼苏达州的地图层来自明尼苏达州自然资源部（DNR）公开的 GIS 边界数据（明尼苏达地理空间共享平台 Minnesota Geospatial Commons 上的 DNR 图层），以及按联邦和州规定的文字描述重新画的分区，共 8 层：黑熊许可区（15 个抽签的熊管理单元 BMU 12、13、14、22、24、25、27、28、31、41、45、46、47、51、53，加上不限额区；BMU 28 和 47 是 Leech Lake 保留地，BMU 53 是 Fond du Lac 保留地，BMU 22 是 Boundary Waters 荒野区，2025 年起含 Trout Lake 一块；红湖保留地 Red Lake Reservation 在 DNR 图层里单独一块，不属于任何州黑熊许可区；只买优先点的「BMU 99」不是地方，地图上没有）；鹿许可区（DPA，130 个，和 2026–27 年度规定书「2026 Bag Limits by Deer Permit Area Designation」表的名单和每区的限额类别逐一核对一致）；火鸡许可区（501–512，共 12 个；规定书说春季火鸡猎人只是被问最常去哪个许可区，并不限制只在该区打猎）；马鹿猎区（Zone 10 Grygla、Zone 20 Kittson 中部、Zone 30 Kittson 东北部；只限本州居民抽签；Zone 10 画的是 DNR 图层的主区，规定里可由 DNR 另外开放的 Grygla 副区没有画）；水禽分区（North、Central、South，野鸭和雁共用）和沙丘鹤猎区（西北区），这两层按美国鱼类及野生动物管理局（USFWS）2025–26 年度联邦狩猎框架里明尼苏达州的分区文字描述，沿美国人口普查局 TIGER/Line 2025 的公路线画出（North 区以北：从北达科他州界沿 210 号州道、23 号州道、39 号州道到 Oliver 桥的威斯康星州界；South 区以南：从南达科他州界沿 212 号国道、494 号州际公路南段和东段、94 号州际公路到威斯康星州界；沙丘鹤区：2 号国道、32 号和 92 号州道、几条县道和 1、11、310 号州道以西以北），州界用 DNR 图层的州轮廓，并和规定书里的分区图对照过；县界（87 个县，TIGER/Line 2025；例如 2026 年规定书列出的只准用霰弹枪猎鹿的县）；以及鹿特别狩猎地点（52 处：DNR 抽签的成人枪猎、成人前装枪和青少年枪猎特别狩猎所在的州立公园、科学与自然区、Vermillion Highlands 野生动物管理区、Rice Lake 国家野生动物保护区，以及 Camp Ripley；州立公园按州法规定的公园边界画，边界内可能有私人土地；Camp Ripley 用美国保护地数据库 PAD-US 的军事训练场边界，射弓许可由 Camp Ripley 自己发放，按 DPA 248 的规定）。没有画的：草原松鸡许可区（803A–813A，DNR 只公布地图图片）；尖尾松鸡的西北区和东中区（州规定只描述全州关闭的部分，两区的分界线只在地图图片上）；Whitewater 州立狩猎保护区、Lake Rebecca 和 Miesville Ravine 两个县级公园保护区（没有公开的边界数据）；Big Stone Lake 州立公园只画了整个公园，2026 年的前装枪特别狩猎只在其中的 Meadowbrook 区；城市自办的特别狩猎也没有画。雉鸡、披肩榛鸡、灰山鹑、丘鹬、哀鸽等全州一个季，没有分区。为了加载快做了简化：只删减多余的点，相邻区共用的边界简化后仍完全重合，与原图最多差约 15 米（鹿许可区约 34 米）；另外删掉了原图在艾奥瓦州界上一段约 370 米、面积为零的来回线。边界以 DNR 规定和联邦框架的文字为准；DNR 的 GIS 数据按现状提供。",
+  "licenses": [
+    {
+      "id": "small-game",
+      "nameZh": "小型猎物执照（Small Game License）",
+      "nameEn": "Small Game License",
+      "residentFee": 22,
+      "nonresidentFee": 102,
+      "noteZh": "16 岁以上打小型猎物（高地鸟、水禽、鸽、丘鹬、沙锥、秧鸡、沙丘鹤、兔、树松鼠、狐等毛皮动物）都要有；居民 16 岁以下、非居民 16 岁以下不用。居民 16–17 岁 $5、65 岁以上 $13.50；非居民 16–17 岁 $5。**72 小时执照**居民 $19 / 非居民 $75，已含州水禽和雉鸡印花。执照年 3 月 1 日–次年 2 月底；价格不含 $1 手续费。居民也可买 Sports（钓鱼 + 小型猎物，$41）或 Super Sports（再加印花和 1 张鹿执照，$100）。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "ring-necked-pheasant",
+        "ruffed-grouse",
+        "spruce-grouse",
+        "sharp-tailed-grouse",
+        "gray-partridge",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "snowshoe-hare",
+        "jackrabbit",
+        "mourning-dove",
+        "american-woodcock",
+        "wilsons-snipe",
+        "rails",
+        "gallinules",
+        "american-coot",
+        "sandhill-crane",
+        "ducks",
+        "geese",
+        "brant",
+        "snow-goose",
+        "rosss-goose",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "american-badger",
+        "opossum",
+        "weasel",
+        "bobcat",
+        "beaver",
+        "mink",
+        "muskrat",
+        "river-otter",
+        "fisher",
+        "american-marten"
+      ]
+    },
+    {
+      "id": "small-game-72h",
+      "nameZh": "72 小时小型猎物执照（Small Game 72-hour）",
+      "nameEn": "Small Game License, Consecutive 72-hour",
+      "residentFee": 19,
+      "nonresidentFee": 75,
+      "noteZh": "18 岁以上，选定的连续 72 小时有效，**已含州水禽和雉鸡印花**（联邦印花和 HIP 还要另办）。适合只来打几天雉鸡或鸭的外州猎人：$75 对比全年 $102 + 两种州印花 $15。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "ring-necked-pheasant",
+        "ruffed-grouse",
+        "sharp-tailed-grouse",
+        "gray-partridge",
+        "ducks",
+        "geese",
+        "brant",
+        "snow-goose",
+        "rosss-goose"
+      ],
+      "optional": true
+    },
+    {
+      "id": "sports",
+      "nameZh": "Sports / Super Sports（只限居民）",
+      "nameEn": "Sports / Super Sports License (residents)",
+      "residentFee": 41,
+      "noteZh": "居民 Sports $41 = 钓鱼 + 小型猎物；Super Sports $100 = 钓鱼（含鳟鱼印花）+ 小型猎物 + 雉鸡和州水禽印花 + 1 张鹿执照（弓、枪或前装枪）。夫妻组合 $57 / $126。",
+      "group": "license",
+      "stage": "buy",
+      "optional": true
+    },
+    {
+      "id": "pheasant-stamp",
+      "nameZh": "州雉鸡印花（Pheasant Stamp）",
+      "nameEn": "State Pheasant Stamp Validation",
+      "residentFee": 7.5,
+      "nonresidentFee": 7.5,
+      "noteZh": "居民 18–64 岁、非居民 18 岁以上打雉鸡要有；居民 65 岁以上、16–17 岁不用；72 小时执照、Super Sports 已含；在自己居住的土地上打雉鸡的居民不用。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ring-necked-pheasant"
+      ]
+    },
+    {
+      "id": "waterfowl-stamp",
+      "nameZh": "州水禽印花（State Waterfowl Stamp）",
+      "nameEn": "State Waterfowl Stamp Validation",
+      "residentFee": 7.5,
+      "nonresidentFee": 7.5,
+      "noteZh": "打鸭、雁要有：居民 18–64 岁、**非居民 16 岁以上**；72 小时执照、Super Sports 已含；在自己土地上打水禽的人和 15 岁以下不用。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "brant",
+        "snow-goose",
+        "rosss-goose"
+      ]
+    },
+    {
+      "id": "duck-stamp",
+      "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+      "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+      "noteZh": "16 岁以上打鸭、雁、秋沙鸭要有，7 月 1 日–次年 6 月 30 日有效；明尼苏达所有电子执照代售点、邮局、DNR 网站和 App 都能买电子印花（实体印花 3 月 10 日后寄出）。价格见 USFWS（本站查到的官方页面没有写金额）。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "brant",
+        "snow-goose",
+        "rosss-goose"
+      ]
+    },
+    {
+      "id": "hip",
+      "nameZh": "HIP 候鸟登记（HIP Certification）",
+      "nameEn": "Harvest Information Program Certification",
+      "residentFee": 0,
+      "nonresidentFee": 0,
+      "noteZh": "打水禽和候鸟（沙丘鹤除外）前要做 HIP 登记，买执照时回答「yes」即可，免费；执照上会印「HIP Certified」。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "brant",
+        "snow-goose",
+        "rosss-goose",
+        "american-coot",
+        "gallinules",
+        "rails",
+        "wilsons-snipe",
+        "american-woodcock",
+        "mourning-dove"
+      ]
+    },
+    {
+      "id": "crane-permit",
+      "nameZh": "沙丘鹤许可（Sandhill Crane Permit）",
+      "nameEn": "Sandhill Crane Permit",
+      "residentFee": 3,
+      "nonresidentFee": 3,
+      "noteZh": "所有沙丘鹤猎人都要（「Sandhill Crane Permit ($3): all hunters」），另要小型猎物执照；不用州印花和 HIP。只能在西北沙丘鹤区打（2026 年 9 月 12 日–10 月 18 日）。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "sandhill-crane"
+      ],
+      "optional": true
+    },
+    {
+      "id": "light-goose-permit",
+      "nameZh": "春季光雁保护许可（Light Goose Conservation Permit）",
+      "nameEn": "Spring Light Goose Conservation Permit",
+      "residentFee": 2.5,
+      "nonresidentFee": 2.5,
+      "noteZh": "2027 年 2–4 月光雁（雪雁、细嘴雁）保护行动期间要随身带；具体日期和规则 DNR 还没公布（2026-12-19 查）。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "snow-goose",
+        "rosss-goose"
+      ],
+      "optional": true
+    },
+    {
+      "id": "walk-in",
+      "nameZh": "Walk-In Access 验证",
+      "nameEn": "Walk-In Access Validation",
+      "residentFee": 3,
+      "nonresidentFee": 3,
+      "noteZh": "进入 Walk-In Access（政府付钱给私人土地主开放的步行狩猎地）要有：2026-27 年约 23,000 英亩、230 多处，9 月 1 日–5 月 31 日，不用联系土地主。",
+      "group": "access",
+      "stage": "buy",
+      "optional": true
+    },
+    {
+      "id": "trapping",
+      "nameZh": "诱捕执照（Trapping License）",
+      "nameEn": "Trapping License",
+      "residentFee": 23,
+      "nonresidentFee": 84,
+      "noteZh": "诱捕毛皮动物要有，**另外还要小型猎物执照**。居民 13–17 岁 $5、65 岁以上 $11.50、13 岁以下不用；1989 年 12 月 31 日以后出生、以前没买过诱捕执照的人要有诱捕者教育证书或学徒验证。**非居民 $84，只能在自己在明尼苏达拥有的土地上诱捕**（「Nonresidents may trap only on land they own in Minnesota」）。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "american-badger",
+        "opossum",
+        "weasel",
+        "bobcat",
+        "beaver",
+        "mink",
+        "muskrat",
+        "river-otter",
+        "fisher",
+        "american-marten"
+      ],
+      "optional": true
+    },
+    {
+      "id": "nr-raccoon-bobcat",
+      "nameZh": "非居民浣熊 / 短尾猫执照（Raccoon or Bobcat）",
+      "nameEn": "Nonresident Raccoon or Bobcat License",
+      "nonresidentFee": 183,
+      "noteZh": "非居民**用枪**猎浣熊或短尾猫要有，另要非居民小型猎物执照（「A nonresident must have a nonresident furbearer license and a nonresident small game license to take raccoon and bobcat by firearm」）；猎狐只要小型猎物执照，猎郊狼什么都不用。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "raccoon",
+        "bobcat"
+      ],
+      "optional": true
+    },
+    {
+      "id": "deer",
+      "nameZh": "鹿执照：枪猎 / 弓猎 / 前装枪（Deer License）",
+      "nameEn": "Deer License (firearms, archery or muzzleloader)",
+      "residentFee": 34,
+      "nonresidentFee": 185,
+      "noteZh": "三种各自一张、价格相同（居民 $34、非居民 $185；13–17 岁 $5、10–12 岁免费），**直接买、不限量**，8 月 1 日起卖；每人每个日历年每种最多 1 张。「Lottery」类 DPA 的枪猎和前装枪执照只能打公鹿，除非抽中无角鹿许可（免费参加）。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ]
+    },
+    {
+      "id": "deer-bonus",
+      "nameZh": "鹿奖励许可（Bonus Permit）",
+      "nameEn": "Deer Bonus Permit",
+      "residentFee": 18,
+      "nonresidentFee": 91,
+      "noteZh": "在 2 / 3 / 5 只限额的 DPA 多打无角鹿（不能打公鹿），各种季节都能用；含 $1 鹿肉捐赠。另有早季无角鹿许可（居民 $8.50 / 非居民 $45，「no longer required」）和 600 系列 DPA 的疾病管理无角鹿许可（价格表 $1.50 不含手续费；规则手册正文和 DNR CWD 页面写 $2.50，即含 $1 手续费后的价钱）。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "bear-application",
+      "nameZh": "熊抽签申请费",
+      "nameEn": "Bear Application",
+      "residentFee": 4,
+      "nonresidentFee": 4,
+      "noteZh": "居民和非居民同一个抽签（15 个配额区）；选「Area 99」只攒 1 分、不抽。2027 年 4 月开放，DNR 狩猎季日历和规则都是 5 月 7 日截止（规则手册印的是 5 月 1 日）。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "black-bear"
+      ]
+    },
+    {
+      "id": "bear",
+      "nameZh": "熊执照（Bear License）",
+      "nameEn": "Bear License",
+      "residentFee": 44,
+      "nonresidentFee": 230,
+      "noteZh": "配额区（抽中后 6 月 1 日–8 月 1 日买）、剩余执照（8 月 1 日后第三个工作日中午起先到先得）和**无配额区（不用抽签、不限量）**同价：居民 $44、非居民 $230（13–17 岁 $5、10–12 岁免费）。同一年可以各持 1 张配额区和 1 张无配额区执照。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "black-bear"
+      ]
+    },
+    {
+      "id": "turkey",
+      "nameZh": "火鸡执照（Turkey License）",
+      "nameEn": "Wild Turkey License",
+      "residentFee": 26,
+      "nonresidentFee": 96,
+      "noteZh": "春季（枪猎选一个时段，或只用弓全季）和秋季各一张，**执照直接买**：2027 春季 3 月 1 日起卖，秋季 8 月 1 日起卖。居民 $26、非居民 $96（13–17 岁 $5、13 岁以下免费）。不用小型猎物执照。唯一的抽签是 Carlos Avery 和 Whitewater 两个 WMA 春季 A 时段的进入许可（成年枪猎者，$4，2027 年 2 月 12 日截止）。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "wild-turkey"
+      ]
+    },
+    {
+      "id": "elk",
+      "nameZh": "马鹿申请费 + 执照（只限居民）",
+      "nameEn": "Elk Application and License (residents only)",
+      "residentFee": 4,
+      "noteZh": "申请 $4（DNR 页面含手续费 $5），每人一份、不退；抽中的 1–2 人小队共用 1 张执照 $287（含手续费 $288）。终身一次，2027 年 5 月起接受申请。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "elk"
+      ],
+      "optional": true
+    },
+    {
+      "id": "prairie-chicken",
+      "nameZh": "草原松鸡申请费 + 执照（只限居民）",
+      "nameEn": "Prairie Chicken Application and License (residents only)",
+      "residentFee": 4,
+      "noteZh": "申请 $4，抽中后执照 $23；不用小型猎物执照。2027 年 8 月 20 日截止（DNR 狩猎季日历）。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "greater-prairie-chicken"
+      ],
+      "optional": true
+    },
+    {
+      "id": "turkey-wma-lottery",
+      "nameZh": "春季火鸡 WMA 抽签申请费",
+      "nameEn": "Spring Turkey WMA Lottery Application",
+      "residentFee": 4,
+      "nonresidentFee": 4,
+      "noteZh": "只有想在**春季 A 时段**进入 Carlos Avery 或 Whitewater 野生动物管理区的 18 岁以上枪猎者要报（「access to the Carlos Avery and Whitewater wildlife management areas during season A is by lottery only」）；青少年和只用弓的执照不用。$4，居民和非居民都能报（规则手册两个价格表都有「Turkey Lottery Application Fee when needed」），2027 年 2 月 12 日截止；中签后 3 月 1 日起再买 A 时段执照。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "optional": true
+    },
+    {
+      "id": "apprentice",
+      "nameZh": "学徒狩猎验证（Apprentice Hunter Validation）",
+      "nameEn": "Apprentice Hunter Validation",
+      "residentFee": 3.5,
+      "nonresidentFee": 3.5,
+      "noteZh": "1979 年 12 月 31 日以后出生、没有 Firearms Safety 证书的人（12 岁以上）可买，一生只能用两个执照年；要跟一个持同种执照的成年人在看得见、听得到的范围内打。",
+      "group": "other",
+      "stage": "buy",
+      "optional": true
+    }
+  ],
+  "feesNoteZh": "价格来自 2026-27 年狩猎和诱捕规则手册的执照价格表（2026-12-19 查），**不含 $1 手续费**（「Cost does not include issuing fee」；DNR 网页上的价格多半已含，例如熊 $45 / $231、马鹿 $288）。明尼苏达**没有统一的基础执照**：鹿、熊、火鸡、马鹿、草原松鸡执照各自独立；打小型猎物、水禽和毛皮动物才要小型猎物执照（居民 $22 / 非居民 $102 全年，或 $19 / $75 的 72 小时执照）。小型猎物和诱捕执照年是 3 月 1 日–次年 2 月底；鹿执照每个日历年每种武器 1 张。抽签只有熊、马鹿（居民）、草原松鸡（居民）、无角鹿许可、特别鹿猎和春季火鸡的两个 WMA 进入许可；鹿和火鸡执照本身都直接买。",
+  "pointSystem": {
+    "type": "preference",
+    "summaryZh": "明尼苏达用**纯优先积分**：熊、无角鹿许可、特别鹿猎和草原松鸡都是每年申请没中加 1 分、按分数从高到低发，中签清零，不申请不清零。熊、无角鹿和特别鹿猎居民和非居民同一个池、没有非居民上限；马鹿（终身一次、随机）和草原松鸡只限居民。鹿执照和火鸡执照都直接买，火鸡只有两个 WMA 的春季 A 时段要抽。",
+    "headlineZh": "纯优先积分（没中加 1 分、高分先中、中签清零）；熊抽签非居民同池不设上限；马鹿、草原松鸡只限居民；2027 熊抽签 5 月 7 日截止（规则手册印 5 月 1 日）。",
+    "explainZh": "**纯优先积分（DNR 叫「preference」）**\n- **怎么得分**：Minn. R. 6232.2900（熊）：「Preference in the drawings will be given to applicants based upon: (1) the number of times they have correctly applied for a license in a quota area in previous years but have not been selected; or (2) the number of times they have correctly applied in the preference only area」——每年申请没中加 1 分；熊选「Area 99」只攒分不抽（「Hunters who select area 99 will be unsuccessful in the lottery but accrue a preference point instead」）。鹿（规则手册第 82 页）：「Drawings for antlerless deer or special hunt permits are based on a preference system. You accumulate preference by applying without getting drawn.」\n- **怎么抽**：按分数从高到低发，最高的一档名额不够时在这一档里随机；没有随机池、没有加权。2025 年熊抽签：第 1、2 次申请的人只在 BMU 22（边界水域荒野）和 14（Northwest Angle）中签，BMU 12、24、27、28、45、46、47 要第 5 档以上（申请前已有 4 分以上）才有机会。\n- **清零**：熊「Upon issuance of a quota area license, all accumulated preference is lost」；买无配额区执照不影响积分；中签但没买执照，当年不加分（熊规则手册：「Preference will not be added for the current year if applicant was successful in the drawing ... but did not purchase a license」）。鹿：「Applicants who receive either permit lose their accrued preference points for that permit type」。\n- **不申请不清零**：鹿「Preference is not affected by applying for a different area than the year before or by not applying for 1 or more years」；熊规则按「以前申请没中的次数」算，没有过期规定。\n- **2026 年起鹿分成两笔**：「Preference points are accrued separately for antlerless deer permits and special hunt permits」——无角鹿许可一笔、特别鹿猎一笔（青少年特别鹿猎按枪猎 / 弓猎各自累计）。\n- **组队**：熊最多 4 人、同一个配额区，「The individual within a group with the lowest preference rating will determine the preference rating of the group. Either all members of the group or none will be drawn」；无角鹿和特别鹿猎也按「the member with the fewest points」算（特别鹿猎最多 4 人）；草原松鸡最多 4 人、按最低者；青少年特别鹿猎不能组队。新电子执照系统里由第一个申请人生成组号，其他人用他的姓和组号加入。\n\n**各个抽签**\n- **熊**（15 个配额区；2026 年 5,330 张；居民和非居民同池）：第一、第二志愿（第一志愿选 Area 99 就不能填第二志愿）；正在或过去 24 个月内服现役的居民军人第一优先，州退伍军人之家的居民保留 1 张。没中的人还可以直接买**无配额区**执照（不限量）。\n- **无角鹿许可**（32 个「Lottery」类 DPA）：买枪猎或前装枪执照时申报一个 DPA 就自动参加，不另收费；每张执照只能报 1 个；名额按枪猎和前装枪申请人的比例分（前装枪只和前装枪竞争）。2026 年没有剩余许可（「There will be no surplus lottery antlerless permits available this year」）。弓猎执照在这些 DPA 本来就能打任意性别；18 岁以下、84 岁以上等人不用抽。\n- **特别鹿猎**（州立公园、保护区、自然区等，枪猎和前装枪）：每种武器最多报 1 个，只收 $1 手续费；青少年特别鹿猎（枪猎 12–15 岁、弓猎 12–17 岁）另有抽签，2027 年 8 月 20 日截止。\n- **马鹿**：**只限居民、终身一次、随机抽签（没有积分）**：「If the number of applications for any zone exceeds the quota, a random selection will be conducted」（Minn. R. 6232.4500）；法律另把 20% 名额给「applied at least ten times ... and who have never received a license」的人（2026 年 12 张里 2 张）。\n- **草原松鸡**：**只限居民**（「distributed by lottery only to Minnesota residents」），优先积分抽签，每个许可区最多 20% 给 40 英亩以上草原的土地主和租户。\n- **春季火鸡 WMA 抽签**：火鸡执照不用抽（DNR：「There is no longer a need to apply in a lottery to purchase any spring turkey license」），但「For adult hunters (18 and older), access to the Carlos Avery and Whitewater wildlife management areas during season A is by lottery only」。$4，最多 4 人组队（同一 WMA、同一时段，「The hunter with the lowest preference rating determines the rating for the group」）；以前春季火鸡抽签攒的分转到这个抽签（「Preference points that hunters accumulated … will be applied to the lottery for access to the Carlos Avery and Whitewater wildlife management areas」）。青少年和只用弓的执照不用抽；A 时段之后任何持春季执照的人都能进。\n- **不用抽签**：所有鹿执照（枪、弓、前装枪）、火鸡执照（春季 3 月 1 日起、秋季 8 月 1 日起直接卖；「There is no lottery for fall turkey season」）、无配额区熊、Camp Ripley 弓猎（向 Camp Ripley 直接拿许可）。\n\n**非居民**\n- 熊、无角鹿许可、特别鹿猎和春季火鸡 WMA 抽签都是居民和非居民**同一个抽签、同样的规则、没有非居民名额上限**（规则手册：「Residents and nonresidents can participate in a drawing for licenses within bear permit areas」；Minn. R. 6232.1800：「Residents and nonresidents are eligible for either-sex permits」）。2025 年熊配额区持证人 89.4% 是居民。\n- 马鹿、草原松鸡**只限居民**；熊抽签的军人第一优先也只给居民。\n\n**统计表怎么看**\n- **熊**：DNR 每年的「Status of Minnesota Black Bears」报告表 5 按 BMU 列出「preference levels 1 (1st-year applicants), 2, 3, 4, 5, and 6 or more」各档的申请人数和中签百分比——**第 L 档 = 申请前已有 L − 1 分**（第 1 档是第一次申请），「6+」档是 5 分以上，含军人优先。Area 99 只列申请人数。表 2 是各 BMU 的执照数，表 3 是申请人数、买执照数和剩余执照。\n- **鹿**：DNR 每年的鹿收获报告（2025 年版 2026 年 3 月发布）表 16–19 是枪猎无角鹿、前装枪无角鹿、特别枪猎、特别前装枪猎的抽签结果：每个 DPA 或特别猎点、每个「Preference Level」的总申请人数、被拒、没中、中签人数和名额；报告没解释档位，按规则「Persons applying for the first time have no preference」读作同样是**第 L 档 = L − 1 分**。组队可能让中签人数略超名额。2025 年的抽签还是无角鹿和特别鹿猎共用一笔分（2026 年起才分开）。\n- DNR 网站上的抽签结果查询页本站不能抓取（robots 禁止），没用。\n\n**申请期**\n- **熊 2027**：DNR 狩猎季日历「05/7/27 Bear hunt lottery deadline」「08/1/27 Bear license purchase deadline」「08/4/27 Surplus bear licenses available」，和 Minn. R. 6232.2900 的「the first Friday of May」一致；规则手册第 105 页印的是「Application deadline for the 2027 season — May 1, 2027」，保险起见 5 月 1 日前报。4 月开放，5 月中出结果。\n- **春季火鸡 WMA（Carlos Avery、Whitewater）**：2027 年 2 月 12 日截止（日历「02/12/27 Spring wild turkey WMA lottery deadline」）。\n- **草原松鸡、青少年特别鹿猎**：2027 年 8 月 20 日截止（日历「08/20/27 Prairie chicken hunt application deadline」「08/20/27 Youth deer hunt application deadline」）。\n- **无角鹿许可和特别鹿猎**：2027 年 9 月 9 日截止（日历「09/9/27 Antlerless and special hunt lottery deadline」）。\n- **马鹿 2027**：「Applications for the 2027 hunt will be taken starting in May 2027」，截止日 DNR 日历写「Announced on the elk hunting web page」，还没公布（规则：最接近 7 月 15 日的周五，即 7 月 16 日）。",
+    "rows": [
+      {
+        "speciesZh": "美洲黑熊（15 个配额区）",
+        "speciesIds": [
+          "black-bear"
+        ],
+        "choices": "一份申请（$4），第一和第二志愿各一个配额区；或只选「Area 99」攒分（不能再填第二志愿）。最多 4 人组队、同一区。2027 年 4 月开放、5 月 7 日截止（规则手册印 5 月 1 日）",
+        "firstRoundZh": "按分数从高到低：先发分最多的，最后一档在档内随机；正在或过去 24 个月内服现役的居民军人第一优先，州退伍军人之家的居民保留 1 张。没买的执照和剩余执照 8 月 1 日后第三个工作日中午起先到先得（2026 年 8 月 5 日，886 张）",
+        "splitZh": "没有随机池：2025 年 15 个配额区 4,605 张、20,959 人报配额区（另 5,290 人选 Area 99），第 1、2 次申请只在 BMU 22 和 14 中签，BMU 12、24、27、28、45、46、47 要第 5 档以上（已有 4 分以上）",
+        "nonresidentZh": "**和居民同一个池、同样规则、没有上限**；2025 年配额区持证人 89.4% 是居民。非居民执照 $230。抽不到也能直接买无配额区执照（不限量）",
+        "resetZh": "每年申请没中（含 Area 99）加 1 分；拿到配额区执照清零；中签但没买执照当年不加分；买无配额区执照不影响；不申请不清零"
+      },
+      {
+        "speciesZh": "白尾鹿：无角鹿许可（32 个「Lottery」类 DPA）",
+        "speciesIds": [
+          "whitetail-deer"
+        ],
+        "choices": "买枪猎或前装枪执照时申报 1 个 DPA 就自动参加（每张执照 1 个，两张执照可各报一次），不另收费；2027 年 9 月 9 日截止",
+        "firstRoundZh": "按分数从高到低；没中的人在该 DPA 只能打 1 头公鹿。名额按枪猎和前装枪申请人比例分；2026 年没有剩余许可",
+        "splitZh": "2025 年枪猎无角鹿许可 11,832 张、38,917 份申请；前装枪 972 张、1,779 份。例：DPA 110 有 248 张，第 1、2 档全没中，第 3 档 365 人中 217，第 4 档以上全中",
+        "nonresidentZh": "居民和非居民都能报（「Residents and nonresidents are eligible for either-sex permits」），同一个池、没有上限",
+        "resetZh": "没中加 1 分；拿到许可清零（只清无角鹿这一笔）；换 DPA 或隔几年不报都不影响"
+      },
+      {
+        "speciesZh": "白尾鹿：特别鹿猎（州立公园、保护区等，枪猎 / 前装枪）",
+        "speciesIds": [
+          "whitetail-deer"
+        ],
+        "choices": "每种武器最多报 1 个特别猎点，只收 $1 手续费；最多 4 人组队；2027 年 9 月 9 日截止。青少年特别鹿猎另报（枪猎、弓猎各 1 个，不能组队，2027 年 8 月 20 日截止）",
+        "firstRoundZh": "按分数从高到低，组队按分最少的人，全队一起中或一起不中",
+        "splitZh": "2025 年各特别猎点的按档结果见 DNR 鹿收获报告表 18–19",
+        "nonresidentZh": "规则没有居民限制，非居民同池",
+        "resetZh": "2026 年起和无角鹿许可分开记分：没中加 1 分，拿到特别猎许可清零这一笔"
+      },
+      {
+        "speciesZh": "北美马鹿（只限居民）",
+        "speciesIds": [
+          "elk"
+        ],
+        "choices": "选一个季节 + 猎区 + 执照类型（2026 年 7 个季、12 张），个人或 2 人小队（共用 1 张执照）；申请 $4（含手续费 $5）。2027 年 5 月起接受申请",
+        "firstRoundZh": "**随机抽签、没有积分**；法定 20% 名额（2026 年 2 张）先给申请满 10 次、从没拿过执照的人；另有最多 20% 给 160 英亩以上农地的土地主 / 租户",
+        "splitZh": "2026 年 12 张：Grygla（10 区）2 张、Kittson 中部（20 区）3 张、Kittson 东北（30 区）7 张",
+        "nonresidentZh": "**非居民不能申请**（「A person is eligible for an elk license only if the person: (1) is a resident」）",
+        "resetZh": "终身一次；中签但没买执照的人仍可再申请，并多记一次申请次数"
+      },
+      {
+        "speciesZh": "草原松鸡（只限居民）",
+        "speciesIds": [
+          "greater-prairie-chicken"
+        ],
+        "choices": "一个许可区（2026 年 11 个，803A–813A），最多 4 人组队、同一区；申请 $4；2027 年 8 月 20 日截止",
+        "firstRoundZh": "优先积分抽签；每个许可区最多 20% 先给 40 英亩以上草原的土地主和租户",
+        "splitZh": "2026 年共 117 张，每区 5–20 张",
+        "nonresidentZh": "**只限居民**",
+        "resetZh": "没中加 1 分；中签清零（DNR 页面没写过期规定）"
+      },
+      {
+        "speciesZh": "野火鸡：春季 A 时段 Carlos Avery / Whitewater WMA 进入许可",
+        "speciesIds": [
+          "wild-turkey"
+        ],
+        "choices": "一个 WMA（Carlos Avery 或 Whitewater），只有 18 岁以上枪猎者要报；$4；最多 4 人组队（同一 WMA、同一时段）。2027 年 2 月 12 日截止，中签后 3 月 1 日起买 A 时段执照",
+        "firstRoundZh": "优先积分抽签（以前春季火鸡抽签攒的分转入）；退伍两年内等部分居民军人保证中签或不用抽",
+        "splitZh": "DNR 没公布名额和申请人数",
+        "nonresidentZh": "非居民也能报（规则手册非居民价格表有 $4 火鸡抽签申请费），同一个池",
+        "resetZh": "组队按分最低的人；没中加分、中签清零的细节 DNR 页面没写"
+      }
+    ],
+    "keyPointsZh": [
+      "**鹿和火鸡直接买**：鹿枪猎、弓猎、前装枪执照各 $185（非居民），8 月 1 日起卖，不限量；大部分 DPA 不用抽签就能打无角鹿；火鸡执照也直接买（非居民 $96），只有 Carlos Avery 和 Whitewater 两个 WMA 的春季 A 时段要抽（2027 年 2 月 12 日截止）。",
+      "**熊是唯一要攒分的大型猎物**：15 个配额区按优先积分抽（2027 年 4 月开放、5 月 7 日截止），热门区申请前要已有 4 分以上；不想等就直接买无配额区执照（$230，不限量，几乎都是私人土地）。",
+      "**非居民和居民同池**：熊、无角鹿许可、特别鹿猎、火鸡 WMA 抽签都没有非居民名额上限；只有马鹿、草原松鸡只限居民。",
+      "**积分规则**：每年没中加 1 分（熊可报「Area 99」只攒分）；高分先中、最后一档随机；中签清零；隔年不报不清零；组队按分最少的人。",
+      "**2027 年截止日**：火鸡 WMA 2 月 12 日、熊 5 月 7 日、草原松鸡和青少年特别鹿猎 8 月 20 日、无角鹿许可和特别鹿猎 9 月 9 日；马鹿 5 月起申请、截止日未公布。",
+      "**2026 年起鹿分两笔**：无角鹿许可一笔、特别鹿猎一笔，拿到哪种就只清哪种的分。",
+      "**马鹿终身一次、随机**：2026 年只有 12 张；申请满 10 次的人另有 20% 名额。",
+      "**进私人土地**：贴了牌或是农业用地（耕地、残茬、牧场、干草地）都要许可，没贴牌也一样；Walk-In Access 约 23,000 英亩私人地 9 月 1 日–5 月 31 日持 $3 验证直接进。"
+    ]
+  },
+  "deadlines": [
+    {
+      "id": "mn-2026-deer-archery-close",
+      "titleZh": "鹿弓猎季结束",
+      "date": "2026-12-31",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "弓猎 2026 年 9 月 19 日–12 月 31 日，全州（Itasca 州立公园 DPA 287 除外）。前装枪 11 月 28 日–12 月 13 日、晚季 CWD 猎 12 月 18–20 日都已结束。鹿执照按日历年计：每人每年枪、弓、前装枪各最多 1 张。",
+      "url": "https://www.dnr.state.mn.us/hunting/deer/index.html"
+    },
+    {
+      "id": "mn-2027-upland-close",
+      "titleZh": "披肩榛鸡、枞树鸡、灰山鹑、环颈雉季结束",
+      "date": "2027-01-03",
+      "speciesIds": [
+        "ruffed-grouse",
+        "spruce-grouse",
+        "gray-partridge",
+        "ring-necked-pheasant"
+      ],
+      "noteZh": "榛鸡和枞树鸡、灰山鹑 2026 年 9 月 19 日起；雉鸡 10 月 10 日起，12 月 1 日起每日 3 只公鸡。尖尾松鸡（西北区）11 月 30 日已结束。"
+    },
+    {
+      "id": "mn-2027-goose-close",
+      "titleZh": "南区雁季结束",
+      "date": "2027-01-06",
+      "speciesIds": [
+        "geese",
+        "brant",
+        "snow-goose",
+        "rosss-goose"
+      ],
+      "noteZh": "常规雁季北区到 2026 年 12 月 25 日、中区到 12 月 30 日、南区到 2027 年 1 月 6 日；加拿大雁、白额雁、黑雁每日合计 5 只，雪雁 / 细嘴雁 20 只。鹰猎水禽季 12 月 12 日–1 月 20 日。",
+      "url": "https://www.dnr.state.mn.us/hunting/waterfowl/index.html"
+    },
+    {
+      "id": "mn-2027-bobcat-close",
+      "titleZh": "短尾猫季、南区渔貂诱捕季结束",
+      "date": "2027-01-17",
+      "speciesIds": [
+        "bobcat",
+        "fisher"
+      ],
+      "noteZh": "短尾猫北区 2026 年 12 月 12 日起、南区 2027 年 1 月 2 日起（猎和诱捕合计每人 5 只，I-94 以南最多 1 只）；渔貂南区 1 月 2–17 日。毛皮须在季节结束后 48 小时内送检登记。"
+    },
+    {
+      "id": "mn-2027-small-game-close",
+      "titleZh": "兔、野兔、树松鼠季和 2026-27 执照年结束",
+      "date": "2027-02-28",
+      "speciesIds": [
+        "cottontail-rabbit",
+        "snowshoe-hare",
+        "jackrabbit",
+        "tree-squirrel",
+        "mink",
+        "muskrat"
+      ],
+      "noteZh": "兔、白靴兔、长耳大野兔、灰松鼠和狐松鼠 2026 年 9 月 19 日–2027 年 2 月 28 日；水貂和麝鼠诱捕也到 2 月 28 日。小型猎物和诱捕执照 2 月底到期，3 月 1 日起买 2027-28 年的。2027 年 2–4 月有春季光雁保护行动（要 $2.50 许可），具体日期 DNR 还没公布。"
+    },
+    {
+      "id": "mn-2027-turkey-wma-deadline",
+      "titleZh": "2027 春季火鸡 WMA 抽签截止",
+      "date": "2027-02-12",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "只有想在春季 A 时段（4 月 14–20 日）进入 Carlos Avery 或 Whitewater 野生动物管理区的 18 岁以上枪猎者要报；$4，居民和非居民都能报，最多 4 人组队；以前的春季火鸡积分转入这个抽签。中签后 3 月 1 日起买 A 时段执照。",
+      "url": "https://www.dnr.state.mn.us/hunting/turkey/turkey-hunting-faq.html"
+    },
+    {
+      "id": "mn-2027-turkey-licenses",
+      "titleZh": "2027 春季火鸡执照开卖（新执照年开始）",
+      "date": "2027-03-01",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "「Spring wild turkey licenses can be purchased starting March 1」——执照不用抽签，枪猎执照买的时候选一个时段（A–F），只用弓的执照和青少年执照全季全州有效。非居民 $96。"
+    },
+    {
+      "id": "mn-2027-furbearer-close",
+      "titleZh": "浣熊、狐、獾、负鼠、鼬季和狐 / 郊狼灯光猎结束",
+      "date": "2027-03-15",
+      "speciesIds": [
+        "raccoon",
+        "red-fox",
+        "gray-fox",
+        "american-badger",
+        "opossum",
+        "weasel",
+        "coyote"
+      ],
+      "noteZh": "猎和诱捕北区 2026 年 10 月 17 日起、南区 10 月 24 日起，不限只数。1 月 1 日–3 月 15 日可以用灯光夜猎狐和郊狼。郊狼和条纹臭鼬全年开放（不受保护）。"
+    },
+    {
+      "id": "mn-2027-spring-turkey-open",
+      "titleZh": "2027 春季火鸡季开始",
+      "date": "2027-04-14",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "时段 A 4 月 14–20 日、B 4 月 21–27 日、C 4 月 28 日–5 月 4 日、D 5 月 5–11 日、E 5 月 12–18 日、F 5 月 19–31 日；每季 1 只有胡须的火鸡，不能用狗和诱饵。"
+    },
+    {
+      "id": "mn-2027-bear-draw-deadline",
+      "titleZh": "2027 熊抽签截止",
+      "date": "2027-05-07",
+      "speciesIds": [
+        "black-bear"
+      ],
+      "noteZh": "DNR 狩猎季日历：「05/7/27 Bear hunt lottery deadline」，和 Minn. R. 6232.2900「the first Friday of May」一致；**2026-27 规则手册印的是 5 月 1 日**，保险起见 5 月 1 日前报。4 月开放，居民和非居民同一个抽签，$4；5 月中出结果，8 月 1 日前买执照。",
+      "url": "https://www.dnr.state.mn.us/hunting/seasons.html"
+    },
+    {
+      "id": "mn-2027-beaver-otter-close",
+      "titleZh": "河狸、水獭诱捕季结束",
+      "date": "2027-05-15",
+      "speciesIds": [
+        "beaver",
+        "river-otter"
+      ],
+      "noteZh": "北区 2026 年 10 月 24 日起、南区 10 月 31 日起；水獭全州每人 4 只，2027 年 5 月 17 日前送检登记。"
+    },
+    {
+      "id": "mn-2027-spring-turkey-close",
+      "titleZh": "2027 春季火鸡季结束",
+      "date": "2027-05-31",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "最后时段 F 5 月 19–31 日；没打到的枪猎执照持有人也能在 F 段再打。"
+    },
+    {
+      "id": "mn-2027-bear-surplus",
+      "titleZh": "2027 熊剩余执照开卖",
+      "date": "2027-08-04",
+      "speciesIds": [
+        "black-bear"
+      ],
+      "noteZh": "中签人 8 月 1 日前没买的执照和剩余执照中午起先到先得（2026 年 15 个配额区共 886 张，「They typically sell out in a matter of minutes」）；2027 年 8 月 13 日起可设诱饵，熊季 9 月 1 日–10 月 17 日（DNR 日历）。",
+      "url": "https://www.dnr.state.mn.us/hunting/seasons.html"
+    },
+    {
+      "id": "mn-2027-prairie-chicken-youth-deer-deadline",
+      "titleZh": "2027 草原松鸡和青少年特别鹿猎抽签截止",
+      "date": "2027-08-20",
+      "speciesIds": [
+        "greater-prairie-chicken",
+        "whitetail-deer"
+      ],
+      "noteZh": "草原松鸡只限居民（2026 年 117 张）；青少年特别鹿猎（枪猎 12–15 岁、弓猎 12–17 岁）居民和非居民都能报，不能组队。",
+      "url": "https://www.dnr.state.mn.us/hunting/seasons.html"
+    },
+    {
+      "id": "mn-2027-antlerless-special-deadline",
+      "titleZh": "2027 无角鹿许可和特别鹿猎抽签截止",
+      "date": "2027-09-09",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "居民和非居民都能报；无角鹿许可在买枪猎或前装枪执照时申报 DPA，特别鹿猎单独申请（$1 手续费）。2026 年没有剩余无角鹿许可。",
+      "url": "https://www.dnr.state.mn.us/hunting/seasons.html"
+    }
+  ],
+  "rules": [
+    {
+      "id": "nonresident-draw",
+      "essential": true,
+      "titleZh": "非居民在明尼苏达能打什么、怎么拿执照",
+      "summaryZh": "鹿（枪、弓、前装枪各 $185）、火鸡（$96）、无配额区熊（$230）、小型猎物和水禽都**直接买、不限量**；熊配额区、无角鹿许可和特别鹿猎和居民同池抽、没有上限；马鹿和草原松鸡只限居民，非居民只能在自己的土地上诱捕。",
+      "bodyZh": "- **直接买、不限量**：鹿枪猎、弓猎、前装枪执照各 $185（8 月 1 日起卖，每个日历年每种 1 张）；130 个 DPA 里只有 32 个「Lottery」类要抽无角鹿许可，7 个只准打公鹿，其余可以直接打无角鹿，2 / 3 / 5 只限额区还能加买奖励许可（$91）。春秋火鸡 $96（2027 春季 3 月 1 日起卖；只有两个 WMA 的 A 时段要抽）。无配额区熊 $230（不限量）。小型猎物 $102 全年或 $75 72 小时（含州印花）。\n- **和居民同池抽签**：春季火鸡的 Carlos Avery / Whitewater WMA A 时段进入许可；熊 15 个配额区（规则手册：「Residents and nonresidents can participate in a drawing for licenses within bear permit areas, and they may purchase a license over the counter for the no-quota area」），没有非居民名额；无角鹿许可（Minn. R. 6232.1800：「Residents and nonresidents are eligible for either-sex permits」）和特别鹿猎也一样。\n- **只限居民**：马鹿（Minn. Stat. 97A.433：「is a resident」）、草原松鸡（「distributed by lottery only to Minnesota residents」）、龟（要居民钓鱼执照）；熊抽签的军人第一优先、公共土地上用熊诱饵桶也只限居民。\n- **诱捕和毛皮动物**：「Nonresidents may trap only on land they own in Minnesota with nonresident trapping and small game licenses」（诱捕 $84 + 小型猎物）；用枪猎浣熊或短尾猫要 $183 非居民浣熊 / 短尾猫执照 + 小型猎物执照；猎狐要小型猎物执照；郊狼和其他不受保护的动物不用任何执照。\n- **按居民价**：在明尼苏达上学的全日制学生（小型猎物、鹿、熊）、明尼苏达现役军人的配偶、明尼苏达国民警卫队现役成员（马鹿除外）。\n- **没有狩猎季**：驼鹿、灰狼、加拿大猞猁、美洲狮、狼獾、驯鹿、叉角羚、斑臭鼬；天鹅和山齿鹑也不能打。",
+      "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf"
+    },
+    {
+      "id": "application-dates",
+      "essential": true,
+      "titleZh": "2027 年抽签截止日",
+      "summaryZh": "火鸡 WMA 抽签 2027 年 2 月 12 日；熊 5 月 7 日（规则手册印 5 月 1 日）；草原松鸡和青少年特别鹿猎 8 月 20 日；无角鹿许可和特别鹿猎 9 月 9 日；马鹿 5 月起申请、截止日未公布。",
+      "bodyZh": "- **春季火鸡 WMA（居民和非居民）**：2027 年 2 月 12 日截止（DNR 狩猎季日历）；只限想在 A 时段进入 Carlos Avery 或 Whitewater WMA 的 18 岁以上枪猎者，$4。\n- **熊（居民和非居民）**：DNR 狩猎季日历「05/7/27 Bear hunt lottery deadline」，和 Minn. R. 6232.2900「the first Friday of May」一致；规则手册第 105 页印的是「May 1, 2027」，**保险起见 5 月 1 日前报**。4 月开放，5 月中出结果，8 月 1 日前买执照；剩余执照 2027 年 8 月 4 日中午起先到先得。\n- **草原松鸡（只限居民）和青少年特别鹿猎**：2027 年 8 月 20 日截止。\n- **无角鹿许可、特别鹿猎**：2027 年 9 月 9 日截止（规则：劳动节后第一个周四）。\n- **马鹿（只限居民）**：「Applications for the 2027 hunt will be taken starting in May 2027」；截止日 DNR 会在马鹿页面公布（规则：最接近 7 月 15 日的周五，即 7 月 16 日）。\n- **不用申请**：鹿执照 8 月 1 日起卖；春季火鸡 3 月 1 日起、秋季火鸡 8 月 1 日起直接买；无配额区熊直接买。\n- 日期来自 DNR「Hunting season dates」日历和 2026-27 规则手册（2026-12-19 查）；DNR 的抽签结果和申请页面本站没抓取（robots 禁止）。",
+      "url": "https://www.dnr.state.mn.us/hunting/seasons.html"
+    },
+    {
+      "id": "licenses-basics",
+      "essential": true,
+      "titleZh": "执照怎么组合：没有统一的基础执照",
+      "summaryZh": "鹿、熊、火鸡、马鹿、草原松鸡执照各自独立；打小型猎物、水禽、毛皮动物要小型猎物执照（居民 $22 / 非居民 $102），鸭雁和雉鸡另要州印花（各 $7.50），水禽还要联邦候鸟印花和 HIP；所有价格另加 $1 手续费。",
+      "bodyZh": "- **小型猎物执照**：16 岁以上打高地鸟、兔、树松鼠、水禽、鸽、丘鹬、沙锥、秧鸡、沙丘鹤、狐等要有；执照年 3 月 1 日–次年 2 月底。72 小时执照（居民 $19 / 非居民 $75）已含州水禽和雉鸡印花。\n- **州印花**：雉鸡印花居民 18–64 岁、非居民 18 岁以上；州水禽印花居民 18–64 岁、非居民 16 岁以上；15 岁以下都不用。**联邦候鸟印花** 16 岁以上；**HIP** 打所有候鸟（沙丘鹤除外）都要。沙丘鹤另要 $3 许可。\n- **大型猎物和火鸡执照**不需要小型猎物执照；草原松鸡执照也不需要。\n- **买执照**：新的电子执照系统（ELS）可在 1,200 多个代售点、DNR 网站或 MN DNR Licensing App 买；所有执照（含免费的）另收 $1 手续费。\n- **不再挂标签**：打到后在现场用 App 或在纸质验证上标记（site validation），再在 48 小时内登记（鹿、熊；火鸡 24 小时内）。\n- **年龄**：鹿 10–12 岁免费、13–17 岁 $5；熊、火鸡同样；青少年执照按季节开始那天的年龄算，小型猎物按 9 月 1 日的年龄算。",
+      "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf"
+    },
+    {
+      "id": "trespass",
+      "essential": true,
+      "titleZh": "私人土地：贴牌地和农业用地都要许可",
+      "summaryZh": "进入**贴了牌的土地或农业用地**都要许可——农业用地即使没贴牌也一样；被要求离开后一年内不能回来；不能在有人或牲畜的建筑 500 英尺内开枪（除非是自己的地或有书面许可）。",
+      "bodyZh": "- 「You must get permission before going onto posted land or agricultural land.」**农业用地**指：耕过的地、有作物或残茬的地、围栏放牧（含马）的地、种草或干草的地、15 年内采伐的速生林（如杨树）。\n- 贴牌要每年贴、每 1,000 英尺一块（林地 500 英尺）或贴在地块角上和入口；违者最高罚 $3,000、吊销执照。\n- 「If you are asked to leave private property, you cannot return for a year.」\n- 在私人土地或公路用地上，不能在有人或牲畜的建筑 500 英尺内开枪，除非是自己的地或有书面许可；在水上、私人狩猎场或公共土地上不受这条限制。\n- **例外**：步行进入没贴牌的土地取回合法打到的猎物（被要求时立即离开）；不带枪步行进去找回猎犬；持 Walk-In 验证进 Walk-In Access 地。\n- 不能在你无权进入的土地上猎取野生动物——包括让郊狼猎犬故意跑进贴牌地或农业用地。",
+      "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf"
+    },
+    {
+      "id": "public-land",
+      "titleZh": "公共土地：WMA、Walk-In、州林、联邦土地",
+      "summaryZh": "1,500 多个野生动物管理区（WMA）、约 140 万英亩，季节内都能打（便携树架每天收走，不能建永久树架）；Walk-In Access 约 23,000 英亩私人地 9 月 1 日–5 月 31 日开放（$3 验证）；州林一般开放；联邦 WPA 开放，国家野生动物保护区（NWR）只在明确开放的地方。",
+      "bodyZh": "- **WMA**：季节内可猎所有受保护动物、诱捕哺乳动物；不受保护的动物只能在 9 月 1 日–2 月底打（或正在合法猎其他物种时）；河狸和水獭要管理员许可；Carlos Avery、Lac qui Parle、Thief Lake、Whitewater 等 12 个 WMA 的诱捕者都要先向管理员拿许可；狗 4 月 16 日–7 月 14 日要拴绳；便携树架和临时水禽掩体每天收走（熊诱饵站 100 码内的熊猎人在弓猎季开始前例外）；禁止打靶、露营（指定区除外）、在多数 WMA 开车。\n- **Walk-In Access**：政府付费让私人土地主开放步行狩猎，2026-27 年约 23,000 英亩、230 多处，9 月 1 日–5 月 31 日持 $3 验证不用联系土地主；不能开车、诱捕、训狗、露营。\n- **州林**：一般开放；树架要用不伤树的便携式，个人物品要带走，州林内的私人土地按私人土地规定。\n- **联邦 WPA 和 NWR**：WPA 开放（除非标明禁止），NWR 「not open to public hunting unless specifically allowed」；**所有霰弹枪猎人（含火鸡）只能用无毒弹**，便携树架每天收走，禁止诱饵、无人机、留宿。\n- **自然区（SNA）**：列明的 SNA 开放，所有弹药都要无毒（泥炭地 SNA 除外）；**州立公园**只在特别鹿猎时开放，也要无毒弹药。\n- **部落土地**：Red Lake 保留地不对非部落成员开放；Nett Lake 只有跟部落向导打鸭可以；其他保留地要部落授权，同时遵守州执照规定。",
+      "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf"
+    },
+    {
+      "id": "hunter-education",
+      "titleZh": "猎人教育（Firearms Safety）",
+      "summaryZh": "1979 年 12 月 31 日以后出生的人用枪打猎要有 Firearms Safety 证书（外州的猎人教育证书也认）；12–15 岁弓猎也要；没证书可买学徒验证（$3.50，一生两个执照年）。",
+      "bodyZh": "- 「If you were born after December 31, 1979, you will need one of the following to get a license to hunt wild animals with a firearm」：明尼苏达证书、学徒验证、以前印有证书标记的执照，或「Proof of completing a hunter education and firearms safety course from another state」。\n- 年龄：11 岁以下不用；12 岁打大型猎物和火鸡要有、打小型猎物不用；13–17 岁都要；**12–15 岁弓猎也要证书**。\n- **学徒验证**（居民和非居民，$3.50）：可在两个执照年使用，要跟一个持同种执照的成年人在看得见、听得到的范围内。\n- 现役军人完成基础训练的可以不用证书买执照。\n- 诱捕：1989 年 12 月 31 日以后出生、以前没买过诱捕执照的人要有诱捕者教育证书（只认明尼苏达的课程）或学徒验证。",
+      "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf"
+    },
+    {
+      "id": "residency",
+      "titleZh": "居民资格",
+      "summaryZh": "在明尼苏达住满 60 天才能买居民执照；21 岁以上要有明尼苏达驾照或身份证（或 60 天以上的申请收据）。",
+      "bodyZh": "- 「To qualify as a resident, a person must live in Minnesota for at least 60 days before buying a license.」\n- 21 岁以下、父母是明尼苏达居民的非居民算居民；有明尼苏达地址和有效部落身份证、60 天内没买过别州居民执照的部落成员算居民。\n- **按居民价的非居民**：在明尼苏达学校上学的全日制学生（小型猎物、鹿、熊；交换学生住在居民家里的可买鹿、熊）；明尼苏达现役军人的配偶；明尼苏达国民警卫队现役成员（马鹿除外）。\n- 执照在有效期内不因年龄、居住地或学生身份改变而失效。",
+      "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf"
+    },
+    {
+      "id": "blaze",
+      "titleZh": "橙色 / 粉色衣物（blaze orange / pink）",
+      "summaryZh": "枪猎 / 前装枪鹿季期间所有在野外的猎人和诱捕者，帽子（如戴）和腰部以上外衣的可见部分都要 blaze orange 或 pink；其他时候打小型猎物至少一件腰部以上的衣物；公共土地上在布面地面掩体里猎鹿，顶上要有橙色盖或每面 144 平方英寸的橙色布。",
+      "bodyZh": "- 鹿枪猎和前装枪季（2026 年 11 月 7 日–12 月 13 日之间，各区不同）：「must display blaze orange or pink on the visible portion of the person's cap (if worn) and outer clothing above the waist, excluding sleeves and gloves」；迷彩橙 / 粉每平方英尺至少 50%。\n- 例外：只准弓猎的区域；在水上或固定位置打水禽；在水上诱捕。\n- 没有枪猎鹿季时：打小型猎物至少 1 件腰部以上衣物要 blaze；打火鸡、候鸟、浣熊和捕食动物（郊狼、狐、短尾猫）、熊、鹰猎、诱捕以及弓猎鹿时在固定位置顺便打小型猎物都不用。\n- 公共土地上用布面或合成材料地面掩体猎鹿（弓、枪、前装枪）：顶上要有四面看得见的橙色盖，或每面至少 144 平方英寸（12 × 12 英寸）的橙色布；打火鸡的地面掩体不再要求。",
+      "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf"
+    },
+    {
+      "id": "nontoxic-shot",
+      "titleZh": "无毒弹",
+      "summaryZh": "打鸭、雁、秋沙鸭、骨顶、黑水鸡、沙丘鹤只能用无毒弹，身上也不能带铅弹；联邦 WPA 和 NWR 上所有霰弹枪猎人（含火鸡）都要无毒弹；SNA 和州立公园特别猎所有弹药都要无毒（青少年不再例外）。",
+      "bodyZh": "- 「It is unlawful to take geese, ducks, mergansers, coots, moorhens, or sandhill cranes with lead shot or while having any lead shot in possession.」只能用 USFWS 批准的无毒弹。\n- 其他小型猎物全州可用铅弹，**联邦野生动物保护区和 WPA 除外**（那里所有霰弹枪猎人、含火鸡猎人都要无毒弹）。\n- 自然区（SNA）：子弹、独头弹、霰弹、前装枪弹全部要无毒（任何含铅的都不行，泥炭地 SNA 除外）；州立公园和 SNA 的特别鹿猎和疾病管理猎也一样，2026 年起青少年特别猎不再例外。",
+      "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf"
+    },
+    {
+      "id": "cwd-carcass",
+      "titleZh": "慢性消耗病（CWD）、胴体和喂食禁令",
+      "summaryZh": "外州打的鹿、马鹿、驼鹿胴体不能带进明尼苏达（去骨肉、不带脊柱和头的四分体、皮、牙、干净的带角头盖骨和成品标本可以；直接过境的非居民不受限）；CWD 管理区（600 系列 DPA）的胴体可以带出，但要交垃圾公司、填埋场或留在土地主同意的私人土地上；37 个县禁止喂鹿和用引诱剂。",
+      "bodyZh": "- **进口限制**：「Carcasses of any deer, elk, or moose species obtained anywhere outside of Minnesota cannot be brought into the state」；可带：不连脊柱和头的四分体或肉块、去骨或已切好包装的肉、皮和牙、干净（无脑组织）的带角头盖骨、成品标本；带披肩或不带的头只能在入境 48 小时内送到持证标本师。「Nonresidents transporting whole or partial carcasses on a direct route through Minnesota are exempt」。\n- **CWD 管理区**（DPA 601、604、605、642–649、655、661、666、671、679、684、685）：2026 年起取消胴体运输限制，但胴体要交垃圾公司、本地填埋场或留在打猎的私人土地上（土地主同意）；送明尼苏达的野味加工商或持证标本师、或检测「not detected」的不受限。DNR 不再提供垃圾箱。\n- 胴体不能丢在公共土地、路边或水里。\n- **喂食和引诱剂禁令**：Aitkin、Anoka、Becker、Beltrami、Carver、Cass、Clay、Clearwater、Crow Wing、Dakota、Dodge、Fillmore、Goodhue、Grant、Hennepin、Houston、Hubbard、Itasca、Le Sueur、McLeod、Meeker、Mower、Norman、Olmsted、Polk、Ramsey、Rice、Scott、Sherburne、Sibley、Steele、Traverse、Wabasha、Washington、Wilkin、Winona、Wright 县禁止喂鹿和使用引诱剂（食物气味、盐、矿物、含或号称含鹿体液的产品）。\n- 监测区的 DPA 在枪猎开季周末有强制采样，具体看 DNR 的 CWD 页面。",
+      "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf"
+    },
+    {
+      "id": "baiting",
+      "titleZh": "诱饵：鹿和火鸡禁止，熊可以",
+      "summaryZh": "全州禁止用诱饵猎鹿（诱饵要完全清除 10 天才算干净，定罪后 1 年不能买鹿执照）和火鸡；熊可以从 8 月中（2027 年 8 月 13 日）起设登记过的诱饵站（每人最多 3 个），公共土地上的诱饵桶只限居民、每桶 $5。",
+      "bodyZh": "- **鹿**：「Hunting deer with the use of bait is illegal statewide」；诱饵包括谷物、水果、蔬菜、坚果、干草等能吸引鹿的食物（液体气味、喷雾、盐和矿物不算诱饵，但在喂食禁令县禁用）；「All bait must be completely removed for 10 days prior to hunting」。在邻地有诱饵、自己没参与的不算违法。处罚：定罪后 1 年不能买鹿执照，3 年内第二次 3 年，用来打鹿的武器没收。\n- **火鸡**：「Hunting turkeys over bait is not allowed」，清除后 10 天内仍算有诱饵。\n- **熊**：设诱饵开始日（2026 年 8 月 14 日、2027 年 8 月 13 日）前不能设诱饵或挂牌；所有诱饵站都要向 DNR 登记，每人最多 3 个；诱饵站 100 码内只有登记人能打熊；BMU 22（边界水域荒野）禁止诱饵；「A resident may use a drum on public land but must pay a $5 surcharge per drum」——非居民在公共土地上不能用桶。\n- **联邦 WPA 和 NWR**：禁止诱饵和投放诱饵；水禽 10 天规则同样适用。",
+      "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf"
+    },
+    {
+      "id": "deer-designations",
+      "titleZh": "鹿许可区（DPA）分类、限额和霰弹枪县",
+      "summaryZh": "130 个 DPA 分 6 类：只准公鹿 7 个、无角鹿抽签 32 个、任意性别 1 只、2 只、3 只、5 只限额；全州每人最多 5 头、公鹿 1 头（600 系列部分区最多 3 头）。2025 年起取消霰弹枪区，但 13 个县有自己的只准霰弹枪条例。",
+      "bodyZh": "- **类别**（2026 年）：Bucks Only（118、119、126、130、131、132、203）；Lottery（104、107、109、110、111、133、153–156、169、171–173、176–178、181、197、199、234、237、238、259、270、272、274、278、280、282、297、298）；Either-Sex（1 只任意性别）；2-Deer、3-Deer、5-Deer（601、605、643、645–649）。\n- **全州限额**：「The statewide bag limit for deer is 5」，公鹿 1 头（DPA 643、645–649、655 除外）；早季无角鹿和晚季 CWD 猎的鹿不算在内；特别鹿猎的鹿算全州限额、不算周围 DPA 的限额。打满一个 DPA 的限额后可以去别的 DPA 继续（按全州限额）。\n- **合法公鹿**：至少一支角 3 英寸以上。\n- **执照**：枪、弓、前装枪各 1 张；奖励许可只能在 2 / 3 / 5 只限额区打无角鹿；弓猎执照在 Lottery 区也是任意性别（只准公鹿区除外）。\n- **土地主执照**（免费）：在 80 英亩以上农牧地的居民、租户和**非居民土地主**可多打 1 头无角鹿（只在自己的地上），但开季第一个周末以外要允许公众打猎。\n- **只准霰弹枪的县**（「The MN Legislature repealed the shotgun zone during the 2025 legislative session」）：Brown、Clay（部分）、Cottonwood、Dodge、Faribault、Houston、Jackson、Kandiyohi、Nobles、Pope、Rock、Watonwan、Wilkin（部分）有自己的条例，其他地方可用步枪。\n- **合伙打猎**：一起在野外打猎的人可以互相替对方打鹿（青少年执照不能被别人代打）。",
+      "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf"
+    },
+    {
+      "id": "registration",
+      "titleZh": "现场验证和登记",
+      "summaryZh": "不再挂标签：打到后在现场用 App 或在纸质验证上标记（移动前），鹿和熊 48 小时内、火鸡 24 小时内网上或 App 登记；电话登记取消。短尾猫、渔貂、美洲貂、水獭要带毛皮和头到 DNR 登记站。",
+      "bodyZh": "- 「Licensed hunters will validate their harvest at the site of the kill, prior to movement of the animal, either electronically via the mobile app or by hand via a printed site validation tag」——验证标签不用挂在猎物上。\n- **鹿、熊**：验证后 48 小时内登记（App、网上，或纸质执照到有登记功能的代售点）；登记前鹿头要连着胴体（或连着一块四分体）。熊必须交牙齿样本。\n- **火鸡**：24 小时内登记，登记前羽毛、头和脚要保留。\n- **短尾猫、渔貂、美洲貂、水獭**：毛皮（和短尾猫、渔貂、美洲貂的头）在卖出或带出州之前、且季节结束后 48 小时内送 DNR 登记站；水獭 2027 年 5 月 17 日前；2026 年起短尾猫只交头、不交整只胴体。",
+      "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf"
+    },
+    {
+      "id": "waterfowl-rules",
+      "titleZh": "水禽：分区、开阔水面和受控狩猎区",
+      "summaryZh": "鸭和雁分北、中、南三区，各有不同的开季和分段；不能在开阔水面打水禽（要有天然植被遮掩，或在 100 码以内的河、或在几个指定大湖上）；Lac qui Parle、Roseau River、Thief Lake 等受控区只能在指定猎位打。",
+      "bodyZh": "- **分区**：北、中、南三区（雁和鸭同区）；2026 年北区 9 月 26 日起连续，中区和南区都在 10 月 4 日后停几天再开。\n- **开阔水面**：除非在足以遮住人和船的天然植被里、在追打受伤的鸟、在宽不超过 100 码的河上，或在 Mississippi（Hastings 以下，离岸 100 英尺内的锚泊船）、Pepin、Lake of the Woods、Mille Lacs、苏必利尔湖指定水域，否则不能在开阔水面打水禽。\n- **船**：可以从漂流、锚泊、靠岸、用桨划的船上打；机动船或帆船要关掉发动机、收帆、停住；有发动机的船去猎点途中枪要卸弹。\n- **受控狩猎区**：Roseau River、Thief Lake、Orwell、Lac qui Parle、Talcot Lake 的指定猎位先到先得，晚 10 点–早 5 点不能占位。\n- **早季小水鸭**（9 月 5–9 日）在 Mille Lacs、Leech Lake、White Earth 保留地内的野稻水域有限制，要问部落。\n- 天鹅（小天鹅、黑嘴天鹅）**不能打**；开季当天持有不超过每日限额；所有候鸟持有限额是每日限额的 3 倍。",
+      "url": "https://www.dnr.state.mn.us/hunting/waterfowl/index.html"
+    },
+    {
+      "id": "furbearers",
+      "titleZh": "毛皮动物和诱捕",
+      "summaryZh": "浣熊、狐、獾、负鼠、鼬猎和诱捕北区 10 月 17 日、南区 10 月 24 日–3 月 15 日，不限只数；短尾猫、渔貂、美洲貂季短、有限额；渔貂、美洲貂、水貂、麝鼠、河狸、水獭只能诱捕、不能用枪或弓。非居民只能在自己的土地上诱捕。",
+      "bodyZh": "- **执照**：16 岁以上猎或诱捕毛皮动物要小型猎物执照，诱捕另要诱捕执照；非居民用枪猎浣熊和短尾猫另要 $183 执照；猎郊狼不用执照。\n- **浣熊夜猎**：要步行；只有在狗把浣熊逼上树或困住后才能用灯；步枪和手枪只能用 .17 或 .22 边缘发火；霰弹 4 号或更小。\n- **狐和郊狼灯光猎**：1 月 1 日–3 月 15 日。狐和浣熊在禁猎期可以用狗追（不能打）。\n- **11 月 1 日–4 月 1 日**不能扰动任何野生动物的洞穴。\n- **猞猁管理区**（东北部）对陷阱和绳套有额外限制，误捕的猞猁不能拿走、要报告。\n- 北 / 南毛皮动物区的分界和 I-94 以南的限额见规则手册第 68 页地图。",
+      "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf"
+    },
+    {
+      "id": "unprotected-species",
+      "titleZh": "不受保护的动物（全年、不用执照）",
+      "summaryZh": "郊狼、平原囊鼠、豪猪、红松鼠、条纹臭鼬、土拨鼠，以及家麻雀、紫翅椋鸟、野鸽、灰斑鸠、石鸡、山齿鹑以外的鹌鹑、和尚鹦鹉，全年都能打，居民和非居民都不用执照。",
+      "bodyZh": "- 「Unprotected mammals include: coyotes, plains pocket gophers, porcupines, red/pine squirrels (Tamiasciurus hudsonicus), striped skunks, and woodchucks」；「Unprotected birds include house sparrows, starlings, common pigeons, Eurasian collared dove, chukar partridge, quail other than northern bobwhite, and monk parakeets」——「may be taken at any time」。\n- 「Residents and nonresidents are not required to have a license to hunt unprotected species including coyote.」\n- 任何方法都行，但不能用灯光或机动车驱赶、追逐、撞杀（郊狼另有例外）。\n- **WMA 上**只能在 9 月 1 日–2 月底打（或正在合法猎受保护物种时）；枪猎鹿季期间按 blaze 规则穿着。",
+      "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf"
+    },
+    {
+      "id": "prohibited-species",
+      "titleZh": "不能打的物种",
+      "summaryZh": "「There is no open season on caribou, antelope, lynx, wolverine, cougar, wolf, moose or spotted skunk」；山齿鹑、天鹅、鹰、猫头鹰、鹭、鸬鹚、潜鸟等也受保护。灰狼 2022 年 2 月 10 日起是联邦受威胁物种。",
+      "bodyZh": "- 驼鹿：「There is no state moose hunting season」（部落可能有自己的驼鹿季）；DNR 估计约 3,700 头，2009 年约 8,000 头。\n- 灰狼：「Effective Feb. 10, 2022, Minnesota's gray wolf once again became a federally protected threatened species」，只能为保护人身安全而杀。\n- 加拿大猞猁、狼獾、美洲狮、驯鹿、叉角羚、斑臭鼬：没有狩猎季。\n- 鸟：「Most bird species, including bobwhite quail, swans, hawks, owls, eagles, herons, bitterns, cormorants, loons and grebes may not be taken」。",
+      "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf"
+    },
+    {
+      "id": "nonresident-tips",
+      "titleZh": "给外州猎人的提示",
+      "summaryZh": "白尾鹿直接买（非居民 $185，弓猎 9 月 19 日–12 月 31 日），避开 32 个抽签 DPA 就能打无角鹿；熊先报几年 Area 99 攒分，或直接买无配额区执照；雉鸡和鸭可以买 $75 的 72 小时执照；进地前先确认是不是农业用地。",
+      "bodyZh": "- **白尾鹿**：2025 年非居民买了 14,002 张枪猎、3,166 张弓猎执照；枪猎成功率 32.4%、弓猎 22.7%、前装枪 20.1%（全州登记收获 186,368 头）。2 / 3 / 5 只限额区可以加买奖励许可多打无角鹿（5 只限额区是双城都会区 601 和东南部 605、643、645–649）。\n- **熊**：2025 年 7 个配额区要第 5 档以上（申请前已有 4 分以上）才有机会，积分没有非居民限制，可每年报 Area 99 攒分；无配额区不限量但几乎都是私人土地，要自己找地；公共土地上不能用诱饵桶（只限居民），每人最多 3 个诱饵站；不能用猎犬追熊。2025 年配额区成功率 45%、全州 31%。\n- **火鸡**：春季枪猎买时选一个时段（A–F），只用弓的执照可全季全州打。\n- **雉鸡、鸭**：72 小时小型猎物执照 $75 含州印花，另要联邦印花和 HIP；雉鸡每天早上 9 点才开始。\n- **公共土地**：WMA、Walk-In、州林和国家森林都有；联邦 WPA 和 NWR 要无毒弹（含火鸡）。\n- **CWD**：外州打的鹿、马鹿、驼鹿不能整只带进明尼苏达；在明尼苏达 CWD 管理区打的鹿胴体要按规定处理。",
+      "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "label": "MN DNR 2026-27 Minnesota Hunting & Trapping Regulations（狩猎和诱捕规则手册，2026 年 9 月 14 日更新版：执照价格、季节、限额、土地规则）",
+      "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "MN DNR 2026 Bear Hunting Regulations（熊执照类型和价格、诱饵站、登记、用狗）",
+      "url": "https://files.dnr.state.mn.us/recreation/hunting/bear/bear-regs.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "MN DNR：Status of Minnesota Black Bears, 2025（2026 年 2 月：申请人数、各单元配额、按优先档的中签率、收获和成功率）",
+      "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "MN DNR：Bear hunting（2026 年各配额区执照数、剩余执照）",
+      "url": "https://www.dnr.state.mn.us/hunting/bear/index.html",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "MN DNR：Apply for a bear license（优先档、第二志愿、Area 99、军人优先）",
+      "url": "https://www.dnr.state.mn.us/hunting/bear/apply.html",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "MN DNR：Deer hunting（季节、执照、无角鹿抽签）",
+      "url": "https://www.dnr.state.mn.us/hunting/deer/index.html",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "MN DNR：Special deer hunts（州立公园、保护区等特别鹿猎和抽签）",
+      "url": "https://www.dnr.state.mn.us/hunting/deer/special-deer-hunts.html",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "MN DNR：Camp Ripley archery season（Camp Ripley 弓猎许可）",
+      "url": "https://www.dnr.state.mn.us/hunting/deer/camp-ripley-archery-season.html",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "MN DNR：2025 Minnesota Deer Harvest Report（2026 年 3 月：执照销售、收获、成功率、无角鹿和特别鹿猎抽签按优先档的结果）",
+      "url": "https://files.dnr.state.mn.us/wildlife/deer/reports/harvest/deerharvest_2025.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "MN DNR：Deer harvest statistics（历年鹿收获报告）",
+      "url": "https://www.dnr.state.mn.us/mammals/deer/management/statistics.html",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "MN DNR：Elk hunting（2026 年马鹿季、执照数、申请规则、费用）",
+      "url": "https://www.dnr.state.mn.us/hunting/elk/index.html",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "MN DNR：Prairie chicken hunting（2026 年草原松鸡许可区、执照数、抽签）",
+      "url": "https://www.dnr.state.mn.us/hunting/prairiechicken/index.html",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "MN DNR：Wild turkey hunting（2026 秋季火鸡、登记、方法）",
+      "url": "https://www.dnr.state.mn.us/hunting/turkey/index.html",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "MN DNR：Turkey hunting questions & answers（春季火鸡执照直接买；Carlos Avery 和 Whitewater WMA 的 A 时段抽签、$4、组队、积分转入）",
+      "url": "https://www.dnr.state.mn.us/hunting/turkey/turkey-hunting-faq.html",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "MN DNR：Hunting season dates（狩猎季和抽签截止日历：2027 年熊、青少年鹿、草原松鸡、无角鹿和特别鹿猎、春季火鸡 WMA 抽签）",
+      "url": "https://www.dnr.state.mn.us/hunting/seasons.html",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "MN DNR：CWD hunts（晚季 CWD 猎、疾病管理许可 $2.50）",
+      "url": "https://www.dnr.state.mn.us/cwd/cwd-hunts.html",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "MN DNR：Waterfowl hunting（2026 年水禽季节、分区、限额）",
+      "url": "https://www.dnr.state.mn.us/hunting/waterfowl/index.html",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "MN DNR：Moose（驼鹿种群和管理）",
+      "url": "https://www.dnr.state.mn.us/moose/index.html",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "MN DNR：Wolves（灰狼联邦受威胁物种状态）",
+      "url": "https://www.dnr.state.mn.us/wolves/index.html",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "MN DNR 2026 Minnesota Fishing Regulations（钓鱼执照、龟和蛙规则）",
+      "url": "https://files.dnr.state.mn.us/rlp/regulations/fishing/fishing_regs.pdf",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "USFWS：Buy a Duck Stamp or Electronic Duck Stamp（联邦候鸟印花，16 岁以上）",
+      "url": "https://www.fws.gov/service/buy-duck-stamp-or-electronic-duck-stamp-e-stamp",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "Minnesota Statutes 97A.475（执照费：居民、非居民、附加费）",
+      "url": "https://www.revisor.mn.gov/statutes/cite/97A.475",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "Minnesota Statutes 97A.433（马鹿执照：只限居民、终身一次、申请满 10 次的 20% 名额）",
+      "url": "https://www.revisor.mn.gov/statutes/cite/97A.433",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "Minnesota Statutes 97B.405（熊执照抽签优先）",
+      "url": "https://www.revisor.mn.gov/statutes/cite/97B.405",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "Minnesota Statutes 97A.431（驼鹿执照）",
+      "url": "https://www.revisor.mn.gov/statutes/cite/97A.431",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "Minnesota Statutes 97A.435（火鸡执照）",
+      "url": "https://www.revisor.mn.gov/statutes/cite/97A.435",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "Minnesota Statutes 97B.301（鹿执照）",
+      "url": "https://www.revisor.mn.gov/statutes/cite/97B.301",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "Minnesota Rules 6232.2900（熊配额区抽签：优先、组队、Area 99、剩余执照）",
+      "url": "https://www.revisor.mn.gov/rules/6232.2900/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "Minnesota Rules 6232.1800（无角鹿许可抽签：资格、截止、优先）",
+      "url": "https://www.revisor.mn.gov/rules/6232.1800/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "Minnesota Rules 6232.1600（特别鹿猎抽签）",
+      "url": "https://www.revisor.mn.gov/rules/6232.1600/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "label": "Minnesota Rules 6232.4500（马鹿抽签：随机、组队、截止）",
+      "url": "https://www.revisor.mn.gov/rules/6232.4500/",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "verifiedAt": "2026-12-19"
+}

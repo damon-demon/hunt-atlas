@@ -1,0 +1,1888 @@
+[
+  {
+    "id": "mn-bear-bmu-12",
+    "state": "MN",
+    "speciesIds": [
+      "black-bear"
+    ],
+    "zoneLayer": "bear-permit-areas",
+    "zoneIds": [
+      "12"
+    ],
+    "huntCode": "12",
+    "pointPool": "bear",
+    "name": "Bear Permit Area 12 (quota)",
+    "nameZh": "黑熊 · 配额区 12 · 偏好抽签",
+    "weapon": "general",
+    "access": "draw",
+    "sexZh": "成年黑熊 1 只（任意性别，不得打幼熊）",
+    "seasonZh": "2026：9月1日–10月18日（诱饵 8月14日起）",
+    "quota": 100,
+    "draw": {
+      "year": 2025,
+      "applicants": 884,
+      "tags": 100,
+      "drawn": 99,
+      "minPointsDrawn": 4,
+      "byPoints": [
+        {
+          "points": 0,
+          "applicants": 183,
+          "drawn": 0
+        },
+        {
+          "points": 1,
+          "applicants": 178,
+          "drawn": 0
+        },
+        {
+          "points": 2,
+          "applicants": 158,
+          "drawn": 0
+        },
+        {
+          "points": 3,
+          "applicants": 154,
+          "drawn": 0
+        },
+        {
+          "points": 4,
+          "applicants": 151,
+          "drawn": 39
+        },
+        {
+          "points": 5,
+          "applicants": 60,
+          "drawn": 60
+        }
+      ],
+      "preferenceShare": 1,
+      "order": "points-first",
+      "noteZh": "DNR《Status of Minnesota Black Bears, 2025》Table 5（2025 年抽签）：本区申请 884 人（第一、第二志愿合计，DNR 不分开列），名额 100 张（Table 2）。各偏好级（申请人数 / DNR 印的中签率）：第 1 级 183 人 / 0%，第 2 级 178 人 / 0%，第 3 级 158 人 / 0%，第 4 级 154 人 / 0%，第 5 级 151 人 / 26%，第 6 级及以上 60 人 / 100%。本站换算：积分 = 偏好级 − 1（DNR：偏好级 1 = “1st-year applicants”，即申请前 0 分），各档中签人数 = 申请人数 × 中签率（DNR 只印整数百分比，取整后合计 99 人，名额 100；组队可让名额略增，第二志愿也会占名额）。**最高一档**：DNR 把偏好级 6 及以上（申请前 5 分或更多，另含居民军人的“第一优先”：“Applicants with veterans preference are included in the 6+ category”）合成一档；本站的数据格式没有“N 分及以上”的写法，只能记成“5 分”这一档，所以 6 分及以上在模型里按 100% 算（偏好制下分越高越先抽，6+ 档里分最高的人先中，这样估计偏乐观的只是恰好 5 分的人）。最低要偏好级 5（申请前 4 分）才有机会（26%），偏好级 6+起 100%。抽签：纯偏好排队（Minn. R. 6232.2900：“Preference in the drawings will be given to applicants based upon … the number of times they have correctly applied for a license in a quota area in previous years but have not been selected”），同级再随机；居民和非居民在同一个抽签里，没有非居民上限。2026 年名额 100 张；2026 年各级结果要等 2027 年 2 月的状况报告（DNR 抽签结果页在本站不抓取的路径下）。"
+    },
+    "harvest": {
+      "year": 2025,
+      "hunters": 101,
+      "harvest": 62,
+      "successRate": 0.62,
+      "noteZh": "DNR 2025 状况报告 Table 7：成功率 = 登记猎获 ÷ 售出执照（“registered harvest divided by the number of licenses sold”）。本区 2025 年抽签中签者买证 90 张 + 8 月剩余证 11 张 = 101 张（Table 3），登记猎获 62 只（Table 6），Table 7 印 62%。以前各年（Table 7）：2024 年 63%、2023 年 32%、2022 年 45%、2021 年 55%、2020 年 67%；2020–2024 年平均 52%。这里的“猎人数”是售出执照数，不是实际出猎人数。"
+    },
+    "quality": {
+      "score": 2,
+      "basisZh": "评分规则（明尼苏达黑熊通用）：DNR 黑熊状况报告 Table 6 各区登记猎获中公熊的比例，2023–2025 年三年合计（只算已知性别：公 ÷（公 + 母）），合计 ≥20 只才评分；≥72% =5，66–<72% =4，60–<66% =3，54–<60% =2，<54% =1（按明尼苏达自身分布定档：2023–2025 年配额区合计公熊约 63% =3 档，不能和别州按牙齿定龄算的成年公熊比例直接比较）。公熊体型明显大，比例高说明较易打到公熊；但比例也受秋季野生食物丰歉影响（DNR：“When natural foods are poor, reproductive females are far more likely to be shot than in average or good food years”，例如 2024 年配额区公熊只占 57%）和狩猎压力影响，只是粗略指标。DNR 不按区公布猎获年龄或体型。本条：12 区 2023–2025 年猎获公 97、母 69（公熊 58%）；各年：2023 年公 29、母 12；2024 年公 27、母 36；2025 年公 41、母 21。"
+    },
+    "notesZh": "本条：明尼苏达黑熊配额区（Bear Permit Area / BMU）12，持本区执照只能在本区打（“Hunters with licenses for Quota permit areas are allowed to hunt for bears only in the permit area listed on their license”）。2026 年名额 100 张（2025 年 100 张）。2025 年 BWCAW 的 Trout Lake Unit 从 12 区划到 22 区；2026 年 12 区沿 Red Lake Reservation 西侧的一块划入无配额区（DNR 熊页面），早年数字和现在的范围不完全一样。**申请**：每年 4 月开放；2026 年截止 5 月 1 日（星期五）。**2027 年**：DNR 季节日历写“05/7/27 Bear hunt lottery deadline”（= Minn. R. 6232.2900 的“the first Friday of May”），但 2026-27 规章书写“Application deadline for the 2027 season — May 1, 2027”（那天是星期六）——两份官方文件不一致，按 5 月 1 日前申请最保险。2027 年其他日期（DNR 季节日历）：中签者 8 月 1 日前买证，剩余证 8 月 4 日放出，诱饵 8 月 13 日起，狩猎季 9 月 1 日–10 月 17 日。申请代码 662，申请费 $4 + $1 手续费（DNR 网页：“The fee is $5”），网上另收便利费；可填第二志愿（第一志愿选 99 区时不行）。**非居民**：和居民同一个抽签、同样按偏好排队，没有非居民名额上限（规章书：“Residents and nonresidents can participate in a drawing for licenses within bear permit areas”），用外州驾照号或 DNR 号申请。2025 年本区猎人中非居民约 18%（Table 4；2018–2025 年 17%、11%、14%、16%、10%、20%、27%、18%）。**偏好（积分）**：每年有效申请但没中签加 1 级；领到配额区执照就清零（“Upon issuance of a quota area license, all accumulated preference is lost”）；中签（第一或第二志愿）但没买证，当年不加级；只想攒分可报 99 区（不参加抽签，“will gain one point for having applied”）；买无配额区执照不影响积分；规章没写停申会作废（DNR：偏好级 = 上次领证以来“submitted a valid but unsuccessful application”的年数）。组队最多 4 人、同一区，按组内最低偏好算，全组一起中或一起不中。居民现役军人和近 24 个月内退役者有“第一优先”（非居民没有）；州法另给退伍军人之家的居民保留 1 张（97B.405）。**中签后**：5 月中下旬通知，6 月 1 日–8 月 1 日买证；执照非居民 $230 + $1 手续费 = $231（居民 $45，13–17 岁 $6）。没卖完和剩余的证 8 月 5 日中午起先到先得（2026 年本区放出 13 张，全州 886 张；“They typically sell out in a matter of minutes”），不看积分，非居民也能买。**规则**：2026 年 9 月 1 日–10 月 18 日；每张执照 1 只成年熊（不得打幼熊），可用合法大型猎物枪械或弓（含十字弓）；诱饵 8 月 14 日起可设，每人最多 3 个登记诱饵点（公有地用诱饵桶（drum）只限居民）；猎获须验证、登记并交一颗牙齿样本；不准替别人打熊（no party hunting）。同一年可以再买一张无配额区执照（配额区、无配额区各 1 只）。",
+    "sources": [
+      {
+        "label": "MN DNR, Status of Minnesota Black Bears, 2025 (Final Report to Bear Committee, Feb. 20, 2026): Tables 1–7",
+        "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Status of Minnesota Black Bears, 2024 (Feb. 25, 2025): Tables 2–6",
+        "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends_2024.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Bear hunting (2026 permits by area, Aug. 5 surplus list, fees)",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/index.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, How to apply for a bear hunting license",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/apply.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, 2026 Bear Hunting Regulations",
+        "url": "https://files.dnr.state.mn.us/recreation/hunting/bear/bear-regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Hunting season dates (lottery deadlines 2026–2030)",
+        "url": "https://www.dnr.state.mn.us/hunting/seasons.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, 2026-27 Minnesota Hunting & Trapping Regulations (pp. 19–21 fees, 58–60, 81–82, 94–95, 101, 105, 115)",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minn. R. 6232.2900 (bear licensing, preference drawing)",
+        "url": "https://www.revisor.mn.gov/rules/6232.2900/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minn. Stat. 97B.405 (bear license preference)",
+        "url": "https://www.revisor.mn.gov/statutes/cite/97B.405",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "mn-bear-bmu-13",
+    "state": "MN",
+    "speciesIds": [
+      "black-bear"
+    ],
+    "zoneLayer": "bear-permit-areas",
+    "zoneIds": [
+      "13"
+    ],
+    "huntCode": "13",
+    "pointPool": "bear",
+    "name": "Bear Permit Area 13 (quota)",
+    "nameZh": "黑熊 · 配额区 13 · 偏好抽签",
+    "weapon": "general",
+    "access": "draw",
+    "sexZh": "成年黑熊 1 只（任意性别，不得打幼熊）",
+    "seasonZh": "2026：9月1日–10月18日（诱饵 8月14日起）",
+    "quota": 300,
+    "draw": {
+      "year": 2025,
+      "applicants": 920,
+      "tags": 300,
+      "drawn": 300,
+      "minPointsDrawn": 2,
+      "byPoints": [
+        {
+          "points": 0,
+          "applicants": 248,
+          "drawn": 0
+        },
+        {
+          "points": 1,
+          "applicants": 208,
+          "drawn": 0
+        },
+        {
+          "points": 2,
+          "applicants": 219,
+          "drawn": 55
+        },
+        {
+          "points": 3,
+          "applicants": 202,
+          "drawn": 202
+        },
+        {
+          "points": 4,
+          "applicants": 33,
+          "drawn": 33
+        },
+        {
+          "points": 5,
+          "applicants": 10,
+          "drawn": 10
+        }
+      ],
+      "preferenceShare": 1,
+      "order": "points-first",
+      "noteZh": "DNR《Status of Minnesota Black Bears, 2025》Table 5（2025 年抽签）：本区申请 920 人（第一、第二志愿合计，DNR 不分开列），名额 300 张（Table 2）。各偏好级（申请人数 / DNR 印的中签率）：第 1 级 248 人 / 0%，第 2 级 208 人 / 0%，第 3 级 219 人 / 25%，第 4 级 202 人 / 100%，第 5 级 33 人 / 100%，第 6 级及以上 10 人 / 100%。本站换算：积分 = 偏好级 − 1（DNR：偏好级 1 = “1st-year applicants”，即申请前 0 分），各档中签人数 = 申请人数 × 中签率（DNR 只印整数百分比，取整后合计 300 人，名额 300；组队可让名额略增，第二志愿也会占名额）。**最高一档**：DNR 把偏好级 6 及以上（申请前 5 分或更多，另含居民军人的“第一优先”：“Applicants with veterans preference are included in the 6+ category”）合成一档；本站的数据格式没有“N 分及以上”的写法，只能记成“5 分”这一档，所以 6 分及以上在模型里按 100% 算（偏好制下分越高越先抽，6+ 档里分最高的人先中，这样估计偏乐观的只是恰好 5 分的人）。最低要偏好级 3（申请前 2 分）才有机会（25%），偏好级 4起 100%。抽签：纯偏好排队（Minn. R. 6232.2900：“Preference in the drawings will be given to applicants based upon … the number of times they have correctly applied for a license in a quota area in previous years but have not been selected”），同级再随机；居民和非居民在同一个抽签里，没有非居民上限。2026 年名额 300 张；2026 年各级结果要等 2027 年 2 月的状况报告（DNR 抽签结果页在本站不抓取的路径下）。"
+    },
+    "harvest": {
+      "year": 2025,
+      "hunters": 300,
+      "harvest": 172,
+      "successRate": 0.57,
+      "noteZh": "DNR 2025 状况报告 Table 7：成功率 = 登记猎获 ÷ 售出执照（“registered harvest divided by the number of licenses sold”）。本区 2025 年抽签中签者买证 246 张 + 8 月剩余证 54 张 = 300 张（Table 3），登记猎获 172 只（Table 6），Table 7 印 57%。以前各年（Table 7）：2024 年 62%、2023 年 43%、2022 年 47%、2021 年 49%、2020 年 56%；2020–2024 年平均 51%。这里的“猎人数”是售出执照数，不是实际出猎人数。"
+    },
+    "quality": {
+      "score": 4,
+      "basisZh": "评分规则（明尼苏达黑熊通用）：DNR 黑熊状况报告 Table 6 各区登记猎获中公熊的比例，2023–2025 年三年合计（只算已知性别：公 ÷（公 + 母）），合计 ≥20 只才评分；≥72% =5，66–<72% =4，60–<66% =3，54–<60% =2，<54% =1（按明尼苏达自身分布定档：2023–2025 年配额区合计公熊约 63% =3 档，不能和别州按牙齿定龄算的成年公熊比例直接比较）。公熊体型明显大，比例高说明较易打到公熊；但比例也受秋季野生食物丰歉影响（DNR：“When natural foods are poor, reproductive females are far more likely to be shot than in average or good food years”，例如 2024 年配额区公熊只占 57%）和狩猎压力影响，只是粗略指标。DNR 不按区公布猎获年龄或体型。本条：13 区 2023–2025 年猎获公 300、母 137（公熊 69%）；各年：2023 年公 77、母 34；2024 年公 90、母 64；2025 年公 133、母 39。"
+    },
+    "notesZh": "本条：明尼苏达黑熊配额区（Bear Permit Area / BMU）13，持本区执照只能在本区打（“Hunters with licenses for Quota permit areas are allowed to hunt for bears only in the permit area listed on their license”）。2026 年名额 300 张（2025 年 300 张）。**申请**：每年 4 月开放；2026 年截止 5 月 1 日（星期五）。**2027 年**：DNR 季节日历写“05/7/27 Bear hunt lottery deadline”（= Minn. R. 6232.2900 的“the first Friday of May”），但 2026-27 规章书写“Application deadline for the 2027 season — May 1, 2027”（那天是星期六）——两份官方文件不一致，按 5 月 1 日前申请最保险。2027 年其他日期（DNR 季节日历）：中签者 8 月 1 日前买证，剩余证 8 月 4 日放出，诱饵 8 月 13 日起，狩猎季 9 月 1 日–10 月 17 日。申请代码 662，申请费 $4 + $1 手续费（DNR 网页：“The fee is $5”），网上另收便利费；可填第二志愿（第一志愿选 99 区时不行）。**非居民**：和居民同一个抽签、同样按偏好排队，没有非居民名额上限（规章书：“Residents and nonresidents can participate in a drawing for licenses within bear permit areas”），用外州驾照号或 DNR 号申请。2025 年本区猎人中非居民约 22%（Table 4；2018–2025 年 12%、21%、22%、22%、20%、18%、22%、22%）。**偏好（积分）**：每年有效申请但没中签加 1 级；领到配额区执照就清零（“Upon issuance of a quota area license, all accumulated preference is lost”）；中签（第一或第二志愿）但没买证，当年不加级；只想攒分可报 99 区（不参加抽签，“will gain one point for having applied”）；买无配额区执照不影响积分；规章没写停申会作废（DNR：偏好级 = 上次领证以来“submitted a valid but unsuccessful application”的年数）。组队最多 4 人、同一区，按组内最低偏好算，全组一起中或一起不中。居民现役军人和近 24 个月内退役者有“第一优先”（非居民没有）；州法另给退伍军人之家的居民保留 1 张（97B.405）。**中签后**：5 月中下旬通知，6 月 1 日–8 月 1 日买证；执照非居民 $230 + $1 手续费 = $231（居民 $45，13–17 岁 $6）。没卖完和剩余的证 8 月 5 日中午起先到先得（2026 年本区放出 59 张，全州 886 张；“They typically sell out in a matter of minutes”），不看积分，非居民也能买。**规则**：2026 年 9 月 1 日–10 月 18 日；每张执照 1 只成年熊（不得打幼熊），可用合法大型猎物枪械或弓（含十字弓）；诱饵 8 月 14 日起可设，每人最多 3 个登记诱饵点（公有地用诱饵桶（drum）只限居民）；猎获须验证、登记并交一颗牙齿样本；不准替别人打熊（no party hunting）。同一年可以再买一张无配额区执照（配额区、无配额区各 1 只）。",
+    "sources": [
+      {
+        "label": "MN DNR, Status of Minnesota Black Bears, 2025 (Final Report to Bear Committee, Feb. 20, 2026): Tables 1–7",
+        "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Status of Minnesota Black Bears, 2024 (Feb. 25, 2025): Tables 2–6",
+        "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends_2024.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Bear hunting (2026 permits by area, Aug. 5 surplus list, fees)",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/index.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, How to apply for a bear hunting license",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/apply.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, 2026 Bear Hunting Regulations",
+        "url": "https://files.dnr.state.mn.us/recreation/hunting/bear/bear-regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Hunting season dates (lottery deadlines 2026–2030)",
+        "url": "https://www.dnr.state.mn.us/hunting/seasons.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, 2026-27 Minnesota Hunting & Trapping Regulations (pp. 19–21 fees, 58–60, 81–82, 94–95, 101, 105, 115)",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minn. R. 6232.2900 (bear licensing, preference drawing)",
+        "url": "https://www.revisor.mn.gov/rules/6232.2900/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minn. Stat. 97B.405 (bear license preference)",
+        "url": "https://www.revisor.mn.gov/statutes/cite/97B.405",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "mn-bear-bmu-14",
+    "state": "MN",
+    "speciesIds": [
+      "black-bear"
+    ],
+    "zoneLayer": "bear-permit-areas",
+    "zoneIds": [
+      "14"
+    ],
+    "huntCode": "14",
+    "pointPool": "bear",
+    "name": "Bear Permit Area 14 (quota) – Northwest Angle",
+    "nameZh": "黑熊 · 配额区 14（Northwest Angle） · 偏好抽签",
+    "weapon": "general",
+    "access": "draw",
+    "sexZh": "成年黑熊 1 只（任意性别，不得打幼熊）",
+    "seasonZh": "2026：9月1日–10月18日（诱饵 8月14日起）",
+    "quota": 10,
+    "draw": {
+      "year": 2025,
+      "applicants": 14,
+      "tags": 10,
+      "drawn": 10,
+      "minPointsDrawn": 0,
+      "byPoints": [
+        {
+          "points": 0,
+          "applicants": 5,
+          "drawn": 1
+        },
+        {
+          "points": 1,
+          "applicants": 4,
+          "drawn": 4
+        },
+        {
+          "points": 2,
+          "applicants": 2,
+          "drawn": 2
+        },
+        {
+          "points": 3,
+          "applicants": 2,
+          "drawn": 2
+        },
+        {
+          "points": 4,
+          "applicants": 0,
+          "drawn": 0
+        },
+        {
+          "points": 5,
+          "applicants": 1,
+          "drawn": 1
+        }
+      ],
+      "preferenceShare": 1,
+      "order": "points-first",
+      "noteZh": "DNR《Status of Minnesota Black Bears, 2025》Table 5（2025 年抽签）：本区申请 14 人（第一、第二志愿合计，DNR 不分开列），名额 10 张（Table 2）。各偏好级（申请人数 / DNR 印的中签率）：第 1 级 5 人 / 20%，第 2 级 4 人 / 100%，第 3 级 2 人 / 100%，第 4 级 2 人 / 100%，第 5 级 0 人 / 100%，第 6 级及以上 1 人 / 100%。本站换算：积分 = 偏好级 − 1（DNR：偏好级 1 = “1st-year applicants”，即申请前 0 分），各档中签人数 = 申请人数 × 中签率（DNR 只印整数百分比，取整后合计 10 人，名额 10；组队可让名额略增，第二志愿也会占名额）。**最高一档**：DNR 把偏好级 6 及以上（申请前 5 分或更多，另含居民军人的“第一优先”：“Applicants with veterans preference are included in the 6+ category”）合成一档；本站的数据格式没有“N 分及以上”的写法，只能记成“5 分”这一档，所以 6 分及以上在模型里按 100% 算（偏好制下分越高越先抽，6+ 档里分最高的人先中，这样估计偏乐观的只是恰好 5 分的人）。最低要偏好级 1（申请前 0 分）才有机会（20%），偏好级 2起 100%。抽签：纯偏好排队（Minn. R. 6232.2900：“Preference in the drawings will be given to applicants based upon … the number of times they have correctly applied for a license in a quota area in previous years but have not been selected”），同级再随机；居民和非居民在同一个抽签里，没有非居民上限。2026 年名额 10 张；2026 年各级结果要等 2027 年 2 月的状况报告（DNR 抽签结果页在本站不抓取的路径下）。"
+    },
+    "harvest": {
+      "year": 2025,
+      "hunters": 10,
+      "harvest": 3,
+      "successRate": 0.3,
+      "noteZh": "Table 7 没有本区；本站计算：2025 年买证 6 张 + 剩余证 4 张 = 10 张（Table 3），登记猎获 3 只（Table 6）→ 30%（DNR 的算法：登记猎获 ÷ 售出执照）。14 区样本极小（2022–2025 年成功率 0%、10%、30%、30%）。"
+    },
+    "notesZh": "本条：明尼苏达黑熊配额区（Bear Permit Area / BMU）14（Northwest Angle），持本区执照只能在本区打（“Hunters with licenses for Quota permit areas are allowed to hunt for bears only in the permit area listed on their license”）。2026 年名额 10 张（2025 年 10 张）。14 区就是 Northwest Angle（DNR 报告：“BMU 14 (Northwest Angle)”，2022 年从 12 区分出）。名额只有 10 张，申请人也少：2025 年第一次申请就有 20% 中签，第二年起全中；但成功率低（2025 年 30%），猎获里母熊比例高（DNR：除 22 区和 14 区外各区猎获公熊都超过 60%）。**申请**：每年 4 月开放；2026 年截止 5 月 1 日（星期五）。**2027 年**：DNR 季节日历写“05/7/27 Bear hunt lottery deadline”（= Minn. R. 6232.2900 的“the first Friday of May”），但 2026-27 规章书写“Application deadline for the 2027 season — May 1, 2027”（那天是星期六）——两份官方文件不一致，按 5 月 1 日前申请最保险。2027 年其他日期（DNR 季节日历）：中签者 8 月 1 日前买证，剩余证 8 月 4 日放出，诱饵 8 月 13 日起，狩猎季 9 月 1 日–10 月 17 日。申请代码 662，申请费 $4 + $1 手续费（DNR 网页：“The fee is $5”），网上另收便利费；可填第二志愿（第一志愿选 99 区时不行）。**非居民**：和居民同一个抽签、同样按偏好排队，没有非居民名额上限（规章书：“Residents and nonresidents can participate in a drawing for licenses within bear permit areas”），用外州驾照号或 DNR 号申请。2025 年本区猎人中非居民约 30%（Table 4；2022–2025 年 0%、10%、10%、30%）。**偏好（积分）**：每年有效申请但没中签加 1 级；领到配额区执照就清零（“Upon issuance of a quota area license, all accumulated preference is lost”）；中签（第一或第二志愿）但没买证，当年不加级；只想攒分可报 99 区（不参加抽签，“will gain one point for having applied”）；买无配额区执照不影响积分；规章没写停申会作废（DNR：偏好级 = 上次领证以来“submitted a valid but unsuccessful application”的年数）。组队最多 4 人、同一区，按组内最低偏好算，全组一起中或一起不中。居民现役军人和近 24 个月内退役者有“第一优先”（非居民没有）；州法另给退伍军人之家的居民保留 1 张（97B.405）。**中签后**：5 月中下旬通知，6 月 1 日–8 月 1 日买证；执照非居民 $230 + $1 手续费 = $231（居民 $45，13–17 岁 $6）。没卖完和剩余的证 8 月 5 日中午起先到先得（2026 年本区放出 5 张，全州 886 张；“They typically sell out in a matter of minutes”），不看积分，非居民也能买。**规则**：2026 年 9 月 1 日–10 月 18 日；每张执照 1 只成年熊（不得打幼熊），可用合法大型猎物枪械或弓（含十字弓）；诱饵 8 月 14 日起可设，每人最多 3 个登记诱饵点（公有地用诱饵桶（drum）只限居民）；猎获须验证、登记并交一颗牙齿样本；不准替别人打熊（no party hunting）。同一年可以再买一张无配额区执照（配额区、无配额区各 1 只）。",
+    "sources": [
+      {
+        "label": "MN DNR, Status of Minnesota Black Bears, 2025 (Final Report to Bear Committee, Feb. 20, 2026): Tables 1–7",
+        "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Status of Minnesota Black Bears, 2024 (Feb. 25, 2025): Tables 2–6",
+        "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends_2024.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Bear hunting (2026 permits by area, Aug. 5 surplus list, fees)",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/index.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, How to apply for a bear hunting license",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/apply.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, 2026 Bear Hunting Regulations",
+        "url": "https://files.dnr.state.mn.us/recreation/hunting/bear/bear-regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Hunting season dates (lottery deadlines 2026–2030)",
+        "url": "https://www.dnr.state.mn.us/hunting/seasons.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, 2026-27 Minnesota Hunting & Trapping Regulations (pp. 19–21 fees, 58–60, 81–82, 94–95, 101, 105, 115)",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minn. R. 6232.2900 (bear licensing, preference drawing)",
+        "url": "https://www.revisor.mn.gov/rules/6232.2900/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minn. Stat. 97B.405 (bear license preference)",
+        "url": "https://www.revisor.mn.gov/statutes/cite/97B.405",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "mn-bear-bmu-22",
+    "state": "MN",
+    "speciesIds": [
+      "black-bear"
+    ],
+    "zoneLayer": "bear-permit-areas",
+    "zoneIds": [
+      "22"
+    ],
+    "huntCode": "22",
+    "pointPool": "bear",
+    "name": "Bear Permit Area 22 (quota) – BWCAW",
+    "nameZh": "黑熊 · 配额区 22（BWCAW 荒野区） · 偏好抽签",
+    "weapon": "general",
+    "access": "draw",
+    "sexZh": "成年黑熊 1 只（任意性别，不得打幼熊）",
+    "seasonZh": "2026：9月1日–10月18日（诱饵 8月14日起）",
+    "quota": 75,
+    "draw": {
+      "year": 2025,
+      "applicants": 63,
+      "tags": 75,
+      "drawn": 63,
+      "minPointsDrawn": 0,
+      "byPoints": [
+        {
+          "points": 0,
+          "applicants": 30,
+          "drawn": 30
+        },
+        {
+          "points": 1,
+          "applicants": 29,
+          "drawn": 29
+        },
+        {
+          "points": 2,
+          "applicants": 2,
+          "drawn": 2
+        },
+        {
+          "points": 3,
+          "applicants": 2,
+          "drawn": 2
+        },
+        {
+          "points": 4,
+          "applicants": 0,
+          "drawn": 0
+        },
+        {
+          "points": 5,
+          "applicants": 0,
+          "drawn": 0
+        }
+      ],
+      "preferenceShare": 1,
+      "order": "points-first",
+      "noteZh": "DNR《Status of Minnesota Black Bears, 2025》Table 5（2025 年抽签）：本区申请 63 人（第一、第二志愿合计，DNR 不分开列），名额 75 张（Table 2）。各偏好级（申请人数 / DNR 印的中签率）：第 1 级 30 人 / 100%，第 2 级 29 人 / 100%，第 3 级 2 人 / 100%，第 4 级 2 人 / 100%，第 5 级 0 人 / 100%，第 6 级及以上 0 人 / 100%。本站换算：积分 = 偏好级 − 1（DNR：偏好级 1 = “1st-year applicants”，即申请前 0 分），各档中签人数 = 申请人数 × 中签率（DNR 只印整数百分比，取整后合计 63 人，名额 75；组队可让名额略增，第二志愿也会占名额）。**最高一档**：DNR 把偏好级 6 及以上（申请前 5 分或更多，另含居民军人的“第一优先”：“Applicants with veterans preference are included in the 6+ category”）合成一档；本站的数据格式没有“N 分及以上”的写法，只能记成“5 分”这一档，所以 6 分及以上在模型里按 100% 算（偏好制下分越高越先抽，6+ 档里分最高的人先中，这样估计偏乐观的只是恰好 5 分的人）。2025 年本区所有申请人都中签。抽签：纯偏好排队（Minn. R. 6232.2900：“Preference in the drawings will be given to applicants based upon … the number of times they have correctly applied for a license in a quota area in previous years but have not been selected”），同级再随机；居民和非居民在同一个抽签里，没有非居民上限。2026 年名额 75 张；2026 年各级结果要等 2027 年 2 月的状况报告（DNR 抽签结果页在本站不抓取的路径下）。"
+    },
+    "harvest": {
+      "year": 2025,
+      "hunters": 75,
+      "harvest": 1,
+      "successRate": 0.01,
+      "noteZh": "DNR 2025 状况报告 Table 7：成功率 = 登记猎获 ÷ 售出执照（“registered harvest divided by the number of licenses sold”）。本区 2025 年抽签中签者买证 55 张 + 8 月剩余证 20 张 = 75 张（Table 3），登记猎获 1 只（Table 6），Table 7 印 1%。以前各年（Table 7）：2024 年 4%、2023 年 4%、2022 年 2%、2021 年 6%、2020 年 14%；2020–2024 年平均 6%。这里的“猎人数”是售出执照数，不是实际出猎人数。"
+    },
+    "publicLandZh": "Boundary Waters Canoe Area Wilderness（BWCAW，荒野区）",
+    "notesZh": "本条：明尼苏达黑熊配额区（Bear Permit Area / BMU）22（BWCAW 荒野区），持本区执照只能在本区打（“Hunters with licenses for Quota permit areas are allowed to hunt for bears only in the permit area listed on their license”）。2026 年名额 75 张（2025 年 75 张）。22 区是 Boundary Waters Canoe Area Wilderness（BWCAW，DNR 报告称“wilderness area hunt”；2025 年起包括 Trout Lake Unit）。**本区不准设诱饵**（2026 熊规章），所以成功率极低：2025 年 1%（2020–2024 年平均 6%）；2025 年所有申请人都中签。**申请**：每年 4 月开放；2026 年截止 5 月 1 日（星期五）。**2027 年**：DNR 季节日历写“05/7/27 Bear hunt lottery deadline”（= Minn. R. 6232.2900 的“the first Friday of May”），但 2026-27 规章书写“Application deadline for the 2027 season — May 1, 2027”（那天是星期六）——两份官方文件不一致，按 5 月 1 日前申请最保险。2027 年其他日期（DNR 季节日历）：中签者 8 月 1 日前买证，剩余证 8 月 4 日放出，诱饵 8 月 13 日起，狩猎季 9 月 1 日–10 月 17 日。申请代码 662，申请费 $4 + $1 手续费（DNR 网页：“The fee is $5”），网上另收便利费；可填第二志愿（第一志愿选 99 区时不行）。**非居民**：和居民同一个抽签、同样按偏好排队，没有非居民名额上限（规章书：“Residents and nonresidents can participate in a drawing for licenses within bear permit areas”），用外州驾照号或 DNR 号申请。2025 年本区猎人中非居民约 4%（Table 4；2018–2025 年 6%、8%、8%、6%、8%、18%、6%、4%）。**偏好（积分）**：每年有效申请但没中签加 1 级；领到配额区执照就清零（“Upon issuance of a quota area license, all accumulated preference is lost”）；中签（第一或第二志愿）但没买证，当年不加级；只想攒分可报 99 区（不参加抽签，“will gain one point for having applied”）；买无配额区执照不影响积分；规章没写停申会作废（DNR：偏好级 = 上次领证以来“submitted a valid but unsuccessful application”的年数）。组队最多 4 人、同一区，按组内最低偏好算，全组一起中或一起不中。居民现役军人和近 24 个月内退役者有“第一优先”（非居民没有）；州法另给退伍军人之家的居民保留 1 张（97B.405）。**中签后**：5 月中下旬通知，6 月 1 日–8 月 1 日买证；执照非居民 $230 + $1 手续费 = $231（居民 $45，13–17 岁 $6）。没卖完和剩余的证 8 月 5 日中午起先到先得（2026 年本区放出 28 张，全州 886 张；“They typically sell out in a matter of minutes”），不看积分，非居民也能买。**规则**：2026 年 9 月 1 日–10 月 18 日；每张执照 1 只成年熊（不得打幼熊），可用合法大型猎物枪械或弓（含十字弓）；诱饵 8 月 14 日起可设，每人最多 3 个登记诱饵点（公有地用诱饵桶（drum）只限居民）；猎获须验证、登记并交一颗牙齿样本；不准替别人打熊（no party hunting）。同一年可以再买一张无配额区执照（配额区、无配额区各 1 只）。",
+    "sources": [
+      {
+        "label": "MN DNR, Status of Minnesota Black Bears, 2025 (Final Report to Bear Committee, Feb. 20, 2026): Tables 1–7",
+        "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Status of Minnesota Black Bears, 2024 (Feb. 25, 2025): Tables 2–6",
+        "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends_2024.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Bear hunting (2026 permits by area, Aug. 5 surplus list, fees)",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/index.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, How to apply for a bear hunting license",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/apply.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, 2026 Bear Hunting Regulations",
+        "url": "https://files.dnr.state.mn.us/recreation/hunting/bear/bear-regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Hunting season dates (lottery deadlines 2026–2030)",
+        "url": "https://www.dnr.state.mn.us/hunting/seasons.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, 2026-27 Minnesota Hunting & Trapping Regulations (pp. 19–21 fees, 58–60, 81–82, 94–95, 101, 105, 115)",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minn. R. 6232.2900 (bear licensing, preference drawing)",
+        "url": "https://www.revisor.mn.gov/rules/6232.2900/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minn. Stat. 97B.405 (bear license preference)",
+        "url": "https://www.revisor.mn.gov/statutes/cite/97B.405",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "mn-bear-bmu-24",
+    "state": "MN",
+    "speciesIds": [
+      "black-bear"
+    ],
+    "zoneLayer": "bear-permit-areas",
+    "zoneIds": [
+      "24"
+    ],
+    "huntCode": "24",
+    "pointPool": "bear",
+    "name": "Bear Permit Area 24 (quota)",
+    "nameZh": "黑熊 · 配额区 24 · 偏好抽签",
+    "weapon": "general",
+    "access": "draw",
+    "sexZh": "成年黑熊 1 只（任意性别，不得打幼熊）",
+    "seasonZh": "2026：9月1日–10月18日（诱饵 8月14日起）",
+    "quota": 100,
+    "draw": {
+      "year": 2025,
+      "applicants": 1079,
+      "tags": 100,
+      "drawn": 95,
+      "minPointsDrawn": 5,
+      "byPoints": [
+        {
+          "points": 0,
+          "applicants": 238,
+          "drawn": 0
+        },
+        {
+          "points": 1,
+          "applicants": 173,
+          "drawn": 0
+        },
+        {
+          "points": 2,
+          "applicants": 171,
+          "drawn": 0
+        },
+        {
+          "points": 3,
+          "applicants": 200,
+          "drawn": 0
+        },
+        {
+          "points": 4,
+          "applicants": 168,
+          "drawn": 0
+        },
+        {
+          "points": 5,
+          "applicants": 129,
+          "drawn": 95
+        }
+      ],
+      "preferenceShare": 1,
+      "order": "points-first",
+      "noteZh": "DNR《Status of Minnesota Black Bears, 2025》Table 5（2025 年抽签）：本区申请 1,079 人（第一、第二志愿合计，DNR 不分开列），名额 100 张（Table 2）。各偏好级（申请人数 / DNR 印的中签率）：第 1 级 238 人 / 0%，第 2 级 173 人 / 0%，第 3 级 171 人 / 0%，第 4 级 200 人 / 0%，第 5 级 168 人 / 0%，第 6 级及以上 129 人 / 74%。本站换算：积分 = 偏好级 − 1（DNR：偏好级 1 = “1st-year applicants”，即申请前 0 分），各档中签人数 = 申请人数 × 中签率（DNR 只印整数百分比，取整后合计 95 人，名额 100；组队可让名额略增，第二志愿也会占名额）。**最高一档**：DNR 把偏好级 6 及以上（申请前 5 分或更多，另含居民军人的“第一优先”：“Applicants with veterans preference are included in the 6+ category”）合成一档；本站的数据格式没有“N 分及以上”的写法，只能记成“5 分”这一档，所以 6 分及以上在模型里按 100% 算（偏好制下分越高越先抽，6+ 档里分最高的人先中，这样估计偏乐观的只是恰好 5 分的人）。最低要偏好级 6+（申请前 5 分或更多）才有机会（74%），没有一档是 100%。抽签：纯偏好排队（Minn. R. 6232.2900：“Preference in the drawings will be given to applicants based upon … the number of times they have correctly applied for a license in a quota area in previous years but have not been selected”），同级再随机；居民和非居民在同一个抽签里，没有非居民上限。2026 年名额 100 张；2026 年各级结果要等 2027 年 2 月的状况报告（DNR 抽签结果页在本站不抓取的路径下）。"
+    },
+    "harvest": {
+      "year": 2025,
+      "hunters": 100,
+      "harvest": 65,
+      "successRate": 0.65,
+      "noteZh": "DNR 2025 状况报告 Table 7：成功率 = 登记猎获 ÷ 售出执照（“registered harvest divided by the number of licenses sold”）。本区 2025 年抽签中签者买证 89 张 + 8 月剩余证 11 张 = 100 张（Table 3），登记猎获 65 只（Table 6），Table 7 印 65%。以前各年（Table 7）：2024 年 65%、2023 年 40%、2022 年 43%、2021 年 46%、2020 年 55%；2020–2024 年平均 50%。这里的“猎人数”是售出执照数，不是实际出猎人数。"
+    },
+    "quality": {
+      "score": 3,
+      "basisZh": "评分规则（明尼苏达黑熊通用）：DNR 黑熊状况报告 Table 6 各区登记猎获中公熊的比例，2023–2025 年三年合计（只算已知性别：公 ÷（公 + 母）），合计 ≥20 只才评分；≥72% =5，66–<72% =4，60–<66% =3，54–<60% =2，<54% =1（按明尼苏达自身分布定档：2023–2025 年配额区合计公熊约 63% =3 档，不能和别州按牙齿定龄算的成年公熊比例直接比较）。公熊体型明显大，比例高说明较易打到公熊；但比例也受秋季野生食物丰歉影响（DNR：“When natural foods are poor, reproductive females are far more likely to be shot than in average or good food years”，例如 2024 年配额区公熊只占 57%）和狩猎压力影响，只是粗略指标。DNR 不按区公布猎获年龄或体型。本条：24 区 2023–2025 年猎获公 106、母 64（公熊 62%）；各年：2023 年公 27、母 13；2024 年公 40、母 25；2025 年公 39、母 26。"
+    },
+    "notesZh": "本条：明尼苏达黑熊配额区（Bear Permit Area / BMU）24，持本区执照只能在本区打（“Hunters with licenses for Quota permit areas are allowed to hunt for bears only in the permit area listed on their license”）。2026 年名额 100 张（2025 年 100 张）。**申请**：每年 4 月开放；2026 年截止 5 月 1 日（星期五）。**2027 年**：DNR 季节日历写“05/7/27 Bear hunt lottery deadline”（= Minn. R. 6232.2900 的“the first Friday of May”），但 2026-27 规章书写“Application deadline for the 2027 season — May 1, 2027”（那天是星期六）——两份官方文件不一致，按 5 月 1 日前申请最保险。2027 年其他日期（DNR 季节日历）：中签者 8 月 1 日前买证，剩余证 8 月 4 日放出，诱饵 8 月 13 日起，狩猎季 9 月 1 日–10 月 17 日。申请代码 662，申请费 $4 + $1 手续费（DNR 网页：“The fee is $5”），网上另收便利费；可填第二志愿（第一志愿选 99 区时不行）。**非居民**：和居民同一个抽签、同样按偏好排队，没有非居民名额上限（规章书：“Residents and nonresidents can participate in a drawing for licenses within bear permit areas”），用外州驾照号或 DNR 号申请。2025 年本区猎人中非居民约 6%（Table 4；2018–2025 年 6%、5%、2%、4%、12%、18%、4%、6%）。**偏好（积分）**：每年有效申请但没中签加 1 级；领到配额区执照就清零（“Upon issuance of a quota area license, all accumulated preference is lost”）；中签（第一或第二志愿）但没买证，当年不加级；只想攒分可报 99 区（不参加抽签，“will gain one point for having applied”）；买无配额区执照不影响积分；规章没写停申会作废（DNR：偏好级 = 上次领证以来“submitted a valid but unsuccessful application”的年数）。组队最多 4 人、同一区，按组内最低偏好算，全组一起中或一起不中。居民现役军人和近 24 个月内退役者有“第一优先”（非居民没有）；州法另给退伍军人之家的居民保留 1 张（97B.405）。**中签后**：5 月中下旬通知，6 月 1 日–8 月 1 日买证；执照非居民 $230 + $1 手续费 = $231（居民 $45，13–17 岁 $6）。没卖完和剩余的证 8 月 5 日中午起先到先得（2026 年本区放出 11 张，全州 886 张；“They typically sell out in a matter of minutes”），不看积分，非居民也能买。**规则**：2026 年 9 月 1 日–10 月 18 日；每张执照 1 只成年熊（不得打幼熊），可用合法大型猎物枪械或弓（含十字弓）；诱饵 8 月 14 日起可设，每人最多 3 个登记诱饵点（公有地用诱饵桶（drum）只限居民）；猎获须验证、登记并交一颗牙齿样本；不准替别人打熊（no party hunting）。同一年可以再买一张无配额区执照（配额区、无配额区各 1 只）。",
+    "sources": [
+      {
+        "label": "MN DNR, Status of Minnesota Black Bears, 2025 (Final Report to Bear Committee, Feb. 20, 2026): Tables 1–7",
+        "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Status of Minnesota Black Bears, 2024 (Feb. 25, 2025): Tables 2–6",
+        "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends_2024.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Bear hunting (2026 permits by area, Aug. 5 surplus list, fees)",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/index.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, How to apply for a bear hunting license",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/apply.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, 2026 Bear Hunting Regulations",
+        "url": "https://files.dnr.state.mn.us/recreation/hunting/bear/bear-regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Hunting season dates (lottery deadlines 2026–2030)",
+        "url": "https://www.dnr.state.mn.us/hunting/seasons.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, 2026-27 Minnesota Hunting & Trapping Regulations (pp. 19–21 fees, 58–60, 81–82, 94–95, 101, 105, 115)",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minn. R. 6232.2900 (bear licensing, preference drawing)",
+        "url": "https://www.revisor.mn.gov/rules/6232.2900/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minn. Stat. 97B.405 (bear license preference)",
+        "url": "https://www.revisor.mn.gov/statutes/cite/97B.405",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "mn-bear-bmu-25",
+    "state": "MN",
+    "speciesIds": [
+      "black-bear"
+    ],
+    "zoneLayer": "bear-permit-areas",
+    "zoneIds": [
+      "25"
+    ],
+    "huntCode": "25",
+    "pointPool": "bear",
+    "name": "Bear Permit Area 25 (quota)",
+    "nameZh": "黑熊 · 配额区 25 · 偏好抽签",
+    "weapon": "general",
+    "access": "draw",
+    "sexZh": "成年黑熊 1 只（任意性别，不得打幼熊）",
+    "seasonZh": "2026：9月1日–10月18日（诱饵 8月14日起）",
+    "quota": 375,
+    "draw": {
+      "year": 2025,
+      "applicants": 1879,
+      "tags": 375,
+      "drawn": 373,
+      "minPointsDrawn": 3,
+      "byPoints": [
+        {
+          "points": 0,
+          "applicants": 492,
+          "drawn": 0
+        },
+        {
+          "points": 1,
+          "applicants": 371,
+          "drawn": 0
+        },
+        {
+          "points": 2,
+          "applicants": 361,
+          "drawn": 0
+        },
+        {
+          "points": 3,
+          "applicants": 391,
+          "drawn": 109
+        },
+        {
+          "points": 4,
+          "applicants": 230,
+          "drawn": 230
+        },
+        {
+          "points": 5,
+          "applicants": 34,
+          "drawn": 34
+        }
+      ],
+      "preferenceShare": 1,
+      "order": "points-first",
+      "noteZh": "DNR《Status of Minnesota Black Bears, 2025》Table 5（2025 年抽签）：本区申请 1,879 人（第一、第二志愿合计，DNR 不分开列），名额 375 张（Table 2）。各偏好级（申请人数 / DNR 印的中签率）：第 1 级 492 人 / 0%，第 2 级 371 人 / 0%，第 3 级 361 人 / 0%，第 4 级 391 人 / 28%，第 5 级 230 人 / 100%，第 6 级及以上 34 人 / 100%。本站换算：积分 = 偏好级 − 1（DNR：偏好级 1 = “1st-year applicants”，即申请前 0 分），各档中签人数 = 申请人数 × 中签率（DNR 只印整数百分比，取整后合计 373 人，名额 375；组队可让名额略增，第二志愿也会占名额）。**最高一档**：DNR 把偏好级 6 及以上（申请前 5 分或更多，另含居民军人的“第一优先”：“Applicants with veterans preference are included in the 6+ category”）合成一档；本站的数据格式没有“N 分及以上”的写法，只能记成“5 分”这一档，所以 6 分及以上在模型里按 100% 算（偏好制下分越高越先抽，6+ 档里分最高的人先中，这样估计偏乐观的只是恰好 5 分的人）。最低要偏好级 4（申请前 3 分）才有机会（28%），偏好级 5起 100%。抽签：纯偏好排队（Minn. R. 6232.2900：“Preference in the drawings will be given to applicants based upon … the number of times they have correctly applied for a license in a quota area in previous years but have not been selected”），同级再随机；居民和非居民在同一个抽签里，没有非居民上限。2026 年名额 375 张；2026 年各级结果要等 2027 年 2 月的状况报告（DNR 抽签结果页在本站不抓取的路径下）。"
+    },
+    "harvest": {
+      "year": 2025,
+      "hunters": 375,
+      "harvest": 239,
+      "successRate": 0.64,
+      "noteZh": "DNR 2025 状况报告 Table 7：成功率 = 登记猎获 ÷ 售出执照（“registered harvest divided by the number of licenses sold”）。本区 2025 年抽签中签者买证 329 张 + 8 月剩余证 46 张 = 375 张（Table 3），登记猎获 239 只（Table 6），Table 7 印 64%。以前各年（Table 7）：2024 年 66%、2023 年 55%、2022 年 49%、2021 年 54%、2020 年 63%；2020–2024 年平均 57%。这里的“猎人数”是售出执照数，不是实际出猎人数。"
+    },
+    "quality": {
+      "score": 3,
+      "basisZh": "评分规则（明尼苏达黑熊通用）：DNR 黑熊状况报告 Table 6 各区登记猎获中公熊的比例，2023–2025 年三年合计（只算已知性别：公 ÷（公 + 母）），合计 ≥20 只才评分；≥72% =5，66–<72% =4，60–<66% =3，54–<60% =2，<54% =1（按明尼苏达自身分布定档：2023–2025 年配额区合计公熊约 63% =3 档，不能和别州按牙齿定龄算的成年公熊比例直接比较）。公熊体型明显大，比例高说明较易打到公熊；但比例也受秋季野生食物丰歉影响（DNR：“When natural foods are poor, reproductive females are far more likely to be shot than in average or good food years”，例如 2024 年配额区公熊只占 57%）和狩猎压力影响，只是粗略指标。DNR 不按区公布猎获年龄或体型。本条：25 区 2023–2025 年猎获公 398、母 244（公熊 62%）；各年：2023 年公 126、母 59；2024 年公 126、母 92；2025 年公 146、母 93。"
+    },
+    "notesZh": "本条：明尼苏达黑熊配额区（Bear Permit Area / BMU）25，持本区执照只能在本区打（“Hunters with licenses for Quota permit areas are allowed to hunt for bears only in the permit area listed on their license”）。2026 年名额 375 张（2025 年 375 张）。**申请**：每年 4 月开放；2026 年截止 5 月 1 日（星期五）。**2027 年**：DNR 季节日历写“05/7/27 Bear hunt lottery deadline”（= Minn. R. 6232.2900 的“the first Friday of May”），但 2026-27 规章书写“Application deadline for the 2027 season — May 1, 2027”（那天是星期六）——两份官方文件不一致，按 5 月 1 日前申请最保险。2027 年其他日期（DNR 季节日历）：中签者 8 月 1 日前买证，剩余证 8 月 4 日放出，诱饵 8 月 13 日起，狩猎季 9 月 1 日–10 月 17 日。申请代码 662，申请费 $4 + $1 手续费（DNR 网页：“The fee is $5”），网上另收便利费；可填第二志愿（第一志愿选 99 区时不行）。**非居民**：和居民同一个抽签、同样按偏好排队，没有非居民名额上限（规章书：“Residents and nonresidents can participate in a drawing for licenses within bear permit areas”），用外州驾照号或 DNR 号申请。2025 年本区猎人中非居民约 18%（Table 4；2018–2025 年 19%、19%、18%、21%、16%、20%、18%、18%）。**偏好（积分）**：每年有效申请但没中签加 1 级；领到配额区执照就清零（“Upon issuance of a quota area license, all accumulated preference is lost”）；中签（第一或第二志愿）但没买证，当年不加级；只想攒分可报 99 区（不参加抽签，“will gain one point for having applied”）；买无配额区执照不影响积分；规章没写停申会作废（DNR：偏好级 = 上次领证以来“submitted a valid but unsuccessful application”的年数）。组队最多 4 人、同一区，按组内最低偏好算，全组一起中或一起不中。居民现役军人和近 24 个月内退役者有“第一优先”（非居民没有）；州法另给退伍军人之家的居民保留 1 张（97B.405）。**中签后**：5 月中下旬通知，6 月 1 日–8 月 1 日买证；执照非居民 $230 + $1 手续费 = $231（居民 $45，13–17 岁 $6）。没卖完和剩余的证 8 月 5 日中午起先到先得（2026 年本区放出 48 张，全州 886 张；“They typically sell out in a matter of minutes”），不看积分，非居民也能买。**规则**：2026 年 9 月 1 日–10 月 18 日；每张执照 1 只成年熊（不得打幼熊），可用合法大型猎物枪械或弓（含十字弓）；诱饵 8 月 14 日起可设，每人最多 3 个登记诱饵点（公有地用诱饵桶（drum）只限居民）；猎获须验证、登记并交一颗牙齿样本；不准替别人打熊（no party hunting）。同一年可以再买一张无配额区执照（配额区、无配额区各 1 只）。",
+    "sources": [
+      {
+        "label": "MN DNR, Status of Minnesota Black Bears, 2025 (Final Report to Bear Committee, Feb. 20, 2026): Tables 1–7",
+        "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Status of Minnesota Black Bears, 2024 (Feb. 25, 2025): Tables 2–6",
+        "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends_2024.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Bear hunting (2026 permits by area, Aug. 5 surplus list, fees)",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/index.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, How to apply for a bear hunting license",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/apply.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, 2026 Bear Hunting Regulations",
+        "url": "https://files.dnr.state.mn.us/recreation/hunting/bear/bear-regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Hunting season dates (lottery deadlines 2026–2030)",
+        "url": "https://www.dnr.state.mn.us/hunting/seasons.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, 2026-27 Minnesota Hunting & Trapping Regulations (pp. 19–21 fees, 58–60, 81–82, 94–95, 101, 105, 115)",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minn. R. 6232.2900 (bear licensing, preference drawing)",
+        "url": "https://www.revisor.mn.gov/rules/6232.2900/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minn. Stat. 97B.405 (bear license preference)",
+        "url": "https://www.revisor.mn.gov/statutes/cite/97B.405",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "mn-bear-bmu-27",
+    "state": "MN",
+    "speciesIds": [
+      "black-bear"
+    ],
+    "zoneLayer": "bear-permit-areas",
+    "zoneIds": [
+      "27"
+    ],
+    "huntCode": "27",
+    "pointPool": "bear",
+    "name": "Bear Permit Area 27 (quota)",
+    "nameZh": "黑熊 · 配额区 27 · 偏好抽签",
+    "weapon": "general",
+    "access": "draw",
+    "sexZh": "成年黑熊 1 只（任意性别，不得打幼熊）",
+    "seasonZh": "2026：9月1日–10月18日（诱饵 8月14日起）",
+    "quota": 450,
+    "draw": {
+      "year": 2025,
+      "applicants": 1600,
+      "tags": 375,
+      "drawn": 375,
+      "minPointsDrawn": 4,
+      "byPoints": [
+        {
+          "points": 0,
+          "applicants": 403,
+          "drawn": 0
+        },
+        {
+          "points": 1,
+          "applicants": 306,
+          "drawn": 0
+        },
+        {
+          "points": 2,
+          "applicants": 263,
+          "drawn": 0
+        },
+        {
+          "points": 3,
+          "applicants": 241,
+          "drawn": 0
+        },
+        {
+          "points": 4,
+          "applicants": 290,
+          "drawn": 278
+        },
+        {
+          "points": 5,
+          "applicants": 97,
+          "drawn": 97
+        }
+      ],
+      "preferenceShare": 1,
+      "order": "points-first",
+      "noteZh": "DNR《Status of Minnesota Black Bears, 2025》Table 5（2025 年抽签）：本区申请 1,600 人（第一、第二志愿合计，DNR 不分开列），名额 375 张（Table 2）。各偏好级（申请人数 / DNR 印的中签率）：第 1 级 403 人 / 0%，第 2 级 306 人 / 0%，第 3 级 263 人 / 0%，第 4 级 241 人 / 0%，第 5 级 290 人 / 96%，第 6 级及以上 97 人 / 100%。本站换算：积分 = 偏好级 − 1（DNR：偏好级 1 = “1st-year applicants”，即申请前 0 分），各档中签人数 = 申请人数 × 中签率（DNR 只印整数百分比，取整后合计 375 人，名额 375；组队可让名额略增，第二志愿也会占名额）。**最高一档**：DNR 把偏好级 6 及以上（申请前 5 分或更多，另含居民军人的“第一优先”：“Applicants with veterans preference are included in the 6+ category”）合成一档；本站的数据格式没有“N 分及以上”的写法，只能记成“5 分”这一档，所以 6 分及以上在模型里按 100% 算（偏好制下分越高越先抽，6+ 档里分最高的人先中，这样估计偏乐观的只是恰好 5 分的人）。最低要偏好级 5（申请前 4 分）才有机会（96%），偏好级 6+起 100%。抽签：纯偏好排队（Minn. R. 6232.2900：“Preference in the drawings will be given to applicants based upon … the number of times they have correctly applied for a license in a quota area in previous years but have not been selected”），同级再随机；居民和非居民在同一个抽签里，没有非居民上限。2026 年名额 450 张（比 2025 年多 75 张）；2026 年各级结果要等 2027 年 2 月的状况报告（DNR 抽签结果页在本站不抓取的路径下）。"
+    },
+    "harvest": {
+      "year": 2025,
+      "hunters": 375,
+      "harvest": 192,
+      "successRate": 0.51,
+      "noteZh": "DNR 2025 状况报告 Table 7：成功率 = 登记猎获 ÷ 售出执照（“registered harvest divided by the number of licenses sold”）。本区 2025 年抽签中签者买证 329 张 + 8 月剩余证 46 张 = 375 张（Table 3），登记猎获 192 只（Table 6），Table 7 印 51%。以前各年（Table 7）：2024 年 67%、2023 年 48%、2022 年 44%、2021 年 62%、2020 年 66%；2020–2024 年平均 57%。这里的“猎人数”是售出执照数，不是实际出猎人数。"
+    },
+    "quality": {
+      "score": 3,
+      "basisZh": "评分规则（明尼苏达黑熊通用）：DNR 黑熊状况报告 Table 6 各区登记猎获中公熊的比例，2023–2025 年三年合计（只算已知性别：公 ÷（公 + 母）），合计 ≥20 只才评分；≥72% =5，66–<72% =4，60–<66% =3，54–<60% =2，<54% =1（按明尼苏达自身分布定档：2023–2025 年配额区合计公熊约 63% =3 档，不能和别州按牙齿定龄算的成年公熊比例直接比较）。公熊体型明显大，比例高说明较易打到公熊；但比例也受秋季野生食物丰歉影响（DNR：“When natural foods are poor, reproductive females are far more likely to be shot than in average or good food years”，例如 2024 年配额区公熊只占 57%）和狩猎压力影响，只是粗略指标。DNR 不按区公布猎获年龄或体型。本条：27 区 2023–2025 年猎获公 328、母 182（公熊 64%）；各年：2023 年公 84、母 49；2024 年公 108、母 77；2025 年公 136、母 56。"
+    },
+    "notesZh": "本条：明尼苏达黑熊配额区（Bear Permit Area / BMU）27，持本区执照只能在本区打（“Hunters with licenses for Quota permit areas are allowed to hunt for bears only in the permit area listed on their license”）。2026 年名额 450 张（2025 年 375 张）。**申请**：每年 4 月开放；2026 年截止 5 月 1 日（星期五）。**2027 年**：DNR 季节日历写“05/7/27 Bear hunt lottery deadline”（= Minn. R. 6232.2900 的“the first Friday of May”），但 2026-27 规章书写“Application deadline for the 2027 season — May 1, 2027”（那天是星期六）——两份官方文件不一致，按 5 月 1 日前申请最保险。2027 年其他日期（DNR 季节日历）：中签者 8 月 1 日前买证，剩余证 8 月 4 日放出，诱饵 8 月 13 日起，狩猎季 9 月 1 日–10 月 17 日。申请代码 662，申请费 $4 + $1 手续费（DNR 网页：“The fee is $5”），网上另收便利费；可填第二志愿（第一志愿选 99 区时不行）。**非居民**：和居民同一个抽签、同样按偏好排队，没有非居民名额上限（规章书：“Residents and nonresidents can participate in a drawing for licenses within bear permit areas”），用外州驾照号或 DNR 号申请。2025 年本区猎人中非居民约 6%（Table 4；2018–2025 年 9%、11%、12%、12%、10%、13%、10%、6%）。**偏好（积分）**：每年有效申请但没中签加 1 级；领到配额区执照就清零（“Upon issuance of a quota area license, all accumulated preference is lost”）；中签（第一或第二志愿）但没买证，当年不加级；只想攒分可报 99 区（不参加抽签，“will gain one point for having applied”）；买无配额区执照不影响积分；规章没写停申会作废（DNR：偏好级 = 上次领证以来“submitted a valid but unsuccessful application”的年数）。组队最多 4 人、同一区，按组内最低偏好算，全组一起中或一起不中。居民现役军人和近 24 个月内退役者有“第一优先”（非居民没有）；州法另给退伍军人之家的居民保留 1 张（97B.405）。**中签后**：5 月中下旬通知，6 月 1 日–8 月 1 日买证；执照非居民 $230 + $1 手续费 = $231（居民 $45，13–17 岁 $6）。没卖完和剩余的证 8 月 5 日中午起先到先得（2026 年本区放出 75 张，全州 886 张；“They typically sell out in a matter of minutes”），不看积分，非居民也能买。**规则**：2026 年 9 月 1 日–10 月 18 日；每张执照 1 只成年熊（不得打幼熊），可用合法大型猎物枪械或弓（含十字弓）；诱饵 8 月 14 日起可设，每人最多 3 个登记诱饵点（公有地用诱饵桶（drum）只限居民）；猎获须验证、登记并交一颗牙齿样本；不准替别人打熊（no party hunting）。同一年可以再买一张无配额区执照（配额区、无配额区各 1 只）。",
+    "sources": [
+      {
+        "label": "MN DNR, Status of Minnesota Black Bears, 2025 (Final Report to Bear Committee, Feb. 20, 2026): Tables 1–7",
+        "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Status of Minnesota Black Bears, 2024 (Feb. 25, 2025): Tables 2–6",
+        "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends_2024.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Bear hunting (2026 permits by area, Aug. 5 surplus list, fees)",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/index.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, How to apply for a bear hunting license",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/apply.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, 2026 Bear Hunting Regulations",
+        "url": "https://files.dnr.state.mn.us/recreation/hunting/bear/bear-regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Hunting season dates (lottery deadlines 2026–2030)",
+        "url": "https://www.dnr.state.mn.us/hunting/seasons.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, 2026-27 Minnesota Hunting & Trapping Regulations (pp. 19–21 fees, 58–60, 81–82, 94–95, 101, 105, 115)",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minn. R. 6232.2900 (bear licensing, preference drawing)",
+        "url": "https://www.revisor.mn.gov/rules/6232.2900/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minn. Stat. 97B.405 (bear license preference)",
+        "url": "https://www.revisor.mn.gov/statutes/cite/97B.405",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "mn-bear-bmu-28",
+    "state": "MN",
+    "speciesIds": [
+      "black-bear"
+    ],
+    "zoneLayer": "bear-permit-areas",
+    "zoneIds": [
+      "28"
+    ],
+    "huntCode": "28",
+    "pointPool": "bear",
+    "name": "Bear Permit Area 28 (quota) – Leech Lake Reservation north",
+    "nameZh": "黑熊 · 配额区 28（Leech Lake Reservation 北部） · 偏好抽签",
+    "weapon": "general",
+    "access": "draw",
+    "sexZh": "成年黑熊 1 只（任意性别，不得打幼熊）",
+    "seasonZh": "2026：9月1日–10月18日（诱饵 8月14日起）",
+    "quota": 60,
+    "draw": {
+      "year": 2025,
+      "applicants": 308,
+      "tags": 60,
+      "drawn": 60,
+      "minPointsDrawn": 4,
+      "byPoints": [
+        {
+          "points": 0,
+          "applicants": 60,
+          "drawn": 0
+        },
+        {
+          "points": 1,
+          "applicants": 49,
+          "drawn": 0
+        },
+        {
+          "points": 2,
+          "applicants": 52,
+          "drawn": 0
+        },
+        {
+          "points": 3,
+          "applicants": 52,
+          "drawn": 0
+        },
+        {
+          "points": 4,
+          "applicants": 48,
+          "drawn": 13
+        },
+        {
+          "points": 5,
+          "applicants": 47,
+          "drawn": 47
+        }
+      ],
+      "preferenceShare": 1,
+      "order": "points-first",
+      "noteZh": "DNR《Status of Minnesota Black Bears, 2025》Table 5（2025 年抽签）：本区申请 308 人（第一、第二志愿合计，DNR 不分开列），名额 60 张（Table 2）。各偏好级（申请人数 / DNR 印的中签率）：第 1 级 60 人 / 0%，第 2 级 49 人 / 0%，第 3 级 52 人 / 0%，第 4 级 52 人 / 0%，第 5 级 48 人 / 27%，第 6 级及以上 47 人 / 100%。本站换算：积分 = 偏好级 − 1（DNR：偏好级 1 = “1st-year applicants”，即申请前 0 分），各档中签人数 = 申请人数 × 中签率（DNR 只印整数百分比，取整后合计 60 人，名额 60；组队可让名额略增，第二志愿也会占名额）。**最高一档**：DNR 把偏好级 6 及以上（申请前 5 分或更多，另含居民军人的“第一优先”：“Applicants with veterans preference are included in the 6+ category”）合成一档；本站的数据格式没有“N 分及以上”的写法，只能记成“5 分”这一档，所以 6 分及以上在模型里按 100% 算（偏好制下分越高越先抽，6+ 档里分最高的人先中，这样估计偏乐观的只是恰好 5 分的人）。最低要偏好级 5（申请前 4 分）才有机会（27%），偏好级 6+起 100%。抽签：纯偏好排队（Minn. R. 6232.2900：“Preference in the drawings will be given to applicants based upon … the number of times they have correctly applied for a license in a quota area in previous years but have not been selected”），同级再随机；居民和非居民在同一个抽签里，没有非居民上限。2026 年名额 60 张；2026 年各级结果要等 2027 年 2 月的状况报告（DNR 抽签结果页在本站不抓取的路径下）。"
+    },
+    "harvest": {
+      "year": 2025,
+      "hunters": 60,
+      "harvest": 33,
+      "successRate": 0.55,
+      "noteZh": "DNR 2025 状况报告 Table 7：成功率 = 登记猎获 ÷ 售出执照（“registered harvest divided by the number of licenses sold”）。本区 2025 年抽签中签者买证 55 张 + 8 月剩余证 5 张 = 60 张（Table 3），登记猎获 33 只（Table 6），Table 7 印 55%。以前各年（Table 7）：2024 年 73%、2023 年 46%、2022 年 53%、2021 年 57%、2020 年 63%；2020–2024 年平均 58%。这里的“猎人数”是售出执照数，不是实际出猎人数。"
+    },
+    "quality": {
+      "score": 5,
+      "basisZh": "评分规则（明尼苏达黑熊通用）：DNR 黑熊状况报告 Table 6 各区登记猎获中公熊的比例，2023–2025 年三年合计（只算已知性别：公 ÷（公 + 母）），合计 ≥20 只才评分；≥72% =5，66–<72% =4，60–<66% =3，54–<60% =2，<54% =1（按明尼苏达自身分布定档：2023–2025 年配额区合计公熊约 63% =3 档，不能和别州按牙齿定龄算的成年公熊比例直接比较）。公熊体型明显大，比例高说明较易打到公熊；但比例也受秋季野生食物丰歉影响（DNR：“When natural foods are poor, reproductive females are far more likely to be shot than in average or good food years”，例如 2024 年配额区公熊只占 57%）和狩猎压力影响，只是粗略指标。DNR 不按区公布猎获年龄或体型。本条：28 区 2023–2025 年猎获公 83、母 23（公熊 78%）；各年：2023 年公 24、母 5；2024 年公 31、母 13；2025 年公 28、母 5。"
+    },
+    "notesZh": "本条：明尼苏达黑熊配额区（Bear Permit Area / BMU）28（Leech Lake Reservation 北部），持本区执照只能在本区打（“Hunters with licenses for Quota permit areas are allowed to hunt for bears only in the permit area listed on their license”）。2026 年名额 60 张（2025 年 60 张）。28 区（北）和 47 区（南）合起来是 Leech Lake Reservation（DNR 报告：“BMUs 28 and 47 comprise the Leech Lake Reservation”，2016 年从原 26 区、44 区分出）。**申请**：每年 4 月开放；2026 年截止 5 月 1 日（星期五）。**2027 年**：DNR 季节日历写“05/7/27 Bear hunt lottery deadline”（= Minn. R. 6232.2900 的“the first Friday of May”），但 2026-27 规章书写“Application deadline for the 2027 season — May 1, 2027”（那天是星期六）——两份官方文件不一致，按 5 月 1 日前申请最保险。2027 年其他日期（DNR 季节日历）：中签者 8 月 1 日前买证，剩余证 8 月 4 日放出，诱饵 8 月 13 日起，狩猎季 9 月 1 日–10 月 17 日。申请代码 662，申请费 $4 + $1 手续费（DNR 网页：“The fee is $5”），网上另收便利费；可填第二志愿（第一志愿选 99 区时不行）。**非居民**：和居民同一个抽签、同样按偏好排队，没有非居民名额上限（规章书：“Residents and nonresidents can participate in a drawing for licenses within bear permit areas”），用外州驾照号或 DNR 号申请。2025 年本区猎人中非居民约 20%（Table 4；2018–2025 年 40%、17%、27%、32%、31%、29%、29%、20%）。**偏好（积分）**：每年有效申请但没中签加 1 级；领到配额区执照就清零（“Upon issuance of a quota area license, all accumulated preference is lost”）；中签（第一或第二志愿）但没买证，当年不加级；只想攒分可报 99 区（不参加抽签，“will gain one point for having applied”）；买无配额区执照不影响积分；规章没写停申会作废（DNR：偏好级 = 上次领证以来“submitted a valid but unsuccessful application”的年数）。组队最多 4 人、同一区，按组内最低偏好算，全组一起中或一起不中。居民现役军人和近 24 个月内退役者有“第一优先”（非居民没有）；州法另给退伍军人之家的居民保留 1 张（97B.405）。**中签后**：5 月中下旬通知，6 月 1 日–8 月 1 日买证；执照非居民 $230 + $1 手续费 = $231（居民 $45，13–17 岁 $6）。没卖完和剩余的证 8 月 5 日中午起先到先得（2026 年本区放出 7 张，全州 886 张；“They typically sell out in a matter of minutes”），不看积分，非居民也能买。**规则**：2026 年 9 月 1 日–10 月 18 日；每张执照 1 只成年熊（不得打幼熊），可用合法大型猎物枪械或弓（含十字弓）；诱饵 8 月 14 日起可设，每人最多 3 个登记诱饵点（公有地用诱饵桶（drum）只限居民）；猎获须验证、登记并交一颗牙齿样本；不准替别人打熊（no party hunting）。同一年可以再买一张无配额区执照（配额区、无配额区各 1 只）。",
+    "sources": [
+      {
+        "label": "MN DNR, Status of Minnesota Black Bears, 2025 (Final Report to Bear Committee, Feb. 20, 2026): Tables 1–7",
+        "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Status of Minnesota Black Bears, 2024 (Feb. 25, 2025): Tables 2–6",
+        "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends_2024.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Bear hunting (2026 permits by area, Aug. 5 surplus list, fees)",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/index.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, How to apply for a bear hunting license",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/apply.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, 2026 Bear Hunting Regulations",
+        "url": "https://files.dnr.state.mn.us/recreation/hunting/bear/bear-regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Hunting season dates (lottery deadlines 2026–2030)",
+        "url": "https://www.dnr.state.mn.us/hunting/seasons.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, 2026-27 Minnesota Hunting & Trapping Regulations (pp. 19–21 fees, 58–60, 81–82, 94–95, 101, 105, 115)",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minn. R. 6232.2900 (bear licensing, preference drawing)",
+        "url": "https://www.revisor.mn.gov/rules/6232.2900/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minn. Stat. 97B.405 (bear license preference)",
+        "url": "https://www.revisor.mn.gov/statutes/cite/97B.405",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "mn-bear-bmu-31",
+    "state": "MN",
+    "speciesIds": [
+      "black-bear"
+    ],
+    "zoneLayer": "bear-permit-areas",
+    "zoneIds": [
+      "31"
+    ],
+    "huntCode": "31",
+    "pointPool": "bear",
+    "name": "Bear Permit Area 31 (quota)",
+    "nameZh": "黑熊 · 配额区 31 · 偏好抽签",
+    "weapon": "general",
+    "access": "draw",
+    "sexZh": "成年黑熊 1 只（任意性别，不得打幼熊）",
+    "seasonZh": "2026：9月1日–10月18日（诱饵 8月14日起）",
+    "quota": 400,
+    "draw": {
+      "year": 2025,
+      "applicants": 2036,
+      "tags": 400,
+      "drawn": 399,
+      "minPointsDrawn": 3,
+      "byPoints": [
+        {
+          "points": 0,
+          "applicants": 523,
+          "drawn": 0
+        },
+        {
+          "points": 1,
+          "applicants": 410,
+          "drawn": 0
+        },
+        {
+          "points": 2,
+          "applicants": 372,
+          "drawn": 0
+        },
+        {
+          "points": 3,
+          "applicants": 420,
+          "drawn": 88
+        },
+        {
+          "points": 4,
+          "applicants": 274,
+          "drawn": 274
+        },
+        {
+          "points": 5,
+          "applicants": 37,
+          "drawn": 37
+        }
+      ],
+      "preferenceShare": 1,
+      "order": "points-first",
+      "noteZh": "DNR《Status of Minnesota Black Bears, 2025》Table 5（2025 年抽签）：本区申请 2,036 人（第一、第二志愿合计，DNR 不分开列），名额 400 张（Table 2）。各偏好级（申请人数 / DNR 印的中签率）：第 1 级 523 人 / 0%，第 2 级 410 人 / 0%，第 3 级 372 人 / 0%，第 4 级 420 人 / 21%，第 5 级 274 人 / 100%，第 6 级及以上 37 人 / 100%。本站换算：积分 = 偏好级 − 1（DNR：偏好级 1 = “1st-year applicants”，即申请前 0 分），各档中签人数 = 申请人数 × 中签率（DNR 只印整数百分比，取整后合计 399 人，名额 400；组队可让名额略增，第二志愿也会占名额）。**最高一档**：DNR 把偏好级 6 及以上（申请前 5 分或更多，另含居民军人的“第一优先”：“Applicants with veterans preference are included in the 6+ category”）合成一档；本站的数据格式没有“N 分及以上”的写法，只能记成“5 分”这一档，所以 6 分及以上在模型里按 100% 算（偏好制下分越高越先抽，6+ 档里分最高的人先中，这样估计偏乐观的只是恰好 5 分的人）。最低要偏好级 4（申请前 3 分）才有机会（21%），偏好级 5起 100%。抽签：纯偏好排队（Minn. R. 6232.2900：“Preference in the drawings will be given to applicants based upon … the number of times they have correctly applied for a license in a quota area in previous years but have not been selected”），同级再随机；居民和非居民在同一个抽签里，没有非居民上限。2026 年名额 400 张；2026 年各级结果要等 2027 年 2 月的状况报告（DNR 抽签结果页在本站不抓取的路径下）。"
+    },
+    "harvest": {
+      "year": 2025,
+      "hunters": 400,
+      "harvest": 212,
+      "successRate": 0.53,
+      "noteZh": "DNR 2025 状况报告 Table 7：成功率 = 登记猎获 ÷ 售出执照（“registered harvest divided by the number of licenses sold”）。本区 2025 年抽签中签者买证 346 张 + 8 月剩余证 54 张 = 400 张（Table 3），登记猎获 212 只（Table 6），Table 7 印 53%。以前各年（Table 7）：2024 年 62%、2023 年 35%、2022 年 35%、2021 年 59%、2020 年 65%；2020–2024 年平均 51%。这里的“猎人数”是售出执照数，不是实际出猎人数。"
+    },
+    "quality": {
+      "score": 3,
+      "basisZh": "评分规则（明尼苏达黑熊通用）：DNR 黑熊状况报告 Table 6 各区登记猎获中公熊的比例，2023–2025 年三年合计（只算已知性别：公 ÷（公 + 母）），合计 ≥20 只才评分；≥72% =5，66–<72% =4，60–<66% =3，54–<60% =2，<54% =1（按明尼苏达自身分布定档：2023–2025 年配额区合计公熊约 63% =3 档，不能和别州按牙齿定龄算的成年公熊比例直接比较）。公熊体型明显大，比例高说明较易打到公熊；但比例也受秋季野生食物丰歉影响（DNR：“When natural foods are poor, reproductive females are far more likely to be shot than in average or good food years”，例如 2024 年配额区公熊只占 57%）和狩猎压力影响，只是粗略指标。DNR 不按区公布猎获年龄或体型。本条：31 区 2023–2025 年猎获公 396、母 208（公熊 66%）；各年：2023 年公 107、母 36；2024 年公 151、母 98；2025 年公 138、母 74。"
+    },
+    "notesZh": "本条：明尼苏达黑熊配额区（Bear Permit Area / BMU）31，持本区执照只能在本区打（“Hunters with licenses for Quota permit areas are allowed to hunt for bears only in the permit area listed on their license”）。2026 年名额 400 张（2025 年 400 张）。**申请**：每年 4 月开放；2026 年截止 5 月 1 日（星期五）。**2027 年**：DNR 季节日历写“05/7/27 Bear hunt lottery deadline”（= Minn. R. 6232.2900 的“the first Friday of May”），但 2026-27 规章书写“Application deadline for the 2027 season — May 1, 2027”（那天是星期六）——两份官方文件不一致，按 5 月 1 日前申请最保险。2027 年其他日期（DNR 季节日历）：中签者 8 月 1 日前买证，剩余证 8 月 4 日放出，诱饵 8 月 13 日起，狩猎季 9 月 1 日–10 月 17 日。申请代码 662，申请费 $4 + $1 手续费（DNR 网页：“The fee is $5”），网上另收便利费；可填第二志愿（第一志愿选 99 区时不行）。**非居民**：和居民同一个抽签、同样按偏好排队，没有非居民名额上限（规章书：“Residents and nonresidents can participate in a drawing for licenses within bear permit areas”），用外州驾照号或 DNR 号申请。2025 年本区猎人中非居民约 21%（Table 4；2018–2025 年 20%、18%、26%、23%、21%、20%、20%、21%）。**偏好（积分）**：每年有效申请但没中签加 1 级；领到配额区执照就清零（“Upon issuance of a quota area license, all accumulated preference is lost”）；中签（第一或第二志愿）但没买证，当年不加级；只想攒分可报 99 区（不参加抽签，“will gain one point for having applied”）；买无配额区执照不影响积分；规章没写停申会作废（DNR：偏好级 = 上次领证以来“submitted a valid but unsuccessful application”的年数）。组队最多 4 人、同一区，按组内最低偏好算，全组一起中或一起不中。居民现役军人和近 24 个月内退役者有“第一优先”（非居民没有）；州法另给退伍军人之家的居民保留 1 张（97B.405）。**中签后**：5 月中下旬通知，6 月 1 日–8 月 1 日买证；执照非居民 $230 + $1 手续费 = $231（居民 $45，13–17 岁 $6）。没卖完和剩余的证 8 月 5 日中午起先到先得（2026 年本区放出 73 张，全州 886 张；“They typically sell out in a matter of minutes”），不看积分，非居民也能买。**规则**：2026 年 9 月 1 日–10 月 18 日；每张执照 1 只成年熊（不得打幼熊），可用合法大型猎物枪械或弓（含十字弓）；诱饵 8 月 14 日起可设，每人最多 3 个登记诱饵点（公有地用诱饵桶（drum）只限居民）；猎获须验证、登记并交一颗牙齿样本；不准替别人打熊（no party hunting）。同一年可以再买一张无配额区执照（配额区、无配额区各 1 只）。",
+    "sources": [
+      {
+        "label": "MN DNR, Status of Minnesota Black Bears, 2025 (Final Report to Bear Committee, Feb. 20, 2026): Tables 1–7",
+        "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Status of Minnesota Black Bears, 2024 (Feb. 25, 2025): Tables 2–6",
+        "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends_2024.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Bear hunting (2026 permits by area, Aug. 5 surplus list, fees)",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/index.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, How to apply for a bear hunting license",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/apply.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, 2026 Bear Hunting Regulations",
+        "url": "https://files.dnr.state.mn.us/recreation/hunting/bear/bear-regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Hunting season dates (lottery deadlines 2026–2030)",
+        "url": "https://www.dnr.state.mn.us/hunting/seasons.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, 2026-27 Minnesota Hunting & Trapping Regulations (pp. 19–21 fees, 58–60, 81–82, 94–95, 101, 105, 115)",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minn. R. 6232.2900 (bear licensing, preference drawing)",
+        "url": "https://www.revisor.mn.gov/rules/6232.2900/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minn. Stat. 97B.405 (bear license preference)",
+        "url": "https://www.revisor.mn.gov/statutes/cite/97B.405",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "mn-bear-bmu-41",
+    "state": "MN",
+    "speciesIds": [
+      "black-bear"
+    ],
+    "zoneLayer": "bear-permit-areas",
+    "zoneIds": [
+      "41"
+    ],
+    "huntCode": "41",
+    "pointPool": "bear",
+    "name": "Bear Permit Area 41 (quota)",
+    "nameZh": "黑熊 · 配额区 41 · 偏好抽签",
+    "weapon": "general",
+    "access": "draw",
+    "sexZh": "成年黑熊 1 只（任意性别，不得打幼熊）",
+    "seasonZh": "2026：9月1日–10月18日（诱饵 8月14日起）",
+    "quota": 250,
+    "draw": {
+      "year": 2025,
+      "applicants": 872,
+      "tags": 250,
+      "drawn": 235,
+      "minPointsDrawn": 2,
+      "byPoints": [
+        {
+          "points": 0,
+          "applicants": 258,
+          "drawn": 0
+        },
+        {
+          "points": 1,
+          "applicants": 225,
+          "drawn": 0
+        },
+        {
+          "points": 2,
+          "applicants": 195,
+          "drawn": 41
+        },
+        {
+          "points": 3,
+          "applicants": 162,
+          "drawn": 162
+        },
+        {
+          "points": 4,
+          "applicants": 19,
+          "drawn": 19
+        },
+        {
+          "points": 5,
+          "applicants": 13,
+          "drawn": 13
+        }
+      ],
+      "preferenceShare": 1,
+      "order": "points-first",
+      "noteZh": "DNR《Status of Minnesota Black Bears, 2025》Table 5（2025 年抽签）：本区申请 872 人（第一、第二志愿合计，DNR 不分开列），名额 250 张（Table 2）。各偏好级（申请人数 / DNR 印的中签率）：第 1 级 258 人 / 0%，第 2 级 225 人 / 0%，第 3 级 195 人 / 21%，第 4 级 162 人 / 100%，第 5 级 19 人 / 100%，第 6 级及以上 13 人 / 100%。本站换算：积分 = 偏好级 − 1（DNR：偏好级 1 = “1st-year applicants”，即申请前 0 分），各档中签人数 = 申请人数 × 中签率（DNR 只印整数百分比，取整后合计 235 人，名额 250；组队可让名额略增，第二志愿也会占名额）。**最高一档**：DNR 把偏好级 6 及以上（申请前 5 分或更多，另含居民军人的“第一优先”：“Applicants with veterans preference are included in the 6+ category”）合成一档；本站的数据格式没有“N 分及以上”的写法，只能记成“5 分”这一档，所以 6 分及以上在模型里按 100% 算（偏好制下分越高越先抽，6+ 档里分最高的人先中，这样估计偏乐观的只是恰好 5 分的人）。最低要偏好级 3（申请前 2 分）才有机会（21%），偏好级 4起 100%。抽签：纯偏好排队（Minn. R. 6232.2900：“Preference in the drawings will be given to applicants based upon … the number of times they have correctly applied for a license in a quota area in previous years but have not been selected”），同级再随机；居民和非居民在同一个抽签里，没有非居民上限。2026 年名额 250 张；2026 年各级结果要等 2027 年 2 月的状况报告（DNR 抽签结果页在本站不抓取的路径下）。"
+    },
+    "harvest": {
+      "year": 2025,
+      "hunters": 250,
+      "harvest": 99,
+      "successRate": 0.4,
+      "noteZh": "DNR 2025 状况报告 Table 7：成功率 = 登记猎获 ÷ 售出执照（“registered harvest divided by the number of licenses sold”）。本区 2025 年抽签中签者买证 223 张 + 8 月剩余证 27 张 = 250 张（Table 3），登记猎获 99 只（Table 6），Table 7 印 40%。以前各年（Table 7）：2024 年 59%、2023 年 29%、2022 年 29%、2021 年 43%、2020 年 63%；2020–2024 年平均 45%。这里的“猎人数”是售出执照数，不是实际出猎人数。"
+    },
+    "quality": {
+      "score": 3,
+      "basisZh": "评分规则（明尼苏达黑熊通用）：DNR 黑熊状况报告 Table 6 各区登记猎获中公熊的比例，2023–2025 年三年合计（只算已知性别：公 ÷（公 + 母）），合计 ≥20 只才评分；≥72% =5，66–<72% =4，60–<66% =3，54–<60% =2，<54% =1（按明尼苏达自身分布定档：2023–2025 年配额区合计公熊约 63% =3 档，不能和别州按牙齿定龄算的成年公熊比例直接比较）。公熊体型明显大，比例高说明较易打到公熊；但比例也受秋季野生食物丰歉影响（DNR：“When natural foods are poor, reproductive females are far more likely to be shot than in average or good food years”，例如 2024 年配额区公熊只占 57%）和狩猎压力影响，只是粗略指标。DNR 不按区公布猎获年龄或体型。本条：41 区 2023–2025 年猎获公 170、母 105（公熊 62%）；各年：2023 年公 36、母 22；2024 年公 69、母 49；2025 年公 65、母 34。"
+    },
+    "notesZh": "本条：明尼苏达黑熊配额区（Bear Permit Area / BMU）41，持本区执照只能在本区打（“Hunters with licenses for Quota permit areas are allowed to hunt for bears only in the permit area listed on their license”）。2026 年名额 250 张（2025 年 250 张）。**申请**：每年 4 月开放；2026 年截止 5 月 1 日（星期五）。**2027 年**：DNR 季节日历写“05/7/27 Bear hunt lottery deadline”（= Minn. R. 6232.2900 的“the first Friday of May”），但 2026-27 规章书写“Application deadline for the 2027 season — May 1, 2027”（那天是星期六）——两份官方文件不一致，按 5 月 1 日前申请最保险。2027 年其他日期（DNR 季节日历）：中签者 8 月 1 日前买证，剩余证 8 月 4 日放出，诱饵 8 月 13 日起，狩猎季 9 月 1 日–10 月 17 日。申请代码 662，申请费 $4 + $1 手续费（DNR 网页：“The fee is $5”），网上另收便利费；可填第二志愿（第一志愿选 99 区时不行）。**非居民**：和居民同一个抽签、同样按偏好排队，没有非居民名额上限（规章书：“Residents and nonresidents can participate in a drawing for licenses within bear permit areas”），用外州驾照号或 DNR 号申请。2025 年本区猎人中非居民约 10%（Table 4；2018–2025 年 10%、13%、9%、13%、9%、10%、8%、10%）。**偏好（积分）**：每年有效申请但没中签加 1 级；领到配额区执照就清零（“Upon issuance of a quota area license, all accumulated preference is lost”）；中签（第一或第二志愿）但没买证，当年不加级；只想攒分可报 99 区（不参加抽签，“will gain one point for having applied”）；买无配额区执照不影响积分；规章没写停申会作废（DNR：偏好级 = 上次领证以来“submitted a valid but unsuccessful application”的年数）。组队最多 4 人、同一区，按组内最低偏好算，全组一起中或一起不中。居民现役军人和近 24 个月内退役者有“第一优先”（非居民没有）；州法另给退伍军人之家的居民保留 1 张（97B.405）。**中签后**：5 月中下旬通知，6 月 1 日–8 月 1 日买证；执照非居民 $230 + $1 手续费 = $231（居民 $45，13–17 岁 $6）。没卖完和剩余的证 8 月 5 日中午起先到先得（2026 年本区放出 41 张，全州 886 张；“They typically sell out in a matter of minutes”），不看积分，非居民也能买。**规则**：2026 年 9 月 1 日–10 月 18 日；每张执照 1 只成年熊（不得打幼熊），可用合法大型猎物枪械或弓（含十字弓）；诱饵 8 月 14 日起可设，每人最多 3 个登记诱饵点（公有地用诱饵桶（drum）只限居民）；猎获须验证、登记并交一颗牙齿样本；不准替别人打熊（no party hunting）。同一年可以再买一张无配额区执照（配额区、无配额区各 1 只）。",
+    "sources": [
+      {
+        "label": "MN DNR, Status of Minnesota Black Bears, 2025 (Final Report to Bear Committee, Feb. 20, 2026): Tables 1–7",
+        "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Status of Minnesota Black Bears, 2024 (Feb. 25, 2025): Tables 2–6",
+        "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends_2024.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Bear hunting (2026 permits by area, Aug. 5 surplus list, fees)",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/index.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, How to apply for a bear hunting license",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/apply.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, 2026 Bear Hunting Regulations",
+        "url": "https://files.dnr.state.mn.us/recreation/hunting/bear/bear-regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Hunting season dates (lottery deadlines 2026–2030)",
+        "url": "https://www.dnr.state.mn.us/hunting/seasons.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, 2026-27 Minnesota Hunting & Trapping Regulations (pp. 19–21 fees, 58–60, 81–82, 94–95, 101, 105, 115)",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minn. R. 6232.2900 (bear licensing, preference drawing)",
+        "url": "https://www.revisor.mn.gov/rules/6232.2900/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minn. Stat. 97B.405 (bear license preference)",
+        "url": "https://www.revisor.mn.gov/statutes/cite/97B.405",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "mn-bear-bmu-45",
+    "state": "MN",
+    "speciesIds": [
+      "black-bear"
+    ],
+    "zoneLayer": "bear-permit-areas",
+    "zoneIds": [
+      "45"
+    ],
+    "huntCode": "45",
+    "pointPool": "bear",
+    "name": "Bear Permit Area 45 (quota)",
+    "nameZh": "黑熊 · 配额区 45 · 偏好抽签",
+    "weapon": "general",
+    "access": "draw",
+    "sexZh": "成年黑熊 1 只（任意性别，不得打幼熊）",
+    "seasonZh": "2026：9月1日–10月18日（诱饵 8月14日起）",
+    "quota": 700,
+    "draw": {
+      "year": 2025,
+      "applicants": 2482,
+      "tags": 500,
+      "drawn": 499,
+      "minPointsDrawn": 4,
+      "byPoints": [
+        {
+          "points": 0,
+          "applicants": 667,
+          "drawn": 0
+        },
+        {
+          "points": 1,
+          "applicants": 464,
+          "drawn": 0
+        },
+        {
+          "points": 2,
+          "applicants": 380,
+          "drawn": 0
+        },
+        {
+          "points": 3,
+          "applicants": 386,
+          "drawn": 0
+        },
+        {
+          "points": 4,
+          "applicants": 359,
+          "drawn": 273
+        },
+        {
+          "points": 5,
+          "applicants": 226,
+          "drawn": 226
+        }
+      ],
+      "preferenceShare": 1,
+      "order": "points-first",
+      "noteZh": "DNR《Status of Minnesota Black Bears, 2025》Table 5（2025 年抽签）：本区申请 2,482 人（第一、第二志愿合计，DNR 不分开列），名额 500 张（Table 2）。各偏好级（申请人数 / DNR 印的中签率）：第 1 级 667 人 / 0%，第 2 级 464 人 / 0%，第 3 级 380 人 / 0%，第 4 级 386 人 / 0%，第 5 级 359 人 / 76%，第 6 级及以上 226 人 / 100%。本站换算：积分 = 偏好级 − 1（DNR：偏好级 1 = “1st-year applicants”，即申请前 0 分），各档中签人数 = 申请人数 × 中签率（DNR 只印整数百分比，取整后合计 499 人，名额 500；组队可让名额略增，第二志愿也会占名额）。**最高一档**：DNR 把偏好级 6 及以上（申请前 5 分或更多，另含居民军人的“第一优先”：“Applicants with veterans preference are included in the 6+ category”）合成一档；本站的数据格式没有“N 分及以上”的写法，只能记成“5 分”这一档，所以 6 分及以上在模型里按 100% 算（偏好制下分越高越先抽，6+ 档里分最高的人先中，这样估计偏乐观的只是恰好 5 分的人）。最低要偏好级 5（申请前 4 分）才有机会（76%），偏好级 6+起 100%。抽签：纯偏好排队（Minn. R. 6232.2900：“Preference in the drawings will be given to applicants based upon … the number of times they have correctly applied for a license in a quota area in previous years but have not been selected”），同级再随机；居民和非居民在同一个抽签里，没有非居民上限。2026 年名额 700 张（比 2025 年多 200 张）；2026 年各级结果要等 2027 年 2 月的状况报告（DNR 抽签结果页在本站不抓取的路径下）。"
+    },
+    "harvest": {
+      "year": 2025,
+      "hunters": 500,
+      "harvest": 187,
+      "successRate": 0.37,
+      "noteZh": "DNR 2025 状况报告 Table 7：成功率 = 登记猎获 ÷ 售出执照（“registered harvest divided by the number of licenses sold”）。本区 2025 年抽签中签者买证 434 张 + 8 月剩余证 66 张 = 500 张（Table 3），登记猎获 187 只（Table 6），Table 7 印 37%。以前各年（Table 7）：2024 年 57%、2023 年 25%、2022 年 48%、2021 年 54%、2020 年 42%；2020–2024 年平均 45%。这里的“猎人数”是售出执照数，不是实际出猎人数。"
+    },
+    "quality": {
+      "score": 2,
+      "basisZh": "评分规则（明尼苏达黑熊通用）：DNR 黑熊状况报告 Table 6 各区登记猎获中公熊的比例，2023–2025 年三年合计（只算已知性别：公 ÷（公 + 母）），合计 ≥20 只才评分；≥72% =5，66–<72% =4，60–<66% =3，54–<60% =2，<54% =1（按明尼苏达自身分布定档：2023–2025 年配额区合计公熊约 63% =3 档，不能和别州按牙齿定龄算的成年公熊比例直接比较）。公熊体型明显大，比例高说明较易打到公熊；但比例也受秋季野生食物丰歉影响（DNR：“When natural foods are poor, reproductive females are far more likely to be shot than in average or good food years”，例如 2024 年配额区公熊只占 57%）和狩猎压力影响，只是粗略指标。DNR 不按区公布猎获年龄或体型。本条：45 区 2023–2025 年猎获公 273、母 203（公熊 57%）；各年：2023 年公 61、母 29；2024 年公 104、母 95；2025 年公 108、母 79。"
+    },
+    "notesZh": "本条：明尼苏达黑熊配额区（Bear Permit Area / BMU）45，持本区执照只能在本区打（“Hunters with licenses for Quota permit areas are allowed to hunt for bears only in the permit area listed on their license”）。2026 年名额 700 张（2025 年 500 张）。**申请**：每年 4 月开放；2026 年截止 5 月 1 日（星期五）。**2027 年**：DNR 季节日历写“05/7/27 Bear hunt lottery deadline”（= Minn. R. 6232.2900 的“the first Friday of May”），但 2026-27 规章书写“Application deadline for the 2027 season — May 1, 2027”（那天是星期六）——两份官方文件不一致，按 5 月 1 日前申请最保险。2027 年其他日期（DNR 季节日历）：中签者 8 月 1 日前买证，剩余证 8 月 4 日放出，诱饵 8 月 13 日起，狩猎季 9 月 1 日–10 月 17 日。申请代码 662，申请费 $4 + $1 手续费（DNR 网页：“The fee is $5”），网上另收便利费；可填第二志愿（第一志愿选 99 区时不行）。**非居民**：和居民同一个抽签、同样按偏好排队，没有非居民名额上限（规章书：“Residents and nonresidents can participate in a drawing for licenses within bear permit areas”），用外州驾照号或 DNR 号申请。2025 年本区猎人中非居民约 3%（Table 4；2018–2025 年 1%、2%、2%、3%、1%、3%、9%、3%）。**偏好（积分）**：每年有效申请但没中签加 1 级；领到配额区执照就清零（“Upon issuance of a quota area license, all accumulated preference is lost”）；中签（第一或第二志愿）但没买证，当年不加级；只想攒分可报 99 区（不参加抽签，“will gain one point for having applied”）；买无配额区执照不影响积分；规章没写停申会作废（DNR：偏好级 = 上次领证以来“submitted a valid but unsuccessful application”的年数）。组队最多 4 人、同一区，按组内最低偏好算，全组一起中或一起不中。居民现役军人和近 24 个月内退役者有“第一优先”（非居民没有）；州法另给退伍军人之家的居民保留 1 张（97B.405）。**中签后**：5 月中下旬通知，6 月 1 日–8 月 1 日买证；执照非居民 $230 + $1 手续费 = $231（居民 $45，13–17 岁 $6）。没卖完和剩余的证 8 月 5 日中午起先到先得（2026 年本区放出 99 张，全州 886 张；“They typically sell out in a matter of minutes”），不看积分，非居民也能买。**规则**：2026 年 9 月 1 日–10 月 18 日；每张执照 1 只成年熊（不得打幼熊），可用合法大型猎物枪械或弓（含十字弓）；诱饵 8 月 14 日起可设，每人最多 3 个登记诱饵点（公有地用诱饵桶（drum）只限居民）；猎获须验证、登记并交一颗牙齿样本；不准替别人打熊（no party hunting）。同一年可以再买一张无配额区执照（配额区、无配额区各 1 只）。",
+    "sources": [
+      {
+        "label": "MN DNR, Status of Minnesota Black Bears, 2025 (Final Report to Bear Committee, Feb. 20, 2026): Tables 1–7",
+        "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Status of Minnesota Black Bears, 2024 (Feb. 25, 2025): Tables 2–6",
+        "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends_2024.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Bear hunting (2026 permits by area, Aug. 5 surplus list, fees)",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/index.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, How to apply for a bear hunting license",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/apply.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, 2026 Bear Hunting Regulations",
+        "url": "https://files.dnr.state.mn.us/recreation/hunting/bear/bear-regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Hunting season dates (lottery deadlines 2026–2030)",
+        "url": "https://www.dnr.state.mn.us/hunting/seasons.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, 2026-27 Minnesota Hunting & Trapping Regulations (pp. 19–21 fees, 58–60, 81–82, 94–95, 101, 105, 115)",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minn. R. 6232.2900 (bear licensing, preference drawing)",
+        "url": "https://www.revisor.mn.gov/rules/6232.2900/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minn. Stat. 97B.405 (bear license preference)",
+        "url": "https://www.revisor.mn.gov/statutes/cite/97B.405",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "mn-bear-bmu-46",
+    "state": "MN",
+    "speciesIds": [
+      "black-bear"
+    ],
+    "zoneLayer": "bear-permit-areas",
+    "zoneIds": [
+      "46"
+    ],
+    "huntCode": "46",
+    "pointPool": "bear",
+    "name": "Bear Permit Area 46 (quota)",
+    "nameZh": "黑熊 · 配额区 46 · 偏好抽签",
+    "weapon": "general",
+    "access": "draw",
+    "sexZh": "成年黑熊 1 只（任意性别，不得打幼熊）",
+    "seasonZh": "2026：9月1日–10月18日（诱饵 8月14日起）",
+    "quota": 950,
+    "draw": {
+      "year": 2025,
+      "applicants": 3629,
+      "tags": 750,
+      "drawn": 751,
+      "minPointsDrawn": 4,
+      "byPoints": [
+        {
+          "points": 0,
+          "applicants": 1008,
+          "drawn": 0
+        },
+        {
+          "points": 1,
+          "applicants": 709,
+          "drawn": 0
+        },
+        {
+          "points": 2,
+          "applicants": 574,
+          "drawn": 0
+        },
+        {
+          "points": 3,
+          "applicants": 557,
+          "drawn": 0
+        },
+        {
+          "points": 4,
+          "applicants": 503,
+          "drawn": 473
+        },
+        {
+          "points": 5,
+          "applicants": 278,
+          "drawn": 278
+        }
+      ],
+      "preferenceShare": 1,
+      "order": "points-first",
+      "noteZh": "DNR《Status of Minnesota Black Bears, 2025》Table 5（2025 年抽签）：本区申请 3,629 人（第一、第二志愿合计，DNR 不分开列），名额 750 张（Table 2）。各偏好级（申请人数 / DNR 印的中签率）：第 1 级 1,008 人 / 0%，第 2 级 709 人 / 0%，第 3 级 574 人 / 0%，第 4 级 557 人 / 0%，第 5 级 503 人 / 94%，第 6 级及以上 278 人 / 100%。本站换算：积分 = 偏好级 − 1（DNR：偏好级 1 = “1st-year applicants”，即申请前 0 分），各档中签人数 = 申请人数 × 中签率（DNR 只印整数百分比，取整后合计 751 人，名额 750；组队可让名额略增，第二志愿也会占名额）。**最高一档**：DNR 把偏好级 6 及以上（申请前 5 分或更多，另含居民军人的“第一优先”：“Applicants with veterans preference are included in the 6+ category”）合成一档；本站的数据格式没有“N 分及以上”的写法，只能记成“5 分”这一档，所以 6 分及以上在模型里按 100% 算（偏好制下分越高越先抽，6+ 档里分最高的人先中，这样估计偏乐观的只是恰好 5 分的人）。最低要偏好级 5（申请前 4 分）才有机会（94%），偏好级 6+起 100%。抽签：纯偏好排队（Minn. R. 6232.2900：“Preference in the drawings will be given to applicants based upon … the number of times they have correctly applied for a license in a quota area in previous years but have not been selected”），同级再随机；居民和非居民在同一个抽签里，没有非居民上限。2026 年名额 950 张（比 2025 年多 200 张）；2026 年各级结果要等 2027 年 2 月的状况报告（DNR 抽签结果页在本站不抓取的路径下）。"
+    },
+    "harvest": {
+      "year": 2025,
+      "hunters": 750,
+      "harvest": 350,
+      "successRate": 0.47,
+      "noteZh": "DNR 2025 状况报告 Table 7：成功率 = 登记猎获 ÷ 售出执照（“registered harvest divided by the number of licenses sold”）。本区 2025 年抽签中签者买证 656 张 + 8 月剩余证 94 张 = 750 张（Table 3），登记猎获 350 只（Table 6），Table 7 印 47%。以前各年（Table 7）：2024 年 60%、2023 年 30%、2022 年 46%、2021 年 50%、2020 年 58%；2020–2024 年平均 49%。这里的“猎人数”是售出执照数，不是实际出猎人数。"
+    },
+    "quality": {
+      "score": 3,
+      "basisZh": "评分规则（明尼苏达黑熊通用）：DNR 黑熊状况报告 Table 6 各区登记猎获中公熊的比例，2023–2025 年三年合计（只算已知性别：公 ÷（公 + 母）），合计 ≥20 只才评分；≥72% =5，66–<72% =4，60–<66% =3，54–<60% =2，<54% =1（按明尼苏达自身分布定档：2023–2025 年配额区合计公熊约 63% =3 档，不能和别州按牙齿定龄算的成年公熊比例直接比较）。公熊体型明显大，比例高说明较易打到公熊；但比例也受秋季野生食物丰歉影响（DNR：“When natural foods are poor, reproductive females are far more likely to be shot than in average or good food years”，例如 2024 年配额区公熊只占 57%）和狩猎压力影响，只是粗略指标。DNR 不按区公布猎获年龄或体型。本条：46 区 2023–2025 年猎获公 555、母 338（公熊 62%）；各年：2023 年公 126、母 58；2024 年公 193、母 166；2025 年公 236、母 114。"
+    },
+    "notesZh": "本条：明尼苏达黑熊配额区（Bear Permit Area / BMU）46，持本区执照只能在本区打（“Hunters with licenses for Quota permit areas are allowed to hunt for bears only in the permit area listed on their license”）。2026 年名额 950 张（2025 年 750 张）。2026 年 46 区在 White Earth Reservation 西侧的一块划入无配额区（DNR 熊页面）。**申请**：每年 4 月开放；2026 年截止 5 月 1 日（星期五）。**2027 年**：DNR 季节日历写“05/7/27 Bear hunt lottery deadline”（= Minn. R. 6232.2900 的“the first Friday of May”），但 2026-27 规章书写“Application deadline for the 2027 season — May 1, 2027”（那天是星期六）——两份官方文件不一致，按 5 月 1 日前申请最保险。2027 年其他日期（DNR 季节日历）：中签者 8 月 1 日前买证，剩余证 8 月 4 日放出，诱饵 8 月 13 日起，狩猎季 9 月 1 日–10 月 17 日。申请代码 662，申请费 $4 + $1 手续费（DNR 网页：“The fee is $5”），网上另收便利费；可填第二志愿（第一志愿选 99 区时不行）。**非居民**：和居民同一个抽签、同样按偏好排队，没有非居民名额上限（规章书：“Residents and nonresidents can participate in a drawing for licenses within bear permit areas”），用外州驾照号或 DNR 号申请。2025 年本区猎人中非居民约 7%（Table 4；2018–2025 年 5%、7%、8%、7%、7%、9%、9%、7%）。**偏好（积分）**：每年有效申请但没中签加 1 级；领到配额区执照就清零（“Upon issuance of a quota area license, all accumulated preference is lost”）；中签（第一或第二志愿）但没买证，当年不加级；只想攒分可报 99 区（不参加抽签，“will gain one point for having applied”）；买无配额区执照不影响积分；规章没写停申会作废（DNR：偏好级 = 上次领证以来“submitted a valid but unsuccessful application”的年数）。组队最多 4 人、同一区，按组内最低偏好算，全组一起中或一起不中。居民现役军人和近 24 个月内退役者有“第一优先”（非居民没有）；州法另给退伍军人之家的居民保留 1 张（97B.405）。**中签后**：5 月中下旬通知，6 月 1 日–8 月 1 日买证；执照非居民 $230 + $1 手续费 = $231（居民 $45，13–17 岁 $6）。没卖完和剩余的证 8 月 5 日中午起先到先得（2026 年本区放出 148 张，全州 886 张；“They typically sell out in a matter of minutes”），不看积分，非居民也能买。**规则**：2026 年 9 月 1 日–10 月 18 日；每张执照 1 只成年熊（不得打幼熊），可用合法大型猎物枪械或弓（含十字弓）；诱饵 8 月 14 日起可设，每人最多 3 个登记诱饵点（公有地用诱饵桶（drum）只限居民）；猎获须验证、登记并交一颗牙齿样本；不准替别人打熊（no party hunting）。同一年可以再买一张无配额区执照（配额区、无配额区各 1 只）。",
+    "sources": [
+      {
+        "label": "MN DNR, Status of Minnesota Black Bears, 2025 (Final Report to Bear Committee, Feb. 20, 2026): Tables 1–7",
+        "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Status of Minnesota Black Bears, 2024 (Feb. 25, 2025): Tables 2–6",
+        "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends_2024.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Bear hunting (2026 permits by area, Aug. 5 surplus list, fees)",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/index.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, How to apply for a bear hunting license",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/apply.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, 2026 Bear Hunting Regulations",
+        "url": "https://files.dnr.state.mn.us/recreation/hunting/bear/bear-regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Hunting season dates (lottery deadlines 2026–2030)",
+        "url": "https://www.dnr.state.mn.us/hunting/seasons.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, 2026-27 Minnesota Hunting & Trapping Regulations (pp. 19–21 fees, 58–60, 81–82, 94–95, 101, 105, 115)",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minn. R. 6232.2900 (bear licensing, preference drawing)",
+        "url": "https://www.revisor.mn.gov/rules/6232.2900/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minn. Stat. 97B.405 (bear license preference)",
+        "url": "https://www.revisor.mn.gov/statutes/cite/97B.405",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "mn-bear-bmu-47",
+    "state": "MN",
+    "speciesIds": [
+      "black-bear"
+    ],
+    "zoneLayer": "bear-permit-areas",
+    "zoneIds": [
+      "47"
+    ],
+    "huntCode": "47",
+    "pointPool": "bear",
+    "name": "Bear Permit Area 47 (quota) – Leech Lake Reservation south",
+    "nameZh": "黑熊 · 配额区 47（Leech Lake Reservation 南部） · 偏好抽签",
+    "weapon": "general",
+    "access": "draw",
+    "sexZh": "成年黑熊 1 只（任意性别，不得打幼熊）",
+    "seasonZh": "2026：9月1日–10月18日（诱饵 8月14日起）",
+    "quota": 40,
+    "draw": {
+      "year": 2025,
+      "applicants": 243,
+      "tags": 40,
+      "drawn": 40,
+      "minPointsDrawn": 4,
+      "byPoints": [
+        {
+          "points": 0,
+          "applicants": 61,
+          "drawn": 0
+        },
+        {
+          "points": 1,
+          "applicants": 45,
+          "drawn": 0
+        },
+        {
+          "points": 2,
+          "applicants": 33,
+          "drawn": 0
+        },
+        {
+          "points": 3,
+          "applicants": 30,
+          "drawn": 0
+        },
+        {
+          "points": 4,
+          "applicants": 39,
+          "drawn": 5
+        },
+        {
+          "points": 5,
+          "applicants": 35,
+          "drawn": 35
+        }
+      ],
+      "preferenceShare": 1,
+      "order": "points-first",
+      "noteZh": "DNR《Status of Minnesota Black Bears, 2025》Table 5（2025 年抽签）：本区申请 243 人（第一、第二志愿合计，DNR 不分开列），名额 40 张（Table 2）。各偏好级（申请人数 / DNR 印的中签率）：第 1 级 61 人 / 0%，第 2 级 45 人 / 0%，第 3 级 33 人 / 0%，第 4 级 30 人 / 0%，第 5 级 39 人 / 13%，第 6 级及以上 35 人 / 100%。本站换算：积分 = 偏好级 − 1（DNR：偏好级 1 = “1st-year applicants”，即申请前 0 分），各档中签人数 = 申请人数 × 中签率（DNR 只印整数百分比，取整后合计 40 人，名额 40；组队可让名额略增，第二志愿也会占名额）。**最高一档**：DNR 把偏好级 6 及以上（申请前 5 分或更多，另含居民军人的“第一优先”：“Applicants with veterans preference are included in the 6+ category”）合成一档；本站的数据格式没有“N 分及以上”的写法，只能记成“5 分”这一档，所以 6 分及以上在模型里按 100% 算（偏好制下分越高越先抽，6+ 档里分最高的人先中，这样估计偏乐观的只是恰好 5 分的人）。最低要偏好级 5（申请前 4 分）才有机会（13%），偏好级 6+起 100%。抽签：纯偏好排队（Minn. R. 6232.2900：“Preference in the drawings will be given to applicants based upon … the number of times they have correctly applied for a license in a quota area in previous years but have not been selected”），同级再随机；居民和非居民在同一个抽签里，没有非居民上限。2026 年名额 40 张；2026 年各级结果要等 2027 年 2 月的状况报告（DNR 抽签结果页在本站不抓取的路径下）。"
+    },
+    "harvest": {
+      "year": 2025,
+      "hunters": 40,
+      "harvest": 25,
+      "successRate": 0.63,
+      "noteZh": "DNR 2025 状况报告 Table 7：成功率 = 登记猎获 ÷ 售出执照（“registered harvest divided by the number of licenses sold”）。本区 2025 年抽签中签者买证 35 张 + 8 月剩余证 5 张 = 40 张（Table 3），登记猎获 25 只（Table 6），Table 7 印 63%。以前各年（Table 7）：2024 年 68%、2023 年 54%、2022 年 40%、2021 年 50%、2020 年 43%；2020–2024 年平均 51%。这里的“猎人数”是售出执照数，不是实际出猎人数。"
+    },
+    "quality": {
+      "score": 3,
+      "basisZh": "评分规则（明尼苏达黑熊通用）：DNR 黑熊状况报告 Table 6 各区登记猎获中公熊的比例，2023–2025 年三年合计（只算已知性别：公 ÷（公 + 母）），合计 ≥20 只才评分；≥72% =5，66–<72% =4，60–<66% =3，54–<60% =2，<54% =1（按明尼苏达自身分布定档：2023–2025 年配额区合计公熊约 63% =3 档，不能和别州按牙齿定龄算的成年公熊比例直接比较）。公熊体型明显大，比例高说明较易打到公熊；但比例也受秋季野生食物丰歉影响（DNR：“When natural foods are poor, reproductive females are far more likely to be shot than in average or good food years”，例如 2024 年配额区公熊只占 57%）和狩猎压力影响，只是粗略指标。DNR 不按区公布猎获年龄或体型。本条：47 区 2023–2025 年猎获公 45、母 29（公熊 61%）；各年：2023 年公 14、母 8；2024 年公 16、母 11；2025 年公 15、母 10。"
+    },
+    "notesZh": "本条：明尼苏达黑熊配额区（Bear Permit Area / BMU）47（Leech Lake Reservation 南部），持本区执照只能在本区打（“Hunters with licenses for Quota permit areas are allowed to hunt for bears only in the permit area listed on their license”）。2026 年名额 40 张（2025 年 40 张）。47 区（南）和 28 区（北）合起来是 Leech Lake Reservation（DNR 报告：“BMUs 28 and 47 comprise the Leech Lake Reservation”，2016 年从原 44 区分出）。**申请**：每年 4 月开放；2026 年截止 5 月 1 日（星期五）。**2027 年**：DNR 季节日历写“05/7/27 Bear hunt lottery deadline”（= Minn. R. 6232.2900 的“the first Friday of May”），但 2026-27 规章书写“Application deadline for the 2027 season — May 1, 2027”（那天是星期六）——两份官方文件不一致，按 5 月 1 日前申请最保险。2027 年其他日期（DNR 季节日历）：中签者 8 月 1 日前买证，剩余证 8 月 4 日放出，诱饵 8 月 13 日起，狩猎季 9 月 1 日–10 月 17 日。申请代码 662，申请费 $4 + $1 手续费（DNR 网页：“The fee is $5”），网上另收便利费；可填第二志愿（第一志愿选 99 区时不行）。**非居民**：和居民同一个抽签、同样按偏好排队，没有非居民名额上限（规章书：“Residents and nonresidents can participate in a drawing for licenses within bear permit areas”），用外州驾照号或 DNR 号申请。2025 年本区猎人中非居民约 12%（Table 4；2018–2025 年 37%、10%、7%、17%、17%、17%、30%、12%）。**偏好（积分）**：每年有效申请但没中签加 1 级；领到配额区执照就清零（“Upon issuance of a quota area license, all accumulated preference is lost”）；中签（第一或第二志愿）但没买证，当年不加级；只想攒分可报 99 区（不参加抽签，“will gain one point for having applied”）；买无配额区执照不影响积分；规章没写停申会作废（DNR：偏好级 = 上次领证以来“submitted a valid but unsuccessful application”的年数）。组队最多 4 人、同一区，按组内最低偏好算，全组一起中或一起不中。居民现役军人和近 24 个月内退役者有“第一优先”（非居民没有）；州法另给退伍军人之家的居民保留 1 张（97B.405）。**中签后**：5 月中下旬通知，6 月 1 日–8 月 1 日买证；执照非居民 $230 + $1 手续费 = $231（居民 $45，13–17 岁 $6）。没卖完和剩余的证 8 月 5 日中午起先到先得（2026 年本区放出 3 张，全州 886 张；“They typically sell out in a matter of minutes”），不看积分，非居民也能买。**规则**：2026 年 9 月 1 日–10 月 18 日；每张执照 1 只成年熊（不得打幼熊），可用合法大型猎物枪械或弓（含十字弓）；诱饵 8 月 14 日起可设，每人最多 3 个登记诱饵点（公有地用诱饵桶（drum）只限居民）；猎获须验证、登记并交一颗牙齿样本；不准替别人打熊（no party hunting）。同一年可以再买一张无配额区执照（配额区、无配额区各 1 只）。",
+    "sources": [
+      {
+        "label": "MN DNR, Status of Minnesota Black Bears, 2025 (Final Report to Bear Committee, Feb. 20, 2026): Tables 1–7",
+        "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Status of Minnesota Black Bears, 2024 (Feb. 25, 2025): Tables 2–6",
+        "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends_2024.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Bear hunting (2026 permits by area, Aug. 5 surplus list, fees)",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/index.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, How to apply for a bear hunting license",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/apply.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, 2026 Bear Hunting Regulations",
+        "url": "https://files.dnr.state.mn.us/recreation/hunting/bear/bear-regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Hunting season dates (lottery deadlines 2026–2030)",
+        "url": "https://www.dnr.state.mn.us/hunting/seasons.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, 2026-27 Minnesota Hunting & Trapping Regulations (pp. 19–21 fees, 58–60, 81–82, 94–95, 101, 105, 115)",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minn. R. 6232.2900 (bear licensing, preference drawing)",
+        "url": "https://www.revisor.mn.gov/rules/6232.2900/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minn. Stat. 97B.405 (bear license preference)",
+        "url": "https://www.revisor.mn.gov/statutes/cite/97B.405",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "mn-bear-bmu-51",
+    "state": "MN",
+    "speciesIds": [
+      "black-bear"
+    ],
+    "zoneLayer": "bear-permit-areas",
+    "zoneIds": [
+      "51"
+    ],
+    "huntCode": "51",
+    "pointPool": "bear",
+    "name": "Bear Permit Area 51 (quota)",
+    "nameZh": "黑熊 · 配额区 51 · 偏好抽签",
+    "weapon": "general",
+    "access": "draw",
+    "sexZh": "成年黑熊 1 只（任意性别，不得打幼熊）",
+    "seasonZh": "2026：9月1日–10月18日（诱饵 8月14日起）",
+    "quota": 1500,
+    "draw": {
+      "year": 2025,
+      "applicants": 4891,
+      "tags": 1250,
+      "drawn": 1246,
+      "minPointsDrawn": 2,
+      "byPoints": [
+        {
+          "points": 0,
+          "applicants": 1646,
+          "drawn": 0
+        },
+        {
+          "points": 1,
+          "applicants": 1187,
+          "drawn": 0
+        },
+        {
+          "points": 2,
+          "applicants": 1028,
+          "drawn": 216
+        },
+        {
+          "points": 3,
+          "applicants": 872,
+          "drawn": 872
+        },
+        {
+          "points": 4,
+          "applicants": 84,
+          "drawn": 84
+        },
+        {
+          "points": 5,
+          "applicants": 74,
+          "drawn": 74
+        }
+      ],
+      "preferenceShare": 1,
+      "order": "points-first",
+      "noteZh": "DNR《Status of Minnesota Black Bears, 2025》Table 5（2025 年抽签）：本区申请 4,891 人（第一、第二志愿合计，DNR 不分开列），名额 1,250 张（Table 2）。各偏好级（申请人数 / DNR 印的中签率）：第 1 级 1,646 人 / 0%，第 2 级 1,187 人 / 0%，第 3 级 1,028 人 / 21%，第 4 级 872 人 / 100%，第 5 级 84 人 / 100%，第 6 级及以上 74 人 / 100%。本站换算：积分 = 偏好级 − 1（DNR：偏好级 1 = “1st-year applicants”，即申请前 0 分），各档中签人数 = 申请人数 × 中签率（DNR 只印整数百分比，取整后合计 1,246 人，名额 1,250；组队可让名额略增，第二志愿也会占名额）。**最高一档**：DNR 把偏好级 6 及以上（申请前 5 分或更多，另含居民军人的“第一优先”：“Applicants with veterans preference are included in the 6+ category”）合成一档；本站的数据格式没有“N 分及以上”的写法，只能记成“5 分”这一档，所以 6 分及以上在模型里按 100% 算（偏好制下分越高越先抽，6+ 档里分最高的人先中，这样估计偏乐观的只是恰好 5 分的人）。最低要偏好级 3（申请前 2 分）才有机会（21%），偏好级 4起 100%。抽签：纯偏好排队（Minn. R. 6232.2900：“Preference in the drawings will be given to applicants based upon … the number of times they have correctly applied for a license in a quota area in previous years but have not been selected”），同级再随机；居民和非居民在同一个抽签里，没有非居民上限。2026 年名额 1,500 张（比 2025 年多 250 张）；2026 年各级结果要等 2027 年 2 月的状况报告（DNR 抽签结果页在本站不抓取的路径下）。"
+    },
+    "harvest": {
+      "year": 2025,
+      "hunters": 1250,
+      "harvest": 436,
+      "successRate": 0.35,
+      "noteZh": "DNR 2025 状况报告 Table 7：成功率 = 登记猎获 ÷ 售出执照（“registered harvest divided by the number of licenses sold”）。本区 2025 年抽签中签者买证 1,026 张 + 8 月剩余证 224 张 = 1,250 张（Table 3），登记猎获 436 只（Table 6），Table 7 印 35%。以前各年（Table 7）：2024 年 54%、2023 年 24%、2022 年 33%、2021 年 47%、2020 年 58%；2020–2024 年平均 43%。这里的“猎人数”是售出执照数，不是实际出猎人数。"
+    },
+    "quality": {
+      "score": 3,
+      "basisZh": "评分规则（明尼苏达黑熊通用）：DNR 黑熊状况报告 Table 6 各区登记猎获中公熊的比例，2023–2025 年三年合计（只算已知性别：公 ÷（公 + 母）），合计 ≥20 只才评分；≥72% =5，66–<72% =4，60–<66% =3，54–<60% =2，<54% =1（按明尼苏达自身分布定档：2023–2025 年配额区合计公熊约 63% =3 档，不能和别州按牙齿定龄算的成年公熊比例直接比较）。公熊体型明显大，比例高说明较易打到公熊；但比例也受秋季野生食物丰歉影响（DNR：“When natural foods are poor, reproductive females are far more likely to be shot than in average or good food years”，例如 2024 年配额区公熊只占 57%）和狩猎压力影响，只是粗略指标。DNR 不按区公布猎获年龄或体型。本条：51 区 2023–2025 年猎获公 892、母 526（公熊 63%）；各年：2023 年公 220、母 93；2024 年公 376、母 293；2025 年公 296、母 140。"
+    },
+    "notesZh": "本条：明尼苏达黑熊配额区（Bear Permit Area / BMU）51，持本区执照只能在本区打（“Hunters with licenses for Quota permit areas are allowed to hunt for bears only in the permit area listed on their license”）。2026 年名额 1,500 张（2025 年 1,250 张）。**申请**：每年 4 月开放；2026 年截止 5 月 1 日（星期五）。**2027 年**：DNR 季节日历写“05/7/27 Bear hunt lottery deadline”（= Minn. R. 6232.2900 的“the first Friday of May”），但 2026-27 规章书写“Application deadline for the 2027 season — May 1, 2027”（那天是星期六）——两份官方文件不一致，按 5 月 1 日前申请最保险。2027 年其他日期（DNR 季节日历）：中签者 8 月 1 日前买证，剩余证 8 月 4 日放出，诱饵 8 月 13 日起，狩猎季 9 月 1 日–10 月 17 日。申请代码 662，申请费 $4 + $1 手续费（DNR 网页：“The fee is $5”），网上另收便利费；可填第二志愿（第一志愿选 99 区时不行）。**非居民**：和居民同一个抽签、同样按偏好排队，没有非居民名额上限（规章书：“Residents and nonresidents can participate in a drawing for licenses within bear permit areas”），用外州驾照号或 DNR 号申请。2025 年本区猎人中非居民约 7%（Table 4；2018–2025 年 5%、7%、7%、7%、7%、7%、7%、7%）。**偏好（积分）**：每年有效申请但没中签加 1 级；领到配额区执照就清零（“Upon issuance of a quota area license, all accumulated preference is lost”）；中签（第一或第二志愿）但没买证，当年不加级；只想攒分可报 99 区（不参加抽签，“will gain one point for having applied”）；买无配额区执照不影响积分；规章没写停申会作废（DNR：偏好级 = 上次领证以来“submitted a valid but unsuccessful application”的年数）。组队最多 4 人、同一区，按组内最低偏好算，全组一起中或一起不中。居民现役军人和近 24 个月内退役者有“第一优先”（非居民没有）；州法另给退伍军人之家的居民保留 1 张（97B.405）。**中签后**：5 月中下旬通知，6 月 1 日–8 月 1 日买证；执照非居民 $230 + $1 手续费 = $231（居民 $45，13–17 岁 $6）。没卖完和剩余的证 8 月 5 日中午起先到先得（2026 年本区放出 274 张，全州 886 张；“They typically sell out in a matter of minutes”），不看积分，非居民也能买。**规则**：2026 年 9 月 1 日–10 月 18 日；每张执照 1 只成年熊（不得打幼熊），可用合法大型猎物枪械或弓（含十字弓）；诱饵 8 月 14 日起可设，每人最多 3 个登记诱饵点（公有地用诱饵桶（drum）只限居民）；猎获须验证、登记并交一颗牙齿样本；不准替别人打熊（no party hunting）。同一年可以再买一张无配额区执照（配额区、无配额区各 1 只）。",
+    "sources": [
+      {
+        "label": "MN DNR, Status of Minnesota Black Bears, 2025 (Final Report to Bear Committee, Feb. 20, 2026): Tables 1–7",
+        "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Status of Minnesota Black Bears, 2024 (Feb. 25, 2025): Tables 2–6",
+        "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends_2024.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Bear hunting (2026 permits by area, Aug. 5 surplus list, fees)",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/index.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, How to apply for a bear hunting license",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/apply.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, 2026 Bear Hunting Regulations",
+        "url": "https://files.dnr.state.mn.us/recreation/hunting/bear/bear-regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Hunting season dates (lottery deadlines 2026–2030)",
+        "url": "https://www.dnr.state.mn.us/hunting/seasons.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, 2026-27 Minnesota Hunting & Trapping Regulations (pp. 19–21 fees, 58–60, 81–82, 94–95, 101, 105, 115)",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minn. R. 6232.2900 (bear licensing, preference drawing)",
+        "url": "https://www.revisor.mn.gov/rules/6232.2900/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minn. Stat. 97B.405 (bear license preference)",
+        "url": "https://www.revisor.mn.gov/statutes/cite/97B.405",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "mn-bear-bmu-53",
+    "state": "MN",
+    "speciesIds": [
+      "black-bear"
+    ],
+    "zoneLayer": "bear-permit-areas",
+    "zoneIds": [
+      "53"
+    ],
+    "huntCode": "53",
+    "pointPool": "bear",
+    "name": "Bear Permit Area 53 (quota) – Fond du Lac Reservation",
+    "nameZh": "黑熊 · 配额区 53（Fond du Lac Reservation） · 偏好抽签",
+    "weapon": "general",
+    "access": "draw",
+    "sexZh": "成年黑熊 1 只（任意性别，不得打幼熊）",
+    "seasonZh": "2026：9月1日–10月18日（诱饵 8月14日起）",
+    "quota": 20,
+    "draw": {
+      "year": 2025,
+      "applicants": 59,
+      "tags": 20,
+      "drawn": 20,
+      "minPointsDrawn": 2,
+      "byPoints": [
+        {
+          "points": 0,
+          "applicants": 20,
+          "drawn": 0
+        },
+        {
+          "points": 1,
+          "applicants": 13,
+          "drawn": 0
+        },
+        {
+          "points": 2,
+          "applicants": 8,
+          "drawn": 2
+        },
+        {
+          "points": 3,
+          "applicants": 11,
+          "drawn": 11
+        },
+        {
+          "points": 4,
+          "applicants": 3,
+          "drawn": 3
+        },
+        {
+          "points": 5,
+          "applicants": 4,
+          "drawn": 4
+        }
+      ],
+      "preferenceShare": 1,
+      "order": "points-first",
+      "noteZh": "DNR《Status of Minnesota Black Bears, 2025》Table 5（2025 年抽签）：本区申请 59 人（第一、第二志愿合计，DNR 不分开列），名额 20 张（Table 2）。各偏好级（申请人数 / DNR 印的中签率）：第 1 级 20 人 / 0%，第 2 级 13 人 / 0%，第 3 级 8 人 / 25%，第 4 级 11 人 / 100%，第 5 级 3 人 / 100%，第 6 级及以上 4 人 / 100%。本站换算：积分 = 偏好级 − 1（DNR：偏好级 1 = “1st-year applicants”，即申请前 0 分），各档中签人数 = 申请人数 × 中签率（DNR 只印整数百分比，取整后合计 20 人，名额 20；组队可让名额略增，第二志愿也会占名额）。**最高一档**：DNR 把偏好级 6 及以上（申请前 5 分或更多，另含居民军人的“第一优先”：“Applicants with veterans preference are included in the 6+ category”）合成一档；本站的数据格式没有“N 分及以上”的写法，只能记成“5 分”这一档，所以 6 分及以上在模型里按 100% 算（偏好制下分越高越先抽，6+ 档里分最高的人先中，这样估计偏乐观的只是恰好 5 分的人）。最低要偏好级 3（申请前 2 分）才有机会（25%），偏好级 4起 100%。抽签：纯偏好排队（Minn. R. 6232.2900：“Preference in the drawings will be given to applicants based upon … the number of times they have correctly applied for a license in a quota area in previous years but have not been selected”），同级再随机；居民和非居民在同一个抽签里，没有非居民上限。2026 年名额 20 张；2026 年各级结果要等 2027 年 2 月的状况报告（DNR 抽签结果页在本站不抓取的路径下）。"
+    },
+    "harvest": {
+      "year": 2025,
+      "hunters": 20,
+      "harvest": 10,
+      "successRate": 0.5,
+      "noteZh": "Table 7 没有本区；本站计算：2025 年买证 16 张 + 剩余证 4 张 = 20 张（Table 3），登记猎获 10 只（Table 6）→ 50%（DNR 的算法：登记猎获 ÷ 售出执照）。"
+    },
+    "quality": {
+      "score": 2,
+      "basisZh": "评分规则（明尼苏达黑熊通用）：DNR 黑熊状况报告 Table 6 各区登记猎获中公熊的比例，2023–2025 年三年合计（只算已知性别：公 ÷（公 + 母）），合计 ≥20 只才评分；≥72% =5，66–<72% =4，60–<66% =3，54–<60% =2，<54% =1（按明尼苏达自身分布定档：2023–2025 年配额区合计公熊约 63% =3 档，不能和别州按牙齿定龄算的成年公熊比例直接比较）。公熊体型明显大，比例高说明较易打到公熊；但比例也受秋季野生食物丰歉影响（DNR：“When natural foods are poor, reproductive females are far more likely to be shot than in average or good food years”，例如 2024 年配额区公熊只占 57%）和狩猎压力影响，只是粗略指标。DNR 不按区公布猎获年龄或体型。本条：53 区 2023–2025 年猎获公 13、母 10（公熊 57%）；各年：2024 年公 7、母 6；2025 年公 6、母 4。"
+    },
+    "notesZh": "本条：明尼苏达黑熊配额区（Bear Permit Area / BMU）53（Fond du Lac Reservation），持本区执照只能在本区打（“Hunters with licenses for Quota permit areas are allowed to hunt for bears only in the permit area listed on their license”）。2026 年名额 20 张（2025 年 20 张）。53 区 2024 年新设，范围就是 Fond du Lac Reservation（DNR 报告：“aligns with the reservation boundaries of the Fond du Lac Band of Lake Superior Chippewa”）；Table 7 没有本区的成功率，下面的成功率是本站用 Table 3 售证数和 Table 6 猎获数算的。**申请**：每年 4 月开放；2026 年截止 5 月 1 日（星期五）。**2027 年**：DNR 季节日历写“05/7/27 Bear hunt lottery deadline”（= Minn. R. 6232.2900 的“the first Friday of May”），但 2026-27 规章书写“Application deadline for the 2027 season — May 1, 2027”（那天是星期六）——两份官方文件不一致，按 5 月 1 日前申请最保险。2027 年其他日期（DNR 季节日历）：中签者 8 月 1 日前买证，剩余证 8 月 4 日放出，诱饵 8 月 13 日起，狩猎季 9 月 1 日–10 月 17 日。申请代码 662，申请费 $4 + $1 手续费（DNR 网页：“The fee is $5”），网上另收便利费；可填第二志愿（第一志愿选 99 区时不行）。**非居民**：和居民同一个抽签、同样按偏好排队，没有非居民名额上限（规章书：“Residents and nonresidents can participate in a drawing for licenses within bear permit areas”），用外州驾照号或 DNR 号申请。2025 年本区猎人中非居民约 5%（Table 4；2024–2025 年 10%、5%）。**偏好（积分）**：每年有效申请但没中签加 1 级；领到配额区执照就清零（“Upon issuance of a quota area license, all accumulated preference is lost”）；中签（第一或第二志愿）但没买证，当年不加级；只想攒分可报 99 区（不参加抽签，“will gain one point for having applied”）；买无配额区执照不影响积分；规章没写停申会作废（DNR：偏好级 = 上次领证以来“submitted a valid but unsuccessful application”的年数）。组队最多 4 人、同一区，按组内最低偏好算，全组一起中或一起不中。居民现役军人和近 24 个月内退役者有“第一优先”（非居民没有）；州法另给退伍军人之家的居民保留 1 张（97B.405）。**中签后**：5 月中下旬通知，6 月 1 日–8 月 1 日买证；执照非居民 $230 + $1 手续费 = $231（居民 $45，13–17 岁 $6）。没卖完和剩余的证 8 月 5 日中午起先到先得（2026 年本区放出 2 张，全州 886 张；“They typically sell out in a matter of minutes”），不看积分，非居民也能买。**规则**：2026 年 9 月 1 日–10 月 18 日；每张执照 1 只成年熊（不得打幼熊），可用合法大型猎物枪械或弓（含十字弓）；诱饵 8 月 14 日起可设，每人最多 3 个登记诱饵点（公有地用诱饵桶（drum）只限居民）；猎获须验证、登记并交一颗牙齿样本；不准替别人打熊（no party hunting）。同一年可以再买一张无配额区执照（配额区、无配额区各 1 只）。",
+    "sources": [
+      {
+        "label": "MN DNR, Status of Minnesota Black Bears, 2025 (Final Report to Bear Committee, Feb. 20, 2026): Tables 1–7",
+        "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Status of Minnesota Black Bears, 2024 (Feb. 25, 2025): Tables 2–6",
+        "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends_2024.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Bear hunting (2026 permits by area, Aug. 5 surplus list, fees)",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/index.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, How to apply for a bear hunting license",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/apply.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, 2026 Bear Hunting Regulations",
+        "url": "https://files.dnr.state.mn.us/recreation/hunting/bear/bear-regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Hunting season dates (lottery deadlines 2026–2030)",
+        "url": "https://www.dnr.state.mn.us/hunting/seasons.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, 2026-27 Minnesota Hunting & Trapping Regulations (pp. 19–21 fees, 58–60, 81–82, 94–95, 101, 105, 115)",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minn. R. 6232.2900 (bear licensing, preference drawing)",
+        "url": "https://www.revisor.mn.gov/rules/6232.2900/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minn. Stat. 97B.405 (bear license preference)",
+        "url": "https://www.revisor.mn.gov/statutes/cite/97B.405",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  },
+  {
+    "id": "mn-bear-no-quota",
+    "state": "MN",
+    "speciesIds": [
+      "black-bear"
+    ],
+    "zoneLayer": "bear-permit-areas",
+    "zoneIds": [
+      "no-quota"
+    ],
+    "name": "Bear No-Quota Area",
+    "nameZh": "黑熊 · 无配额区（不限量，随时买证）",
+    "weapon": "general",
+    "access": "otc",
+    "sexZh": "成年黑熊 1 只（任意性别，不得打幼熊）",
+    "seasonZh": "2026：9月1日–10月18日（诱饵 8月14日起）",
+    "harvest": {
+      "year": 2025,
+      "hunters": 4723,
+      "harvest": 792,
+      "successRate": 0.17,
+      "noteZh": "DNR 2025 状况报告：无配额区售出执照 4,723 张（Table 1，历史最多），登记猎获 792 只（Table 6，公 584、母 208），Table 7 成功率 17%（登记猎获 ÷ 售出执照）。以前各年：2024 年 27%、2023 年 12%、2022 年 17%、2021 年 22%、2020 年 24%；2020–2024 年平均 20%。无配额区内 DNR 分三块统计（Table 7、Table 4）：11 区 23%（非居民猎人 29%）；52 区 14%（非居民猎人 7%）；东南角（area 60）另算。“猎人数”是售出执照数，不是实际出猎人数。"
+    },
+    "quality": {
+      "score": 4,
+      "basisZh": "评分规则（明尼苏达黑熊通用）：DNR 黑熊状况报告 Table 6 各区登记猎获中公熊的比例，2023–2025 年三年合计（只算已知性别：公 ÷（公 + 母）），合计 ≥20 只才评分；≥72% =5，66–<72% =4，60–<66% =3，54–<60% =2，<54% =1（按明尼苏达自身分布定档：2023–2025 年配额区合计公熊约 63% =3 档，不能和别州按牙齿定龄算的成年公熊比例直接比较）。公熊体型明显大，比例高说明较易打到公熊；但比例也受秋季野生食物丰歉影响（DNR：“When natural foods are poor, reproductive females are far more likely to be shot than in average or good food years”，例如 2024 年配额区公熊只占 57%）和狩猎压力影响，只是粗略指标。DNR 不按区公布猎获年龄或体型。本条：无配额区 2023–2025 年猎获公 1,470、母 747（公熊 66%）；各年：2023 年公 274、母 127；2024 年公 612、母 412；2025 年公 584、母 208。"
+    },
+    "publicLandZh": "几乎全是私人土地（DNR：“The no-quota area is almost all private land”），要先找好地方、取得土地主许可再买证",
+    "notesZh": "本条：明尼苏达配额区以外的“无配额区”（No-Quota Area），执照不限量、不用申请或抽签（“An unlimited number of permits are available for purchase over-the counter”），整个狩猎季都能买；只在无配额区有效（“No-Quota Area licenses are only valid in the No-Quota Area!”），买证时要报打算去的登记块（= 鹿许可区 DPA），猎获也按 DPA 登记。**非居民**：可以买，同样的执照，$230 + $1 手续费 = $231（居民 $45）；年龄 10 岁以上，1979 年以后出生的 12 岁以上要有猎人安全证。买无配额区执照不影响配额区抽签的积分；同一年可以同时持有一张配额区执照和一张无配额区执照（各打 1 只）。范围变化：2020–2024 年的 451 区 2025 年起并入无配额区；2026 年 12 区沿 Red Lake Reservation 西侧、46 区在 White Earth Reservation 西侧的各一块划入无配额区（DNR 熊页面）。无配额区成功率远低于配额区（2025 年 17% 对配额区 46%），DNR 报告说无配额区猎人数 2025 年再创新高。**规则**：2026 年 9 月 1 日–10 月 18 日；每张执照 1 只成年熊（不得打幼熊），可用合法大型猎物枪械或弓（含十字弓）；诱饵 8 月 14 日起可设，每人最多 3 个登记诱饵点（公有地用诱饵桶（drum）只限居民）；猎获须验证、登记并交一颗牙齿样本；不准替别人打熊（no party hunting）。",
+    "sources": [
+      {
+        "label": "MN DNR, Status of Minnesota Black Bears, 2025 (Final Report to Bear Committee, Feb. 20, 2026): Tables 1–7",
+        "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, Bear hunting (2026 permits by area, Aug. 5 surplus list, fees)",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/index.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, How to apply for a bear hunting license",
+        "url": "https://www.dnr.state.mn.us/hunting/bear/apply.html",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, 2026 Bear Hunting Regulations",
+        "url": "https://files.dnr.state.mn.us/recreation/hunting/bear/bear-regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "MN DNR, 2026-27 Minnesota Hunting & Trapping Regulations (pp. 19–21 fees, 58–60, 81–82, 94–95, 101, 105, 115)",
+        "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "label": "Minn. R. 6232.2900 (bear licensing, preference drawing)",
+        "url": "https://www.revisor.mn.gov/rules/6232.2900/",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "verifiedAt": "2026-12-19"
+  }
+]

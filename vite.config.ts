@@ -87,17 +87,35 @@ function huntIndex(): Plugin {
 
 /**
  * `virtual:state-index` → default StateSummary[]: what pages need before a state's files load (names, map view, deadlines,
- * one-line species summaries). Full state.json / species*.json files are lazy-loaded per state.
+ * species status/access). `virtual:state-summaries` → { [state]: { [speciesId]: summaryZh } }, a separate lazy chunk.
+ * Full state.json / species*.json files are lazy-loaded per state.
  */
 function stateIndex(): Plugin {
   const id = 'virtual:state-index';
   const resolved = '\0' + id;
+  const sumId = 'virtual:state-summaries';
+  const sumResolved = '\0' + sumId;
   const dir = resolve(import.meta.dirname, 'src/data/states');
   const isStateFile = (f: string) => /\/states\/[a-z]{2}\/(state|species[^/]*)\.json$/.test(f);
   return {
     name: 'state-index',
-    resolveId: (x) => (x === id ? resolved : undefined),
+    resolveId: (x) => (x === id ? resolved : x === sumId ? sumResolved : undefined),
     load(x) {
+      if (x === sumResolved) {
+        // Species summaries are the bulk of the index; only the species page needs them before a state loads, so they get their own lazy chunk.
+        const sums: Record<string, Record<string, string>> = {};
+        for (const st of readdirSync(dir).sort()) {
+          const sdir = join(dir, st);
+          if (!/^[a-z]{2}$/.test(st) || !existsSync(join(sdir, 'state.json'))) continue;
+          const m: Record<string, string> = (sums[st.toUpperCase()] = {});
+          for (const f of readdirSync(sdir).filter((f) => /^species.*\.json$/.test(f)).sort()) {
+            const path = join(sdir, f);
+            this.addWatchFile(path);
+            for (const r of JSON.parse(readFileSync(path, 'utf8'))) m[r.speciesId] = r.summaryZh;
+          }
+        }
+        return `export default ${JSON.stringify(sums)};`;
+      }
       if (x !== resolved) return;
       const out: unknown[] = [];
       for (const st of readdirSync(dir).sort()) {
@@ -111,7 +129,7 @@ function stateIndex(): Plugin {
           const path = join(sdir, f);
           this.addWatchFile(path);
           for (const x of JSON.parse(readFileSync(path, 'utf8')))
-            species.push({ speciesId: x.speciesId, status: x.status, access: x.access, summaryZh: x.summaryZh, zoneLayer: x.zoneLayer, residentOnly: x.residentOnly });
+            species.push({ speciesId: x.speciesId, status: x.status, access: x.access, zoneLayer: x.zoneLayer, residentOnly: x.residentOnly });
         }
         const { code, nameZh, nameEn, agency, licenseYear, center, zoom, mapNoteZh, deadlines } = s;
         out.push({ code, nameZh, nameEn, agency, licenseYear, center, zoom, mapNoteZh, deadlines, species });
@@ -121,8 +139,10 @@ function stateIndex(): Plugin {
     configureServer(server) {
       const onChange = (file: string) => {
         if (!isStateFile(file)) return;
-        const mod = server.moduleGraph.getModuleById(resolved);
-        if (mod) server.moduleGraph.invalidateModule(mod);
+        for (const r of [resolved, sumResolved]) {
+          const mod = server.moduleGraph.getModuleById(r);
+          if (mod) server.moduleGraph.invalidateModule(mod);
+        }
         server.ws.send({ type: 'full-reload' });
       };
       server.watcher.on('add', onChange);
