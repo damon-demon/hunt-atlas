@@ -1,0 +1,1036 @@
+{
+  "mapNoteZh": "佛蒙特州共 7 个地图层，没有从 PDF 地图或图片描图。边界数据来源：佛蒙特州自然资源局（Vermont Agency of Natural Resources，ANR）的开放 GIS 数据——野生动物管理单元（WMU A—Q，其中 D、E、F、J 各分两个子单元：D1/D2、E1/E2、F1/F2、J1/J2）、水禽狩猎区（Lake Champlain、Interior、Connecticut River 三区）、扩大射箭区（Expanded Archery Zones，8 处）和佛蒙特鱼类和野生动物局（Vermont Fish and Wildlife Department）管理的 105 处野生动物管理区（WMA，取自 ANR 州有土地数据集“ANR Land Dataset (Unit)”）；美国地质调查局（USGS）PAD-US 4.1 的 Green Mountain 国家森林联邦土地（不含林内私有地）；美国鱼类及野生动物管理局（USFWS）2026—2027 年狩猎单元图层里 Missisquoi 国家野生动物保护区（可打猎的单元合并成一块）和 Silvio O. Conte 国家鱼类和野生动物保护区在佛蒙特的三个可打猎单元（Nulhegan Basin、West River、Putney）；美国人口普查局 TIGER/Line 2025 县界（14 个县，含 Champlain 湖水域）。ANR 的 Connecticut River 水禽区图层还画进了新罕布什尔州一侧，本图只画佛蒙特境内部分；这一区的水禽季节和规则按新罕布什尔州的 Inland Zone 规则公布，Connecticut River 河面属新罕布什尔州，没有画。WMA 包括 ANR 持有保护地役权（easement）的私有土地：按 ANR 地块记录，约 4,900 英亩只允许有限的公众进入、约 140 英亩不允许公众进入（主要在 Les Newell、Kibling Hill、East Hill、South Bay 等 WMA），现场以标示为准。佛蒙特鱼类和野生动物局的网站不允许本站爬虫访问，所以没有用它的 WMA 地图和 WMU 边界说明；规则手册里的 WMU 地图只读了文字标注。没有画：州禁猎区（State Game Refuges）和受控狩猎区、州立森林和州立公园、镇界（各镇规则按所在 WMU 或县使用）、Connecticut River 河面。手册没有 CWD 管理区。公共土地之间可能重叠。各边界只供规划参考，现场以标示为准；ANR 说明数据可能有误差，使用者须自行判断用途（扩大射箭区图层“按原样”提供，只供参考和规划）；USFWS 说明狩猎单元图层只供参考，不是法律测量。数据来源：Vermont Agency of Natural Resources（VT ANR）；ANR 的数据使用说明随数据一起发布在 geo/vt/metadata/。为了加载快做了简化：只删减多余的点，相邻分区共用的边界简化后仍重合，边界最多偏离约 16 米；很小的岛和地块会被省略。",
+  "center": [
+    43.87,
+    -72.45
+  ],
+  "zoom": 7,
+  "layers": [
+    {
+      "layer": "counties",
+      "nameZh": "县界（14 个县）",
+      "file": "counties.geojson",
+      "source": {
+        "label": "U.S. Census Bureau, TIGER/Line 2025 counties (tl_2025_us_county; Vermont, STATEFP 50)",
+        "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUNTY/tl_2025_us_county.zip",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "Vermont Fish and Wildlife Department, 2027 Vermont Hunting & Trapping Guide (full PDF on eRegulations: WMU rules for deer, turkey, small game and lynx; state WMA rules; Green Mountain National Forest)",
+          "url": "https://www.eregulations.com/assets/docs/guides/27VTHD_LR.pdf",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "addison",
+          "name": "Addison County"
+        },
+        {
+          "zoneId": "bennington",
+          "name": "Bennington County"
+        },
+        {
+          "zoneId": "caledonia",
+          "name": "Caledonia County"
+        },
+        {
+          "zoneId": "chittenden",
+          "name": "Chittenden County"
+        },
+        {
+          "zoneId": "essex",
+          "name": "Essex County"
+        },
+        {
+          "zoneId": "franklin",
+          "name": "Franklin County"
+        },
+        {
+          "zoneId": "grand-isle",
+          "name": "Grand Isle County"
+        },
+        {
+          "zoneId": "lamoille",
+          "name": "Lamoille County"
+        },
+        {
+          "zoneId": "orange",
+          "name": "Orange County"
+        },
+        {
+          "zoneId": "orleans",
+          "name": "Orleans County"
+        },
+        {
+          "zoneId": "rutland",
+          "name": "Rutland County"
+        },
+        {
+          "zoneId": "washington",
+          "name": "Washington County"
+        },
+        {
+          "zoneId": "windham",
+          "name": "Windham County"
+        },
+        {
+          "zoneId": "windsor",
+          "name": "Windsor County"
+        }
+      ]
+    },
+    {
+      "layer": "wmus",
+      "nameZh": "野生动物管理单元（WMU A—Q，D、E、F、J 各分两个子单元：鹿、火鸡、熊、驼鹿和小型猎物的季节和许可按单元）",
+      "file": "wmus.geojson",
+      "source": {
+        "label": "Vermont Agency of Natural Resources (VT ANR) Open Data, \"Wildlife Management Units\" (Vermont Fish and Wildlife Department's wildlife management units, field BOUNDARY A-Q with subunits D1/D2, E1/E2, F1/F2, J1/J2)",
+        "url": "https://anrmaps.vermont.gov/arcgis/rest/services/Open_Data/OPENDATA_ANR_BOUNDARIES_SP_NOCACHE_v2/MapServer/164",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"Wildlife Management Units\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=5c9be3e39d9945a0bf1d58e1e812a554",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Vermont Fish and Wildlife Department, 2027 Vermont Hunting & Trapping Guide (eRegulations), Deer Hunting (legal buck by WMU; antlerless permits by WMU; expanded archery season \"in designated areas\")",
+          "url": "https://www.eregulations.com/vermont/hunting/deer-hunting",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Vermont Fish and Wildlife Department, 2027 Vermont Hunting & Trapping Guide (eRegulations), 2027 Quick Reference Guide (fall turkey seasons by WMU; hare and rabbit \"WMUs D and E remain open through March 31\")",
+          "url": "https://www.eregulations.com/vermont/hunting/2027-quick-reference-guide",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Vermont Fish and Wildlife Department, 2027 Vermont Hunting & Trapping Guide (eRegulations), Turkey Hunting (fall seasons by WMU)",
+          "url": "https://www.eregulations.com/vermont/hunting/turkey-hunting",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Vermont Fish and Wildlife Department, 2027 Vermont Hunting & Trapping Guide (eRegulations), Moose Hunting",
+          "url": "https://www.eregulations.com/vermont/hunting/moose-hunting",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Vermont Fish and Wildlife Department, 2027 Vermont Hunting & Trapping Guide (full PDF on eRegulations: WMU rules for deer, turkey, small game and lynx; state WMA rules; Green Mountain National Forest)",
+          "url": "https://www.eregulations.com/assets/docs/guides/27VTHD_LR.pdf",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "a",
+          "name": "WMU A"
+        },
+        {
+          "zoneId": "b",
+          "name": "WMU B"
+        },
+        {
+          "zoneId": "c",
+          "name": "WMU C"
+        },
+        {
+          "zoneId": "d1",
+          "name": "WMU D1 (WMU D)"
+        },
+        {
+          "zoneId": "d2",
+          "name": "WMU D2 (WMU D)"
+        },
+        {
+          "zoneId": "e1",
+          "name": "WMU E1 (WMU E)"
+        },
+        {
+          "zoneId": "e2",
+          "name": "WMU E2 (WMU E)"
+        },
+        {
+          "zoneId": "f1",
+          "name": "WMU F1 (WMU F)"
+        },
+        {
+          "zoneId": "f2",
+          "name": "WMU F2 (WMU F)"
+        },
+        {
+          "zoneId": "g",
+          "name": "WMU G"
+        },
+        {
+          "zoneId": "h",
+          "name": "WMU H"
+        },
+        {
+          "zoneId": "i",
+          "name": "WMU I"
+        },
+        {
+          "zoneId": "j1",
+          "name": "WMU J1 (WMU J)"
+        },
+        {
+          "zoneId": "j2",
+          "name": "WMU J2 (WMU J)"
+        },
+        {
+          "zoneId": "k",
+          "name": "WMU K"
+        },
+        {
+          "zoneId": "l",
+          "name": "WMU L"
+        },
+        {
+          "zoneId": "m",
+          "name": "WMU M"
+        },
+        {
+          "zoneId": "n",
+          "name": "WMU N"
+        },
+        {
+          "zoneId": "o",
+          "name": "WMU O"
+        },
+        {
+          "zoneId": "p",
+          "name": "WMU P"
+        },
+        {
+          "zoneId": "q",
+          "name": "WMU Q"
+        }
+      ]
+    },
+    {
+      "layer": "waterfowl-zones",
+      "nameZh": "水禽狩猎区（Lake Champlain、Interior、Connecticut River 三区，只画佛蒙特境内部分）",
+      "file": "waterfowl-zones.geojson",
+      "source": {
+        "label": "Vermont Agency of Natural Resources (VT ANR) Open Data, \"Waterfowl Hunting Zones VT\" (Lake Champlain, Interior Vermont and Connecticut River zones, field ZoneName)",
+        "url": "https://anrmaps.vermont.gov/arcgis/rest/services/Open_Data/OPENDATA_ANR_BOUNDARIES_SP_NOCACHE_v2/MapServer/183",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"Waterfowl Hunting Zones VT\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=265ca671ffa7430cb761ceec96400d7c",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Vermont Fish and Wildlife Department, 2027 Vermont Hunting & Trapping Guide (eRegulations), Game Bird Hunting (\"Vermont is divided into three waterfowl zones\")",
+          "url": "https://www.eregulations.com/vermont/hunting/game-bird-hunting",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "lake-champlain",
+          "name": "Lake Champlain Zone"
+        },
+        {
+          "zoneId": "interior",
+          "name": "Interior Vermont Zone"
+        },
+        {
+          "zoneId": "connecticut-river",
+          "name": "Connecticut River Zone"
+        }
+      ]
+    },
+    {
+      "layer": "archery-zones",
+      "nameZh": "扩大射箭区（Expanded Archery Zones，8 处：9 月 15—30 日射箭季只准猎无角鹿）",
+      "file": "archery-zones.geojson",
+      "source": {
+        "label": "Vermont Agency of Natural Resources (VT ANR) Open Data, \"Expanded Archery Zones VT\" (eight zones of the Deer Management Rule, 10 App. V.S.A. § 37; field ZoneName)",
+        "url": "https://anrmaps.vermont.gov/arcgis/rest/services/Open_Data/OPENDATA_ANR_BOUNDARIES_SP_NOCACHE_v2/MapServer/1",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"Expanded Archery Zones VT\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=77c0eaae8b104df6a27a620c17dde99a",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Vermont Fish and Wildlife Department, 2027 Vermont Hunting & Trapping Guide (eRegulations), Deer Hunting (legal buck by WMU; antlerless permits by WMU; expanded archery season \"in designated areas\")",
+          "url": "https://www.eregulations.com/vermont/hunting/deer-hunting",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Vermont Fish and Wildlife Department, 2027 Vermont Hunting & Trapping Guide (eRegulations), New Rules for Deer, Moose and Turkey Hunting (\"Expanded archery zones have been established in eight areas around the state\")",
+          "url": "https://www.eregulations.com/vermont/hunting/new-rules-for-deer-moose-and-turkey-hunting",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Vermont Fish and Wildlife Department, 2027 Vermont Hunting & Trapping Guide (eRegulations), 2027 Quick Reference Guide (fall turkey seasons by WMU; hare and rabbit \"WMUs D and E remain open through March 31\")",
+          "url": "https://www.eregulations.com/vermont/hunting/2027-quick-reference-guide",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "bennington-area",
+          "name": "Bennington Area"
+        },
+        {
+          "zoneId": "brattleboro-area",
+          "name": "Brattleboro Area"
+        },
+        {
+          "zoneId": "burlington-area",
+          "name": "Burlington Area"
+        },
+        {
+          "zoneId": "montpelier",
+          "name": "City of Montpelier"
+        },
+        {
+          "zoneId": "newport",
+          "name": "City of Newport"
+        },
+        {
+          "zoneId": "rutland-area",
+          "name": "Rutland Area"
+        },
+        {
+          "zoneId": "saint-johnsbury-area",
+          "name": "Saint Johnsbury Area"
+        },
+        {
+          "zoneId": "wildlife-management-unit-a",
+          "name": "Wildlife Management Unit A"
+        }
+      ]
+    },
+    {
+      "layer": "wmas",
+      "nameZh": "野生动物管理区（WMA，佛蒙特鱼类和野生动物局管理的 105 处州有土地）",
+      "file": "wmas.geojson",
+      "source": {
+        "label": "Vermont Agency of Natural Resources (VT ANR) Open Data, \"ANR Land Dataset (Unit)\" (ANR lands dissolved by department, unit and legal interest; the Fish and Wildlife Department's Wildlife Management Areas, ANRDept FWD, ANRUnitType WMA)",
+        "url": "https://anrmaps.vermont.gov/arcgis/rest/services/Open_Data/OPENDATA_ANR_CADASTRAL_SP_NOCACHE_v2/MapServer/38",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"ANR Land Dataset (Unit)\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=391e5d445fc94dfba7585569126438ad",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Vermont Fish and Wildlife Department, 2027 Vermont Hunting & Trapping Guide (eRegulations), Where to Hunt in Vermont (WMAs, national wildlife refuges, Green Mountain National Forest, state forests)",
+          "url": "https://www.eregulations.com/vermont/hunting/where-to-hunt-in-vermont",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Vermont Fish and Wildlife Department, 2027 Vermont Hunting & Trapping Guide (full PDF on eRegulations: WMU rules for deer, turkey, small game and lynx; state WMA rules; Green Mountain National Forest)",
+          "url": "https://www.eregulations.com/assets/docs/guides/27VTHD_LR.pdf",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "among-the-pines-wma",
+          "name": "Among the Pines WMA"
+        },
+        {
+          "zoneId": "arthur-davis-wma",
+          "name": "Arthur Davis WMA"
+        },
+        {
+          "zoneId": "atherton-meadows-wma",
+          "name": "Atherton Meadows WMA"
+        },
+        {
+          "zoneId": "averill-mountain-wma",
+          "name": "Averill Mountain WMA"
+        },
+        {
+          "zoneId": "averys-gore-wma",
+          "name": "Avery's Gore WMA"
+        },
+        {
+          "zoneId": "awasos-wma",
+          "name": "Awasos WMA"
+        },
+        {
+          "zoneId": "bald-hill-wma",
+          "name": "Bald Hill WMA"
+        },
+        {
+          "zoneId": "big-falls-flats-wma",
+          "name": "Big Falls Flats WMA"
+        },
+        {
+          "zoneId": "bill-sladyk-wma",
+          "name": "Bill Sladyk WMA"
+        },
+        {
+          "zoneId": "birdseye-wma",
+          "name": "Birdseye WMA"
+        },
+        {
+          "zoneId": "black-creek-wma",
+          "name": "Black Creek WMA"
+        },
+        {
+          "zoneId": "blueberry-hill-wma",
+          "name": "Blueberry Hill WMA"
+        },
+        {
+          "zoneId": "bonsawinno-wma",
+          "name": "Bonsawinno WMA"
+        },
+        {
+          "zoneId": "brandon-swamp-wma",
+          "name": "Brandon Swamp WMA"
+        },
+        {
+          "zoneId": "buck-lake-wma",
+          "name": "Buck Lake WMA"
+        },
+        {
+          "zoneId": "buczek-marsh-wma",
+          "name": "Buczek Marsh WMA"
+        },
+        {
+          "zoneId": "calendar-brook-wma",
+          "name": "Calendar Brook WMA"
+        },
+        {
+          "zoneId": "carmans-marsh-wma",
+          "name": "Carmans Marsh WMA"
+        },
+        {
+          "zoneId": "clarendon-gorge-wma",
+          "name": "Clarendon Gorge WMA"
+        },
+        {
+          "zoneId": "clover-hill-wma",
+          "name": "Clover Hill WMA"
+        },
+        {
+          "zoneId": "clyde-river-wma",
+          "name": "Clyde River WMA"
+        },
+        {
+          "zoneId": "cornwall-swamp-wma",
+          "name": "Cornwall Swamp WMA"
+        },
+        {
+          "zoneId": "dead-creek-wma",
+          "name": "Dead Creek WMA"
+        },
+        {
+          "zoneId": "densmore-hill-wma",
+          "name": "Densmore Hill WMA"
+        },
+        {
+          "zoneId": "eagle-point-wma",
+          "name": "Eagle Point WMA"
+        },
+        {
+          "zoneId": "east-creek-wma",
+          "name": "East Creek WMA"
+        },
+        {
+          "zoneId": "east-hill-wma",
+          "name": "East Hill WMA"
+        },
+        {
+          "zoneId": "elm-brook-wma",
+          "name": "Elm Brook WMA"
+        },
+        {
+          "zoneId": "fairfield-swamp-wma",
+          "name": "Fairfield Swamp WMA"
+        },
+        {
+          "zoneId": "fairlee-marsh-wma",
+          "name": "Fairlee Marsh WMA"
+        },
+        {
+          "zoneId": "fred-johnson-wma",
+          "name": "Fred Johnson WMA"
+        },
+        {
+          "zoneId": "gale-meadows-wma",
+          "name": "Gale Meadows WMA"
+        },
+        {
+          "zoneId": "gilson-mountain-wma",
+          "name": "Gilson Mountain WMA"
+        },
+        {
+          "zoneId": "halfmoon-cove-wma",
+          "name": "Halfmoon Cove WMA"
+        },
+        {
+          "zoneId": "hawks-mountain-wma",
+          "name": "Hawks Mountain WMA"
+        },
+        {
+          "zoneId": "hubbardton-battlefield-wma",
+          "name": "Hubbardton Battlefield WMA"
+        },
+        {
+          "zoneId": "huntington-gap-wma",
+          "name": "Huntington Gap WMA"
+        },
+        {
+          "zoneId": "intervale-wma",
+          "name": "Intervale WMA"
+        },
+        {
+          "zoneId": "johnson-farm-wma",
+          "name": "Johnson Farm WMA"
+        },
+        {
+          "zoneId": "keiser-pond-wma",
+          "name": "Keiser Pond WMA"
+        },
+        {
+          "zoneId": "kesick-swamp-wma",
+          "name": "Kesick Swamp WMA"
+        },
+        {
+          "zoneId": "kibling-hill-wma",
+          "name": "Kibling Hill WMA"
+        },
+        {
+          "zoneId": "knapp-brook-wma",
+          "name": "Knapp Brook WMA"
+        },
+        {
+          "zoneId": "lake-champlain-islands-wma",
+          "name": "Lake Champlain Islands WMA"
+        },
+        {
+          "zoneId": "lemon-fair-wma",
+          "name": "Lemon Fair WMA"
+        },
+        {
+          "zoneId": "les-newell-wma",
+          "name": "Les Newell WMA"
+        },
+        {
+          "zoneId": "levi-pond-wma",
+          "name": "Levi Pond WMA"
+        },
+        {
+          "zoneId": "lewis-creek-wma",
+          "name": "Lewis Creek WMA"
+        },
+        {
+          "zoneId": "little-ascutney-wma",
+          "name": "Little Ascutney WMA"
+        },
+        {
+          "zoneId": "little-otter-creek-wma",
+          "name": "Little Otter Creek WMA"
+        },
+        {
+          "zoneId": "loves-marsh-wma",
+          "name": "Loves Marsh WMA"
+        },
+        {
+          "zoneId": "lower-lamoille-river-wma",
+          "name": "Lower Lamoille River WMA"
+        },
+        {
+          "zoneId": "lower-otter-creek-wma",
+          "name": "Lower Otter Creek WMA"
+        },
+        {
+          "zoneId": "malletts-creek-wma",
+          "name": "Malletts Creek WMA"
+        },
+        {
+          "zoneId": "maquam-bay-wma",
+          "name": "Maquam Bay WMA"
+        },
+        {
+          "zoneId": "marsh-pond-wma",
+          "name": "Marsh Pond WMA"
+        },
+        {
+          "zoneId": "mccuen-slang-wma",
+          "name": "McCuen Slang WMA"
+        },
+        {
+          "zoneId": "middlesex-notch-wma",
+          "name": "Middlesex Notch WMA"
+        },
+        {
+          "zoneId": "middlesex-wma",
+          "name": "Middlesex WMA"
+        },
+        {
+          "zoneId": "missing-link-wma",
+          "name": "Missing Link WMA"
+        },
+        {
+          "zoneId": "mud-creek-wma",
+          "name": "Mud Creek WMA"
+        },
+        {
+          "zoneId": "nikitawtegawk-wma",
+          "name": "Nikitawtegawk WMA"
+        },
+        {
+          "zoneId": "ottauquechee-wma",
+          "name": "Ottauquechee WMA"
+        },
+        {
+          "zoneId": "otter-creek-wma",
+          "name": "Otter Creek WMA"
+        },
+        {
+          "zoneId": "pine-mountain-wma",
+          "name": "Pine Mountain WMA"
+        },
+        {
+          "zoneId": "plymsbury-wma",
+          "name": "Plymsbury WMA"
+        },
+        {
+          "zoneId": "podunk-wma",
+          "name": "Podunk WMA"
+        },
+        {
+          "zoneId": "pomainville-wma",
+          "name": "Pomainville WMA"
+        },
+        {
+          "zoneId": "pond-woods-wma",
+          "name": "Pond Woods WMA"
+        },
+        {
+          "zoneId": "richville-wma",
+          "name": "Richville WMA"
+        },
+        {
+          "zoneId": "riley-bostwick-wma",
+          "name": "Riley Bostwick WMA"
+        },
+        {
+          "zoneId": "roaring-brook-wma",
+          "name": "Roaring Brook WMA"
+        },
+        {
+          "zoneId": "robbins-mountain-wma",
+          "name": "Robbins Mountain WMA"
+        },
+        {
+          "zoneId": "rochester-wma",
+          "name": "Rochester WMA"
+        },
+        {
+          "zoneId": "rock-river-wma",
+          "name": "Rock River WMA"
+        },
+        {
+          "zoneId": "roy-marsh-wma",
+          "name": "Roy Marsh WMA"
+        },
+        {
+          "zoneId": "roy-mountain-wma",
+          "name": "Roy Mountain WMA"
+        },
+        {
+          "zoneId": "runaway-pond-wma",
+          "name": "Runaway Pond WMA"
+        },
+        {
+          "zoneId": "sandbar-wma",
+          "name": "Sandbar WMA"
+        },
+        {
+          "zoneId": "skitchewaug-wma",
+          "name": "Skitchewaug WMA"
+        },
+        {
+          "zoneId": "snake-mountain-wma",
+          "name": "Snake Mountain WMA"
+        },
+        {
+          "zoneId": "south-bay-wma",
+          "name": "South Bay WMA"
+        },
+        {
+          "zoneId": "south-stream-wma",
+          "name": "South Stream WMA"
+        },
+        {
+          "zoneId": "star-lake-wma",
+          "name": "Star Lake WMA"
+        },
+        {
+          "zoneId": "steam-mill-brook-wma",
+          "name": "Steam Mill Brook WMA"
+        },
+        {
+          "zoneId": "the-narrows-wma",
+          "name": "The Narrows WMA"
+        },
+        {
+          "zoneId": "tinmouth-channel-wma",
+          "name": "Tinmouth Channel WMA"
+        },
+        {
+          "zoneId": "tiny-pond-wma",
+          "name": "Tiny Pond WMA"
+        },
+        {
+          "zoneId": "town-farm-wma",
+          "name": "Town Farm WMA"
+        },
+        {
+          "zoneId": "turner-hill-wma",
+          "name": "Turner Hill WMA"
+        },
+        {
+          "zoneId": "victory-basin-wma",
+          "name": "Victory Basin WMA"
+        },
+        {
+          "zoneId": "ward-marsh-wma",
+          "name": "Ward Marsh WMA"
+        },
+        {
+          "zoneId": "washington-wma",
+          "name": "Washington WMA"
+        },
+        {
+          "zoneId": "weathersfield-wma",
+          "name": "Weathersfield WMA"
+        },
+        {
+          "zoneId": "wenlock-wma",
+          "name": "Wenlock WMA"
+        },
+        {
+          "zoneId": "west-fairlee-wma",
+          "name": "West Fairlee WMA"
+        },
+        {
+          "zoneId": "west-mountain-wma",
+          "name": "West Mountain WMA"
+        },
+        {
+          "zoneId": "whipple-hollow-wma",
+          "name": "Whipple Hollow WMA"
+        },
+        {
+          "zoneId": "whipstock-hill-wma",
+          "name": "Whipstock Hill WMA"
+        },
+        {
+          "zoneId": "white-river-wma",
+          "name": "White River WMA"
+        },
+        {
+          "zoneId": "whitney-hospital-creek-wma",
+          "name": "Whitney/Hospital Creek WMA"
+        },
+        {
+          "zoneId": "wild-branch-wma",
+          "name": "Wild Branch WMA"
+        },
+        {
+          "zoneId": "willoughby-falls-wma",
+          "name": "Willoughby Falls WMA"
+        },
+        {
+          "zoneId": "windsor-grasslands-wma",
+          "name": "Windsor Grasslands WMA"
+        },
+        {
+          "zoneId": "worcester-woods-wma",
+          "name": "Worcester Woods WMA"
+        }
+      ]
+    },
+    {
+      "layer": "national-forests",
+      "nameZh": "国家森林（Green Mountain National Forest 的联邦土地，不含林内私有地）",
+      "file": "national-forests.geojson",
+      "source": {
+        "label": "USGS, Protected Areas Database of the United States (PAD-US) 4.1, \"PAD-US Manager Name\" (fee land managed by the U.S. Forest Service in Vermont, Unit_Nm \"Green Mountain National Forest\")",
+        "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"PAD-US Manager Name\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=d1c464bac63d44bc88a4a059dc69d259",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Vermont Fish and Wildlife Department, 2027 Vermont Hunting & Trapping Guide (eRegulations), Where to Hunt in Vermont (WMAs, national wildlife refuges, Green Mountain National Forest, state forests)",
+          "url": "https://www.eregulations.com/vermont/hunting/where-to-hunt-in-vermont",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Vermont Fish and Wildlife Department, 2027 Vermont Hunting & Trapping Guide (full PDF on eRegulations: WMU rules for deer, turkey, small game and lynx; state WMA rules; Green Mountain National Forest)",
+          "url": "https://www.eregulations.com/assets/docs/guides/27VTHD_LR.pdf",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "green-mountain-national-forest",
+          "name": "Green Mountain National Forest"
+        }
+      ]
+    },
+    {
+      "layer": "refuges",
+      "nameZh": "国家野生动物保护区（Missisquoi NWR 和 Silvio O. Conte 保护区在佛蒙特的可狩猎单元）",
+      "file": "refuges.geojson",
+      "source": {
+        "label": "U.S. Fish and Wildlife Service, \"FWS National Hunt Units 2026-2027\" (FWS_NWRS_HQ_PublicHuntUnits_view; hunt units of Missisquoi NWR and of the Silvio O. Conte NFWR in Vermont, field Huntable)",
+        "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"FWS National Hunt Units 2026-2027\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=efe1c85829524b8895412b7faf17e90e",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "U.S. Fish and Wildlife Service, Silvio O. Conte National Fish and Wildlife Refuge, Hunting (\"The Nulhegan Basin Division, in the far northern part of Vermont ... the Putney Mountain Unit ...\")",
+          "url": "https://www.fws.gov/refuge/silvio-o-conte/visit-us/activities/hunting",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Vermont Fish and Wildlife Department, 2027 Vermont Hunting & Trapping Guide (eRegulations), Where to Hunt in Vermont (WMAs, national wildlife refuges, Green Mountain National Forest, state forests)",
+          "url": "https://www.eregulations.com/vermont/hunting/where-to-hunt-in-vermont",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Vermont Fish and Wildlife Department, 2027 Vermont Hunting & Trapping Guide (full PDF on eRegulations: WMU rules for deer, turkey, small game and lynx; state WMA rules; Green Mountain National Forest)",
+          "url": "https://www.eregulations.com/assets/docs/guides/27VTHD_LR.pdf",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "missisquoi-nwr",
+          "name": "Missisquoi NWR (hunt units)"
+        },
+        {
+          "zoneId": "silvio-o-conte-nwr-nulhegan-basin",
+          "name": "Silvio O. Conte NWR – Nulhegan Basin Division"
+        },
+        {
+          "zoneId": "silvio-o-conte-nwr-putney",
+          "name": "Silvio O. Conte NWR – Putney Mountain Unit"
+        },
+        {
+          "zoneId": "silvio-o-conte-nwr-west-river",
+          "name": "Silvio O. Conte NWR – West River unit"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "wmus",
+      "nameZh": "WMU D、E、F、J 整体（图层只有子单元 D1/D2、E1/E2、F1/F2、J1/J2，按整个单元印的规则用两个子单元）",
+      "source": {
+        "label": "Vermont Agency of Natural Resources (VT ANR) Open Data, \"Wildlife Management Units\" (Vermont Fish and Wildlife Department's wildlife management units, field BOUNDARY A-Q with subunits D1/D2, E1/E2, F1/F2, J1/J2)",
+        "url": "https://anrmaps.vermont.gov/arcgis/rest/services/Open_Data/OPENDATA_ANR_BOUNDARIES_SP_NOCACHE_v2/MapServer/164",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "Vermont Fish and Wildlife Department, 2027 Vermont Hunting & Trapping Guide (eRegulations), 2027 Quick Reference Guide (fall turkey seasons by WMU; hare and rabbit \"WMUs D and E remain open through March 31\")",
+          "url": "https://www.eregulations.com/vermont/hunting/2027-quick-reference-guide",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Vermont Fish and Wildlife Department, 2027 Vermont Hunting & Trapping Guide (eRegulations), Deer Hunting (legal buck by WMU; antlerless permits by WMU; expanded archery season \"in designated areas\")",
+          "url": "https://www.eregulations.com/vermont/hunting/deer-hunting",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "d",
+          "reason": "WMU D as a whole: the layer (and the WMU map) has only its subunits; a rule printed for \"WMU D\" covers both → `wmus` [\"d1\", \"d2\"]."
+        },
+        {
+          "zoneId": "e",
+          "reason": "WMU E as a whole: the layer (and the WMU map) has only its subunits; a rule printed for \"WMU E\" covers both → `wmus` [\"e1\", \"e2\"]."
+        },
+        {
+          "zoneId": "f",
+          "reason": "WMU F as a whole: the layer (and the WMU map) has only its subunits; a rule printed for \"WMU F\" covers both → `wmus` [\"f1\", \"f2\"]."
+        },
+        {
+          "zoneId": "j",
+          "reason": "WMU J as a whole: the layer (and the WMU map) has only its subunits; a rule printed for \"WMU J\" covers both → `wmus` [\"j1\", \"j2\"]."
+        }
+      ]
+    },
+    {
+      "layer": "waterfowl-zones",
+      "nameZh": "Connecticut River 水禽区在新罕布什尔州一侧的部分（含河面，属新罕布什尔州水域）",
+      "source": {
+        "label": "Vermont Agency of Natural Resources (VT ANR) Open Data, \"Waterfowl Hunting Zones VT\" (Lake Champlain, Interior Vermont and Connecticut River zones, field ZoneName)",
+        "url": "https://anrmaps.vermont.gov/arcgis/rest/services/Open_Data/OPENDATA_ANR_BOUNDARIES_SP_NOCACHE_v2/MapServer/183",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "Vermont Fish and Wildlife Department, 2027 Vermont Hunting & Trapping Guide (eRegulations), Game Bird Hunting (\"Vermont is divided into three waterfowl zones\")",
+          "url": "https://www.eregulations.com/vermont/hunting/game-bird-hunting",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: the New Hampshire part of the ANR Connecticut River Zone polygon (about 374 km2, incl. the river itself, which is New Hampshire water; Vermont hunters may hunt it under the Connecticut River reciprocal agreement and NH \"Inland Zone\" rules) and slivers outside the state line are clipped off; no zone is drawn for New York waters."
+        }
+      ]
+    },
+    {
+      "layer": "wmas",
+      "nameZh": "州立森林、州立公园、钓鱼通道等其他 ANR 州有土地（没有狩猎按它们分区）",
+      "source": {
+        "label": "Vermont Agency of Natural Resources (VT ANR) Open Data, \"ANR Land Dataset (Unit)\" (ANR lands dissolved by department, unit and legal interest; the Fish and Wildlife Department's Wildlife Management Areas, ANRDept FWD, ANRUnitType WMA)",
+        "url": "https://anrmaps.vermont.gov/arcgis/rest/services/Open_Data/OPENDATA_ANR_CADASTRAL_SP_NOCACHE_v2/MapServer/38",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "Vermont Fish and Wildlife Department, 2027 Vermont Hunting & Trapping Guide (eRegulations), Where to Hunt in Vermont (WMAs, national wildlife refuges, Green Mountain National Forest, state forests)",
+          "url": "https://www.eregulations.com/vermont/hunting/where-to-hunt-in-vermont",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: state forests, state parks, fishing access areas, streambanks, pond sites and other ANR lands (\"Vermont has more than 800,000 acres of federal and state public land open to hunting; ... and all state forests. State parks are open to hunting outside the operating season.\"): not drawn, no hunt uses them as zones; areas inside a WMA closed to hunting (\"except in specifically designated areas\") are part of the WMA polygon."
+        }
+      ]
+    },
+    {
+      "layer": "state-game-refuges",
+      "nameZh": "州禁猎区和受控狩猎区（2027 年手册没有相关规定）",
+      "source": {
+        "label": "Vermont Agency of Natural Resources (VT ANR) Open Data, \"State Game Refuges and Controlled Hunting Areas - Vermont\" (not drawn)",
+        "url": "https://anrmaps.vermont.gov/arcgis/rest/services/Open_Data/OPENDATA_ANR_CADASTRAL_SP_NOCACHE_v2/MapServer/181",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "Vermont Fish and Wildlife Department, 2027 Vermont Hunting & Trapping Guide (full PDF on eRegulations: WMU rules for deer, turkey, small game and lynx; state WMA rules; Green Mountain National Forest)",
+          "url": "https://www.eregulations.com/assets/docs/guides/27VTHD_LR.pdf",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "state game refuges and controlled hunting areas (ANR layer \"State Game Refuges and Controlled Hunting Areas - Vermont\": East Creek, Sandbar, Dead Creek refuges; Dead Creek and Mud Creek controlled hunting areas) are not drawn: the 2027 guide prints no rules for them; the layer exists if a later round needs it (its item has no licence text; its source-note field holds landowner names and must not be copied)."
+        }
+      ]
+    },
+    {
+      "layer": "national-forests",
+      "nameZh": "PAD-US 里 3 小块“Green Mountain Other”林务局土地，国家森林内的荒野区 / 国家游憩区不单独画",
+      "source": {
+        "label": "USGS, Protected Areas Database of the United States (PAD-US) 4.1, \"PAD-US Manager Name\" (fee land managed by the U.S. Forest Service in Vermont, Unit_Nm \"Green Mountain National Forest\")",
+        "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "Vermont Fish and Wildlife Department, 2027 Vermont Hunting & Trapping Guide (full PDF on eRegulations: WMU rules for deer, turkey, small game and lynx; state WMA rules; Green Mountain National Forest)",
+          "url": "https://www.eregulations.com/assets/docs/guides/27VTHD_LR.pdf",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: three small PAD-US USFS parcels named \"Green Mountain Other\" (about 1,700 acres in Essex County, outside the forest's main body) and the forest's wilderness / national recreation areas as separate polygons (they are part of the forest feature)."
+        }
+      ]
+    },
+    {
+      "layer": "refuges",
+      "nameZh": "不开放狩猎的 USFWS 单元和国家鱼类孵化场；Missisquoi 的 12 个可打猎单元合并成一块",
+      "source": {
+        "label": "U.S. Fish and Wildlife Service, \"FWS National Hunt Units 2026-2027\" (FWS_NWRS_HQ_PublicHuntUnits_view; hunt units of Missisquoi NWR and of the Silvio O. Conte NFWR in Vermont, field Huntable)",
+        "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "Vermont Fish and Wildlife Department, 2027 Vermont Hunting & Trapping Guide (eRegulations), Where to Hunt in Vermont (WMAs, national wildlife refuges, Green Mountain National Forest, state forests)",
+          "url": "https://www.eregulations.com/vermont/hunting/where-to-hunt-in-vermont",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: USFWS units marked not huntable (Missisquoi \"No Hunting\", Conte \"Ompompanoosuc River\", the White River and Dwight D. Eisenhower national fish hatcheries); Missisquoi's twelve huntable units (incl. the Junior Waterfowl Areas and the Eagle Point unit at Derby) are one feature."
+        }
+      ]
+    },
+    {
+      "layer": "counties",
+      "nameZh": "镇界（WMU 边界沿镇界或公路，按 WMU 使用）",
+      "source": {
+        "label": "U.S. Census Bureau, TIGER/Line 2025 counties (tl_2025_us_county; Vermont, STATEFP 50)",
+        "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUNTY/tl_2025_us_county.zip",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "Vermont Fish and Wildlife Department, 2027 Vermont Hunting & Trapping Guide (full PDF on eRegulations: WMU rules for deer, turkey, small game and lynx; state WMA rules; Green Mountain National Forest)",
+          "url": "https://www.eregulations.com/assets/docs/guides/27VTHD_LR.pdf",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: towns are not drawn (WMU boundaries follow town lines or highways; use `wmus`)."
+        }
+      ]
+    },
+    {
+      "layer": "cwd",
+      "nameZh": "CWD 管理区（手册没有；只有外州 CWD 名单和进口规定）",
+      "source": {
+        "label": "Vermont Fish and Wildlife Department, 2027 Vermont Hunting & Trapping Guide (eRegulations), Chronic Wasting Disease (CWD)",
+        "url": "https://www.eregulations.com/vermont/hunting/chronic-wasting-disease-cwd",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "no CWD management zone: the 2027 guide's CWD page lists states with CWD and import rules only."
+        }
+      ]
+    }
+  ]
+}

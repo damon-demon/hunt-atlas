@@ -1,0 +1,675 @@
+[
+  {
+    "speciesId": "ducks",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "野鸭（含秋沙鸭）分三个水禽区：Lake Champlain、Interior、Connecticut River。联邦框架（USFWS 2026–27，大西洋迁飞区）：9 月 24 日前后最近的星期六到 1 月 31 日之间最多 60 天，每天 6 只（绿头鸭 ≤ 4 只其中母鸭 ≤ 2、北美黑鸭 2、针尾鸭 3、林鸳鸯 3、美洲潜鸭 2、帆背潜鸭 2、海鸭 4），秋沙鸭 5 只；丑鸭禁猎。**2026–27 季（12 月下旬还在进行）和 2027–28 季的佛蒙特日期**都在 VFWD 的 Waterfowl Syllabus 里，指南只写「To Be Announced」，本站访问不了 VFWD 网站。联邦框架要求两边一样：「The seasons, limits, and shooting hours should be the same between New York’s Lake Champlain Zone and Vermont’s Lake Champlain Zone, and between Vermont’s Connecticut River Zone and New Hampshire’s Inland Zone.」（Lake Champlain 区可以对照本站纽约的条目）。要佛蒙特狩猎执照（$102）+ 州印花 $7.50 + 联邦印花 $25 + HIP；只准无毒弹，霰弹枪限 3 发。",
+    "seasonsZh": "- 由 VFWD 在联邦框架内选（「Set annually, see the annual Waterfowl Syllabus.」）；日期本站核对不了\n- 青少年水禽周末通常在 9 月下旬（17 岁以下）",
+    "bagLimitZh": "- 联邦框架：每天 6 只野鸭（含品种限额），秋沙鸭 5 只；持有为每天的 3 倍",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（Hunting License）",
+        "nameEn": "Hunting License",
+        "residentFee": 28,
+        "nonresidentFee": 102,
+        "noteZh": "**非居民 $102**（5 年 $504；居民 $28 / 5 年 $134）。**按日历年**：2027 年执照管 2027 年 1 月 1 日–12 月 31 日（10 V.S.A. § 4263），2026 年 12 月下旬还在开的季节要用 2026 年的执照。这一张就能打 11 月常规季的公鹿、晚季黑熊、小型猎物、毛皮兽和鸟（打水禽另加印花，打火鸡另买火鸡执照，早季黑熊另买熊标签）；弓猎季和前装枪季的鹿另买执照。买的时候要出示以前的狩猎执照（佛蒙特、任何一州或加拿大）或猎人教育证书（见「猎人教育」）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "佛蒙特州水禽印花（Vermont Waterfowl Stamp）",
+        "nameEn": "Vermont Waterfowl Stamp",
+        "residentFee": 7.5,
+        "nonresidentFee": 7.5,
+        "noteZh": "**$7.50，居民和非居民同价**，16 岁以上打野鸭、雁和黑雁要（「Vermont and federal waterfowl stamps are required to hunt migratory waterfowl for hunters 16 and older.」）。管一个日历年，不用签名。打美洲骨顶、丘鹬和沙锥不用印花。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦水禽印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "**$25**（联邦价；佛蒙特指南没印价格，只写「Federal stamps are sold at post offices, federal wildlife refuges, and online」）。16 岁以上打野鸭、雁和黑雁要随身带，并且要签名。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（H.I.P. number）",
+        "nameEn": "Harvest Information Program (H.I.P.) number",
+        "noteZh": "打野鸭、雁、黑雁、美洲骨顶、丘鹬和沙锥都要佛蒙特的 H.I.P. 登记号码（网上或电话 1-877-306-7091，网址在 VFWD 网站）。**指南没印价格**，所以这里不填。",
+        "group": "validation",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "eRegulations：Game Bird Hunting（榛鸡、雉鸡、乌鸦、水禽、丘鹬和沙锥；2026 年 12 月 4 日更新）",
+        "url": "https://www.eregulations.com/vermont/hunting/game-bird-hunting",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：2027 Quick Reference Guide（2027 年季节速查表；2026 年 12 月 4 日更新）",
+        "url": "https://www.eregulations.com/vermont/hunting/2027-quick-reference-guide",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：2027 License Fees（2027 年执照价格；2026 年 12 月 4 日更新）",
+        "url": "https://www.eregulations.com/vermont/hunting/2027-license-fees",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01（2026–27 候鸟季节框架，2026 年 8 月 27 日）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Vermont Statutes：10 V.S.A. chapter 105（执照：§ 4254 抽签和驼鹿、§ 4255 价格、§ 4263 执照年度、§ 4277 水禽印花）",
+        "url": "https://legislature.vermont.gov/statutes/fullchapter/10/105",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "harlequin-duck",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "丑鸭在大西洋迁飞区禁猎：「There is no open season on the harlequin duck.」（USFWS 2026–27 框架）",
+    "sources": [
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01（2026–27 候鸟季节框架，2026 年 8 月 27 日）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "geese",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "加拿大雁等黑色雁按水禽区：联邦框架（USFWS 2026–27）佛蒙特 **Connecticut River 区** 10 月 1 日–1 月 31 日之间 60 天、每天 2 只；**Interior 和 Lake Champlain 区** 10 月 10 日–2 月 5 日之间 45 天、每天 3 只，另有 12 月 1 日–2 月 15 日之间的后季（78 天、每天 5 只）；9 月早季加拿大雁最多 25 天（9 月 1–25 日之间）。**2026–27 季（12 月下旬还在进行）和 2027–28 季的佛蒙特日期**都在 VFWD 的 Waterfowl Syllabus 里，指南只写「To Be Announced」，本站访问不了 VFWD 网站。联邦框架要求两边一样：「The seasons, limits, and shooting hours should be the same between New York’s Lake Champlain Zone and Vermont’s Lake Champlain Zone, and between Vermont’s Connecticut River Zone and New Hampshire’s Inland Zone.」（Lake Champlain 区可以对照本站纽约的条目）。要佛蒙特狩猎执照（$102）+ 州印花 $7.50 + 联邦印花 $25 + HIP；只准无毒弹，霰弹枪限 3 发。",
+    "seasonsZh": "- 由 VFWD 在联邦框架内选；日期本站核对不了",
+    "bagLimitZh": "- 联邦框架：常规季每天 2–3 只（按区），后季每天 5 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（Hunting License）",
+        "nameEn": "Hunting License",
+        "residentFee": 28,
+        "nonresidentFee": 102,
+        "noteZh": "**非居民 $102**（5 年 $504；居民 $28 / 5 年 $134）。**按日历年**：2027 年执照管 2027 年 1 月 1 日–12 月 31 日（10 V.S.A. § 4263），2026 年 12 月下旬还在开的季节要用 2026 年的执照。这一张就能打 11 月常规季的公鹿、晚季黑熊、小型猎物、毛皮兽和鸟（打水禽另加印花，打火鸡另买火鸡执照，早季黑熊另买熊标签）；弓猎季和前装枪季的鹿另买执照。买的时候要出示以前的狩猎执照（佛蒙特、任何一州或加拿大）或猎人教育证书（见「猎人教育」）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "佛蒙特州水禽印花（Vermont Waterfowl Stamp）",
+        "nameEn": "Vermont Waterfowl Stamp",
+        "residentFee": 7.5,
+        "nonresidentFee": 7.5,
+        "noteZh": "**$7.50，居民和非居民同价**，16 岁以上打野鸭、雁和黑雁要（「Vermont and federal waterfowl stamps are required to hunt migratory waterfowl for hunters 16 and older.」）。管一个日历年，不用签名。打美洲骨顶、丘鹬和沙锥不用印花。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦水禽印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "**$25**（联邦价；佛蒙特指南没印价格，只写「Federal stamps are sold at post offices, federal wildlife refuges, and online」）。16 岁以上打野鸭、雁和黑雁要随身带，并且要签名。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（H.I.P. number）",
+        "nameEn": "Harvest Information Program (H.I.P.) number",
+        "noteZh": "打野鸭、雁、黑雁、美洲骨顶、丘鹬和沙锥都要佛蒙特的 H.I.P. 登记号码（网上或电话 1-877-306-7091，网址在 VFWD 网站）。**指南没印价格**，所以这里不填。",
+        "group": "validation",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "eRegulations：Game Bird Hunting（榛鸡、雉鸡、乌鸦、水禽、丘鹬和沙锥；2026 年 12 月 4 日更新）",
+        "url": "https://www.eregulations.com/vermont/hunting/game-bird-hunting",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：2027 Quick Reference Guide（2027 年季节速查表；2026 年 12 月 4 日更新）",
+        "url": "https://www.eregulations.com/vermont/hunting/2027-quick-reference-guide",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：2027 License Fees（2027 年执照价格；2026 年 12 月 4 日更新）",
+        "url": "https://www.eregulations.com/vermont/hunting/2027-license-fees",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01（2026–27 候鸟季节框架，2026 年 8 月 27 日）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "snow-goose",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "雪雁（浅色雁）：联邦框架 10 月 1 日–3 月 10 日之间 107 天、每天 25 只、不限持有量。佛蒙特的委员会规则还有春季保护令（App. § 23a：3 月 11 日到青少年火鸡周末前的星期五，每天 15 只，要 Snow Goose Conservation Order Permit），2027 年春是否举行只在 VFWD 网站——去之前一定确认。**2026–27 季（12 月下旬还在进行）和 2027–28 季的佛蒙特日期**都在 VFWD 的 Waterfowl Syllabus 里，指南只写「To Be Announced」，本站访问不了 VFWD 网站。联邦框架要求两边一样：「The seasons, limits, and shooting hours should be the same between New York’s Lake Champlain Zone and Vermont’s Lake Champlain Zone, and between Vermont’s Connecticut River Zone and New Hampshire’s Inland Zone.」（Lake Champlain 区可以对照本站纽约的条目）。要佛蒙特狩猎执照（$102）+ 州印花 $7.50 + 联邦印花 $25 + HIP；只准无毒弹，霰弹枪限 3 发。",
+    "seasonsZh": "- 常规季：由 VFWD 在联邦框架内选（10 月 1 日–3 月 10 日之间）\n- 春季保护令：看 VFWD 网站",
+    "bagLimitZh": "- 联邦框架：每天 25 只，不限持有",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（Hunting License）",
+        "nameEn": "Hunting License",
+        "residentFee": 28,
+        "nonresidentFee": 102,
+        "noteZh": "**非居民 $102**（5 年 $504；居民 $28 / 5 年 $134）。**按日历年**：2027 年执照管 2027 年 1 月 1 日–12 月 31 日（10 V.S.A. § 4263），2026 年 12 月下旬还在开的季节要用 2026 年的执照。这一张就能打 11 月常规季的公鹿、晚季黑熊、小型猎物、毛皮兽和鸟（打水禽另加印花，打火鸡另买火鸡执照，早季黑熊另买熊标签）；弓猎季和前装枪季的鹿另买执照。买的时候要出示以前的狩猎执照（佛蒙特、任何一州或加拿大）或猎人教育证书（见「猎人教育」）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "佛蒙特州水禽印花（Vermont Waterfowl Stamp）",
+        "nameEn": "Vermont Waterfowl Stamp",
+        "residentFee": 7.5,
+        "nonresidentFee": 7.5,
+        "noteZh": "**$7.50，居民和非居民同价**，16 岁以上打野鸭、雁和黑雁要（「Vermont and federal waterfowl stamps are required to hunt migratory waterfowl for hunters 16 and older.」）。管一个日历年，不用签名。打美洲骨顶、丘鹬和沙锥不用印花。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦水禽印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "**$25**（联邦价；佛蒙特指南没印价格，只写「Federal stamps are sold at post offices, federal wildlife refuges, and online」）。16 岁以上打野鸭、雁和黑雁要随身带，并且要签名。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（H.I.P. number）",
+        "nameEn": "Harvest Information Program (H.I.P.) number",
+        "noteZh": "打野鸭、雁、黑雁、美洲骨顶、丘鹬和沙锥都要佛蒙特的 H.I.P. 登记号码（网上或电话 1-877-306-7091，网址在 VFWD 网站）。**指南没印价格**，所以这里不填。",
+        "group": "validation",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "eRegulations：Game Bird Hunting（榛鸡、雉鸡、乌鸦、水禽、丘鹬和沙锥；2026 年 12 月 4 日更新）",
+        "url": "https://www.eregulations.com/vermont/hunting/game-bird-hunting",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01（2026–27 候鸟季节框架，2026 年 8 月 27 日）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Vermont Statutes：10 V.S.A. Appendix chapter 1（Fish and Wildlife Board 规则：§ 33 驼鹿、§ 37 鹿、§ 7 黑熊、§ 44 毛皮兽等）",
+        "url": "https://legislature.vermont.gov/statutes/fullchapter/10APPENDIX/001",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "brant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "黑雁：联邦框架（USFWS 2026–27）大西洋迁飞区 30 天、每天 1 只，在 9 月 24 日前后的星期六到 1 月 31 日之间。佛蒙特的黑雁很少。**2026–27 季（12 月下旬还在进行）和 2027–28 季的佛蒙特日期**都在 VFWD 的 Waterfowl Syllabus 里，指南只写「To Be Announced」，本站访问不了 VFWD 网站。联邦框架要求两边一样：「The seasons, limits, and shooting hours should be the same between New York’s Lake Champlain Zone and Vermont’s Lake Champlain Zone, and between Vermont’s Connecticut River Zone and New Hampshire’s Inland Zone.」（Lake Champlain 区可以对照本站纽约的条目）。要佛蒙特狩猎执照（$102）+ 州印花 $7.50 + 联邦印花 $25 + HIP；只准无毒弹，霰弹枪限 3 发。",
+    "seasonsZh": "- 由 VFWD 在联邦框架内选；日期本站核对不了",
+    "bagLimitZh": "- 联邦框架：每天 1 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（Hunting License）",
+        "nameEn": "Hunting License",
+        "residentFee": 28,
+        "nonresidentFee": 102,
+        "noteZh": "**非居民 $102**（5 年 $504；居民 $28 / 5 年 $134）。**按日历年**：2027 年执照管 2027 年 1 月 1 日–12 月 31 日（10 V.S.A. § 4263），2026 年 12 月下旬还在开的季节要用 2026 年的执照。这一张就能打 11 月常规季的公鹿、晚季黑熊、小型猎物、毛皮兽和鸟（打水禽另加印花，打火鸡另买火鸡执照，早季黑熊另买熊标签）；弓猎季和前装枪季的鹿另买执照。买的时候要出示以前的狩猎执照（佛蒙特、任何一州或加拿大）或猎人教育证书（见「猎人教育」）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "佛蒙特州水禽印花（Vermont Waterfowl Stamp）",
+        "nameEn": "Vermont Waterfowl Stamp",
+        "residentFee": 7.5,
+        "nonresidentFee": 7.5,
+        "noteZh": "**$7.50，居民和非居民同价**，16 岁以上打野鸭、雁和黑雁要（「Vermont and federal waterfowl stamps are required to hunt migratory waterfowl for hunters 16 and older.」）。管一个日历年，不用签名。打美洲骨顶、丘鹬和沙锥不用印花。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦水禽印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "**$25**（联邦价；佛蒙特指南没印价格，只写「Federal stamps are sold at post offices, federal wildlife refuges, and online」）。16 岁以上打野鸭、雁和黑雁要随身带，并且要签名。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（H.I.P. number）",
+        "nameEn": "Harvest Information Program (H.I.P.) number",
+        "noteZh": "打野鸭、雁、黑雁、美洲骨顶、丘鹬和沙锥都要佛蒙特的 H.I.P. 登记号码（网上或电话 1-877-306-7091，网址在 VFWD 网站）。**指南没印价格**，所以这里不填。",
+        "group": "validation",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "eRegulations：Game Bird Hunting（榛鸡、雉鸡、乌鸦、水禽、丘鹬和沙锥；2026 年 12 月 4 日更新）",
+        "url": "https://www.eregulations.com/vermont/hunting/game-bird-hunting",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01（2026–27 候鸟季节框架，2026 年 8 月 27 日）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "american-coot",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "美洲骨顶和野鸭同季（联邦框架每天 15 只）。法律上的水禽印花只管鸭雁类，打骨顶不用印花，但要 HIP；只准无毒弹（「It is illegal to take waterfowl and coots in Vermont while possessing loose shot or shot shells loaded with any shot other than nontoxic shot.」）。日期在 VFWD 的 Syllabus 里，本站核对不了。",
+    "seasonsZh": "- 和野鸭同季（由 VFWD 定）",
+    "bagLimitZh": "- 联邦框架：每天 15 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（Hunting License）",
+        "nameEn": "Hunting License",
+        "residentFee": 28,
+        "nonresidentFee": 102,
+        "noteZh": "**非居民 $102**（5 年 $504；居民 $28 / 5 年 $134）。**按日历年**：2027 年执照管 2027 年 1 月 1 日–12 月 31 日（10 V.S.A. § 4263），2026 年 12 月下旬还在开的季节要用 2026 年的执照。这一张就能打 11 月常规季的公鹿、晚季黑熊、小型猎物、毛皮兽和鸟（打水禽另加印花，打火鸡另买火鸡执照，早季黑熊另买熊标签）；弓猎季和前装枪季的鹿另买执照。买的时候要出示以前的狩猎执照（佛蒙特、任何一州或加拿大）或猎人教育证书（见「猎人教育」）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（H.I.P. number）",
+        "nameEn": "Harvest Information Program (H.I.P.) number",
+        "noteZh": "打野鸭、雁、黑雁、美洲骨顶、丘鹬和沙锥都要佛蒙特的 H.I.P. 登记号码（网上或电话 1-877-306-7091，网址在 VFWD 网站）。**指南没印价格**，所以这里不填。",
+        "group": "validation",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "eRegulations：Game Bird Hunting（榛鸡、雉鸡、乌鸦、水禽、丘鹬和沙锥；2026 年 12 月 4 日更新）",
+        "url": "https://www.eregulations.com/vermont/hunting/game-bird-hunting",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01（2026–27 候鸟季节框架，2026 年 8 月 27 日）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Vermont Statutes：10 V.S.A. chapter 105（执照：§ 4254 抽签和驼鹿、§ 4255 价格、§ 4263 执照年度、§ 4277 水禽印花）",
+        "url": "https://legislature.vermont.gov/statutes/fullchapter/10/105",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "american-woodcock",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "小丘鹬全州都有，最好的时候是 10 月中下旬北方迁来的鸟（Champlain Valley 和 Northeast Kingdom）。要狩猎执照和 HIP，不要印花：「State and federal duck stamps are not required for woodcock or snipe hunting. A H.I.P. number is required to hunt woodcock and common snipe.」日期指南写「To Be Announced」，在 VFWD 的 Syllabus 里（本站访问不了）；联邦框架（东部管理区）是 9 月 13 日–1 月 31 日之间最多 45 天、每天 3 只。",
+    "seasonsZh": "- 由 VFWD 每年定（指南「To Be Announced」）；联邦框架 9 月 13 日–1 月 31 日之间 45 天",
+    "bagLimitZh": "- 联邦框架：每天 3 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（Hunting License）",
+        "nameEn": "Hunting License",
+        "residentFee": 28,
+        "nonresidentFee": 102,
+        "noteZh": "**非居民 $102**（5 年 $504；居民 $28 / 5 年 $134）。**按日历年**：2027 年执照管 2027 年 1 月 1 日–12 月 31 日（10 V.S.A. § 4263），2026 年 12 月下旬还在开的季节要用 2026 年的执照。这一张就能打 11 月常规季的公鹿、晚季黑熊、小型猎物、毛皮兽和鸟（打水禽另加印花，打火鸡另买火鸡执照，早季黑熊另买熊标签）；弓猎季和前装枪季的鹿另买执照。买的时候要出示以前的狩猎执照（佛蒙特、任何一州或加拿大）或猎人教育证书（见「猎人教育」）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（H.I.P. number）",
+        "nameEn": "Harvest Information Program (H.I.P.) number",
+        "noteZh": "打野鸭、雁、黑雁、美洲骨顶、丘鹬和沙锥都要佛蒙特的 H.I.P. 登记号码（网上或电话 1-877-306-7091，网址在 VFWD 网站）。**指南没印价格**，所以这里不填。",
+        "group": "validation",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Game Bird Hunting（榛鸡、雉鸡、乌鸦、水禽、丘鹬和沙锥；2026 年 12 月 4 日更新）",
+        "url": "https://www.eregulations.com/vermont/hunting/game-bird-hunting",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：2027 Quick Reference Guide（2027 年季节速查表；2026 年 12 月 4 日更新）",
+        "url": "https://www.eregulations.com/vermont/hunting/2027-quick-reference-guide",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01（2026–27 候鸟季节框架，2026 年 8 月 27 日）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "wilsons-snipe",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "威氏沙锥（指南叫 common snipe）是候鸟，要狩猎执照和 HIP，不要印花。日期在 VFWD 的 Syllabus 里，本站核对不了；联邦框架是 9 月 1 日–1 月 31 日之间（佛蒙特最晚到 1 月 31 日）最多 107 天、每天 8 只。",
+    "seasonsZh": "- 由 VFWD 每年定；联邦框架 9 月 1 日–1 月 31 日之间 107 天",
+    "bagLimitZh": "- 联邦框架：每天 8 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（Hunting License）",
+        "nameEn": "Hunting License",
+        "residentFee": 28,
+        "nonresidentFee": 102,
+        "noteZh": "**非居民 $102**（5 年 $504；居民 $28 / 5 年 $134）。**按日历年**：2027 年执照管 2027 年 1 月 1 日–12 月 31 日（10 V.S.A. § 4263），2026 年 12 月下旬还在开的季节要用 2026 年的执照。这一张就能打 11 月常规季的公鹿、晚季黑熊、小型猎物、毛皮兽和鸟（打水禽另加印花，打火鸡另买火鸡执照，早季黑熊另买熊标签）；弓猎季和前装枪季的鹿另买执照。买的时候要出示以前的狩猎执照（佛蒙特、任何一州或加拿大）或猎人教育证书（见「猎人教育」）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（H.I.P. number）",
+        "nameEn": "Harvest Information Program (H.I.P.) number",
+        "noteZh": "打野鸭、雁、黑雁、美洲骨顶、丘鹬和沙锥都要佛蒙特的 H.I.P. 登记号码（网上或电话 1-877-306-7091，网址在 VFWD 网站）。**指南没印价格**，所以这里不填。",
+        "group": "validation",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Game Bird Hunting（榛鸡、雉鸡、乌鸦、水禽、丘鹬和沙锥；2026 年 12 月 4 日更新）",
+        "url": "https://www.eregulations.com/vermont/hunting/game-bird-hunting",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01（2026–27 候鸟季节框架，2026 年 8 月 27 日）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "american-crow",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "短嘴鸦 2027 年两段：**1 月 15 日–4 月 11 日**和 **8 月 20 日–12 月 19 日**，**只在周五到周一**（周二到周四关闭），不限量。要狩猎执照（或非居民 $50 小型猎物执照）。",
+    "seasonsZh": "- 1 月 15 日–4 月 11 日、8 月 20 日–12 月 19 日（只周五到周一）\n- 2026 年秋季段到 12 月 18 日（已结束）",
+    "bagLimitZh": "- 不限",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（Hunting License）",
+        "nameEn": "Hunting License",
+        "residentFee": 28,
+        "nonresidentFee": 102,
+        "noteZh": "**非居民 $102**（5 年 $504；居民 $28 / 5 年 $134）。**按日历年**：2027 年执照管 2027 年 1 月 1 日–12 月 31 日（10 V.S.A. § 4263），2026 年 12 月下旬还在开的季节要用 2026 年的执照。这一张就能打 11 月常规季的公鹿、晚季黑熊、小型猎物、毛皮兽和鸟（打水禽另加印花，打火鸡另买火鸡执照，早季黑熊另买熊标签）；弓猎季和前装枪季的鹿另买执照。买的时候要出示以前的狩猎执照（佛蒙特、任何一州或加拿大）或猎人教育证书（见「猎人教育」）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "小型猎物执照（Small Game，只卖非居民）",
+        "nameEn": "Small Game",
+        "nonresidentFee": 50,
+        "noteZh": "**只卖非居民，$50**：「Entitles the holder to take small game, furbearers and other wild animals (except big game) by any lawful means other than a trap.」只打小型猎物和毛皮兽可以用它代替 $102 的狩猎执照；**不能打鹿、熊、驼鹿、火鸡**，也不能诱捕。打水禽：法律写的是要「regular hunting license」（10 V.S.A. § 4277），指南只写「A valid Vermont hunting license」——打野鸭和雁建议买 $102 的狩猎执照。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Game Bird Hunting（榛鸡、雉鸡、乌鸦、水禽、丘鹬和沙锥；2026 年 12 月 4 日更新）",
+        "url": "https://www.eregulations.com/vermont/hunting/game-bird-hunting",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：2027 Quick Reference Guide（2027 年季节速查表；2026 年 12 月 4 日更新）",
+        "url": "https://www.eregulations.com/vermont/hunting/2027-quick-reference-guide",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "ruffed-grouse",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "披肩榛鸡（partridge）是佛蒙特最普遍的高地猎物，Northeast Kingdom 最好。2027 年 **9 月 25 日–12 月 31 日**，每天 4 只；2026 年季到 **12 月 31 日**。小心别误打枞树鸡（州濒危物种，罚款重，打到要报告猎区管理员）。非居民只打小型猎物可以买 $50 小型猎物执照。",
+    "seasonsZh": "- 2027 年：9 月 25 日–12 月 31 日\n- 2026 年：9 月 26 日–12 月 31 日（还在进行）",
+    "bagLimitZh": "- 每天 4 只，持有 8 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（Hunting License）",
+        "nameEn": "Hunting License",
+        "residentFee": 28,
+        "nonresidentFee": 102,
+        "noteZh": "**非居民 $102**（5 年 $504；居民 $28 / 5 年 $134）。**按日历年**：2027 年执照管 2027 年 1 月 1 日–12 月 31 日（10 V.S.A. § 4263），2026 年 12 月下旬还在开的季节要用 2026 年的执照。这一张就能打 11 月常规季的公鹿、晚季黑熊、小型猎物、毛皮兽和鸟（打水禽另加印花，打火鸡另买火鸡执照，早季黑熊另买熊标签）；弓猎季和前装枪季的鹿另买执照。买的时候要出示以前的狩猎执照（佛蒙特、任何一州或加拿大）或猎人教育证书（见「猎人教育」）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "小型猎物执照（Small Game，只卖非居民）",
+        "nameEn": "Small Game",
+        "nonresidentFee": 50,
+        "noteZh": "**只卖非居民，$50**：「Entitles the holder to take small game, furbearers and other wild animals (except big game) by any lawful means other than a trap.」只打小型猎物和毛皮兽可以用它代替 $102 的狩猎执照；**不能打鹿、熊、驼鹿、火鸡**，也不能诱捕。打水禽：法律写的是要「regular hunting license」（10 V.S.A. § 4277），指南只写「A valid Vermont hunting license」——打野鸭和雁建议买 $102 的狩猎执照。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Game Bird Hunting（榛鸡、雉鸡、乌鸦、水禽、丘鹬和沙锥；2026 年 12 月 4 日更新）",
+        "url": "https://www.eregulations.com/vermont/hunting/game-bird-hunting",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：2027 Quick Reference Guide（2027 年季节速查表；2026 年 12 月 4 日更新）",
+        "url": "https://www.eregulations.com/vermont/hunting/2027-quick-reference-guide",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "VFWD：2027 Vermont Hunting & Trapping Guide（官方狩猎和诱捕指南 PDF，52 页，eRegulations 托管）",
+        "url": "https://www.eregulations.com/assets/docs/guides/27VTHD_LR.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "ring-necked-pheasant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "环颈雉和榛鸡同季（2027 年 9 月 25 日–12 月 31 日），每天 2 只；但「Practically nonexistent except by private stocking.」——野外基本只有私人放养的。",
+    "seasonsZh": "- 2027 年：9 月 25 日–12 月 31 日\n- 2026 年：9 月 26 日–12 月 31 日",
+    "bagLimitZh": "- 每天 2 只，持有 4 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（Hunting License）",
+        "nameEn": "Hunting License",
+        "residentFee": 28,
+        "nonresidentFee": 102,
+        "noteZh": "**非居民 $102**（5 年 $504；居民 $28 / 5 年 $134）。**按日历年**：2027 年执照管 2027 年 1 月 1 日–12 月 31 日（10 V.S.A. § 4263），2026 年 12 月下旬还在开的季节要用 2026 年的执照。这一张就能打 11 月常规季的公鹿、晚季黑熊、小型猎物、毛皮兽和鸟（打水禽另加印花，打火鸡另买火鸡执照，早季黑熊另买熊标签）；弓猎季和前装枪季的鹿另买执照。买的时候要出示以前的狩猎执照（佛蒙特、任何一州或加拿大）或猎人教育证书（见「猎人教育」）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "小型猎物执照（Small Game，只卖非居民）",
+        "nameEn": "Small Game",
+        "nonresidentFee": 50,
+        "noteZh": "**只卖非居民，$50**：「Entitles the holder to take small game, furbearers and other wild animals (except big game) by any lawful means other than a trap.」只打小型猎物和毛皮兽可以用它代替 $102 的狩猎执照；**不能打鹿、熊、驼鹿、火鸡**，也不能诱捕。打水禽：法律写的是要「regular hunting license」（10 V.S.A. § 4277），指南只写「A valid Vermont hunting license」——打野鸭和雁建议买 $102 的狩猎执照。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Game Bird Hunting（榛鸡、雉鸡、乌鸦、水禽、丘鹬和沙锥；2026 年 12 月 4 日更新）",
+        "url": "https://www.eregulations.com/vermont/hunting/game-bird-hunting",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "bobwhite-quail",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "山齿鹑没有禁猎期、不限量，但佛蒙特野外基本没有（「Practically nonexistent except by private stocking.」），只有私人放养的。",
+    "seasonsZh": "- 全年",
+    "bagLimitZh": "- 不限",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（Hunting License）",
+        "nameEn": "Hunting License",
+        "residentFee": 28,
+        "nonresidentFee": 102,
+        "noteZh": "**非居民 $102**（5 年 $504；居民 $28 / 5 年 $134）。**按日历年**：2027 年执照管 2027 年 1 月 1 日–12 月 31 日（10 V.S.A. § 4263），2026 年 12 月下旬还在开的季节要用 2026 年的执照。这一张就能打 11 月常规季的公鹿、晚季黑熊、小型猎物、毛皮兽和鸟（打水禽另加印花，打火鸡另买火鸡执照，早季黑熊另买熊标签）；弓猎季和前装枪季的鹿另买执照。买的时候要出示以前的狩猎执照（佛蒙特、任何一州或加拿大）或猎人教育证书（见「猎人教育」）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "小型猎物执照（Small Game，只卖非居民）",
+        "nameEn": "Small Game",
+        "nonresidentFee": 50,
+        "noteZh": "**只卖非居民，$50**：「Entitles the holder to take small game, furbearers and other wild animals (except big game) by any lawful means other than a trap.」只打小型猎物和毛皮兽可以用它代替 $102 的狩猎执照；**不能打鹿、熊、驼鹿、火鸡**，也不能诱捕。打水禽：法律写的是要「regular hunting license」（10 V.S.A. § 4277），指南只写「A valid Vermont hunting license」——打野鸭和雁建议买 $102 的狩猎执照。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Game Bird Hunting（榛鸡、雉鸡、乌鸦、水禽、丘鹬和沙锥；2026 年 12 月 4 日更新）",
+        "url": "https://www.eregulations.com/vermont/hunting/game-bird-hunting",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Vermont Statutes：10 V.S.A. Appendix chapter 1（Fish and Wildlife Board 规则：§ 33 驼鹿、§ 37 鹿、§ 7 黑熊、§ 44 毛皮兽等）",
+        "url": "https://legislature.vermont.gov/statutes/fullchapter/10APPENDIX/001",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "chukar",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "石鸡没有禁猎期、不限量；佛蒙特没有野生种群，只有私人放养的（放养要 VFWD 许可）。",
+    "seasonsZh": "- 全年",
+    "bagLimitZh": "- 不限",
+    "tagFees": [
+      {
+        "nameZh": "狩猎执照（Hunting License）",
+        "nameEn": "Hunting License",
+        "residentFee": 28,
+        "nonresidentFee": 102,
+        "noteZh": "**非居民 $102**（5 年 $504；居民 $28 / 5 年 $134）。**按日历年**：2027 年执照管 2027 年 1 月 1 日–12 月 31 日（10 V.S.A. § 4263），2026 年 12 月下旬还在开的季节要用 2026 年的执照。这一张就能打 11 月常规季的公鹿、晚季黑熊、小型猎物、毛皮兽和鸟（打水禽另加印花，打火鸡另买火鸡执照，早季黑熊另买熊标签）；弓猎季和前装枪季的鹿另买执照。买的时候要出示以前的狩猎执照（佛蒙特、任何一州或加拿大）或猎人教育证书（见「猎人教育」）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "小型猎物执照（Small Game，只卖非居民）",
+        "nameEn": "Small Game",
+        "nonresidentFee": 50,
+        "noteZh": "**只卖非居民，$50**：「Entitles the holder to take small game, furbearers and other wild animals (except big game) by any lawful means other than a trap.」只打小型猎物和毛皮兽可以用它代替 $102 的狩猎执照；**不能打鹿、熊、驼鹿、火鸡**，也不能诱捕。打水禽：法律写的是要「regular hunting license」（10 V.S.A. § 4277），指南只写「A valid Vermont hunting license」——打野鸭和雁建议买 $102 的狩猎执照。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Game Bird Hunting（榛鸡、雉鸡、乌鸦、水禽、丘鹬和沙锥；2026 年 12 月 4 日更新）",
+        "url": "https://www.eregulations.com/vermont/hunting/game-bird-hunting",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Vermont Statutes：10 V.S.A. Appendix chapter 1（Fish and Wildlife Board 规则：§ 33 驼鹿、§ 37 鹿、§ 7 黑熊、§ 44 毛皮兽等）",
+        "url": "https://legislature.vermont.gov/statutes/fullchapter/10APPENDIX/001",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "spruce-grouse",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "枞树鸡是佛蒙特州濒危物种，禁猎：「Other wild birds including spruce grouse and Hungarian partridge have no open season.」打榛鸡时误伤也违法、罚款重。",
+    "sources": [
+      {
+        "label": "eRegulations：Game Bird Hunting（榛鸡、雉鸡、乌鸦、水禽、丘鹬和沙锥；2026 年 12 月 4 日更新）",
+        "url": "https://www.eregulations.com/vermont/hunting/game-bird-hunting",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "VFWD：2027 Vermont Hunting & Trapping Guide（官方狩猎和诱捕指南 PDF，52 页，eRegulations 托管）",
+        "url": "https://www.eregulations.com/assets/docs/guides/27VTHD_LR.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "gray-partridge",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "灰山鹑（Hungarian partridge）在佛蒙特没有开放季：「Other wild birds including spruce grouse and Hungarian partridge have no open season.」",
+    "sources": [
+      {
+        "label": "eRegulations：Game Bird Hunting（榛鸡、雉鸡、乌鸦、水禽、丘鹬和沙锥；2026 年 12 月 4 日更新）",
+        "url": "https://www.eregulations.com/vermont/hunting/game-bird-hunting",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  }
+]

@@ -1,0 +1,1024 @@
+{
+  "code": "VT",
+  "nameZh": "佛蒙特州",
+  "nameEn": "Vermont",
+  "agency": {
+    "name": "Vermont Fish & Wildlife Department (VFWD)",
+    "url": "https://vtfishandwildlife.com/"
+  },
+  "licenseYear": "2027（日历年执照，2027 年 1 月 1 日–12 月 31 日；2027 年狩猎和诱捕指南）",
+  "center": [
+    43.87,
+    -72.45
+  ],
+  "zoom": 7,
+  "mapNoteZh": "佛蒙特州共 7 个地图层，没有从 PDF 地图或图片描图。边界数据来源：佛蒙特州自然资源局（Vermont Agency of Natural Resources，ANR）的开放 GIS 数据——野生动物管理单元（WMU A—Q，其中 D、E、F、J 各分两个子单元：D1/D2、E1/E2、F1/F2、J1/J2）、水禽狩猎区（Lake Champlain、Interior、Connecticut River 三区）、扩大射箭区（Expanded Archery Zones，8 处）和佛蒙特鱼类和野生动物局（Vermont Fish and Wildlife Department）管理的 105 处野生动物管理区（WMA，取自 ANR 州有土地数据集“ANR Land Dataset (Unit)”）；美国地质调查局（USGS）PAD-US 4.1 的 Green Mountain 国家森林联邦土地（不含林内私有地）；美国鱼类及野生动物管理局（USFWS）2026—2027 年狩猎单元图层里 Missisquoi 国家野生动物保护区（可打猎的单元合并成一块）和 Silvio O. Conte 国家鱼类和野生动物保护区在佛蒙特的三个可打猎单元（Nulhegan Basin、West River、Putney）；美国人口普查局 TIGER/Line 2025 县界（14 个县，含 Champlain 湖水域）。ANR 的 Connecticut River 水禽区图层还画进了新罕布什尔州一侧，本图只画佛蒙特境内部分；这一区的水禽季节和规则按新罕布什尔州的 Inland Zone 规则公布，Connecticut River 河面属新罕布什尔州，没有画。WMA 包括 ANR 持有保护地役权（easement）的私有土地：按 ANR 地块记录，约 4,900 英亩只允许有限的公众进入、约 140 英亩不允许公众进入（主要在 Les Newell、Kibling Hill、East Hill、South Bay 等 WMA），现场以标示为准。佛蒙特鱼类和野生动物局的网站不允许本站爬虫访问，所以没有用它的 WMA 地图和 WMU 边界说明；规则手册里的 WMU 地图只读了文字标注。没有画：州禁猎区（State Game Refuges）和受控狩猎区、州立森林和州立公园、镇界（各镇规则按所在 WMU 或县使用）、Connecticut River 河面。手册没有 CWD 管理区。公共土地之间可能重叠。各边界只供规划参考，现场以标示为准；ANR 说明数据可能有误差，使用者须自行判断用途（扩大射箭区图层“按原样”提供，只供参考和规划）；USFWS 说明狩猎单元图层只供参考，不是法律测量。数据来源：Vermont Agency of Natural Resources（VT ANR）；ANR 的数据使用说明随数据一起发布在 geo/vt/metadata/。为了加载快做了简化：只删减多余的点，相邻分区共用的边界简化后仍重合，边界最多偏离约 16 米；很小的岛和地块会被省略。",
+  "licenses": [
+    {
+      "id": "hunting-license",
+      "nameZh": "狩猎执照（Hunting License）",
+      "nameEn": "Hunting License",
+      "residentFee": 28,
+      "nonresidentFee": 102,
+      "noteZh": "**非居民 $102**（5 年 $504；居民 $28 / 5 年 $134）。**按日历年**：2027 年执照管 2027 年 1 月 1 日–12 月 31 日（10 V.S.A. § 4263），2026 年 12 月下旬还在开的季节要用 2026 年的执照。这一张就能打 11 月常规季的公鹿、晚季黑熊、小型猎物、毛皮兽和鸟（打水禽另加印花，打火鸡另买火鸡执照，早季黑熊另买熊标签）；弓猎季和前装枪季的鹿另买执照。买的时候要出示以前的狩猎执照（佛蒙特、任何一州或加拿大）或猎人教育证书（见「猎人教育」）。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "moose",
+        "black-bear",
+        "wild-turkey",
+        "ducks",
+        "geese",
+        "snow-goose",
+        "brant",
+        "american-coot",
+        "american-woodcock",
+        "wilsons-snipe",
+        "ruffed-grouse",
+        "ring-necked-pheasant",
+        "bobwhite-quail",
+        "chukar",
+        "american-crow",
+        "tree-squirrel",
+        "red-squirrel",
+        "cottontail-rabbit",
+        "snowshoe-hare",
+        "groundhog",
+        "porcupine",
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "opossum",
+        "skunk",
+        "weasel",
+        "bobcat",
+        "muskrat"
+      ],
+      "required": true
+    },
+    {
+      "id": "combination-license",
+      "nameZh": "狩猎和钓鱼组合执照（Combination Hunting/Fishing）",
+      "nameEn": "Combination Hunting/Fishing",
+      "residentFee": 47,
+      "nonresidentFee": 143,
+      "noteZh": "**非居民 $143**（5 年 $709；居民 $47 / 5 年 $229）：狩猎执照加钓鱼执照，打猎的权利和狩猎执照一样。只打猎不用买。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "moose",
+        "black-bear",
+        "wild-turkey",
+        "ducks",
+        "geese",
+        "snow-goose",
+        "brant",
+        "american-coot",
+        "american-woodcock",
+        "wilsons-snipe",
+        "ruffed-grouse",
+        "ring-necked-pheasant",
+        "bobwhite-quail",
+        "chukar",
+        "american-crow",
+        "tree-squirrel",
+        "red-squirrel",
+        "cottontail-rabbit",
+        "snowshoe-hare",
+        "groundhog",
+        "porcupine",
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "opossum",
+        "skunk",
+        "weasel",
+        "bobcat",
+        "muskrat"
+      ],
+      "optional": true
+    },
+    {
+      "id": "small-game-license",
+      "nameZh": "小型猎物执照（Small Game，只卖非居民）",
+      "nameEn": "Small Game",
+      "nonresidentFee": 50,
+      "noteZh": "**只卖非居民，$50**：「Entitles the holder to take small game, furbearers and other wild animals (except big game) by any lawful means other than a trap.」只打小型猎物和毛皮兽可以用它代替 $102 的狩猎执照；**不能打鹿、熊、驼鹿、火鸡**，也不能诱捕。打水禽：法律写的是要「regular hunting license」（10 V.S.A. § 4277），指南只写「A valid Vermont hunting license」——打野鸭和雁建议买 $102 的狩猎执照。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "snow-goose",
+        "brant",
+        "american-coot",
+        "american-woodcock",
+        "wilsons-snipe",
+        "ruffed-grouse",
+        "ring-necked-pheasant",
+        "bobwhite-quail",
+        "chukar",
+        "american-crow",
+        "tree-squirrel",
+        "red-squirrel",
+        "cottontail-rabbit",
+        "snowshoe-hare",
+        "groundhog",
+        "porcupine",
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "opossum",
+        "skunk",
+        "weasel",
+        "bobcat",
+        "muskrat"
+      ],
+      "optional": true
+    },
+    {
+      "id": "mentored-hunting-license",
+      "nameZh": "导师狩猎执照（Mentored Hunting）",
+      "nameEn": "Mentored Hunting",
+      "residentFee": 10,
+      "nonresidentFee": 10,
+      "noteZh": "**$10，居民和非居民同价**：给从没上过猎人教育、也从没在任何州或省持过狩猎执照的人试猎；必须在持佛蒙特狩猎执照的 21 岁以上成人 15 英尺以内、由他直接控制，一个人一生最多发两次，「not eligible to hold a moose permit」，也不能参加青少年和新手周末。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "moose",
+        "black-bear",
+        "wild-turkey",
+        "ducks",
+        "geese",
+        "snow-goose",
+        "brant",
+        "american-coot",
+        "american-woodcock",
+        "wilsons-snipe",
+        "ruffed-grouse",
+        "ring-necked-pheasant",
+        "bobwhite-quail",
+        "chukar",
+        "american-crow",
+        "tree-squirrel",
+        "red-squirrel",
+        "cottontail-rabbit",
+        "snowshoe-hare",
+        "groundhog",
+        "porcupine",
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "opossum",
+        "skunk",
+        "weasel",
+        "bobcat",
+        "muskrat"
+      ],
+      "optional": true
+    },
+    {
+      "id": "archery-deer-license",
+      "nameZh": "弓猎鹿执照（Archery-Deer，要狩猎执照）",
+      "nameEn": "Archery-Deer (hunting license needed)",
+      "residentFee": 23,
+      "nonresidentFee": 38,
+      "noteZh": "**非居民 $38**（居民 $23），在 $102 狩猎执照之外买；「Archery deer tag is only for use in archery deer season.」弓猎季 10 月 1 日–12 月 15 日（扩大射箭区 9 月 15 日起，只准无角鹿）。买弓猎执照要以前的弓猎执照或弓猎教育证书（见「猎人教育」）。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "archery-only-deer-license",
+      "nameZh": "非居民单独弓猎鹿执照（Archery Only-Deer，不用狩猎执照）",
+      "nameEn": "Archery Only-Deer (hunting license NOT needed)",
+      "nonresidentFee": 75,
+      "noteZh": "**只卖非居民，$75，不用另买狩猎执照**——只在弓猎季打鹿的外州人最便宜（$75 比 $102 + $38 = $140 省 $65）。只能在弓猎季用；打别的猎物还是要狩猎执照。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "muzzleloader-deer-license",
+      "nameZh": "前装枪鹿执照（Muzzleloader-Deer，要狩猎执照）",
+      "nameEn": "Muzzleloader-Deer (hunting license needed)",
+      "residentFee": 23,
+      "nonresidentFee": 40,
+      "noteZh": "**非居民 $40**（居民 $23），在狩猎执照之外买；「Muzzleloader deer licenses are only valid for use in muzzleloader deer season.」12 月前装枪季 11 月 29 日–12 月 12 日；10 月前装枪季（10 月 28–31 日）只打无角鹿，还要无角鹿许可。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "second-buck-tag",
+      "nameZh": "第二头公鹿标签（Second Buck Tag）",
+      "nameEn": "Second Buck Tag",
+      "residentFee": 25,
+      "nonresidentFee": 38,
+      "noteZh": "**非居民 $38**（居民 $25；2027 年第一次印进价格表）。条件：已经打到并上报一头无角鹿，第一头公鹿至少一支角有 3 个以上分叉；全年仍最多 4 头鹿。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "turkey-license",
+      "nameZh": "火鸡执照（Turkey，要狩猎执照）",
+      "nameEn": "Turkey (hunting license needed)",
+      "residentFee": 23,
+      "nonresidentFee": 38,
+      "noteZh": "**非居民 $38**（居民 $23），在狩猎执照之外买，带标签：「A current hunting or combination license and current turkey license with tag are required to hunt turkey.」春季每人 2 只有须火鸡、秋季 1 只。直接买，不抽签。15 岁以下上过猎人教育的青少年可以免费领青少年火鸡标签（仍要买狩猎执照和火鸡执照）。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "wild-turkey"
+      ]
+    },
+    {
+      "id": "bear-tag",
+      "nameZh": "早季黑熊标签（Bear，早季要狩猎执照）",
+      "nameEn": "Bear (early bear season — hunting license also needed)",
+      "residentFee": 5,
+      "nonresidentFee": 15,
+      "noteZh": "**非居民 $15**（居民 $5），在狩猎执照之外买：「An early season tag is required from September 1 through the day before the first day of the regular November deer season.」2027 年早季 9 月 1 日–11 月 12 日；晚季 11 月 13–21 日只要狩猎执照。指南提醒黑熊规则在修改中：「to hunt bear in 2027, hunters may need to purchase a bear tag in addition to their hunting license.」每人每年 1 头熊。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "black-bear"
+      ]
+    },
+    {
+      "id": "moose-lottery-application",
+      "nameZh": "驼鹿抽签申请费（Moose Lottery Application）",
+      "nameEn": "Moose lottery application",
+      "residentFee": 10,
+      "nonresidentFee": 25,
+      "noteZh": "**非居民 $25、居民 $10，每份都不退**——指南没印这个价，来自法律 10 V.S.A. § 4254(h)：「each nonresident entering the lottery shall submit a nonrefundable fee of $25.00 with each application」。常规季和弓猎季是两个抽签，每个每年各交 1 份。申请期和截止日只在 VFWD 网站（指南：「Moose hunting information will be available on Fish & Wildlife's website in April.」），本站访问不了。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "moose"
+      ]
+    },
+    {
+      "id": "moose-license",
+      "nameZh": "驼鹿执照（中签后买，Moose License）",
+      "nameEn": "Moose license",
+      "residentFee": 100,
+      "nonresidentFee": 350,
+      "noteZh": "**中签后付：非居民 $350**（居民 $100；10 V.S.A. § 4255，「Big game licenses (all require a hunting license)」——还要有效的佛蒙特狩猎执照）。中签通知寄出后 15 天内交回表格和费用。指南没印这个价。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "moose"
+      ]
+    },
+    {
+      "id": "antlerless-permit-application",
+      "nameZh": "无角鹿许可抽签申请费（Antlerless Deer Permit Application）",
+      "nameEn": "Antlerless deer permit application",
+      "residentFee": 10,
+      "nonresidentFee": 25,
+      "noteZh": "**非居民 $25、居民 $10，不退**（10 V.S.A. § 4081(g)：「For a nonrefundable fee of $10.00 for residents and $25.00 for nonresidents, a person may apply for a permit. Each person may submit only one application for a permit.」）。抽签剩下的许可先到先得，法律写非居民也是 $25。哪些 WMU 发许可、发多少，由委员会每年初夏定，只在 VFWD 网站。指南没印这个价。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "vermont-waterfowl-stamp",
+      "nameZh": "佛蒙特州水禽印花（Vermont Waterfowl Stamp）",
+      "nameEn": "Vermont Waterfowl Stamp",
+      "residentFee": 7.5,
+      "nonresidentFee": 7.5,
+      "noteZh": "**$7.50，居民和非居民同价**，16 岁以上打野鸭、雁和黑雁要（「Vermont and federal waterfowl stamps are required to hunt migratory waterfowl for hunters 16 and older.」）。管一个日历年，不用签名。打美洲骨顶、丘鹬和沙锥不用印花。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "snow-goose",
+        "brant"
+      ]
+    },
+    {
+      "id": "federal-duck-stamp",
+      "nameZh": "联邦水禽印花（Federal Duck Stamp）",
+      "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+      "residentFee": 25,
+      "nonresidentFee": 25,
+      "noteZh": "**$25**（联邦价；佛蒙特指南没印价格，只写「Federal stamps are sold at post offices, federal wildlife refuges, and online」）。16 岁以上打野鸭、雁和黑雁要随身带，并且要签名。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "snow-goose",
+        "brant"
+      ]
+    },
+    {
+      "id": "hip-registration",
+      "nameZh": "HIP 候鸟登记（H.I.P. number）",
+      "nameEn": "Harvest Information Program (H.I.P.) number",
+      "noteZh": "打野鸭、雁、黑雁、美洲骨顶、丘鹬和沙锥都要佛蒙特的 H.I.P. 登记号码（网上或电话 1-877-306-7091，网址在 VFWD 网站）。**指南没印价格**，所以这里不填。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "snow-goose",
+        "brant",
+        "american-coot",
+        "american-woodcock",
+        "wilsons-snipe"
+      ],
+      "optional": true
+    },
+    {
+      "id": "trapping-license",
+      "nameZh": "诱捕执照（Trapping）",
+      "nameEn": "Trapping",
+      "residentFee": 23,
+      "nonresidentFee": 305,
+      "noteZh": "**非居民 $305**（5 年 $1,519；居民 $23 / 5 年 $109）。在别人土地上诱捕要它；买的时候要以前的诱捕执照或诱捕教育证书。持证人每年都要交诱捕报告（没诱捕也要交）。只用枪或弓打毛皮兽不用这张。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "beaver",
+        "river-otter",
+        "mink",
+        "muskrat",
+        "fisher",
+        "bobcat",
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "opossum",
+        "skunk",
+        "weasel"
+      ],
+      "optional": true
+    }
+  ],
+  "feesNoteZh": "价格来自 2027 Vermont Hunting & Trapping Guide 的 2027 License Fees 表（eRegulations 同表，2026 年 12 月 4 日更新）；表上写「Licenses and permit applications and their fees are available online at the Vermont Fish and Wildlife website」——驼鹿和无角鹿的抽签费、驼鹿执照价表上没有，按法律（10 V.S.A. § 4254(h)、§ 4081(g)、§ 4255）填。**执照按日历年**（2027 年 1 月 1 日–12 月 31 日）。**非居民最低花费**：11 月常规季打公鹿 = 狩猎执照 **$102**；只在弓猎季打鹿 = **$75**（单独弓猎执照，不用狩猎执照），或 $102 + 弓猎 $38 = $140（同时还能打别的）；12 月前装枪季 = $102 + $40 = **$142**；火鸡 = $102 + $38 = **$140**；早季黑熊 = $102 + $15 = **$117**（晚季只要 $102）；野鸭和雁 = $102 + 州印花 $7.50 + 联邦印花 $25 = **$134.50**（加 HIP 登记）；只打小型猎物和毛皮兽 = 小型猎物执照 **$50**；驼鹿 = 每份抽签 **$25**（不退），中签再付 **$350**；无角鹿许可抽签每份 **$25**。价格里含 $1.50 由代理点留下的手续费（10 V.S.A. § 4254(e)(9)）。居民对照：狩猎执照 $28，组合 $47。",
+  "pointSystem": {
+    "type": "hybrid",
+    "summaryZh": "佛蒙特只有**驼鹿**（常规季和弓猎季分开抽）和**无角鹿许可**要抽签，其余都直接买。两种都是**随机抽签、非居民最多 10%**；驼鹿中签后 5 年不能再报，规则提到 bonus point 但没写怎么加权；无角鹿地主优先、没有积分。申请费非居民 $25、居民 $10，不退。许可数、申请期和抽签结果只在 VFWD 网站，本站访问不了，所以没有中签率。",
+    "headlineZh": "驼鹿和无角鹿许可随机抽签，非居民最多 10%，每份 $25 不退；驼鹿中签 5 年内不能再报；其余直接买执照。",
+    "explainZh": "佛蒙特**只有驼鹿和无角鹿许可要抽签**（还有带狗打郊狼的许可，申请超过 100 份时抽）。公鹿、弓猎、前装枪、黑熊、火鸡、小型猎物和水禽都是**直接买执照**。\n\n**驼鹿**（10 V.S.A. App. § 33 驼鹿管理规则）：常规季和弓猎季**各抽一次**，每人每年各交 1 份申请、全年最多 1 张许可；随机抽签，中签的常规季猎人按 WMU 偏好分配；**非居民最多 10%**；中过签 **5 年内不能再报**。规则提到 bonus point，但怎么加权只在 VFWD 网站，本站不模拟。\n\n**无角鹿**（10 V.S.A. § 4081(g) 和 App. § 37 鹿管理规则）：25 英亩以上的地主先拿，剩下的随机抽，**非居民最多 10%**，再剩下的先到先得；每人只交 1 份申请，没有积分。\n\n**申请费都是非居民 $25、居民 $10，不退**（法律，指南没印）。**许可数、申请期、申请人数和中签结果只在 VFWD 网站**，本站访问不了，所以佛蒙特没有中签率。",
+    "rows": [
+      {
+        "speciesZh": "驼鹿常规季抽签（Regular Season Moose Lottery）",
+        "speciesIds": [
+          "moose"
+        ],
+        "choices": "每人每年最多 1 份完整申请（「no more than one complete application from any applicant per year for each of the two separate lotteries held」）；按偏好列 WMU（能列几个没写）；每份 **$25 非居民 / $10 居民，不退**（法律 10 V.S.A. § 4254(h)，指南没印）；申请期和截止日只在 VFWD 网站，指南只写「Moose hunting information will be available on Fish & Wildlife's website in April.」",
+        "firstRoundZh": "**纯随机**：「The Department will hold, or cause to be held, a transparent, random drawing to include all persons who have submitted a complete application.」中签的人按 WMU 偏好分：「Selected regular season applicants will receive a permit for their WMU of preference until the permit quota for their preferred WMU is filled at which time a permit will be awarded for their second choice WMU, and so on.」",
+        "splitZh": "许可数和类型（不分公母 / 公 / 母）由委员会每年定，指南没印（2027 年常规季如果开放是 10 月 16–24 日）。另外：最多 10%（最多 6 张）给佛蒙特**居民**退伍军人的优先抽签；最多 10%（最多 6 张）拍卖（最低出价由局长定，不低于 $1,500）；最多 3 张免费许可给重病患者。每人每年最多 1 张驼鹿许可（常规季和弓猎季合计）",
+        "nonresidentZh": "能报；**最多 10% 的许可给非居民**：「Ten (10) percent of the moose hunting permits may be issued to non-resident hunters.」中签再付驼鹿执照 **$350**，还要佛蒙特狩猎执照（$102）",
+        "resetZh": "**中签后 5 年不能再报**：「Moose lottery winners must wait 5 years before applying again for the moose lottery.」规则也提到 bonus point（「No person who has held a valid Vermont moose hunting permit in any of the previous five (5) years may apply for a moose hunting permit or a bonus point in the current calendar year.」），法律要求部门定一个「award applicants bonus points」的办法，但**积分怎么加权指南和规则都没写**（只在 VFWD 网站，本站访问不了），本站不模拟"
+      },
+      {
+        "speciesZh": "驼鹿弓猎季抽签（Archery Season Moose Lottery）",
+        "speciesIds": [
+          "moose"
+        ],
+        "choices": "和常规季**分开抽**，每人每年也只能交 1 份；同样每份 $25 非居民 / $10 居民不退；申请期只在 VFWD 网站",
+        "firstRoundZh": "**纯随机**：「The Department will hold, or cause to be held, a transparent, random drawing to include all persons who have submitted a complete application.」",
+        "splitZh": "弓猎季 10 月 1–7 日（委员会定是否开放、发多少许可）。领许可时要出示弓猎执照或弓猎教育证书：「archery moose season permit recipients and designated sub-permittees must show proof of having held an archery license or a certificate of satisfactory completion of a bowhunter education course」",
+        "nonresidentZh": "能报；和常规季一样最多 10% 给非居民；中签付 $350 并要佛蒙特狩猎执照",
+        "resetZh": "**中签后 5 年不能再报**：「Moose lottery winners must wait 5 years before applying again for the moose lottery.」规则也提到 bonus point（「No person who has held a valid Vermont moose hunting permit in any of the previous five (5) years may apply for a moose hunting permit or a bonus point in the current calendar year.」），法律要求部门定一个「award applicants bonus points」的办法，但**积分怎么加权指南和规则都没写**（只在 VFWD 网站，本站访问不了），本站不模拟"
+      },
+      {
+        "speciesZh": "无角鹿许可抽签（Antlerless Deer Permits）",
+        "speciesIds": [
+          "whitetail-deer"
+        ],
+        "choices": "**每人只能交 1 份申请**，每份 **$25 非居民 / $10 居民，不退**（10 V.S.A. § 4081(g)）；哪些 WMU 发许可、发多少由委员会每年初夏定，申请期只在 VFWD 网站",
+        "firstRoundZh": "WMU 里有 25 英亩以上连片土地（不标示禁猎）的地主先拿；剩下的**随机抽**：「Permits remaining after allocation pursuant to subdivision (a) of this subsection shall be issued by lottery.」再剩下的先到先得",
+        "splitZh": "每张许可 1 头无角鹿，只在许可上的 WMU、11 月常规季和 10 月 / 12 月前装枪季有效（2026 年起常规季也能用）；同时最多持 2 张（不同 WMU），**只有 1 张能从抽签拿**，第二张只能买剩余许可",
+        "nonresidentZh": "能报；**抽签最多 10% 给非居民**：「Not more than ten percent of permits may be issued to nonresident applicants.」先到先得的剩余许可也是 10%",
+        "resetZh": "没有积分"
+      },
+      {
+        "speciesZh": "带狗打郊狼许可（Coyote Dog Permit）",
+        "speciesIds": [
+          "coyote"
+        ],
+        "choices": "向局长申请；申请期、截止日和费用只在 VFWD 网站；还要佛蒙特狩猎执照和在部门登记的狗",
+        "firstRoundZh": "申请超过 100 份时随机抽 100 张：「a transparent, random drawing to select 100 permits and to ensure that not more than 10% of permits issued by the Department are issued to non-residents」",
+        "splitZh": "带狗打郊狼季 12 月 15 日–3 月 31 日（不带狗全年都能打）",
+        "nonresidentZh": "非居民许可不超过上一年居民许可数的 10%，非居民申请多时最多 10 张先到先得",
+        "resetZh": "没有积分"
+      }
+    ],
+    "keyPointsZh": [
+      "**大部分不用抽签**：非居民狩猎执照 **$102** 就能在 11 月常规季打 1 头公鹿；弓猎季只打鹿买 **$75** 单独弓猎执照；火鸡加 $38，早季黑熊加 $15。",
+      "**驼鹿**：常规季（2027 年推算 10 月 16–24 日）和弓猎季（10 月 1–7 日）分开抽，每份 $25 不退，非居民最多 10%，中签再付 $350；申请信息 4 月在 VFWD 网站公布。",
+      "**无角鹿许可**：每人 1 份申请（$25），非居民最多 10%；10 月前装枪季只能打无角鹿，必须有许可。",
+      "**中签率、许可数和收获统计都没有**：VFWD 只在自己的网站公布，本站的抓取程序不允许访问。",
+      "**现在（2026 年 12 月下旬）能做的**：榛鸡、灰松鼠、浣熊狩猎到 12 月 31 日；兔和野兔到 2027 年 3 月 14 日（WMU D、E 到 3 月 31 日）；狐狩猎到 2 月 14 日；郊狼全年；短尾猫狩猎 1 月 10 日–2 月 7 日。1 月 1 日起要用 2027 年执照。"
+    ]
+  },
+  "deadlines": [
+    {
+      "id": "vt-2026-small-game-close",
+      "titleZh": "2026 年披肩榛鸡、雉鸡、灰松鼠和浣熊狩猎季最后一天",
+      "date": "2026-12-31",
+      "speciesIds": [
+        "ruffed-grouse",
+        "ring-necked-pheasant",
+        "tree-squirrel",
+        "raccoon"
+      ],
+      "noteZh": "2026 年：榛鸡和雉鸡 9 月 26 日–12 月 31 日，灰松鼠 9 月 1 日–12 月 31 日，浣熊狩猎 10 月 10 日–12 月 31 日。2026 年的执照也在 12 月 31 日到期。",
+      "url": "https://www.eregulations.com/vermont/hunting/2027-quick-reference-guide"
+    },
+    {
+      "id": "vt-2026-trapping-close",
+      "titleZh": "2026 年多数毛皮兽诱捕季最后一天（水貂、臭鼬、狐、浣熊、郊狼、负鼠、鼬、渔貂）",
+      "date": "2026-12-31",
+      "speciesIds": [
+        "mink",
+        "skunk",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "coyote",
+        "opossum",
+        "weasel",
+        "fisher"
+      ],
+      "noteZh": "2026 年诱捕：水貂、臭鼬、赤狐和灰狐、浣熊、郊狼、负鼠、鼬 10 月 24 日–12 月 31 日；渔貂 12 月 1–31 日。之后到 10 月第四个星期六都不准在陆地下夹。水獭、麝鼠、河狸诱捕到 2027 年 3 月 31 日。",
+      "url": "https://www.eregulations.com/vermont/hunting/furbearer-hunting-trapping"
+    },
+    {
+      "id": "vt-2027-licenses-open",
+      "titleZh": "2027 年执照生效（日历年执照）",
+      "date": "2027-01-01",
+      "speciesIds": [],
+      "noteZh": "佛蒙特的狩猎、诱捕执照和州水禽印花都按日历年：2027 年 1 月 1 日–12 月 31 日。1 月起还开着的季节（野兔、狐、郊狼、短尾猫、乌鸦、水獭 / 麝鼠 / 河狸诱捕）要用 2027 年执照。",
+      "url": "https://www.eregulations.com/vermont/hunting/2027-license-fees"
+    },
+    {
+      "id": "vt-2027-bobcat-hunting-open",
+      "titleZh": "短尾猫狩猎季开始（到 2 月 7 日）",
+      "date": "2027-01-10",
+      "speciesIds": [
+        "bobcat"
+      ],
+      "noteZh": "短尾猫狩猎 1 月 10 日–2 月 7 日（诱捕季是 12 月 1–16 日）。打到的短尾猫要在季末 48 小时内向猎区管理员上报，运出州前挂标签。",
+      "url": "https://www.eregulations.com/vermont/hunting/2027-quick-reference-guide"
+    },
+    {
+      "id": "vt-2027-crow-spring-open",
+      "titleZh": "短嘴鸦春季段开始（只在周五到周一，到 4 月 11 日）",
+      "date": "2027-01-15",
+      "speciesIds": [
+        "american-crow"
+      ],
+      "noteZh": "2027 年乌鸦两段：1 月 15 日–4 月 11 日、8 月 20 日–12 月 19 日，**只在周五、周六、周日、周一**，不限量。",
+      "url": "https://www.eregulations.com/vermont/hunting/2027-quick-reference-guide"
+    },
+    {
+      "id": "vt-2027-fox-hunting-close",
+      "titleZh": "2026-27 赤狐和灰狐狩猎季最后一天",
+      "date": "2027-02-14",
+      "speciesIds": [
+        "red-fox",
+        "gray-fox"
+      ],
+      "noteZh": "2026-27 狐狩猎 2026 年 10 月 24 日–2027 年 2 月 14 日；下一季 2027 年 10 月 23 日–2028 年 2 月 13 日。",
+      "url": "https://www.eregulations.com/vermont/hunting/2027-quick-reference-guide"
+    },
+    {
+      "id": "vt-2027-hare-rabbit-close",
+      "titleZh": "2026-27 棉尾兔和白靴兔季最后一天（WMU D、E 到 3 月 31 日）",
+      "date": "2027-03-14",
+      "speciesIds": [
+        "cottontail-rabbit",
+        "snowshoe-hare"
+      ],
+      "noteZh": "2026 年 9 月 26 日–2027 年 3 月 14 日，每天 3 只；WMU D 和 E 开到 3 月 31 日。下一季 2027 年 9 月 25 日–2028 年 3 月 12 日。",
+      "url": "https://www.eregulations.com/vermont/hunting/2027-quick-reference-guide"
+    },
+    {
+      "id": "vt-2027-muskrat-hunting-open",
+      "titleZh": "麝鼠狩猎季开始（到 4 月 19 日）",
+      "date": "2027-03-20",
+      "speciesIds": [
+        "muskrat"
+      ],
+      "noteZh": "麝鼠狩猎 3 月 20 日–4 月 19 日，不限量；诱捕到 3 月 31 日。",
+      "url": "https://www.eregulations.com/vermont/hunting/2027-quick-reference-guide"
+    },
+    {
+      "id": "vt-2027-water-trapping-close",
+      "titleZh": "水獭、麝鼠、河狸诱捕季最后一天；WMU D、E 野兔季和带狗打郊狼季也到今天",
+      "date": "2027-03-31",
+      "speciesIds": [
+        "river-otter",
+        "muskrat",
+        "beaver",
+        "snowshoe-hare",
+        "cottontail-rabbit",
+        "coyote"
+      ],
+      "noteZh": "水獭、麝鼠、河狸诱捕 2026 年 10 月 24 日–2027 年 3 月 31 日；WMU D 和 E 的兔和野兔开到 3 月 31 日；带狗打郊狼（要 Coyote Dog Permit）12 月 15 日–3 月 31 日（Board 规则 10 V.S.A. App. § 44）。",
+      "url": "https://www.eregulations.com/vermont/hunting/2027-quick-reference-guide"
+    },
+    {
+      "id": "vt-2027-crow-spring-close",
+      "titleZh": "短嘴鸦春季段最后一天",
+      "date": "2027-04-11",
+      "speciesIds": [
+        "american-crow"
+      ],
+      "noteZh": "春季段只在周五到周一；秋季段 8 月 20 日开始。",
+      "url": "https://www.eregulations.com/vermont/hunting/2027-quick-reference-guide"
+    },
+    {
+      "id": "vt-2027-trapper-report-due",
+      "titleZh": "2026-27 年度诱捕报告截止",
+      "date": "2027-04-15",
+      "speciesIds": [
+        "beaver",
+        "river-otter",
+        "mink",
+        "muskrat",
+        "fisher",
+        "bobcat",
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "opossum",
+        "skunk",
+        "weasel"
+      ],
+      "noteZh": "「Reports are due no later than April 15, 2027.」2026-27 报告期：季内 2026 年 10 月 24 日–2027 年 3 月 31 日。持诱捕执照的人都要交，没诱捕也要交。",
+      "url": "https://www.eregulations.com/vermont/hunting/furbearer-hunting-trapping"
+    },
+    {
+      "id": "vt-2027-youth-novice-turkey-open",
+      "titleZh": "青少年和新手火鸡周末",
+      "date": "2027-04-24",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "4 月 24–25 日：15 岁以下青少年（要猎人教育）和新手（12 个月内第一次买执照的 16 岁以上新猎人），各 1 只有须火鸡；在私有地要地主许可。",
+      "url": "https://www.eregulations.com/vermont/hunting/turkey-hunting"
+    },
+    {
+      "id": "vt-2027-spring-turkey-open",
+      "titleZh": "春季火鸡季开始（到 5 月 31 日）",
+      "date": "2027-05-01",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "5 月 1–31 日，全州所有 WMU，每人 2 只有须火鸡，射猎时间日出前半小时到中午 12 点；不准带狗。直接买火鸡执照，不抽签。",
+      "url": "https://www.eregulations.com/vermont/hunting/2027-quick-reference-guide"
+    },
+    {
+      "id": "vt-2027-crow-fall-open",
+      "titleZh": "短嘴鸦秋季段开始（只在周五到周一，到 12 月 19 日）",
+      "date": "2027-08-20",
+      "speciesIds": [
+        "american-crow"
+      ],
+      "noteZh": "8 月 20 日–12 月 19 日，只在周五到周一。",
+      "url": "https://www.eregulations.com/vermont/hunting/2027-quick-reference-guide"
+    },
+    {
+      "id": "vt-2027-early-bear-squirrel-open",
+      "titleZh": "早季黑熊和灰松鼠季开始",
+      "date": "2027-09-01",
+      "speciesIds": [
+        "black-bear",
+        "tree-squirrel"
+      ],
+      "noteZh": "黑熊早季 9 月 1 日–11 月 12 日（要早季黑熊标签）；灰松鼠 9 月 1 日–12 月 31 日，每天 4 只。",
+      "url": "https://www.eregulations.com/vermont/hunting/2027-quick-reference-guide"
+    },
+    {
+      "id": "vt-2027-expanded-archery-open",
+      "titleZh": "扩大射箭区的鹿弓猎开始（只准无角鹿，到 9 月 30 日）",
+      "date": "2027-09-15",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "8 个扩大射箭区（WMU A、Newport、Burlington、Montpelier、St. Johnsbury、Rutland、Bennington、Brattleboro 一带）9 月 15–30 日只准打无角鹿；10 月 1 日起是全州常规弓猎季。",
+      "url": "https://www.eregulations.com/vermont/hunting/2027-quick-reference-guide"
+    },
+    {
+      "id": "vt-2027-upland-open",
+      "titleZh": "披肩榛鸡、雉鸡、棉尾兔和白靴兔季开始",
+      "date": "2027-09-25",
+      "speciesIds": [
+        "ruffed-grouse",
+        "ring-necked-pheasant",
+        "cottontail-rabbit",
+        "snowshoe-hare"
+      ],
+      "noteZh": "榛鸡 9 月 25 日–12 月 31 日（每天 4 只）；雉鸡同期（每天 2 只）；兔和野兔 2027 年 9 月 25 日–2028 年 3 月 12 日（WMU D、E 到 3 月 31 日）。丘鹬和水禽的日期指南写「To Be Announced」。",
+      "url": "https://www.eregulations.com/vermont/hunting/2027-quick-reference-guide"
+    },
+    {
+      "id": "vt-2027-archery-deer-open",
+      "titleZh": "鹿弓猎季、秋季火鸡弓猎季开始（驼鹿弓猎季如果开放也是今天）",
+      "date": "2027-10-01",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey",
+        "moose"
+      ],
+      "noteZh": "鹿弓猎 10 月 1 日–12 月 15 日；秋季火鸡全州只准弓 10 月 1 日–11 月 12 日；驼鹿弓猎季（如果委员会开放并发许可）10 月 1–7 日，只给中签的人。",
+      "url": "https://www.eregulations.com/vermont/hunting/2027-quick-reference-guide"
+    },
+    {
+      "id": "vt-2027-raccoon-hunting-open",
+      "titleZh": "浣熊狩猎季开始",
+      "date": "2027-10-09",
+      "speciesIds": [
+        "raccoon"
+      ],
+      "noteZh": "浣熊狩猎 10 月 9 日–12 月 31 日，不限量。",
+      "url": "https://www.eregulations.com/vermont/hunting/2027-quick-reference-guide"
+    },
+    {
+      "id": "vt-2027-moose-regular-open",
+      "titleZh": "驼鹿常规季开始（如果委员会发许可；按规则推算）",
+      "date": "2027-10-16",
+      "speciesIds": [
+        "moose"
+      ],
+      "noteZh": "规则：常规季「9 consecutive days beginning the third Saturday in Oct.」——2027 年推算是 10 月 16–24 日。指南的速查表只写「Check website」，许可数和申请期在 VFWD 网站。只给中签的人。",
+      "url": "https://www.eregulations.com/vermont/hunting/moose-hunting"
+    },
+    {
+      "id": "vt-2027-fall-turkey-firearm-open",
+      "titleZh": "秋季火鸡霰弹枪或弓季开始（部分 WMU）",
+      "date": "2027-10-23",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "WMU B、D、G、H、I、J、L、M、O、P、Q：10 月 23–31 日；WMU F、K、N：10 月 23 日–11 月 7 日；秋季每人 1 只（不分公母）。A、C、E 只有弓猎段。",
+      "url": "https://www.eregulations.com/vermont/hunting/2027-quick-reference-guide"
+    },
+    {
+      "id": "vt-2027-trapping-fox-open",
+      "titleZh": "毛皮兽诱捕季和狐狩猎季开始",
+      "date": "2027-10-23",
+      "speciesIds": [
+        "beaver",
+        "river-otter",
+        "mink",
+        "muskrat",
+        "fisher",
+        "bobcat",
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "opossum",
+        "skunk",
+        "weasel"
+      ],
+      "noteZh": "诱捕：水貂、臭鼬、狐、浣熊、郊狼、负鼠、鼬 10 月 23 日–12 月 31 日；水獭、麝鼠、河狸 10 月 23 日–2028 年 3 月 31 日；渔貂 12 月 1–31 日、短尾猫 12 月 1–16 日。狐狩猎 10 月 23 日–2028 年 2 月 13 日。",
+      "url": "https://www.eregulations.com/vermont/hunting/2027-quick-reference-guide"
+    },
+    {
+      "id": "vt-2027-october-muzzleloader-open",
+      "titleZh": "10 月前装枪无角鹿季（只限有无角鹿许可的人，10 月 28–31 日）",
+      "date": "2027-10-28",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "「By permit only, if available. Check website.」要狩猎执照、前装枪执照和无角鹿许可，只在许可上的 WMU 打无角鹿。",
+      "url": "https://www.eregulations.com/vermont/hunting/2027-quick-reference-guide"
+    },
+    {
+      "id": "vt-2027-youth-novice-deer-open",
+      "titleZh": "青少年和新手鹿周末",
+      "date": "2027-11-06",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "11 月 6–7 日：青少年和新手；在私有地要地主许可。",
+      "url": "https://www.eregulations.com/vermont/hunting/2027-quick-reference-guide"
+    },
+    {
+      "id": "vt-2027-regular-deer-open",
+      "titleZh": "11 月常规鹿季（16 天）和晚季黑熊开始",
+      "date": "2027-11-13",
+      "speciesIds": [
+        "whitetail-deer",
+        "black-bear"
+      ],
+      "noteZh": "常规季 11 月 13–28 日，只要狩猎执照（非居民 $102），全州 1 头合法公鹿；有无角鹿许可的人还能在许可上的 WMU 打 1 头无角鹿。晚季黑熊 11 月 13–21 日只要狩猎执照。",
+      "url": "https://www.eregulations.com/vermont/hunting/2027-quick-reference-guide"
+    },
+    {
+      "id": "vt-2027-december-muzzleloader-open",
+      "titleZh": "12 月前装枪鹿季开始（到 12 月 12 日）",
+      "date": "2027-11-29",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "11 月 29 日–12 月 12 日，要狩猎执照和前装枪执照（非居民 $102 + $40）；无角鹿只限有许可的人。",
+      "url": "https://www.eregulations.com/vermont/hunting/2027-quick-reference-guide"
+    }
+  ],
+  "rules": [
+    {
+      "id": "vt-data-sources",
+      "titleZh": "本站佛蒙特数据从哪来：VFWD 官网本站访问不了",
+      "essential": true,
+      "summaryZh": "佛蒙特的季节、限额、执照价格和规定来自 VFWD 官方 2027 年狩猎和诱捕指南（eRegulations 托管）和佛蒙特法律（10 V.S.A. 和 Fish and Wildlife Board 规则）。VFWD 官网 vtfishandwildlife.com 禁止本站的抓取程序，所以驼鹿和无角鹿的许可数、申请期、抽签结果、收获报告、水禽季节表（Waterfowl Syllabus）和 WMA 页面本站都拿不到：**没有中签率、没有成功率**。",
+      "bodyZh": "- **用了什么**：VFWD 官方 2027 年《Vermont Hunting & Trapping Guide》的网页版（eRegulations，2026 年 12 月 4 日更新）和 PDF；Vermont Statutes Online 上的 10 V.S.A. 第 101、103、105、113 章和 Fish and Wildlife Board 规则（10 V.S.A. Appendix 第 1 章：驼鹿、鹿、黑熊、毛皮兽、CWD 等）；USFWS 2026–27 候鸟季节框架。\n- **没用什么**：vtfishandwildlife.com 的 robots.txt 禁止本站的抓取程序，所以指南里让人「Check website」的内容——驼鹿季和许可数、无角鹿许可的 WMU 和数量、各抽签的申请期、黑熊规则修改、郊狼更新、水禽和丘鹬季节（速查表写「To Be Announced」）、收获报告——都没核对。佛蒙特的网上执照和抽签系统本站也不访问。\n- **所以**：抽签只写规则，不写中签率；成功率和区域质量都空着。去之前在 VFWD 网站或打 (802) 828-1190（执照）确认。\n- **年份**：佛蒙特执照按日历年。本站用 **2027 年**指南（2027 年 1 月 1 日起的季节）；2026 年 12 月下旬还开着的季节按指南里 2026 年那一栏写明。",
+      "url": "https://www.eregulations.com/vermont/hunting"
+    },
+    {
+      "id": "vt-nonresident-licenses",
+      "titleZh": "非居民执照：$102 狩猎执照为主，弓猎可单买 $75",
+      "essential": true,
+      "summaryZh": "非居民狩猎执照 **$102**（日历年），常规季公鹿、晚季黑熊、小型猎物、毛皮兽和鸟都靠它；弓猎鹿加 $38（或单买 $75 弓猎执照）、前装枪鹿加 $40、火鸡加 $38、早季黑熊加 $15、第二头公鹿加 $38；只打小型猎物可以买 $50 小型猎物执照。",
+      "bodyZh": "- **狩猎执照（Hunting）**：非居民 $102（5 年 $504），居民 $28。\n- **组合（Combination Hunting/Fishing）**：非居民 $143（5 年 $709）。\n- **小型猎物（Small Game，只卖非居民）**：$50——「Entitles the holder to take small game, furbearers and other wild animals (except big game) by any lawful means other than a trap.」\n- **弓猎鹿（Archery-Deer）** $38（要狩猎执照）；**单独弓猎鹿（Archery Only-Deer）** $75（不用狩猎执照，只卖非居民）；**前装枪鹿（Muzzleloader-Deer）** $40；**火鸡（Turkey）** $38；**早季黑熊（Bear）** $15；**第二头公鹿标签** $38；**诱捕（Trapping）** $305（5 年 $1,519）；**导师执照（Mentored）** $10。\n- **抽签**（法律，指南没印价格）：驼鹿每份 $25、中签付驼鹿执照 $350；无角鹿许可每份 $25；都不退。\n- **居民**：要在佛蒙特连续住满 6 个月；在佛蒙特驻扎的现役军人和读满两个学期的学生可以按居民价。\n- **地主**：在佛蒙特有地的非居民，只要地**没标示禁猎**，可以不用执照在自己地上打（驼鹿、无角鹿前装枪和水禽季等要专门标签的除外）。\n- 网上（VFWD 网站，本站不链接）或执照代理点买；随身带执照（电子版也行）和带照片的证件。",
+      "url": "https://www.eregulations.com/vermont/hunting/2027-license-fees"
+    },
+    {
+      "id": "vt-hunter-education",
+      "titleZh": "猎人教育：外州证书和以前的执照都认",
+      "essential": true,
+      "summaryZh": "买狩猎、组合、弓猎或诱捕执照要出示以前的执照（佛蒙特、任何一州或加拿大）或猎人 / 弓猎 / 诱捕教育证书，或签一份声明。加州的猎人教育证书和以前的执照都可以用。",
+      "bodyZh": "- 「A previous or current hunting, combination, archery or trapping license from Vermont or any state or Canadian province; or」\n- 「A certificate or a letter of proof showing satisfactory completion of an approved hunter education, archery, or trapping education course from Vermont or any other state or province; or」\n- 「Completed affidavit attesting to having a prior hunting, combination, archery, or trapping license from Vermont or any other state or province.」\n- **弓和弩**：用弓或弩打鹿、熊、火鸡要以前的弓猎执照或弓猎教育证书（驼鹿弓猎季领许可时也要）。\n- **没上过课也没持过执照**：可以买 $10 导师执照，在 21 岁以上持证成人 15 英尺内打猎（不能打驼鹿）。\n- 佛蒙特的课程多在 3–4 月和 8–9 月；电话 (802) 828-1193。",
+      "url": "https://www.eregulations.com/vermont/hunting/license-information"
+    },
+    {
+      "id": "vt-moose-lottery",
+      "titleZh": "驼鹿抽签：随机抽，非居民最多 10%，中签 5 年内不能再报",
+      "essential": true,
+      "summaryZh": "常规季和弓猎季分开抽，每人每年各 1 份申请（$25 不退），全年最多 1 张许可；随机抽签，常规季按 WMU 偏好分配；非居民最多 10%；中签再付 $350；中过签 5 年内不能再报。许可数、申请期和结果只在 VFWD 网站。",
+      "bodyZh": "- 「Vermont moose hunting permit lotteries may be held for a 7-day archery season (Oct. 1–7) and/or a regular season (9 consecutive days beginning the third Saturday in Oct.).」2027 年常规季推算是 10 月 16–24 日（2026 年起从 6 天延长到 9 天）。\n- **规则**（10 V.S.A. App. § 33）：「Ten (10) percent of the moose hunting permits may be issued to non-resident hunters.」；随机抽签；常规季「will receive a permit for their WMU of preference until the permit quota for their preferred WMU is filled」；中签通知寄出后 15 天内交表和费用，可以指定 1 名副许可人（subpermittee）。\n- **许可数和类型**（不分公母 / 公 / 母）由委员会每年定，指南没印。\n- **要求**：中签人和副许可人都要佛蒙特狩猎执照；导师执照不能打驼鹿；常规季中心发火步枪至少 .25 口径、前装枪至少 .45、弓至少 50 磅、霰弹枪至少 20 号独头弹；打到后 48 小时内到驼鹿检查站上报。\n- **5 年等待**：「Moose lottery winners must wait 5 years before applying again for the moose lottery.」\n- **拍卖**：最多 10%（最多 6 张）许可拍卖给出价最高的人（最低不低于 $1,500），要有佛蒙特狩猎或组合执照；退伍军人优先抽签只给佛蒙特居民。",
+      "url": "https://www.eregulations.com/vermont/hunting/moose-hunting"
+    },
+    {
+      "id": "vt-antlerless-permits",
+      "titleZh": "无角鹿许可：每人 1 份申请，非居民最多 10%",
+      "essential": true,
+      "summaryZh": "枪猎季（常规季和前装枪季）打无角鹿必须有无角鹿许可：每人只能交 1 份申请（$25 不退），地主先拿，剩下随机抽，非居民最多 10%，再剩下的先到先得。哪些 WMU 发、发多少由委员会每年初夏定，只在 VFWD 网站。",
+      "bodyZh": "- 「A permit is required to harvest an antlerless deer during any firearm season.」\n- 「Antlerless deer harvest opportunities for each WMU are determined annually by the Fish and Wildlife Board in early summer after public notice and hearings.」\n- **分配**（10 V.S.A. § 4081(g)、App. § 37）：WMU 里有 25 英亩以上连片土地（不标示禁猎）的地主先拿；剩下的抽签，「Not more than ten percent of permits may be issued to nonresident applicants.」；再剩下的先到先得，非居民也最多 10%。\n- **用法**：每张许可 1 头无角鹿，只在许可上的 WMU；10 月前装枪季（10 月 28–31 日）只能打无角鹿；11 月常规季和 12 月前装枪季在 1 头公鹿之外再打 1 头无角鹿。同时最多持 2 张（不同 WMU），只有 1 张能从抽签拿。\n- **弓猎的无角鹿不用许可**：在委员会开放弓猎无角鹿的 WMU，用弓猎标签就能打（「one antlerless deer per archery antlerless deer tag, not to exceed the annual limit」）。",
+      "url": "https://www.eregulations.com/vermont/hunting/deer-hunting"
+    },
+    {
+      "id": "vt-deer-limits",
+      "titleZh": "鹿：全年 4 头，只能 1 头合法公鹿；合法公鹿的定义按 WMU 不同",
+      "summaryZh": "全年最多 4 头鹿，其中 1 头合法公鹿（买第二头公鹿标签并先打一头无角鹿可以再打 1 头）。WMU C、D2、E1、E2、G、I、L、M、P、Q：至少一支角 3 英寸以上；WMU A、B、D1、F1、F2、H、J1、J2、K、N、O：至少一支角有 2 个以上分叉（每个至少 1 英寸）。",
+      "bodyZh": "- 「One legal buck may be taken anywhere in the state not to exceed the annual limit.」「The annual limit of four deer is still in place.」\n- **第二头公鹿**：「A person shall be allowed to take one additional buck, not to exceed the annual limit of four deer, provided they have purchased a second buck tag, previously taken and reported an antlerless deer in the current year, and their first buck had at least one antler with three or more points.」\n- **青少年和新手**：「Youth and novice hunters shall be allowed to take two legal bucks, provided that one is taken during the youth or novice season, not to exceed the annual limit of four deer.」\n- **无角鹿**：没有角或角短于 3 英寸。\n- **2027 季节**：扩大射箭区 9 月 15–30 日（只准无角鹿）；弓猎 10 月 1 日–12 月 15 日；青少年和新手周末 11 月 6–7 日；10 月前装枪（只限无角鹿许可）10 月 28–31 日；常规季 11 月 13–28 日；12 月前装枪 11 月 29 日–12 月 12 日。",
+      "url": "https://www.eregulations.com/vermont/hunting/deer-hunting"
+    },
+    {
+      "id": "vt-tagging-reporting",
+      "titleZh": "标签和上报：鹿、熊、火鸡、驼鹿 48 小时内上报",
+      "essential": true,
+      "summaryZh": "打到鹿、熊、火鸡马上挂标签，48 小时内到上报站或猎区管理员处上报；11 月常规季和青少年 / 新手周末的鹿必须到官方上报站，前装枪季和部分弓猎季的鹿、火鸡可以网上报。黑熊 30 天内交前臼齿。上报前不准运出佛蒙特。",
+      "bodyZh": "- 「A person taking deer shall within 48 hours report the taking and exhibit the carcass to the nearest game warden, official Fish & Wildlife Department Reporting Station, or to a person designated by the commissioner to receive the reports.」\n- 「Youth, Novice and Regular November season deer must be reported at an official reporting station.」「Muzzleloader season deer and some archery season deer may be reported on our website」。\n- **熊**：48 小时内上报，「within 30 days of taking the bear」交前臼齿；上报前要开膛；运出州前要先上报。\n- **火鸡**：48 小时内上报，「Turkey may also be reported online.」\n- **驼鹿**：48 小时内到驼鹿检查站。\n- **2027 新规**：「Deer, moose, and bear may be field quartered or deboned before reporting.」\n- 运输：大型猎物要带标签；未成年人打猎要带父母签字的纸质执照。",
+      "url": "https://www.eregulations.com/vermont/hunting/big-game-hunting"
+    },
+    {
+      "id": "vt-hunter-orange",
+      "titleZh": "荧光橙：法律不要求",
+      "summaryZh": "「Hunter orange is not required by law in Vermont, but wearing it might save your life.」VFWD 建议穿；火鸡猎进出猎点时也建议穿，把打到的火鸡用橙布包起来。",
+      "bodyZh": "- 「Wearing hunter orange is not required by law in Vermont, but it can help keep hunters safe.」\n- 指南引用纽约的研究：「A New York study found that 94% of hunters involved in mistaken-for-game accidents were not wearing hunter orange.」",
+      "url": "https://www.eregulations.com/vermont/hunting/general-hunting-information"
+    },
+    {
+      "id": "vt-cwd",
+      "titleZh": "CWD：从加州等 CWD 州带鹿肉回来有限制；禁用天然尿液诱饵",
+      "essential": true,
+      "summaryZh": "佛蒙特没有发现 CWD。从有或曾有 CWD 的州和省（**包括加州**、纽约、2027 年新加的特拉华等）不准带进鹿、驼鹿、马鹿的整只尸体或部位，只准带指南列的部分（去骨肉、皮、干净的头盖骨和角、成品标本等）。用含鹿尿、血、腺体油等体液的诱饵违法。",
+      "bodyZh": "- 「It is illegal to import deer or moose carcasses or parts from New York, Quebec, and all other states and provinces on the list.」名单上的州：Alabama、Arkansas、**California**、Colorado、Delaware（2027 年新加）、Florida、Georgia、Idaho、Illinois、Indiana、Iowa、Kansas、Kentucky、Louisiana、Maryland、Michigan、Minnesota、Mississippi、Missouri、Montana、Nebraska、New Mexico、New York、North Carolina、North Dakota、Ohio、Oklahoma、Pennsylvania、South Dakota、Tennessee、Texas、Utah、Virginia、Washington、West Virginia、Wisconsin、Wyoming；省：Alberta、British Columbia、Quebec、Manitoba、Saskatchewan。「New Hampshire, Maine and Massachusetts have not documented CWD.」\n- **允许带的部分**（Board 规则 App. § 17）：去骨肉、切好包装的肉（「Meat that is cut up and packaged, and not mixed with other cervids」）、不带头的皮、清理干净的头盖骨和角、成品标本、上犬齿等。\n- **诱饵**：「Deer lures containing any cervid urine, blood, gland oil, feces, or other bodily fluids, are illegal to use in Vermont.」\n- 看到病鹿打 802-828-1000；看到野猪或它的痕迹报 USDA Wildlife Services 1-866-487-3297。",
+      "url": "https://www.eregulations.com/vermont/hunting/chronic-wasting-disease-cwd"
+    },
+    {
+      "id": "vt-private-land-posting",
+      "titleZh": "私有地：没标示就能进，标示要每年到镇上登记",
+      "summaryZh": "「All private land in Vermont is open to hunters unless that land is posted against hunting.」不过 VFWD 建议先问地主；青少年 / 新手周末和青少年火鸡在私有地要地主许可；建树架、开车进地也要许可。",
+      "bodyZh": "- 「All private land in Vermont is open to hunters unless that land is posted against hunting.」\n- 「While landowner permission is not required for hunters on private lands, hunters should still ask the permission of the landowner before proceeding.」\n- **要许可的情况**：青少年和新手鹿 / 火鸡周末（「Landowner permission is required by law in order to hunt on private land during this season.」）；在私有地建或用树架、地面掩体；开车、雪地车、ATV 进私有地。\n- **标示**：地主每年要到镇书记处登记（$5），「Posting is valid for 365 days after it is recorded with the Town Clerk. Signs no longer need to be dated each year.」\n- **Safety Zone**：地主可以在住房、谷仓等建筑周围设 500 英尺的安全区（用 VFWD 发的牌子），「Shooting is prohibited in the Safety Zone.」它不算禁猎标示。",
+      "url": "https://www.eregulations.com/vermont/hunting/general-regulations"
+    },
+    {
+      "id": "vt-public-land",
+      "titleZh": "公共土地：80 多万英亩，WMA、Green Mountain 国家森林和保护区",
+      "summaryZh": "「Vermont has more than 800,000 acres of federal and state public land open to hunting; National Wildlife Refuges, the Green Mountain National Forest, and all state forests.」VFWD 管 105 处 WMA；州立公园在营业季以外开放打猎。WMA 地图和规定在 VFWD 网站（本站访问不了），地图层来自佛蒙特自然资源局的 GIS 数据。",
+      "bodyZh": "- **WMA**：「All WMAs are open to hunting, trapping, fishing and other wildlife-related outdoor activities except in specifically designated areas」；树架只准临时的（要标名字），不准 ATV；露营有限制。\n- **Green Mountain 国家森林**：约 40 万英亩，按州规定打猎。\n- **国家野生动物保护区**：Missisquoi NWR 和 Silvio O. Conte NFWR（Nulhegan Basin 等）有各自的狩猎规定，见本站的联邦猎区条目。\n- **州立公园**：「State parks are open to hunting outside the operating season.」",
+      "url": "https://www.eregulations.com/vermont/hunting/where-to-hunt-in-vermont"
+    },
+    {
+      "id": "vt-methods",
+      "titleZh": "方法：诱饵和喂鹿违法；弩所有弓猎季可用；箭头至少 7/8 英寸",
+      "summaryZh": "打鹿和熊不准用诱饵；喂鹿和喂熊违法；半自动步枪弹匣超过 6 发违法（.22 边缘发火除外）；消音器合法；所有弓猎季都能用弩（水禽除外）；箭头（含弩箭）至少 7/8 英寸宽、两条以上刃；不准用无人机找猎物；不准从公路 25 英尺内射击。",
+      "bodyZh": "- **诱饵**：打熊不准用诱饵（「Hunters may not use bait or a baited area to take a bear.」）；鹿也不准诱饵或喂食。\n- **弩**：弓猎季都可以用（水禽除外）。\n- **火鸡**：只准霰弹枪、弓和弩（「Only a shotgun, bow and arrow or crossbow may be used to take turkeys.」），2 号或更小的霰弹，不准带步枪。\n- **水禽**：只准无毒弹（不大于 T 号），霰弹枪限 3 发。\n- **夜间**：不准用灯照猎物；射猎时间一般日出前半小时到日落后半小时（春季火鸡到中午）。",
+      "url": "https://www.eregulations.com/vermont/hunting/general-hunting-information"
+    },
+    {
+      "id": "vt-bear",
+      "titleZh": "黑熊：直接买，早季要 $15 标签，2027 年规则可能改",
+      "summaryZh": "早季 9 月 1 日–11 月 12 日（要早季标签），晚季 11 月 13–21 日；每年 1 头；不准诱饵、不准诱捕、不准打带幼崽的熊（建议）；Champlain 群岛没有熊。「The Bear Management Rule was being amended as this went to print.」",
+      "bodyZh": "- 「An early season tag is required from September 1 through the day before the first day of the regular November deer season.」\n- 「A hunter may take one black bear in a calendar year.」「Bears may not be trapped.」\n- **规则修改**：「Please note that to hunt bear in 2027, hunters may need to purchase a bear tag in addition to their hunting license.」新规则只在 VFWD 网站，本站访问不了。\n- **带狗**：要熊狗许可（申请在 VFWD 网站）、大型猎物狩猎执照、登记过的狗和熊标签；非居民熊狗许可 9 月 15 日起才能用。\n- 上报 48 小时内；30 天内交前臼齿。",
+      "url": "https://www.eregulations.com/vermont/hunting/bear-hunting"
+    },
+    {
+      "id": "vt-dogs",
+      "titleZh": "带狗：不准追鹿和驼鹿；可以用拴绳追踪犬找伤猎物",
+      "summaryZh": "狗不准用来追鹿或驼鹿；熊和郊狼带狗要专门许可；可以请持证的拴绳追踪犬（Leashed Tracking Dog）追找打伤的鹿和熊，2027 年起也包括驼鹿和火鸡。",
+      "bodyZh": "- 「A hunter who legally killed or wounded a deer, bear, moose, or turkey may use a person with a Leashed Tracking Dog Certificate to track and recover the animal.」\n- **熊狗许可**和**郊狼狗许可**：申请只在 VFWD 网站；郊狼狗许可申请超过 100 份时随机抽，非居民最多 10%；带狗打郊狼 12 月 15 日–3 月 31 日。\n- 春季火鸡不准带狗。",
+      "url": "https://www.eregulations.com/vermont/hunting/general-hunting-information"
+    },
+    {
+      "id": "vt-migratory-birds",
+      "titleZh": "候鸟：狩猎执照 + 州和联邦印花 + HIP；季节在 VFWD 的 Syllabus 里",
+      "essential": true,
+      "summaryZh": "打野鸭、雁和黑雁要四样：佛蒙特狩猎执照、联邦印花、佛蒙特印花（$7.50）和 H.I.P. 号码；丘鹬和沙锥要 HIP 不要印花。三个水禽区：Lake Champlain、Interior、Connecticut River。2026–27 和 2027–28 的水禽、丘鹬日期指南只写「To Be Announced」，在 VFWD 的 Syllabus 里（本站访问不了）。",
+      "bodyZh": "- 「Before you start waterfowl hunting, make sure you have the following four things:」佛蒙特狩猎执照、联邦印花、州印花、H.I.P. 号码（网上或 1-877-306-7091）。印花只要求 16 岁以上。\n- **水禽区**：「Vermont is divided into three waterfowl zones: the Lake Champlain Zone, which includes Lake Champlain and the adjoining Champlain Valley lowlands, the Interior Zone, and the Connecticut River Zone.」Lake Champlain 区和纽约同一区、日期相同；Connecticut River 区的季节和规则按新罕布什尔州 Inland Zone 公布。\n- **季节**：「The Syllabus of State and Federal Hunting Regulations for Migratory Birds in Vermont will be available on the Vermont Fish & Wildlife website and from license agents.」联邦框架（USFWS 2026–27）：大西洋迁飞区鸭季最多 60 天、每天 6 只；佛蒙特黑色雁（加拿大雁等）Connecticut River 区 10 月 1 日–1 月 31 日之间 60 天、每天 2 只，Interior 和 Lake Champlain 区 10 月 10 日–2 月 5 日之间 45 天、每天 3 只，另有 12 月 1 日–2 月 15 日之间的后季（每天 5 只）；浅色雁 10 月 1 日–3 月 10 日之间 107 天、每天 25 只；黑雁 30 天、每天 1 只；「There is no open season on the harlequin duck.」\n- **方法**：「It is illegal to take waterfowl and coots in Vermont while possessing loose shot or shot shells loaded with any shot other than nontoxic shot.」霰弹枪限 3 发。\n- **青少年水禽周末**：通常在 9 月下旬，17 岁以下居民和非居民。\n- **鸭棚**：9 月第一个星期六以前不准放；要写名字和地址；Lake Champlain 2 月 15 日前、其他水域 5 月 15 日前拆走。",
+      "url": "https://www.eregulations.com/vermont/hunting/game-bird-hunting"
+    },
+    {
+      "id": "vt-trapping",
+      "titleZh": "诱捕：非居民执照 $305；每年交报告；短尾猫、渔貂、水獭要挂标签",
+      "summaryZh": "在别人土地上诱捕要诱捕执照（非居民 $305）和地主许可；陆地上的夹子每天查、水下的 3 天查一次；所有持证人每年 4 月 15 日前交诱捕报告；短尾猫、渔貂、水獭季末 48 小时内上报并挂标签。WMU E 的陆地夹子要用猞猁隔离装置。",
+      "bodyZh": "- 「A person trapping in Vermont on property not owned by the trapper must have a valid Vermont trapper’s license.」\n- 「Bobcat, fisher, and otter harvest must be reported to a warden within 48 hours of season end. Pelts must be tagged by a warden prior to being transported out of state.」\n- 「No trap may be set on land between December 31st and the following 4th Saturday in October.」\n- 不准用带齿的脚夹和套索；距公共步道和公路至少 50 英尺、距公共建筑和停车场等至少 100 英尺（WMA 一般不适用）。\n- 不准举办郊狼狩猎比赛。",
+      "url": "https://www.eregulations.com/vermont/hunting/furbearer-hunting-trapping"
+    },
+    {
+      "id": "vt-closed-species",
+      "titleZh": "禁猎：枞树鸡、灰山鹑、美洲貂、猞猁、狼、美洲狮",
+      "summaryZh": "「Other wild birds including spruce grouse and Hungarian partridge have no open season.」毛皮兽中美洲貂、加拿大猞猁、灰狼和东部美洲狮没有开放季；水貂、水獭、河狸、渔貂只能诱捕、不能打。",
+      "bodyZh": "- 枞树鸡是州濒危物种：「Ruffed grouse hunters are reminded that wounding or killing a spruce grouse is a violation of the Vermont Endangered Species Act and subject to significant fines.」在 Nulhegan Basin、Wenlock WMA、Victory Basin 一带打榛鸡要特别小心。\n- 「Notify the Department immediately if a lynx or marten is captured.」\n- 马鹿和驯鹿没有开放季（Board 规则 App. § 31）。",
+      "url": "https://www.eregulations.com/vermont/hunting/game-bird-hunting"
+    },
+    {
+      "id": "vt-reptiles-amphibians",
+      "titleZh": "爬行和两栖动物：2027 年起要局长规则授权才能取",
+      "summaryZh": "「A person shall not intentionally take a reptile or amphibian unless authorized by Rules of the Fish and Wildlife Commissioner.」（2027 年新规，法律 10 V.S.A. § 4085 2027 年 1 月 1 日生效）。局长的规则（允许取哪些蛙和龟、季节和限额）本站核对不了，所以牛蛙和拟鳄龟都不写季节。",
+      "bodyZh": "- 法律：「A person shall not intentionally take a reptile or amphibian in the State unless authorized by rules adopted under subsection (b)」。\n- 执照：法律把爬行和两栖动物都算野生动物，取它们也要执照（「Wild animals are defined by law as ALL animals, including birds, amphibians, and reptiles, other than domestic animals.」）。\n- 去之前向 VFWD 确认当年允许的物种、季节和方法。",
+      "url": "https://www.eregulations.com/vermont/hunting/general-regulations"
+    }
+  ],
+  "sources": [
+    {
+      "label": "VFWD：2027 Vermont Hunting & Trapping Guide（官方狩猎和诱捕指南 PDF，52 页，eRegulations 托管）",
+      "url": "https://www.eregulations.com/assets/docs/guides/27VTHD_LR.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Vermont Hunting（2027 指南网页版目录和 PDF 下载；2026 年 12 月 4 日更新）",
+      "url": "https://www.eregulations.com/vermont/hunting",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：2027 License Fees（2027 年执照价格；2026 年 12 月 4 日更新）",
+      "url": "https://www.eregulations.com/vermont/hunting/2027-license-fees",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：2027 Quick Reference Guide（2027 年季节速查表；2026 年 12 月 4 日更新）",
+      "url": "https://www.eregulations.com/vermont/hunting/2027-quick-reference-guide",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：License Information（买执照的条件、居民身份、导师执照、地主豁免；2026 年 12 月 4 日更新）",
+      "url": "https://www.eregulations.com/vermont/hunting/license-information",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：General Regulations（一般规定、私有地标示、爬行和两栖动物；2026 年 12 月 4 日更新）",
+      "url": "https://www.eregulations.com/vermont/hunting/general-regulations",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：General Hunting Information（荧光橙、武器、弓和弩、带狗、树架；2026 年 12 月 4 日更新）",
+      "url": "https://www.eregulations.com/vermont/hunting/general-hunting-information",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：It is Unlawful to（违法行为清单；2026 年 12 月 4 日更新）",
+      "url": "https://www.eregulations.com/vermont/hunting/it-is-unlawful-to",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Where to Hunt in Vermont（公共土地和 WMA；2025 年 12 月 15 日更新）",
+      "url": "https://www.eregulations.com/vermont/hunting/where-to-hunt-in-vermont",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Chronic Wasting Disease (CWD)（CWD 和进口限制；2026 年 12 月 4 日更新）",
+      "url": "https://www.eregulations.com/vermont/hunting/chronic-wasting-disease-cwd",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Hunter Education Opportunities（猎人教育课程；2026 年 12 月 4 日更新）",
+      "url": "https://www.eregulations.com/vermont/hunting/hunter-education-opportunities",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Fish & Wildlife Department（VFWD 联系方式和办公室；2026 年 12 月 4 日更新）",
+      "url": "https://www.eregulations.com/vermont/hunting/fish-wildlife-department",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：New Rules for Deer, Moose and Turkey Hunting（2026 年起的鹿、驼鹿、火鸡新规；2025 年 12 月 15 日更新）",
+      "url": "https://www.eregulations.com/vermont/hunting/new-rules-for-deer-moose-and-turkey-hunting",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Big Game Hunting（大型猎物通则、上报、运输、进口；2026 年 12 月 4 日更新）",
+      "url": "https://www.eregulations.com/vermont/hunting/big-game-hunting",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Deer Hunting（鹿季、合法公鹿、限额、无角鹿许可；2026 年 12 月 4 日更新）",
+      "url": "https://www.eregulations.com/vermont/hunting/deer-hunting",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Moose Hunting（驼鹿抽签；2026 年 12 月 4 日更新）",
+      "url": "https://www.eregulations.com/vermont/hunting/moose-hunting",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Bear Hunting（黑熊季和规定；2026 年 12 月 4 日更新）",
+      "url": "https://www.eregulations.com/vermont/hunting/bear-hunting",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Turkey Hunting（火鸡季、执照、方法、上报；2026 年 12 月 4 日更新）",
+      "url": "https://www.eregulations.com/vermont/hunting/turkey-hunting",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Small Game Hunting（灰松鼠、兔和野兔；2026 年 12 月 4 日更新）",
+      "url": "https://www.eregulations.com/vermont/hunting/small-game-hunting",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Game Bird Hunting（榛鸡、雉鸡、乌鸦、水禽、丘鹬和沙锥；2026 年 12 月 4 日更新）",
+      "url": "https://www.eregulations.com/vermont/hunting/game-bird-hunting",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Furbearer Hunting & Trapping（毛皮兽狩猎和诱捕；2026 年 12 月 4 日更新）",
+      "url": "https://www.eregulations.com/vermont/hunting/furbearer-hunting-trapping",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Vermont Statutes：10 V.S.A. chapter 101（定义：猎物、毛皮兽、居民）",
+      "url": "https://legislature.vermont.gov/statutes/fullchapter/10/101",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Vermont Statutes：10 V.S.A. chapter 103（§ 4081 无角鹿许可、§ 4082 委员会规则、§ 4085 爬行和两栖动物）",
+      "url": "https://legislature.vermont.gov/statutes/fullchapter/10/103",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Vermont Statutes：10 V.S.A. chapter 105（执照：§ 4254 抽签和驼鹿、§ 4255 价格、§ 4263 执照年度、§ 4277 水禽印花）",
+      "url": "https://legislature.vermont.gov/statutes/fullchapter/10/105",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Vermont Statutes：10 V.S.A. Appendix chapter 1（Fish and Wildlife Board 规则：§ 33 驼鹿、§ 37 鹿、§ 7 黑熊、§ 44 毛皮兽等）",
+      "url": "https://legislature.vermont.gov/statutes/fullchapter/10APPENDIX/001",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01（2026–27 候鸟季节框架，2026 年 8 月 27 日）",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verifiedAt": "2026-12-21"
+}
