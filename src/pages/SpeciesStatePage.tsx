@@ -44,7 +44,8 @@ export function SpeciesStatePage() {
   const all = useMemo(() => (stateHunts ? huntsFor(id, code, stateHunts) : []), [id, code, stateHunts]);
   const loadingHunts = !stateHunts && huntCount(id, code) > 0;
   // Zone layer first (big polygons), then any area layers (e.g. waterfowl areas) drawn on top.
-  const layers = [...new Set([ss?.zoneLayer, ...all.map((h) => h.zoneLayer)].filter((l): l is string => !!l))];
+  // A state whose boundaries may not be redistributed has no zone files to load (zone ids stay on the hunts as labels).
+  const layers = st?.mapWithheld ? [] : [...new Set([ss?.zoneLayer, ...all.map((h) => h.zoneLayer)].filter((l): l is string => !!l))];
   const layer = layers[0];
   const { data: zones } = useGeoLayers<ZoneProps>(layers.map((l) => `${code.toLowerCase()}/${l}`));
 
@@ -170,7 +171,9 @@ export function SpeciesStatePage() {
         <>
           <section className="bench" aria-label="猎区地图与评分">
             <div className="bench-map">
-              {layer ? (
+              {st.mapWithheld ? (
+                <Empty title="没有分区地图">{st.mapNoteZh}</Empty>
+              ) : layer ? (
                 <ZoneMap
                   center={st.center}
                   zoom={st.zoom}
@@ -184,7 +187,7 @@ export function SpeciesStatePage() {
               ) : (
                 <Empty title="全州通用，没有分区地图">这个物种在{st.nameZh}按全州季节狩猎。</Empty>
               )}
-              <div className="map-legend">
+              {!st.mapWithheld && <div className="map-legend">
                 <span className="ramp" aria-label="综合分颜色：浅 = 低，深 = 高">
                   <small>综合分 低</small>
                   {SCORE_RAMP.map((c) => <i key={c} style={{ background: c }} />)}
@@ -201,7 +204,7 @@ export function SpeciesStatePage() {
                     </label>
                   ))}
                 </span>
-              </div>
+              </div>}
               {layer && st.mapNoteZh && <p className="hint map-note">{st.mapNoteZh}</p>}
             </div>
             <aside className="bench-side">
@@ -282,7 +285,7 @@ export function SpeciesStatePage() {
                 onSelect={select}
               />
             ) : (
-              <p className="pick-hint">点地图上的猎区，或表格里的一行，看详细数据和附近的 guide、标本师、肉类加工。</p>
+              <p className="pick-hint">{st.mapWithheld ? '点表格里的一行' : '点地图上的猎区，或表格里的一行'}，看详细数据和附近的 guide、标本师、肉类加工。</p>
             )}
           </div>
 

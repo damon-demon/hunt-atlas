@@ -86,6 +86,7 @@ export const stateInfoSchema = z
     center: z.tuple([z.number(), z.number()]),
     zoom: z.number(),
     mapNoteZh: z.string().optional(),
+    mapWithheld: z.boolean().optional(),
     licenses: z.array(fee),
     feesNoteZh: z.string().optional(),
     pointSystem: z

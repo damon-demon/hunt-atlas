@@ -117,6 +117,7 @@ export interface StateInfo {
   center: [number, number]; // [lat, lng] for map
   zoom: number;
   mapNoteZh?: string; // shown under zone maps (boundary source, simplification, what governs)
+  mapWithheld?: boolean; // zone boundaries exist but may not be redistributed (licence): pages show mapNoteZh instead of a zone map
   licenses: Fee[]; // base licenses, stamps, validations, tag fees
   feesNoteZh?: string; // one line under the cost calculator (e.g. what the prices include)
   pointSystem: {
@@ -135,7 +136,7 @@ export interface StateInfo {
 
 /** What pages need before a state's full files load (built at compile time by vite.config.ts `virtual:state-index`). */
 export type StateSpeciesBrief = Pick<StateSpecies, 'speciesId' | 'status' | 'access' | 'zoneLayer' | 'residentOnly'> & { summaryZh?: string };
-export type StateSummary = Pick<StateInfo, 'code' | 'nameZh' | 'nameEn' | 'agency' | 'licenseYear' | 'center' | 'zoom' | 'mapNoteZh' | 'deadlines'> & {
+export type StateSummary = Pick<StateInfo, 'code' | 'nameZh' | 'nameEn' | 'agency' | 'licenseYear' | 'center' | 'zoom' | 'mapNoteZh' | 'mapWithheld' | 'deadlines'> & {
   species: StateSpeciesBrief[];
 };
 

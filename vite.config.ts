@@ -131,8 +131,8 @@ function stateIndex(): Plugin {
           for (const x of JSON.parse(readFileSync(path, 'utf8')))
             species.push({ speciesId: x.speciesId, status: x.status, access: x.access, zoneLayer: x.zoneLayer, residentOnly: x.residentOnly });
         }
-        const { code, nameZh, nameEn, agency, licenseYear, center, zoom, mapNoteZh, deadlines } = s;
-        out.push({ code, nameZh, nameEn, agency, licenseYear, center, zoom, mapNoteZh, deadlines, species });
+        const { code, nameZh, nameEn, agency, licenseYear, center, zoom, mapNoteZh, mapWithheld, deadlines } = s;
+        out.push({ code, nameZh, nameEn, agency, licenseYear, center, zoom, mapNoteZh, mapWithheld, deadlines, species });
       }
       return `export default ${JSON.stringify(out)};`;
     },
