@@ -1,0 +1,1230 @@
+[
+  {
+    "speciesId": "ducks",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "鸭类（含秋沙鸭）**直接买执照**：非居民狩猎执照 $136 + 州水禽印花 $15 + 联邦印花 + 免费 HIP。2026-27 年三段：10 月 9–12 日（黑鸭不开）、11 月 18–29 日、12 月 19 日–2027 年 1 月 31 日；9 月水鸭季 I-95 以东 9 月 19–27 日、以西 9 月 22–27 日；青少年和退伍军人水禽日 10 月 24 日、2027 年 2 月 6 日。要无毒弹，日出前半小时到日落。Hog Island、Princess Anne、Dutch Gap、Lake Orange、Dick Cross、Lake Gaston 的水禽猎要**配额猎**（100 号，$7.50，纯随机，居民非居民同池）；公共水域用浮动猎棚要猎棚执照。",
+    "seasonsZh": "- 鸭、秋沙鸭：10 月 9–12 日（黑鸭不开）、11 月 18–29 日、12 月 19 日–2027 年 1 月 31 日\n- 9 月水鸭季（只限蓝翅和绿翅鸭）：I-95 以东 9 月 19–27 日，以西 9 月 22–27 日\n- 青少年和退伍军人水禽日：2026 年 10 月 24 日、2027 年 2 月 6 日",
+    "bagLimitZh": "- 每天 6 只：绿头鸭最多 4（母 2）、林鸳鸯 3、黑鸭 2、斑背潜鸭前 40 天 1 只（1 月 12–31 日 2 只）、美洲潜鸭 2、帆背潜鸭 2、针尾鸭 3、斑鸭 1、黄褐树鸭 1、海鸭合计 4\n- 秋沙鸭另每天 5 只\n- 9 月水鸭季每天 6 只\n- 持有为每天限额的 3 倍",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（License to Hunt，1 年）",
+        "nameEn": "License to Hunt (one-year, 16 & older)",
+        "residentFee": 28,
+        "nonresidentFee": 136,
+        "noteZh": "居民 $28（2 年 $54、3 年 $80、4 年 $106），**非居民 $136**——2026 年 10 月 1 日涨价后的价格，「Issuance fee is included in all prices, when applicable」。「To hunt in Virginia, a resident or nonresident hunting license is required, unless you are license exempt」；从购买日起 1 年有效。它本身只够打小型猎物、毛皮动物、乌鸦、野猪等；**鹿和火鸡要另加鹿 / 火鸡执照，熊要另加熊执照，候鸟要加 HIP（水禽再加两种印花）**。只来几天可以改买 3 天执照（非居民 $75）。非居民青少年：12 岁以下 $13、12–15 岁 $16（居民 12 岁以下免执照，非居民不免）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "3 天狩猎执照（Three-Day Trip License to Hunt）",
+        "nameEn": "Three-Day Trip License to Hunt",
+        "residentFee": 17,
+        "nonresidentFee": 75,
+        "noteZh": "居民 $17，**非居民 $75**：「Nonresident Three-Day Trip License to Hunt」——可以代替 1 年的狩猎执照（$136）。DWR 没写 3 天执照能不能省掉鹿 / 火鸡、熊执照，按「A bear license and/or a deer/turkey license is required in addition to a hunting license」理解照样要另买。持非居民 3 天执照在 WMA 打猎不用另买 Access Permit。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "弗吉尼亚候鸟水禽保护印花（Virginia Migratory Waterfowl Conservation Stamp）",
+        "nameEn": "Virginia Migratory Waterfowl Conservation Stamp",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "居民和非居民都是 $15：打鸭、雁、黑雁、小天鹅要它（「A hunting license, Federal Duck Stamp, Virginia Migratory Waterfowl Conservation Stamp and HIP authorization are required」）；7 月 1 日–6 月 30 日有效。9 月水鸭季和九月加拿大雁季也要。哀鸽、丘鹬、沙锥、秧鸡、水鸡、骨顶只要 HIP。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 登记（免费）",
+        "nameEn": "HIP registration (Harvest Information Program)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：「There is no cost to register for HIP. Non-residents hunting migratory game birds in Virginia are also required to register for HIP in Virginia after purchasing their license」；7 月 1 日–次年 6 月 30 日有效，每个猎季 7 月 1 日后重新登记；免执照的人也要登记。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "**弗吉尼亚 DWR 没印价格**：「A Federal Duck Stamp is required for all persons 16 years and older in order to hunt waterfowl」；可以在 DWR 售票渠道买电子印花或在部分邮局买。DWR 候鸟页还留着上一季的旧句子「The electronic Federal Duck Stamp is valid through June 30, 2026」。**对照**：肯塔基 2026–27 水禽指南印 $25，北卡罗来纳 2026–27 规则摘要印 $29，阿拉巴马和南卡罗来纳 2026–27 指南印 $30，佐治亚、西弗吉尼亚没印价格，USFWS 印花页也没写——各州印的不一致，以实际售价为准。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "配额猎申请费（每个项目）",
+        "nameEn": "Quota Hunt Application Fee (per hunt)",
+        "residentFee": 7.5,
+        "nonresidentFee": 7.5,
+        "noteZh": "「Application fees are $7.50 for each hunt」，不退；居民和非居民同价，只能网上报。小天鹅许可（104）也是配额猎。个别项目中签后另收现场费（例如 Lone Star Lakes Park 每人 $25，付给 Suffolk 市）。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "公共水域浮动猎棚执照（Floating Blind License）",
+        "nameEn": "Waterfowl Hunting Floating Blind in Public Waters License",
+        "residentFee": 46,
+        "nonresidentFee": 46,
+        "noteZh": "$46（价格表没分居民 / 非居民）：在公共水域用浮动猎棚打水禽要它；固定猎棚执照 $28.50。Princess Anne WMA 的浮动猎棚配额猎（107、112）「requires that all hunting parties have a boat/float blind and float blind license」。",
+        "group": "other",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "DWR：Migratory Game Birds（季节、限额、HIP、联邦印花、小天鹅许可、浅色雁保护令 2026-27 不开）",
+        "url": "https://dwr.virginia.gov/hunting/regulations/migratory-gamebirds/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "季节手册第 30–32 页：候鸟（鸽、秧鸡、沙锥、丘鹬、鸭、雁、黑雁、小天鹅）",
+        "url": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：Hunting Licenses & Fees（居住身份、免执照、按物种要哪些执照、价格表——2026 年 10 月 1 日涨价后，「Issuance fee is included in all prices」）",
+        "url": "https://dwr.virginia.gov/hunting/regulations/licenses/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：Harvest Information Program（HIP，免费，非居民也要登记）",
+        "url": "https://dwr.virginia.gov/hunting/hip/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：Quota Hunts 2026–2027（39 个配额猎项目：抽几人、可带几名同伴、截止日期；「Application fees are $7.50 for each hunt」）",
+        "url": "https://dwr.virginia.gov/hunting/quota-hunts/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：Lake Gaston Waterfowl Impoundment Quota Hunts FAQ（2026 年新设：每次最多报 24 天里的 12 天，每天抽 6 人）",
+        "url": "https://dwr.virginia.gov/wp-content/uploads/media/Quota-Hunts-Lake-Gaston-2026-FAQ.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "USFWS：Federal Duck Stamp（16 岁以上打水禽要有当年的联邦印花，页面没写价格）",
+        "url": "https://www.fws.gov/program/federal-duck-stamp",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "sea-ducks",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "海鸭（海番鸭、长尾鸭、绒鸭）按鸭季打、计入鸭的每天 6 只：「4 total sea ducks (no more than 3 scoters, 3 eiders [only 1 hen], 3 long-tailed ducks)」。2026-27 没有单独的海鸭季了（「There is no longer a Special Sea Duck Season」）；新的 Special Sea Duck Area（海面、Northampton 和 Accomack 的潮汐水域及切萨皮克湾到第一座公路桥）只管开动力船追伤鸭。执照同鸭类。",
+    "seasonsZh": "- 同鸭季：10 月 9–12 日、11 月 18–29 日、12 月 19 日–2027 年 1 月 31 日",
+    "bagLimitZh": "- 海鸭合计每天 4 只（海番鸭 ≤ 3、绒鸭 ≤ 3 且母 ≤ 1、长尾鸭 ≤ 3），计入鸭的 6 只",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（License to Hunt，1 年）",
+        "nameEn": "License to Hunt (one-year, 16 & older)",
+        "residentFee": 28,
+        "nonresidentFee": 136,
+        "noteZh": "居民 $28（2 年 $54、3 年 $80、4 年 $106），**非居民 $136**——2026 年 10 月 1 日涨价后的价格，「Issuance fee is included in all prices, when applicable」。「To hunt in Virginia, a resident or nonresident hunting license is required, unless you are license exempt」；从购买日起 1 年有效。它本身只够打小型猎物、毛皮动物、乌鸦、野猪等；**鹿和火鸡要另加鹿 / 火鸡执照，熊要另加熊执照，候鸟要加 HIP（水禽再加两种印花）**。只来几天可以改买 3 天执照（非居民 $75）。非居民青少年：12 岁以下 $13、12–15 岁 $16（居民 12 岁以下免执照，非居民不免）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "3 天狩猎执照（Three-Day Trip License to Hunt）",
+        "nameEn": "Three-Day Trip License to Hunt",
+        "residentFee": 17,
+        "nonresidentFee": 75,
+        "noteZh": "居民 $17，**非居民 $75**：「Nonresident Three-Day Trip License to Hunt」——可以代替 1 年的狩猎执照（$136）。DWR 没写 3 天执照能不能省掉鹿 / 火鸡、熊执照，按「A bear license and/or a deer/turkey license is required in addition to a hunting license」理解照样要另买。持非居民 3 天执照在 WMA 打猎不用另买 Access Permit。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "弗吉尼亚候鸟水禽保护印花（Virginia Migratory Waterfowl Conservation Stamp）",
+        "nameEn": "Virginia Migratory Waterfowl Conservation Stamp",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "居民和非居民都是 $15：打鸭、雁、黑雁、小天鹅要它（「A hunting license, Federal Duck Stamp, Virginia Migratory Waterfowl Conservation Stamp and HIP authorization are required」）；7 月 1 日–6 月 30 日有效。9 月水鸭季和九月加拿大雁季也要。哀鸽、丘鹬、沙锥、秧鸡、水鸡、骨顶只要 HIP。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 登记（免费）",
+        "nameEn": "HIP registration (Harvest Information Program)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：「There is no cost to register for HIP. Non-residents hunting migratory game birds in Virginia are also required to register for HIP in Virginia after purchasing their license」；7 月 1 日–次年 6 月 30 日有效，每个猎季 7 月 1 日后重新登记；免执照的人也要登记。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "**弗吉尼亚 DWR 没印价格**：「A Federal Duck Stamp is required for all persons 16 years and older in order to hunt waterfowl」；可以在 DWR 售票渠道买电子印花或在部分邮局买。DWR 候鸟页还留着上一季的旧句子「The electronic Federal Duck Stamp is valid through June 30, 2026」。**对照**：肯塔基 2026–27 水禽指南印 $25，北卡罗来纳 2026–27 规则摘要印 $29，阿拉巴马和南卡罗来纳 2026–27 指南印 $30，佐治亚、西弗吉尼亚没印价格，USFWS 印花页也没写——各州印的不一致，以实际售价为准。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "DWR：Migratory Game Birds（季节、限额、HIP、联邦印花、小天鹅许可、浅色雁保护令 2026-27 不开）",
+        "url": "https://dwr.virginia.gov/hunting/regulations/migratory-gamebirds/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "季节手册第 30–32 页：候鸟（鸽、秧鸡、沙锥、丘鹬、鸭、雁、黑雁、小天鹅）",
+        "url": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "harlequin-duck",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "「Closed season on harlequin ducks」——丑鸭全年禁猎（大西洋路线联邦框架）。",
+    "sources": [
+      {
+        "label": "DWR：Migratory Game Birds（季节、限额、HIP、联邦印花、小天鹅许可、浅色雁保护令 2026-27 不开）",
+        "url": "https://dwr.virginia.gov/hunting/regulations/migratory-gamebirds/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-coot",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "美洲骨顶按鸭季：10 月 9–12 日、11 月 18–29 日、12 月 19 日–2027 年 1 月 31 日，每天 15 只、持有 45。弗吉尼亚把骨顶算 webless 候鸟（「webless species (coots, doves, gallinules, moorhens, rails, snipe, and woodcock)」），只打骨顶要狩猎执照 + 免费 HIP；和鸭雁一起打照样要印花。",
+    "seasonsZh": "- 10 月 9–12 日、11 月 18–29 日、12 月 19 日–2027 年 1 月 31 日",
+    "bagLimitZh": "- 每天 15 只、持有 45",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（License to Hunt，1 年）",
+        "nameEn": "License to Hunt (one-year, 16 & older)",
+        "residentFee": 28,
+        "nonresidentFee": 136,
+        "noteZh": "居民 $28（2 年 $54、3 年 $80、4 年 $106），**非居民 $136**——2026 年 10 月 1 日涨价后的价格，「Issuance fee is included in all prices, when applicable」。「To hunt in Virginia, a resident or nonresident hunting license is required, unless you are license exempt」；从购买日起 1 年有效。它本身只够打小型猎物、毛皮动物、乌鸦、野猪等；**鹿和火鸡要另加鹿 / 火鸡执照，熊要另加熊执照，候鸟要加 HIP（水禽再加两种印花）**。只来几天可以改买 3 天执照（非居民 $75）。非居民青少年：12 岁以下 $13、12–15 岁 $16（居民 12 岁以下免执照，非居民不免）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "3 天狩猎执照（Three-Day Trip License to Hunt）",
+        "nameEn": "Three-Day Trip License to Hunt",
+        "residentFee": 17,
+        "nonresidentFee": 75,
+        "noteZh": "居民 $17，**非居民 $75**：「Nonresident Three-Day Trip License to Hunt」——可以代替 1 年的狩猎执照（$136）。DWR 没写 3 天执照能不能省掉鹿 / 火鸡、熊执照，按「A bear license and/or a deer/turkey license is required in addition to a hunting license」理解照样要另买。持非居民 3 天执照在 WMA 打猎不用另买 Access Permit。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "HIP 登记（免费）",
+        "nameEn": "HIP registration (Harvest Information Program)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：「There is no cost to register for HIP. Non-residents hunting migratory game birds in Virginia are also required to register for HIP in Virginia after purchasing their license」；7 月 1 日–次年 6 月 30 日有效，每个猎季 7 月 1 日后重新登记；免执照的人也要登记。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "DWR：Migratory Game Birds（季节、限额、HIP、联邦印花、小天鹅许可、浅色雁保护令 2026-27 不开）",
+        "url": "https://dwr.virginia.gov/hunting/regulations/migratory-gamebirds/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "季节手册第 30–32 页：候鸟（鸽、秧鸡、沙锥、丘鹬、鸭、雁、黑雁、小天鹅）",
+        "url": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "geese",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "加拿大雁（含白额雁）**直接买执照**（同鸭类）：按 DWR 写的蓝岭、I-64、I-95、460 号和 32 号公路分界线分两区——**Atlantic Population 区** 11 月 24–29 日、12 月 24 日–2027 年 1 月 31 日，每天 2 只；**Resident Population 区** 11 月 18–29 日、12 月 19 日–2027 年 2 月 21 日，每天 5 只；**九月加拿大雁季**全州 9 月 1–25 日，每天 10 只（Amelia、Dick Cross WMA 不准，部分日子可以用超过 3 发的枪）。要州水禽印花、联邦印花和 HIP。部分 WMA 的雁要配额猎。",
+    "seasonsZh": "- Atlantic Population 区：11 月 24–29 日、12 月 24 日–2027 年 1 月 31 日\n- Resident Population 区：11 月 18–29 日、12 月 19 日–2027 年 2 月 21 日\n- 九月加拿大雁：9 月 1–25 日（全州）\n- 青少年和退伍军人水禽日：RP 区 5 只；AP 区 DWR 页两处分别写 1 只和 2 只",
+    "bagLimitZh": "- AP 区每天 2 只（持有 6）；RP 区每天 5 只（持有 15）；加拿大雁和白额雁合计\n- 九月季每天 10 只（持有 30）",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（License to Hunt，1 年）",
+        "nameEn": "License to Hunt (one-year, 16 & older)",
+        "residentFee": 28,
+        "nonresidentFee": 136,
+        "noteZh": "居民 $28（2 年 $54、3 年 $80、4 年 $106），**非居民 $136**——2026 年 10 月 1 日涨价后的价格，「Issuance fee is included in all prices, when applicable」。「To hunt in Virginia, a resident or nonresident hunting license is required, unless you are license exempt」；从购买日起 1 年有效。它本身只够打小型猎物、毛皮动物、乌鸦、野猪等；**鹿和火鸡要另加鹿 / 火鸡执照，熊要另加熊执照，候鸟要加 HIP（水禽再加两种印花）**。只来几天可以改买 3 天执照（非居民 $75）。非居民青少年：12 岁以下 $13、12–15 岁 $16（居民 12 岁以下免执照，非居民不免）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "3 天狩猎执照（Three-Day Trip License to Hunt）",
+        "nameEn": "Three-Day Trip License to Hunt",
+        "residentFee": 17,
+        "nonresidentFee": 75,
+        "noteZh": "居民 $17，**非居民 $75**：「Nonresident Three-Day Trip License to Hunt」——可以代替 1 年的狩猎执照（$136）。DWR 没写 3 天执照能不能省掉鹿 / 火鸡、熊执照，按「A bear license and/or a deer/turkey license is required in addition to a hunting license」理解照样要另买。持非居民 3 天执照在 WMA 打猎不用另买 Access Permit。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "弗吉尼亚候鸟水禽保护印花（Virginia Migratory Waterfowl Conservation Stamp）",
+        "nameEn": "Virginia Migratory Waterfowl Conservation Stamp",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "居民和非居民都是 $15：打鸭、雁、黑雁、小天鹅要它（「A hunting license, Federal Duck Stamp, Virginia Migratory Waterfowl Conservation Stamp and HIP authorization are required」）；7 月 1 日–6 月 30 日有效。9 月水鸭季和九月加拿大雁季也要。哀鸽、丘鹬、沙锥、秧鸡、水鸡、骨顶只要 HIP。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 登记（免费）",
+        "nameEn": "HIP registration (Harvest Information Program)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：「There is no cost to register for HIP. Non-residents hunting migratory game birds in Virginia are also required to register for HIP in Virginia after purchasing their license」；7 月 1 日–次年 6 月 30 日有效，每个猎季 7 月 1 日后重新登记；免执照的人也要登记。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "**弗吉尼亚 DWR 没印价格**：「A Federal Duck Stamp is required for all persons 16 years and older in order to hunt waterfowl」；可以在 DWR 售票渠道买电子印花或在部分邮局买。DWR 候鸟页还留着上一季的旧句子「The electronic Federal Duck Stamp is valid through June 30, 2026」。**对照**：肯塔基 2026–27 水禽指南印 $25，北卡罗来纳 2026–27 规则摘要印 $29，阿拉巴马和南卡罗来纳 2026–27 指南印 $30，佐治亚、西弗吉尼亚没印价格，USFWS 印花页也没写——各州印的不一致，以实际售价为准。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "配额猎申请费（每个项目）",
+        "nameEn": "Quota Hunt Application Fee (per hunt)",
+        "residentFee": 7.5,
+        "nonresidentFee": 7.5,
+        "noteZh": "「Application fees are $7.50 for each hunt」，不退；居民和非居民同价，只能网上报。小天鹅许可（104）也是配额猎。个别项目中签后另收现场费（例如 Lone Star Lakes Park 每人 $25，付给 Suffolk 市）。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "goose-zones",
+    "sources": [
+      {
+        "label": "DWR：Migratory Game Birds（季节、限额、HIP、联邦印花、小天鹅许可、浅色雁保护令 2026-27 不开）",
+        "url": "https://dwr.virginia.gov/hunting/regulations/migratory-gamebirds/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "季节手册第 30–32 页：候鸟（鸽、秧鸡、沙锥、丘鹬、鸭、雁、黑雁、小天鹅）",
+        "url": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：Quota Hunts 2026–2027（39 个配额猎项目：抽几人、可带几名同伴、截止日期；「Application fees are $7.50 for each hunt」）",
+        "url": "https://dwr.virginia.gov/hunting/quota-hunts/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "snow-goose",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "浅色雁（雪雁、细嘴雁）常规季 2026 年 11 月 25 日–2027 年 3 月 10 日，每天 25 只、不限持有；其他水禽季关闭时可以用电子诱鸣器和不加塞的枪。**2026-27 不开浅色雁保护令特别季**：「The Light Goose Conservation Order special season will not be offered during the 2026–2027 season」（季节手册的旧文字还写待定，以 DWR 网页为准）。执照同鸭类。",
+    "seasonsZh": "- 常规季：2026 年 11 月 25 日–2027 年 3 月 10 日\n- 浅色雁保护令：2026-27 不开",
+    "bagLimitZh": "- 每天 25 只，不限持有",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（License to Hunt，1 年）",
+        "nameEn": "License to Hunt (one-year, 16 & older)",
+        "residentFee": 28,
+        "nonresidentFee": 136,
+        "noteZh": "居民 $28（2 年 $54、3 年 $80、4 年 $106），**非居民 $136**——2026 年 10 月 1 日涨价后的价格，「Issuance fee is included in all prices, when applicable」。「To hunt in Virginia, a resident or nonresident hunting license is required, unless you are license exempt」；从购买日起 1 年有效。它本身只够打小型猎物、毛皮动物、乌鸦、野猪等；**鹿和火鸡要另加鹿 / 火鸡执照，熊要另加熊执照，候鸟要加 HIP（水禽再加两种印花）**。只来几天可以改买 3 天执照（非居民 $75）。非居民青少年：12 岁以下 $13、12–15 岁 $16（居民 12 岁以下免执照，非居民不免）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "3 天狩猎执照（Three-Day Trip License to Hunt）",
+        "nameEn": "Three-Day Trip License to Hunt",
+        "residentFee": 17,
+        "nonresidentFee": 75,
+        "noteZh": "居民 $17，**非居民 $75**：「Nonresident Three-Day Trip License to Hunt」——可以代替 1 年的狩猎执照（$136）。DWR 没写 3 天执照能不能省掉鹿 / 火鸡、熊执照，按「A bear license and/or a deer/turkey license is required in addition to a hunting license」理解照样要另买。持非居民 3 天执照在 WMA 打猎不用另买 Access Permit。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "弗吉尼亚候鸟水禽保护印花（Virginia Migratory Waterfowl Conservation Stamp）",
+        "nameEn": "Virginia Migratory Waterfowl Conservation Stamp",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "居民和非居民都是 $15：打鸭、雁、黑雁、小天鹅要它（「A hunting license, Federal Duck Stamp, Virginia Migratory Waterfowl Conservation Stamp and HIP authorization are required」）；7 月 1 日–6 月 30 日有效。9 月水鸭季和九月加拿大雁季也要。哀鸽、丘鹬、沙锥、秧鸡、水鸡、骨顶只要 HIP。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 登记（免费）",
+        "nameEn": "HIP registration (Harvest Information Program)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：「There is no cost to register for HIP. Non-residents hunting migratory game birds in Virginia are also required to register for HIP in Virginia after purchasing their license」；7 月 1 日–次年 6 月 30 日有效，每个猎季 7 月 1 日后重新登记；免执照的人也要登记。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "**弗吉尼亚 DWR 没印价格**：「A Federal Duck Stamp is required for all persons 16 years and older in order to hunt waterfowl」；可以在 DWR 售票渠道买电子印花或在部分邮局买。DWR 候鸟页还留着上一季的旧句子「The electronic Federal Duck Stamp is valid through June 30, 2026」。**对照**：肯塔基 2026–27 水禽指南印 $25，北卡罗来纳 2026–27 规则摘要印 $29，阿拉巴马和南卡罗来纳 2026–27 指南印 $30，佐治亚、西弗吉尼亚没印价格，USFWS 印花页也没写——各州印的不一致，以实际售价为准。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "DWR：Migratory Game Birds（季节、限额、HIP、联邦印花、小天鹅许可、浅色雁保护令 2026-27 不开）",
+        "url": "https://dwr.virginia.gov/hunting/regulations/migratory-gamebirds/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "季节手册第 30–32 页：候鸟（鸽、秧鸡、沙锥、丘鹬、鸭、雁、黑雁、小天鹅）",
+        "url": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "greater-white-fronted-goose",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "白额雁并入加拿大雁的季节和限额：「Note: All seasons also include White-fronted geese along with Canada geese」——AP 区每天 2 只、RP 区每天 5 只（和加拿大雁合计）。执照同鸭类。",
+    "seasonsZh": "- 同加拿大雁（AP 区 11 月 24–29 日、12 月 24 日–1 月 31 日；RP 区 11 月 18–29 日、12 月 19 日–2 月 21 日）",
+    "bagLimitZh": "- 和加拿大雁合计：AP 区每天 2 只、RP 区每天 5 只",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（License to Hunt，1 年）",
+        "nameEn": "License to Hunt (one-year, 16 & older)",
+        "residentFee": 28,
+        "nonresidentFee": 136,
+        "noteZh": "居民 $28（2 年 $54、3 年 $80、4 年 $106），**非居民 $136**——2026 年 10 月 1 日涨价后的价格，「Issuance fee is included in all prices, when applicable」。「To hunt in Virginia, a resident or nonresident hunting license is required, unless you are license exempt」；从购买日起 1 年有效。它本身只够打小型猎物、毛皮动物、乌鸦、野猪等；**鹿和火鸡要另加鹿 / 火鸡执照，熊要另加熊执照，候鸟要加 HIP（水禽再加两种印花）**。只来几天可以改买 3 天执照（非居民 $75）。非居民青少年：12 岁以下 $13、12–15 岁 $16（居民 12 岁以下免执照，非居民不免）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "3 天狩猎执照（Three-Day Trip License to Hunt）",
+        "nameEn": "Three-Day Trip License to Hunt",
+        "residentFee": 17,
+        "nonresidentFee": 75,
+        "noteZh": "居民 $17，**非居民 $75**：「Nonresident Three-Day Trip License to Hunt」——可以代替 1 年的狩猎执照（$136）。DWR 没写 3 天执照能不能省掉鹿 / 火鸡、熊执照，按「A bear license and/or a deer/turkey license is required in addition to a hunting license」理解照样要另买。持非居民 3 天执照在 WMA 打猎不用另买 Access Permit。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "弗吉尼亚候鸟水禽保护印花（Virginia Migratory Waterfowl Conservation Stamp）",
+        "nameEn": "Virginia Migratory Waterfowl Conservation Stamp",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "居民和非居民都是 $15：打鸭、雁、黑雁、小天鹅要它（「A hunting license, Federal Duck Stamp, Virginia Migratory Waterfowl Conservation Stamp and HIP authorization are required」）；7 月 1 日–6 月 30 日有效。9 月水鸭季和九月加拿大雁季也要。哀鸽、丘鹬、沙锥、秧鸡、水鸡、骨顶只要 HIP。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 登记（免费）",
+        "nameEn": "HIP registration (Harvest Information Program)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：「There is no cost to register for HIP. Non-residents hunting migratory game birds in Virginia are also required to register for HIP in Virginia after purchasing their license」；7 月 1 日–次年 6 月 30 日有效，每个猎季 7 月 1 日后重新登记；免执照的人也要登记。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "**弗吉尼亚 DWR 没印价格**：「A Federal Duck Stamp is required for all persons 16 years and older in order to hunt waterfowl」；可以在 DWR 售票渠道买电子印花或在部分邮局买。DWR 候鸟页还留着上一季的旧句子「The electronic Federal Duck Stamp is valid through June 30, 2026」。**对照**：肯塔基 2026–27 水禽指南印 $25，北卡罗来纳 2026–27 规则摘要印 $29，阿拉巴马和南卡罗来纳 2026–27 指南印 $30，佐治亚、西弗吉尼亚没印价格，USFWS 印花页也没写——各州印的不一致，以实际售价为准。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "goose-zones",
+    "sources": [
+      {
+        "label": "DWR：Migratory Game Birds（季节、限额、HIP、联邦印花、小天鹅许可、浅色雁保护令 2026-27 不开）",
+        "url": "https://dwr.virginia.gov/hunting/regulations/migratory-gamebirds/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "brant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "黑雁 2026 年 12 月 19–31 日、2027 年 1 月 15–31 日，每天 1 只、持有 3。执照同鸭类。",
+    "seasonsZh": "- 12 月 19–31 日、2027 年 1 月 15–31 日",
+    "bagLimitZh": "- 每天 1 只、持有 3",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（License to Hunt，1 年）",
+        "nameEn": "License to Hunt (one-year, 16 & older)",
+        "residentFee": 28,
+        "nonresidentFee": 136,
+        "noteZh": "居民 $28（2 年 $54、3 年 $80、4 年 $106），**非居民 $136**——2026 年 10 月 1 日涨价后的价格，「Issuance fee is included in all prices, when applicable」。「To hunt in Virginia, a resident or nonresident hunting license is required, unless you are license exempt」；从购买日起 1 年有效。它本身只够打小型猎物、毛皮动物、乌鸦、野猪等；**鹿和火鸡要另加鹿 / 火鸡执照，熊要另加熊执照，候鸟要加 HIP（水禽再加两种印花）**。只来几天可以改买 3 天执照（非居民 $75）。非居民青少年：12 岁以下 $13、12–15 岁 $16（居民 12 岁以下免执照，非居民不免）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "3 天狩猎执照（Three-Day Trip License to Hunt）",
+        "nameEn": "Three-Day Trip License to Hunt",
+        "residentFee": 17,
+        "nonresidentFee": 75,
+        "noteZh": "居民 $17，**非居民 $75**：「Nonresident Three-Day Trip License to Hunt」——可以代替 1 年的狩猎执照（$136）。DWR 没写 3 天执照能不能省掉鹿 / 火鸡、熊执照，按「A bear license and/or a deer/turkey license is required in addition to a hunting license」理解照样要另买。持非居民 3 天执照在 WMA 打猎不用另买 Access Permit。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "弗吉尼亚候鸟水禽保护印花（Virginia Migratory Waterfowl Conservation Stamp）",
+        "nameEn": "Virginia Migratory Waterfowl Conservation Stamp",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "居民和非居民都是 $15：打鸭、雁、黑雁、小天鹅要它（「A hunting license, Federal Duck Stamp, Virginia Migratory Waterfowl Conservation Stamp and HIP authorization are required」）；7 月 1 日–6 月 30 日有效。9 月水鸭季和九月加拿大雁季也要。哀鸽、丘鹬、沙锥、秧鸡、水鸡、骨顶只要 HIP。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 登记（免费）",
+        "nameEn": "HIP registration (Harvest Information Program)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：「There is no cost to register for HIP. Non-residents hunting migratory game birds in Virginia are also required to register for HIP in Virginia after purchasing their license」；7 月 1 日–次年 6 月 30 日有效，每个猎季 7 月 1 日后重新登记；免执照的人也要登记。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "**弗吉尼亚 DWR 没印价格**：「A Federal Duck Stamp is required for all persons 16 years and older in order to hunt waterfowl」；可以在 DWR 售票渠道买电子印花或在部分邮局买。DWR 候鸟页还留着上一季的旧句子「The electronic Federal Duck Stamp is valid through June 30, 2026」。**对照**：肯塔基 2026–27 水禽指南印 $25，北卡罗来纳 2026–27 规则摘要印 $29，阿拉巴马和南卡罗来纳 2026–27 指南印 $30，佐治亚、西弗吉尼亚没印价格，USFWS 印花页也没写——各州印的不一致，以实际售价为准。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "DWR：Migratory Game Birds（季节、限额、HIP、联邦印花、小天鹅许可、浅色雁保护令 2026-27 不开）",
+        "url": "https://dwr.virginia.gov/hunting/regulations/migratory-gamebirds/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "季节手册第 30–32 页：候鸟（鸽、秧鸡、沙锥、丘鹬、鸭、雁、黑雁、小天鹅）",
+        "url": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "tundra-swan",
+    "status": "limited",
+    "access": [
+      "draw"
+    ],
+    "summaryZh": "小天鹅要先抽**小天鹅许可**（配额猎 104）：「Permits are issued through a special drawing」，2026 年 9 月 25 日截止（已过），网上报、$7.50，「no more than 475 swan hunting permits」，纯随机、没写居住限制；季节 11 月 15 日–2027 年 1 月 31 日，只在 I-95 以东、Prince William / Stafford 县界 Chopawamsic Creek 以南，「1 per permittee per season」。打的时候要弗吉尼亚狩猎执照、州水禽印花、联邦印花和 HIP；2027 年 2 月 15 日前交猎后调查，不交以后不能再报。DWR 不公布报名人数。2027 年预计 9 月下旬截止（按 2026 年推算）。",
+    "seasonsZh": "- 2026 年 11 月 15 日–2027 年 1 月 31 日（只限许可持有人）\n- 青少年和退伍军人水禽日也能用许可打 1 只",
+    "bagLimitZh": "- 每张许可全季 1 只",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（License to Hunt，1 年）",
+        "nameEn": "License to Hunt (one-year, 16 & older)",
+        "residentFee": 28,
+        "nonresidentFee": 136,
+        "noteZh": "居民 $28（2 年 $54、3 年 $80、4 年 $106），**非居民 $136**——2026 年 10 月 1 日涨价后的价格，「Issuance fee is included in all prices, when applicable」。「To hunt in Virginia, a resident or nonresident hunting license is required, unless you are license exempt」；从购买日起 1 年有效。它本身只够打小型猎物、毛皮动物、乌鸦、野猪等；**鹿和火鸡要另加鹿 / 火鸡执照，熊要另加熊执照，候鸟要加 HIP（水禽再加两种印花）**。只来几天可以改买 3 天执照（非居民 $75）。非居民青少年：12 岁以下 $13、12–15 岁 $16（居民 12 岁以下免执照，非居民不免）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "3 天狩猎执照（Three-Day Trip License to Hunt）",
+        "nameEn": "Three-Day Trip License to Hunt",
+        "residentFee": 17,
+        "nonresidentFee": 75,
+        "noteZh": "居民 $17，**非居民 $75**：「Nonresident Three-Day Trip License to Hunt」——可以代替 1 年的狩猎执照（$136）。DWR 没写 3 天执照能不能省掉鹿 / 火鸡、熊执照，按「A bear license and/or a deer/turkey license is required in addition to a hunting license」理解照样要另买。持非居民 3 天执照在 WMA 打猎不用另买 Access Permit。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "弗吉尼亚候鸟水禽保护印花（Virginia Migratory Waterfowl Conservation Stamp）",
+        "nameEn": "Virginia Migratory Waterfowl Conservation Stamp",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "居民和非居民都是 $15：打鸭、雁、黑雁、小天鹅要它（「A hunting license, Federal Duck Stamp, Virginia Migratory Waterfowl Conservation Stamp and HIP authorization are required」）；7 月 1 日–6 月 30 日有效。9 月水鸭季和九月加拿大雁季也要。哀鸽、丘鹬、沙锥、秧鸡、水鸡、骨顶只要 HIP。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 登记（免费）",
+        "nameEn": "HIP registration (Harvest Information Program)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：「There is no cost to register for HIP. Non-residents hunting migratory game birds in Virginia are also required to register for HIP in Virginia after purchasing their license」；7 月 1 日–次年 6 月 30 日有效，每个猎季 7 月 1 日后重新登记；免执照的人也要登记。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "**弗吉尼亚 DWR 没印价格**：「A Federal Duck Stamp is required for all persons 16 years and older in order to hunt waterfowl」；可以在 DWR 售票渠道买电子印花或在部分邮局买。DWR 候鸟页还留着上一季的旧句子「The electronic Federal Duck Stamp is valid through June 30, 2026」。**对照**：肯塔基 2026–27 水禽指南印 $25，北卡罗来纳 2026–27 规则摘要印 $29，阿拉巴马和南卡罗来纳 2026–27 指南印 $30，佐治亚、西弗吉尼亚没印价格，USFWS 印花页也没写——各州印的不一致，以实际售价为准。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "配额猎申请费（每个项目）",
+        "nameEn": "Quota Hunt Application Fee (per hunt)",
+        "residentFee": 7.5,
+        "nonresidentFee": 7.5,
+        "noteZh": "「Application fees are $7.50 for each hunt」，不退；居民和非居民同价，只能网上报。小天鹅许可（104）也是配额猎。个别项目中签后另收现场费（例如 Lone Star Lakes Park 每人 $25，付给 Suffolk 市）。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "DWR：Migratory Game Birds（季节、限额、HIP、联邦印花、小天鹅许可、浅色雁保护令 2026-27 不开）",
+        "url": "https://dwr.virginia.gov/hunting/regulations/migratory-gamebirds/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：Quota Hunts 2026–2027（39 个配额猎项目：抽几人、可带几名同伴、截止日期；「Application fees are $7.50 for each hunt」）",
+        "url": "https://dwr.virginia.gov/hunting/quota-hunts/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "季节手册第 30–32 页：候鸟（鸽、秧鸡、沙锥、丘鹬、鸭、雁、黑雁、小天鹅）",
+        "url": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：Tundra Swan Hunt Survey（小天鹅猎后调查）",
+        "url": "https://dwr.virginia.gov/licenses/tundra-swan-hunt-survey/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "mute-swan",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "疣鼻天鹅是外来种，弗吉尼亚列为 nuisance species：「house mouse, Norway rat, black rat, coyote, groundhog, nutria, feral hog, European starling, English sparrow, mute swan, and pigeon (rock dove) are designated as nuisance species and may be taken at any time by use of a firearm or other weapon」（受地方枪械法规限制，国家森林和 DWR 土地有时段）；要狩猎执照。",
+    "seasonsZh": "- 全年（不受候鸟季节限制）",
+    "bagLimitZh": "- 不限量",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（License to Hunt，1 年）",
+        "nameEn": "License to Hunt (one-year, 16 & older)",
+        "residentFee": 28,
+        "nonresidentFee": 136,
+        "noteZh": "居民 $28（2 年 $54、3 年 $80、4 年 $106），**非居民 $136**——2026 年 10 月 1 日涨价后的价格，「Issuance fee is included in all prices, when applicable」。「To hunt in Virginia, a resident or nonresident hunting license is required, unless you are license exempt」；从购买日起 1 年有效。它本身只够打小型猎物、毛皮动物、乌鸦、野猪等；**鹿和火鸡要另加鹿 / 火鸡执照，熊要另加熊执照，候鸟要加 HIP（水禽再加两种印花）**。只来几天可以改买 3 天执照（非居民 $75）。非居民青少年：12 岁以下 $13、12–15 岁 $16（居民 12 岁以下免执照，非居民不免）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "3 天狩猎执照（Three-Day Trip License to Hunt）",
+        "nameEn": "Three-Day Trip License to Hunt",
+        "residentFee": 17,
+        "nonresidentFee": 75,
+        "noteZh": "居民 $17，**非居民 $75**：「Nonresident Three-Day Trip License to Hunt」——可以代替 1 年的狩猎执照（$136）。DWR 没写 3 天执照能不能省掉鹿 / 火鸡、熊执照，按「A bear license and/or a deer/turkey license is required in addition to a hunting license」理解照样要另买。持非居民 3 天执照在 WMA 打猎不用另买 Access Permit。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "DWR：General Information & Hunting Regulations（狩猎时间、周日、橙色 / 粉色衣物、nuisance species、喂食禁令、Earn a Buck）",
+        "url": "https://dwr.virginia.gov/hunting/regulations/general/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "gallinules",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "水鸡（美洲黑水鸡、紫青水鸡）和秧鸡同季：9 月 5 日–10 月 24 日、11 月 10–29 日；「Gallinules (including Common and Purple Gallinule): 15 per day counted together」，持有 45。狩猎执照 + 免费 HIP。",
+    "seasonsZh": "- 9 月 5 日–10 月 24 日、11 月 10–29 日",
+    "bagLimitZh": "- 每天 15 只（合计）、持有 45",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（License to Hunt，1 年）",
+        "nameEn": "License to Hunt (one-year, 16 & older)",
+        "residentFee": 28,
+        "nonresidentFee": 136,
+        "noteZh": "居民 $28（2 年 $54、3 年 $80、4 年 $106），**非居民 $136**——2026 年 10 月 1 日涨价后的价格，「Issuance fee is included in all prices, when applicable」。「To hunt in Virginia, a resident or nonresident hunting license is required, unless you are license exempt」；从购买日起 1 年有效。它本身只够打小型猎物、毛皮动物、乌鸦、野猪等；**鹿和火鸡要另加鹿 / 火鸡执照，熊要另加熊执照，候鸟要加 HIP（水禽再加两种印花）**。只来几天可以改买 3 天执照（非居民 $75）。非居民青少年：12 岁以下 $13、12–15 岁 $16（居民 12 岁以下免执照，非居民不免）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "3 天狩猎执照（Three-Day Trip License to Hunt）",
+        "nameEn": "Three-Day Trip License to Hunt",
+        "residentFee": 17,
+        "nonresidentFee": 75,
+        "noteZh": "居民 $17，**非居民 $75**：「Nonresident Three-Day Trip License to Hunt」——可以代替 1 年的狩猎执照（$136）。DWR 没写 3 天执照能不能省掉鹿 / 火鸡、熊执照，按「A bear license and/or a deer/turkey license is required in addition to a hunting license」理解照样要另买。持非居民 3 天执照在 WMA 打猎不用另买 Access Permit。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "HIP 登记（免费）",
+        "nameEn": "HIP registration (Harvest Information Program)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：「There is no cost to register for HIP. Non-residents hunting migratory game birds in Virginia are also required to register for HIP in Virginia after purchasing their license」；7 月 1 日–次年 6 月 30 日有效，每个猎季 7 月 1 日后重新登记；免执照的人也要登记。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "DWR：Migratory Game Birds（季节、限额、HIP、联邦印花、小天鹅许可、浅色雁保护令 2026-27 不开）",
+        "url": "https://dwr.virginia.gov/hunting/regulations/migratory-gamebirds/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "季节手册第 30–32 页：候鸟（鸽、秧鸡、沙锥、丘鹬、鸭、雁、黑雁、小天鹅）",
+        "url": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "rails",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "秧鸡：长嘴秧鸡和王秧鸡合计每天 10 只（王秧鸡最多 1 只），索拉秧鸡和弗吉尼亚秧鸡合计每天 25 只；季节 9 月 5 日–10 月 24 日、11 月 10–29 日；要无毒弹，狩猎执照 + 免费 HIP。",
+    "seasonsZh": "- 9 月 5 日–10 月 24 日、11 月 10–29 日",
+    "bagLimitZh": "- 长嘴 + 王秧鸡每天 10 只（王秧鸡 ≤ 1），持有 30\n- 索拉 + 弗吉尼亚秧鸡每天 25 只，持有 75",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（License to Hunt，1 年）",
+        "nameEn": "License to Hunt (one-year, 16 & older)",
+        "residentFee": 28,
+        "nonresidentFee": 136,
+        "noteZh": "居民 $28（2 年 $54、3 年 $80、4 年 $106），**非居民 $136**——2026 年 10 月 1 日涨价后的价格，「Issuance fee is included in all prices, when applicable」。「To hunt in Virginia, a resident or nonresident hunting license is required, unless you are license exempt」；从购买日起 1 年有效。它本身只够打小型猎物、毛皮动物、乌鸦、野猪等；**鹿和火鸡要另加鹿 / 火鸡执照，熊要另加熊执照，候鸟要加 HIP（水禽再加两种印花）**。只来几天可以改买 3 天执照（非居民 $75）。非居民青少年：12 岁以下 $13、12–15 岁 $16（居民 12 岁以下免执照，非居民不免）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "3 天狩猎执照（Three-Day Trip License to Hunt）",
+        "nameEn": "Three-Day Trip License to Hunt",
+        "residentFee": 17,
+        "nonresidentFee": 75,
+        "noteZh": "居民 $17，**非居民 $75**：「Nonresident Three-Day Trip License to Hunt」——可以代替 1 年的狩猎执照（$136）。DWR 没写 3 天执照能不能省掉鹿 / 火鸡、熊执照，按「A bear license and/or a deer/turkey license is required in addition to a hunting license」理解照样要另买。持非居民 3 天执照在 WMA 打猎不用另买 Access Permit。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "HIP 登记（免费）",
+        "nameEn": "HIP registration (Harvest Information Program)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：「There is no cost to register for HIP. Non-residents hunting migratory game birds in Virginia are also required to register for HIP in Virginia after purchasing their license」；7 月 1 日–次年 6 月 30 日有效，每个猎季 7 月 1 日后重新登记；免执照的人也要登记。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "DWR：Migratory Game Birds（季节、限额、HIP、联邦印花、小天鹅许可、浅色雁保护令 2026-27 不开）",
+        "url": "https://dwr.virginia.gov/hunting/regulations/migratory-gamebirds/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "季节手册第 30–32 页：候鸟（鸽、秧鸡、沙锥、丘鹬、鸭、雁、黑雁、小天鹅）",
+        "url": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "mourning-dove",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "哀鸽三段：9 月 5 日–10 月 24 日（9 月 5 日中午开始）、11 月 21–29 日、12 月 19 日–2027 年 1 月 18 日；每天 15 只（和白翅哀鸽合计）、持有 45。狩猎执照 + 免费 HIP，不用水禽印花，不用穿橙色。「Dove hunting is permitted at all wildlife management areas (WMA) with the exceptions of Hog Island and Princess Anne」；Land’s End WMA 鸽场要配额猎（610）。",
+    "seasonsZh": "- 9 月 5 日（中午起）–10 月 24 日\n- 11 月 21–29 日\n- 12 月 19 日–2027 年 1 月 18 日",
+    "bagLimitZh": "- 每天 15 只（和白翅哀鸽合计）、持有 45",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（License to Hunt，1 年）",
+        "nameEn": "License to Hunt (one-year, 16 & older)",
+        "residentFee": 28,
+        "nonresidentFee": 136,
+        "noteZh": "居民 $28（2 年 $54、3 年 $80、4 年 $106），**非居民 $136**——2026 年 10 月 1 日涨价后的价格，「Issuance fee is included in all prices, when applicable」。「To hunt in Virginia, a resident or nonresident hunting license is required, unless you are license exempt」；从购买日起 1 年有效。它本身只够打小型猎物、毛皮动物、乌鸦、野猪等；**鹿和火鸡要另加鹿 / 火鸡执照，熊要另加熊执照，候鸟要加 HIP（水禽再加两种印花）**。只来几天可以改买 3 天执照（非居民 $75）。非居民青少年：12 岁以下 $13、12–15 岁 $16（居民 12 岁以下免执照，非居民不免）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "3 天狩猎执照（Three-Day Trip License to Hunt）",
+        "nameEn": "Three-Day Trip License to Hunt",
+        "residentFee": 17,
+        "nonresidentFee": 75,
+        "noteZh": "居民 $17，**非居民 $75**：「Nonresident Three-Day Trip License to Hunt」——可以代替 1 年的狩猎执照（$136）。DWR 没写 3 天执照能不能省掉鹿 / 火鸡、熊执照，按「A bear license and/or a deer/turkey license is required in addition to a hunting license」理解照样要另买。持非居民 3 天执照在 WMA 打猎不用另买 Access Permit。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "HIP 登记（免费）",
+        "nameEn": "HIP registration (Harvest Information Program)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：「There is no cost to register for HIP. Non-residents hunting migratory game birds in Virginia are also required to register for HIP in Virginia after purchasing their license」；7 月 1 日–次年 6 月 30 日有效，每个猎季 7 月 1 日后重新登记；免执照的人也要登记。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "配额猎申请费（每个项目）",
+        "nameEn": "Quota Hunt Application Fee (per hunt)",
+        "residentFee": 7.5,
+        "nonresidentFee": 7.5,
+        "noteZh": "「Application fees are $7.50 for each hunt」，不退；居民和非居民同价，只能网上报。小天鹅许可（104）也是配额猎。个别项目中签后另收现场费（例如 Lone Star Lakes Park 每人 $25，付给 Suffolk 市）。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "DWR：Migratory Game Birds（季节、限额、HIP、联邦印花、小天鹅许可、浅色雁保护令 2026-27 不开）",
+        "url": "https://dwr.virginia.gov/hunting/regulations/migratory-gamebirds/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "季节手册第 30–32 页：候鸟（鸽、秧鸡、沙锥、丘鹬、鸭、雁、黑雁、小天鹅）",
+        "url": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：Quota Hunts 2026–2027（39 个配额猎项目：抽几人、可带几名同伴、截止日期；「Application fees are $7.50 for each hunt」）",
+        "url": "https://dwr.virginia.gov/hunting/quota-hunts/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "white-winged-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "白翅哀鸽和哀鸽合计每天 15 只（「Composed of mourning doves and white-winged doves, singly or in combination」），同季同执照。",
+    "seasonsZh": "- 同哀鸽",
+    "bagLimitZh": "- 和哀鸽合计每天 15 只",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（License to Hunt，1 年）",
+        "nameEn": "License to Hunt (one-year, 16 & older)",
+        "residentFee": 28,
+        "nonresidentFee": 136,
+        "noteZh": "居民 $28（2 年 $54、3 年 $80、4 年 $106），**非居民 $136**——2026 年 10 月 1 日涨价后的价格，「Issuance fee is included in all prices, when applicable」。「To hunt in Virginia, a resident or nonresident hunting license is required, unless you are license exempt」；从购买日起 1 年有效。它本身只够打小型猎物、毛皮动物、乌鸦、野猪等；**鹿和火鸡要另加鹿 / 火鸡执照，熊要另加熊执照，候鸟要加 HIP（水禽再加两种印花）**。只来几天可以改买 3 天执照（非居民 $75）。非居民青少年：12 岁以下 $13、12–15 岁 $16（居民 12 岁以下免执照，非居民不免）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "3 天狩猎执照（Three-Day Trip License to Hunt）",
+        "nameEn": "Three-Day Trip License to Hunt",
+        "residentFee": 17,
+        "nonresidentFee": 75,
+        "noteZh": "居民 $17，**非居民 $75**：「Nonresident Three-Day Trip License to Hunt」——可以代替 1 年的狩猎执照（$136）。DWR 没写 3 天执照能不能省掉鹿 / 火鸡、熊执照，按「A bear license and/or a deer/turkey license is required in addition to a hunting license」理解照样要另买。持非居民 3 天执照在 WMA 打猎不用另买 Access Permit。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "HIP 登记（免费）",
+        "nameEn": "HIP registration (Harvest Information Program)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：「There is no cost to register for HIP. Non-residents hunting migratory game birds in Virginia are also required to register for HIP in Virginia after purchasing their license」；7 月 1 日–次年 6 月 30 日有效，每个猎季 7 月 1 日后重新登记；免执照的人也要登记。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "DWR：Migratory Game Birds（季节、限额、HIP、联邦印花、小天鹅许可、浅色雁保护令 2026-27 不开）",
+        "url": "https://dwr.virginia.gov/hunting/regulations/migratory-gamebirds/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-woodcock",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "小丘鹬 11 月 11 日–12 月 1 日、12 月 26 日–2027 年 1 月 18 日，每天 3 只、持有 9；狩猎执照 + 免费 HIP。",
+    "seasonsZh": "- 11 月 11 日–12 月 1 日、12 月 26 日–2027 年 1 月 18 日",
+    "bagLimitZh": "- 每天 3 只、持有 9",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（License to Hunt，1 年）",
+        "nameEn": "License to Hunt (one-year, 16 & older)",
+        "residentFee": 28,
+        "nonresidentFee": 136,
+        "noteZh": "居民 $28（2 年 $54、3 年 $80、4 年 $106），**非居民 $136**——2026 年 10 月 1 日涨价后的价格，「Issuance fee is included in all prices, when applicable」。「To hunt in Virginia, a resident or nonresident hunting license is required, unless you are license exempt」；从购买日起 1 年有效。它本身只够打小型猎物、毛皮动物、乌鸦、野猪等；**鹿和火鸡要另加鹿 / 火鸡执照，熊要另加熊执照，候鸟要加 HIP（水禽再加两种印花）**。只来几天可以改买 3 天执照（非居民 $75）。非居民青少年：12 岁以下 $13、12–15 岁 $16（居民 12 岁以下免执照，非居民不免）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "3 天狩猎执照（Three-Day Trip License to Hunt）",
+        "nameEn": "Three-Day Trip License to Hunt",
+        "residentFee": 17,
+        "nonresidentFee": 75,
+        "noteZh": "居民 $17，**非居民 $75**：「Nonresident Three-Day Trip License to Hunt」——可以代替 1 年的狩猎执照（$136）。DWR 没写 3 天执照能不能省掉鹿 / 火鸡、熊执照，按「A bear license and/or a deer/turkey license is required in addition to a hunting license」理解照样要另买。持非居民 3 天执照在 WMA 打猎不用另买 Access Permit。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "HIP 登记（免费）",
+        "nameEn": "HIP registration (Harvest Information Program)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：「There is no cost to register for HIP. Non-residents hunting migratory game birds in Virginia are also required to register for HIP in Virginia after purchasing their license」；7 月 1 日–次年 6 月 30 日有效，每个猎季 7 月 1 日后重新登记；免执照的人也要登记。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "DWR：Migratory Game Birds（季节、限额、HIP、联邦印花、小天鹅许可、浅色雁保护令 2026-27 不开）",
+        "url": "https://dwr.virginia.gov/hunting/regulations/migratory-gamebirds/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "季节手册第 30–32 页：候鸟（鸽、秧鸡、沙锥、丘鹬、鸭、雁、黑雁、小天鹅）",
+        "url": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "wilsons-snipe",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "威氏沙锥 9 月 28 日–11 月 29 日、12 月 19 日–2027 年 1 月 31 日，每天 8 只、持有 24；要无毒弹，狩猎执照 + 免费 HIP。",
+    "seasonsZh": "- 9 月 28 日–11 月 29 日、12 月 19 日–2027 年 1 月 31 日",
+    "bagLimitZh": "- 每天 8 只、持有 24",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（License to Hunt，1 年）",
+        "nameEn": "License to Hunt (one-year, 16 & older)",
+        "residentFee": 28,
+        "nonresidentFee": 136,
+        "noteZh": "居民 $28（2 年 $54、3 年 $80、4 年 $106），**非居民 $136**——2026 年 10 月 1 日涨价后的价格，「Issuance fee is included in all prices, when applicable」。「To hunt in Virginia, a resident or nonresident hunting license is required, unless you are license exempt」；从购买日起 1 年有效。它本身只够打小型猎物、毛皮动物、乌鸦、野猪等；**鹿和火鸡要另加鹿 / 火鸡执照，熊要另加熊执照，候鸟要加 HIP（水禽再加两种印花）**。只来几天可以改买 3 天执照（非居民 $75）。非居民青少年：12 岁以下 $13、12–15 岁 $16（居民 12 岁以下免执照，非居民不免）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "3 天狩猎执照（Three-Day Trip License to Hunt）",
+        "nameEn": "Three-Day Trip License to Hunt",
+        "residentFee": 17,
+        "nonresidentFee": 75,
+        "noteZh": "居民 $17，**非居民 $75**：「Nonresident Three-Day Trip License to Hunt」——可以代替 1 年的狩猎执照（$136）。DWR 没写 3 天执照能不能省掉鹿 / 火鸡、熊执照，按「A bear license and/or a deer/turkey license is required in addition to a hunting license」理解照样要另买。持非居民 3 天执照在 WMA 打猎不用另买 Access Permit。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "HIP 登记（免费）",
+        "nameEn": "HIP registration (Harvest Information Program)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：「There is no cost to register for HIP. Non-residents hunting migratory game birds in Virginia are also required to register for HIP in Virginia after purchasing their license」；7 月 1 日–次年 6 月 30 日有效，每个猎季 7 月 1 日后重新登记；免执照的人也要登记。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "DWR：Migratory Game Birds（季节、限额、HIP、联邦印花、小天鹅许可、浅色雁保护令 2026-27 不开）",
+        "url": "https://dwr.virginia.gov/hunting/regulations/migratory-gamebirds/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "季节手册第 30–32 页：候鸟（鸽、秧鸡、沙锥、丘鹬、鸭、雁、黑雁、小天鹅）",
+        "url": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-crow",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "短嘴鸦 8 月 15 日–2027 年 3 月 19 日，「Hunting only on Mondays, Wednesdays, Fridays, and Saturdays」，不限量；国家森林和 DWR 土地 9 月 2 日–3 月 10 日（同样只在这四天）。只要狩猎执照。",
+    "seasonsZh": "- 私有地：8 月 15 日–2027 年 3 月 19 日（周一、三、五、六）\n- 国家森林和 DWR 土地：9 月 2 日–3 月 10 日（周一、三、五、六）",
+    "bagLimitZh": "- 不限量",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（License to Hunt，1 年）",
+        "nameEn": "License to Hunt (one-year, 16 & older)",
+        "residentFee": 28,
+        "nonresidentFee": 136,
+        "noteZh": "居民 $28（2 年 $54、3 年 $80、4 年 $106），**非居民 $136**——2026 年 10 月 1 日涨价后的价格，「Issuance fee is included in all prices, when applicable」。「To hunt in Virginia, a resident or nonresident hunting license is required, unless you are license exempt」；从购买日起 1 年有效。它本身只够打小型猎物、毛皮动物、乌鸦、野猪等；**鹿和火鸡要另加鹿 / 火鸡执照，熊要另加熊执照，候鸟要加 HIP（水禽再加两种印花）**。只来几天可以改买 3 天执照（非居民 $75）。非居民青少年：12 岁以下 $13、12–15 岁 $16（居民 12 岁以下免执照，非居民不免）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "3 天狩猎执照（Three-Day Trip License to Hunt）",
+        "nameEn": "Three-Day Trip License to Hunt",
+        "residentFee": 17,
+        "nonresidentFee": 75,
+        "noteZh": "居民 $17，**非居民 $75**：「Nonresident Three-Day Trip License to Hunt」——可以代替 1 年的狩猎执照（$136）。DWR 没写 3 天执照能不能省掉鹿 / 火鸡、熊执照，按「A bear license and/or a deer/turkey license is required in addition to a hunting license」理解照样要另买。持非居民 3 天执照在 WMA 打猎不用另买 Access Permit。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "季节手册第 22–23 页：乌鸦、土拨鼠、榛鸡、鹌鹑、雉鸡、兔、松鼠",
+        "url": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：Small Game Hunting Regulations and Seasons",
+        "url": "https://dwr.virginia.gov/hunting/regulations/smallgame/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "bobwhite-quail",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "山齿鹑 11 月 7 日–2027 年 1 月 31 日，每天 6 只；「Closed on all public lands west of the Blue Ridge Mountains」和 Sussex 县 Flippo-Gentry WMA。只要狩猎执照；非居民只在持证狩猎场打可以改买狩猎场执照 $28。New Kent Forestry Center 的鹌鹑猎要配额猎（603、607，已截止）。",
+    "seasonsZh": "- 11 月 7 日–2027 年 1 月 31 日（蓝岭以西公有地和 Flippo-Gentry WMA 不开）",
+    "bagLimitZh": "- 每天 6 只",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（License to Hunt，1 年）",
+        "nameEn": "License to Hunt (one-year, 16 & older)",
+        "residentFee": 28,
+        "nonresidentFee": 136,
+        "noteZh": "居民 $28（2 年 $54、3 年 $80、4 年 $106），**非居民 $136**——2026 年 10 月 1 日涨价后的价格，「Issuance fee is included in all prices, when applicable」。「To hunt in Virginia, a resident or nonresident hunting license is required, unless you are license exempt」；从购买日起 1 年有效。它本身只够打小型猎物、毛皮动物、乌鸦、野猪等；**鹿和火鸡要另加鹿 / 火鸡执照，熊要另加熊执照，候鸟要加 HIP（水禽再加两种印花）**。只来几天可以改买 3 天执照（非居民 $75）。非居民青少年：12 岁以下 $13、12–15 岁 $16（居民 12 岁以下免执照，非居民不免）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "3 天狩猎执照（Three-Day Trip License to Hunt）",
+        "nameEn": "Three-Day Trip License to Hunt",
+        "residentFee": 17,
+        "nonresidentFee": 75,
+        "noteZh": "居民 $17，**非居民 $75**：「Nonresident Three-Day Trip License to Hunt」——可以代替 1 年的狩猎执照（$136）。DWR 没写 3 天执照能不能省掉鹿 / 火鸡、熊执照，按「A bear license and/or a deer/turkey license is required in addition to a hunting license」理解照样要另买。持非居民 3 天执照在 WMA 打猎不用另买 Access Permit。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "狩猎场执照（Shooting Preserve License，只限非居民）",
+        "nameEn": "Nonresident Shooting Preserve License",
+        "nonresidentFee": 28,
+        "noteZh": "**非居民 $28**：「Nonresident Shooting Preserve License to Hunt within the boundaries of a licensed shooting preserve」——只在持证狩猎场里打放养的鹌鹑、雉鸡等，可以代替 $136 的狩猎执照。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "配额猎申请费（每个项目）",
+        "nameEn": "Quota Hunt Application Fee (per hunt)",
+        "residentFee": 7.5,
+        "nonresidentFee": 7.5,
+        "noteZh": "「Application fees are $7.50 for each hunt」，不退；居民和非居民同价，只能网上报。小天鹅许可（104）也是配额猎。个别项目中签后另收现场费（例如 Lone Star Lakes Park 每人 $25，付给 Suffolk 市）。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "blue-ridge",
+    "sources": [
+      {
+        "label": "季节手册第 22–23 页：乌鸦、土拨鼠、榛鸡、鹌鹑、雉鸡、兔、松鼠",
+        "url": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：Small Game Hunting Regulations and Seasons",
+        "url": "https://dwr.virginia.gov/hunting/regulations/smallgame/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：Hunting Licenses & Fees（居住身份、免执照、按物种要哪些执照、价格表——2026 年 10 月 1 日涨价后，「Issuance fee is included in all prices」）",
+        "url": "https://dwr.virginia.gov/hunting/regulations/licenses/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：Quota Hunts 2026–2027（39 个配额猎项目：抽几人、可带几名同伴、截止日期；「Application fees are $7.50 for each hunt」）",
+        "url": "https://dwr.virginia.gov/hunting/quota-hunts/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "ruffed-grouse",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "披肩榛鸡 10 月 24 日–2027 年 2 月 13 日，每天 3 只，只在 I-95 以西（以东关闭）；只要狩猎执照，国家森林上另要国家森林许可。",
+    "seasonsZh": "- 10 月 24 日–2027 年 2 月 13 日（I-95 以西）",
+    "bagLimitZh": "- 每天 3 只",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（License to Hunt，1 年）",
+        "nameEn": "License to Hunt (one-year, 16 & older)",
+        "residentFee": 28,
+        "nonresidentFee": 136,
+        "noteZh": "居民 $28（2 年 $54、3 年 $80、4 年 $106），**非居民 $136**——2026 年 10 月 1 日涨价后的价格，「Issuance fee is included in all prices, when applicable」。「To hunt in Virginia, a resident or nonresident hunting license is required, unless you are license exempt」；从购买日起 1 年有效。它本身只够打小型猎物、毛皮动物、乌鸦、野猪等；**鹿和火鸡要另加鹿 / 火鸡执照，熊要另加熊执照，候鸟要加 HIP（水禽再加两种印花）**。只来几天可以改买 3 天执照（非居民 $75）。非居民青少年：12 岁以下 $13、12–15 岁 $16（居民 12 岁以下免执照，非居民不免）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "3 天狩猎执照（Three-Day Trip License to Hunt）",
+        "nameEn": "Three-Day Trip License to Hunt",
+        "residentFee": 17,
+        "nonresidentFee": 75,
+        "noteZh": "居民 $17，**非居民 $75**：「Nonresident Three-Day Trip License to Hunt」——可以代替 1 年的狩猎执照（$136）。DWR 没写 3 天执照能不能省掉鹿 / 火鸡、熊执照，按「A bear license and/or a deer/turkey license is required in addition to a hunting license」理解照样要另买。持非居民 3 天执照在 WMA 打猎不用另买 Access Permit。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "国家森林许可（National Forest Permit / Stamp）",
+        "nameEn": "National Forest Permit (hunt, fish, or trap on national forest lands)",
+        "noteZh": "在 George Washington 和 Jefferson 国家森林上打猎、钓鱼、诱捕要：Code of Virginia § 29.1-408「No person shall hunt, fish, or trap on any lands in the national forests in this Commonwealth without first obtaining, in addition to the regular resident or nonresident license, a special permit」（违反是 Class 3 misdemeanor）。**DWR 价格表没列价格**；一篇未注明日期的 DWR 博客称它是「four-dollar stamp」——以售价为准。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "季节手册第 22–23 页：乌鸦、土拨鼠、榛鸡、鹌鹑、雉鸡、兔、松鼠",
+        "url": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：Small Game Hunting Regulations and Seasons",
+        "url": "https://dwr.virginia.gov/hunting/regulations/smallgame/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "ring-necked-pheasant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "环颈雉 11 月 7 日–2027 年 1 月 31 日，不限量；只要狩猎执照，非居民只在持证狩猎场打可以改买狩猎场执照 $28。",
+    "seasonsZh": "- 11 月 7 日–2027 年 1 月 31 日",
+    "bagLimitZh": "- 不限量",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（License to Hunt，1 年）",
+        "nameEn": "License to Hunt (one-year, 16 & older)",
+        "residentFee": 28,
+        "nonresidentFee": 136,
+        "noteZh": "居民 $28（2 年 $54、3 年 $80、4 年 $106），**非居民 $136**——2026 年 10 月 1 日涨价后的价格，「Issuance fee is included in all prices, when applicable」。「To hunt in Virginia, a resident or nonresident hunting license is required, unless you are license exempt」；从购买日起 1 年有效。它本身只够打小型猎物、毛皮动物、乌鸦、野猪等；**鹿和火鸡要另加鹿 / 火鸡执照，熊要另加熊执照，候鸟要加 HIP（水禽再加两种印花）**。只来几天可以改买 3 天执照（非居民 $75）。非居民青少年：12 岁以下 $13、12–15 岁 $16（居民 12 岁以下免执照，非居民不免）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "3 天狩猎执照（Three-Day Trip License to Hunt）",
+        "nameEn": "Three-Day Trip License to Hunt",
+        "residentFee": 17,
+        "nonresidentFee": 75,
+        "noteZh": "居民 $17，**非居民 $75**：「Nonresident Three-Day Trip License to Hunt」——可以代替 1 年的狩猎执照（$136）。DWR 没写 3 天执照能不能省掉鹿 / 火鸡、熊执照，按「A bear license and/or a deer/turkey license is required in addition to a hunting license」理解照样要另买。持非居民 3 天执照在 WMA 打猎不用另买 Access Permit。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "狩猎场执照（Shooting Preserve License，只限非居民）",
+        "nameEn": "Nonresident Shooting Preserve License",
+        "nonresidentFee": 28,
+        "noteZh": "**非居民 $28**：「Nonresident Shooting Preserve License to Hunt within the boundaries of a licensed shooting preserve」——只在持证狩猎场里打放养的鹌鹑、雉鸡等，可以代替 $136 的狩猎执照。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "季节手册第 22–23 页：乌鸦、土拨鼠、榛鸡、鹌鹑、雉鸡、兔、松鼠",
+        "url": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：Small Game Hunting Regulations and Seasons",
+        "url": "https://dwr.virginia.gov/hunting/regulations/smallgame/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：Hunting Licenses & Fees（居住身份、免执照、按物种要哪些执照、价格表——2026 年 10 月 1 日涨价后，「Issuance fee is included in all prices」）",
+        "url": "https://dwr.virginia.gov/hunting/regulations/licenses/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  }
+]

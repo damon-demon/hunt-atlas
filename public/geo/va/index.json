@@ -1,0 +1,2793 @@
+{
+  "mapNoteZh": "弗吉尼亚州共 10 个地图层，边界来自弗吉尼亚州野生动物资源局（DWR）GIS 服务器上的官方数据（县和独立市界——VGIN 行政区划图层，野生动物管理区 WMA、公共狩猎地、PALS 和 CWD 疾病管理区图层），以及美国地质调查局 PAD-US 4.1 的国家森林联邦土地和 Philpott 水库；DWR 规定里只用文字描述的县内分界线用美国人口普查局 TIGER/Line 2025 公开数据沿 DWR 写明的公路、铁路和河流切开；没有从 PDF 地图或图片描图。县和独立市界：95 个县、38 个独立市分开画（独立市不属于任何县；规定写“包括其中的城镇”时须把被县包围或相邻的市一并算入）；县界包括切萨皮克湾和河口的水面。鹿狩猎县区：Rockingham 县按 613 和 731 号公路、Suffolk 市按 Dismal Swamp 线（10 号公路、市中心 Washington 街、White Marsh 路、Desert 路）、Amherst 县按 29 号公路（Madison Heights 绕城路）、Nelson 县按 151 号公路、Campbell 和 Pittsylvania 县按 Lynchburg—Altavista—Danville 的 Norfolk Southern 铁路干线各分东西两部分，共 139 区。熊狩猎县区：Amherst、Nelson、Campbell、Pittsylvania 同上；Carroll 县按新河；Grayson 县按 16 号州道和新河分三部分；Montgomery、Pulaski、Roanoke、Washington 四县按 I-81 分南北；Smyth 县按 16 号州道和 I-81 分四块；Wythe 县分新河东南、21 号公路—I-81—Cripple Creek 围成的部分和其余部分，共 149 区。公共狩猎地：DWR 的 52 个 WMA 和野生动物保护地，加上州立森林、州立公园、国家野生动物保护区、军事保留地、陆军工程兵团 Kerr 水库狩猎单元、Philpott 水库、Coalfield 和 Jolly Pond 两个 PALS 等，共 134 块。国家森林土地：George Washington 和 Jefferson 国家森林的联邦土地（约 167 万英亩），按 31 个县 / 市分块。蓝岭东西：DWR 规定的 31 个蓝岭以西县及其中的 13 个独立市为蓝岭以西。CWD 疾病管理区：DMA1—DMA4 按 DWR 的县名单合并，并含 DWR 疾病管理区图层里的独立市（DMA1：Winchester；DMA2：Alexandria、Fairfax、Falls Church、Harrisonburg、Manassas、Manassas Park；DMA3：Radford、Roanoke、Salem），与 DWR 的图层一致。马鹿管理区：Buchanan、Dickenson、Wise 三县（不含 Norton 市）。水禽分区：沿 I-95（北弗吉尼亚段沿首都环城公路到 Woodrow Wilson 桥）分东西，I-95 以东、Chopawamsic Creek（Prince William / Stafford 县界）以南为小天鹅狩猎区；加拿大雁分区：Atlantic Population 区为蓝岭以东、I-64、I-95、460 号公路和 32 号公路一线的东北侧，其余为 Resident Population 区。没有画：Hockley Experimental Forest、Adams Daniel Farm、Lake Gaston 水禽围堰、Mink Farm 地块和 Camp Peary（都没有官方边界）、公共狩猎地内的地块、围堰和猎鸭桩位、镇（town）界和特别海鸭区。为了加载快做了简化：只删减多余的点，相邻分区共用的边界简化后仍重合，边界最多偏离约 40 米；很小的地块和岛会被省略。边界以 DWR 的规定和现场标示为准。",
+  "center": [
+    37.9,
+    -79.4
+  ],
+  "zoom": 7,
+  "layers": [
+    {
+      "layer": "counties",
+      "nameZh": "县和独立市界（95 个县、38 个独立市：按县 / 市的规则，如秋季火鸡季、Earn-A-Buck、城市弓猎、地方枪械法规等）",
+      "file": "counties.geojson",
+      "source": {
+        "label": "Virginia DWR ArcGIS server, \"VA_Counties_Jurisdictions\" (DCR_County_Jurisdiction: the VGIN Virginia Administrative Boundaries county and independent city layer; 95 counties and 38 cities, field NAMELSAD)",
+        "url": "https://services.dwr.virginia.gov/arcgis/rest/services/Public/VA_Counties_Jurisdictions/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Virginia DWR, 2026-2027 Virginia Hunting, Trapping, and Migratory Game Bird Seasons guide (July 2026 - June 2027), \"Archery Deer Hunting Seasons\", \"Muzzleloader Deer Hunting Seasons\" (printed page 14), \"Firearms Deer Hunting Seasons on Private Land\" (printed page 16) and \"... on Public Land\" (printed page 17)",
+          "url": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "accomack",
+          "name": "Accomack County"
+        },
+        {
+          "zoneId": "albemarle",
+          "name": "Albemarle County"
+        },
+        {
+          "zoneId": "alexandria-city",
+          "name": "City of Alexandria"
+        },
+        {
+          "zoneId": "alleghany",
+          "name": "Alleghany County"
+        },
+        {
+          "zoneId": "amelia",
+          "name": "Amelia County"
+        },
+        {
+          "zoneId": "amherst",
+          "name": "Amherst County"
+        },
+        {
+          "zoneId": "appomattox",
+          "name": "Appomattox County"
+        },
+        {
+          "zoneId": "arlington",
+          "name": "Arlington County"
+        },
+        {
+          "zoneId": "augusta",
+          "name": "Augusta County"
+        },
+        {
+          "zoneId": "bath",
+          "name": "Bath County"
+        },
+        {
+          "zoneId": "bedford",
+          "name": "Bedford County"
+        },
+        {
+          "zoneId": "bland",
+          "name": "Bland County"
+        },
+        {
+          "zoneId": "botetourt",
+          "name": "Botetourt County"
+        },
+        {
+          "zoneId": "bristol-city",
+          "name": "City of Bristol"
+        },
+        {
+          "zoneId": "brunswick",
+          "name": "Brunswick County"
+        },
+        {
+          "zoneId": "buchanan",
+          "name": "Buchanan County"
+        },
+        {
+          "zoneId": "buckingham",
+          "name": "Buckingham County"
+        },
+        {
+          "zoneId": "buena-vista-city",
+          "name": "City of Buena Vista"
+        },
+        {
+          "zoneId": "campbell",
+          "name": "Campbell County"
+        },
+        {
+          "zoneId": "caroline",
+          "name": "Caroline County"
+        },
+        {
+          "zoneId": "carroll",
+          "name": "Carroll County"
+        },
+        {
+          "zoneId": "charles-city",
+          "name": "Charles City County"
+        },
+        {
+          "zoneId": "charlotte",
+          "name": "Charlotte County"
+        },
+        {
+          "zoneId": "charlottesville-city",
+          "name": "City of Charlottesville"
+        },
+        {
+          "zoneId": "chesapeake-city",
+          "name": "City of Chesapeake"
+        },
+        {
+          "zoneId": "chesterfield",
+          "name": "Chesterfield County"
+        },
+        {
+          "zoneId": "clarke",
+          "name": "Clarke County"
+        },
+        {
+          "zoneId": "colonial-heights-city",
+          "name": "City of Colonial Heights"
+        },
+        {
+          "zoneId": "covington-city",
+          "name": "City of Covington"
+        },
+        {
+          "zoneId": "craig",
+          "name": "Craig County"
+        },
+        {
+          "zoneId": "culpeper",
+          "name": "Culpeper County"
+        },
+        {
+          "zoneId": "cumberland",
+          "name": "Cumberland County"
+        },
+        {
+          "zoneId": "danville-city",
+          "name": "City of Danville"
+        },
+        {
+          "zoneId": "dickenson",
+          "name": "Dickenson County"
+        },
+        {
+          "zoneId": "dinwiddie",
+          "name": "Dinwiddie County"
+        },
+        {
+          "zoneId": "emporia-city",
+          "name": "City of Emporia"
+        },
+        {
+          "zoneId": "essex",
+          "name": "Essex County"
+        },
+        {
+          "zoneId": "fairfax",
+          "name": "Fairfax County"
+        },
+        {
+          "zoneId": "fairfax-city",
+          "name": "City of Fairfax"
+        },
+        {
+          "zoneId": "falls-church-city",
+          "name": "City of Falls Church"
+        },
+        {
+          "zoneId": "fauquier",
+          "name": "Fauquier County"
+        },
+        {
+          "zoneId": "floyd",
+          "name": "Floyd County"
+        },
+        {
+          "zoneId": "fluvanna",
+          "name": "Fluvanna County"
+        },
+        {
+          "zoneId": "franklin",
+          "name": "Franklin County"
+        },
+        {
+          "zoneId": "franklin-city",
+          "name": "City of Franklin"
+        },
+        {
+          "zoneId": "frederick",
+          "name": "Frederick County"
+        },
+        {
+          "zoneId": "fredericksburg-city",
+          "name": "City of Fredericksburg"
+        },
+        {
+          "zoneId": "galax-city",
+          "name": "City of Galax"
+        },
+        {
+          "zoneId": "giles",
+          "name": "Giles County"
+        },
+        {
+          "zoneId": "gloucester",
+          "name": "Gloucester County"
+        },
+        {
+          "zoneId": "goochland",
+          "name": "Goochland County"
+        },
+        {
+          "zoneId": "grayson",
+          "name": "Grayson County"
+        },
+        {
+          "zoneId": "greene",
+          "name": "Greene County"
+        },
+        {
+          "zoneId": "greensville",
+          "name": "Greensville County"
+        },
+        {
+          "zoneId": "halifax",
+          "name": "Halifax County"
+        },
+        {
+          "zoneId": "hampton-city",
+          "name": "City of Hampton"
+        },
+        {
+          "zoneId": "hanover",
+          "name": "Hanover County"
+        },
+        {
+          "zoneId": "harrisonburg-city",
+          "name": "City of Harrisonburg"
+        },
+        {
+          "zoneId": "henrico",
+          "name": "Henrico County"
+        },
+        {
+          "zoneId": "henry",
+          "name": "Henry County"
+        },
+        {
+          "zoneId": "highland",
+          "name": "Highland County"
+        },
+        {
+          "zoneId": "hopewell-city",
+          "name": "City of Hopewell"
+        },
+        {
+          "zoneId": "isle-of-wight",
+          "name": "Isle of Wight County"
+        },
+        {
+          "zoneId": "james-city",
+          "name": "James City County"
+        },
+        {
+          "zoneId": "king-and-queen",
+          "name": "King and Queen County"
+        },
+        {
+          "zoneId": "king-george",
+          "name": "King George County"
+        },
+        {
+          "zoneId": "king-william",
+          "name": "King William County"
+        },
+        {
+          "zoneId": "lancaster",
+          "name": "Lancaster County"
+        },
+        {
+          "zoneId": "lee",
+          "name": "Lee County"
+        },
+        {
+          "zoneId": "lexington-city",
+          "name": "City of Lexington"
+        },
+        {
+          "zoneId": "loudoun",
+          "name": "Loudoun County"
+        },
+        {
+          "zoneId": "louisa",
+          "name": "Louisa County"
+        },
+        {
+          "zoneId": "lunenburg",
+          "name": "Lunenburg County"
+        },
+        {
+          "zoneId": "lynchburg-city",
+          "name": "City of Lynchburg"
+        },
+        {
+          "zoneId": "madison",
+          "name": "Madison County"
+        },
+        {
+          "zoneId": "manassas-city",
+          "name": "City of Manassas"
+        },
+        {
+          "zoneId": "manassas-park-city",
+          "name": "City of Manassas Park"
+        },
+        {
+          "zoneId": "martinsville-city",
+          "name": "City of Martinsville"
+        },
+        {
+          "zoneId": "mathews",
+          "name": "Mathews County"
+        },
+        {
+          "zoneId": "mecklenburg",
+          "name": "Mecklenburg County"
+        },
+        {
+          "zoneId": "middlesex",
+          "name": "Middlesex County"
+        },
+        {
+          "zoneId": "montgomery",
+          "name": "Montgomery County"
+        },
+        {
+          "zoneId": "nelson",
+          "name": "Nelson County"
+        },
+        {
+          "zoneId": "new-kent",
+          "name": "New Kent County"
+        },
+        {
+          "zoneId": "newport-news-city",
+          "name": "City of Newport News"
+        },
+        {
+          "zoneId": "norfolk-city",
+          "name": "City of Norfolk"
+        },
+        {
+          "zoneId": "northampton",
+          "name": "Northampton County"
+        },
+        {
+          "zoneId": "northumberland",
+          "name": "Northumberland County"
+        },
+        {
+          "zoneId": "norton-city",
+          "name": "City of Norton"
+        },
+        {
+          "zoneId": "nottoway",
+          "name": "Nottoway County"
+        },
+        {
+          "zoneId": "orange",
+          "name": "Orange County"
+        },
+        {
+          "zoneId": "page",
+          "name": "Page County"
+        },
+        {
+          "zoneId": "patrick",
+          "name": "Patrick County"
+        },
+        {
+          "zoneId": "petersburg-city",
+          "name": "City of Petersburg"
+        },
+        {
+          "zoneId": "pittsylvania",
+          "name": "Pittsylvania County"
+        },
+        {
+          "zoneId": "poquoson-city",
+          "name": "City of Poquoson"
+        },
+        {
+          "zoneId": "portsmouth-city",
+          "name": "City of Portsmouth"
+        },
+        {
+          "zoneId": "powhatan",
+          "name": "Powhatan County"
+        },
+        {
+          "zoneId": "prince-edward",
+          "name": "Prince Edward County"
+        },
+        {
+          "zoneId": "prince-george",
+          "name": "Prince George County"
+        },
+        {
+          "zoneId": "prince-william",
+          "name": "Prince William County"
+        },
+        {
+          "zoneId": "pulaski",
+          "name": "Pulaski County"
+        },
+        {
+          "zoneId": "radford-city",
+          "name": "City of Radford"
+        },
+        {
+          "zoneId": "rappahannock",
+          "name": "Rappahannock County"
+        },
+        {
+          "zoneId": "richmond",
+          "name": "Richmond County"
+        },
+        {
+          "zoneId": "richmond-city",
+          "name": "City of Richmond"
+        },
+        {
+          "zoneId": "roanoke",
+          "name": "Roanoke County"
+        },
+        {
+          "zoneId": "roanoke-city",
+          "name": "City of Roanoke"
+        },
+        {
+          "zoneId": "rockbridge",
+          "name": "Rockbridge County"
+        },
+        {
+          "zoneId": "rockingham",
+          "name": "Rockingham County"
+        },
+        {
+          "zoneId": "russell",
+          "name": "Russell County"
+        },
+        {
+          "zoneId": "salem-city",
+          "name": "City of Salem"
+        },
+        {
+          "zoneId": "scott",
+          "name": "Scott County"
+        },
+        {
+          "zoneId": "shenandoah",
+          "name": "Shenandoah County"
+        },
+        {
+          "zoneId": "smyth",
+          "name": "Smyth County"
+        },
+        {
+          "zoneId": "southampton",
+          "name": "Southampton County"
+        },
+        {
+          "zoneId": "spotsylvania",
+          "name": "Spotsylvania County"
+        },
+        {
+          "zoneId": "stafford",
+          "name": "Stafford County"
+        },
+        {
+          "zoneId": "staunton-city",
+          "name": "City of Staunton"
+        },
+        {
+          "zoneId": "suffolk-city",
+          "name": "City of Suffolk"
+        },
+        {
+          "zoneId": "surry",
+          "name": "Surry County"
+        },
+        {
+          "zoneId": "sussex",
+          "name": "Sussex County"
+        },
+        {
+          "zoneId": "tazewell",
+          "name": "Tazewell County"
+        },
+        {
+          "zoneId": "virginia-beach-city",
+          "name": "City of Virginia Beach"
+        },
+        {
+          "zoneId": "warren",
+          "name": "Warren County"
+        },
+        {
+          "zoneId": "washington",
+          "name": "Washington County"
+        },
+        {
+          "zoneId": "waynesboro-city",
+          "name": "City of Waynesboro"
+        },
+        {
+          "zoneId": "westmoreland",
+          "name": "Westmoreland County"
+        },
+        {
+          "zoneId": "williamsburg-city",
+          "name": "City of Williamsburg"
+        },
+        {
+          "zoneId": "winchester-city",
+          "name": "City of Winchester"
+        },
+        {
+          "zoneId": "wise",
+          "name": "Wise County"
+        },
+        {
+          "zoneId": "wythe",
+          "name": "Wythe County"
+        },
+        {
+          "zoneId": "york",
+          "name": "York County"
+        }
+      ]
+    },
+    {
+      "layer": "deer-areas",
+      "nameZh": "鹿狩猎县区（95 个县、38 个独立市，其中 Rockingham、Amherst、Campbell、Nelson、Pittsylvania 五县和 Suffolk 市按 DWR 的分界线各分两部分，共 139 区：鹿季、无角鹿日、Earn-A-Buck、带猎犬猎鹿按县 / 市或其部分）",
+      "file": "deer-areas.geojson",
+      "source": {
+        "label": "Virginia DWR, 2026-2027 Virginia Hunting, Trapping, and Migratory Game Bird Seasons guide (July 2026 - June 2027), \"Archery Deer Hunting Seasons\", \"Muzzleloader Deer Hunting Seasons\" (printed page 14), \"Firearms Deer Hunting Seasons on Private Land\" (printed page 16) and \"... on Public Land\" (printed page 17)",
+        "url": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Virginia DWR, Deer Hunting Regulations and Seasons (2026-27; Earn-A-Buck areas, \"Dogs May Not Be Used For Deer Hunting\")",
+          "url": "https://dwr.virginia.gov/hunting/regulations/deer/",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Virginia DWR, General Hunting Regulations (definitions: \"Dismal Swamp Line\", \"East & West of the Blue Ridge\")",
+          "url": "https://dwr.virginia.gov/hunting/regulations/general/",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Virginia DWR ArcGIS server, \"VA_Counties_Jurisdictions\" (DCR_County_Jurisdiction: the VGIN Virginia Administrative Boundaries county and independent city layer; 95 counties and 38 cities, field NAMELSAD)",
+          "url": "https://services.dwr.virginia.gov/arcgis/rest/services/Public/VA_Counties_Jurisdictions/FeatureServer/0",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line Shapefiles 2025 (edges, faces and feature names of the Virginia counties and cities that DWR divides along roads, rivers and railroads)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "accomack",
+          "name": "Accomack County"
+        },
+        {
+          "zoneId": "albemarle",
+          "name": "Albemarle County"
+        },
+        {
+          "zoneId": "alexandria-city",
+          "name": "City of Alexandria"
+        },
+        {
+          "zoneId": "alleghany",
+          "name": "Alleghany County"
+        },
+        {
+          "zoneId": "amelia",
+          "name": "Amelia County"
+        },
+        {
+          "zoneId": "amherst-east-of-rt-29",
+          "name": "Amherst County east of Rt. 29"
+        },
+        {
+          "zoneId": "amherst-west-of-rt-29",
+          "name": "Amherst County west of Rt. 29"
+        },
+        {
+          "zoneId": "appomattox",
+          "name": "Appomattox County"
+        },
+        {
+          "zoneId": "arlington",
+          "name": "Arlington County"
+        },
+        {
+          "zoneId": "augusta",
+          "name": "Augusta County"
+        },
+        {
+          "zoneId": "bath",
+          "name": "Bath County"
+        },
+        {
+          "zoneId": "bedford",
+          "name": "Bedford County"
+        },
+        {
+          "zoneId": "bland",
+          "name": "Bland County"
+        },
+        {
+          "zoneId": "botetourt",
+          "name": "Botetourt County"
+        },
+        {
+          "zoneId": "bristol-city",
+          "name": "City of Bristol"
+        },
+        {
+          "zoneId": "brunswick",
+          "name": "Brunswick County"
+        },
+        {
+          "zoneId": "buchanan",
+          "name": "Buchanan County"
+        },
+        {
+          "zoneId": "buckingham",
+          "name": "Buckingham County"
+        },
+        {
+          "zoneId": "buena-vista-city",
+          "name": "City of Buena Vista"
+        },
+        {
+          "zoneId": "campbell-east-of-norfolk-southern-railroad",
+          "name": "Campbell County east of the Norfolk Southern Railroad"
+        },
+        {
+          "zoneId": "campbell-west-of-norfolk-southern-railroad",
+          "name": "Campbell County west of the Norfolk Southern Railroad"
+        },
+        {
+          "zoneId": "caroline",
+          "name": "Caroline County"
+        },
+        {
+          "zoneId": "carroll",
+          "name": "Carroll County"
+        },
+        {
+          "zoneId": "charles-city",
+          "name": "Charles City County"
+        },
+        {
+          "zoneId": "charlotte",
+          "name": "Charlotte County"
+        },
+        {
+          "zoneId": "charlottesville-city",
+          "name": "City of Charlottesville"
+        },
+        {
+          "zoneId": "chesapeake-city",
+          "name": "City of Chesapeake"
+        },
+        {
+          "zoneId": "chesterfield",
+          "name": "Chesterfield County"
+        },
+        {
+          "zoneId": "clarke",
+          "name": "Clarke County"
+        },
+        {
+          "zoneId": "colonial-heights-city",
+          "name": "City of Colonial Heights"
+        },
+        {
+          "zoneId": "covington-city",
+          "name": "City of Covington"
+        },
+        {
+          "zoneId": "craig",
+          "name": "Craig County"
+        },
+        {
+          "zoneId": "culpeper",
+          "name": "Culpeper County"
+        },
+        {
+          "zoneId": "cumberland",
+          "name": "Cumberland County"
+        },
+        {
+          "zoneId": "danville-city",
+          "name": "City of Danville"
+        },
+        {
+          "zoneId": "dickenson",
+          "name": "Dickenson County"
+        },
+        {
+          "zoneId": "dinwiddie",
+          "name": "Dinwiddie County"
+        },
+        {
+          "zoneId": "emporia-city",
+          "name": "City of Emporia"
+        },
+        {
+          "zoneId": "essex",
+          "name": "Essex County"
+        },
+        {
+          "zoneId": "fairfax",
+          "name": "Fairfax County"
+        },
+        {
+          "zoneId": "fairfax-city",
+          "name": "City of Fairfax"
+        },
+        {
+          "zoneId": "falls-church-city",
+          "name": "City of Falls Church"
+        },
+        {
+          "zoneId": "fauquier",
+          "name": "Fauquier County"
+        },
+        {
+          "zoneId": "floyd",
+          "name": "Floyd County"
+        },
+        {
+          "zoneId": "fluvanna",
+          "name": "Fluvanna County"
+        },
+        {
+          "zoneId": "franklin",
+          "name": "Franklin County"
+        },
+        {
+          "zoneId": "franklin-city",
+          "name": "City of Franklin"
+        },
+        {
+          "zoneId": "frederick",
+          "name": "Frederick County"
+        },
+        {
+          "zoneId": "fredericksburg-city",
+          "name": "City of Fredericksburg"
+        },
+        {
+          "zoneId": "galax-city",
+          "name": "City of Galax"
+        },
+        {
+          "zoneId": "giles",
+          "name": "Giles County"
+        },
+        {
+          "zoneId": "gloucester",
+          "name": "Gloucester County"
+        },
+        {
+          "zoneId": "goochland",
+          "name": "Goochland County"
+        },
+        {
+          "zoneId": "grayson",
+          "name": "Grayson County"
+        },
+        {
+          "zoneId": "greene",
+          "name": "Greene County"
+        },
+        {
+          "zoneId": "greensville",
+          "name": "Greensville County"
+        },
+        {
+          "zoneId": "halifax",
+          "name": "Halifax County"
+        },
+        {
+          "zoneId": "hampton-city",
+          "name": "City of Hampton"
+        },
+        {
+          "zoneId": "hanover",
+          "name": "Hanover County"
+        },
+        {
+          "zoneId": "harrisonburg-city",
+          "name": "City of Harrisonburg"
+        },
+        {
+          "zoneId": "henrico",
+          "name": "Henrico County"
+        },
+        {
+          "zoneId": "henry",
+          "name": "Henry County"
+        },
+        {
+          "zoneId": "highland",
+          "name": "Highland County"
+        },
+        {
+          "zoneId": "hopewell-city",
+          "name": "City of Hopewell"
+        },
+        {
+          "zoneId": "isle-of-wight",
+          "name": "Isle of Wight County"
+        },
+        {
+          "zoneId": "james-city",
+          "name": "James City County"
+        },
+        {
+          "zoneId": "king-and-queen",
+          "name": "King and Queen County"
+        },
+        {
+          "zoneId": "king-george",
+          "name": "King George County"
+        },
+        {
+          "zoneId": "king-william",
+          "name": "King William County"
+        },
+        {
+          "zoneId": "lancaster",
+          "name": "Lancaster County"
+        },
+        {
+          "zoneId": "lee",
+          "name": "Lee County"
+        },
+        {
+          "zoneId": "lexington-city",
+          "name": "City of Lexington"
+        },
+        {
+          "zoneId": "loudoun",
+          "name": "Loudoun County"
+        },
+        {
+          "zoneId": "louisa",
+          "name": "Louisa County"
+        },
+        {
+          "zoneId": "lunenburg",
+          "name": "Lunenburg County"
+        },
+        {
+          "zoneId": "lynchburg-city",
+          "name": "City of Lynchburg"
+        },
+        {
+          "zoneId": "madison",
+          "name": "Madison County"
+        },
+        {
+          "zoneId": "manassas-city",
+          "name": "City of Manassas"
+        },
+        {
+          "zoneId": "manassas-park-city",
+          "name": "City of Manassas Park"
+        },
+        {
+          "zoneId": "martinsville-city",
+          "name": "City of Martinsville"
+        },
+        {
+          "zoneId": "mathews",
+          "name": "Mathews County"
+        },
+        {
+          "zoneId": "mecklenburg",
+          "name": "Mecklenburg County"
+        },
+        {
+          "zoneId": "middlesex",
+          "name": "Middlesex County"
+        },
+        {
+          "zoneId": "montgomery",
+          "name": "Montgomery County"
+        },
+        {
+          "zoneId": "nelson-east-of-rt-151",
+          "name": "Nelson County east of Rt. 151"
+        },
+        {
+          "zoneId": "nelson-west-of-rt-151",
+          "name": "Nelson County west of Rt. 151"
+        },
+        {
+          "zoneId": "new-kent",
+          "name": "New Kent County"
+        },
+        {
+          "zoneId": "newport-news-city",
+          "name": "City of Newport News"
+        },
+        {
+          "zoneId": "norfolk-city",
+          "name": "City of Norfolk"
+        },
+        {
+          "zoneId": "northampton",
+          "name": "Northampton County"
+        },
+        {
+          "zoneId": "northumberland",
+          "name": "Northumberland County"
+        },
+        {
+          "zoneId": "norton-city",
+          "name": "City of Norton"
+        },
+        {
+          "zoneId": "nottoway",
+          "name": "Nottoway County"
+        },
+        {
+          "zoneId": "orange",
+          "name": "Orange County"
+        },
+        {
+          "zoneId": "page",
+          "name": "Page County"
+        },
+        {
+          "zoneId": "patrick",
+          "name": "Patrick County"
+        },
+        {
+          "zoneId": "petersburg-city",
+          "name": "City of Petersburg"
+        },
+        {
+          "zoneId": "pittsylvania-east-of-norfolk-southern-railroad",
+          "name": "Pittsylvania County east of the Norfolk Southern Railroad"
+        },
+        {
+          "zoneId": "pittsylvania-west-of-norfolk-southern-railroad",
+          "name": "Pittsylvania County west of the Norfolk Southern Railroad"
+        },
+        {
+          "zoneId": "poquoson-city",
+          "name": "City of Poquoson"
+        },
+        {
+          "zoneId": "portsmouth-city",
+          "name": "City of Portsmouth"
+        },
+        {
+          "zoneId": "powhatan",
+          "name": "Powhatan County"
+        },
+        {
+          "zoneId": "prince-edward",
+          "name": "Prince Edward County"
+        },
+        {
+          "zoneId": "prince-george",
+          "name": "Prince George County"
+        },
+        {
+          "zoneId": "prince-william",
+          "name": "Prince William County"
+        },
+        {
+          "zoneId": "pulaski",
+          "name": "Pulaski County"
+        },
+        {
+          "zoneId": "radford-city",
+          "name": "City of Radford"
+        },
+        {
+          "zoneId": "rappahannock",
+          "name": "Rappahannock County"
+        },
+        {
+          "zoneId": "richmond",
+          "name": "Richmond County"
+        },
+        {
+          "zoneId": "richmond-city",
+          "name": "City of Richmond"
+        },
+        {
+          "zoneId": "roanoke",
+          "name": "Roanoke County"
+        },
+        {
+          "zoneId": "roanoke-city",
+          "name": "City of Roanoke"
+        },
+        {
+          "zoneId": "rockbridge",
+          "name": "Rockbridge County"
+        },
+        {
+          "zoneId": "rockingham-east-of-rts-613-and-731",
+          "name": "Rockingham County east of Rts. 613 and 731"
+        },
+        {
+          "zoneId": "rockingham-west-of-rts-613-and-731",
+          "name": "Rockingham County west of Rts. 613 and 731"
+        },
+        {
+          "zoneId": "russell",
+          "name": "Russell County"
+        },
+        {
+          "zoneId": "salem-city",
+          "name": "City of Salem"
+        },
+        {
+          "zoneId": "scott",
+          "name": "Scott County"
+        },
+        {
+          "zoneId": "shenandoah",
+          "name": "Shenandoah County"
+        },
+        {
+          "zoneId": "smyth",
+          "name": "Smyth County"
+        },
+        {
+          "zoneId": "southampton",
+          "name": "Southampton County"
+        },
+        {
+          "zoneId": "spotsylvania",
+          "name": "Spotsylvania County"
+        },
+        {
+          "zoneId": "stafford",
+          "name": "Stafford County"
+        },
+        {
+          "zoneId": "staunton-city",
+          "name": "City of Staunton"
+        },
+        {
+          "zoneId": "suffolk-city-east-of-dismal-swamp-line",
+          "name": "City of Suffolk east of the Dismal Swamp line"
+        },
+        {
+          "zoneId": "suffolk-city-west-of-dismal-swamp-line",
+          "name": "City of Suffolk west of the Dismal Swamp line"
+        },
+        {
+          "zoneId": "surry",
+          "name": "Surry County"
+        },
+        {
+          "zoneId": "sussex",
+          "name": "Sussex County"
+        },
+        {
+          "zoneId": "tazewell",
+          "name": "Tazewell County"
+        },
+        {
+          "zoneId": "virginia-beach-city",
+          "name": "City of Virginia Beach"
+        },
+        {
+          "zoneId": "warren",
+          "name": "Warren County"
+        },
+        {
+          "zoneId": "washington",
+          "name": "Washington County"
+        },
+        {
+          "zoneId": "waynesboro-city",
+          "name": "City of Waynesboro"
+        },
+        {
+          "zoneId": "westmoreland",
+          "name": "Westmoreland County"
+        },
+        {
+          "zoneId": "williamsburg-city",
+          "name": "City of Williamsburg"
+        },
+        {
+          "zoneId": "winchester-city",
+          "name": "City of Winchester"
+        },
+        {
+          "zoneId": "wise",
+          "name": "Wise County"
+        },
+        {
+          "zoneId": "wythe",
+          "name": "Wythe County"
+        },
+        {
+          "zoneId": "york",
+          "name": "York County"
+        }
+      ]
+    },
+    {
+      "layer": "bear-areas",
+      "nameZh": "熊狩猎县区（95 个县、38 个独立市，其中 12 个县按 DWR 的分界线分成两到四部分，共 149 区：熊季、猎犬训练季、带猎犬猎熊按县 / 市或其部分）",
+      "file": "bear-areas.geojson",
+      "source": {
+        "label": "Virginia DWR, 2026-2027 Virginia Hunting, Trapping, and Migratory Game Bird Seasons guide (July 2026 - June 2027), \"Bear Hunting Seasons\" (printed page 9: archery, muzzleloader and firearms county lists; \"Dogs May Not Be Used To Hunt Bears In The Following Instances\") and \"Bear Hound Training/Chase Seasons\" (printed page 10)",
+        "url": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Virginia DWR, Bear Hunting Regulations and Seasons (2026-27; Saturday dog rule, hound training areas, dog restrictions)",
+          "url": "https://dwr.virginia.gov/hunting/regulations/bear/",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Virginia DWR ArcGIS server, \"VA_Counties_Jurisdictions\" (DCR_County_Jurisdiction: the VGIN Virginia Administrative Boundaries county and independent city layer; 95 counties and 38 cities, field NAMELSAD)",
+          "url": "https://services.dwr.virginia.gov/arcgis/rest/services/Public/VA_Counties_Jurisdictions/FeatureServer/0",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line Shapefiles 2025 (edges, faces and feature names of the Virginia counties and cities that DWR divides along roads, rivers and railroads)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "accomack",
+          "name": "Accomack County"
+        },
+        {
+          "zoneId": "albemarle",
+          "name": "Albemarle County"
+        },
+        {
+          "zoneId": "alexandria-city",
+          "name": "City of Alexandria"
+        },
+        {
+          "zoneId": "alleghany",
+          "name": "Alleghany County"
+        },
+        {
+          "zoneId": "amelia",
+          "name": "Amelia County"
+        },
+        {
+          "zoneId": "amherst-east-of-rt-29",
+          "name": "Amherst County east of Rt. 29"
+        },
+        {
+          "zoneId": "amherst-west-of-rt-29",
+          "name": "Amherst County west of Rt. 29"
+        },
+        {
+          "zoneId": "appomattox",
+          "name": "Appomattox County"
+        },
+        {
+          "zoneId": "arlington",
+          "name": "Arlington County"
+        },
+        {
+          "zoneId": "augusta",
+          "name": "Augusta County"
+        },
+        {
+          "zoneId": "bath",
+          "name": "Bath County"
+        },
+        {
+          "zoneId": "bedford",
+          "name": "Bedford County"
+        },
+        {
+          "zoneId": "bland",
+          "name": "Bland County"
+        },
+        {
+          "zoneId": "botetourt",
+          "name": "Botetourt County"
+        },
+        {
+          "zoneId": "bristol-city",
+          "name": "City of Bristol"
+        },
+        {
+          "zoneId": "brunswick",
+          "name": "Brunswick County"
+        },
+        {
+          "zoneId": "buchanan",
+          "name": "Buchanan County"
+        },
+        {
+          "zoneId": "buckingham",
+          "name": "Buckingham County"
+        },
+        {
+          "zoneId": "buena-vista-city",
+          "name": "City of Buena Vista"
+        },
+        {
+          "zoneId": "campbell-east-of-norfolk-southern-railroad",
+          "name": "Campbell County east of the Norfolk Southern Railroad"
+        },
+        {
+          "zoneId": "campbell-west-of-norfolk-southern-railroad",
+          "name": "Campbell County west of the Norfolk Southern Railroad"
+        },
+        {
+          "zoneId": "caroline",
+          "name": "Caroline County"
+        },
+        {
+          "zoneId": "carroll-east-of-new-river",
+          "name": "Carroll County east of the New River"
+        },
+        {
+          "zoneId": "carroll-west-of-new-river",
+          "name": "Carroll County west of the New River"
+        },
+        {
+          "zoneId": "charles-city",
+          "name": "Charles City County"
+        },
+        {
+          "zoneId": "charlotte",
+          "name": "Charlotte County"
+        },
+        {
+          "zoneId": "charlottesville-city",
+          "name": "City of Charlottesville"
+        },
+        {
+          "zoneId": "chesapeake-city",
+          "name": "City of Chesapeake"
+        },
+        {
+          "zoneId": "chesterfield",
+          "name": "Chesterfield County"
+        },
+        {
+          "zoneId": "clarke",
+          "name": "Clarke County"
+        },
+        {
+          "zoneId": "colonial-heights-city",
+          "name": "City of Colonial Heights"
+        },
+        {
+          "zoneId": "covington-city",
+          "name": "City of Covington"
+        },
+        {
+          "zoneId": "craig",
+          "name": "Craig County"
+        },
+        {
+          "zoneId": "culpeper",
+          "name": "Culpeper County"
+        },
+        {
+          "zoneId": "cumberland",
+          "name": "Cumberland County"
+        },
+        {
+          "zoneId": "danville-city",
+          "name": "City of Danville"
+        },
+        {
+          "zoneId": "dickenson",
+          "name": "Dickenson County"
+        },
+        {
+          "zoneId": "dinwiddie",
+          "name": "Dinwiddie County"
+        },
+        {
+          "zoneId": "emporia-city",
+          "name": "City of Emporia"
+        },
+        {
+          "zoneId": "essex",
+          "name": "Essex County"
+        },
+        {
+          "zoneId": "fairfax",
+          "name": "Fairfax County"
+        },
+        {
+          "zoneId": "fairfax-city",
+          "name": "City of Fairfax"
+        },
+        {
+          "zoneId": "falls-church-city",
+          "name": "City of Falls Church"
+        },
+        {
+          "zoneId": "fauquier",
+          "name": "Fauquier County"
+        },
+        {
+          "zoneId": "floyd",
+          "name": "Floyd County"
+        },
+        {
+          "zoneId": "fluvanna",
+          "name": "Fluvanna County"
+        },
+        {
+          "zoneId": "franklin",
+          "name": "Franklin County"
+        },
+        {
+          "zoneId": "franklin-city",
+          "name": "City of Franklin"
+        },
+        {
+          "zoneId": "frederick",
+          "name": "Frederick County"
+        },
+        {
+          "zoneId": "fredericksburg-city",
+          "name": "City of Fredericksburg"
+        },
+        {
+          "zoneId": "galax-city",
+          "name": "City of Galax"
+        },
+        {
+          "zoneId": "giles",
+          "name": "Giles County"
+        },
+        {
+          "zoneId": "gloucester",
+          "name": "Gloucester County"
+        },
+        {
+          "zoneId": "goochland",
+          "name": "Goochland County"
+        },
+        {
+          "zoneId": "grayson-east-of-new-river",
+          "name": "Grayson County east of the New River"
+        },
+        {
+          "zoneId": "grayson-east-of-rt-16-west-of-new-river",
+          "name": "Grayson County east of State Rt. 16 and west of the New River"
+        },
+        {
+          "zoneId": "grayson-west-of-rt-16",
+          "name": "Grayson County west of State Rt. 16"
+        },
+        {
+          "zoneId": "greene",
+          "name": "Greene County"
+        },
+        {
+          "zoneId": "greensville",
+          "name": "Greensville County"
+        },
+        {
+          "zoneId": "halifax",
+          "name": "Halifax County"
+        },
+        {
+          "zoneId": "hampton-city",
+          "name": "City of Hampton"
+        },
+        {
+          "zoneId": "hanover",
+          "name": "Hanover County"
+        },
+        {
+          "zoneId": "harrisonburg-city",
+          "name": "City of Harrisonburg"
+        },
+        {
+          "zoneId": "henrico",
+          "name": "Henrico County"
+        },
+        {
+          "zoneId": "henry",
+          "name": "Henry County"
+        },
+        {
+          "zoneId": "highland",
+          "name": "Highland County"
+        },
+        {
+          "zoneId": "hopewell-city",
+          "name": "City of Hopewell"
+        },
+        {
+          "zoneId": "isle-of-wight",
+          "name": "Isle of Wight County"
+        },
+        {
+          "zoneId": "james-city",
+          "name": "James City County"
+        },
+        {
+          "zoneId": "king-and-queen",
+          "name": "King and Queen County"
+        },
+        {
+          "zoneId": "king-george",
+          "name": "King George County"
+        },
+        {
+          "zoneId": "king-william",
+          "name": "King William County"
+        },
+        {
+          "zoneId": "lancaster",
+          "name": "Lancaster County"
+        },
+        {
+          "zoneId": "lee",
+          "name": "Lee County"
+        },
+        {
+          "zoneId": "lexington-city",
+          "name": "City of Lexington"
+        },
+        {
+          "zoneId": "loudoun",
+          "name": "Loudoun County"
+        },
+        {
+          "zoneId": "louisa",
+          "name": "Louisa County"
+        },
+        {
+          "zoneId": "lunenburg",
+          "name": "Lunenburg County"
+        },
+        {
+          "zoneId": "lynchburg-city",
+          "name": "City of Lynchburg"
+        },
+        {
+          "zoneId": "madison",
+          "name": "Madison County"
+        },
+        {
+          "zoneId": "manassas-city",
+          "name": "City of Manassas"
+        },
+        {
+          "zoneId": "manassas-park-city",
+          "name": "City of Manassas Park"
+        },
+        {
+          "zoneId": "martinsville-city",
+          "name": "City of Martinsville"
+        },
+        {
+          "zoneId": "mathews",
+          "name": "Mathews County"
+        },
+        {
+          "zoneId": "mecklenburg",
+          "name": "Mecklenburg County"
+        },
+        {
+          "zoneId": "middlesex",
+          "name": "Middlesex County"
+        },
+        {
+          "zoneId": "montgomery-north-of-i-81",
+          "name": "Montgomery County north of I-81"
+        },
+        {
+          "zoneId": "montgomery-south-of-i-81",
+          "name": "Montgomery County south of I-81"
+        },
+        {
+          "zoneId": "nelson-east-of-rt-151",
+          "name": "Nelson County east of Rt. 151"
+        },
+        {
+          "zoneId": "nelson-west-of-rt-151",
+          "name": "Nelson County west of Rt. 151"
+        },
+        {
+          "zoneId": "new-kent",
+          "name": "New Kent County"
+        },
+        {
+          "zoneId": "newport-news-city",
+          "name": "City of Newport News"
+        },
+        {
+          "zoneId": "norfolk-city",
+          "name": "City of Norfolk"
+        },
+        {
+          "zoneId": "northampton",
+          "name": "Northampton County"
+        },
+        {
+          "zoneId": "northumberland",
+          "name": "Northumberland County"
+        },
+        {
+          "zoneId": "norton-city",
+          "name": "City of Norton"
+        },
+        {
+          "zoneId": "nottoway",
+          "name": "Nottoway County"
+        },
+        {
+          "zoneId": "orange",
+          "name": "Orange County"
+        },
+        {
+          "zoneId": "page",
+          "name": "Page County"
+        },
+        {
+          "zoneId": "patrick",
+          "name": "Patrick County"
+        },
+        {
+          "zoneId": "petersburg-city",
+          "name": "City of Petersburg"
+        },
+        {
+          "zoneId": "pittsylvania-east-of-norfolk-southern-railroad",
+          "name": "Pittsylvania County east of the Norfolk Southern Railroad"
+        },
+        {
+          "zoneId": "pittsylvania-west-of-norfolk-southern-railroad",
+          "name": "Pittsylvania County west of the Norfolk Southern Railroad"
+        },
+        {
+          "zoneId": "poquoson-city",
+          "name": "City of Poquoson"
+        },
+        {
+          "zoneId": "portsmouth-city",
+          "name": "City of Portsmouth"
+        },
+        {
+          "zoneId": "powhatan",
+          "name": "Powhatan County"
+        },
+        {
+          "zoneId": "prince-edward",
+          "name": "Prince Edward County"
+        },
+        {
+          "zoneId": "prince-george",
+          "name": "Prince George County"
+        },
+        {
+          "zoneId": "prince-william",
+          "name": "Prince William County"
+        },
+        {
+          "zoneId": "pulaski-north-of-i-81",
+          "name": "Pulaski County north of I-81"
+        },
+        {
+          "zoneId": "pulaski-south-of-i-81",
+          "name": "Pulaski County south of I-81"
+        },
+        {
+          "zoneId": "radford-city",
+          "name": "City of Radford"
+        },
+        {
+          "zoneId": "rappahannock",
+          "name": "Rappahannock County"
+        },
+        {
+          "zoneId": "richmond",
+          "name": "Richmond County"
+        },
+        {
+          "zoneId": "richmond-city",
+          "name": "City of Richmond"
+        },
+        {
+          "zoneId": "roanoke-city",
+          "name": "City of Roanoke"
+        },
+        {
+          "zoneId": "roanoke-north-of-i-81",
+          "name": "Roanoke County north of I-81"
+        },
+        {
+          "zoneId": "roanoke-south-of-i-81",
+          "name": "Roanoke County south of I-81"
+        },
+        {
+          "zoneId": "rockbridge",
+          "name": "Rockbridge County"
+        },
+        {
+          "zoneId": "rockingham",
+          "name": "Rockingham County"
+        },
+        {
+          "zoneId": "russell",
+          "name": "Russell County"
+        },
+        {
+          "zoneId": "salem-city",
+          "name": "City of Salem"
+        },
+        {
+          "zoneId": "scott",
+          "name": "Scott County"
+        },
+        {
+          "zoneId": "shenandoah",
+          "name": "Shenandoah County"
+        },
+        {
+          "zoneId": "smyth-east-of-rt-16-north-of-i-81",
+          "name": "Smyth County east of State Rt. 16 and north of I-81"
+        },
+        {
+          "zoneId": "smyth-east-of-rt-16-south-of-i-81",
+          "name": "Smyth County east of State Rt. 16 and south of I-81"
+        },
+        {
+          "zoneId": "smyth-west-of-rt-16-north-of-i-81",
+          "name": "Smyth County west of State Rt. 16 and north of I-81"
+        },
+        {
+          "zoneId": "smyth-west-of-rt-16-south-of-i-81",
+          "name": "Smyth County west of State Rt. 16 and south of I-81"
+        },
+        {
+          "zoneId": "southampton",
+          "name": "Southampton County"
+        },
+        {
+          "zoneId": "spotsylvania",
+          "name": "Spotsylvania County"
+        },
+        {
+          "zoneId": "stafford",
+          "name": "Stafford County"
+        },
+        {
+          "zoneId": "staunton-city",
+          "name": "City of Staunton"
+        },
+        {
+          "zoneId": "suffolk-city",
+          "name": "City of Suffolk"
+        },
+        {
+          "zoneId": "surry",
+          "name": "Surry County"
+        },
+        {
+          "zoneId": "sussex",
+          "name": "Sussex County"
+        },
+        {
+          "zoneId": "tazewell",
+          "name": "Tazewell County"
+        },
+        {
+          "zoneId": "virginia-beach-city",
+          "name": "City of Virginia Beach"
+        },
+        {
+          "zoneId": "warren",
+          "name": "Warren County"
+        },
+        {
+          "zoneId": "washington-north-of-i-81",
+          "name": "Washington County north of I-81"
+        },
+        {
+          "zoneId": "washington-south-of-i-81",
+          "name": "Washington County south of I-81"
+        },
+        {
+          "zoneId": "waynesboro-city",
+          "name": "City of Waynesboro"
+        },
+        {
+          "zoneId": "westmoreland",
+          "name": "Westmoreland County"
+        },
+        {
+          "zoneId": "williamsburg-city",
+          "name": "City of Williamsburg"
+        },
+        {
+          "zoneId": "winchester-city",
+          "name": "City of Winchester"
+        },
+        {
+          "zoneId": "wise",
+          "name": "Wise County"
+        },
+        {
+          "zoneId": "wythe-rest",
+          "name": "Wythe County (rest: west of the New River outside the Rt. 21 / I-81 / Cripple Creek part)"
+        },
+        {
+          "zoneId": "wythe-rt-21-i-81-cripple-creek-area",
+          "name": "Wythe County: the part bounded by Rt. 21 on the west, I-81 on the north, the county line on the east, the New River on the southeast and Cripple Creek on the south"
+        },
+        {
+          "zoneId": "wythe-southeast-of-new-river",
+          "name": "Wythe County southeast of the New River"
+        },
+        {
+          "zoneId": "york",
+          "name": "York County"
+        }
+      ]
+    },
+    {
+      "layer": "wmas",
+      "nameZh": "公共狩猎地（DWR 的野生动物管理区 WMA，以及州立森林、州立公园、国家野生动物保护区、军事保留地、陆军工程兵团水库土地和有抽签狩猎的其他土地）",
+      "file": "wmas.geojson",
+      "source": {
+        "label": "Virginia DWR ArcGIS server, \"DWR_WMA_Boundaries\" (Wildlife Management Area and Wildlife Conservation Site boundaries, field WMA_NAME)",
+        "url": "https://services.dwr.virginia.gov/arcgis/rest/services/HUB_Layers/DWR_WMA_Boundaries/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Virginia DWR ArcGIS server, \"Public_Huntable_Lands\" (WMAs, state parks, state forests, military installations, national forests, Army Corps of Engineers lands, national wildlife refuges and other special hunting areas; field Label)",
+          "url": "https://services.dwr.virginia.gov/arcgis/rest/services/HUB_Layers/DWR_Public_Huntable_Lands/FeatureServer/0",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Virginia DWR ArcGIS server, \"DWR_PALS\" (Public Access Lands for Sportsmen)",
+          "url": "https://services.dwr.virginia.gov/arcgis/rest/services/HUB_Layers/DWR_PALS/FeatureServer/0",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "USGS Protected Areas Database of the United States (PAD-US) 4.1, public feature service \"Manager Name\" (fee land of the U.S. Forest Service in Virginia; Philpott Lake, U.S. Army Corps of Engineers)",
+          "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Virginia DWR, 2026-2027 Virginia Hunting, Trapping, and Migratory Game Bird Seasons guide (July 2026 - June 2027), \"Firearms Deer Hunting Seasons on Public Land\" (printed page 17: DWR WMAs, George Washington and Jefferson National Forest by county, state forests, state parks and Army Corps lands)",
+          "url": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Virginia DWR, Quota Hunts 2026-2027 (hunt numbers 101-610 and their properties)",
+          "url": "https://dwr.virginia.gov/hunting/quota-hunts/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "amelia-wma",
+          "name": "Amelia WMA"
+        },
+        {
+          "zoneId": "andy-guest-shenandoah-river-state-park",
+          "name": "Andy Guest/Shenandoah River State Park"
+        },
+        {
+          "zoneId": "appomattox-buckingham-state-forest",
+          "name": "Appomattox-Buckingham State Forest"
+        },
+        {
+          "zoneId": "arch-of-the-nottoway-wma",
+          "name": "Arch of the Nottoway WMA"
+        },
+        {
+          "zoneId": "back-bay-nwr",
+          "name": "Back Bay National Wildlife Refuge"
+        },
+        {
+          "zoneId": "banister-river-north-unit-wmu",
+          "name": "Banister River North Unit WMU (Army Corps of Engineers, Kerr Reservoir)"
+        },
+        {
+          "zoneId": "banister-river-south-unit-wmu",
+          "name": "Banister River South Unit WMU (Army Corps of Engineers, Kerr Reservoir)"
+        },
+        {
+          "zoneId": "beaver-pond-creek-wmu",
+          "name": "Beaver Pond Creek WMU (Army Corps of Engineers, Kerr Reservoir)"
+        },
+        {
+          "zoneId": "belle-isle-state-park",
+          "name": "Belle Isle State Park"
+        },
+        {
+          "zoneId": "big-survey-wma",
+          "name": "Big Survey WMA"
+        },
+        {
+          "zoneId": "big-woods-state-forest",
+          "name": "Big Woods State Forest"
+        },
+        {
+          "zoneId": "big-woods-wma",
+          "name": "Big Woods WMA"
+        },
+        {
+          "zoneId": "bluestone-wmu",
+          "name": "Bluestone WMU (Army Corps of Engineers, Kerr Reservoir)"
+        },
+        {
+          "zoneId": "briery-creek-wma",
+          "name": "Briery Creek WMA"
+        },
+        {
+          "zoneId": "browne-state-forest",
+          "name": "Browne State Forest"
+        },
+        {
+          "zoneId": "buffalo-wmu",
+          "name": "Buffalo WMU (Army Corps of Engineers, Kerr Reservoir)"
+        },
+        {
+          "zoneId": "caledon-natural-area-state-park",
+          "name": "Caledon Natural Area State Park"
+        },
+        {
+          "zoneId": "cavalier-wma",
+          "name": "Cavalier WMA"
+        },
+        {
+          "zoneId": "cedar-grove-wmu",
+          "name": "Cedar Grove WMU (Army Corps of Engineers, Kerr Reservoir)"
+        },
+        {
+          "zoneId": "cf-phelps-wma",
+          "name": "C.F. Phelps WMA"
+        },
+        {
+          "zoneId": "channels-state-forest",
+          "name": "Channels State Forest"
+        },
+        {
+          "zoneId": "chickahominy-wma",
+          "name": "Chickahominy WMA"
+        },
+        {
+          "zoneId": "chincoteague-nwr",
+          "name": "Chincoteague National Wildlife Refuge"
+        },
+        {
+          "zoneId": "chippokes-plantation-state-park",
+          "name": "Chippokes Plantation State Park"
+        },
+        {
+          "zoneId": "claytor-lake-state-park",
+          "name": "Claytor Lake State Park"
+        },
+        {
+          "zoneId": "clinch-mountain-wma",
+          "name": "Clinch Mountain WMA"
+        },
+        {
+          "zoneId": "clover-wmu",
+          "name": "Clover WMU (Army Corps of Engineers, Kerr Reservoir)"
+        },
+        {
+          "zoneId": "coalfield-pals",
+          "name": "Coalfield PALS (Public Access Lands for Sportsmen)"
+        },
+        {
+          "zoneId": "coastal-forest-wma",
+          "name": "Coastal Forest WMA"
+        },
+        {
+          "zoneId": "conway-robinson-state-forest",
+          "name": "Conway-Robinson State Forest"
+        },
+        {
+          "zoneId": "crooked-creek-wma",
+          "name": "Crooked Creek WMA"
+        },
+        {
+          "zoneId": "crows-nest-natural-area-preserve",
+          "name": "Crow's Nest Natural Area Preserve"
+        },
+        {
+          "zoneId": "cumberland-state-forest",
+          "name": "Cumberland State Forest"
+        },
+        {
+          "zoneId": "dameron-marsh-state-natural-area-preserve",
+          "name": "Dameron Marsh State Natural Area Preserve"
+        },
+        {
+          "zoneId": "dan-river-wmu",
+          "name": "Dan River WMU (Army Corps of Engineers, Kerr Reservoir)"
+        },
+        {
+          "zoneId": "dick-cross-wma",
+          "name": "Dick Cross WMA"
+        },
+        {
+          "zoneId": "dismal-swamp-tract-of-cavalier-wma",
+          "name": "Dismal Swamp Tract of Cavalier WMA"
+        },
+        {
+          "zoneId": "doe-creek-wma",
+          "name": "Doe Creek WMA"
+        },
+        {
+          "zoneId": "douthat-state-park",
+          "name": "Douthat State Park"
+        },
+        {
+          "zoneId": "dragon-run-state-forest",
+          "name": "Dragon Run State Forest"
+        },
+        {
+          "zoneId": "dutch-gap-conservation-area",
+          "name": "Dutch Gap Conservation Area (waterfowl blind sites)"
+        },
+        {
+          "zoneId": "dyke-marsh-waterfowl-blind-sites",
+          "name": "Dyke Marsh Waterfowl Blind Sites"
+        },
+        {
+          "zoneId": "eagle-point-wmu",
+          "name": "Eagle Point WMU (Army Corps of Engineers, Kerr Reservoir)"
+        },
+        {
+          "zoneId": "eastern-shore-of-virginia-nwr",
+          "name": "Eastern Shore of Virginia National Wildlife Refuge"
+        },
+        {
+          "zoneId": "fairy-stone-state-park",
+          "name": "Fairy Stone State Park"
+        },
+        {
+          "zoneId": "fairystone-farms-wma",
+          "name": "Fairystone Farms WMA"
+        },
+        {
+          "zoneId": "false-cape-state-park",
+          "name": "False Cape State Park"
+        },
+        {
+          "zoneId": "featherfin-wma",
+          "name": "Featherfin WMA"
+        },
+        {
+          "zoneId": "flannagan-reservoir",
+          "name": "Flannagan Reservoir"
+        },
+        {
+          "zoneId": "flippo-gentry-wma",
+          "name": "Flippo-Gentry WMA"
+        },
+        {
+          "zoneId": "fort-ap-hill-military-reservation",
+          "name": "Fort AP Hill Military Reservation"
+        },
+        {
+          "zoneId": "fort-belvoir-military-reservation",
+          "name": "Fort Belvoir Military Reservation"
+        },
+        {
+          "zoneId": "fort-pickett-military-reservation",
+          "name": "Fort Pickett Military Reservation"
+        },
+        {
+          "zoneId": "game-farm-marsh-wma",
+          "name": "Game Farm Marsh WMA"
+        },
+        {
+          "zoneId": "gathright-wma",
+          "name": "Gathright WMA"
+        },
+        {
+          "zoneId": "goshen-wma",
+          "name": "Goshen WMA"
+        },
+        {
+          "zoneId": "grayson-highlands-state-park",
+          "name": "Grayson Highlands State Park"
+        },
+        {
+          "zoneId": "great-dismal-swamp-nwr",
+          "name": "Great Dismal Swamp National Wildlife Refuge"
+        },
+        {
+          "zoneId": "greenwood-wmu",
+          "name": "Greenwood WMU (Army Corps of Engineers, Kerr Reservoir)"
+        },
+        {
+          "zoneId": "guinea-marsh-wma",
+          "name": "Guinea Marsh WMA"
+        },
+        {
+          "zoneId": "hardware-river-wma",
+          "name": "Hardware River WMA"
+        },
+        {
+          "zoneId": "havens-wma",
+          "name": "Havens WMA"
+        },
+        {
+          "zoneId": "hidden-valley-wma",
+          "name": "Hidden Valley WMA"
+        },
+        {
+          "zoneId": "highland-wma",
+          "name": "Highland WMA"
+        },
+        {
+          "zoneId": "hog-island-wma",
+          "name": "Hog Island WMA"
+        },
+        {
+          "zoneId": "hogan-creek-wmu",
+          "name": "Hogan Creek WMU (Army Corps of Engineers, Kerr Reservoir)"
+        },
+        {
+          "zoneId": "horsepen-lake-wma",
+          "name": "Horsepen Lake WMA"
+        },
+        {
+          "zoneId": "hughlett-point-state-natural-area-preserve",
+          "name": "Hughlett Point State Natural Area Preserve"
+        },
+        {
+          "zoneId": "hungry-mother-state-park",
+          "name": "Hungry Mother State Park"
+        },
+        {
+          "zoneId": "island-creek-wmu",
+          "name": "Island Creek WMU (Army Corps of Engineers, Kerr Reservoir)"
+        },
+        {
+          "zoneId": "ivy-hill-wmu",
+          "name": "Ivy Hill WMU (Army Corps of Engineers, Kerr Reservoir)"
+        },
+        {
+          "zoneId": "james-river-nwr",
+          "name": "James River National Wildlife Refuge"
+        },
+        {
+          "zoneId": "james-river-state-park",
+          "name": "James River State Park"
+        },
+        {
+          "zoneId": "james-river-wma",
+          "name": "James River WMA"
+        },
+        {
+          "zoneId": "jolly-pond-pals",
+          "name": "James City County Jolly Pond PALS"
+        },
+        {
+          "zoneId": "jones-cove-wcs",
+          "name": "Jones Cove Wildlife Conservation Site"
+        },
+        {
+          "zoneId": "kiptopeke-state-park",
+          "name": "Kiptopeke State Park"
+        },
+        {
+          "zoneId": "lake-anna-state-park",
+          "name": "Lake Anna State Park"
+        },
+        {
+          "zoneId": "lake-orange",
+          "name": "Lake Orange (DWR public fishing lake)"
+        },
+        {
+          "zoneId": "lands-end-wma",
+          "name": "Land's End WMA"
+        },
+        {
+          "zoneId": "lawnes-creek-wma",
+          "name": "Lawnes Creek WMA"
+        },
+        {
+          "zoneId": "lawsons-creek-wmu",
+          "name": "Lawsons Creek WMU (Army Corps of Engineers, Kerr Reservoir)"
+        },
+        {
+          "zoneId": "liberty-hill-wmu",
+          "name": "Liberty Hill WMU (Army Corps of Engineers, Kerr Reservoir)"
+        },
+        {
+          "zoneId": "little-north-mountain-wma",
+          "name": "Little North Mountain WMA"
+        },
+        {
+          "zoneId": "lone-star-lakes-park",
+          "name": "Lone Star Lakes Park"
+        },
+        {
+          "zoneId": "lower-butcher-creek-wmu",
+          "name": "Lower Butcher Creek WMU (Army Corps of Engineers, Kerr Reservoir)"
+        },
+        {
+          "zoneId": "mackay-island-nwr",
+          "name": "Mackay Island National Wildlife Refuge"
+        },
+        {
+          "zoneId": "mason-neck-nwr",
+          "name": "Mason Neck National Wildlife Refuge"
+        },
+        {
+          "zoneId": "mason-neck-state-park",
+          "name": "Mason Neck State Park"
+        },
+        {
+          "zoneId": "mattaponi-bluffs-wma",
+          "name": "Mattaponi Bluffs WMA"
+        },
+        {
+          "zoneId": "mattaponi-wma",
+          "name": "Mattaponi WMA"
+        },
+        {
+          "zoneId": "matthews-state-forest",
+          "name": "Matthews State Forest"
+        },
+        {
+          "zoneId": "merifield-wmu",
+          "name": "Merifield WMU (Army Corps of Engineers, Kerr Reservoir)"
+        },
+        {
+          "zoneId": "merrimac-farm-wma",
+          "name": "Merrimac Farm WMA"
+        },
+        {
+          "zoneId": "mockhorn-island-wma",
+          "name": "Mockhorn Island WMA"
+        },
+        {
+          "zoneId": "new-kent-forestry-center",
+          "name": "New Kent Forestry Center"
+        },
+        {
+          "zoneId": "north-landing-river-preserve",
+          "name": "North Landing River Preserve (The Nature Conservancy / DCR Natural Area Preserve)"
+        },
+        {
+          "zoneId": "oakleaf-wmu",
+          "name": "Oakleaf WMU (Army Corps of Engineers, Kerr Reservoir)"
+        },
+        {
+          "zoneId": "oakley-forest-wma",
+          "name": "Oakley Forest WMA"
+        },
+        {
+          "zoneId": "occoneechee-state-park",
+          "name": "Occoneechee State Park"
+        },
+        {
+          "zoneId": "occoquan-bay-nwr",
+          "name": "Occoquan Bay National Wildlife Refuge"
+        },
+        {
+          "zoneId": "old-soudan-wmu",
+          "name": "Old Soudan WMU (Army Corps of Engineers, Kerr Reservoir)"
+        },
+        {
+          "zoneId": "perrin-creek-wmu",
+          "name": "Perrin Creek WMU (Army Corps of Engineers, Kerr Reservoir)"
+        },
+        {
+          "zoneId": "pettigrew-wma",
+          "name": "Pettigrew WMA"
+        },
+        {
+          "zoneId": "philpott-reservoir",
+          "name": "Philpott Reservoir (Philpott Lake, U.S. Army Corps of Engineers)"
+        },
+        {
+          "zoneId": "plum-tree-island-nwr",
+          "name": "Plum Tree Island National Wildlife Refuge"
+        },
+        {
+          "zoneId": "pocahontas-state-park",
+          "name": "Pocahontas State Park"
+        },
+        {
+          "zoneId": "powhatan-wma",
+          "name": "Powhatan WMA"
+        },
+        {
+          "zoneId": "presquile-nwr",
+          "name": "Presquile National Wildlife Refuge"
+        },
+        {
+          "zoneId": "prince-edward-gallion-state-forest",
+          "name": "Prince Edward-Gallion State Forest"
+        },
+        {
+          "zoneId": "princess-anne-wma",
+          "name": "Princess Anne WMA"
+        },
+        {
+          "zoneId": "quantico-mccdc-guadalcanal-side",
+          "name": "Quantico MCCDC - Guadalcanal side"
+        },
+        {
+          "zoneId": "quantico-mccdc-main-side",
+          "name": "Quantico MCCDC - Main side"
+        },
+        {
+          "zoneId": "radford-army-ammunition-plant",
+          "name": "Radford Army Ammunition Plant"
+        },
+        {
+          "zoneId": "ragged-island-wma",
+          "name": "Ragged Island WMA"
+        },
+        {
+          "zoneId": "rapidan-wma",
+          "name": "Rapidan WMA"
+        },
+        {
+          "zoneId": "rappahannock-river-valley-nwr",
+          "name": "Rappahannock River Valley National Wildlife Refuge"
+        },
+        {
+          "zoneId": "robert-w-duncan-wma",
+          "name": "Robert W. Duncan WMA"
+        },
+        {
+          "zoneId": "sandy-point-state-forest",
+          "name": "Sandy Point State Forest"
+        },
+        {
+          "zoneId": "savage-neck-state-natural-area-preserve",
+          "name": "Savage Neck State Natural Area Preserve"
+        },
+        {
+          "zoneId": "saxis-wma",
+          "name": "Saxis WMA"
+        },
+        {
+          "zoneId": "short-hills-wma",
+          "name": "Short Hills WMA"
+        },
+        {
+          "zoneId": "smith-mountain-cooperative-wma",
+          "name": "Smith Mountain Cooperative WMA"
+        },
+        {
+          "zoneId": "smith-mountain-lake-state-park",
+          "name": "Smith Mountain Lake State Park"
+        },
+        {
+          "zoneId": "stewarts-creek-wma",
+          "name": "Stewarts Creek WMA"
+        },
+        {
+          "zoneId": "thompson-wma",
+          "name": "G. Richard Thompson WMA"
+        },
+        {
+          "zoneId": "turkeycock-mountain-wma",
+          "name": "Turkeycock Mountain WMA"
+        },
+        {
+          "zoneId": "tye-river-wma",
+          "name": "Tye River WMA"
+        },
+        {
+          "zoneId": "wallops-island-nwr",
+          "name": "Wallops Island National Wildlife Refuge"
+        },
+        {
+          "zoneId": "ware-creek-wma",
+          "name": "Ware Creek WMA"
+        },
+        {
+          "zoneId": "weston-wma",
+          "name": "Weston WMA"
+        },
+        {
+          "zoneId": "white-oak-mountain-wma",
+          "name": "White Oak Mountain WMA"
+        },
+        {
+          "zoneId": "wolf-trap-wmu",
+          "name": "Wolf Trap WMU (Army Corps of Engineers, Kerr Reservoir)"
+        },
+        {
+          "zoneId": "york-river-state-park",
+          "name": "York River State Park"
+        }
+      ]
+    },
+    {
+      "layer": "national-forests",
+      "nameZh": "国家森林土地（George Washington 和 Jefferson 国家森林的联邦土地，按县 / 市分块：国家森林上的鹿季和无角鹿日与私人土地不同）",
+      "file": "national-forests.geojson",
+      "source": {
+        "label": "USGS Protected Areas Database of the United States (PAD-US) 4.1, public feature service \"Manager Name\" (fee land of the U.S. Forest Service in Virginia; Philpott Lake, U.S. Army Corps of Engineers)",
+        "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Virginia DWR, 2026-2027 Virginia Hunting, Trapping, and Migratory Game Bird Seasons guide (July 2026 - June 2027), \"Firearms Deer Hunting Seasons on Public Land\" (printed page 17: DWR WMAs, George Washington and Jefferson National Forest by county, state forests, state parks and Army Corps lands)",
+          "url": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Virginia DWR ArcGIS server, \"VA_Counties_Jurisdictions\" (DCR_County_Jurisdiction: the VGIN Virginia Administrative Boundaries county and independent city layer; 95 counties and 38 cities, field NAMELSAD)",
+          "url": "https://services.dwr.virginia.gov/arcgis/rest/services/Public/VA_Counties_Jurisdictions/FeatureServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "national-forest-alleghany",
+          "name": "National Forest lands in Alleghany County"
+        },
+        {
+          "zoneId": "national-forest-amherst",
+          "name": "National Forest lands in Amherst County"
+        },
+        {
+          "zoneId": "national-forest-augusta",
+          "name": "National Forest lands in Augusta County"
+        },
+        {
+          "zoneId": "national-forest-bath",
+          "name": "National Forest lands in Bath County"
+        },
+        {
+          "zoneId": "national-forest-bedford",
+          "name": "National Forest lands in Bedford County"
+        },
+        {
+          "zoneId": "national-forest-bland",
+          "name": "National Forest lands in Bland County"
+        },
+        {
+          "zoneId": "national-forest-botetourt",
+          "name": "National Forest lands in Botetourt County"
+        },
+        {
+          "zoneId": "national-forest-carroll",
+          "name": "National Forest lands in Carroll County"
+        },
+        {
+          "zoneId": "national-forest-craig",
+          "name": "National Forest lands in Craig County"
+        },
+        {
+          "zoneId": "national-forest-dickenson",
+          "name": "National Forest lands in Dickenson County"
+        },
+        {
+          "zoneId": "national-forest-frederick",
+          "name": "National Forest lands in Frederick County"
+        },
+        {
+          "zoneId": "national-forest-giles",
+          "name": "National Forest lands in Giles County"
+        },
+        {
+          "zoneId": "national-forest-grayson",
+          "name": "National Forest lands in Grayson County"
+        },
+        {
+          "zoneId": "national-forest-highland",
+          "name": "National Forest lands in Highland County"
+        },
+        {
+          "zoneId": "national-forest-lee",
+          "name": "National Forest lands in Lee County"
+        },
+        {
+          "zoneId": "national-forest-montgomery",
+          "name": "National Forest lands in Montgomery County"
+        },
+        {
+          "zoneId": "national-forest-nelson",
+          "name": "National Forest lands in Nelson County"
+        },
+        {
+          "zoneId": "national-forest-norton-city",
+          "name": "National Forest lands in City of Norton"
+        },
+        {
+          "zoneId": "national-forest-page",
+          "name": "National Forest lands in Page County"
+        },
+        {
+          "zoneId": "national-forest-pulaski",
+          "name": "National Forest lands in Pulaski County"
+        },
+        {
+          "zoneId": "national-forest-roanoke",
+          "name": "National Forest lands in Roanoke County"
+        },
+        {
+          "zoneId": "national-forest-rockbridge",
+          "name": "National Forest lands in Rockbridge County"
+        },
+        {
+          "zoneId": "national-forest-rockingham",
+          "name": "National Forest lands in Rockingham County"
+        },
+        {
+          "zoneId": "national-forest-scott",
+          "name": "National Forest lands in Scott County"
+        },
+        {
+          "zoneId": "national-forest-shenandoah",
+          "name": "National Forest lands in Shenandoah County"
+        },
+        {
+          "zoneId": "national-forest-smyth",
+          "name": "National Forest lands in Smyth County"
+        },
+        {
+          "zoneId": "national-forest-tazewell",
+          "name": "National Forest lands in Tazewell County"
+        },
+        {
+          "zoneId": "national-forest-warren",
+          "name": "National Forest lands in Warren County"
+        },
+        {
+          "zoneId": "national-forest-washington",
+          "name": "National Forest lands in Washington County"
+        },
+        {
+          "zoneId": "national-forest-wise",
+          "name": "National Forest lands in Wise County"
+        },
+        {
+          "zoneId": "national-forest-wythe",
+          "name": "National Forest lands in Wythe County"
+        }
+      ]
+    },
+    {
+      "layer": "blue-ridge",
+      "nameZh": "蓝岭东西（DWR 规定的 Blue Ridge 以西 31 个县及其中的 13 个独立市；其余为蓝岭以东）",
+      "file": "blue-ridge.geojson",
+      "source": {
+        "label": "Virginia DWR, General Hunting Regulations (definitions: \"Dismal Swamp Line\", \"East & West of the Blue Ridge\")",
+        "url": "https://dwr.virginia.gov/hunting/regulations/general/",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Virginia DWR ArcGIS server, \"VA_Counties_Jurisdictions\" (DCR_County_Jurisdiction: the VGIN Virginia Administrative Boundaries county and independent city layer; 95 counties and 38 cities, field NAMELSAD)",
+          "url": "https://services.dwr.virginia.gov/arcgis/rest/services/Public/VA_Counties_Jurisdictions/FeatureServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "east-of-the-blue-ridge",
+          "name": "East of the Blue Ridge"
+        },
+        {
+          "zoneId": "west-of-the-blue-ridge",
+          "name": "West of the Blue Ridge (31 counties and the 13 cities among them)"
+        }
+      ]
+    },
+    {
+      "layer": "cwd-areas",
+      "nameZh": "CWD（慢性消耗病）疾病管理区（Disease Management Area 1-4，按县，含其中的独立市）",
+      "file": "cwd-areas.geojson",
+      "source": {
+        "label": "Virginia DWR, CWD Information for Hunters (Disease Management Areas 1-4 by county)",
+        "url": "https://dwr.virginia.gov/wildlife/diseases/cwd/cwd-information-for-hunters/",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Virginia DWR ArcGIS server, \"VA_Counties_Jurisdictions\" (DCR_County_Jurisdiction: the VGIN Virginia Administrative Boundaries county and independent city layer; 95 counties and 38 cities, field NAMELSAD)",
+          "url": "https://services.dwr.virginia.gov/arcgis/rest/services/Public/VA_Counties_Jurisdictions/FeatureServer/0",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Virginia DWR ArcGIS server, CWD web app layer \"Disease_Management_Areas\" (fields NAME, DMA; used to confirm the county lists and to place the independent cities)",
+          "url": "https://services.dwr.virginia.gov/arcgis/rest/services/CWD_WebApp/Disease_Management_Areas/FeatureServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "dma1",
+          "name": "Disease Management Area 1 (DMA1): Clarke, Frederick, Shenandoah, Warren counties and the city of Winchester"
+        },
+        {
+          "zoneId": "dma2",
+          "name": "Disease Management Area 2 (DMA2): Arlington, Culpeper, Fauquier, Fairfax, Loudoun, Madison, Orange, Page, Prince William, Rappahannock, Rockingham counties and the cities of Alexandria, Fairfax, Falls Church, Harrisonburg, Manassas, Manassas Park"
+        },
+        {
+          "zoneId": "dma3",
+          "name": "Disease Management Area 3 (DMA3): Carroll, Floyd, Franklin, Montgomery, Patrick, Pulaski, Roanoke, Wythe counties and the cities of Radford, Roanoke, Salem"
+        },
+        {
+          "zoneId": "dma4",
+          "name": "Disease Management Area 4 (DMA4): Bland, Smyth, Tazewell counties"
+        }
+      ]
+    },
+    {
+      "layer": "elk-zone",
+      "nameZh": "马鹿管理区（Elk Management Zone：Buchanan、Dickenson、Wise 三县，抽签马鹿许可；区外凭鹿标签按鹿季规定猎马鹿）",
+      "file": "elk-zone.geojson",
+      "source": {
+        "label": "Virginia DWR, Virginia Elk Hunt Lottery (\"Special licenses for hunting elk within the Elk Management Zone (EMZ) of Buchanan, Dickenson, and Wise Counties\")",
+        "url": "https://dwr.virginia.gov/wildlife/elk/hunting/elk-lottery/",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Virginia DWR, 2026-2027 Virginia Hunting, Trapping, and Migratory Game Bird Seasons guide (July 2026 - June 2027), \"Elk Hunting\" (printed page 18: \"Elk hunting in Buchanan, Dickenson, and Wise counties is available through an elk hunt lottery\")",
+          "url": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Virginia DWR ArcGIS server, \"VA_Counties_Jurisdictions\" (DCR_County_Jurisdiction: the VGIN Virginia Administrative Boundaries county and independent city layer; 95 counties and 38 cities, field NAMELSAD)",
+          "url": "https://services.dwr.virginia.gov/arcgis/rest/services/Public/VA_Counties_Jurisdictions/FeatureServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "elk-management-zone",
+          "name": "Elk Management Zone (Buchanan, Dickenson and Wise counties)"
+        }
+      ]
+    },
+    {
+      "layer": "waterfowl-zones",
+      "nameZh": "水禽分区（I-95 以东 / 以西：九月水鸭季和九月加拿大雁；I-95 以东、Chopawamsic Creek 以南为小天鹅狩猎区）",
+      "file": "waterfowl-zones.geojson",
+      "source": {
+        "label": "Virginia DWR, Migratory Game Bird Hunting Regulations and Seasons (2026-27: September teal and September Canada goose east / west of I-95, \"Canada Goose Zones\", \"Tundra Swan Hunt Area\")",
+        "url": "https://dwr.virginia.gov/hunting/regulations/migratory-gamebirds/",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Virginia DWR, 2026-2027 Virginia Hunting, Trapping, and Migratory Game Bird Seasons guide (July 2026 - June 2027), \"Migratory Game Bird Hunting Seasons\" (printed pages 31-32)",
+          "url": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Virginia DWR ArcGIS server, \"VA_Counties_Jurisdictions\" (DCR_County_Jurisdiction: the VGIN Virginia Administrative Boundaries county and independent city layer; 95 counties and 38 cities, field NAMELSAD)",
+          "url": "https://services.dwr.virginia.gov/arcgis/rest/services/Public/VA_Counties_Jurisdictions/FeatureServer/0",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line Shapefiles 2025 (edges, faces and feature names of the Virginia counties and cities that DWR divides along roads, rivers and railroads)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "east-of-i-95-north-of-chopawamsic-creek",
+          "name": "East of I-95 and north of Chopawamsic Creek (Prince William and Fairfax counties, City of Alexandria; outside the Tundra Swan Hunt Area)"
+        },
+        {
+          "zoneId": "east-of-i-95-tundra-swan-area",
+          "name": "East of I-95 and south of the Prince William / Stafford County line (Chopawamsic Creek): Tundra Swan Hunt Area"
+        },
+        {
+          "zoneId": "west-of-i-95",
+          "name": "West of I-95"
+        }
+      ]
+    },
+    {
+      "layer": "goose-zones",
+      "nameZh": "加拿大雁分区（Atlantic Population 区和 Resident Population 区）",
+      "file": "goose-zones.geojson",
+      "source": {
+        "label": "Virginia DWR, Migratory Game Bird Hunting Regulations and Seasons (2026-27: September teal and September Canada goose east / west of I-95, \"Canada Goose Zones\", \"Tundra Swan Hunt Area\")",
+        "url": "https://dwr.virginia.gov/hunting/regulations/migratory-gamebirds/",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Virginia DWR, 2026-2027 Virginia Hunting, Trapping, and Migratory Game Bird Seasons guide (July 2026 - June 2027), \"Migratory Game Bird Hunting Seasons\" (printed pages 31-32)",
+          "url": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Virginia DWR ArcGIS server, \"VA_Counties_Jurisdictions\" (DCR_County_Jurisdiction: the VGIN Virginia Administrative Boundaries county and independent city layer; 95 counties and 38 cities, field NAMELSAD)",
+          "url": "https://services.dwr.virginia.gov/arcgis/rest/services/Public/VA_Counties_Jurisdictions/FeatureServer/0",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line Shapefiles 2025 (edges, faces and feature names of the Virginia counties and cities that DWR divides along roads, rivers and railroads)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "atlantic-population-zone",
+          "name": "Canada Goose Atlantic Population (AP) Hunt Zone"
+        },
+        {
+          "zoneId": "resident-population-zone",
+          "name": "Canada Goose Resident Population (RP) Hunt Zone"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "wmas",
+      "nameZh": "没有官方边界的抽签狩猎地和土地",
+      "source": {
+        "label": "Virginia DWR, Quota Hunts 2026-2027 (hunt numbers 101-610 and their properties)",
+        "url": "https://dwr.virginia.gov/hunting/quota-hunts/",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Virginia DWR ArcGIS server, \"DWR_WMA_Boundaries\" (Wildlife Management Area and Wildlife Conservation Site boundaries, field WMA_NAME)",
+          "url": "https://services.dwr.virginia.gov/arcgis/rest/services/HUB_Layers/DWR_WMA_Boundaries/FeatureServer/0",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Virginia DWR ArcGIS server, \"Public_Huntable_Lands\" (WMAs, state parks, state forests, military installations, national forests, Army Corps of Engineers lands, national wildlife refuges and other special hunting areas; field Label)",
+          "url": "https://services.dwr.virginia.gov/arcgis/rest/services/HUB_Layers/DWR_Public_Huntable_Lands/FeatureServer/0",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "USGS Protected Areas Database of the United States (PAD-US) 4.1, public feature service \"Manager Name\" (fee land of the U.S. Forest Service in Virginia; Philpott Lake, U.S. Army Corps of Engineers)",
+          "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "hockley-experimental-forest",
+          "reason": "Quota hunts 221 \"Hockley Experimental Forest – Apprentice Hunter Deer Hunt\" and 414 \"… Apprentice Hunter Spring Gobbler Hunts\" (King and Queen County); no boundary in the DWR layers or PAD-US 4.1 (no tracing); use `counties` [\"king-and-queen\"] or no zoneIds"
+        },
+        {
+          "zoneId": "adams-daniel-farm",
+          "reason": "Quota hunts 304 \"Adams Daniel Farm – Multi – Species Hunts\" and 410 \"… Spring Gobbler Hunts\" (Pittsylvania County, Wildlife Foundation of Virginia land); no boundary in the DWR layers or PAD-US 4.1; use `counties` [\"pittsylvania\"] or no zoneIds"
+        },
+        {
+          "zoneId": "lake-gaston-waterfowl-impoundment",
+          "reason": "Quota hunts 116 / 117 \"Lake Gaston Waterfowl Impoundment\" (Dominion Energy, 114 acres); no boundary in the DWR layers; PAD-US has only a 15-acre \"Lake Gaston\" easement; no zoneIds (or `counties` of the impoundment once known)"
+        },
+        {
+          "zoneId": "mink-farm-tract",
+          "reason": "Quota hunt 217 \"Doe Creek WMA and the adjacent Mink Farm Tract\" (Accomack County); the DWR WMA layer has the Doe Creek tracts only; use `wmas` [\"doe-creek-wma\"] for the quota hunt, `counties` [\"accomack\"] for the tract"
+        },
+        {
+          "zoneId": "camp-peary",
+          "reason": "Fall firearms turkey \"on Camp Peary\" (York County); no boundary in the DWR layers or PAD-US 4.1; use `counties` [\"york\"]"
+        }
+      ]
+    },
+    {
+      "layer": "wmas",
+      "nameZh": "公共狩猎地内的地块、围堰、猎鸭桩位和指定狩猎区，以及没有狩猎的其他 DWR 地点",
+      "source": {
+        "label": "Virginia DWR, 2026-2027 Virginia Hunting, Trapping, and Migratory Game Bird Seasons guide (July 2026 - June 2027), \"Firearms Deer Hunting Seasons on Public Land\" (printed page 17: DWR WMAs, George Washington and Jefferson National Forest by county, state forests, state parks and Army Corps lands)",
+        "url": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Virginia DWR ArcGIS server, \"DWR_WMA_Boundaries\" (Wildlife Management Area and Wildlife Conservation Site boundaries, field WMA_NAME)",
+          "url": "https://services.dwr.virginia.gov/arcgis/rest/services/HUB_Layers/DWR_WMA_Boundaries/FeatureServer/0",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Virginia DWR ArcGIS server, \"Public_Huntable_Lands\" (WMAs, state parks, state forests, military installations, national forests, Army Corps of Engineers lands, national wildlife refuges and other special hunting areas; field Label)",
+          "url": "https://services.dwr.virginia.gov/arcgis/rest/services/HUB_Layers/DWR_Public_Huntable_Lands/FeatureServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: the tracts, impoundments, blind stakes and designated hunt zones inside a property (Princess Anne WMA Whitehurst / Beasley tracts and the 43 Back Bay floating blind stakes, Hog Island Main / Carlisle tracts, the Lake Orange designated section, the York River State Park designated lands, Doe Creek tracts) are not drawn: use the property id; DWR Wildlife Conservation Sites other than Jones Cove and Weston, DWR hatcheries and boat ramps, and state parks / preserves without hunting in DWR's Public Huntable Lands layer are not drawn"
+        }
+      ]
+    },
+    {
+      "layer": "counties",
+      "nameZh": "镇（town）界",
+      "source": {
+        "label": "Virginia DWR, 2026-2027 Virginia Hunting, Trapping, and Migratory Game Bird Seasons guide (July 2026 - June 2027), \"Urban Archery Season\" (participating cities, counties and towns)",
+        "url": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Virginia DWR ArcGIS server, \"VA_Counties_Jurisdictions\" (DCR_County_Jurisdiction: the VGIN Virginia Administrative Boundaries county and independent city layer; 95 counties and 38 cities, field NAMELSAD)",
+          "url": "https://services.dwr.virginia.gov/arcgis/rest/services/Public/VA_Counties_Jurisdictions/FeatureServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "towns",
+          "reason": "incorporated towns (urban archery towns, \"any city or town\", local ordinances of towns) lie inside counties and are not drawn; use the county id or `[]`"
+        }
+      ]
+    },
+    {
+      "layer": "waterfowl-zones",
+      "nameZh": "特别海鸭区（Special Sea Duck Area）",
+      "source": {
+        "label": "Virginia DWR, 2026-2027 Virginia Hunting, Trapping, and Migratory Game Bird Seasons guide (July 2026 - June 2027), \"Migratory Game Bird Hunting Seasons\", Special Sea Duck Area",
+        "url": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Virginia DWR, Migratory Game Bird Hunting Regulations and Seasons (2026-27: September teal and September Canada goose east / west of I-95, \"Canada Goose Zones\", \"Tundra Swan Hunt Area\")",
+          "url": "https://dwr.virginia.gov/hunting/regulations/migratory-gamebirds/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "special-sea-duck-area",
+          "reason": "\"Special Sea Duck Area\" (ocean waters, tidal waters of Northampton and Accomack up to the first highway bridge, Chesapeake Bay and tributaries up to the first highway bridge) only governs pursuit of crippled waterfowl under power; not drawn; use `[]`"
+        }
+      ]
+    }
+  ]
+}

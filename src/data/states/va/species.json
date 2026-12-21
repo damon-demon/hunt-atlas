@@ -1,0 +1,574 @@
+[
+  {
+    "speciesId": "whitetail-deer",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "白尾鹿遍布全州，**直接买执照、不抽签**：非居民狩猎执照 $136 + 鹿和火鸡执照 $136 = **$272**（弓猎季用弓再加 $46，前装枪季再加 $46；枪猎季用弓或前装枪不用加）。季节按县和土地类型分：弓猎 10 月 3 日起，多数县枪猎 11 月 14 日起，大多到 2027 年 1 月 2 日，部分地方 1 月 3 日–3 月 28 日还有无角鹿季；周日、青少年周末、无角鹿季和弓猎季不准带狗猎鹿。国家森林上另要国家森林许可。少数 WMA 和合作土地要**配额猎**（200 号鹿、300 号多物种，每项 $7.50，纯随机，居民非居民同池；2026-27 已截止）。**CWD 疾病管理区 26 个县**不能把整只鹿运出；从外州带鹿进弗吉尼亚只准剔骨肉等。鹿枪猎季打任何物种都要穿橙色或粉色。",
+    "seasonsZh": "2026–27 年（按县 / 市和私有地 / 公有地，详见季节手册第 14–17 页）：\n- **早季无角鹿（枪）**：9 月 5 日–10 月 2 日（Arlington、Fairfax、Loudoun、Prince William 和另 20 个县的私有地，只限无角鹿，不准带狗）\n- **青少年和学徒周末**：9 月 26–27 日（全州）\n- **早季弓猎**：10 月 3 日–11 月 13 日（全州）\n- **早季前装枪**：10 月 31 日–11 月 13 日\n- **枪猎（私有地）**：11 月 14 日–12 月 12 日（西部和西南 20 县及 Henry、Patrick）或 11 月 14 日–2027 年 1 月 2 日（东部和其他县）；可以打母鹿的 either-sex 日子按县不同（例如 11 月 21 日、28 日和 12 月下旬，Buchanan 县只限带角鹿）；Chesapeake、Suffolk（Dismal Swamp 线以东）、Virginia Beach 10 月 1 日–11 月 30 日\n- **晚季弓猎 / 前装枪**：按县 11 月 29 日、12 月 1 日、12 月 12 日或 12 月 13 日起到 2027 年 1 月 2 日\n- **晚季无角鹿和城镇弓猎**：2027 年 1 月 3 日–3 月 28 日；北弗吉尼亚四县晚季弓猎 3 月 29 日–4 月 25 日（只限无角鹿）\n- 国家森林、WMA 和其他公有地按季节手册第 17 页的表",
+    "bagLimitZh": "- 蓝岭以东：每天 2 头、每个执照年度 6 头（带角最多 3、无角至少 3）\n- 蓝岭以西和 Amherst、Bedford、Nelson 的国家森林：每天 2 头、每年 5 头（带角最多 2）\n- 蓝岭以东的国家森林和 DWR 土地每天 1 头；Arlington、Fairfax、Loudoun、Prince William 和蓝岭以东城镇不限每天\n- Alleghany、Bath、Highland、Rockbridge：两头带角鹿里至少一头一边 ≥ 4 个叉\n- 额外鹿许可（无角，私有地）不计入年度限额；Earn a Buck 县另有规定",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（License to Hunt，1 年）",
+        "nameEn": "License to Hunt (one-year, 16 & older)",
+        "residentFee": 28,
+        "nonresidentFee": 136,
+        "noteZh": "居民 $28（2 年 $54、3 年 $80、4 年 $106），**非居民 $136**——2026 年 10 月 1 日涨价后的价格，「Issuance fee is included in all prices, when applicable」。「To hunt in Virginia, a resident or nonresident hunting license is required, unless you are license exempt」；从购买日起 1 年有效。它本身只够打小型猎物、毛皮动物、乌鸦、野猪等；**鹿和火鸡要另加鹿 / 火鸡执照，熊要另加熊执照，候鸟要加 HIP（水禽再加两种印花）**。只来几天可以改买 3 天执照（非居民 $75）。非居民青少年：12 岁以下 $13、12–15 岁 $16（居民 12 岁以下免执照，非居民不免）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "3 天狩猎执照（Three-Day Trip License to Hunt）",
+        "nameEn": "Three-Day Trip License to Hunt",
+        "residentFee": 17,
+        "nonresidentFee": 75,
+        "noteZh": "居民 $17，**非居民 $75**：「Nonresident Three-Day Trip License to Hunt」——可以代替 1 年的狩猎执照（$136）。DWR 没写 3 天执照能不能省掉鹿 / 火鸡、熊执照，按「A bear license and/or a deer/turkey license is required in addition to a hunting license」理解照样要另买。持非居民 3 天执照在 WMA 打猎不用另买 Access Permit。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "鹿和火鸡执照（Deer and Turkey Hunting License）",
+        "nameEn": "Deer and Turkey Hunting License",
+        "residentFee": 28,
+        "nonresidentFee": 136,
+        "noteZh": "居民 $28，**非居民 $136**（16 岁以上；非居民 12–15 岁 $16、12 岁以下 $13）：打鹿和火鸡都要它，「(These licenses are valid from July 1–June 30 only.)」——2026-27 年度的执照 2027 年 6 月 30 日到期。执照上有鹿和火鸡标签（手机 eNotch 或纸本打孔）。**管理区以外打马鹿也用它的鹿标签**。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "弓猎执照（Archery License）",
+        "nameEn": "Archery License",
+        "residentFee": 23,
+        "nonresidentFee": 46,
+        "noteZh": "居民 $23，**非居民 $46**：「An archery license is required in addition to a hunting license when using archery tackle during a designated archery season for bear, deer, turkey and bobcat」；「If hunting with archery tackle or muzzleloading rifle during any firearms deer season, you do not need an archery or muzzleloading license.」从购买日起 1 年有效。",
+        "group": "validation",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "前装枪执照（Muzzleloading License）",
+        "nameEn": "Muzzleloading License",
+        "residentFee": 23,
+        "nonresidentFee": 46,
+        "noteZh": "居民 $23，**非居民 $46**：「A muzzleloading license is required in addition to the hunting license if hunting with a muzzleloading firearm during a designated muzzleloader deer or bear season」；枪猎季用前装枪不用。",
+        "group": "validation",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "额外鹿许可（Bonus Deer Permit）",
+        "nameEn": "Bonus Deer Permit",
+        "residentFee": 18,
+        "nonresidentFee": 31,
+        "noteZh": "居民 $18，**非居民 $31**：「Are valid for antlerless deer only」、「Are valid only on private lands and authorized public lands」、只在可以打母鹿的日子用；「Allow deer to be taken in addition to the license year bag limit」，买多少张不限；「Are not valid on National Forest and Department-owned lands」，Buchanan、Dickenson、Wise 三县不能用。从购买日起 1 年有效。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "配额猎申请费（每个项目）",
+        "nameEn": "Quota Hunt Application Fee (per hunt)",
+        "residentFee": 7.5,
+        "nonresidentFee": 7.5,
+        "noteZh": "「Application fees are $7.50 for each hunt」，不退；居民和非居民同价，只能网上报。小天鹅许可（104）也是配额猎。个别项目中签后另收现场费（例如 Lone Star Lakes Park 每人 $25，付给 Suffolk 市）。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "国家森林许可（National Forest Permit / Stamp）",
+        "nameEn": "National Forest Permit (hunt, fish, or trap on national forest lands)",
+        "noteZh": "在 George Washington 和 Jefferson 国家森林上打猎、钓鱼、诱捕要：Code of Virginia § 29.1-408「No person shall hunt, fish, or trap on any lands in the national forests in this Commonwealth without first obtaining, in addition to the regular resident or nonresident license, a special permit」（违反是 Class 3 misdemeanor）。**DWR 价格表没列价格**；一篇未注明日期的 DWR 博客称它是「four-dollar stamp」——以售价为准。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "青少年综合执照（Youth Combination，16 岁以下）",
+        "nameEn": "Youth Combination License (younger than 16)",
+        "residentFee": 16,
+        "nonresidentFee": 31,
+        "noteZh": "居民 $16，**非居民 $31**：「Nonresident Youth Combination License to Hunt, and to hunt bear, deer, and turkey, to hunt with archery equipment during archery hunting season, and to hunt with muzzleloading guns during muzzleloading hunting season, for licensees younger than 16 years of age」——一张包括狩猎执照、熊、鹿 / 火鸡、弓猎和前装枪。12 岁以下的非居民也要有执照，但不用上猎人教育。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "deer-areas",
+    "sources": [
+      {
+        "label": "季节手册第 12–18 页：鹿（弓、前装枪、私有地和公有地枪猎季、CWD）和马鹿",
+        "url": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：Deer Hunting Regulations and Seasons（限额、额外鹿许可、角叉限制、马鹿凭鹿标签）",
+        "url": "https://dwr.virginia.gov/hunting/regulations/deer/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：Hunting Licenses & Fees（居住身份、免执照、按物种要哪些执照、价格表——2026 年 10 月 1 日涨价后，「Issuance fee is included in all prices」）",
+        "url": "https://dwr.virginia.gov/hunting/regulations/licenses/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：General Information & Hunting Regulations（狩猎时间、周日、橙色 / 粉色衣物、nuisance species、喂食禁令、Earn a Buck）",
+        "url": "https://dwr.virginia.gov/hunting/regulations/general/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：Quota Hunts 2026–2027（39 个配额猎项目：抽几人、可带几名同伴、截止日期；「Application fees are $7.50 for each hunt」）",
+        "url": "https://dwr.virginia.gov/hunting/quota-hunts/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：CWD Information for Hunters（DMA1–4 的县、2026 年 11 月 14 日强制检测）",
+        "url": "https://dwr.virginia.gov/wildlife/diseases/cwd/cwd-information-for-hunters/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：Carcass Transport（外州鹿尸体进弗吉尼亚的限制、带出 DMA）",
+        "url": "https://dwr.virginia.gov/wildlife/diseases/cwd/transporting-carcasses-into-and-out-of-va/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "black-bear",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "美洲黑熊**直接买执照、不抽签**：非居民狩猎执照 $136 + 熊执照 $176 = **$312**（不用鹿和火鸡执照；弓猎季用弓加 $46，前装枪季加 $46）。每个执照年度 1 头，活重至少 100 磅，不准打带崽的母熊。弓猎 10 月 3 日或 17 日起、前装枪 11 月上旬、枪猎按县 11 月 23 日或 30 日起到 2027 年 1 月 2 日（西南 7 县 9 月 28–30 日有早季枪猎）。很多县枪猎季可以带猎犬，但周日、弓猎和前装枪季、部分县和 14 个 WMA 不准。300 号多物种配额猎（已截止）也能打熊。打到后报告，1 月熊季结束后 14 天内寄熊牙。全年禁止喂熊。",
+    "seasonsZh": "2026–27 年（按县，详见季节手册第 9–10 页）：\n- **青少年和学徒周末**：10 月 10–11 日（全州）\n- **早季枪猎**：9 月 28–30 日（Buchanan、Dickenson、Lee、Russell、Scott、Washington、Wise）\n- **弓猎**：10 月 3 日–11 月 13 日（东部和西南多数县）或 10 月 17 日–11 月 13 日（北部和蓝岭一带 24 县）\n- **前装枪**：11 月 7–13 日或 11 月 10–13 日（Chesapeake、Suffolk、Virginia Beach 不开）\n- **枪猎**：按县 11 月 23 日–2027 年 1 月 2 日、11 月 30 日–1 月 2 日，或 11 月 27–29 日 + 12 月 21 日–1 月 2 日；Chesapeake、Suffolk、Virginia Beach 10 月 1 日–1 月 2 日；Accomack、Northampton 不开\n- **猎犬训练 / 追逐季**（不准打熊）：按县 8 月 1 日–9 月 26 日等",
+    "bagLimitZh": "- 每个执照年度 1 头\n- 活重 ≥ 100 磅或去内脏 ≥ 75 磅；不准打带崽的母熊\n- 移动前打标签，运走或天黑前报告；1 月熊季结束后 14 天内寄熊牙",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（License to Hunt，1 年）",
+        "nameEn": "License to Hunt (one-year, 16 & older)",
+        "residentFee": 28,
+        "nonresidentFee": 136,
+        "noteZh": "居民 $28（2 年 $54、3 年 $80、4 年 $106），**非居民 $136**——2026 年 10 月 1 日涨价后的价格，「Issuance fee is included in all prices, when applicable」。「To hunt in Virginia, a resident or nonresident hunting license is required, unless you are license exempt」；从购买日起 1 年有效。它本身只够打小型猎物、毛皮动物、乌鸦、野猪等；**鹿和火鸡要另加鹿 / 火鸡执照，熊要另加熊执照，候鸟要加 HIP（水禽再加两种印花）**。只来几天可以改买 3 天执照（非居民 $75）。非居民青少年：12 岁以下 $13、12–15 岁 $16（居民 12 岁以下免执照，非居民不免）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "3 天狩猎执照（Three-Day Trip License to Hunt）",
+        "nameEn": "Three-Day Trip License to Hunt",
+        "residentFee": 17,
+        "nonresidentFee": 75,
+        "noteZh": "居民 $17，**非居民 $75**：「Nonresident Three-Day Trip License to Hunt」——可以代替 1 年的狩猎执照（$136）。DWR 没写 3 天执照能不能省掉鹿 / 火鸡、熊执照，按「A bear license and/or a deer/turkey license is required in addition to a hunting license」理解照样要另买。持非居民 3 天执照在 WMA 打猎不用另买 Access Permit。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "熊执照（Bear Hunting License）",
+        "nameEn": "Bear Hunting License",
+        "residentFee": 26,
+        "nonresidentFee": 176,
+        "noteZh": "居民 $26，**非居民 $176**：打熊要它（不用鹿 / 火鸡执照），7 月 1 日–6 月 30 日有效；每个执照年度 1 头熊。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "弓猎执照（Archery License）",
+        "nameEn": "Archery License",
+        "residentFee": 23,
+        "nonresidentFee": 46,
+        "noteZh": "居民 $23，**非居民 $46**：「An archery license is required in addition to a hunting license when using archery tackle during a designated archery season for bear, deer, turkey and bobcat」；「If hunting with archery tackle or muzzleloading rifle during any firearms deer season, you do not need an archery or muzzleloading license.」从购买日起 1 年有效。",
+        "group": "validation",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "前装枪执照（Muzzleloading License）",
+        "nameEn": "Muzzleloading License",
+        "residentFee": 23,
+        "nonresidentFee": 46,
+        "noteZh": "居民 $23，**非居民 $46**：「A muzzleloading license is required in addition to the hunting license if hunting with a muzzleloading firearm during a designated muzzleloader deer or bear season」；枪猎季用前装枪不用。",
+        "group": "validation",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "配额猎申请费（每个项目）",
+        "nameEn": "Quota Hunt Application Fee (per hunt)",
+        "residentFee": 7.5,
+        "nonresidentFee": 7.5,
+        "noteZh": "「Application fees are $7.50 for each hunt」，不退；居民和非居民同价，只能网上报。小天鹅许可（104）也是配额猎。个别项目中签后另收现场费（例如 Lone Star Lakes Park 每人 $25，付给 Suffolk 市）。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "国家森林许可（National Forest Permit / Stamp）",
+        "nameEn": "National Forest Permit (hunt, fish, or trap on national forest lands)",
+        "noteZh": "在 George Washington 和 Jefferson 国家森林上打猎、钓鱼、诱捕要：Code of Virginia § 29.1-408「No person shall hunt, fish, or trap on any lands in the national forests in this Commonwealth without first obtaining, in addition to the regular resident or nonresident license, a special permit」（违反是 Class 3 misdemeanor）。**DWR 价格表没列价格**；一篇未注明日期的 DWR 博客称它是「four-dollar stamp」——以售价为准。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "青少年综合执照（Youth Combination，16 岁以下）",
+        "nameEn": "Youth Combination License (younger than 16)",
+        "residentFee": 16,
+        "nonresidentFee": 31,
+        "noteZh": "居民 $16，**非居民 $31**：「Nonresident Youth Combination License to Hunt, and to hunt bear, deer, and turkey, to hunt with archery equipment during archery hunting season, and to hunt with muzzleloading guns during muzzleloading hunting season, for licensees younger than 16 years of age」——一张包括狩猎执照、熊、鹿 / 火鸡、弓猎和前装枪。12 岁以下的非居民也要有执照，但不用上猎人教育。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "bear-areas",
+    "sources": [
+      {
+        "label": "季节手册第 8–10 页：熊（季节、限额、不准带猎犬的县和 WMA、猎犬训练季）",
+        "url": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：Bear Hunting Regulations and Seasons",
+        "url": "https://dwr.virginia.gov/hunting/regulations/bear/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：Hunting Licenses & Fees（居住身份、免执照、按物种要哪些执照、价格表——2026 年 10 月 1 日涨价后，「Issuance fee is included in all prices」）",
+        "url": "https://dwr.virginia.gov/hunting/regulations/licenses/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：Tag Validation and Harvest Reporting（打标签和报告、熊牙、短尾猫和灰狐报告）",
+        "url": "https://dwr.virginia.gov/hunting/regulations/validation/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：Quota Hunts 2026–2027（39 个配额猎项目：抽几人、可带几名同伴、截止日期；「Application fees are $7.50 for each hunt」）",
+        "url": "https://dwr.virginia.gov/hunting/quota-hunts/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "wild-turkey",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "野火鸡**直接买执照、不抽签**：非居民狩猎执照 $136 + 鹿和火鸡执照 $136 = **$272**（秋季弓猎季用弓加弓猎执照 $46）。**秋季**弓猎 10 月 3 日–11 月 13 日、枪猎按县 10 月 17 日起分段到 12 月或 2027 年 1 月 23 日；**春季** 2027 年 4 月 10 日–5 月 15 日（前 16 天只到中午）。每天 1 只，秋季加春季每年最多 3 只、只 1 只无须。少数 WMA 的春季火鸡要**配额猎**（400 号，2026 年 12 月 11 日已截止）。非居民青少年任何年龄都要相应执照。",
+    "seasonsZh": "- **秋季弓猎**：10 月 3 日–11 月 13 日（全州，枪猎季关闭的地方除外）\n- **秋季青少年和学徒周末**：10 月 10–11 日\n- **秋季枪猎**（按县 / 市分 4 组，详见季节手册第 21 页）：都有 10 月 17–30 日；蓝岭一带 9 县再加 11 月 26 日；其他县加 11 月 25–26 日和 11 月 30 日–12 月 12 日（38 个县到 12 月 26 日），其中 68 个县另有 2027 年 1 月 9–23 日；Arlington 县和 Chesapeake、Norfolk、Portsmouth、Virginia Beach 不开\n- **春季青少年和学徒周末**：2027 年 4 月 3–4 日\n- **春季**：2027 年 4 月 10–25 日（日出前半小时到中午 12 点）、4 月 26 日–5 月 15 日（到日落）",
+    "bagLimitZh": "- 每天 1 只；秋季 + 春季合计每年最多 3 只，其中只 1 只可以是无须火鸡\n- 春季只限有须火鸡\n- 移动前打标签，运走或天黑前报告",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（License to Hunt，1 年）",
+        "nameEn": "License to Hunt (one-year, 16 & older)",
+        "residentFee": 28,
+        "nonresidentFee": 136,
+        "noteZh": "居民 $28（2 年 $54、3 年 $80、4 年 $106），**非居民 $136**——2026 年 10 月 1 日涨价后的价格，「Issuance fee is included in all prices, when applicable」。「To hunt in Virginia, a resident or nonresident hunting license is required, unless you are license exempt」；从购买日起 1 年有效。它本身只够打小型猎物、毛皮动物、乌鸦、野猪等；**鹿和火鸡要另加鹿 / 火鸡执照，熊要另加熊执照，候鸟要加 HIP（水禽再加两种印花）**。只来几天可以改买 3 天执照（非居民 $75）。非居民青少年：12 岁以下 $13、12–15 岁 $16（居民 12 岁以下免执照，非居民不免）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "3 天狩猎执照（Three-Day Trip License to Hunt）",
+        "nameEn": "Three-Day Trip License to Hunt",
+        "residentFee": 17,
+        "nonresidentFee": 75,
+        "noteZh": "居民 $17，**非居民 $75**：「Nonresident Three-Day Trip License to Hunt」——可以代替 1 年的狩猎执照（$136）。DWR 没写 3 天执照能不能省掉鹿 / 火鸡、熊执照，按「A bear license and/or a deer/turkey license is required in addition to a hunting license」理解照样要另买。持非居民 3 天执照在 WMA 打猎不用另买 Access Permit。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "鹿和火鸡执照（Deer and Turkey Hunting License）",
+        "nameEn": "Deer and Turkey Hunting License",
+        "residentFee": 28,
+        "nonresidentFee": 136,
+        "noteZh": "居民 $28，**非居民 $136**（16 岁以上；非居民 12–15 岁 $16、12 岁以下 $13）：打鹿和火鸡都要它，「(These licenses are valid from July 1–June 30 only.)」——2026-27 年度的执照 2027 年 6 月 30 日到期。执照上有鹿和火鸡标签（手机 eNotch 或纸本打孔）。**管理区以外打马鹿也用它的鹿标签**。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "弓猎执照（Archery License）",
+        "nameEn": "Archery License",
+        "residentFee": 23,
+        "nonresidentFee": 46,
+        "noteZh": "居民 $23，**非居民 $46**：「An archery license is required in addition to a hunting license when using archery tackle during a designated archery season for bear, deer, turkey and bobcat」；「If hunting with archery tackle or muzzleloading rifle during any firearms deer season, you do not need an archery or muzzleloading license.」从购买日起 1 年有效。",
+        "group": "validation",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "配额猎申请费（每个项目）",
+        "nameEn": "Quota Hunt Application Fee (per hunt)",
+        "residentFee": 7.5,
+        "nonresidentFee": 7.5,
+        "noteZh": "「Application fees are $7.50 for each hunt」，不退；居民和非居民同价，只能网上报。小天鹅许可（104）也是配额猎。个别项目中签后另收现场费（例如 Lone Star Lakes Park 每人 $25，付给 Suffolk 市）。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "nameZh": "国家森林许可（National Forest Permit / Stamp）",
+        "nameEn": "National Forest Permit (hunt, fish, or trap on national forest lands)",
+        "noteZh": "在 George Washington 和 Jefferson 国家森林上打猎、钓鱼、诱捕要：Code of Virginia § 29.1-408「No person shall hunt, fish, or trap on any lands in the national forests in this Commonwealth without first obtaining, in addition to the regular resident or nonresident license, a special permit」（违反是 Class 3 misdemeanor）。**DWR 价格表没列价格**；一篇未注明日期的 DWR 博客称它是「four-dollar stamp」——以售价为准。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "青少年综合执照（Youth Combination，16 岁以下）",
+        "nameEn": "Youth Combination License (younger than 16)",
+        "residentFee": 16,
+        "nonresidentFee": 31,
+        "noteZh": "居民 $16，**非居民 $31**：「Nonresident Youth Combination License to Hunt, and to hunt bear, deer, and turkey, to hunt with archery equipment during archery hunting season, and to hunt with muzzleloading guns during muzzleloading hunting season, for licensees younger than 16 years of age」——一张包括狩猎执照、熊、鹿 / 火鸡、弓猎和前装枪。12 岁以下的非居民也要有执照，但不用上猎人教育。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "counties",
+    "sources": [
+      {
+        "label": "季节手册第 20–21 页：火鸡（秋季按县、春季全州）",
+        "url": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：Turkey Hunting Regulations and Seasons",
+        "url": "https://dwr.virginia.gov/hunting/regulations/turkey/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：General Information & Hunting Regulations（狩猎时间、周日、橙色 / 粉色衣物、nuisance species、喂食禁令、Earn a Buck）",
+        "url": "https://dwr.virginia.gov/hunting/regulations/general/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：Hunting Licenses & Fees（居住身份、免执照、按物种要哪些执照、价格表——2026 年 10 月 1 日涨价后，「Issuance fee is included in all prices」）",
+        "url": "https://dwr.virginia.gov/hunting/regulations/licenses/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：Quota Hunts 2026–2027（39 个配额猎项目：抽几人、可带几名同伴、截止日期；「Application fees are $7.50 for each hunt」）",
+        "url": "https://dwr.virginia.gov/hunting/quota-hunts/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "elk",
+    "status": "limited",
+    "access": [
+      "draw",
+      "otc"
+    ],
+    "summaryZh": "北美马鹿有两种打法：**马鹿管理区（Buchanan、Dickenson、Wise 三县）只能凭抽签的特别马鹿执照**——每年 5 张公牛许可纯随机抽（另 1 张保护组织许可），非居民能报但 5 张里最多 1 张；申请费非居民 $25，中签后特别马鹿执照 $401 + 狩猎执照 $136；申请人数 2022 年 31,951、2023 年 24,378、2024 年 19,764、2025 年 19,795（5 张 ÷ 人数约 0.016%–0.025%），没有积分，中签后 3 年不能再报；2022–2026 年每年 6 名持证猎人全部打到公牛。2027 年申请 2 月开（按 2026 年推算 2 月 1 日–3 月 31 日），猎期 10 月 9–15 日。**管理区以外**任何鹿季的任何一天都可以凭鹿标签打任何马鹿（公、母、幼），每天 1 头，计入鹿的限额。",
+    "seasonsZh": "- 马鹿管理区：**2027 年 10 月 9–15 日**（第 6 次；2026 年 10 月 10–16 日已过）\n- 2027 年申请：2 月开（按 2026 年推算 2 月 1 日–3 月 31 日），5 月 30 日前通知\n- 管理区以外：按鹿季（弓、前装枪、枪）",
+    "bagLimitZh": "- 管理区：每张许可 1 头公牛（角露出毛线以上）\n- 管理区以外：每天 1 头任何马鹿，计入鹿的年度限额",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（License to Hunt，1 年）",
+        "nameEn": "License to Hunt (one-year, 16 & older)",
+        "residentFee": 28,
+        "nonresidentFee": 136,
+        "noteZh": "居民 $28（2 年 $54、3 年 $80、4 年 $106），**非居民 $136**——2026 年 10 月 1 日涨价后的价格，「Issuance fee is included in all prices, when applicable」。「To hunt in Virginia, a resident or nonresident hunting license is required, unless you are license exempt」；从购买日起 1 年有效。它本身只够打小型猎物、毛皮动物、乌鸦、野猪等；**鹿和火鸡要另加鹿 / 火鸡执照，熊要另加熊执照，候鸟要加 HIP（水禽再加两种印花）**。只来几天可以改买 3 天执照（非居民 $75）。非居民青少年：12 岁以下 $13、12–15 岁 $16（居民 12 岁以下免执照，非居民不免）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "马鹿抽签申请费（Elk Hunt Lottery Application）",
+        "nameEn": "Elk Hunt Lottery Application",
+        "residentFee": 20,
+        "nonresidentFee": 25,
+        "noteZh": "居民 $20，**非居民 $25**（DWR 价格表，2026 年 10 月 1 日起）；马鹿抽签页和 Elk Hunting 页还写着 2022–2026 年的价格 $15 / $20。不退，每人每次抽签只能报 1 份。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "特别马鹿执照（Special Elk Hunting License，中签后买）",
+        "nameEn": "Special Elk Hunting License",
+        "residentFee": 41,
+        "nonresidentFee": 401,
+        "noteZh": "居民 $41，**非居民 $401**（价格表：「not required outside of the Elk Management Zone and only awarded to individuals through a department elk license program」）；马鹿抽签页还写着旧价 $40 / $400。通知后 30 天内买，不能转让；另外照样要弗吉尼亚狩猎执照。",
+        "group": "tag",
+        "stage": "if-drawn"
+      },
+      {
+        "nameZh": "鹿和火鸡执照（Deer and Turkey Hunting License）",
+        "nameEn": "Deer and Turkey Hunting License",
+        "residentFee": 28,
+        "nonresidentFee": 136,
+        "noteZh": "居民 $28，**非居民 $136**（16 岁以上；非居民 12–15 岁 $16、12 岁以下 $13）：打鹿和火鸡都要它，「(These licenses are valid from July 1–June 30 only.)」——2026-27 年度的执照 2027 年 6 月 30 日到期。执照上有鹿和火鸡标签（手机 eNotch 或纸本打孔）。**管理区以外打马鹿也用它的鹿标签**。",
+        "group": "validation",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "elk-zone",
+    "sources": [
+      {
+        "label": "DWR：Virginia Elk Hunt Lottery（5 张公牛许可、纯随机、外州最多 1 张、管理区居民至少 1 张、没有积分）",
+        "url": "https://dwr.virginia.gov/wildlife/elk/hunting/elk-lottery/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：Elk Hunting（「Information on applying for the fall 2027 elk hunt will be available in January 2027」；管理区以外凭鹿标签）",
+        "url": "https://dwr.virginia.gov/wildlife/elk/hunting/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "4VAC15-90-530 Special elk hunting license（马鹿抽签：申请期、管理区居民最少名额、外州最多名额）",
+        "url": "https://law.lis.virginia.gov/admincode/title4/agency15/chapter90/section530/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：Hunting Licenses & Fees（居住身份、免执照、按物种要哪些执照、价格表——2026 年 10 月 1 日涨价后，「Issuance fee is included in all prices」）",
+        "url": "https://dwr.virginia.gov/hunting/regulations/licenses/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：Elk Harvest Data – Elk Management Zone（2022–2026 年每年 6 名持证猎人全部打到）",
+        "url": "https://dwr.virginia.gov/wildlife/elk/hunting/elk-harvest-data/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR 博客（2022 年 11 月 30 日）：Six Hunters Successful in the Inaugural Elk Hunt in the Elk Management Zone of Virginia（31,951 人申请）",
+        "url": "https://dwr.virginia.gov/blog/2022-dwr-elk-hunt/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR 博客（2023 年 11 月 1 日）：Virginia’s Second Managed Elk Hunt A Success（24,378 人申请）",
+        "url": "https://dwr.virginia.gov/blog/virginias-second-managed-elk-hunt-a-success/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR 新闻稿（2024 年 2 月 20 日）：Virginia Elk Hunt Lottery Open Until March 30（「There were 24,378 elk lottery applicants in 2023, and 31,951 applicants in its debut year of 2022」）",
+        "url": "https://dwr.virginia.gov/media/press-release/virginia-elk-hunt-lottery-open-until-march-30/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR Annual Report 2024（「The 2024 elk hunt license lottery had 19,764 applicants」）",
+        "url": "https://dwr.virginia.gov/about/annual-report-2024/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR 董事会 EPO 委员会 2025 年 5 月 21 日会议幻灯片（「ELK HUNT LOTTERY 2025」：「19,795 applications」）",
+        "url": "https://dwr.virginia.gov/wp-content/uploads/media/05212025-EPO-Committee-Meeting-Slides.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR 博客（2026 年 11 月 4 日）：Half a Decade of Hunting Virginia’s Restored Elk Herd（2027 年 10 月 9–15 日、2027 年 2 月开报）",
+        "url": "https://dwr.virginia.gov/blog/half-a-decade-of-hunting-virginias-restored-elk-herd/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：Deer Hunting Regulations and Seasons（限额、额外鹿许可、角叉限制、马鹿凭鹿标签）",
+        "url": "https://dwr.virginia.gov/hunting/regulations/deer/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "季节手册第 12–18 页：鹿（弓、前装枪、私有地和公有地枪猎季、CWD）和马鹿",
+        "url": "https://dwr.virginia.gov/wp-content/uploads/media/2026-2027-Virginia-Hunting-Trapping-and-Migratory-Game-Bird-Seasons-Guide.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "sika-deer",
+    "status": "limited",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "梅花鹿在弗吉尼亚只出现在 Assateague 岛弗吉尼亚部分的 **Chincoteague 国家野生动物保护区**（USFWS）：「We allow hunting of white-tailed deer, sika, coyote, raccoon, opossum and fox on Assateague Island (Virginia portion)」，「available daily, except Sundays, during the state season starting October 3, 2026」。要保护区的许可和手册（2026-27 起在 RecAccess 发，要 Login.gov 账户，本站没查）和弗吉尼亚狩猎执照；DWR 的规则和季节手册都没单列梅花鹿，要不要鹿和火鸡执照、限额怎么算以保护区手册为准。",
+    "seasonsZh": "- Chincoteague NWR（Assateague 岛）：2026 年 10 月 3 日起的州鹿季，周日不开",
+    "bagLimitZh": "- DWR 没印；按保护区手册",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（License to Hunt，1 年）",
+        "nameEn": "License to Hunt (one-year, 16 & older)",
+        "residentFee": 28,
+        "nonresidentFee": 136,
+        "noteZh": "居民 $28（2 年 $54、3 年 $80、4 年 $106），**非居民 $136**——2026 年 10 月 1 日涨价后的价格，「Issuance fee is included in all prices, when applicable」。「To hunt in Virginia, a resident or nonresident hunting license is required, unless you are license exempt」；从购买日起 1 年有效。它本身只够打小型猎物、毛皮动物、乌鸦、野猪等；**鹿和火鸡要另加鹿 / 火鸡执照，熊要另加熊执照，候鸟要加 HIP（水禽再加两种印花）**。只来几天可以改买 3 天执照（非居民 $75）。非居民青少年：12 岁以下 $13、12–15 岁 $16（居民 12 岁以下免执照，非居民不免）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "鹿和火鸡执照（Deer and Turkey Hunting License）",
+        "nameEn": "Deer and Turkey Hunting License",
+        "residentFee": 28,
+        "nonresidentFee": 136,
+        "noteZh": "居民 $28，**非居民 $136**（16 岁以上；非居民 12–15 岁 $16、12 岁以下 $13）：打鹿和火鸡都要它，「(These licenses are valid from July 1–June 30 only.)」——2026-27 年度的执照 2027 年 6 月 30 日到期。执照上有鹿和火鸡标签（手机 eNotch 或纸本打孔）。**管理区以外打马鹿也用它的鹿标签**。",
+        "group": "validation",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "wmas",
+    "sources": [
+      {
+        "label": "USFWS：Chincoteague National Wildlife Refuge — Hunting（Assateague 岛弗吉尼亚部分：白尾鹿、梅花鹿等，周日不开；2026-27 起用 RecAccess 发许可）",
+        "url": "https://www.fws.gov/refuge/chincoteague/visit-us/activities/hunting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：Hunting Licenses & Fees（居住身份、免执照、按物种要哪些执照、价格表——2026 年 10 月 1 日涨价后，「Issuance fee is included in all prices」）",
+        "url": "https://dwr.virginia.gov/hunting/regulations/licenses/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "wild-pig",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "野猪在弗吉尼亚是 **nuisance species**：「Since feral hogs are considered a nuisance species, there is a continuous open season with no bag limit. Feral hogs can be killed at night and over bait」（守地方法规和公有地规定），但「You will need a hunting license in order to hunt nuisance species」——非居民狩猎执照 $136（或 3 天 $75）。**DWR 不鼓励把猎野猪当运动**：「the DWR strongly discourages recreational (sport) hunting of feral hogs」，因为这助长非法放养；国家森林和 WMA 上照样守 cased gun law。",
+    "seasonsZh": "- 全年",
+    "bagLimitZh": "- 不限量",
+    "tagFees": [
+      {
+        "nameZh": "州狩猎执照（License to Hunt，1 年）",
+        "nameEn": "License to Hunt (one-year, 16 & older)",
+        "residentFee": 28,
+        "nonresidentFee": 136,
+        "noteZh": "居民 $28（2 年 $54、3 年 $80、4 年 $106），**非居民 $136**——2026 年 10 月 1 日涨价后的价格，「Issuance fee is included in all prices, when applicable」。「To hunt in Virginia, a resident or nonresident hunting license is required, unless you are license exempt」；从购买日起 1 年有效。它本身只够打小型猎物、毛皮动物、乌鸦、野猪等；**鹿和火鸡要另加鹿 / 火鸡执照，熊要另加熊执照，候鸟要加 HIP（水禽再加两种印花）**。只来几天可以改买 3 天执照（非居民 $75）。非居民青少年：12 岁以下 $13、12–15 岁 $16（居民 12 岁以下免执照，非居民不免）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "3 天狩猎执照（Three-Day Trip License to Hunt）",
+        "nameEn": "Three-Day Trip License to Hunt",
+        "residentFee": 17,
+        "nonresidentFee": 75,
+        "noteZh": "居民 $17，**非居民 $75**：「Nonresident Three-Day Trip License to Hunt」——可以代替 1 年的狩猎执照（$136）。DWR 没写 3 天执照能不能省掉鹿 / 火鸡、熊执照，按「A bear license and/or a deer/turkey license is required in addition to a hunting license」理解照样要另买。持非居民 3 天执照在 WMA 打猎不用另买 Access Permit。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "DWR：Feral Hogs — Hunting FAQ（nuisance species，全年不限量，要狩猎执照）",
+        "url": "https://dwr.virginia.gov/wildlife/feral-hogs/hunting-faq/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DWR：General Information & Hunting Regulations（狩猎时间、周日、橙色 / 粉色衣物、nuisance species、喂食禁令、Earn a Buck）",
+        "url": "https://dwr.virginia.gov/hunting/regulations/general/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  }
+]
