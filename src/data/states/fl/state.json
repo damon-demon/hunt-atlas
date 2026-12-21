@@ -1,0 +1,1078 @@
+{
+  "code": "FL",
+  "nameZh": "佛罗里达州",
+  "nameEn": "Florida",
+  "agency": {
+    "name": "Florida Fish and Wildlife Conservation Commission (FWC)",
+    "url": "https://myfwc.com/"
+  },
+  "licenseYear": "2026-27（手册 2026 年 7 月 1 日–2027 年 6 月 30 日有效）",
+  "center": [
+    28.1,
+    -83.6
+  ],
+  "zoom": 6,
+  "mapNoteZh": "佛罗里达州共 7 个地图层，没有从 PDF 地图或图片描图。边界数据来源：佛罗里达州鱼类和野生动物保护委员会（Florida Fish and Wildlife Conservation Commission，FWC）的 GIS 数据——县界（67 个县，FWC 1:24,000 县界）、狩猎区（Hunting Zones A、B、C、D）和鹿管理单元（DMU A1—D2，FWC 狩猎和猎物管理处的图层；狩猎区由同一区的 DMU 合并而成）、FWC 五个大区，以及公共狩猎地（野生动物管理区 WMA、野生动物和环境区 WEA、公共小型猎物狩猎区、军事基地等，取自 FWC 的“Wildlife Management Areas Florida”图层和 FWC 2026 年 9 月的狩猎地图层 Hunt_Areas_2_FINAL，两者中面积更接近 2026—27 年规则手册所印英亩数的一个；Big Bend 的五个单元在 WMA 图层里海岸线过细，用狩猎地图层）。FWC 名单里的 8 个国家野生动物保护区（NWR）和名单外的 Chassahowitzka 保护区，画的是美国鱼类及野生动物管理局（USFWS）2026—2027 年狩猎单元图层里可以打猎的单元（每个保护区合并成一块，手册所印英亩数通常是整个保护区）。春季火鸡分区（State Road 70 以北 / 以南）按手册文字沿美国人口普查局 TIGER/Line 2025 公路里的 State Road 70 画出；SR 70 西端（Bradenton 的 US 41）以西和东端（Fort Pierce 的 US 1）以东手册没有说明，本图按正西、正东延到海岸（两段延长线在陆地上合计约 17 公里）。FWC 的网站不允许本站爬虫访问，所以 WMA 手册里的地图、配额许可和 CWD 管理区地图都没有用。狩猎区和 DMU 的季节、限额不适用于WMA，WMA 有各自的季节和规定。没有画：2026—27 年新设、还没有官方边界的 2 个 WMA（Catlett、Lochloosa Slough），没有官方边界的 3 处公共小型猎物狩猎区（C-44 STA、Green Heart of the Everglades、Lake Apopka North Shore），WMA 内部的分区（配额区、静猎区、禁猎区等）、短吻鳄管理单元（没有公开图层）、CWD 管理区（地图只在 FWC 网站上）。FWC 的县界包括近岸水域；FWC 的 DMU 图层不包括佛罗里达礁岛群（Keys，全年禁猎鹿），所以狩猎区、DMU 和春季火鸡分区也不包括。公共狩猎地之间、和保护区之间可能重叠。各边界只供规划参考，现场以标示为准；FWC 说明 WMA 数据只作一般参考，USFWS 说明狩猎单元图层只供参考，不是法律测量。为了加载快做了简化：只删减多余的点，相邻分区共用的边界简化后仍重合，边界最多偏离约 16 米；很小的岛和地块会被省略。",
+  "licenses": [
+    {
+      "id": "nonresident-annual-hunting",
+      "nameZh": "非居民年度狩猎执照（Nonresident Annual Hunting License）",
+      "nameEn": "Nonresident Annual Hunting License",
+      "residentFee": 17,
+      "nonresidentFee": 151.5,
+      "noteZh": "**非居民 $151.50**（居民年度狩猎执照 $17）。打 game（鹿、火鸡、山齿鹑、灰松鼠、兔、黑熊和候鸟）以及用枪、弓等打毛皮兽（短尾猫、水獭、浣熊、负鼠、郊狼、河狸、臭鼬）都要：「Required when taking or attempting to take game or furbearing animals (by methods other than trapping).」**2026-27 年起取消了 10 天非居民执照**：「No longer offered. Nonresidents must purchase the Nonresident Annual Hunting License ($151.50) to hunt in Florida」（2025 年 10 天版 $46.50，且不能打火鸡）。执照本身**不含**鹿、火鸡、水禽和季节许可（各自另买）。16 岁以下免执照和许可；私人土地经地主许可打野猪不用执照，打短嘴鸦也不用。手册没写年度执照从购买日起算还是按固定年度。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey",
+        "sambar-deer",
+        "black-bear",
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "snow-goose",
+        "rosss-goose",
+        "american-coot",
+        "mourning-dove",
+        "white-winged-dove",
+        "american-woodcock",
+        "wilsons-snipe",
+        "rails",
+        "gallinules",
+        "bobwhite-quail",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "bobcat",
+        "river-otter",
+        "raccoon",
+        "opossum",
+        "coyote",
+        "beaver",
+        "skunk"
+      ],
+      "required": true
+    },
+    {
+      "id": "deer-permit",
+      "nameZh": "鹿许可（Deer Permit）",
+      "nameEn": "Deer Permit",
+      "residentFee": 5,
+      "nonresidentFee": 5,
+      "noteZh": "**$5，居民和非居民同价**（居民另有 5 年 $25）：「Required, in addition to a hunting license, when taking or attempting to take deer.」**直接买，不抽签**，也没有实体标签——全州每天 2 头、每年 5 头（最多 2 头无角，DMU D2 3 头），打到后移动前先记录、24 小时内上报。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ]
+    },
+    {
+      "id": "archery-season-permit",
+      "nameZh": "弓猎季许可（Archery Season Permit）",
+      "nameEn": "Archery Season Permit",
+      "residentFee": 5,
+      "nonresidentFee": 5,
+      "noteZh": "**$5**：「Required, in addition to a hunting license, when hunting during archery season.」弓猎季只准用弓；在这个季节打鹿或火鸡要带上它（也要鹿或火鸡许可）。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey"
+      ],
+      "optional": true
+    },
+    {
+      "id": "crossbow-season-permit",
+      "nameZh": "弩季许可（Crossbow Season Permit）",
+      "nameEn": "Crossbow Season Permit",
+      "residentFee": 5,
+      "nonresidentFee": 5,
+      "noteZh": "**$5**：「Required, in addition to a hunting license, when hunting during crossbow season.」弩季可用弩、弓和气弓（airbow）。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey"
+      ],
+      "optional": true
+    },
+    {
+      "id": "muzzleloading-gun-season-permit",
+      "nameZh": "前装枪季许可（Muzzleloading Gun Season Permit）",
+      "nameEn": "Muzzleloading Gun Season Permit",
+      "residentFee": 5,
+      "nonresidentFee": 5,
+      "noteZh": "**$5**：「Required, in addition to a hunting license, when hunting during muzzleloading gun season.」前装枪季可用前装枪、弩、弓和气弓。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey"
+      ],
+      "optional": true
+    },
+    {
+      "id": "turkey-permit",
+      "nameZh": "火鸡许可（Turkey Permit；非居民 $125）",
+      "nameEn": "Turkey Permit (Nonresident Turkey Permit)",
+      "residentFee": 10,
+      "nonresidentFee": 125,
+      "noteZh": "**非居民 $125**（居民 $10），要先有非居民年度狩猎执照才能买：「Nonresident Turkey Permit (Nonresident Annual Hunting License required to purchase)」。「Required, in addition to a hunting license, when taking or attempting to take wild turkeys.」私人土地的秋季和春季火鸡**不抽签**；WMA 春季火鸡多数时段要限额许可（quota permit），**非居民最多占每次猎的 10%**。春季合计 2 只、秋季合计 2 只。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "wild-turkey"
+      ]
+    },
+    {
+      "id": "management-area-permit",
+      "nameZh": "管理区许可（Management Area Permit，进 WMA 打猎要）",
+      "nameEn": "Management Area Permit",
+      "residentFee": 26.5,
+      "nonresidentFee": 26.5,
+      "noteZh": "**$26.50 / 年，居民和非居民同价**（居民另有 5 年 $126.50）：「Required, in addition to a hunting license, when taking or attempting to take wildlife on wildlife management areas.」也是申请 WMA 限额许可的前提（FAC 68A-15.005：「in order to apply for a quota permit」要持有它）。**不用它的地方**：Eglin、Avon Park、Tyndall 三个军事基地，Apalachicola River WEA、Kissimmee River PUA、Kissimmee Chain of Lakes Area 和 Rolling Meadows Unit；特别机会猎也不用（FAC 68A-9.007：「A management area permit shall not be required for special-opportunity hunting or fishing.」）。只在私人土地打不需要。",
+      "group": "access",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey",
+        "wild-pig",
+        "sambar-deer",
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "snow-goose",
+        "rosss-goose",
+        "american-coot",
+        "mourning-dove",
+        "white-winged-dove",
+        "american-woodcock",
+        "wilsons-snipe",
+        "rails",
+        "gallinules",
+        "bobwhite-quail",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "bobcat",
+        "river-otter",
+        "raccoon",
+        "opossum",
+        "coyote",
+        "beaver",
+        "skunk",
+        "american-crow"
+      ],
+      "optional": true
+    },
+    {
+      "id": "wma-deer-dog-permit",
+      "nameZh": "WMA 带狗猎鹿许可（WMA Deer-Dog Permit，免费）",
+      "nameEn": "WMA Deer-Dog Permit",
+      "residentFee": 0,
+      "nonresidentFee": 0,
+      "noteZh": "**免费**：「Required, in addition to a hunting license, when taking or attempting to take deer with dogs (including deer-dog training) on wildlife management areas.」私人土地带狗猎鹿另要免费的全州带狗登记（statewide deer-dog registration），最晚在该区枪猎季最后一天前 30 天申请。",
+      "group": "other",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "migratory-bird-permit",
+      "nameZh": "候鸟许可（Migratory Bird Permit，免费）",
+      "nameEn": "Migratory Bird Permit",
+      "residentFee": 0,
+      "nonresidentFee": 0,
+      "noteZh": "**免费**，「valid Sept. 1 – March 31」：「Required, in addition to a hunting license, when taking or attempting to take ducks, geese, coots, common gallinules (moorhens), rails, snipes, woodcocks, mourning doves and white-winged doves.」打短嘴鸦不用。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "snow-goose",
+        "rosss-goose",
+        "american-coot",
+        "mourning-dove",
+        "white-winged-dove",
+        "american-woodcock",
+        "wilsons-snipe",
+        "rails",
+        "gallinules"
+      ]
+    },
+    {
+      "id": "florida-waterfowl-permit",
+      "nameZh": "佛州水禽许可（Florida Waterfowl Permit，州鸭票）",
+      "nameEn": "Florida Waterfowl Permit",
+      "residentFee": 5,
+      "nonresidentFee": 5,
+      "noteZh": "**$5**（居民另有 5 年 $25）：「Required, in addition to a hunting license and migratory bird permit, when taking or attempting to take ducks, geese and mergansers.」打骨顶、鸽、秧鸡、水鸡、沙锥、小丘鹬不用。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "snow-goose",
+        "rosss-goose"
+      ]
+    },
+    {
+      "id": "federal-duck-stamp",
+      "nameZh": "联邦候鸟印花（Federal Duck Stamp，16 岁以上）",
+      "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp (Federal Duck Stamp)",
+      "residentFee": 29,
+      "nonresidentFee": 29,
+      "noteZh": "**手册印的价格 $29.00**，「valid July 1 – June 30」（联邦印花本身的面值是 $25）。16 岁以上打野鸭、雁、秋沙鸭要，也可以用电子印花（E-Stamp）；16 岁以下免：「Children under age 16 (also exempt from federal duck stamps).」打骨顶、鸽、秧鸡、沙锥、小丘鹬不用。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "snow-goose",
+        "rosss-goose"
+      ]
+    },
+    {
+      "id": "furbearer-license",
+      "nameZh": "毛皮兽执照（Furbearer License，诱捕和卖皮）",
+      "nameEn": "Furbearer License",
+      "residentFee": 26.5,
+      "nonresidentFee": 26.5,
+      "noteZh": "**$26.50，居民和非居民同价**：「Required when taking or attempting to take furbearers (raccoons, beavers, bobcats, otters, opossums, coyotes, skunks, nutrias) using traps or snares and when selling the hides, pelts and meat of furbearers, whether taken by trap, snare or gun.」只用枪打、不卖皮的话不用它（要狩猎执照）。**2026 年 12 月 31 日起诱捕新规**：诱捕者要先完成培训、登记并上报。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "bobcat",
+        "river-otter",
+        "raccoon",
+        "opossum",
+        "coyote",
+        "beaver",
+        "skunk"
+      ],
+      "optional": true
+    },
+    {
+      "id": "quota-permit",
+      "nameZh": "WMA 限额许可（Quota Permit，积分抽签；手册没印申请费）",
+      "nameEn": "WMA Quota Permit (limited entry)",
+      "noteZh": "**手册和 FAC 都没印申请费**；要先有管理区许可才能报。Phase I：「selected by random drawing from the applications submitted during the Phase I application period based on the highest number of accumulated preference points」——积分高的先中。哪些 WMA 的哪些时段要限额许可写在各区页面，名额和申请期只在 FWC 网站（本站访问不了）。春季火鸡限额许可每次猎最多 10% 给非居民。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey",
+        "wild-pig",
+        "bobwhite-quail",
+        "mourning-dove"
+      ],
+      "optional": true
+    },
+    {
+      "id": "special-opportunity-application",
+      "nameZh": "特别机会猎申请费（Special-Opportunity，每份 $5，可多报）",
+      "nameEn": "Special-Opportunity Hunt Application Fee",
+      "residentFee": 5,
+      "nonresidentFee": 5,
+      "noteZh": "「there is a $5 non-refundable application fee that must be submitted with each individual application」——每份 $5、不退，**交几份都行**（每份多一次机会），每人每次猎最多中 1 张；没人能免这笔申请费。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey",
+        "wild-pig"
+      ],
+      "optional": true
+    },
+    {
+      "id": "special-opportunity-permit",
+      "nameZh": "特别机会猎许可（中签后付，$50—$175）",
+      "nameEn": "Special-Opportunity Hunt Permit",
+      "residentFee": 175,
+      "nonresidentFee": 175,
+      "noteZh": "中签后付：鹿 / 火鸡「$175 for 7 days」，Fort Drum WMA $50，Green Swamp WMA（West Unit）和 Lake Panasoffkee WMA $100；野猪「$50 per day」、山齿鹑「$100 per day」。居民和非居民同价；**非居民最多占每次猎的 10%**（至少 1 张）。持特别机会许可**不用管理区许可**。许可可以转让，但只能「from residents to residents, from nonresidents to residents, and from nonresidents to nonresidents only」（居民的不能转给非居民）。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey",
+        "wild-pig"
+      ],
+      "optional": true
+    },
+    {
+      "id": "recreational-use-permit",
+      "nameZh": "休闲使用许可（Recreational Use Permit：Grove Park $950、Gulf Hammock $715）",
+      "nameEn": "Recreational Use Permit (Grove Park / Gulf Hammock WMA)",
+      "noteZh": "Grove Park WMA（Alachua 县）每年 **$950**（2025 年 $1,040）、Gulf Hammock WMA（Levy 县）**$715**（2025 年 $610）：「Recreational use permits are designed to provide revenue to private landowners in the Wildlife Management Area (WMA) System.」含一张管理区许可，但只在许可上写的那块地有效；持有人自动参加该地的无角鹿许可抽签。手册没写怎么发放。",
+      "group": "access",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey",
+        "wild-pig"
+      ],
+      "optional": true
+    },
+    {
+      "id": "alligator-trapping-license",
+      "nameZh": "非居民短吻鳄诱捕执照（Alligator Trapping License，中签后自动收）",
+      "nameEn": "Alligator Trapping License (non-resident)",
+      "residentFee": 250,
+      "nonresidentFee": 1000,
+      "noteZh": "**非居民 $1,000**（居民 $250）：「Those awarded a permit will be automatically charged for an alligator trapping license and two hide validation tags.」只有中签才收；两个项目（全州收获项目和 Super Hunt）都中只要一张执照。手册列的必备项是「An alligator harvest permit, an alligator trapping license, and CITES hide validation tags」。「Handling fees may also apply.」",
+      "group": "license",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "american-alligator"
+      ]
+    },
+    {
+      "id": "cites-tag",
+      "nameZh": "CITES 鳄皮标签（每个 $10，每张许可 2 个）",
+      "nameEn": "CITES hide validation tag",
+      "residentFee": 10,
+      "nonresidentFee": 10,
+      "noteZh": "「CITES tag: $10 each」，每张收获许可配 2 个（每张许可可以打 2 条），中签时自动收；两个项目都中的人每张许可的标签分别付。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "american-alligator"
+      ]
+    },
+    {
+      "id": "alligator-super-hunt-application",
+      "nameZh": "短吻鳄 Super Hunt 申请费（每份 $5，可多报）",
+      "nameEn": "Alligator Super Hunt application fee",
+      "residentFee": 5,
+      "nonresidentFee": 5,
+      "noteZh": "「Applicants pay $5 for each application and can apply as many times during the application period as desired to increase their chances of being drawn.」全州收获项目的申请不收费（「There is no cost to apply」，但要留信用卡，每人只能交一份）。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "american-alligator"
+      ],
+      "optional": true
+    },
+    {
+      "id": "alligator-trapping-agent-license",
+      "nameZh": "短吻鳄诱捕助手执照（Alligator Trapping Agent License）",
+      "nameEn": "Alligator Trapping Agent License",
+      "residentFee": 50,
+      "nonresidentFee": 50,
+      "noteZh": "**$50**：「One alligator trapping agent license allows a person to assist permitted trappers in both the Statewide Alligator Harvest Program and the Alligator Super Hunt.」协助中签者（除了开船和打灯）的人都要诱捕执照或助手执照，而且只能在中签者在场时协助。",
+      "group": "other",
+      "stage": "buy",
+      "speciesIds": [
+        "american-alligator"
+      ],
+      "optional": true
+    },
+    {
+      "id": "bear-harvest-permit",
+      "nameZh": "非居民黑熊收获许可（Bear Harvest Permit，抽签后付）",
+      "nameEn": "Special-use Bear Harvest Permit (non-resident)",
+      "residentFee": 100,
+      "nonresidentFee": 300,
+      "noteZh": "FAC 68A-9.007：非居民 **$300**、居民 **$100**；「The application fee for a special-use Bear Harvest Permits is $5」（每份，可以多报）。抽签随机，**非居民最多占 10%**；中签后按发票期限付，许可不能转让；打熊还要狩猎执照。**2026 年的季节日期、熊收获区和许可数只在 FWC 网站公布，本站核对不了。**",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "black-bear"
+      ]
+    },
+    {
+      "id": "bear-application",
+      "nameZh": "黑熊抽签申请费（每份 $5，可多报）",
+      "nameEn": "Bear Harvest Permit application fee",
+      "residentFee": 5,
+      "nonresidentFee": 5,
+      "noteZh": "「Applicants may submit more than one application.」每份 $5、不退；年满 18 岁（申请年 10 月 1 日前）才能报。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "black-bear"
+      ],
+      "optional": true
+    }
+  ],
+  "feesNoteZh": "价格来自 FWC 2026–2027 Florida Hunting Regulations 的执照和许可表（eRegulations「Licenses & Permits」页同表，2026 年 9 月 28 日更新）；「All Sales Are Final」。**2026-27 年起非居民只能买年度狩猎执照 $151.50**（10 天执照取消了）。**非居民最低花费**：私人土地打鹿 = $151.50 + 鹿许可 **$5** = **$156.50**，弓猎 / 弩 / 前装枪季各加 $5 季节许可；火鸡 = $151.50 + 非居民火鸡许可 **$125** = **$276.50**；野鸭和雁 = $151.50 + 免费候鸟许可 + 州水禽许可 $5 + 联邦鸭票 $29（手册价）= **$185.50**；鸽、沙锥、小丘鹬、秧鸡 = $151.50 + 免费候鸟许可；山齿鹑、松鼠、兔、郊狼等 = 只要 $151.50；私人土地野猪不用执照。进 WMA 再加 **$26.50** 管理区许可（居民非居民同价）。抽签：WMA 限额许可没印申请费；特别机会猎每份 $5、中签付 $50–$175；黑熊每份 $5、中签非居民付 $300；短吻鳄全州项目免费申请（Super Hunt 每份 $5），中签自动收非居民诱捕执照 $1,000 + 2 个 CITES 标签 $20。居民对照：年度狩猎 $17，Sportsman's $80.50（含狩猎、淡水钓鱼和鹿、管理区、弓 / 弩 / 前装枪季、火鸡、水禽许可），Gold Sportsman's $100——组合执照只给居民。计算器会把狩猎执照算进去；季节许可、管理区许可和抽签费用是可选项。",
+  "pointSystem": {
+    "type": "hybrid",
+    "summaryZh": "佛州私人土地的鹿、火鸡、水禽和小型猎物**都直接买执照，不抽签**。WMA 的限额许可（quota permit）是**积分优先**的抽签：没中每年按类型 +1 分，连续 5 年不报清零，春季火鸡限额许可非居民最多 10%。特别机会猎、黑熊和短吻鳄 Super Hunt 是**纯随机、可以多交 $5 申请**的抽签（特别机会猎和黑熊非居民最多 10%）；短吻鳄全州项目每人一份免费申请。申请期和抽签人数只在 FWC 网站公布，本站访问不了，所以没有中签率。",
+    "headlineZh": "WMA 限额许可按积分抽（按类型累计，5 年不报清零）；特别机会猎、黑熊、短吻鳄 Super Hunt 每份 $5 可多报；非居民在春季火鸡限额、特别机会猎和黑熊最多占 10%；私人土地直接买执照。",
+    "explainZh": "**佛罗里达州私人土地的鹿、火鸡、野鸭、鸽和小型猎物都直接买执照，不抽签；抽签集中在 WMA（野生动物管理区）和几种特别项目上**\n- **WMA 限额许可（quota permit）有积分**：FAC 68A-15.005 规定 Phase I 按积分排序抽签——「selected by random drawing from the applications submitted during the Phase I application period based on the highest number of accumulated preference points」。没中的人（或只报积分的人）「shall receive one preference point annually for that specific quota hunt type」，积分按类型（枪猎、弓猎、前装枪、野猪、家庭、春季火鸡、青少年火鸡……）分别累计；组队按「the member of the group with the lowest number of preference points」排；「Applicants who fail to apply during the Phase I application period for five consecutive years will forfeit all preference points」。之后 Phase II 随机抽剩余名额、Phase III 先到先得、Phase IV 每周重发退回的许可。**非居民能报**，但「No more than ten percent of the spring turkey quota permits for each specific hunt will be issued to non-residents」。要先有管理区许可才能报；申请费、申请期和名额只在 FWC 网站。\n- **WMA 无角鹿许可**：在 Phase I 申请上勾选，中了限额许可的人再随机抽一轮；特别机会和休闲使用许可持有人自动参加。\n- **特别机会猎（special-opportunity）没有积分、可以多报**：「Hunters may submit as many applications as they want, but there is a $5 non-refundable application fee that must be submitted with each individual application.」随机抽签，中签后付 $50–$175，**每次猎最多 10% 给非居民**。2026-27 有 Fort Drum、Green Swamp West Unit、Lake Panasoffkee、Triple N Ranch 的秋季鹿 / 野猪猎和 Fisheating Creek East、Fort Drum、Green Swamp West Unit、Homosassa、Lake George Dexter/Mary Farm、Lake Panasoffkee、Triple N Ranch 的春季火鸡猎。\n- **短吻鳄**：「Random drawings are held to distribute all available alligator harvest permits.」全州收获项目每人一份免费申请（5 月起 4 个阶段，Phase 1 在 5 月头两周），Super Hunt 每份 $5 可以多报；没写居住限制，非居民中签自动收 $1,000 诱捕执照和 $20 标签。\n- **黑熊**：FAC 68A-12.012（2025 年 9 月生效）开了限额熊猎，随机抽签、每份 $5 可以多报、**非居民最多 10%**（许可 $300）；季节在 10 月 1 日–12 月 31 日之间每年定，「the Commission shall give notice of the annual season dates electronically at: https://www.MyFWC.com/Bear」——2026 年的日期、熊区和许可数本站核对不了。\n- **国家野生动物保护区**：Lake Woodruff、Merritt Island、St. Marks、Lower Suwannee、A.R.M. Loxahatchee、Florida Panther、St. Vincent 的许可由 FWC 代发；St. Vincent NWR 的水鹿猎是 200 张许可的抽签（USFWS 页面说每年 1,200–1,400 人报，没写年份）。\n\n**为什么没有数字**：FWC 官网（myfwc.com）的 robots.txt 禁止本站的抓取程序，限额猎申请表、申请期、抽签结果和收获统计只在那里公布，所以本站佛州的猎区**没有中签率、没有成功率**。本州的数据来自 FWC 官方 2026–2027 Florida Hunting Regulations（eRegulations 托管的网页版和 PDF）和佛罗里达州行政法规（Florida Administrative Code 第 68A 编）。",
+    "rows": [
+      {
+        "speciesZh": "WMA 限额许可（Quota Permits，积分制）",
+        "speciesIds": [
+          "whitetail-deer",
+          "wild-turkey",
+          "wild-pig",
+          "bobwhite-quail",
+          "mourning-dove"
+        ],
+        "choices": "每种限额猎类型 Phase I 只能交 1 份申请（报具体猎次，或只报积分）；网上（GoOutdoorsFlorida，本站不链接）或在执照代理、税务办公室交申请表；申请期「throughout the year」，日期只在 FWC 网站；手册和 FAC 都没印申请费；要先有管理区许可（$26.50）",
+        "firstRoundZh": "**积分优先**：「Quota permits for each hunt type shall be selected by random drawing from the applications submitted during the Phase I application period based on the highest number of accumulated preference points.」积分高的先中，同分随机；组队按组里积分最低的人排",
+        "splitZh": "Phase I 积分抽签 → Phase II 剩余名额随机抽 → Phase III 先到先得 → Phase IV 每周随机重发退回的许可；每种类型每季最多 5 张。12 种类型：general gun、archery、muzzleloading gun、wild hog、youth、family、spring turkey、track、airboat、mobility-impaired、quail、youth turkey；archery、muzzleloading gun、general gun、wild hog、mobility-impaired、spring turkey 可以带 1 名 guest（共用一份限额）",
+        "nonresidentZh": "能报；**春季火鸡限额许可每次猎最多 10% 给非居民**（不到 1 张时至少留 1 张）；其他类型没写居住限制",
+        "resetZh": "没中（或只报积分）每年 +1 分，按限额猎类型分别累计；**连续 5 年不在 Phase I 申请，该类型积分清零**；Phase I 中签后在猎前 10 天以上退回可以恢复积分"
+      },
+      {
+        "speciesZh": "WMA 无角鹿许可（Antlerless Deer Permits）",
+        "speciesIds": [
+          "whitetail-deer"
+        ],
+        "choices": "在 Phase I 限额申请上勾选该猎次的 antlerless deer 选项；特别机会和休闲使用许可的持有人自动参加",
+        "firstRoundZh": "中了限额许可的人里再随机抽一轮：「you will be included in an additional drawing for antlerless deer permits」",
+        "splitZh": "只有部分 WMA 有；每张许可 1 头无角鹿，只在许可写的猎次有效，可以转让，9 月寄出",
+        "nonresidentZh": "没写居住限制",
+        "resetZh": "没有积分"
+      },
+      {
+        "speciesZh": "特别机会猎（Special-Opportunity Hunts）",
+        "speciesIds": [
+          "whitetail-deer",
+          "wild-turkey",
+          "wild-pig"
+        ],
+        "choices": "每份申请 $5（不退），**交几份都行**，每份多一次机会；每人每次猎最多 1 张；中签后付 $50–$175；申请期只在 FWC 网站",
+        "firstRoundZh": "纯随机：「shall be issued by a random drawing from applications submitted during the application period」",
+        "splitZh": "秋季：Fort Drum（7 天枪猎 1 次，20 人，$50）、Green Swamp West Unit（弓猎 2 次 + 枪猎 3 次，4 天，54 人，$100）、Lake Panasoffkee（弓猎 8 次，4 天，20 人，$100）、Triple N Ranch（7 天枪猎 2 次 + 4 天前装枪 1 次，15 人，$175）；春季火鸡：Fisheating Creek East（2 次，10 人，$175）、Fort Drum（3 次，5 人，$50）、Green Swamp West Unit（3 个单元各 8 人、每单元 5 次，$100）、Homosassa（2 次，5 人，$175）、Lake George Dexter/Mary Farm（3 个分区各 4 人、每区 3 次，$175）、Lake Panasoffkee（3 次，10 人，$100）、Triple N Ranch（3 次，10 人，$175）",
+        "nonresidentZh": "**每次猎最多 10% 给非居民**（至少 1 张）：20 人的猎次最多 2 个非居民，10 人以下最多 1 个；不用管理区许可",
+        "resetZh": "没有积分"
+      },
+      {
+        "speciesZh": "水禽 / 沙锥许可区和 FWC 代发的国家野生动物保护区许可",
+        "speciesIds": [
+          "ducks",
+          "geese",
+          "american-coot",
+          "wilsons-snipe",
+          "whitetail-deer",
+          "wild-turkey",
+          "sambar-deer"
+        ],
+        "choices": "水禽许可（早季和常规季）：T.M. Goodwin / Broadmoor Marsh Unit、Ocklawaha Prairie、Guana River、STA、A-1 FEB；沙锥许可：Goodwin/Broadmoor、Ocklawaha Prairie；Merritt Island NWR 常规季水禽许可 $27.50",
+        "firstRoundZh": "手册没写水禽许可怎么分配（列在「Limited entry/quota permits」下）；St. Vincent NWR 水鹿：「The 200 permits for this hunt are issued through a lottery that attracts between 1200 and 1400 applicants.」（USFWS 页面，没写年份）",
+        "splitZh": "「These are U.S. Fish and Wildlife Service hunt permits issued by FWC」：Lake Woodruff、Merritt Island、St. Marks、Lower Suwannee、A.R.M. Loxahatchee、Florida Panther、St. Vincent Island；St. Vincent 白尾鹿弓猎和原始武器猎「issued to the first 250 applicants with a $35 fee」（先到先得）",
+        "nonresidentZh": "没写居住限制",
+        "resetZh": "没写积分"
+      },
+      {
+        "speciesZh": "短吻鳄收获许可（全州项目 / Super Hunt）",
+        "speciesIds": [
+          "american-alligator"
+        ],
+        "choices": "全州收获项目：5 月起分 4 个阶段，Phase 1 在 5 月头两周，「Applicants can only submit one application」，不收申请费（要留信用卡）；Super Hunt：5 月起 30 天，每份 $5、可以多报；两个项目都能中",
+        "firstRoundZh": "「Random drawings are held to distribute all available alligator harvest permits.」没有积分",
+        "splitZh": "全州项目每张许可 2 条，限一个短吻鳄管理单元和一个收获期（8 月 15 日–11 月 1 日内）；Super Hunt 每张 2 条，任何合法可进入的管理单元，8 月 15 日–12 月 31 日；管理单元和名额手册没印",
+        "nonresidentZh": "**能报**（没写居住限制）；中签自动收非居民诱捕执照 **$1,000** + 2 个 CITES 标签 $20；要年满 18 岁（当年 8 月 15 日前）",
+        "resetZh": "没有积分"
+      },
+      {
+        "speciesZh": "黑熊收获许可（2025 年新设的限额猎）",
+        "speciesIds": [
+          "black-bear"
+        ],
+        "choices": "网上申请，每份 $5、可以多报（申请时间在 FWC 网站公布，本站访问不了）",
+        "firstRoundZh": "纯随机：「Applicants will be chosen for a Bear Harvest Permit for a specific Bear Harvest Zone by random drawing.」",
+        "splitZh": "每人最多 1 张、1 头熊；熊收获区只设在熊数量超过 200 头的熊管理单元；季节在 10 月 1 日–12 月 31 日之间每年定（2026 年的日期和许可数只在 FWC 网站）；2027 年 7 月 1 日起可以带狗打",
+        "nonresidentZh": "**最多 10% 给非居民**；非居民许可 $300（居民 $100），还要狩猎执照；年满 18 岁",
+        "resetZh": "没有积分"
+      }
+    ],
+    "keyPointsZh": [
+      "**私人土地不用抽签**：非居民年度狩猎执照 **$151.50**（10 天执照 2026 年取消了）+ 鹿许可 **$5** 或非居民火鸡许可 **$125**；弓猎 / 弩 / 前装枪季各加 $5。",
+      "**WMA 先买管理区许可（$26.50）**：很多 WMA 的鹿和火鸡时段要限额许可，按积分排序抽；春季火鸡限额许可非居民最多 10%。WMA 的季节和规定只在各 WMA 手册（FWC 网站，本站访问不了）。",
+      "**特别机会猎和短吻鳄 Super Hunt 可以多报**（每份 $5）；短吻鳄中签非居民要付 $1,000 诱捕执照。",
+      "**2026-27 黑熊猎是限额抽签**（非居民最多 10%、许可 $300），但季节日期和许可数只在 FWC 网站，本站没有熊猎区。",
+      "**现在（2026 年 12 月下旬）能做的**：A 区鹿枪猎到 1 月 3 日、C 区到 1 月 24 日、B 区和 D 区到 2 月 21 日；秋季火鸡 B 区到 1 月 31 日、D 区到 1 月 17 日；野鸭、哀鸽到 1 月 31 日；山齿鹑到 3 月 7 日；短吻鳄 Super Hunt 到 12 月 31 日。"
+    ]
+  },
+  "deadlines": [
+    {
+      "id": "fl-2026-alligator-super-hunt-close",
+      "titleZh": "短吻鳄 Super Hunt 季节结束（2026 年）",
+      "date": "2026-12-31",
+      "speciesIds": [
+        "american-alligator"
+      ],
+      "noteZh": "「The Alligator Super Hunt runs from Aug. 15–Dec. 31.」每张许可 2 条，可在任何合法可进入的短吻鳄管理单元打；全州收获项目（8 月 15 日–11 月 1 日）已结束。2027 年的申请 5 月开始（全州项目 Phase 1 在 5 月头两周，Super Hunt 5 月起 30 天；手册没印具体日期）。",
+      "url": "https://www.eregulations.com/florida/hunting/alligator-hunting-adventure"
+    },
+    {
+      "id": "fl-2026-trapping-rules-effective",
+      "titleZh": "诱捕新规生效（培训、登记、上报）",
+      "date": "2026-12-31",
+      "speciesIds": [
+        "bobcat",
+        "river-otter",
+        "raccoon",
+        "opossum",
+        "coyote",
+        "beaver",
+        "skunk"
+      ],
+      "noteZh": "「New for 2026: trappers must complete training, register and report, effective Dec. 31, 2026.」新规还改了允许的陷阱种类、规格、检查时间和放置位置，细节在 FWC 网站（本站访问不了）。用陷阱或套索捕毛皮兽要毛皮兽执照（$26.50）。",
+      "url": "https://www.eregulations.com/florida/hunting/furbearer-regulations"
+    },
+    {
+      "id": "fl-2027-zone-a-deer-gun-close",
+      "titleZh": "A 区鹿枪猎季和秋季火鸡季结束；C 区秋季火鸡、B 区无角鹿枪猎段结束",
+      "date": "2027-01-03",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey"
+      ],
+      "noteZh": "A 区枪猎「Sept. 19–Oct. 18, Nov. 21–Jan. 3」、秋季火鸡「Oct. 5–18, Nov. 21–Jan. 3」；C 区秋季火鸡 11 月 7 日–1 月 3 日；B 区枪猎季里的无角鹿段「Dec. 26–Jan. 3」（之后 B 区到 2 月 21 日只准有角鹿）。季节不适用于 WMA。",
+      "url": "https://www.eregulations.com/florida/hunting/deer-seasons-bag-limits"
+    },
+    {
+      "id": "fl-2027-zone-d-fall-turkey-close",
+      "titleZh": "D 区秋季火鸡季结束",
+      "date": "2027-01-17",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "「Fall turkey season: Nov. 26–29, Dec. 12–Jan. 17」，只准打公火鸡和有胡须的火鸡，秋季合计 2 只。",
+      "url": "https://www.eregulations.com/florida/hunting/turkey-seasons-bag-limits"
+    },
+    {
+      "id": "fl-2027-zone-c-deer-gun-close",
+      "titleZh": "C 区鹿枪猎季结束",
+      "date": "2027-01-24",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "「General gun season: Nov. 7–Jan. 24」。C 区无角鹿只在私人土地的指定日（多数 DMU 9 月 19 日–11 月 6 日、11 月 21–29 日，C5 到 12 月 6 日）。",
+      "url": "https://www.eregulations.com/florida/hunting/deer-seasons-bag-limits"
+    },
+    {
+      "id": "fl-2027-canada-goose-close",
+      "titleZh": "加拿大雁第三段结束",
+      "date": "2027-01-30",
+      "speciesIds": [
+        "geese"
+      ],
+      "noteZh": "「Dec. 1–Jan. 30」，每天 5 只、持有 15 只；要州水禽许可和联邦鸭票。",
+      "url": "https://www.eregulations.com/florida/hunting/migratory-bird-hunting-regulations"
+    },
+    {
+      "id": "fl-2027-duck-close",
+      "titleZh": "野鸭、骨顶、秋沙鸭、白雁、哀鸽第三段和小丘鹬季结束；B 区秋季火鸡季结束",
+      "date": "2027-01-31",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "snow-goose",
+        "rosss-goose",
+        "american-coot",
+        "mourning-dove",
+        "white-winged-dove",
+        "american-woodcock",
+        "wild-turkey"
+      ],
+      "noteZh": "野鸭常规季「Nov. 21–29」「Dec. 12–Jan. 31」（斑背潜鸭 1 月 12–31 日每天 2 只）；骨顶、秋沙鸭、白雁同期；哀鸽和白翅哀鸽「Dec. 19–Jan. 31」；小丘鹬「Dec. 18–Jan. 31」；B 区秋季火鸡「Dec. 5–Jan. 31」。之后还有 2 月 6–7 日退伍军人和现役军人日、2 月 13 日青少年水禽日。",
+      "url": "https://www.eregulations.com/florida/hunting/migratory-bird-hunting-regulations"
+    },
+    {
+      "id": "fl-2027-veterans-military-waterfowl-days",
+      "titleZh": "退伍军人和现役军人水禽日",
+      "date": "2027-02-06",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "snow-goose",
+        "rosss-goose",
+        "american-coot",
+        "gallinules"
+      ],
+      "noteZh": "「Veterans and Military Waterfowl Hunting Days Feb. 6-7」：只限退伍军人和现役军人（含国民警卫队和预备役）打野鸭、白雁、加拿大雁、秋沙鸭、骨顶和水鸡，限额同常规季。",
+      "url": "https://www.eregulations.com/florida/hunting/migratory-bird-hunting-regulations"
+    },
+    {
+      "id": "fl-2027-falconry-waterfowl-open",
+      "titleZh": "驯鹰延长季：野鸭、白雁、骨顶、秋沙鸭开始",
+      "date": "2027-02-08",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "snow-goose",
+        "rosss-goose",
+        "american-coot"
+      ],
+      "noteZh": "驯鹰延长季「Feb. 8–March 8」（2026 年改的日期）；驯鹰打候鸟每天合计 3 只、持有 9 只。",
+      "url": "https://www.eregulations.com/florida/hunting/furbearer-regulations"
+    },
+    {
+      "id": "fl-2027-youth-waterfowl-day",
+      "titleZh": "青少年水禽日（15 岁及以下）",
+      "date": "2027-02-13",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "snow-goose",
+        "rosss-goose",
+        "american-coot",
+        "gallinules"
+      ],
+      "noteZh": "「Saturday, Feb. 13, two weeks after the season ends」：只准 15 岁及以下青少年打，由不打猎的 18 岁以上成人监督；Ocklawaha Prairie、Emeralda Marsh、Guana River、Fellsmere Area 1、Orange Creek、Pine Meadows、多数 STA、A-1 FEB、T.M. Goodwin 和 Lake Apopka North Shore 有青少年水禽猎，不要限额许可。",
+      "url": "https://www.eregulations.com/florida/hunting/youth-family-hunting-opportunities"
+    },
+    {
+      "id": "fl-2027-snipe-close",
+      "titleZh": "威氏沙锥季结束",
+      "date": "2027-02-15",
+      "speciesIds": [
+        "wilsons-snipe"
+      ],
+      "noteZh": "「Nov. 1–Feb. 15」，每天 8 只、持有 24 只；要候鸟许可。",
+      "url": "https://www.eregulations.com/florida/hunting/migratory-bird-hunting-regulations"
+    },
+    {
+      "id": "fl-2027-crow-close",
+      "titleZh": "短嘴鸦第二段结束",
+      "date": "2027-02-18",
+      "speciesIds": [
+        "american-crow"
+      ],
+      "noteZh": "「Nov. 11–Feb. 18」，不限量；「No hunting license or permit is required.」射猎到日落后半小时。",
+      "url": "https://www.eregulations.com/florida/hunting/migratory-bird-hunting-regulations"
+    },
+    {
+      "id": "fl-2027-zone-b-d-deer-gun-close",
+      "titleZh": "B 区和 D 区鹿枪猎季结束",
+      "date": "2027-02-21",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "B 区「General gun season: Dec. 5–Feb. 21」；D 区「Nov. 26–29, Dec. 12–Feb. 21」。D 区之后还有 2 月 22–28 日前装枪段。",
+      "url": "https://www.eregulations.com/florida/hunting/deer-seasons-bag-limits"
+    },
+    {
+      "id": "fl-2027-zone-d-muzzleloading-open",
+      "titleZh": "D 区晚段前装枪季开始（2 月 22–28 日）",
+      "date": "2027-02-22",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "「Muzzleloading gun season: Dec. 5–11, Feb. 22–28」；只准用前装枪、弩、弓和气弓，要前装枪季许可（$5）；DMU D1 和 D2 私人土地整个鹿季（10 月 24 日–2 月 28 日）都能打无角鹿。",
+      "url": "https://www.eregulations.com/florida/hunting/deer-seasons-bag-limits"
+    },
+    {
+      "id": "fl-2027-south-youth-turkey-open",
+      "titleZh": "SR 70 以南青少年春季火鸡猎开始",
+      "date": "2027-02-26",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "「Youth turkey hunt: Feb. 26–March 1」：15 岁及以下可以打，18 岁以上成人监督；持狩猎执照和火鸡许可的成人可以叫鸡，但不能开枪。",
+      "url": "https://www.eregulations.com/florida/hunting/turkey-seasons-bag-limits"
+    },
+    {
+      "id": "fl-2027-otter-bobcat-trapping-close",
+      "titleZh": "水獭狩猎和诱捕、短尾猫诱捕结束",
+      "date": "2027-03-01",
+      "speciesIds": [
+        "river-otter",
+        "bobcat"
+      ],
+      "noteZh": "水獭「Statewide Dec. 1–March 1」；「Bobcat and otter may be trapped statewide Dec. 1–March 1.」短尾猫狩猎到 3 月 31 日。",
+      "url": "https://www.eregulations.com/florida/hunting/furbearer-regulations"
+    },
+    {
+      "id": "fl-2027-south-spring-turkey-open",
+      "titleZh": "SR 70 以南春季火鸡季开始",
+      "date": "2027-03-06",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "「Spring turkey season: March 6–April 11」，每天 2 只、春季合计 2 只；私人土地不用抽签，非居民要狩猎执照 $151.50 + 火鸡许可 $125。WMA 的春季火鸡多数要限额许可。",
+      "url": "https://www.eregulations.com/florida/hunting/turkey-seasons-bag-limits"
+    },
+    {
+      "id": "fl-2027-quail-close",
+      "titleZh": "山齿鹑季结束",
+      "date": "2027-03-07",
+      "speciesIds": [
+        "bobwhite-quail"
+      ],
+      "noteZh": "「Statewide Nov. 14–March 7」，每天 12 只、持有 24 只。",
+      "url": "https://www.eregulations.com/florida/hunting/other-wildlife-seasons"
+    },
+    {
+      "id": "fl-2027-north-youth-turkey-open",
+      "titleZh": "SR 70 以北青少年春季火鸡猎开始",
+      "date": "2027-03-12",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "「Youth turkey hunt: March 12–15」；很多 WMA 在春季开季前的周末有青少年火鸡猎（要限额许可的看 WMA 规定）。",
+      "url": "https://www.eregulations.com/florida/hunting/turkey-seasons-bag-limits"
+    },
+    {
+      "id": "fl-2027-north-spring-turkey-open",
+      "titleZh": "SR 70 以北春季火鸡季开始",
+      "date": "2027-03-20",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "「Spring turkey season: March 20–April 25」，每天 2 只、春季合计 2 只。",
+      "url": "https://www.eregulations.com/florida/hunting/turkey-seasons-bag-limits"
+    },
+    {
+      "id": "fl-2027-bobcat-close",
+      "titleZh": "短尾猫狩猎季结束；候鸟许可到期",
+      "date": "2027-03-31",
+      "speciesIds": [
+        "bobcat"
+      ],
+      "noteZh": "短尾猫「Statewide Dec. 1–March 31」，不限量（诱捕 3 月 1 日已结束）。候鸟许可「valid Sept. 1 – March 31」，也在这天到期。",
+      "url": "https://www.eregulations.com/florida/hunting/other-wildlife-seasons"
+    },
+    {
+      "id": "fl-2027-south-spring-turkey-close",
+      "titleZh": "SR 70 以南春季火鸡季结束",
+      "date": "2027-04-11",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "3 月 6 日–4 月 11 日段最后一天。",
+      "url": "https://www.eregulations.com/florida/hunting/turkey-seasons-bag-limits"
+    },
+    {
+      "id": "fl-2027-north-spring-turkey-close",
+      "titleZh": "SR 70 以北春季火鸡季结束",
+      "date": "2027-04-25",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "3 月 20 日–4 月 25 日段最后一天。",
+      "url": "https://www.eregulations.com/florida/hunting/turkey-seasons-bag-limits"
+    }
+  ],
+  "rules": [
+    {
+      "id": "fl-data-sources",
+      "titleZh": "本站佛州数据从哪来：FWC 官网本站访问不了",
+      "essential": true,
+      "summaryZh": "佛州的季节、限额、执照价格和抽签规则来自 FWC 官方 2026–2027 狩猎规则手册（eRegulations 托管）和佛罗里达州行政法规（FAC 第 68A 编）。FWC 官网 myfwc.com 禁止本站的抓取程序，所以 WMA 手册、限额猎名额和申请期、抽签结果、收获统计、CWD 区地图和黑熊季节本站都拿不到：**没有中签率、没有成功率、没有单独的 WMA 猎区**。",
+      "bodyZh": "- **用了什么**：FWC「2026–2027 Florida Hunting Regulations」手册（「This publication is valid from July 1, 2026 through June 30, 2027」）的网页版（eRegulations，2026 年 5 月 26 日 / 9 月 28 日更新）和 PDF；佛罗里达州行政法规（www.flrules.org）的限额许可、特别许可费、黑熊、短吻鳄、爬行和两栖动物、非本土物种规则；USFWS St. Vincent 国家野生动物保护区的狩猎页面。\n- **没用什么**：myfwc.com 的 robots.txt 禁止本站的抓取程序，所以手册里「available only on the FWC WMA brochures page」的 WMA 手册、「Limited Entry/Quota Hunts」的申请表和申请期、限额猎和短吻鳄的抽签结果、鹿和火鸡的收获报告、CWD 管理区地图、黑熊季节和熊收获区、诱捕新规细则、入侵爬行动物的执行令（Executive Order）都没核对。Go Outdoors Florida（执照和申请系统）本站不访问。\n- **所以**：佛州每个物种只给全州季节、限额和价格；WMA 只能在 FWC 的 WMA 手册里查（「Seasons, dates and bag limits do not apply to wildlife management areas」）。黑熊手册也不管：「Information regarding bear management is not contained in this handbook.」\n- 有问题打 FWC 执照热线 888-HUNT-FLORIDA（486-8356），或候鸟问题打 (850) 488-5878。",
+      "url": "https://www.eregulations.com/florida/hunting/introduction"
+    },
+    {
+      "id": "fl-nonresident-licenses",
+      "titleZh": "非居民执照：只有年度执照 $151.50，许可另买",
+      "essential": true,
+      "summaryZh": "2026-27 年起非居民只能买年度狩猎执照（$151.50），10 天执照取消了。打鹿加 $5 鹿许可，打火鸡加 $125 非居民火鸡许可，打水禽加免费候鸟许可 + $5 州水禽许可 + 联邦鸭票；进 WMA 加 $26.50 管理区许可。16 岁以下全免。所有购买不退。",
+      "bodyZh": "- **居民定义**：「a resident is defined as any person who has declared Florida as his or her only state of residence as evidenced by a valid Florida driver license or identification card with a Florida address」；驻佛州的现役军人和家属算居民。加州居民按非居民买。\n- **非居民年度狩猎执照 $151.50**：打 game 和用枪弓打毛皮兽都要。「Nonresident 10-Day Hunting License」：「No longer offered.」手册没写年度执照从买的那天算一年还是按固定年度。\n- **另买的许可**（居民非居民同价，除了火鸡）：鹿许可 $5、弓猎 / 弩 / 前装枪季许可各 $5、非居民火鸡许可 $125（居民 $10）、管理区许可 $26.50、免费候鸟许可（9 月 1 日–3 月 31 日）、佛州水禽许可 $5、联邦鸭票（手册价 $29.00）、毛皮兽执照 $26.50（诱捕或卖皮才要）。组合执照（Sportsman's、Gold）只给居民。\n- **怎么买**：「Most recreational hunting and fishing licenses and permits, including reprints, are available through the Go Outdoors Florida licensing portal, at tax collectors’ offices, license agents, or by calling toll-free 888-HUNT-FLORIDA (486-8356).」「All license and permit sales are final.」\n- **免执照和许可**：16 岁以下（「also exempt from federal duck stamps」）；其他豁免（65 岁以上、在本县自家宅地等）只给居民。\n- **WMA 上还可能要**：「additional permits or tags may be required for all or parts of a season when hunting on a wildlife management area」——看各 WMA 手册。",
+      "url": "https://www.eregulations.com/florida/hunting/licenses-permits"
+    },
+    {
+      "id": "fl-hunter-safety",
+      "titleZh": "猎人安全教育：1975 年 6 月 1 日以后出生要有",
+      "essential": true,
+      "summaryZh": "1975 年 6 月 1 日或以后出生的人买执照独立打猎前要完成猎人安全课程；16 岁以上没上过课的可以申请延期（deferral），但只能在 21 岁以上持照成人监督下打。16 岁以下要成人监督。",
+      "bodyZh": "- 「Anyone born on or after June 1, 1975 must complete a hunter safety course before purchasing a hunting license enabling them to hunt without supervision.」\n- **延期**：16 岁以上、没上过课的人买执照时勾选 deferral，可以在「an adult, 21 years」以上、持照（或免照）的人监督下打；延期不能代替课程。\n- 16 岁以下「may hunt with adult supervision without having to take a hunter safety course」；16 岁以下用枪或气枪要父母或经父母同意的成人监督。\n- 手册**没写**是否承认外州的猎人教育证书；加州的猎人教育证书在佛州是否有效，买执照前向 FWC（888-HUNT-FLORIDA）确认。",
+      "url": "https://www.eregulations.com/florida/hunting/general-information"
+    },
+    {
+      "id": "fl-hunter-orange",
+      "titleZh": "荧光橙：公共土地打鹿时 500 平方英寸",
+      "essential": true,
+      "summaryZh": "在公共土地打鹿（或陪同打鹿）时，每人腰部以上外衣要有至少 500 平方英寸的荧光橙（可以含帽子）；只用弓的弓猎季和私人土地不要求。",
+      "bodyZh": "- 「It is unlawful to hunt deer or to accompany another person hunting deer on public lands unless each person is wearing a minimum of 500 square inches of daylight fluorescent orange material as an outer garment worn above the waistline and can include a head covering.」\n- 「This rule does not apply during an archery-only season, or when hunting on private lands at any time.」弩季和前装枪季在公共土地仍然要穿。\n- 各 WMA 可能另有规定（例如打野猪、小型猎物），看 WMA 手册。",
+      "url": "https://www.eregulations.com/florida/hunting/general-information"
+    },
+    {
+      "id": "fl-harvest-reporting",
+      "titleZh": "收获上报：鹿和火鸡先记录、24 小时内上报",
+      "essential": true,
+      "summaryZh": "打到鹿或火鸡后，移动前先记录（harvest log），24 小时内、在最终处理或交给别人之前，用 Go Outdoors Florida、Fish|Hunt FL App 或 888-HUNT-FLORIDA 上报，拿到确认号才算完成。短吻鳄和黑熊也是 24 小时内上报。",
+      "bodyZh": "- 「After harvesting a deer or wild turkey and prior to moving it from the point of harvest, all hunters must log their harvest.」「All hunters must report their harvest to the FWC’s harvest reporting system within 24 hours of harvest and prior to final processing」。上报要 FWC Customer ID（在 Go Outdoors Florida 建账户得到）；「Reporting is not complete until a confirmation number is given and recorded」。\n- **分割**：鹿和火鸡可以在野外或营地分割，但「The skull plate with any attached antler (if applicable) shall remain with all deer taken within the state」；持有人要能提供猎人全名和 Customer ID 或确认号。\n- **非本土鹿**（如水鹿以外的散养外来鹿）：「are not subject to antler regulations, bag or possession limits, and harvest reporting requirements」。\n- **短吻鳄**：「Within 24 hours of taking each alligator, and prior to the transfer of the carcass to another person」上报（FAC 68A-25.042）。**黑熊**：移动前挂锁标签，「Reporting must occur within 24 hours of harvest」（FAC 68A-12.012）。\n- **候鸟**：交给别人处理或存放时要挂写明地址、数量、种类和日期的签名标签；运输时要留头或一只完整的翅膀（鸽除外）。",
+      "url": "https://www.eregulations.com/florida/hunting/general-information"
+    },
+    {
+      "id": "fl-cwd",
+      "titleZh": "CWD（鹿慢性消耗病）：外州鹿尸不准带进佛州",
+      "essential": true,
+      "summaryZh": "佛州 2023 年 6 月发现 CWD。不准把佛州以外来的整只鹿科动物尸体或特定部位带进佛州；CWD 管理区的鹿尸也不准运出管理区；管理区内鹿季以外不准喂鹿。管理区地图只在 FWC 网站。",
+      "bodyZh": "- 「CWD was detected in Florida in June 2023.」看到生病、异常消瘦或不明原因死亡的鹿打 CWD 热线 866-CWD-WATCH (866) 293-9282。\n- **进口**：「It is illegal to bring into Florida or possess whole carcasses or certain carcass parts of any species of the family Cervidae (deer, elk, moose, caribou) originating from anywhere outside of Florida.」\n- **出口**：「The export of whole carcasses or certain carcass parts originating from the CWD Management Zone is also prohibited.」允许运出的部位清单在 FWC 网站（本站访问不了）。\n- **喂食**：「feeding deer within the CWD Management Zone outside of the deer season is prohibited」。\n- 检测为 CWD 阳性的鹿不计入限额。带鹿肉回加州按加州 CDFW 的鹿科动物进口规定处理。",
+      "url": "https://www.eregulations.com/florida/hunting/general-information"
+    },
+    {
+      "id": "fl-wma",
+      "titleZh": "WMA 和其他公共土地：先买管理区许可，规定看 WMA 手册",
+      "essential": true,
+      "summaryZh": "佛州 WMA 系统有约 190 处公共狩猎地（手册的五个分区页列了 192 处），打猎要管理区许可（$26.50），很多地方的部分时段还要限额许可；季节、限额和规定都在各 WMA 手册，只在 FWC 网站。三个军事基地、Apalachicola River WEA 等不用管理区许可但有自己的许可。",
+      "bodyZh": "- **许可**：「To hunt on wildlife management areas (WMAs), you must possess a management area permit and a hunting license, unless exempt」。不用管理区许可的地方：Eglin、Avon Park、Tyndall 军事基地，Apalachicola River WEA，Kissimmee River PUA，Kissimmee Chain of Lakes Area 和 Rolling Meadows Unit。\n- **规定**：「Only general wildlife management area (WMA) regulations are covered in this booklet.」各 WMA 的季节、限额许可时段、武器和狗的规定都在 WMA 手册，「These brochures are available only on the FWC WMA brochures page」——本站访问不了，所以**本站没有单独的 WMA 猎区**；地图上的 WMA 边界只用来找位置。\n- **2026-27 新变化**：新开 Catlett（Clay 县 1,563 英亩）、Creek Ranch（Polk 县 1,342 英亩）、Lochloosa Slough（Alachua 县 5,247 英亩）三个 WMA；北佛州 24 个 WMA 的弓猎和前装枪季允许用弩和气弓。\n- **军事基地**：Eglin（Jackson Guard，(850) 882-4164）、Avon Park Air Force Range（(863) 452-4254）、Tyndall AFB（(850) 527-2009）对公众开放；Eglin 和 Tyndall 所有狩猎都要基地的 landowner permit；Camp Blanding 所有猎人和访客都要基地新发的进入许可（在 isportsman 系统，本站不访问）。\n- **国家野生动物保护区**：Chassahowitzka、Florida Panther 和 Ten Thousand Islands、A.R.M. Loxahatchee、Lower Suwannee、Lake Woodruff、Merritt Island（只限水禽）、St. Marks、St. Vincent 开放打猎，「These are U.S. Fish and Wildlife Service hunt permits issued by FWC」。\n- 只开放小型猎物的公共狩猎地可以打野猪和灰松鼠、山齿鹑、兔、候鸟。",
+      "url": "https://www.eregulations.com/florida/hunting/public-hunting"
+    },
+    {
+      "id": "fl-quota-draws",
+      "titleZh": "WMA 限额许可：积分优先的抽签",
+      "essential": false,
+      "summaryZh": "很多 WMA 的鹿、火鸡、野猪、山齿鹑和鸽猎段要限额许可（quota permit）。Phase I 按积分高低抽（没中每年 +1 分，按限额猎类型分开累计，连续 5 年不报清零），之后 Phase II 随机、Phase III 先到先得、Phase IV 每周重发退回的许可。春季火鸡限额许可非居民最多 10%。",
+      "bodyZh": "- **Phase I**：「Quota permits for each hunt type shall be selected by random drawing from the applications submitted during the Phase I application period based on the highest number of accumulated preference points.」每种限额猎类型只能交 1 份申请；可以组队（「The ranking of a group application shall be based on the member of the group with the lowest number of preference points.」）。\n- **积分**：没中的人和只报积分的人「shall receive one preference point annually for that specific quota hunt type」；「Applicants who fail to apply during the Phase I application period for five consecutive years will forfeit all preference points for that quota hunt type.」Phase I 中签后在第一个猎日前 10 天以上退回，可以恢复积分。\n- **之后**：Phase II 随机抽剩余名额；Phase III 先到先得；Phase IV 每周随机重发退回的许可。「Applicants shall be limited to five (5) quota permits per quota hunt type per annual hunting season」。\n- **限额猎类型**：general gun、archery、muzzleloading gun、wild hog、youth、family、spring turkey、track vehicle、airboat、mobility-impaired、quail、youth turkey（还有鸽场）。archery、muzzleloading gun、general gun、wild hog、mobility-impaired 和 spring turkey 限额许可的持有人可以带 1 名 guest，两人共用一份限额。\n- **非居民**：「No more than ten percent of the spring turkey quota permits for each specific hunt will be issued to non-residents」（不足 1 张时至少可以有 1 张）。其他类型没写居住限制。\n- **转让**：限额许可一般不能转让（Holton Creek WMA 和 Blackwater Dog Hunt Area 枪猎许可例外）。\n- **怎么报**：「Applications for limited entry and quota permits can be submitted through the Go Outdoors Florida licensing portal, or completed worksheets may be submitted in person at a license agent or tax collector’s office.」申请期「available throughout the year」，具体日期、名额和申请表只在 FWC 网站。",
+      "url": "https://www.flrules.org/gateway/ruleNo.asp?id=68A-15.005"
+    },
+    {
+      "id": "fl-special-opportunity",
+      "titleZh": "特别机会猎：每份 $5、可以多报，非居民最多 10%",
+      "essential": false,
+      "summaryZh": "FWC 在几个大块 WMA 上开放人数很少的特别机会猎（鹿 / 野猪 4–7 天、春季火鸡），每份申请 $5、可以交很多份，随机抽签，中签后付 $50–$175；每次猎最多 10% 给非居民；不用管理区许可。",
+      "bodyZh": "- 「The FWC offers special-opportunity hunt permits. Fees range up to $175 per permit. Hunters may submit as many applications as they want, but there is a $5 non-refundable application fee that must be submitted with each individual application.」每人每次猎最多 1 张。\n- **2026-27 秋季（鹿 / 野猪）**：Fort Drum（7 天枪猎 1 次，20 人，$50）；Green Swamp West Unit（弓猎 2 次 + 枪猎 3 次，每次 4 天，54 人，$100）；Lake Panasoffkee（弓猎 8 次，每次 4 天，20 人，$100）；Triple N Ranch（7 天枪猎 2 次 + 4 天前装枪 1 次，15 人，$175）。\n- **2027 春季火鸡**：Fisheating Creek East（2 次 7 天，10 人，$175）；Fort Drum（3 次 7 天，5 人，$50）；Green Swamp West Unit（3 个单元各 8 人，每单元 5 次 4 天，$100）；Homosassa（2 次 7 天，5 人，$175）；Lake George Dexter/Mary Farm（3 个分区各 4 人，每区 3 次 7 天，$175）；Lake Panasoffkee（3 次 4 天，10 人，$100）；Triple N Ranch（3 次 7 天，10 人，$175）。\n- **非居民**：「No more than ten percent of the Special-Opportunity permits for each specific hunt shall be issued to non-residents」，不足 1 张时至少可以有 1 张——例如 20 人的猎次最多 2 个非居民、10 人以下的猎次最多 1 个。\n- 中签的人自动参加该地的无角鹿许可抽签（如果有）。申请期只在 FWC 网站，本站没有申请人数，所以没有中签率。",
+      "url": "https://www.eregulations.com/florida/hunting/public-hunting"
+    },
+    {
+      "id": "fl-alligator",
+      "titleZh": "短吻鳄：随机抽签，非居民中签付 $1,000 执照",
+      "essential": false,
+      "summaryZh": "打短吻鳄要收获许可、短吻鳄诱捕执照和 CITES 标签。全州收获项目（8 月 15 日–11 月 1 日，指定管理单元）每人一份免费申请，Super Hunt（8 月 15 日–12 月 31 日，任何管理单元）每份 $5 可多报；都是随机抽签、5 月申请。每张许可 2 条。不能用枪打（拴住后可以用 bang stick）。",
+      "bodyZh": "- 「An alligator harvest permit, an alligator trapping license, and CITES hide validation tags are required to hunt alligators in Florida. Random drawings are held to distribute all available alligator harvest permits.」「Those awarded a permit will be automatically charged for an alligator trapping license and two hide validation tags. The permit is not transferable.」\n- **费用**：诱捕执照居民 $250、非居民 $1,000；CITES 标签 $10 / 个（FAC 写明已经持有当季有效诱捕执照的人另报时每个标签 $30）；助手执照 $50。\n- **全州收获项目**：「The statewide alligator hunting season runs Aug. 15–Nov. 1. Each permit allows the harvest of two alligators at a specific alligator management unit.」4 个申请阶段从 5 月开始，「that application period is during the first 2 weeks of May」；「Applicants can only submit one application.」收获期是 9 月 12 日–11 月 1 日加 8 月 15–21 日、22–28 日、8 月 29 日–9 月 4 日、9 月 5–11 日四段中的一段（许可上写）。\n- **Super Hunt**：「The Alligator Super Hunt runs from Aug. 15–Dec. 31. Each permit allows the harvest of two alligators at any legally accessible alligator management unit.」「The application period runs for 30 days starting in May.」两个项目都能中。\n- **资格**：「Be 18 years of age or older by August 15 in the current application year.」申请没写居住限制。\n- **方法**：手持套杆、snatch hook、拴绳的鱼叉 / 矛 / 鱼枪 / 弓 / 弩 / 气弓、带短木钉的拴绳；「The use of baited hooks, gig-equipped bang sticks, or firearms for taking alligators is prohibited except that bang sticks are allowed for taking alligators attached to a restraining line.」可以用灯。只能打非幼体。\n- 管理单元、名额和申请日期只在 FWC 网站（本站访问不了），所以没有中签率。",
+      "url": "https://www.eregulations.com/florida/hunting/alligator-hunting-adventure"
+    },
+    {
+      "id": "fl-bear",
+      "titleZh": "黑熊：2025 年起有限额抽签熊猎，2026 年细节本站核对不了",
+      "essential": false,
+      "summaryZh": "FAC 68A-12.012（2025 年 9 月 16 日生效）开了限额熊猎：熊收获区设在熊数量超过 200 头的熊管理单元，随机抽签、每份 $5 可多报、每人 1 张、非居民最多 10%，许可非居民 $300。季节在 10 月 1 日–12 月 31 日之间每年定，只在 FWC 网站公布；手册不管黑熊。",
+      "bodyZh": "- 「Applicants may submit more than one application. Applicants will be chosen for a Bear Harvest Permit for a specific Bear Harvest Zone by random drawing.」「Permits will be limited to one Bear Harvest Permit per individual.」「No more than 10% of Bear Harvest Permits awarded shall be to non-residents.」年满 18 岁（申请年 10 月 1 日前）。\n- **费用**（FAC 68A-9.007）：非居民许可 $300、居民 $100、每份申请 $5；还要狩猎执照。许可和标签不能转让。\n- **季节**：「The open season for harvesting bears shall begin no earlier than October 1 and end no later than December 31.」具体日期「the Commission shall give notice of the annual season dates electronically at: https://www.MyFWC.com/Bear」——本站访问不了，所以**没有 2026 年的日期、熊收获区和许可数**。\n- **规定**：每张许可 1 头熊；可以带 1 名同样持照的客人（带狗时最多 9 名）共用限额；「Effective July 1, 2027, dogs may be used to pursue bears」（之前只能用牵绳的狗追踪中枪的熊）；移动前挂锁标签、24 小时内上报、熊要交 FWC 检查采样。\n- **私人土地熊收获项目**：2026 年 1 月 1 日起，至少 5,000 英亩连片、一半以上是熊栖息地的私人土地可以申请，10 月 1 日–12 月 31 日按面积给 1–3 个标签（地主项目，不是公开抽签）。\n- **熊管理单元**（FAC 68A-4.009）：West Panhandle、East Panhandle、Big Bend、North、Central、South Central、South 七个。\n- 故意喂熊违法；收到 FWC 书面通知后仍放置招熊的食物或垃圾也违法。",
+      "url": "https://www.flrules.org/gateway/ruleNo.asp?id=68A-12.012"
+    },
+    {
+      "id": "fl-wild-hogs",
+      "titleZh": "野猪：私人土地全年、不用执照",
+      "essential": false,
+      "summaryZh": "私人土地经地主许可，野猪全年白天黑夜都能打，不限方法、数量和大小，不用执照和许可；活体运输要佛州农业部的 Feral Swine Dealer Permit。WMA 上只在规定的季节打，要狩猎执照和管理区许可。",
+      "bodyZh": "- 「On private property with landowner permission, wild hogs may be hunted year-round day or night without restriction (i.e., by all lawful methods with no bag/possession limits, no size limits and no licenses/permits required).」\n- 可以诱捕，但「cannot be transported alive without a Feral Swine Dealer Permit from the Florida Department of Agriculture and Consumer Services」。\n- **公共土地**：WMA 的野猪季、方法和限额看 WMA 手册（有些 WMA 有野猪限额猎和特别机会猎）；St. Vincent NWR 的鹿和水鹿猎「Unlimited hogs and raccoons may be taken during all three public hunts」。\n- 带狗追野猪（没拴住的狗）要戴能远程定位和纠正行为的项圈。",
+      "url": "https://www.eregulations.com/florida/hunting/general-information"
+    },
+    {
+      "id": "fl-dogs",
+      "titleZh": "带狗：鹿狗登记、GPS 项圈，火鸡不准用狗",
+      "essential": false,
+      "summaryZh": "佛州可以带狗猎鹿（只在枪猎季），私人土地要免费的全州鹿狗登记，WMA 要免费的 WMA 鹿狗许可；追鹿、野猪、狐、郊狼的狗都要戴可远程定位和纠正行为的项圈。弓猎 / 弩 / 前装枪季不准用狗猎鹿。",
+      "bodyZh": "- 「The taking of deer by the use or aid of dogs is prohibited during the archery, crossbow and muzzleloading gun seasons.」\n- 「Using dogs not under physical restraint to pursue deer, fox, coyote and wild hog without a collar allowing remote tracking (GPS or telemetry) AND behavior correction」是禁止的；狗还要戴写明主人姓名地址的项圈；私人土地要地主书面许可。\n- **全州鹿狗登记**：私人土地带狗猎鹿要免费登记，「Applications must be submitted no later than 30 days prior to the final day of general gun season in the hunting zone」。**WMA 鹿狗许可**：免费。\n- **鹿狗训练季**（只在训练季可以放狗跑，不准带枪打）：A 区 8 月 15 日–9 月 3 日，B 区 10 月 31 日–11 月 19 日，C 区 10 月 3–22 日，D 区 10 月 31 日–11 月 19 日。\n- 火鸡不准用狗；「Foxes cannot be killed, but may be chased year-round with dogs」。",
+      "url": "https://www.eregulations.com/florida/hunting/general-information"
+    },
+    {
+      "id": "fl-baiting",
+      "titleZh": "喂食和饵：私人土地的常年喂食站可以打（火鸡除外）",
+      "essential": false,
+      "summaryZh": "有饲料、谷物、矿物的地方不准打猎，但私人土地上维持 6 个月以上的常年喂食站附近可以打非候鸟猎物；火鸡要离有饲料的喂食站 100 码以上；CWD 管理区鹿季以外不准喂鹿；候鸟不准在饵场打。",
+      "bodyZh": "- 「It is prohibited to take game on lands or waters where corn, wheat, grain, food, minerals, or other substances meant to be consumed have been placed, other than by normal agricultural harvesting or planting.」\n- 「Except non-migratory game may be hunted in proximity of year-round game-feeding stations on private lands, provided the feeding station has been maintained with feed for at least six months prior to taking game.」\n- 「Wild turkey may not be taken if the hunter is less than 100 yards from a game feeding station when feed is present.」\n- 候鸟按联邦规定：不准「By the aid of baiting, or on or over any baited area」。WMA 上的喂食规定看 WMA 手册。",
+      "url": "https://www.eregulations.com/florida/hunting/general-information"
+    },
+    {
+      "id": "fl-methods",
+      "titleZh": "武器和方法：射猎时间、禁用的枪和做法",
+      "essential": false,
+      "summaryZh": "鹿和火鸡用的箭头宽至少 7/8 英寸；不准用弹匣超过 5 发的中心发火半自动步枪、打鹿用边缘发火枪和全金属被甲弹；不准用活诱饵、录音叫声、灯、无人机。射猎时间日出前半小时到日落后半小时，春季火鸡到日落（部分 WMA 到下午 1 点）。",
+      "bodyZh": "- **可用**：步枪、霰弹枪、手枪、气枪（打鹿和火鸡只准 PCP 气枪，打鹿 .30 口径以上、火鸡 .20 以上）、长弓、复合弓、反曲弓、弩和猛禽；前装枪单弹 .30 口径以上、多弹 20 号以上。\n- **禁止**：「Centerfire semi-automatic rifles having magazine capacities of more than five rounds」；打鹿用边缘发火枪和全金属被甲弹；活诱饵、录音叫声、陷阱、灯、网、药；从开着的车船上射击；用车船飞机（含无人机）驱赶猎物；打树上栖息的火鸡；打有斑点的小鹿或游水的鹿；在公路路权范围内打猎（爬行和两栖动物不用枪可以）。\n- **射猎时间**：「One-half hour before sunrise to one-half hour after sunset except when hunting wild turkeys during spring turkey season.」春季火鸡日出前半小时到日落，「On some WMAs, spring turkey shooting hours are one-half hour before sunrise to 1 p.m.」候鸟日出前半小时到日落。\n- **季节武器**：弓猎季只准弓；弩季弩、弓和气弓；前装枪季前装枪、弩、弓和气弓；枪猎季中心发火步枪、霰弹枪、中心发火手枪、前装枪、PCP 气枪、弩和弓。\n- **其他**：进私人土地要地主许可，持枪擅闯是重罪；越过别人的私人土地射击也是重罪。",
+      "url": "https://www.eregulations.com/florida/hunting/general-information"
+    },
+    {
+      "id": "fl-closed-species",
+      "titleZh": "不能打的：狐、狐松鼠、水貂、鼬，Keys 和部分 Collier 县的鹿",
+      "essential": false,
+      "summaryZh": "狐（赤狐、灰狐）不准射杀和诱捕（可以带狗追）；狐松鼠、Key 鹿、佛罗里达美洲狮不准打；水貂、鼬和圆尾麝鼠不准取；丑鸭、黑雁和紫青水鸡禁猎。Florida Keys 和 Collier 县一块地方禁止打鹿。",
+      "bodyZh": "- 「Fox squirrels, Key deer and Florida panthers may not be taken or pursued.」\n- 「Trapping or shooting foxes is prohibited, but foxes may be chased with dogs year round.」\n- 「Minks, Everglades minks, weasels and round-tailed muskrats cannot be taken or possessed.」\n- 「Taking or attempting to take harlequin ducks, brant and purple gallinule is prohibited.」\n- 「Taking deer is prohibited by any method in the Florida Keys.」「Taking deer is illegal in that portion of Collier County lying south of S.R. 84 (I-75), west of S.R. 29, north of U.S. 41 and east of the western boundary of Fakahatchee Strand State Preserve.」\n- 「Hunting is prohibited on most sanctuaries and parks.」州列和联邦列的濒危物种（FAC 68A-27）都不能取。",
+      "url": "https://www.eregulations.com/florida/hunting/other-wildlife-regulations"
+    },
+    {
+      "id": "fl-migratory-birds",
+      "titleZh": "候鸟：无毒弹、3 发霰弹枪，Leon 县限日",
+      "essential": false,
+      "summaryZh": "打野鸭、雁、骨顶只准带无毒弹；霰弹枪最多装 3 发；不准用录音叫声（佛州全部猎物都不准）、活诱饵、饵场。Leon 县和 Lake Miccosukee 常规鸭季只在周三、周六、周日（加几个节日）可打。",
+      "bodyZh": "- 「No person may take ducks, geese or coots while possessing shot (either shellshots or as loose shot for muzzleloading) other than approved non-toxic shot.」\n- 霰弹枪「capable of holding more than three shells」要加塞；不准用步枪、手枪、10 号以上霰弹枪；不准从开着的船上打。\n- 「Taking or attempting to take any game species in Florida with recorded game calls or sounds is prohibited (68A-12.002).」\n- **Leon 县和 Lake Miccosukee**：「waterfowl hunting is permitted only on Wednesdays, Saturdays and Sundays during the Regular Duck Season」，另加 11 月 26–27 日、12 月 24–25 日和 31 日、1 月 1 日和 18 日；Lake Talquin 和 Ochlockonee River 每天开放。Lake Iamonia、Carr Lake 常规季禁用内燃机，Lake Miccosukee 禁用 10 马力以上；Lake Miccosukee、Iamonia、Jackson、Carr 不准在永久鸭棚里或 30 码内打。Hernando County 部分海域只在周三、周六、周日开放。\n- **驯鹰**：候鸟延长季（野鸭等 11 月 3–12 日和 2 月 8 日–3 月 8 日；鸽 2 月 1–17 日；秧鸡 11 月 10 日–12 月 16 日；黑水鸡 11 月 10 日–12 月 13 日；小丘鹬 11 月 24 日–12 月 17 日和 2 月 1 日–3 月 10 日），每天合计 3 只、持有 9 只；驯鹰打山齿鹑 10 月 1 日–3 月 31 日（2 / 4 只）。\n- 打到带环的鸟请在 USGS 网站报告。",
+      "url": "https://www.eregulations.com/florida/hunting/migratory-bird-hunting-regulations"
+    },
+    {
+      "id": "fl-trapping",
+      "titleZh": "诱捕：毛皮兽执照 $26.50，2026 年 12 月 31 日起新规",
+      "essential": false,
+      "summaryZh": "用陷阱或套索捕毛皮兽、或卖毛皮兽的皮和肉，要毛皮兽执照（$26.50）。2026 年 12 月 31 日起诱捕者要先培训、登记并上报，允许的陷阱、规格、检查时间和放置位置也改了（细则在 FWC 网站）。钢制脚夹、防狗浣熊夹和体夹（conibear）除非有许可都不准用。",
+      "bodyZh": "- 「New for 2026: trappers must complete training, register and report, effective Dec. 31, 2026. Rules also update allowed trap types, specifications, check times and placement」——新规细则只在 FWC 网站，本站核对不了；去之前一定查清楚。\n- **季节**：「Bobcat and otter may be trapped statewide Dec. 1–March 1. No bag limits.」「Raccoon, opossum, coyote, beaver and skunk may be trapped statewide year round.」河狸鼠 2026 年移到非保护物种名单，不再算诱捕用的毛皮兽。\n- **方法**：枪（含气枪）、活捕笼、套索（含动力套索）和录音叫声；「Live traps and snares must be checked every 24 hours.」「The use of steel leg-hold traps, dog-proof raccoon traps and body-grip (conibear) traps is prohibited, except when permitted by FWC.」夜里打浣熊和负鼠只准 .22 边缘发火（不含 .22 马格南）或单发 .410 霰弹枪。\n- **CITES 标签**：短尾猫和水獭的皮在 4 月 1 日–11 月 30 日持有、卖给佛州皮商或标本师、或运出州时要挂 CITES 标签（打 (850) 488-5878 申请）。\n- 活捕的浣熊不准在州内、进出州运输（除非有 FWC 许可）。",
+      "url": "https://www.eregulations.com/florida/hunting/furbearer-regulations"
+    },
+    {
+      "id": "fl-nonnative",
+      "titleZh": "非本土动物：蟒蛇、蜥蜴等全年可取，活体要许可",
+      "essential": false,
+      "summaryZh": "FAC 68-5.001：非本土动物「may be taken throughout the year, without restrictions」（除非另有规定）。缅甸蟒、网纹蟒、森蚺、尼罗巨蜥、绿鬣蜥、泰加蜥等列为 Prohibited 物种，没有许可不准活体持有、运输或卖。公共土地上的入侵爬行动物清除按 FWC 执行令，本站核对不了。",
+      "bodyZh": "- 「Unless otherwise specifically provided in Divisions 68A through 68E, F.A.C., all species of freshwater aquatic life and wild animal life not native to Florida may be taken throughout the year, without restrictions.」（FAC 68-5.001）\n- **Prohibited 物种**（FAC 68-5.006）：黄森蚺、Beni 和 DeSchauensee 森蚺、绿森蚺、棕树蛇、缅甸蟒、网纹蟒、北非岩蟒、南非岩蟒、紫晶蟒和灌木蟒、尼罗巨蜥、绿鬣蜥、泰加蜥（Salvator 和 Tupinambis 属）等。「No person shall import into the state, sell, possess, or transport any live specimens of the species, or hybrids or eggs thereof, listed in Rule 68-5.006, F.A.C., except by Conditional/Prohibited/Nonnative Species permit」——打到要现场处死，不能活着带走。\n- **怎么处死、在哪些公共土地可以清除**：FWC 用执行令（Executive Order）开放部分 FWC 管理土地清除入侵爬行动物，并要求人道处死——这些只在 FWC 网站，本站核对不了；去公共土地前确认该地是否开放、能否用枪。私人土地要地主许可。\n- **本土动物不在此列**：本土蛇、蜥蜴受 FAC 68A-25.002 保护（另有规定）；手册把非保护鸟兽单列（家麻雀、紫翅椋鸟、非洲和灰斑鸠、原鸽、埃及雁、河狸鼠、犰狳、褐家鼠、黑家鼠和小家鼠）。",
+      "url": "https://www.flrules.org/gateway/ruleNo.asp?id=68-5.001"
+    }
+  ],
+  "sources": [
+    {
+      "label": "FWC：2026–2027 Florida Hunting Regulations（官方狩猎规则手册 PDF，44 页，2026 年 7 月 1 日–2027 年 6 月 30 日有效，eRegulations 托管）",
+      "url": "https://www.eregulations.com/assets/docs/guides/26FLHD_LR3.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Florida Hunting（佛州 2026-27 手册网页版目录和 PDF 下载；2026 年 11 月 3 日更新）",
+      "url": "https://www.eregulations.com/florida/hunting",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Introduction（手册有效期、猎物定义、黑熊不在手册里、FWC 地区办公室；2026 年 5 月 26 日更新）",
+      "url": "https://www.eregulations.com/florida/hunting/introduction",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：General Information（猎人安全教育、合法方法、荧光橙、带狗、喂食、收获上报、CWD、野猪；2026 年 5 月 26 日更新）",
+      "url": "https://www.eregulations.com/florida/hunting/general-information",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Message from the FWC（2026-27 新 WMA 和新青少年 / 家庭猎；2026 年 5 月 26 日更新）",
+      "url": "https://www.eregulations.com/florida/hunting/message-from-the-fwc",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Licenses & Permits（2026-27 执照和许可价格、豁免、取消 10 天非居民执照；2026 年 9 月 28 日更新）",
+      "url": "https://www.eregulations.com/florida/hunting/licenses-permits",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Deer Seasons & Bag Limits（2026-27 A—D 区鹿季、无角鹿日、限额；2026 年 9 月 28 日更新）",
+      "url": "https://www.eregulations.com/florida/hunting/deer-seasons-bag-limits",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Turkey Seasons & Bag Limits（2026-27 秋季和 2027 年春季火鸡季；2026 年 9 月 28 日更新）",
+      "url": "https://www.eregulations.com/florida/hunting/turkey-seasons-bag-limits",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Migratory Bird Hunting Regulations（2026-27 候鸟季节、限额和规定；2026 年 9 月 28 日更新）",
+      "url": "https://www.eregulations.com/florida/hunting/migratory-bird-hunting-regulations",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Other Wildlife Seasons（山齿鹑、短尾猫、水獭、松鼠、兔、野猪等；2026 年 9 月 28 日更新）",
+      "url": "https://www.eregulations.com/florida/hunting/other-wildlife-seasons",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Other Wildlife Regulations（非保护鸟兽、禁猎哺乳动物、两栖和爬行动物；2026 年 9 月 28 日更新）",
+      "url": "https://www.eregulations.com/florida/hunting/other-wildlife-regulations",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Furbearer Regulations（毛皮兽规定、2026 年 12 月 31 日诱捕新规、驯鹰季；2026 年 9 月 28 日更新）",
+      "url": "https://www.eregulations.com/florida/hunting/furbearer-regulations",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Alligator Hunting Adventure（全州短吻鳄收获项目和 Super Hunt、费用、申请阶段；2026 年 9 月 28 日更新）",
+      "url": "https://www.eregulations.com/florida/hunting/alligator-hunting-adventure",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Youth & Family Hunting Opportunities（青少年和家庭猎；2026 年 9 月 28 日更新）",
+      "url": "https://www.eregulations.com/florida/hunting/youth-family-hunting-opportunities",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Public Hunting（WMA 许可、限额许可、特别机会猎、休闲使用许可、军事基地和国家野生动物保护区；2026 年 9 月 28 日更新）",
+      "url": "https://www.eregulations.com/florida/hunting/public-hunting",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Northwest Region（西北区 37 处公共狩猎地；2026 年 9 月 28 日更新）",
+      "url": "https://www.eregulations.com/florida/hunting/northwest-region",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：North Central Region（中北区 49 处公共狩猎地；2026 年 9 月 28 日更新）",
+      "url": "https://www.eregulations.com/florida/hunting/north-central-region",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Northeast Region（东北区 50 处公共狩猎地；2026 年 9 月 28 日更新）",
+      "url": "https://www.eregulations.com/florida/hunting/northeast-region",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Southwest Region（西南区 26 处公共狩猎地；2026 年 9 月 28 日更新）",
+      "url": "https://www.eregulations.com/florida/hunting/southwest-region",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：South Region（南区 30 处公共狩猎地；2026 年 9 月 28 日更新）",
+      "url": "https://www.eregulations.com/florida/hunting/south-region",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Florida Administrative Code 68A-15.005：Quota Permits; Antlerless Deer Permits; Special-Opportunity Permits（2026 年 6 月 15 日生效版）",
+      "url": "https://www.flrules.org/gateway/ruleNo.asp?id=68A-15.005",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Florida Administrative Code 68A-9.007：Special-use Permits; Short-term Use Permits; Fees; Special-Opportunity Hunting and Fishing（2026 年 7 月 31 日生效版）",
+      "url": "https://www.flrules.org/gateway/ruleNo.asp?id=68A-9.007",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Florida Administrative Code 68A-12.012：Regulations Governing Bear Hunting（2025 年 9 月 16 日生效）",
+      "url": "https://www.flrules.org/gateway/ruleNo.asp?id=68A-12.012",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Florida Administrative Code 68A-4.009：Black Bear Conservation（7 个熊管理单元；2025 年 9 月 16 日生效）",
+      "url": "https://www.flrules.org/gateway/ruleNo.asp?id=68A-4.009",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Florida Administrative Code 68A-25.042：Regulations Governing Statewide Alligator Trapping, Permitting, Taking and Sale（2026 年 7 月 9 日生效版）",
+      "url": "https://www.flrules.org/gateway/ruleNo.asp?id=68A-25.042",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Florida Administrative Code 68A-25.002：General Provisions for Taking, Possession and Sale of Reptiles（龟类规定；2026 年 7 月 9 日生效版）",
+      "url": "https://www.flrules.org/gateway/ruleNo.asp?id=68A-25.002",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Florida Administrative Code 68A-26.002：Regulations Relating to the Taking of Amphibians（2020 年 11 月 2 日生效版）",
+      "url": "https://www.flrules.org/gateway/ruleNo.asp?id=68A-26.002",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Florida Administrative Code 68A-4.001：General Prohibitions（非居民年度执照、犰狳和非保护鸟类；2026 年 12 月 31 日生效版）",
+      "url": "https://www.flrules.org/gateway/ruleNo.asp?id=68A-4.001",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Florida Administrative Code 68A-15.004：General Regulations Relating to Wildlife Management Areas（2026 年 12 月 31 日生效版）",
+      "url": "https://www.flrules.org/gateway/ruleNo.asp?id=68A-15.004",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Florida Administrative Code 68-5.001：Purpose and Intent（非本土动物全年可取；2025 年 8 月 20 日生效版）",
+      "url": "https://www.flrules.org/gateway/ruleNo.asp?id=68-5.001",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Florida Administrative Code 68-5.006 / 68-5.007：Prohibited Non-Native Species（名单和活体持有许可）",
+      "url": "https://www.flrules.org/gateway/ruleNo.asp?id=68-5.006",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "USFWS：St. Vincent National Wildlife Refuge - Hunting（水鹿和白尾鹿抽签猎）",
+      "url": "https://www.fws.gov/refuge/st-vincent/visit-us/activities/hunting",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verifiedAt": "2026-12-21"
+}

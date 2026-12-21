@@ -1,0 +1,1501 @@
+{
+  "mapNoteZh": "佛罗里达州共 7 个地图层，没有从 PDF 地图或图片描图。边界数据来源：佛罗里达州鱼类和野生动物保护委员会（Florida Fish and Wildlife Conservation Commission，FWC）的 GIS 数据——县界（67 个县，FWC 1:24,000 县界）、狩猎区（Hunting Zones A、B、C、D）和鹿管理单元（DMU A1—D2，FWC 狩猎和猎物管理处的图层；狩猎区由同一区的 DMU 合并而成）、FWC 五个大区，以及公共狩猎地（野生动物管理区 WMA、野生动物和环境区 WEA、公共小型猎物狩猎区、军事基地等，取自 FWC 的“Wildlife Management Areas Florida”图层和 FWC 2026 年 9 月的狩猎地图层 Hunt_Areas_2_FINAL，两者中面积更接近 2026—27 年规则手册所印英亩数的一个；Big Bend 的五个单元在 WMA 图层里海岸线过细，用狩猎地图层）。FWC 名单里的 8 个国家野生动物保护区（NWR）和名单外的 Chassahowitzka 保护区，画的是美国鱼类及野生动物管理局（USFWS）2026—2027 年狩猎单元图层里可以打猎的单元（每个保护区合并成一块，手册所印英亩数通常是整个保护区）。春季火鸡分区（State Road 70 以北 / 以南）按手册文字沿美国人口普查局 TIGER/Line 2025 公路里的 State Road 70 画出；SR 70 西端（Bradenton 的 US 41）以西和东端（Fort Pierce 的 US 1）以东手册没有说明，本图按正西、正东延到海岸（两段延长线在陆地上合计约 17 公里）。FWC 的网站不允许本站爬虫访问，所以 WMA 手册里的地图、配额许可和 CWD 管理区地图都没有用。狩猎区和 DMU 的季节、限额不适用于WMA，WMA 有各自的季节和规定。没有画：2026—27 年新设、还没有官方边界的 2 个 WMA（Catlett、Lochloosa Slough），没有官方边界的 3 处公共小型猎物狩猎区（C-44 STA、Green Heart of the Everglades、Lake Apopka North Shore），WMA 内部的分区（配额区、静猎区、禁猎区等）、短吻鳄管理单元（没有公开图层）、CWD 管理区（地图只在 FWC 网站上）。FWC 的县界包括近岸水域；FWC 的 DMU 图层不包括佛罗里达礁岛群（Keys，全年禁猎鹿），所以狩猎区、DMU 和春季火鸡分区也不包括。公共狩猎地之间、和保护区之间可能重叠。各边界只供规划参考，现场以标示为准；FWC 说明 WMA 数据只作一般参考，USFWS 说明狩猎单元图层只供参考，不是法律测量。为了加载快做了简化：只删减多余的点，相邻分区共用的边界简化后仍重合，边界最多偏离约 16 米；很小的岛和地块会被省略。",
+  "center": [
+    28.1,
+    -83.6
+  ],
+  "zoom": 6,
+  "layers": [
+    {
+      "layer": "counties",
+      "nameZh": "县界（67 个县：Collier 县禁猎母鹿、佛罗里达礁岛群禁猎鹿等按县的规则）",
+      "file": "counties.geojson",
+      "source": {
+        "label": "Florida Fish and Wildlife Conservation Commission (FWC-FWRI), \"Florida County Polygons\" (1:24,000)",
+        "url": "https://gis.myfwc.com/hosting/rest/services/Projects_FWC/Florida_Counties_1_24000/MapServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "FWC, 2026-2027 Florida Hunting Regulations (eRegulations), Deer Seasons & Bag Limits (Zones A-D; antlerless deer by DMU A2, A3, C1-C6; \"Hunting Zones and Deer Management Units (DMUs)\")",
+          "url": "https://www.eregulations.com/florida/hunting/deer-seasons-bag-limits",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "FWC, 2026-2027 Florida Hunting Regulations handbook (full PDF on eRegulations: DMU antler / antlerless rules, WMA list pp. 26-37, national wildlife refuges p. 38)",
+          "url": "https://www.eregulations.com/assets/docs/guides/26FLHD_LR3.pdf",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "alachua",
+          "name": "Alachua County"
+        },
+        {
+          "zoneId": "baker",
+          "name": "Baker County"
+        },
+        {
+          "zoneId": "bay",
+          "name": "Bay County"
+        },
+        {
+          "zoneId": "bradford",
+          "name": "Bradford County"
+        },
+        {
+          "zoneId": "brevard",
+          "name": "Brevard County"
+        },
+        {
+          "zoneId": "broward",
+          "name": "Broward County"
+        },
+        {
+          "zoneId": "calhoun",
+          "name": "Calhoun County"
+        },
+        {
+          "zoneId": "charlotte",
+          "name": "Charlotte County"
+        },
+        {
+          "zoneId": "citrus",
+          "name": "Citrus County"
+        },
+        {
+          "zoneId": "clay",
+          "name": "Clay County"
+        },
+        {
+          "zoneId": "collier",
+          "name": "Collier County"
+        },
+        {
+          "zoneId": "columbia",
+          "name": "Columbia County"
+        },
+        {
+          "zoneId": "desoto",
+          "name": "DeSoto County"
+        },
+        {
+          "zoneId": "dixie",
+          "name": "Dixie County"
+        },
+        {
+          "zoneId": "duval",
+          "name": "Duval County"
+        },
+        {
+          "zoneId": "escambia",
+          "name": "Escambia County"
+        },
+        {
+          "zoneId": "flagler",
+          "name": "Flagler County"
+        },
+        {
+          "zoneId": "franklin",
+          "name": "Franklin County"
+        },
+        {
+          "zoneId": "gadsden",
+          "name": "Gadsden County"
+        },
+        {
+          "zoneId": "gilchrist",
+          "name": "Gilchrist County"
+        },
+        {
+          "zoneId": "glades",
+          "name": "Glades County"
+        },
+        {
+          "zoneId": "gulf",
+          "name": "Gulf County"
+        },
+        {
+          "zoneId": "hamilton",
+          "name": "Hamilton County"
+        },
+        {
+          "zoneId": "hardee",
+          "name": "Hardee County"
+        },
+        {
+          "zoneId": "hendry",
+          "name": "Hendry County"
+        },
+        {
+          "zoneId": "hernando",
+          "name": "Hernando County"
+        },
+        {
+          "zoneId": "highlands",
+          "name": "Highlands County"
+        },
+        {
+          "zoneId": "hillsborough",
+          "name": "Hillsborough County"
+        },
+        {
+          "zoneId": "holmes",
+          "name": "Holmes County"
+        },
+        {
+          "zoneId": "indian-river",
+          "name": "Indian River County"
+        },
+        {
+          "zoneId": "jackson",
+          "name": "Jackson County"
+        },
+        {
+          "zoneId": "jefferson",
+          "name": "Jefferson County"
+        },
+        {
+          "zoneId": "lafayette",
+          "name": "Lafayette County"
+        },
+        {
+          "zoneId": "lake",
+          "name": "Lake County"
+        },
+        {
+          "zoneId": "lee",
+          "name": "Lee County"
+        },
+        {
+          "zoneId": "leon",
+          "name": "Leon County"
+        },
+        {
+          "zoneId": "levy",
+          "name": "Levy County"
+        },
+        {
+          "zoneId": "liberty",
+          "name": "Liberty County"
+        },
+        {
+          "zoneId": "madison",
+          "name": "Madison County"
+        },
+        {
+          "zoneId": "manatee",
+          "name": "Manatee County"
+        },
+        {
+          "zoneId": "marion",
+          "name": "Marion County"
+        },
+        {
+          "zoneId": "martin",
+          "name": "Martin County"
+        },
+        {
+          "zoneId": "miami-dade",
+          "name": "Miami-Dade County"
+        },
+        {
+          "zoneId": "monroe",
+          "name": "Monroe County"
+        },
+        {
+          "zoneId": "nassau",
+          "name": "Nassau County"
+        },
+        {
+          "zoneId": "okaloosa",
+          "name": "Okaloosa County"
+        },
+        {
+          "zoneId": "okeechobee",
+          "name": "Okeechobee County"
+        },
+        {
+          "zoneId": "orange",
+          "name": "Orange County"
+        },
+        {
+          "zoneId": "osceola",
+          "name": "Osceola County"
+        },
+        {
+          "zoneId": "palm-beach",
+          "name": "Palm Beach County"
+        },
+        {
+          "zoneId": "pasco",
+          "name": "Pasco County"
+        },
+        {
+          "zoneId": "pinellas",
+          "name": "Pinellas County"
+        },
+        {
+          "zoneId": "polk",
+          "name": "Polk County"
+        },
+        {
+          "zoneId": "putnam",
+          "name": "Putnam County"
+        },
+        {
+          "zoneId": "santa-rosa",
+          "name": "Santa Rosa County"
+        },
+        {
+          "zoneId": "sarasota",
+          "name": "Sarasota County"
+        },
+        {
+          "zoneId": "seminole",
+          "name": "Seminole County"
+        },
+        {
+          "zoneId": "st-johns",
+          "name": "St. Johns County"
+        },
+        {
+          "zoneId": "st-lucie",
+          "name": "St. Lucie County"
+        },
+        {
+          "zoneId": "sumter",
+          "name": "Sumter County"
+        },
+        {
+          "zoneId": "suwannee",
+          "name": "Suwannee County"
+        },
+        {
+          "zoneId": "taylor",
+          "name": "Taylor County"
+        },
+        {
+          "zoneId": "union",
+          "name": "Union County"
+        },
+        {
+          "zoneId": "volusia",
+          "name": "Volusia County"
+        },
+        {
+          "zoneId": "wakulla",
+          "name": "Wakulla County"
+        },
+        {
+          "zoneId": "walton",
+          "name": "Walton County"
+        },
+        {
+          "zoneId": "washington",
+          "name": "Washington County"
+        }
+      ]
+    },
+    {
+      "layer": "deer-zones",
+      "nameZh": "狩猎区（Hunting Zones A、B、C、D：私有土地的鹿季和秋季火鸡季按区）",
+      "file": "deer-zones.geojson",
+      "source": {
+        "label": "Florida Fish and Wildlife Conservation Commission (FWC), \"White-tailed Deer Management Unit Areas in Florida\" (FWC Open Data, Division of Hunting and Game Management; 12 DMUs with field Zone A-D)",
+        "url": "https://gis.myfwc.com/hosting/rest/services/Open_Data/White_tailed_Deer_Management_Unit_Areas/MapServer/4",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "FWC, 2026-2027 Florida Hunting Regulations (eRegulations), Deer Seasons & Bag Limits (Zones A-D; antlerless deer by DMU A2, A3, C1-C6; \"Hunting Zones and Deer Management Units (DMUs)\")",
+          "url": "https://www.eregulations.com/florida/hunting/deer-seasons-bag-limits",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "FWC, 2026-2027 Florida Hunting Regulations (eRegulations), Turkey Seasons & Bag Limits (fall seasons by Zone A-D; spring seasons \"North of State Road 70\" / \"South of State Road 70\")",
+          "url": "https://www.eregulations.com/florida/hunting/turkey-seasons-bag-limits",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Florida Fish and Wildlife Conservation Commission (FWC), HGM_Buck_Registry_Viewer \"Hunting Zones\" (the same 12 DMU polygons, field Zone; used to confirm that the zones are unions of DMUs)",
+          "url": "https://gis.myfwc.com/mapping/rest/services/Projects_FWC/HGM_Buck_Registry_Viewer/MapServer/1",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "a",
+          "name": "Hunting Zone A"
+        },
+        {
+          "zoneId": "b",
+          "name": "Hunting Zone B"
+        },
+        {
+          "zoneId": "c",
+          "name": "Hunting Zone C"
+        },
+        {
+          "zoneId": "d",
+          "name": "Hunting Zone D"
+        }
+      ]
+    },
+    {
+      "layer": "dmus",
+      "nameZh": "鹿管理单元（DMU A1—D2：合法雄鹿标准和母鹿日按单元）",
+      "file": "dmus.geojson",
+      "source": {
+        "label": "Florida Fish and Wildlife Conservation Commission (FWC), \"White-tailed Deer Management Unit Areas in Florida\" (FWC Open Data, Division of Hunting and Game Management; 12 DMUs with field Zone A-D)",
+        "url": "https://gis.myfwc.com/hosting/rest/services/Open_Data/White_tailed_Deer_Management_Unit_Areas/MapServer/4",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "FWC, 2026-2027 Florida Hunting Regulations (eRegulations), Deer Seasons & Bag Limits (Zones A-D; antlerless deer by DMU A2, A3, C1-C6; \"Hunting Zones and Deer Management Units (DMUs)\")",
+          "url": "https://www.eregulations.com/florida/hunting/deer-seasons-bag-limits",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "FWC, 2026-2027 Florida Hunting Regulations handbook (full PDF on eRegulations: DMU antler / antlerless rules, WMA list pp. 26-37, national wildlife refuges p. 38)",
+          "url": "https://www.eregulations.com/assets/docs/guides/26FLHD_LR3.pdf",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "a1",
+          "name": "Deer Management Unit A1 (Zone A)"
+        },
+        {
+          "zoneId": "a2",
+          "name": "Deer Management Unit A2 (Zone A)"
+        },
+        {
+          "zoneId": "a3",
+          "name": "Deer Management Unit A3 (Zone A)"
+        },
+        {
+          "zoneId": "b1",
+          "name": "Deer Management Unit B1 (Zone B)"
+        },
+        {
+          "zoneId": "c1",
+          "name": "Deer Management Unit C1 (Zone C)"
+        },
+        {
+          "zoneId": "c2",
+          "name": "Deer Management Unit C2 (Zone C)"
+        },
+        {
+          "zoneId": "c3",
+          "name": "Deer Management Unit C3 (Zone C)"
+        },
+        {
+          "zoneId": "c4",
+          "name": "Deer Management Unit C4 (Zone C)"
+        },
+        {
+          "zoneId": "c5",
+          "name": "Deer Management Unit C5 (Zone C)"
+        },
+        {
+          "zoneId": "c6",
+          "name": "Deer Management Unit C6 (Zone C)"
+        },
+        {
+          "zoneId": "d1",
+          "name": "Deer Management Unit D1 (Zone D)"
+        },
+        {
+          "zoneId": "d2",
+          "name": "Deer Management Unit D2 (Zone D)"
+        }
+      ]
+    },
+    {
+      "layer": "turkey-zones",
+      "nameZh": "春季火鸡分区（State Road 70 以北 / 以南：春季火鸡季和青少年火鸡猎日期不同）",
+      "file": "turkey-zones.geojson",
+      "source": {
+        "label": "FWC, 2026-2027 Florida Hunting Regulations (eRegulations), Turkey Seasons & Bag Limits (fall seasons by Zone A-D; spring seasons \"North of State Road 70\" / \"South of State Road 70\")",
+        "url": "https://www.eregulations.com/florida/hunting/turkey-seasons-bag-limits",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 primary and secondary roads, Florida (tl_2025_12_prisecroads: State Road 70)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/PRISECROADS/tl_2025_12_prisecroads.zip",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Florida Fish and Wildlife Conservation Commission (FWC), \"White-tailed Deer Management Unit Areas in Florida\" (FWC Open Data, Division of Hunting and Game Management; 12 DMUs with field Zone A-D)",
+          "url": "https://gis.myfwc.com/hosting/rest/services/Open_Data/White_tailed_Deer_Management_Unit_Areas/MapServer/4",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "north",
+          "name": "North of State Road 70 (spring turkey)"
+        },
+        {
+          "zoneId": "south",
+          "name": "South of State Road 70 (spring turkey)"
+        }
+      ]
+    },
+    {
+      "layer": "wmas",
+      "nameZh": "公共狩猎地（WMA、WEA、公共小型猎物狩猎区、军事基地和保护区，按 FWC 五个大区的名单）",
+      "file": "wmas.geojson",
+      "source": {
+        "label": "Florida Fish and Wildlife Conservation Commission (FWC), \"Wildlife Management Areas Florida\" (FWC Open Data, gis.myfwc.com; the WMA system: WMAs, WEAs, public use areas, military areas, STA small-game areas)",
+        "url": "https://gis.myfwc.com/mapping/rest/services/Open_Data/Wildlife_Management_Areas_Florida/MapServer/1",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "Florida Fish and Wildlife Conservation Commission (FWC), \"Hunt_Areas_2_FINAL\" (FWC's hunt-area polygons on ArcGIS Online, September 2026: WMAs, public small-game hunting areas, NWRs)",
+          "url": "https://services2.arcgis.com/z6TmTIyYXEYhuNM0/arcgis/rest/services/Hunt_Areas_2_FINAL/FeatureServer/0",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "U.S. Fish and Wildlife Service, \"FWS National Hunt Units 2026-2027\" (FWS_NWRS_HQ_PublicHuntUnits_view; hunt units of the Florida national wildlife refuges, field Huntable)",
+          "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "FWC, 2026-2027 Florida Hunting Regulations (eRegulations), Northwest Region (area list with acres, counties, season codes and quota-permit rules)",
+          "url": "https://www.eregulations.com/florida/hunting/northwest-region",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "FWC, 2026-2027 Florida Hunting Regulations (eRegulations), North Central Region (area list with acres, counties, season codes and quota-permit rules)",
+          "url": "https://www.eregulations.com/florida/hunting/north-central-region",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "FWC, 2026-2027 Florida Hunting Regulations (eRegulations), Northeast Region (area list with acres, counties, season codes and quota-permit rules)",
+          "url": "https://www.eregulations.com/florida/hunting/northeast-region",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "FWC, 2026-2027 Florida Hunting Regulations (eRegulations), Southwest Region (area list with acres, counties, season codes and quota-permit rules)",
+          "url": "https://www.eregulations.com/florida/hunting/southwest-region",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "FWC, 2026-2027 Florida Hunting Regulations (eRegulations), South Region (area list with acres, counties, season codes and quota-permit rules)",
+          "url": "https://www.eregulations.com/florida/hunting/south-region",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "a-1-feb-impoundment-public-small-game-hunting-area",
+          "name": "A-1 FEB Impoundment Public Small-Game Hunting Area"
+        },
+        {
+          "zoneId": "allapattah-flats",
+          "name": "Allapattah Flats"
+        },
+        {
+          "zoneId": "alligator-lake-public-small-game-hunting-area",
+          "name": "Alligator Lake Public Small-Game Hunting Area"
+        },
+        {
+          "zoneId": "andrews",
+          "name": "Andrews"
+        },
+        {
+          "zoneId": "apalachee",
+          "name": "Apalachee"
+        },
+        {
+          "zoneId": "apalachicola",
+          "name": "Apalachicola"
+        },
+        {
+          "zoneId": "apalachicola-bradwell-unit",
+          "name": "Apalachicola—Bradwell Unit"
+        },
+        {
+          "zoneId": "apalachicola-river-wea",
+          "name": "Apalachicola River WEA"
+        },
+        {
+          "zoneId": "arbuckle",
+          "name": "Arbuckle"
+        },
+        {
+          "zoneId": "arm-loxahatchee-nwr",
+          "name": "A.R.M. Loxahatchee NWR"
+        },
+        {
+          "zoneId": "aucilla",
+          "name": "Aucilla"
+        },
+        {
+          "zoneId": "avon-park-afr",
+          "name": "Avon Park AFR"
+        },
+        {
+          "zoneId": "babcock-ranch-preserve",
+          "name": "Babcock Ranch Preserve"
+        },
+        {
+          "zoneId": "babcock-webb",
+          "name": "Babcock/Webb"
+        },
+        {
+          "zoneId": "babcock-webb-punta-gorda-water-treatment-facility",
+          "name": "Babcock/Webb—Punta Gorda Water Treatment Facility"
+        },
+        {
+          "zoneId": "babcock-webb-yucca-pens-unit",
+          "name": "Babcock/Webb—Yucca Pens Unit"
+        },
+        {
+          "zoneId": "beaverdam-creek",
+          "name": "Beaverdam Creek"
+        },
+        {
+          "zoneId": "belmore",
+          "name": "Belmore"
+        },
+        {
+          "zoneId": "big-bend-hickory-mound-unit",
+          "name": "Big Bend—Hickory Mound Unit"
+        },
+        {
+          "zoneId": "big-bend-jena-unit",
+          "name": "Big Bend—Jena Unit"
+        },
+        {
+          "zoneId": "big-bend-snipe-island-unit",
+          "name": "Big Bend—Snipe Island Unit"
+        },
+        {
+          "zoneId": "big-bend-spring-creek-unit",
+          "name": "Big Bend—Spring Creek Unit"
+        },
+        {
+          "zoneId": "big-bend-tide-swamp-unit",
+          "name": "Big Bend—Tide Swamp Unit"
+        },
+        {
+          "zoneId": "big-cypress",
+          "name": "Big Cypress"
+        },
+        {
+          "zoneId": "big-shoals",
+          "name": "Big Shoals"
+        },
+        {
+          "zoneId": "blackwater",
+          "name": "Blackwater"
+        },
+        {
+          "zoneId": "blackwater-carr-unit",
+          "name": "Blackwater—Carr Unit"
+        },
+        {
+          "zoneId": "blackwater-hutton-unit",
+          "name": "Blackwater—Hutton Unit"
+        },
+        {
+          "zoneId": "box-r",
+          "name": "Box-R"
+        },
+        {
+          "zoneId": "buck-lake",
+          "name": "Buck Lake"
+        },
+        {
+          "zoneId": "c-23-24-reservoir-public-small-game-hunting-area",
+          "name": "C-23/24 Reservoir Public Small-Game Hunting Area"
+        },
+        {
+          "zoneId": "camp-blanding",
+          "name": "Camp Blanding"
+        },
+        {
+          "zoneId": "caravelle-ranch",
+          "name": "Caravelle Ranch"
+        },
+        {
+          "zoneId": "cary",
+          "name": "Cary"
+        },
+        {
+          "zoneId": "cedar-key-scrub",
+          "name": "Cedar Key Scrub"
+        },
+        {
+          "zoneId": "charles-h-bronson",
+          "name": "Charles H. Bronson"
+        },
+        {
+          "zoneId": "chassahowitzka",
+          "name": "Chassahowitzka"
+        },
+        {
+          "zoneId": "chipola-river",
+          "name": "Chipola River"
+        },
+        {
+          "zoneId": "choctawhatchee-river",
+          "name": "Choctawhatchee River"
+        },
+        {
+          "zoneId": "citrus",
+          "name": "Citrus"
+        },
+        {
+          "zoneId": "creek-ranch",
+          "name": "Creek Ranch"
+        },
+        {
+          "zoneId": "crew-wea",
+          "name": "CREW WEA"
+        },
+        {
+          "zoneId": "croom",
+          "name": "Croom"
+        },
+        {
+          "zoneId": "cypress-creek",
+          "name": "Cypress Creek"
+        },
+        {
+          "zoneId": "deep-creek",
+          "name": "Deep Creek"
+        },
+        {
+          "zoneId": "devils-hammock",
+          "name": "Devil's Hammock"
+        },
+        {
+          "zoneId": "dinner-island-ranch",
+          "name": "Dinner Island Ranch"
+        },
+        {
+          "zoneId": "dinner-island-ranch-caracara-unit",
+          "name": "Dinner Island Ranch—Caracara Unit"
+        },
+        {
+          "zoneId": "dunns-creek",
+          "name": "Dunns Creek"
+        },
+        {
+          "zoneId": "dupuis-wea",
+          "name": "Dupuis WEA"
+        },
+        {
+          "zoneId": "econfina-creek",
+          "name": "Econfina Creek"
+        },
+        {
+          "zoneId": "econfina-creek-fitzhugh-carter-tract",
+          "name": "Econfina Creek—Fitzhugh Carter Tract"
+        },
+        {
+          "zoneId": "eglin-afb",
+          "name": "Eglin AFB"
+        },
+        {
+          "zoneId": "emeralda-marsh-public-small-game-hunting-area",
+          "name": "Emeralda Marsh Public Small-Game Hunting Area"
+        },
+        {
+          "zoneId": "escambia-river",
+          "name": "Escambia River"
+        },
+        {
+          "zoneId": "escribano-point",
+          "name": "Escribano Point"
+        },
+        {
+          "zoneId": "etoniah-creek",
+          "name": "Etoniah Creek"
+        },
+        {
+          "zoneId": "everglades-and-francis-s-taylor",
+          "name": "Everglades & Francis S. Taylor"
+        },
+        {
+          "zoneId": "everglades-headwaters-nwr-hatchineha-unit",
+          "name": "Everglades Headwaters NWR—Hatchineha Unit"
+        },
+        {
+          "zoneId": "everglades-headwaters-nwr-kissimmee-bend-unit",
+          "name": "Everglades Headwaters NWR—Kissimmee Bend Unit"
+        },
+        {
+          "zoneId": "everglades-headwaters-nwr-okeechobee-unit",
+          "name": "Everglades Headwaters NWR—Okeechobee Unit"
+        },
+        {
+          "zoneId": "fellsmere-area-1-public-small-game-hunting-area",
+          "name": "Fellsmere Area 1 Public Small-Game Hunting Area"
+        },
+        {
+          "zoneId": "fisheating-creek",
+          "name": "Fisheating Creek"
+        },
+        {
+          "zoneId": "florida-panther-nwr",
+          "name": "Florida Panther NWR"
+        },
+        {
+          "zoneId": "flying-eagle",
+          "name": "Flying Eagle"
+        },
+        {
+          "zoneId": "fort-drum",
+          "name": "Fort Drum"
+        },
+        {
+          "zoneId": "fort-white-wea",
+          "name": "Fort White WEA"
+        },
+        {
+          "zoneId": "four-creeks",
+          "name": "Four Creeks"
+        },
+        {
+          "zoneId": "garcon-point",
+          "name": "Garcon Point"
+        },
+        {
+          "zoneId": "goethe",
+          "name": "Goethe"
+        },
+        {
+          "zoneId": "gores-landing",
+          "name": "Gores Landing"
+        },
+        {
+          "zoneId": "green-swamp",
+          "name": "Green Swamp"
+        },
+        {
+          "zoneId": "green-swamp-west-unit",
+          "name": "Green Swamp—West Unit"
+        },
+        {
+          "zoneId": "grove-park",
+          "name": "Grove Park"
+        },
+        {
+          "zoneId": "guana-river",
+          "name": "Guana River"
+        },
+        {
+          "zoneId": "guana-river-lake-ponte-vedra-public-small-game-hunting-area",
+          "name": "Guana River—Lake Ponte Vedra Public Small-Game Hunting Area"
+        },
+        {
+          "zoneId": "gulf-hammock",
+          "name": "Gulf Hammock"
+        },
+        {
+          "zoneId": "half-moon",
+          "name": "Half Moon"
+        },
+        {
+          "zoneId": "hatchet-creek",
+          "name": "Hatchet Creek"
+        },
+        {
+          "zoneId": "herky-huffman-bull-creek",
+          "name": "Herky Huffman/Bull Creek"
+        },
+        {
+          "zoneId": "hickory-hammock",
+          "name": "Hickory Hammock"
+        },
+        {
+          "zoneId": "hilochee",
+          "name": "Hilochee"
+        },
+        {
+          "zoneId": "hilochee-osprey-unit",
+          "name": "Hilochee—Osprey Unit"
+        },
+        {
+          "zoneId": "holey-land",
+          "name": "Holey Land"
+        },
+        {
+          "zoneId": "holton-creek",
+          "name": "Holton Creek"
+        },
+        {
+          "zoneId": "homosassa",
+          "name": "Homosassa"
+        },
+        {
+          "zoneId": "jennings-forest",
+          "name": "Jennings Forest"
+        },
+        {
+          "zoneId": "joe-budd",
+          "name": "Joe Budd"
+        },
+        {
+          "zoneId": "jones-hungryland-wea",
+          "name": "Jones/Hungryland WEA"
+        },
+        {
+          "zoneId": "jp-hall-bayard-point",
+          "name": "J.P. Hall Bayard Point"
+        },
+        {
+          "zoneId": "jumper-creek",
+          "name": "Jumper Creek"
+        },
+        {
+          "zoneId": "juniper-creek",
+          "name": "Juniper Creek"
+        },
+        {
+          "zoneId": "jw-corbett",
+          "name": "J.W. Corbett"
+        },
+        {
+          "zoneId": "kicco",
+          "name": "KICCO"
+        },
+        {
+          "zoneId": "kissimmee-chain-of-lakes-area",
+          "name": "Kissimmee Chain of Lakes Area"
+        },
+        {
+          "zoneId": "kissimmee-chain-of-lakes-rolling-meadows-unit",
+          "name": "Kissimmee Chain of Lakes Rolling Meadows Unit"
+        },
+        {
+          "zoneId": "kissimmee-river-pua",
+          "name": "Kissimmee River PUA"
+        },
+        {
+          "zoneId": "l-kirk-edwards-wea",
+          "name": "L. Kirk Edwards WEA"
+        },
+        {
+          "zoneId": "lafayette-creek",
+          "name": "Lafayette Creek"
+        },
+        {
+          "zoneId": "lafayette-forest-wea",
+          "name": "Lafayette Forest WEA"
+        },
+        {
+          "zoneId": "lake-george",
+          "name": "Lake George"
+        },
+        {
+          "zoneId": "lake-george-dexter-mary-farms-unit",
+          "name": "Lake George—Dexter/Mary Farms Unit"
+        },
+        {
+          "zoneId": "lake-marion-creek",
+          "name": "Lake Marion Creek"
+        },
+        {
+          "zoneId": "lake-monroe",
+          "name": "Lake Monroe"
+        },
+        {
+          "zoneId": "lake-panasoffkee",
+          "name": "Lake Panasoffkee"
+        },
+        {
+          "zoneId": "lake-panasoffkee-public-small-game-hunting-area",
+          "name": "Lake Panasoffkee Public Small-Game Hunting Area"
+        },
+        {
+          "zoneId": "lake-wales-ridge-wea-royce-unit",
+          "name": "Lake Wales Ridge WEA—Royce Unit"
+        },
+        {
+          "zoneId": "lake-woodruff-nwr",
+          "name": "Lake Woodruff NWR"
+        },
+        {
+          "zoneId": "little-big-econ",
+          "name": "Little Big Econ"
+        },
+        {
+          "zoneId": "little-river",
+          "name": "Little River"
+        },
+        {
+          "zoneId": "lochloosa",
+          "name": "Lochloosa"
+        },
+        {
+          "zoneId": "log-landing",
+          "name": "Log Landing"
+        },
+        {
+          "zoneId": "lower-econfina-river",
+          "name": "Lower Econfina River"
+        },
+        {
+          "zoneId": "lower-hillsborough",
+          "name": "Lower Hillsborough"
+        },
+        {
+          "zoneId": "lower-suwannee-nwr",
+          "name": "Lower Suwannee NWR"
+        },
+        {
+          "zoneId": "mallory-swamp",
+          "name": "Mallory Swamp"
+        },
+        {
+          "zoneId": "marshall-swamp",
+          "name": "Marshall Swamp"
+        },
+        {
+          "zoneId": "matanzas",
+          "name": "Matanzas"
+        },
+        {
+          "zoneId": "merritt-island-nwr",
+          "name": "Merritt Island NWR"
+        },
+        {
+          "zoneId": "middle-aucilla",
+          "name": "Middle Aucilla"
+        },
+        {
+          "zoneId": "myakka-state-forest-public-small-game-hunting-area",
+          "name": "Myakka State Forest Public Small-Game Hunting Area"
+        },
+        {
+          "zoneId": "nutrien-white-springs",
+          "name": "Nutrien White Springs"
+        },
+        {
+          "zoneId": "ocala",
+          "name": "Ocala"
+        },
+        {
+          "zoneId": "ochlockonee-river",
+          "name": "Ochlockonee River"
+        },
+        {
+          "zoneId": "ocklawaha-prairie-public-small-game-hunting-area",
+          "name": "Ocklawaha Prairie Public Small-Game Hunting Area"
+        },
+        {
+          "zoneId": "okaloacoochee-slough",
+          "name": "Okaloacoochee Slough"
+        },
+        {
+          "zoneId": "orange-creek-public-small-game-hunting-area",
+          "name": "Orange Creek Public Small-Game Hunting Area"
+        },
+        {
+          "zoneId": "orange-hammock",
+          "name": "Orange Hammock"
+        },
+        {
+          "zoneId": "osceola",
+          "name": "Osceola"
+        },
+        {
+          "zoneId": "perdido-river",
+          "name": "Perdido River"
+        },
+        {
+          "zoneId": "picayune-strand",
+          "name": "Picayune Strand"
+        },
+        {
+          "zoneId": "pine-log",
+          "name": "Pine Log"
+        },
+        {
+          "zoneId": "pine-meadows-public-small-game-hunting-area",
+          "name": "Pine Meadows Public Small-Game Hunting Area"
+        },
+        {
+          "zoneId": "plank-road",
+          "name": "Plank Road"
+        },
+        {
+          "zoneId": "point-washington",
+          "name": "Point Washington"
+        },
+        {
+          "zoneId": "potts",
+          "name": "Potts"
+        },
+        {
+          "zoneId": "raiford",
+          "name": "Raiford"
+        },
+        {
+          "zoneId": "ralph-e-simmons",
+          "name": "Ralph E. Simmons"
+        },
+        {
+          "zoneId": "rice-creek",
+          "name": "Rice Creek"
+        },
+        {
+          "zoneId": "richloam",
+          "name": "Richloam"
+        },
+        {
+          "zoneId": "richloam-baird-unit",
+          "name": "Richloam—Baird Unit"
+        },
+        {
+          "zoneId": "rock-springs-run",
+          "name": "Rock Springs Run"
+        },
+        {
+          "zoneId": "rocky-glades-public-small-game-hunting-area",
+          "name": "Rocky Glades Public Small-Game Hunting Area"
+        },
+        {
+          "zoneId": "ross-prairie",
+          "name": "Ross Prairie"
+        },
+        {
+          "zoneId": "rotenberger",
+          "name": "Rotenberger"
+        },
+        {
+          "zoneId": "salt-lake",
+          "name": "Salt Lake"
+        },
+        {
+          "zoneId": "santa-fe-swamp-wea",
+          "name": "Santa Fe Swamp WEA"
+        },
+        {
+          "zoneId": "seminole-forest",
+          "name": "Seminole Forest"
+        },
+        {
+          "zoneId": "seminole-forest-lake-tracy-unit",
+          "name": "Seminole Forest—Lake Tracy Unit"
+        },
+        {
+          "zoneId": "seminole-ranch",
+          "name": "Seminole Ranch"
+        },
+        {
+          "zoneId": "silver-springs-forest",
+          "name": "Silver Springs Forest"
+        },
+        {
+          "zoneId": "southern-glades-wea",
+          "name": "Southern Glades WEA"
+        },
+        {
+          "zoneId": "spirit-of-the-wild",
+          "name": "Spirit-of-the-Wild"
+        },
+        {
+          "zoneId": "st-marks-nwr",
+          "name": "St. Marks NWR"
+        },
+        {
+          "zoneId": "st-vincent-nwr",
+          "name": "St. Vincent NWR"
+        },
+        {
+          "zoneId": "sta-1-west-public-small-game-hunting-area",
+          "name": "STA 1 West Public Small-Game Hunting Area"
+        },
+        {
+          "zoneId": "sta-2-public-small-game-hunting-area",
+          "name": "STA 2 Public Small-Game Hunting Area"
+        },
+        {
+          "zoneId": "sta-3-4-public-small-game-hunting-area",
+          "name": "STA 3/4 Public Small-Game Hunting Area"
+        },
+        {
+          "zoneId": "sta-5-6-public-small-game-hunting-area",
+          "name": "STA 5/6 Public Small-Game Hunting Area"
+        },
+        {
+          "zoneId": "steinhatchee-springs",
+          "name": "Steinhatchee Springs"
+        },
+        {
+          "zoneId": "suwannee-ridge-wea",
+          "name": "Suwannee Ridge WEA"
+        },
+        {
+          "zoneId": "t-m-goodwin",
+          "name": "T. M. Goodwin"
+        },
+        {
+          "zoneId": "talquin",
+          "name": "Talquin"
+        },
+        {
+          "zoneId": "tates-hell",
+          "name": "Tate's Hell"
+        },
+        {
+          "zoneId": "tates-hell-st-james-island-unit",
+          "name": "Tate's Hell—St. James Island Unit"
+        },
+        {
+          "zoneId": "tates-hell-womack-creek-unit",
+          "name": "Tate's Hell—Womack Creek Unit"
+        },
+        {
+          "zoneId": "telogia-creek",
+          "name": "Telogia Creek"
+        },
+        {
+          "zoneId": "ten-thousand-islands-nwr",
+          "name": "Ten Thousand Islands NWR"
+        },
+        {
+          "zoneId": "tenoroc-public-small-game-hunting-area",
+          "name": "Tenoroc Public Small-Game Hunting Area"
+        },
+        {
+          "zoneId": "thomas-creek-kings-road-unit",
+          "name": "Thomas Creek Kings Road Unit"
+        },
+        {
+          "zoneId": "three-lakes",
+          "name": "Three Lakes"
+        },
+        {
+          "zoneId": "three-lakes-prairie-lakes-unit",
+          "name": "Three Lakes—Prairie Lakes Unit"
+        },
+        {
+          "zoneId": "tiger-bay",
+          "name": "Tiger Bay"
+        },
+        {
+          "zoneId": "tiger-bay-rima-ridge-unit",
+          "name": "Tiger Bay—Rima Ridge Unit"
+        },
+        {
+          "zoneId": "triple-n-ranch",
+          "name": "Triple N Ranch"
+        },
+        {
+          "zoneId": "troy-springs",
+          "name": "Troy Springs"
+        },
+        {
+          "zoneId": "twin-rivers",
+          "name": "Twin Rivers"
+        },
+        {
+          "zoneId": "twin-rivers-blue-springs-unit",
+          "name": "Twin Rivers—Blue Springs Unit"
+        },
+        {
+          "zoneId": "tyndall-afb",
+          "name": "Tyndall AFB"
+        },
+        {
+          "zoneId": "upper-hillsborough",
+          "name": "Upper Hillsborough"
+        },
+        {
+          "zoneId": "upper-st-johns-river-marsh",
+          "name": "Upper St. Johns River Marsh"
+        },
+        {
+          "zoneId": "wakulla",
+          "name": "Wakulla"
+        },
+        {
+          "zoneId": "walk-in-the-water",
+          "name": "Walk-in-the-Water"
+        },
+        {
+          "zoneId": "watermelon-pond-wea",
+          "name": "Watermelon Pond WEA"
+        },
+        {
+          "zoneId": "weekiwachee",
+          "name": "Weekiwachee"
+        },
+        {
+          "zoneId": "william-beardall-tosohatchee",
+          "name": "William Beardall Tosohatchee"
+        },
+        {
+          "zoneId": "yellow-river",
+          "name": "Yellow River"
+        }
+      ]
+    },
+    {
+      "layer": "refuges",
+      "nameZh": "其他国家野生动物保护区（不在 FWC 公共狩猎地名单里的 NWR 狩猎单元）",
+      "file": "refuges.geojson",
+      "source": {
+        "label": "U.S. Fish and Wildlife Service, \"FWS National Hunt Units 2026-2027\" (FWS_NWRS_HQ_PublicHuntUnits_view; hunt units of the Florida national wildlife refuges, field Huntable)",
+        "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "FWC, 2026-2027 Florida Hunting Regulations handbook (full PDF on eRegulations: DMU antler / antlerless rules, WMA list pp. 26-37, national wildlife refuges p. 38)",
+          "url": "https://www.eregulations.com/assets/docs/guides/26FLHD_LR3.pdf",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "chassahowitzka-nwr",
+          "name": "Chassahowitzka NWR (hunt units)"
+        }
+      ]
+    },
+    {
+      "layer": "fwc-regions",
+      "nameZh": "FWC 五个大区（Northwest、North Central、Northeast、Southwest、South：公共狩猎地按大区列出）",
+      "file": "fwc-regions.geojson",
+      "source": {
+        "label": "Florida Fish and Wildlife Conservation Commission (FWC-FWRI), \"FWC Regions\" (FWC Open Data)",
+        "url": "https://gis.myfwc.com/hosting/rest/services/Open_Data/FWC_Regions/MapServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "FWC, 2026-2027 Florida Hunting Regulations (eRegulations), Public Hunting (WMA permits, quota permits, special-opportunity hunts)",
+          "url": "https://www.eregulations.com/florida/hunting/public-hunting",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "northwest",
+          "name": "FWC Northwest Region"
+        },
+        {
+          "zoneId": "north-central",
+          "name": "FWC North Central Region"
+        },
+        {
+          "zoneId": "northeast",
+          "name": "FWC Northeast Region"
+        },
+        {
+          "zoneId": "southwest",
+          "name": "FWC Southwest Region"
+        },
+        {
+          "zoneId": "south",
+          "name": "FWC South Region"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "wmas",
+      "nameZh": "没有官方边界的公共狩猎地（2026—27 年新设的 Catlett、Lochloosa Slough 两个 WMA 和三处公共小型猎物狩猎区）和公共狩猎地内部的分区",
+      "source": {
+        "label": "FWC, 2026-2027 Florida Hunting Regulations (eRegulations), Public Hunting (WMA permits, quota permits, special-opportunity hunts)",
+        "url": "https://www.eregulations.com/florida/hunting/public-hunting",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "Florida Fish and Wildlife Conservation Commission (FWC), \"Wildlife Management Areas Florida\" (FWC Open Data, gis.myfwc.com; the WMA system: WMAs, WEAs, public use areas, military areas, STA small-game areas)",
+          "url": "https://gis.myfwc.com/mapping/rest/services/Open_Data/Wildlife_Management_Areas_Florida/MapServer/1",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Florida Fish and Wildlife Conservation Commission (FWC), \"Hunt_Areas_2_FINAL\" (FWC's hunt-area polygons on ArcGIS Online, September 2026: WMAs, public small-game hunting areas, NWRs)",
+          "url": "https://services2.arcgis.com/z6TmTIyYXEYhuNM0/arcgis/rest/services/Hunt_Areas_2_FINAL/FeatureServer/0",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "c-44-sta-public-small-game-hunting-area",
+          "reason": "C-44 STA Public Small-Game Hunting Area (7,619 acres on the region page): no polygon in FWC's WMA layer or hunt-area layer. Leave zoneIds off, or `counties` with the county the region page names."
+        },
+        {
+          "zoneId": "catlett",
+          "reason": "Catlett (1,578 acres on the region page): new WMA for 2026-27 (\"Three new public hunting areas have been established: Catlett WMA 1,563 acres in Clay County ...\"): not yet in FWC's WMA layer or hunt-area layer. Leave zoneIds off, or `counties` with the county the region page names."
+        },
+        {
+          "zoneId": "green-heart-of-the-everglades-public-small-game-hunting-area",
+          "reason": "Green Heart of the Everglades Public Small-Game Hunting Area (11,053 acres on the region page): no polygon in FWC's WMA layer or hunt-area layer. Leave zoneIds off, or `counties` with the county the region page names."
+        },
+        {
+          "zoneId": "lake-apopka-north-shore-public-small-game-hunting-area",
+          "reason": "Lake Apopka North Shore Public Small-Game Hunting Area (3,150 acres on the region page): no polygon in FWC's WMA layer or hunt-area layer. Leave zoneIds off, or `counties` with the county the region page names."
+        },
+        {
+          "zoneId": "lochloosa-slough",
+          "reason": "Lochloosa Slough (5,303 acres on the region page): new WMA for 2026-27 (\"... and Lochloosa Slough WMA 5,247 acres in Alachua County\"): not yet in FWC's WMA layer or hunt-area layer. Leave zoneIds off, or `counties` with the county the region page names."
+        },
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: sub-areas named in the region pages and the handbook (still-hunt areas such as Pinhook Still Hunt Area, quota zones such as Zone A of Apalachee or the North / South Zones of Choctawhatchee River, the Field Trial Area of Blackwater, the Spring Turkey Quota Area, recreational-access units, the \"24 North Florida WMAs\", dove fields, waterfowl and youth areas, campgrounds) are part of their area's polygon; FWC hunt-area polygons for areas not on the 2026-27 region pages (\"Flint Rock\", \"Frog Pond North\") and the WMA-layer records of areas with no hunting entry (most WEAs, e.g. Florida Keys WEA, Lake Wales Ridge WEA tracts other than Royce, Chinsegut, Split Oak Forest, Everglades Headwaters NWR Arbuckle Unit) are left out."
+        }
+      ]
+    },
+    {
+      "layer": "refuges",
+      "nameZh": "FWC 名单里的保护区（在 wmas 层）、没有可打猎单元的保护区和各保护区单独的狩猎单元",
+      "source": {
+        "label": "U.S. Fish and Wildlife Service, \"FWS National Hunt Units 2026-2027\" (FWS_NWRS_HQ_PublicHuntUnits_view; hunt units of the Florida national wildlife refuges, field Huntable)",
+        "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "FWC, 2026-2027 Florida Hunting Regulations handbook (full PDF on eRegulations: DMU antler / antlerless rules, WMA list pp. 26-37, national wildlife refuges p. 38)",
+          "url": "https://www.eregulations.com/assets/docs/guides/26FLHD_LR3.pdf",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: the NWRs listed on the region pages (Arthur R. Marshall Loxahatchee National Wildlife Refuge, Everglades Headwaters NWR and Conservation Area, Florida Panther National Wildlife Refuge, Lake Woodruff National Wildlife Refuge, Lower Suwannee National Wildlife Refuge, Merritt Island National Wildlife Refuge, St. Marks National Wildlife Refuge, St. Vincent National Wildlife Refuge, Ten Thousand Islands National Wildlife Refuge) are features of `wmas`, not `refuges`; Florida refuges whose USFWS hunt units are all marked not huntable (Archie Carr National Wildlife Refuge, Caloosahatchee National Wildlife Refuge, Cedar Keys National Wildlife Refuge, Crocodile Lake National Wildlife Refuge, Crystal River National Wildlife Refuge, Egmont Key National Wildlife Refuge, Great White Heron National Wildlife Refuge, Island Bay National Wildlife Refuge, J.N. 'Ding' Darling National Wildlife Refuge, Key West National Wildlife Refuge, Lake Wales Ridge National Wildlife Refuge, Matlacha Pass National Wildlife Refuge, Nathaniel P. Reed Hobe Sound National Wildlife Refuge, National Key Deer Refuge, Okefenokee National Wildlife Refuge, Passage Key National Wildlife Refuge, Pelican Island National Wildlife Refuge, Pine Island National Wildlife Refuge, Pinellas National Wildlife Refuge, St. Johns National Wildlife Refuge) have no feature; the individual hunt units of a refuge are merged into one feature."
+        }
+      ]
+    },
+    {
+      "layer": "deer-zones",
+      "nameZh": "CWD 管理区（地图只在 FWC 网站上）和狩猎区里的公共狩猎地（有各自的季节和规定）",
+      "source": {
+        "label": "FWC, 2026-2027 Florida Hunting Regulations (eRegulations), Deer Seasons & Bag Limits (Zones A-D; antlerless deer by DMU A2, A3, C1-C6; \"Hunting Zones and Deer Management Units (DMUs)\")",
+        "url": "https://www.eregulations.com/florida/hunting/deer-seasons-bag-limits",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "Florida Fish and Wildlife Conservation Commission (FWC), \"White-tailed Deer Management Unit Areas in Florida\" (FWC Open Data, Division of Hunting and Game Management; 12 DMUs with field Zone A-D)",
+          "url": "https://gis.myfwc.com/hosting/rest/services/Open_Data/White_tailed_Deer_Management_Unit_Areas/MapServer/4",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: WMAs and refuges have their own seasons (use `wmas` / `refuges`); the CWD Management Zone (\"Visit MyFWC.com/CWD for map of zone\") is not drawn: the map is only on FWC's website, which is off-limits, and no public FWC GIS layer of it was found."
+        }
+      ]
+    },
+    {
+      "layer": "dmus",
+      "nameZh": "Collier 县禁猎鹿区和佛罗里达礁岛群（按县使用）",
+      "source": {
+        "label": "FWC, 2026-2027 Florida Hunting Regulations (eRegulations), General Information",
+        "url": "https://www.eregulations.com/florida/hunting/general-information",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "FWC, 2026-2027 Florida Hunting Regulations handbook (full PDF on eRegulations: DMU antler / antlerless rules, WMA list pp. 26-37, national wildlife refuges p. 38)",
+          "url": "https://www.eregulations.com/assets/docs/guides/26FLHD_LR3.pdf",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: the Collier County no-deer area (south of S.R. 84 (I-75), west of S.R. 29, north of U.S. 41, east of Fakahatchee Strand State Preserve) and the Florida Keys are not separate polygons (use `counties` [\"collier\"] / [\"monroe\"])."
+        }
+      ]
+    },
+    {
+      "layer": "turkey-zones",
+      "nameZh": "东部 / 奥西奥拉火鸡亚种分布区",
+      "source": {
+        "label": "FWC, 2026-2027 Florida Hunting Regulations (eRegulations), Turkey Seasons & Bag Limits (fall seasons by Zone A-D; spring seasons \"North of State Road 70\" / \"South of State Road 70\")",
+        "url": "https://www.eregulations.com/florida/hunting/turkey-seasons-bag-limits",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 primary and secondary roads, Florida (tl_2025_12_prisecroads: State Road 70)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/PRISECROADS/tl_2025_12_prisecroads.zip",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: the Eastern / Osceola wild turkey subspecies ranges are not drawn; the spring turkey line is SR 70 only (the handbook's \"Spring Turkey Season Line\")."
+        }
+      ]
+    },
+    {
+      "layer": "alligator-units",
+      "nameZh": "短吻鳄管理单元（手册没有给出单元名单和边界，没有公开图层）",
+      "source": {
+        "label": "FWC, 2026-2027 Florida Hunting Regulations (eRegulations), Alligator Hunting Adventure (statewide alligator harvest program; harvest units drawn by phase)",
+        "url": "https://www.eregulations.com/florida/hunting/alligator-hunting-adventure",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "the alligator management units (\"Each permit allows the harvest of two alligators at a specific alligator management unit\"; \"Random drawings are held to distribute all available alligator harvest permits\") are not drawn: the handbook prints no unit list or boundaries, the unit maps are on FWC's website (off-limits), and no public FWC GIS layer of them was found. Leave zoneIds off."
+        }
+      ]
+    },
+    {
+      "layer": "bear-units",
+      "nameZh": "熊管理单元（手册没有熊季，没有狩猎使用）",
+      "source": {
+        "label": "FWC, 2026-2027 Florida Hunting Regulations handbook (full PDF on eRegulations: DMU antler / antlerless rules, WMA list pp. 26-37, national wildlife refuges p. 38)",
+        "url": "https://www.eregulations.com/assets/docs/guides/26FLHD_LR3.pdf",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "FWC's \"Bear Management Units in Florida\" layer exists, but the handbook says \"Information regarding bear management is not contained in this handbook\" and prints no bear season, so no hunt uses it; not drawn."
+        }
+      ]
+    },
+    {
+      "layer": "counties",
+      "nameZh": "Lake Miccosukee、Collier 县禁猎鹿区和佛罗里达礁岛群（按所在县使用）",
+      "source": {
+        "label": "FWC, 2026-2027 Florida Hunting Regulations (eRegulations), General Information",
+        "url": "https://www.eregulations.com/florida/hunting/general-information",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "Florida Fish and Wildlife Conservation Commission (FWC-FWRI), \"Florida County Polygons\" (1:24,000)",
+          "url": "https://gis.myfwc.com/hosting/rest/services/Projects_FWC/Florida_Counties_1_24000/MapServer/0",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: Lake Miccosukee, the Collier County no-deer area and the Florida Keys are not drawn as their own polygons (use the county)."
+        }
+      ]
+    }
+  ]
+}
