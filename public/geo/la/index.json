@@ -1,0 +1,1270 @@
+{
+  "mapNoteZh": "路易斯安那州共 11 个地图层，边界全部来自官方 GIS，没有从 PDF 地图或图片描图：路易斯安那州野生动物和渔业部（LDWF）在 ArcGIS Online 上为它的“Louisiana Outdoor Explorer”狩猎地图发布的教区界（64 个教区，路易斯安那州的“县”叫 parish）、鹿区（Deer Hunting Areas 1—10）、火鸡区（Turkey Hunting Areas A、B、C）、水禽分区（West / East Zone）、鸽子分区（North / South Zone）、CWD（鹿慢性消耗病）管理区（2026 年 6 月版，分 Catahoula、Concordia、Ouachita、Tensas 四片）、黑熊区（Bear Areas 1—7）、短吻鳄分区（East / West Zone）、野生动物管理区（WMA，54 处）和其他联邦土地（Kisatchie 国家森林，陆军工程兵团的 Indian Bayou、Old River Control and Lock Area、Bonnet Carre Spillway，国家公园管理局的 Barataria Preserve），以及美国鱼类及野生动物管理局（USFWS）2026—2027 年狩猎单元图层里 20 个国家野生动物保护区（NWR）可以打猎的单元。LDWF 的鹿区、水禽、鸽子和短吻鳄分区图层最后编辑于 2021 年，火鸡区是 2024 年 4 月版，黑熊区是 2026 年 8 月版；2026—27 年规则手册没有改鹿区、火鸡区、水禽和鸽子分区的边界，我们按手册列出的教区逐个核对过；黑熊区和短吻鳄分区手册里没有，按路易斯安那州行政法典（LAC）第 76 编的文字核对（黑熊区：第 XIX 部分第 109 节，2026 年 6 月修订；短吻鳄分区：第 V 部分第 701 节）。水禽、鸽子、黑熊和短吻鳄分区的分界线还对照了人口普查局 TIGER/Line 公路（短吻鳄分区沿阿查法拉亚河和东岸防洪堤的一段没有核对）。法规没有说明 Allen 和 Jefferson Davis 两个教区里“US 190 以北、US 165 以东”和“US 190 以南、US 165 以西”的部分属于哪个熊区，LDWF 的图层把它们画进熊区 6。鹿区和火鸡区的季节只适用于私有土地，WMA、国家野生动物保护区和联邦土地有各自的季节和规定；CWD 管理区里另有只在私有土地上的弓猎季（鹿区 1、2、6）。和 2026—27 年文字对不上的一处：手册把 East Carroll 教区主防洪堤到密西西比河之间的部分划入火鸡区 C，LDWF 的火鸡区图层没有画这一块。没有画：鹿区里“只准静猎”（still hunting only）的部分和高水位关闭区、西南部加拿大雁禁猎区、WMA 里的分区（青少年区、残障猎人区、禁猎区等）、Kisatchie 国家森林里的 Catahoula 和 Red Dirt 国家野生动物管理保护区（用整个国家森林代替）、保护区里关闭的单元、州立野生动物保护区（手册里没有狩猎季）、短吻鳄的 A—H 休闲狩猎区（按教区划分，用教区层）。各边界只供规划参考，现场以标示为准；USFWS 说明狩猎单元图层只供参考，不是法律测量。为了加载快做了简化：只删减多余的点，相邻分区共用的边界简化后仍重合，边界最多偏离约 16 米；很小的岛和地块会被省略。",
+  "center": [
+    31.0,
+    -91.9
+  ],
+  "zoom": 7,
+  "layers": [
+    {
+      "layer": "parishes",
+      "nameZh": "教区界（64 个教区：路易斯安那州的“县”；鹿区、火鸡区按教区和教区的一部分描述）",
+      "file": "parishes.geojson",
+      "source": {
+        "label": "LDWF (ArcGIS Online), \"Parish Boundaries\" (64 parishes, field PARISH; \"Louisiana Parish Boundaries approved by Resolution of the GIS Council on January 19, 2000\"; layer of LDWF's \"LDWF LOE Go Hunting\" map)",
+        "url": "https://services1.arcgis.com/6euNCaGPCgCzgAVF/arcgis/rest/services/Parish_Boundary/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Deer Hunting - Area 1 (area description: parishes and portions of parishes)",
+          "url": "https://www.eregulations.com/louisiana/hunting/deer-hunting-area-1",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Turkey Seasons (\"2027 TURKEY AREA SCHEDULES\"; Turkey Hunting - Area A / B / C Description)",
+          "url": "https://www.eregulations.com/louisiana/hunting/turkey-seasons",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "acadia",
+          "name": "Acadia Parish"
+        },
+        {
+          "zoneId": "allen",
+          "name": "Allen Parish"
+        },
+        {
+          "zoneId": "ascension",
+          "name": "Ascension Parish"
+        },
+        {
+          "zoneId": "assumption",
+          "name": "Assumption Parish"
+        },
+        {
+          "zoneId": "avoyelles",
+          "name": "Avoyelles Parish"
+        },
+        {
+          "zoneId": "beauregard",
+          "name": "Beauregard Parish"
+        },
+        {
+          "zoneId": "bienville",
+          "name": "Bienville Parish"
+        },
+        {
+          "zoneId": "bossier",
+          "name": "Bossier Parish"
+        },
+        {
+          "zoneId": "caddo",
+          "name": "Caddo Parish"
+        },
+        {
+          "zoneId": "calcasieu",
+          "name": "Calcasieu Parish"
+        },
+        {
+          "zoneId": "caldwell",
+          "name": "Caldwell Parish"
+        },
+        {
+          "zoneId": "cameron",
+          "name": "Cameron Parish"
+        },
+        {
+          "zoneId": "catahoula",
+          "name": "Catahoula Parish"
+        },
+        {
+          "zoneId": "claiborne",
+          "name": "Claiborne Parish"
+        },
+        {
+          "zoneId": "concordia",
+          "name": "Concordia Parish"
+        },
+        {
+          "zoneId": "desoto",
+          "name": "DeSoto Parish"
+        },
+        {
+          "zoneId": "east-baton-rouge",
+          "name": "East Baton Rouge Parish"
+        },
+        {
+          "zoneId": "east-carroll",
+          "name": "East Carroll Parish"
+        },
+        {
+          "zoneId": "east-feliciana",
+          "name": "East Feliciana Parish"
+        },
+        {
+          "zoneId": "evangeline",
+          "name": "Evangeline Parish"
+        },
+        {
+          "zoneId": "franklin",
+          "name": "Franklin Parish"
+        },
+        {
+          "zoneId": "grant",
+          "name": "Grant Parish"
+        },
+        {
+          "zoneId": "iberia",
+          "name": "Iberia Parish"
+        },
+        {
+          "zoneId": "iberville",
+          "name": "Iberville Parish"
+        },
+        {
+          "zoneId": "jackson",
+          "name": "Jackson Parish"
+        },
+        {
+          "zoneId": "jefferson",
+          "name": "Jefferson Parish"
+        },
+        {
+          "zoneId": "jefferson-davis",
+          "name": "Jefferson Davis Parish"
+        },
+        {
+          "zoneId": "lasalle",
+          "name": "LaSalle Parish"
+        },
+        {
+          "zoneId": "lafayette",
+          "name": "Lafayette Parish"
+        },
+        {
+          "zoneId": "lafourche",
+          "name": "Lafourche Parish"
+        },
+        {
+          "zoneId": "lincoln",
+          "name": "Lincoln Parish"
+        },
+        {
+          "zoneId": "livingston",
+          "name": "Livingston Parish"
+        },
+        {
+          "zoneId": "madison",
+          "name": "Madison Parish"
+        },
+        {
+          "zoneId": "morehouse",
+          "name": "Morehouse Parish"
+        },
+        {
+          "zoneId": "natchitoches",
+          "name": "Natchitoches Parish"
+        },
+        {
+          "zoneId": "orleans",
+          "name": "Orleans Parish"
+        },
+        {
+          "zoneId": "ouachita",
+          "name": "Ouachita Parish"
+        },
+        {
+          "zoneId": "plaquemines",
+          "name": "Plaquemines Parish"
+        },
+        {
+          "zoneId": "pointe-coupee",
+          "name": "Pointe Coupee Parish"
+        },
+        {
+          "zoneId": "rapides",
+          "name": "Rapides Parish"
+        },
+        {
+          "zoneId": "red-river",
+          "name": "Red River Parish"
+        },
+        {
+          "zoneId": "richland",
+          "name": "Richland Parish"
+        },
+        {
+          "zoneId": "sabine",
+          "name": "Sabine Parish"
+        },
+        {
+          "zoneId": "st-bernard",
+          "name": "St. Bernard Parish"
+        },
+        {
+          "zoneId": "st-charles",
+          "name": "St. Charles Parish"
+        },
+        {
+          "zoneId": "st-helena",
+          "name": "St. Helena Parish"
+        },
+        {
+          "zoneId": "st-james",
+          "name": "St. James Parish"
+        },
+        {
+          "zoneId": "st-john-the-baptist",
+          "name": "St. John the Baptist Parish"
+        },
+        {
+          "zoneId": "st-landry",
+          "name": "St. Landry Parish"
+        },
+        {
+          "zoneId": "st-martin",
+          "name": "St. Martin Parish"
+        },
+        {
+          "zoneId": "st-mary",
+          "name": "St. Mary Parish"
+        },
+        {
+          "zoneId": "st-tammany",
+          "name": "St. Tammany Parish"
+        },
+        {
+          "zoneId": "tangipahoa",
+          "name": "Tangipahoa Parish"
+        },
+        {
+          "zoneId": "tensas",
+          "name": "Tensas Parish"
+        },
+        {
+          "zoneId": "terrebonne",
+          "name": "Terrebonne Parish"
+        },
+        {
+          "zoneId": "union",
+          "name": "Union Parish"
+        },
+        {
+          "zoneId": "vermilion",
+          "name": "Vermilion Parish"
+        },
+        {
+          "zoneId": "vernon",
+          "name": "Vernon Parish"
+        },
+        {
+          "zoneId": "washington",
+          "name": "Washington Parish"
+        },
+        {
+          "zoneId": "webster",
+          "name": "Webster Parish"
+        },
+        {
+          "zoneId": "west-baton-rouge",
+          "name": "West Baton Rouge Parish"
+        },
+        {
+          "zoneId": "west-carroll",
+          "name": "West Carroll Parish"
+        },
+        {
+          "zoneId": "west-feliciana",
+          "name": "West Feliciana Parish"
+        },
+        {
+          "zoneId": "winn",
+          "name": "Winn Parish"
+        }
+      ]
+    },
+    {
+      "layer": "deer-areas",
+      "nameZh": "鹿区（Deer Hunting Areas 1—10；私有土地的鹿季、限额按区）",
+      "file": "deer-areas.geojson",
+      "source": {
+        "label": "LDWF (ArcGIS Online), \"HuntingAreas\" layer 3 \"Deer Management Areas\" (Deer Hunting Areas 1-10, field Area_ID; layer of LDWF's \"LDWF LOE Go Hunting\" map)",
+        "url": "https://services1.arcgis.com/6euNCaGPCgCzgAVF/arcgis/rest/services/HuntingAreas/FeatureServer/3",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Deer Hunting Areas Map",
+          "url": "https://www.eregulations.com/louisiana/hunting/deer-hunting-areas-map",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Deer Hunting - Area 1 (area description: parishes and portions of parishes)",
+          "url": "https://www.eregulations.com/louisiana/hunting/deer-hunting-area-1",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Deer Hunting - Area 2 (area description: parishes and portions of parishes)",
+          "url": "https://www.eregulations.com/louisiana/hunting/deer-hunting-area-2",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Deer Hunting - Area 3 (area description: parishes and portions of parishes)",
+          "url": "https://www.eregulations.com/louisiana/hunting/deer-hunting-area-3",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Deer Hunting - Area 4 (area description: parishes and portions of parishes)",
+          "url": "https://www.eregulations.com/louisiana/hunting/deer-hunting-area-4",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Deer Hunting - Area 5 (area description: parishes and portions of parishes)",
+          "url": "https://www.eregulations.com/louisiana/hunting/deer-hunting-area-5",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Deer Hunting - Area 6 (area description: parishes and portions of parishes)",
+          "url": "https://www.eregulations.com/louisiana/hunting/deer-hunting-area-6",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Deer Hunting - Area 7 (area description: parishes and portions of parishes)",
+          "url": "https://www.eregulations.com/louisiana/hunting/deer-hunting-area-7",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Deer Hunting - Area 8 (area description: parishes and portions of parishes)",
+          "url": "https://www.eregulations.com/louisiana/hunting/deer-hunting-area-8",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Deer Hunting - Area 9 (area description: parishes and portions of parishes)",
+          "url": "https://www.eregulations.com/louisiana/hunting/deer-hunting-area-9",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Deer Hunting - Area 10 (area description: parishes and portions of parishes)",
+          "url": "https://www.eregulations.com/louisiana/hunting/deer-hunting-area-10",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Deer Hunting Area 1"
+        },
+        {
+          "zoneId": "2",
+          "name": "Deer Hunting Area 2"
+        },
+        {
+          "zoneId": "3",
+          "name": "Deer Hunting Area 3"
+        },
+        {
+          "zoneId": "4",
+          "name": "Deer Hunting Area 4"
+        },
+        {
+          "zoneId": "5",
+          "name": "Deer Hunting Area 5"
+        },
+        {
+          "zoneId": "6",
+          "name": "Deer Hunting Area 6"
+        },
+        {
+          "zoneId": "7",
+          "name": "Deer Hunting Area 7"
+        },
+        {
+          "zoneId": "8",
+          "name": "Deer Hunting Area 8"
+        },
+        {
+          "zoneId": "9",
+          "name": "Deer Hunting Area 9"
+        },
+        {
+          "zoneId": "10",
+          "name": "Deer Hunting Area 10"
+        }
+      ]
+    },
+    {
+      "layer": "turkey-areas",
+      "nameZh": "火鸡区（Turkey Hunting Areas A、B、C；只管私有土地的春季火鸡季）",
+      "file": "turkey-areas.geojson",
+      "source": {
+        "label": "LDWF (ArcGIS Online), web map \"LDWF LOE Go Hunting\", layer \"Turkey Hunting Zones\" (feature collection TurkeyAreas_April2024, field Area: A, B, C)",
+        "url": "https://www.arcgis.com/home/item.html?id=dfb66976eff34d92841be4b8705b2aba",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Turkey Seasons (\"2027 TURKEY AREA SCHEDULES\"; Turkey Hunting - Area A / B / C Description)",
+          "url": "https://www.eregulations.com/louisiana/hunting/turkey-seasons",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "a",
+          "name": "Turkey Hunting Area A"
+        },
+        {
+          "zoneId": "b",
+          "name": "Turkey Hunting Area B"
+        },
+        {
+          "zoneId": "c",
+          "name": "Turkey Hunting Area C"
+        }
+      ]
+    },
+    {
+      "layer": "waterfowl-zones",
+      "nameZh": "水禽分区（West Zone / East Zone：野鸭、骨顶鸡、秋沙鸭和雁）",
+      "file": "waterfowl-zones.geojson",
+      "source": {
+        "label": "LDWF (ArcGIS Online), \"HuntingAreas\" layer 4 \"Waterfowl Zones\" (West / East, field Zone; layer of LDWF's \"LDWF LOE Go Hunting\" map)",
+        "url": "https://services1.arcgis.com/6euNCaGPCgCzgAVF/arcgis/rest/services/HuntingAreas/FeatureServer/4",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Migratory Birds Regulations (\"WATERFOWL AND GOOSE HUNTING ZONES\"; North and South Dove Hunting Zones)",
+          "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-regulations",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Migratory Birds Seasons (2026-2027 Migratory Game Bird Schedule: East / West Zone, North / South Zone)",
+          "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-seasons",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "west",
+          "name": "West Zone (ducks, coots, mergansers and geese)"
+        },
+        {
+          "zoneId": "east",
+          "name": "East Zone (ducks, coots, mergansers and geese)"
+        }
+      ]
+    },
+    {
+      "layer": "dove-zones",
+      "nameZh": "鸽子分区（North Zone / South Zone：哀鸽等）",
+      "file": "dove-zones.geojson",
+      "source": {
+        "label": "LDWF (ArcGIS Online), \"HuntingAreas\" layer 1 \"Dove Hunting Zones\" (North / South, field Zone; layer of LDWF's \"LDWF LOE Go Hunting\" map)",
+        "url": "https://services1.arcgis.com/6euNCaGPCgCzgAVF/arcgis/rest/services/HuntingAreas/FeatureServer/1",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Migratory Birds Regulations (\"WATERFOWL AND GOOSE HUNTING ZONES\"; North and South Dove Hunting Zones)",
+          "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-regulations",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Migratory Birds Seasons (2026-2027 Migratory Game Bird Schedule: East / West Zone, North / South Zone)",
+          "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-seasons",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "north",
+          "name": "North Dove Hunting Zone"
+        },
+        {
+          "zoneId": "south",
+          "name": "South Dove Hunting Zone"
+        }
+      ]
+    },
+    {
+      "layer": "cwd",
+      "nameZh": "CWD（鹿慢性消耗病）管理区（CWD Management Zone，2026 年 6 月版，4 片）",
+      "file": "cwd.geojson",
+      "source": {
+        "label": "LDWF (ArcGIS Online), \"CWD Management Zone (Baiting Allowed Sept. 1 - March 31)\" (service CWDManagementZone_15miles: \"June 2026 map version\", 4 parts, field Management_Zone; layer of LDWF's \"LDWF LOE Go Hunting\" map)",
+        "url": "https://services1.arcgis.com/6euNCaGPCgCzgAVF/arcgis/rest/services/CWDManagementZone_15miles/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Chronic Wasting Disease (\"CWD Management Zone\"; the zone map itself is only on LDWF's own website)",
+          "url": "https://www.eregulations.com/louisiana/hunting/chronic-wasting-disease",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Deer Hunting (\"Special archery seasons in Deer Areas 1, 2, and 6 are limited to private lands located within the CWD Management Zones\")",
+          "url": "https://www.eregulations.com/louisiana/hunting/deer-hunting",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "catahoula",
+          "name": "CWD Management Zone - Catahoula area"
+        },
+        {
+          "zoneId": "concordia",
+          "name": "CWD Management Zone - Concordia area"
+        },
+        {
+          "zoneId": "ouachita",
+          "name": "CWD Management Zone - Ouachita area"
+        },
+        {
+          "zoneId": "tensas",
+          "name": "CWD Management Zone - Tensas area"
+        }
+      ]
+    },
+    {
+      "layer": "wmas",
+      "nameZh": "野生动物管理区（WMA，LDWF 管理的公共狩猎地，54 处）",
+      "file": "wmas.geojson",
+      "source": {
+        "label": "LDWF (ArcGIS Online), \"LOE_LDWF_WMAs_09262025_WGS84_WMAS\" (54 wildlife management areas, field NAME; layer \"Wildlife Management Areas\" of LDWF's \"LDWF LOE Go Hunting\" map)",
+        "url": "https://services1.arcgis.com/6euNCaGPCgCzgAVF/arcgis/rest/services/LOE_LDWF_WMAs_09262025_WGS84_WMAS/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Individual WMA Schedules A-K",
+          "url": "https://www.eregulations.com/louisiana/hunting/individual-wma-schedules-a-k",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Individual WMA Schedules L-Z",
+          "url": "https://www.eregulations.com/louisiana/hunting/individual-wma-schedules-l-z",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Wildlife Management Areas",
+          "url": "https://www.eregulations.com/louisiana/hunting/wildlife-management-areas",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "acadiana-conservation-corridor",
+          "name": "Acadiana Conservation Corridor"
+        },
+        {
+          "zoneId": "alexander-state-forest-wma",
+          "name": "Alexander State Forest WMA"
+        },
+        {
+          "zoneId": "atchafalaya-delta-wma",
+          "name": "Atchafalaya Delta WMA"
+        },
+        {
+          "zoneId": "attakapas-island-wma",
+          "name": "Attakapas Island WMA"
+        },
+        {
+          "zoneId": "bayou-macon-wma",
+          "name": "Bayou Macon WMA"
+        },
+        {
+          "zoneId": "bayou-pierre-wma",
+          "name": "Bayou Pierre WMA"
+        },
+        {
+          "zoneId": "big-colewa-bayou-wma",
+          "name": "Big Colewa Bayou WMA"
+        },
+        {
+          "zoneId": "big-lake-wma",
+          "name": "Big Lake WMA"
+        },
+        {
+          "zoneId": "biloxi-wma",
+          "name": "Biloxi WMA"
+        },
+        {
+          "zoneId": "bodcau-wma",
+          "name": "Bodcau WMA"
+        },
+        {
+          "zoneId": "boeuf-wma",
+          "name": "Boeuf WMA"
+        },
+        {
+          "zoneId": "bogue-chitto-wma",
+          "name": "Bogue Chitto WMA"
+        },
+        {
+          "zoneId": "buckhorn-wma",
+          "name": "Buckhorn WMA"
+        },
+        {
+          "zoneId": "bussey-brake-wma",
+          "name": "Bussey Brake WMA"
+        },
+        {
+          "zoneId": "camp-beauregard-wma",
+          "name": "Camp Beauregard WMA"
+        },
+        {
+          "zoneId": "clear-creek-wma",
+          "name": "Clear Creek WMA"
+        },
+        {
+          "zoneId": "dewey-w-wills-wma",
+          "name": "Dewey W. Wills WMA"
+        },
+        {
+          "zoneId": "elbow-slough-wma",
+          "name": "Elbow Slough WMA"
+        },
+        {
+          "zoneId": "elm-hall-wma",
+          "name": "Elm Hall WMA"
+        },
+        {
+          "zoneId": "flatwoods-savanna-wma",
+          "name": "Flatwoods Savanna WMA"
+        },
+        {
+          "zoneId": "floy-ward-mcelroy-wma",
+          "name": "Floy Ward McElroy WMA"
+        },
+        {
+          "zoneId": "fort-polk-north-wma",
+          "name": "Fort Polk North WMA"
+        },
+        {
+          "zoneId": "fort-polk-vernon-wma",
+          "name": "Fort Polk-Vernon WMA"
+        },
+        {
+          "zoneId": "grassy-lake-wma",
+          "name": "Grassy Lake WMA"
+        },
+        {
+          "zoneId": "hutchinson-creek-wma",
+          "name": "Hutchinson Creek WMA"
+        },
+        {
+          "zoneId": "j-c-sonny-gilbert-wma",
+          "name": "J.C. \"Sonny\" Gilbert WMA"
+        },
+        {
+          "zoneId": "john-franks-wma",
+          "name": "John Franks WMA"
+        },
+        {
+          "zoneId": "joyce-wma",
+          "name": "Joyce WMA"
+        },
+        {
+          "zoneId": "lake-boeuf-wma",
+          "name": "Lake Boeuf WMA"
+        },
+        {
+          "zoneId": "lake-ramsay-savannah-wma",
+          "name": "Lake Ramsay Savannah WMA"
+        },
+        {
+          "zoneId": "little-river-wma",
+          "name": "Little River WMA"
+        },
+        {
+          "zoneId": "loggy-bayou-wma",
+          "name": "Loggy Bayou WMA"
+        },
+        {
+          "zoneId": "manchac-wma",
+          "name": "Manchac WMA"
+        },
+        {
+          "zoneId": "marsh-bayou-wma",
+          "name": "Marsh Bayou WMA"
+        },
+        {
+          "zoneId": "maurepas-swamp-wma",
+          "name": "Maurepas Swamp WMA"
+        },
+        {
+          "zoneId": "pass-a-loutre-wma",
+          "name": "Pass-a-Loutre WMA"
+        },
+        {
+          "zoneId": "pearl-river-wma",
+          "name": "Pearl River WMA"
+        },
+        {
+          "zoneId": "pointe-aux-chenes-wma",
+          "name": "Pointe-aux-Chenes WMA"
+        },
+        {
+          "zoneId": "pomme-de-terre-wma",
+          "name": "Pomme de Terre WMA"
+        },
+        {
+          "zoneId": "richard-k-yancey-wma",
+          "name": "Richard K. Yancey WMA"
+        },
+        {
+          "zoneId": "russell-sage-wma",
+          "name": "Russell Sage WMA"
+        },
+        {
+          "zoneId": "sabine-island-wma",
+          "name": "Sabine Island WMA"
+        },
+        {
+          "zoneId": "sabine-wma",
+          "name": "Sabine WMA"
+        },
+        {
+          "zoneId": "salvador-wma",
+          "name": "Salvador WMA"
+        },
+        {
+          "zoneId": "sandy-hollow-wma",
+          "name": "Sandy Hollow WMA"
+        },
+        {
+          "zoneId": "sherburne-wma",
+          "name": "Sherburne WMA"
+        },
+        {
+          "zoneId": "soda-lake-wma",
+          "name": "Soda Lake WMA"
+        },
+        {
+          "zoneId": "spring-bayou-wma",
+          "name": "Spring Bayou WMA"
+        },
+        {
+          "zoneId": "tangipahoa-parish-school-board-wma",
+          "name": "Tangipahoa Parish School Board WMA"
+        },
+        {
+          "zoneId": "thistlethwaite-wma",
+          "name": "Thistlethwaite WMA"
+        },
+        {
+          "zoneId": "timken-wma",
+          "name": "Timken WMA"
+        },
+        {
+          "zoneId": "tunica-hills-wma",
+          "name": "Tunica Hills WMA"
+        },
+        {
+          "zoneId": "walnut-hill-wma",
+          "name": "Walnut Hill WMA"
+        },
+        {
+          "zoneId": "west-bay-wma",
+          "name": "West Bay WMA"
+        }
+      ]
+    },
+    {
+      "layer": "refuges",
+      "nameZh": "国家野生动物保护区（NWR 的狩猎单元，美国鱼类及野生动物管理局）",
+      "file": "refuges.geojson",
+      "source": {
+        "label": "U.S. Fish and Wildlife Service, \"FWS National Hunt Units 2026-2027\" (FWS_NWRS_HQ_PublicHuntUnits_view; hunt units of the Louisiana national wildlife refuges, field Hunt_Unit_Name / Huntable; public domain)",
+        "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), National Wildlife Refuge System (\"There are 23 National Wildlife Refuges located within Louisiana\")",
+          "url": "https://www.eregulations.com/louisiana/hunting/national-wildlife-refuge-system",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Turkey Seasons (\"2027 TURKEY AREA SCHEDULES\"; Turkey Hunting - Area A / B / C Description)",
+          "url": "https://www.eregulations.com/louisiana/hunting/turkey-seasons",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "atchafalaya-nwr",
+          "name": "Atchafalaya NWR (hunt units)"
+        },
+        {
+          "zoneId": "bayou-cocodrie-nwr",
+          "name": "Bayou Cocodrie NWR (hunt units)"
+        },
+        {
+          "zoneId": "bayou-sauvage-nwr",
+          "name": "Bayou Sauvage NWR (hunt units)"
+        },
+        {
+          "zoneId": "bayou-teche-nwr",
+          "name": "Bayou Teche NWR (hunt units)"
+        },
+        {
+          "zoneId": "big-branch-marsh-nwr",
+          "name": "Big Branch Marsh NWR (hunt units)"
+        },
+        {
+          "zoneId": "black-bayou-lake-nwr",
+          "name": "Black Bayou Lake NWR (hunt units)"
+        },
+        {
+          "zoneId": "bogue-chitto-nwr",
+          "name": "Bogue Chitto NWR (hunt units)"
+        },
+        {
+          "zoneId": "cameron-prairie-nwr",
+          "name": "Cameron Prairie NWR (hunt units)"
+        },
+        {
+          "zoneId": "cat-island-nwr",
+          "name": "Cat Island NWR (hunt units)"
+        },
+        {
+          "zoneId": "catahoula-nwr",
+          "name": "Catahoula NWR (hunt units)"
+        },
+        {
+          "zoneId": "darbonne-nwr",
+          "name": "D'Arbonne NWR (hunt units)"
+        },
+        {
+          "zoneId": "delta-nwr",
+          "name": "Delta NWR (hunt units)"
+        },
+        {
+          "zoneId": "grand-cote-nwr",
+          "name": "Grand Cote NWR (hunt units)"
+        },
+        {
+          "zoneId": "lacassine-nwr",
+          "name": "Lacassine NWR (hunt units)"
+        },
+        {
+          "zoneId": "lake-ophelia-nwr",
+          "name": "Lake Ophelia NWR (hunt units)"
+        },
+        {
+          "zoneId": "mandalay-nwr",
+          "name": "Mandalay NWR (hunt units)"
+        },
+        {
+          "zoneId": "red-river-nwr",
+          "name": "Red River NWR (hunt units)"
+        },
+        {
+          "zoneId": "sabine-nwr",
+          "name": "Sabine NWR (hunt units)"
+        },
+        {
+          "zoneId": "tensas-river-nwr",
+          "name": "Tensas River NWR (hunt units)"
+        },
+        {
+          "zoneId": "upper-ouachita-nwr",
+          "name": "Upper Ouachita NWR (hunt units)"
+        }
+      ]
+    },
+    {
+      "layer": "federal-lands",
+      "nameZh": "其他联邦土地（Kisatchie 国家森林、陆军工程兵团的 3 处和 Barataria Preserve）",
+      "file": "federal-lands.geojson",
+      "source": {
+        "label": "LDWF (ArcGIS Online), \"Federal Lands\" (Kisatchie National Forest, U.S. Army Corps of Engineers areas, Barataria Preserve; field Name; layer of LDWF's \"LDWF LOE Go Hunting\" map)",
+        "url": "https://services1.arcgis.com/6euNCaGPCgCzgAVF/arcgis/rest/services/Federal_Lands/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Federal Lands Schedules",
+          "url": "https://www.eregulations.com/louisiana/hunting/federal-lands-schedules",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "barataria-preserve",
+          "name": "Barataria Preserve (Jean Lafitte National Historical Park and Preserve)"
+        },
+        {
+          "zoneId": "bonnet-carre-spillway",
+          "name": "Bonnet Carre Spillway (U.S. Army Corps of Engineers)"
+        },
+        {
+          "zoneId": "indian-bayou-area",
+          "name": "Indian Bayou Area (U.S. Army Corps of Engineers)"
+        },
+        {
+          "zoneId": "kisatchie-national-forest",
+          "name": "Kisatchie National Forest"
+        },
+        {
+          "zoneId": "old-river-control-and-lock-area",
+          "name": "Old River Control and Lock Area (U.S. Army Corps of Engineers)"
+        }
+      ]
+    },
+    {
+      "layer": "bear-areas",
+      "nameZh": "黑熊区（Bear Areas 1—7；2026 年 12 月的熊季按区抽签发许可）",
+      "file": "bear-areas.geojson",
+      "source": {
+        "label": "LDWF (ArcGIS Online), \"LOE_BearManagementAreas080526_2\" (Bear Management Areas BMA 1-7, field Unit; layer \"Bear Management Areas\" of LDWF's \"LDWF LOE Go Hunting\" map)",
+        "url": "https://services1.arcgis.com/6euNCaGPCgCzgAVF/arcgis/rest/services/LOE_BearManagementAreas080526_2/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "Louisiana Administrative Code, Title 76 Wildlife and Fisheries (Office of the State Register, November 2026 edition), Part XIX §109 Bear Hunting Areas, Seasons, Rules and Bag Limits (\"Bear Hunting Season 2026 ... Hunting is allowed in Bear Areas 1, 2, 3, 4, 5, 6, and 7\"; C. Description of Bear Areas; LR 52:990, June 2026)",
+          "url": "https://www.doa.la.gov/media/ln5kb5vu/76.docx",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Bear Area 1"
+        },
+        {
+          "zoneId": "2",
+          "name": "Bear Area 2"
+        },
+        {
+          "zoneId": "3",
+          "name": "Bear Area 3"
+        },
+        {
+          "zoneId": "4",
+          "name": "Bear Area 4"
+        },
+        {
+          "zoneId": "5",
+          "name": "Bear Area 5"
+        },
+        {
+          "zoneId": "6",
+          "name": "Bear Area 6"
+        },
+        {
+          "zoneId": "7",
+          "name": "Bear Area 7"
+        }
+      ]
+    },
+    {
+      "layer": "alligator-zones",
+      "nameZh": "短吻鳄分区（East / West Zone：野外短吻鳄季的开始日期按区不同）",
+      "file": "alligator-zones.geojson",
+      "source": {
+        "label": "LDWF (ArcGIS Online), \"HuntingAreas\" layer 0 \"AlligatorHuntingZones\" (East / West, field ZONE; layer \"Alligator Hunting Zones\" of LDWF's \"LDWF LOE Go Hunting\" map)",
+        "url": "https://services1.arcgis.com/6euNCaGPCgCzgAVF/arcgis/rest/services/HuntingAreas/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "Louisiana Administrative Code, Title 76 Wildlife and Fisheries (Office of the State Register, November 2026 edition), Part V §701 Alligator Regulations (\"The state shall be divided into the east and west alligator hunting zones by the following boundary\")",
+          "url": "https://www.doa.la.gov/media/ln5kb5vu/76.docx",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "east",
+          "name": "East Alligator Hunting Zone"
+        },
+        {
+          "zoneId": "west",
+          "name": "West Alligator Hunting Zone"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "federal-lands",
+      "nameZh": "Kisatchie 国家森林里的 Catahoula、Red Dirt 国家野生动物管理保护区和其他没有单独边界的联邦土地",
+      "source": {
+        "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Federal Lands Schedules",
+        "url": "https://www.eregulations.com/louisiana/hunting/federal-lands-schedules",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "LDWF (ArcGIS Online), \"Federal Lands\" (Kisatchie National Forest, U.S. Army Corps of Engineers areas, Barataria Preserve; field Name; layer of LDWF's \"LDWF LOE Go Hunting\" map)",
+          "url": "https://services1.arcgis.com/6euNCaGPCgCzgAVF/arcgis/rest/services/Federal_Lands/FeatureServer/0",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "catahoula-national-wildlife-management-preserve",
+          "reason": "Catahoula National Wildlife Management Preserve (Kisatchie National Forest; \"Catahoula NWMP - 36,000 acres in Grant and Winn parishes\", own season permit and schedule): no separate polygon in LDWF's \"Federal Lands\" layer; use [\"kisatchie-national-forest\"]."
+        },
+        {
+          "zoneId": "red-dirt-national-wildlife-management-preserve",
+          "reason": "Red Dirt National Wildlife Management Preserve (Kisatchie National Forest; \"Red Dirt NWMP - 38,000 acres in Natchitoches Parish\"): no separate polygon; use [\"kisatchie-national-forest\"]."
+        },
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: Kisatchie ranger districts and the Caney, Corney and Middlefork tracts (one forest polygon), USACE land inside WMAs (part of the WMA), Keller's Lake at Old River Control, and areas closed to hunting."
+        }
+      ]
+    },
+    {
+      "layer": "refuges",
+      "nameZh": "没有可打猎单元的保护区（Breton、Shell Keys）和各保护区单独的狩猎单元",
+      "source": {
+        "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), National Wildlife Refuge System (\"There are 23 National Wildlife Refuges located within Louisiana\")",
+        "url": "https://www.eregulations.com/louisiana/hunting/national-wildlife-refuge-system",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "U.S. Fish and Wildlife Service, \"FWS National Hunt Units 2026-2027\" (FWS_NWRS_HQ_PublicHuntUnits_view; hunt units of the Louisiana national wildlife refuges, field Hunt_Unit_Name / Huntable; public domain)",
+          "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "breton-nwr",
+          "reason": "Breton NWR: USFWS marks its only unit \"Station\" not huntable; no hunt."
+        },
+        {
+          "zoneId": "shell-keys-nwr",
+          "reason": "Shell Keys NWR: USFWS marks its only unit not huntable; no hunt."
+        },
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: the individual hunt units of each refuge (e.g. Lake Ophelia Hunt Areas 1A / 1B / 2A / 2B, Bayou Cocodrie Cross Bayou / Wallace Lake / Brooks Brake / Greentree / Hoover Slough / Mobility Impaired Units, Tensas River \"No Waterfowl Hunting Area\", Black Bayou Lake \"Archery Only\") are merged into one feature per refuge; units USFWS marks not huntable (Closed Area, Closed Area Unit, Closed Unit, Closed to Hunting, Closed to Hunting - LA, Cubits Gap, East Cove, Inside Levee, No Hunting, Pearl River Turnaround, Restricted Area, Station, Unit Closed) and refuges with no huntable unit (Handy Brake, Breton, Shell Keys, Bayou Sauvage inside the levee) are left out."
+        }
+      ]
+    },
+    {
+      "layer": "wmas",
+      "nameZh": "WMA 里的分区（青少年区、残障猎人区、禁猎区、弓猎区等）",
+      "source": {
+        "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Individual WMA Schedules A-K",
+        "url": "https://www.eregulations.com/louisiana/hunting/individual-wma-schedules-a-k",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "LDWF (ArcGIS Online), \"LOE_LDWF_WMAs_09262025_WGS84_WMAS\" (54 wildlife management areas, field NAME; layer \"Wildlife Management Areas\" of LDWF's \"LDWF LOE Go Hunting\" map)",
+          "url": "https://services1.arcgis.com/6euNCaGPCgCzgAVF/arcgis/rest/services/LOE_LDWF_WMAs_09262025_WGS84_WMAS/FeatureServer/0",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: WMA sub-areas named in the schedules (youth-only and physically challenged hunting areas, waterfowl refuges and sanctuaries, \"that portion of the area South of Big Lake and Crystal Roads\", Main Delta / Wax Lake Delta / Big Island of Atchafalaya Delta, the Limited Use Area, archery-only areas, small game emphasis and dove fields, green tree reservoirs) are part of their WMA polygon."
+        }
+      ]
+    },
+    {
+      "layer": "deer-areas",
+      "nameZh": "鹿区里只准静猎的部分、高水位关闭区和 Kisatchie 国家森林的特别规定",
+      "source": {
+        "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Deer Hunting - Area 1 (area description: parishes and portions of parishes)",
+        "url": "https://www.eregulations.com/louisiana/hunting/deer-hunting-area-1",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "LDWF (ArcGIS Online), \"HuntingAreas\" layer 3 \"Deer Management Areas\" (Deer Hunting Areas 1-10, field Area_ID; layer of LDWF's \"LDWF LOE Go Hunting\" map)",
+          "url": "https://services1.arcgis.com/6euNCaGPCgCzgAVF/arcgis/rest/services/HuntingAreas/FeatureServer/3",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "still-hunting-only",
+          "reason": "the \"Still hunting only for portions of the following parishes\" parts of each deer area (road / river descriptions) are not drawn: use the deer area, or `parishes` where the pamphlet says \"ALL\" (e.g. Area 1: East Carroll, Franklin, Richland, West Carroll)."
+        },
+        {
+          "zoneId": "high-water-benchmark-closure",
+          "reason": "the high water benchmark closures (Area 1: Madison and East Carroll east of US-65; Area 5: Iberville / St. Martin south of I-10 in the Atchafalaya Basin) are not drawn: use the deer area."
+        },
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: Kisatchie National Forest's special regulations inside Area 2 (use `federal-lands`), WMAs and federal lands (own schedules)."
+        }
+      ]
+    },
+    {
+      "layer": "waterfowl-zones",
+      "nameZh": "西南部加拿大雁禁猎区和 LDWF 单独的雁分区图层（与水禽分区相同）",
+      "source": {
+        "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Migratory Birds Regulations (\"WATERFOWL AND GOOSE HUNTING ZONES\"; North and South Dove Hunting Zones)",
+        "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-regulations",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "LDWF (ArcGIS Online), \"HuntingAreas\" layer 4 \"Waterfowl Zones\" (West / East, field Zone; layer of LDWF's \"LDWF LOE Go Hunting\" map)",
+          "url": "https://services1.arcgis.com/6euNCaGPCgCzgAVF/arcgis/rest/services/HuntingAreas/FeatureServer/4",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "canada-goose-closed-area",
+          "reason": "the Canada goose closure in southwest Louisiana (\"Beginning at the Texas State Line, proceeding east along Hwy 82 to the Calcasieu Ship Channel … Open waters of Lake Arthur and the Mermentau River, from the Hwy 14 bridge southward\") is not drawn: Canada goose hunts use `waterfowl-zones` [\"east\"] / [\"west\"] and say the closure in text."
+        },
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: LDWF's \"Goose Hunting Zones\" layer is the same East / West split (identical areas) and is not a separate layer."
+        }
+      ]
+    },
+    {
+      "layer": "turkey-areas",
+      "nameZh": "火鸡区 C 在 East Carroll 教区的部分（LDWF 图层没有画）和公共土地上的火鸡季",
+      "source": {
+        "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Turkey Seasons (\"2027 TURKEY AREA SCHEDULES\"; Turkey Hunting - Area A / B / C Description)",
+        "url": "https://www.eregulations.com/louisiana/hunting/turkey-seasons",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "LDWF (ArcGIS Online), web map \"LDWF LOE Go Hunting\", layer \"Turkey Hunting Zones\" (feature collection TurkeyAreas_April2024, field Area: A, B, C)",
+          "url": "https://www.arcgis.com/home/item.html?id=dfb66976eff34d92841be4b8705b2aba",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "east-carroll-batture",
+          "reason": "Turkey Area C in East Carroll Parish (\"That portion east of the main line levee to the Mississippi River\", 2026-27 Area C description) is not in LDWF's turkey layer (TurkeyAreas_April2024 has no Area C part in East Carroll; the 2021 layer has none either) and no official GIS of the main line levee was used: Area C hunts keep [\"c\"]; the text names this part."
+        },
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: the turkey areas are private land only (\"Seasons Open in Areas A, B and C, on private lands only\"); WMA, refuge and Kisatchie turkey seasons use `wmas`, `refuges`, `federal-lands`."
+        }
+      ]
+    },
+    {
+      "layer": "cwd",
+      "nameZh": "旧的 CWD Control Area（2025—26 年名称）和紧急扩大图层",
+      "source": {
+        "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Chronic Wasting Disease (\"CWD Management Zone\"; the zone map itself is only on LDWF's own website)",
+        "url": "https://www.eregulations.com/louisiana/hunting/chronic-wasting-disease",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "LDWF (ArcGIS Online), \"CWD Management Zone (Baiting Allowed Sept. 1 - March 31)\" (service CWDManagementZone_15miles: \"June 2026 map version\", 4 parts, field Management_Zone; layer of LDWF's \"LDWF LOE Go Hunting\" map)",
+          "url": "https://services1.arcgis.com/6euNCaGPCgCzgAVF/arcgis/rest/services/CWDManagementZone_15miles/FeatureServer/0",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: the earlier \"CWD Control Area\" (2025-26 name) and LDWF's \"CWD Control Area Expansion (Declaration of Emergency)\" layer are superseded by the 2026 CWD Management Zone and not drawn."
+        }
+      ]
+    },
+    {
+      "layer": "parishes",
+      "nameZh": "教区里的选区、市镇和离岸 3 英里以外的水域",
+      "source": {
+        "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Deer Hunting - Area 1 (area description: parishes and portions of parishes)",
+        "url": "https://www.eregulations.com/louisiana/hunting/deer-hunting-area-1",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "LDWF (ArcGIS Online), \"Parish Boundaries\" (64 parishes, field PARISH; \"Louisiana Parish Boundaries approved by Resolution of the GIS Council on January 19, 2000\"; layer of LDWF's \"LDWF LOE Go Hunting\" map)",
+          "url": "https://services1.arcgis.com/6euNCaGPCgCzgAVF/arcgis/rest/services/Parish_Boundary/FeatureServer/0",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: wards, municipalities and the parish waters beyond 3 miles offshore are not drawn (LDWF's parish polygons \"extend 3 miles out into the Gulf of Mexico from the coastline\")."
+        }
+      ]
+    },
+    {
+      "layer": "bear-areas",
+      "nameZh": "WMA 熊许可对应的 WMA（用 WMA 层）和私有土地地块",
+      "source": {
+        "label": "Louisiana Administrative Code, Title 76 Wildlife and Fisheries (Office of the State Register, November 2026 edition), Part XIX §109 Bear Hunting Areas, Seasons, Rules and Bag Limits (\"Bear Hunting Season 2026 ... Hunting is allowed in Bear Areas 1, 2, 3, 4, 5, 6, and 7\"; C. Description of Bear Areas; LR 52:990, June 2026)",
+        "url": "https://www.doa.la.gov/media/ln5kb5vu/76.docx",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "LDWF (ArcGIS Online), \"LOE_BearManagementAreas080526_2\" (Bear Management Areas BMA 1-7, field Unit; layer \"Bear Management Areas\" of LDWF's \"LDWF LOE Go Hunting\" map)",
+          "url": "https://services1.arcgis.com/6euNCaGPCgCzgAVF/arcgis/rest/services/LOE_BearManagementAreas080526_2/FeatureServer/0",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: the WMAs named on WMA bear harvest permits (\"WMA Permits will authorize bear harvest for specified WMAs\", Bear Areas 3 and 4) use `wmas`; private landowner tracts (\"40+ contiguous acres\") are not drawn."
+        }
+      ]
+    },
+    {
+      "layer": "alligator-zones",
+      "nameZh": "短吻鳄 A—H 休闲狩猎区（按教区，用教区层）和一般季的开放区域、公共湖泊",
+      "source": {
+        "label": "Louisiana Administrative Code, Title 76 Wildlife and Fisheries (Office of the State Register, November 2026 edition), Part V §701 Alligator Regulations (\"The state shall be divided into the east and west alligator hunting zones by the following boundary\")",
+        "url": "https://www.doa.la.gov/media/ln5kb5vu/76.docx",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "LDWF (ArcGIS Online), \"HuntingAreas\" layer 0 \"AlligatorHuntingZones\" (East / West, field ZONE; layer \"Alligator Hunting Zones\" of LDWF's \"LDWF LOE Go Hunting\" map)",
+          "url": "https://services1.arcgis.com/6euNCaGPCgCzgAVF/arcgis/rest/services/HuntingAreas/FeatureServer/0",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "recreational-harvest-zones-a-h",
+          "reason": "the eight Recreational Alligator Harvest Zones A-H (LAC 76:V.703, lottery; \"Eligible properties located within DeSoto, Caddo, Bossier, …parishes\") are defined by parish lists: use `parishes` (Zone D \"Upper St. Martin\" and Zone F \"Lower St. Martin\" are both `st-martin`; the upper / lower split is not drawn)."
+        },
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: the open area of the general season (\"those areas designated by the biological staff of the department as alligator habitat\") and the public lakes / lands of the experimental lottery program have no map; WMA alligator lotteries use `wmas`."
+        }
+      ]
+    },
+    {
+      "layer": "state-refuges",
+      "nameZh": "州立野生动物保护区和保护地（Rockefeller、Marsh Island、White Lake 等；手册没有狩猎季）",
+      "source": {
+        "label": "Louisiana DWF, 2026-2027 Louisiana Hunting Regulations (eRegulations), Wildlife Management Areas",
+        "url": "https://www.eregulations.com/louisiana/hunting/wildlife-management-areas",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "LDWF's state wildlife refuges and conservation areas (Rockefeller, Marsh Island, State Wildlife Refuge, White Lake Wetlands Conservation Area, …) are not drawn: the 2026-2027 pamphlet has no hunting schedule for them."
+        }
+      ]
+    }
+  ]
+}

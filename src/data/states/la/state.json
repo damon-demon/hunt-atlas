@@ -1,0 +1,1142 @@
+{
+  "code": "LA",
+  "nameZh": "路易斯安那州",
+  "nameEn": "Louisiana",
+  "agency": {
+    "name": "Louisiana Department of Wildlife and Fisheries (LDWF)",
+    "url": "https://www.wlf.louisiana.gov/"
+  },
+  "licenseYear": "2026-27（执照自购买日起 365 天有效；季节按 2026-27 狩猎年）",
+  "center": [
+    31.0,
+    -91.9
+  ],
+  "zoom": 7,
+  "mapNoteZh": "路易斯安那州共 11 个地图层，边界全部来自官方 GIS，没有从 PDF 地图或图片描图：路易斯安那州野生动物和渔业部（LDWF）在 ArcGIS Online 上为它的“Louisiana Outdoor Explorer”狩猎地图发布的教区界（64 个教区，路易斯安那州的“县”叫 parish）、鹿区（Deer Hunting Areas 1—10）、火鸡区（Turkey Hunting Areas A、B、C）、水禽分区（West / East Zone）、鸽子分区（North / South Zone）、CWD（鹿慢性消耗病）管理区（2026 年 6 月版，分 Catahoula、Concordia、Ouachita、Tensas 四片）、黑熊区（Bear Areas 1—7）、短吻鳄分区（East / West Zone）、野生动物管理区（WMA，54 处）和其他联邦土地（Kisatchie 国家森林，陆军工程兵团的 Indian Bayou、Old River Control and Lock Area、Bonnet Carre Spillway，国家公园管理局的 Barataria Preserve），以及美国鱼类及野生动物管理局（USFWS）2026—2027 年狩猎单元图层里 20 个国家野生动物保护区（NWR）可以打猎的单元。LDWF 的鹿区、水禽、鸽子和短吻鳄分区图层最后编辑于 2021 年，火鸡区是 2024 年 4 月版，黑熊区是 2026 年 8 月版；2026—27 年规则手册没有改鹿区、火鸡区、水禽和鸽子分区的边界，我们按手册列出的教区逐个核对过；黑熊区和短吻鳄分区手册里没有，按路易斯安那州行政法典（LAC）第 76 编的文字核对（黑熊区：第 XIX 部分第 109 节，2026 年 6 月修订；短吻鳄分区：第 V 部分第 701 节）。水禽、鸽子、黑熊和短吻鳄分区的分界线还对照了人口普查局 TIGER/Line 公路（短吻鳄分区沿阿查法拉亚河和东岸防洪堤的一段没有核对）。法规没有说明 Allen 和 Jefferson Davis 两个教区里“US 190 以北、US 165 以东”和“US 190 以南、US 165 以西”的部分属于哪个熊区，LDWF 的图层把它们画进熊区 6。鹿区和火鸡区的季节只适用于私有土地，WMA、国家野生动物保护区和联邦土地有各自的季节和规定；CWD 管理区里另有只在私有土地上的弓猎季（鹿区 1、2、6）。和 2026—27 年文字对不上的一处：手册把 East Carroll 教区主防洪堤到密西西比河之间的部分划入火鸡区 C，LDWF 的火鸡区图层没有画这一块。没有画：鹿区里“只准静猎”（still hunting only）的部分和高水位关闭区、西南部加拿大雁禁猎区、WMA 里的分区（青少年区、残障猎人区、禁猎区等）、Kisatchie 国家森林里的 Catahoula 和 Red Dirt 国家野生动物管理保护区（用整个国家森林代替）、保护区里关闭的单元、州立野生动物保护区（手册里没有狩猎季）、短吻鳄的 A—H 休闲狩猎区（按教区划分，用教区层）。各边界只供规划参考，现场以标示为准；USFWS 说明狩猎单元图层只供参考，不是法律测量。为了加载快做了简化：只删减多余的点，相邻分区共用的边界简化后仍重合，边界最多偏离约 16 米；很小的岛和地块会被省略。",
+  "licenses": [
+    {
+      "id": "basic-hunting-license",
+      "nameZh": "非居民基本狩猎执照（Basic Hunting License，365 天）",
+      "nameEn": "Non-Resident Basic Hunting License (365 days)",
+      "residentFee": 20,
+      "nonresidentFee": 200,
+      "noteZh": "**非居民 $200**（居民 $20），**自购买日起 365 天有效**（「(Licenses valid for 365 Days from Purchase)」，不按年度）。18 岁以上打任何鸟兽都要：「A Basic Hunting License is required of all persons to hunt, take, possess or cause to be transported by any other person any wild bird or quadruped.」**本身不含鹿、火鸡或水禽权限**：「additional licenses are required to hunt deer, waterfowl and turkey」——鹿 $100、火鸡 $50、水禽 $50 另买（非居民价），打野鸭和雁还要联邦印花和 HIP。短途可改买 **5 天非居民基本执照 $65**；也可直接买含全部狩猎权限的 Sportsman's Paradise（非居民 $400 / 5 天 $120）。路州出生的非居民出示出生证明可按 Native 价（$20）买；现役军人及家属按居民价。17 岁以下改买 $5 的青少年执照。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey",
+        "ducks",
+        "black-bellied-whistling-duck",
+        "mottled-duck",
+        "american-coot",
+        "geese",
+        "snow-goose",
+        "rosss-goose",
+        "mourning-dove",
+        "white-winged-dove",
+        "eurasian-collared-dove",
+        "ringed-turtle-dove",
+        "american-woodcock",
+        "wilsons-snipe",
+        "rails",
+        "gallinules",
+        "bobwhite-quail",
+        "ring-necked-pheasant",
+        "american-crow",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "wild-pig",
+        "coyote",
+        "nine-banded-armadillo",
+        "bobcat",
+        "raccoon",
+        "opossum",
+        "nutria",
+        "beaver"
+      ],
+      "required": true
+    },
+    {
+      "id": "basic-hunting-5day",
+      "nameZh": "非居民 5 天基本狩猎执照（Non-Resident 5-Day Basic Hunting）",
+      "nameEn": "Non-Resident 5-Day Basic Hunting License",
+      "nonresidentFee": 65,
+      "noteZh": "**$65，只给非居民**，有效 5 天；配 5 天的鹿 / 火鸡 / 水禽执照（各 $35）用。5 天打鹿最低 **$65 + $35 = $100**（年度是 $200 + $100 = $300）；进 WMA 再加 $5 的 5 天 WMA 通行许可。三样都打的话，5 天 Sportsman's Paradise（$120）更划算。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey",
+        "ducks",
+        "black-bellied-whistling-duck",
+        "mottled-duck",
+        "american-coot",
+        "geese",
+        "snow-goose",
+        "rosss-goose",
+        "mourning-dove",
+        "white-winged-dove",
+        "eurasian-collared-dove",
+        "ringed-turtle-dove",
+        "american-woodcock",
+        "wilsons-snipe",
+        "rails",
+        "gallinules",
+        "bobwhite-quail",
+        "ring-necked-pheasant",
+        "american-crow",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "wild-pig",
+        "coyote",
+        "nine-banded-armadillo",
+        "bobcat",
+        "raccoon",
+        "opossum",
+        "nutria",
+        "beaver"
+      ],
+      "optional": true
+    },
+    {
+      "id": "deer-license",
+      "nameZh": "非居民鹿执照（Deer License，含当季鹿标签、弓猎和前装枪权限）",
+      "nameEn": "Non-Resident Deer License (includes tags, archery and primitive)",
+      "residentFee": 15,
+      "nonresidentFee": 100,
+      "noteZh": "**非居民 $100**（居民 $15；5 天非居民 $35），在基本执照之外必买：「This license includes deer tags, archery, and primitive privileges.」**不抽签**，买了就有当季的鹿标签（电子或打印），全州每季 6 头（不超过 3 头有角或 4 头无角；1 区 2 头有角 / 5 头无角，4 区 4 头，10 区 3 头），WMA 也算在鹿区限额里。「Prior to hunting deer, all deer hunters, regardless of age or license status, must obtain either carcass or electronic deer tags for the current season.」17 岁以下用 $5 青少年执照（含标签）。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ]
+    },
+    {
+      "id": "deer-license-5day",
+      "nameZh": "非居民 5 天鹿执照（Non-Resident 5-Day Deer）",
+      "nameEn": "Non-Resident 5-Day Deer License",
+      "nonresidentFee": 35,
+      "noteZh": "**$35**，和 5 天基本执照（$65）配套，同样含鹿标签、弓猎和前装枪权限。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "turkey-license",
+      "nameZh": "非居民火鸡执照（Turkey License，含火鸡标签和弓猎）",
+      "nameEn": "Non-Resident Turkey License (includes tags and archery)",
+      "residentFee": 12,
+      "nonresidentFee": 50,
+      "noteZh": "**非居民 $50**（居民 $12；5 天非居民 $35）：「This license includes turkey tags and archery.」**私人土地火鸡不抽签**；每天 1 只成年公火鸡、每季 2 只。WMA 上火鸡季「closed unless otherwise specified」，不少 WMA 是抽签猎（2027 年 2 月 8 日截止）。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "wild-turkey"
+      ]
+    },
+    {
+      "id": "turkey-license-5day",
+      "nameZh": "非居民 5 天火鸡执照（Non-Resident 5-Day Turkey）",
+      "nameEn": "Non-Resident 5-Day Turkey License",
+      "nonresidentFee": 35,
+      "noteZh": "**$35**，配 5 天基本执照（$65）。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "optional": true
+    },
+    {
+      "id": "waterfowl-license",
+      "nameZh": "非居民水禽执照（Waterfowl License，路州的州鸭票）",
+      "nameEn": "Non-Resident Waterfowl License (state waterfowl privilege)",
+      "residentFee": 12,
+      "nonresidentFee": 50,
+      "noteZh": "**非居民 $50**（居民 $12；5 天非居民 $35）。路州**没有单独的州鸭印花**，这张执照就是：「Persons 18 years and older hunting ducks, geese and coots must have a basic and state waterfowl license or an equivalent combination licenses that grants those privileges」。打鸽、小丘鹬、威氏沙锥、秧鸡、水鸡不用它（只要基本执照 + HIP）。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "black-bellied-whistling-duck",
+        "mottled-duck",
+        "american-coot",
+        "geese",
+        "snow-goose",
+        "rosss-goose"
+      ]
+    },
+    {
+      "id": "waterfowl-license-5day",
+      "nameZh": "非居民 5 天水禽执照（Non-Resident 5-Day Waterfowl）",
+      "nameEn": "Non-Resident 5-Day Waterfowl License",
+      "nonresidentFee": 35,
+      "noteZh": "**$35**，配 5 天基本执照（$65）。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "black-bellied-whistling-duck",
+        "mottled-duck",
+        "american-coot",
+        "geese",
+        "snow-goose",
+        "rosss-goose"
+      ],
+      "optional": true
+    },
+    {
+      "id": "sportsmans-paradise",
+      "nameZh": "非居民 Sportsman's Paradise 组合执照（基本狩猎 + 鹿 + 火鸡 + 水禽 + WMA 通行 + 钓鱼）",
+      "nameEn": "Non-Resident Sportsman's Paradise License",
+      "residentFee": 100,
+      "nonresidentFee": 400,
+      "noteZh": "**非居民 $400**（5 天 $120；居民 $100）：「Includes Basic and Saltwater Fishing, Basic Hunting Season, Deer Hunting, Turkey Hunting, Waterfowl Hunting, WMA Access, and all Recreational Gear licenses」。**不含抽签猎、WMA 露营许可和联邦印花**：「all privileges above EXCEPT Lottery Hunts, WMA Camping Permit and Federal Duck Stamp」。单买非居民基本 + 鹿 + 火鸡 + 水禽 + WMA 年度许可是 $200 + $100 + $50 + $50 + $20 = $420，5 天版 $65 + $35 + $35 + $35 + $5 = $175。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey",
+        "ducks",
+        "black-bellied-whistling-duck",
+        "mottled-duck",
+        "american-coot",
+        "geese",
+        "snow-goose",
+        "rosss-goose",
+        "mourning-dove",
+        "white-winged-dove",
+        "eurasian-collared-dove",
+        "ringed-turtle-dove",
+        "american-woodcock",
+        "wilsons-snipe",
+        "rails",
+        "gallinules",
+        "bobwhite-quail",
+        "ring-necked-pheasant",
+        "american-crow",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "wild-pig",
+        "coyote",
+        "nine-banded-armadillo",
+        "bobcat",
+        "raccoon",
+        "opossum",
+        "nutria",
+        "beaver"
+      ],
+      "optional": true
+    },
+    {
+      "id": "youth-hunting-license",
+      "nameZh": "青少年狩猎执照（Youth Hunting License，17 岁以下，含鹿和火鸡标签）",
+      "nameEn": "Youth Hunting License (17 and under)",
+      "residentFee": 5,
+      "nonresidentFee": 5,
+      "noteZh": "**$5，居民和非居民同价**：「Any resident or non-resident under the age of 18 must obtain a youth license for hunting deer, turkey, trapping, and youth lottery hunts. This license includes deer and turkey tags. No ID or proof of residency is required for the purchase of this license.」打松鼠、兔、小丘鹬不用；17 岁以下不用 WMA 通行许可。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey"
+      ],
+      "optional": true
+    },
+    {
+      "id": "federal-duck-stamp",
+      "nameZh": "联邦候鸟印花（Federal Duck Stamp，16 岁以上；路州印的电子印花价）",
+      "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp (Federal Electronic Duck Stamp)",
+      "residentFee": 27.72,
+      "nonresidentFee": 27.72,
+      "noteZh": "**手册印的价格是 $27.72**（「Federal Electronic Duck Stamp」，含电子销售费用；联邦印花本身的面值是 $25）。「Persons 16 years of age and older who hunt ducks and geese must have a Migratory Bird Hunting Conservation Stamp (Federal Duck Stamp).」电子印花「valid from the time of purchase through the end of season in June 2027」；「No physical stamps will be sent out before March 10, 2027」。打骨顶、鸽、秧鸡、小丘鹬、威氏沙锥不用。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "black-bellied-whistling-duck",
+        "mottled-duck",
+        "geese",
+        "snow-goose",
+        "rosss-goose"
+      ]
+    },
+    {
+      "id": "hip",
+      "nameZh": "HIP 候鸟登记（Harvest Information Program，免费）",
+      "nameEn": "Harvest Information Program (HIP) certification",
+      "residentFee": 0,
+      "nonresidentFee": 0,
+      "noteZh": "**免费**，18 岁以上持照打候鸟都要：「Licensed hunters, 18-years and older, of migratory game birds (doves, ducks, geese, woodcock, rails, snipe, coots or gallinules) in Louisiana must be HIP certified」；「You must get HIP certified in every state you hunt migratory birds.」打猎时要带登记证明（网上或 LDWF 总部办理；本站不链接）。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "black-bellied-whistling-duck",
+        "mottled-duck",
+        "american-coot",
+        "geese",
+        "snow-goose",
+        "rosss-goose",
+        "mourning-dove",
+        "white-winged-dove",
+        "eurasian-collared-dove",
+        "ringed-turtle-dove",
+        "american-woodcock",
+        "wilsons-snipe",
+        "rails",
+        "gallinules"
+      ]
+    },
+    {
+      "id": "bbwd-permit",
+      "nameZh": "红嘴树鸭狩猎许可（Black-bellied Whistling Duck Permit，免费，2026-27 新增）",
+      "nameEn": "Black-bellied Whistling Duck Permit (free)",
+      "residentFee": 0,
+      "nonresidentFee": 0,
+      "noteZh": "**免费**，10 月 3–11 日的红嘴树鸭专季要：「Required of all black-bellied whistling duck hunters in addition to all other requirements. Post-season reporting of effort and harvest is required.」季后 10 月 12–26 日必须上报。2026 年专季已过。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "black-bellied-whistling-duck"
+      ],
+      "optional": true
+    },
+    {
+      "id": "wma-access-annual",
+      "nameZh": "WMA 年度通行许可（WMA Access Annual Permit，18 岁以上）",
+      "nameEn": "WMA Access Annual Permit",
+      "residentFee": 20,
+      "nonresidentFee": 20,
+      "noteZh": "**$20 / 年，居民和非居民同价**；进 LDWF 管理的所有土地（WMA、州保护区、湿地保育区）都要：「Either a WMA Access Annual or 5-day Permit is required for all users of LDWF administered lands, including wildlife management areas, refuges and wetlands conservation areas.」17 岁以下免；Sportsman's Paradise 和终身执照已含。另外**每次进出都要做自助登记**（Self-Clearing Permit，免费）。只在私人土地打不需要。",
+      "group": "access",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey",
+        "ducks",
+        "black-bellied-whistling-duck",
+        "mottled-duck",
+        "american-coot",
+        "geese",
+        "snow-goose",
+        "rosss-goose",
+        "mourning-dove",
+        "white-winged-dove",
+        "eurasian-collared-dove",
+        "ringed-turtle-dove",
+        "american-woodcock",
+        "wilsons-snipe",
+        "rails",
+        "gallinules",
+        "bobwhite-quail",
+        "ring-necked-pheasant",
+        "american-crow",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "wild-pig",
+        "coyote",
+        "nine-banded-armadillo",
+        "bobcat",
+        "raccoon",
+        "opossum",
+        "nutria",
+        "beaver"
+      ],
+      "optional": true
+    },
+    {
+      "id": "wma-access-5day",
+      "nameZh": "WMA 5 天通行许可（WMA Access 5-Day Permit）",
+      "nameEn": "WMA Access 5-Day Permit",
+      "residentFee": 5,
+      "nonresidentFee": 5,
+      "noteZh": "**$5**，「valid for a five-consecutive-day period」——短途去 WMA 打猎的非居民用这个就够。",
+      "group": "access",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey",
+        "ducks",
+        "black-bellied-whistling-duck",
+        "mottled-duck",
+        "american-coot",
+        "geese",
+        "snow-goose",
+        "rosss-goose",
+        "mourning-dove",
+        "white-winged-dove",
+        "eurasian-collared-dove",
+        "ringed-turtle-dove",
+        "american-woodcock",
+        "wilsons-snipe",
+        "rails",
+        "gallinules",
+        "bobwhite-quail",
+        "ring-necked-pheasant",
+        "american-crow",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "wild-pig",
+        "coyote",
+        "nine-banded-armadillo",
+        "bobcat",
+        "raccoon",
+        "opossum",
+        "nutria",
+        "beaver"
+      ],
+      "optional": true
+    },
+    {
+      "id": "wma-camping",
+      "nameZh": "WMA 露营许可（WMA Camping Permit，每组最多 5 名成人，每天）",
+      "nameEn": "WMA Camping Permit (per party per day)",
+      "residentFee": 7,
+      "nonresidentFee": 7,
+      "noteZh": "**$7 / 天**，在 LDWF 营地露营的每组（1–5 名 18 岁以上）一张，营地要展示许可号；17 岁以下不算人数。最多连住 16 天（Bodcau 30 天内 14 天），先到先得。",
+      "group": "other",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey",
+        "ducks",
+        "black-bellied-whistling-duck",
+        "mottled-duck",
+        "american-coot",
+        "geese",
+        "snow-goose",
+        "rosss-goose",
+        "mourning-dove",
+        "white-winged-dove",
+        "eurasian-collared-dove",
+        "ringed-turtle-dove",
+        "american-woodcock",
+        "wilsons-snipe",
+        "rails",
+        "gallinules",
+        "bobwhite-quail",
+        "ring-necked-pheasant",
+        "american-crow",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "wild-pig",
+        "coyote",
+        "nine-banded-armadillo",
+        "bobcat",
+        "raccoon",
+        "opossum",
+        "nutria",
+        "beaver"
+      ],
+      "optional": true
+    },
+    {
+      "id": "hunting-preserve-license",
+      "nameZh": "狩猎保护区执照（Hunting Preserve，10 月 1 日–4 月 30 日，放养鸟）",
+      "nameEn": "Hunting Preserve License (Oct. 1 - April 30)",
+      "nonresidentFee": 15,
+      "noteZh": "手册价格表在非居民一栏印 **$15**；只用于持照商业狩猎保护区（Licensed Hunting Preserve）打人工饲养的鸟，10 月 1 日–4 月 30 日，不限只数。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "bobwhite-quail",
+        "ring-necked-pheasant"
+      ],
+      "optional": true
+    },
+    {
+      "id": "alligator-hunter-license",
+      "nameZh": "非居民短吻鳄猎人执照（Alligator Hunter's License：sport / 地主类；或休闲短吻鳄执照）",
+      "nameEn": "Nonresident Alligator Hunter's License (sport / landowner) or Nonresident Recreational Alligator Hunting License",
+      "residentFee": 25,
+      "nonresidentFee": 150,
+      "noteZh": "**非居民 $150**（居民 $25），12 月 31 日到期（LAC 76:V.701 和 76:V.703）。非居民能用的两条路：① **sport 类**——「licensed by the department and guided by a commercial, nonresident landowner or helper alligator hunter(s) during alligator harvest activities; alligator hide tags cannot be issued to a sport license holder」，即跟着有标签的商业 / 地主猎人打；② **休闲短吻鳄抽签只限居民**，非居民只能在中签居民身边一起猎，要「Nonresident Recreational Alligator Hunting License」（$150）。都还要基本狩猎执照。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "american-alligator"
+      ]
+    },
+    {
+      "id": "pchp",
+      "nameZh": "残障猎人许可（Physically Challenged Hunter Permit，免费）",
+      "nameEn": "Physically Challenged Hunter Permit (PCHP)",
+      "residentFee": 0,
+      "nonresidentFee": 0,
+      "noteZh": "LAC 76:XIX.105：要医生证明、执法犯罪记录核查，终身有效，不收费。持证人可参加私人土地 10 月 3–4 日的公母不限鹿季和部分 WMA 的残障猎（有的要抽签）。申请表在 LDWF 各地办公室。",
+      "group": "other",
+      "stage": "apply",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey",
+        "ducks",
+        "black-bellied-whistling-duck",
+        "mottled-duck"
+      ],
+      "optional": true
+    }
+  ],
+  "feesNoteZh": "价格来自 LDWF 2026-27 狩猎规则手册的执照表（eRegulations「Licenses & Fees」页同表，2026 年 9 月 15 日更新）；**执照自购买日起 365 天有效**，不按年度。**非居民最低花费**：私人土地打鹿 = 基本执照 **$200** + 鹿执照 **$100** = **$300**（含当季鹿标签），**5 天版 $65 + $35 = $100**；火鸡 = $200 + $50（5 天 $65 + $35）；野鸭和雁 = $200 + 水禽执照 $50 + 联邦电子印花 $27.72 + 免费 HIP = **$277.72**（5 天 $65 + $35 + $27.72 = $127.72）；鸽、小丘鹬、威氏沙锥、秧鸡 = 基本执照 + HIP；小型猎物、野猪、郊狼 = 只要基本执照。三样都打买 **Sportsman's Paradise**（非居民 $400，5 天 $120，含 WMA 通行）。进 WMA 再加 **$20 / 年或 $5 / 5 天**的 WMA 通行许可（居民非居民同价）。路州**没有抽签申请费的公开价格**（手册没印），黑熊和休闲短吻鳄抽签只限居民。居民对照：基本 $20、鹿 $15、火鸡 $12、水禽 $12、组合 $100。计算器会把基本执照算进去；5 天执照和组合执照是可选项。",
+  "pointSystem": {
+    "type": "hybrid",
+    "summaryZh": "路易斯安那州的鹿、火鸡（私人土地）、水禽和小型猎物**都直接买执照，不抽签**。WMA 的抽签猎（火鸡、青少年鹿、水禽、哀鸽）是**没有积分的纯抽签**，非居民也能报，只能在 LDWF 网站申请，**WMA 火鸡抽签 2027 年 2 月 8 日截止**；手册没印申请费。唯一有积分的是**只限居民的黑熊抽签**（积分 = 多一次机会，最多 5 分）；休闲短吻鳄抽签也只限居民。LDWF 只在自己的网站公布抽签人数，本站访问不了，所以没有中签率。",
+    "headlineZh": "WMA 抽签纯随机、非居民可报（火鸡 2027 年 2 月 8 日截止）；黑熊积分抽签和休闲短吻鳄抽签只限居民；其余直接买执照。",
+    "explainZh": "**对非居民来说，路易斯安那州没有任何积分：所有能报的抽签都是纯抽签，而且多数猎物根本不用抽**\n- **不用抽签的**：私人土地的鹿（10 个鹿区的弓猎、前装枪和现代枪猎季）、私人土地的火鸡（A / B / C 区）、野鸭和雁、鸽、小型猎物、野猪和郊狼——买执照就有标签。多数 WMA 的鹿、小型猎物和水禽也只要 WMA 通行许可加每天自助登记。\n- **WMA 抽签猎**（LDWF 叫「pre-application lottery」）：WMA 火鸡普通抽签（7 个 WMA）和青少年抽签（6 个 WMA）、青少年鹿抽签（7 个 WMA）、Floy Ward McElroy 鹿抽签和 BOW 女性猎、Sherburne / South Farm 水禽抽签、Elbow Slough 哀鸽抽签、部分残障猎。「Lottery hunt applications will only be available online at www.wlf.la.gov/page/lottery-hunts」——本站访问不了 LDWF 网站，不链接申请页。截止日：鹿「no later than Aug. 31」、水禽「no later than Sept. 30」、火鸡「no later than Feb. 8」（**下一个是 2027 年 2 月 8 日**）。手册和州法规（LAC 76:XIX.111）**没有积分、优先、加权的字样**，也没印申请费、志愿数或组队规则；唯一线索是组合执照「all privileges above EXCEPT Lottery Hunts」——抽签猎另算。**非居民没有限制**；中签名额和申请人数只在 LDWF 网站公布，所以本站**没有任何中签率**。\n- **White Lake 湿地保育区**（LAC 76:III.335）：公共狩猎全部抽签，有向导，小水鸭 $250、沼泽水禽 $350、稻田水禽 $225（每次每猎棚），没写居住限制。\n- **黑熊（只限居民，有积分）**：LAC 76:XIX.109 开了 2026 年熊季（7 个熊区，12 月 5–20 日，已结束），许可「shall only be issued by lottery」，普通和 WMA 许可的申请人「must possess a valid resident basic hunting license and bear hunting license」。没中的人每年加 1 分，「Each preference point serves as an additional lottery opportunity. Preference points are capped at five.」断报清零，中签后 2 年不能再报。**非居民不能报**。手册还没写熊季（联邦土地页仍是「help bring about the day when legal bear hunting will once again occur in Louisiana」的旧文字）。\n- **休闲短吻鳄（只限居民，没有积分）**：LAC 76:V.703（2026 年 8 月新规）「Only bona fide residents age 16 and older who are hunter education certified shall be eligible to apply」，10 月 1–31 日，A–H 8 个区。非居民只能在中签居民身边一起猎（$150 非居民休闲短吻鳄执照），或买 sport 类执照跟有标签的商业 / 地主猎人打（季节到 12 月 31 日）。\n- **联邦土地**：每个国家野生动物保护区要自己的许可，限额猎和抽签由保护区办理（Tensas River、Bayou Cocodrie 用 RecAccess 网站）；2027 年 Bayou Cocodrie 和 Lake Ophelia 的青少年火鸡只限抽中者。联邦页面也没有申请人数。\n\n**为什么没有数字**：本站的抓取程序访问不了 LDWF 官网（对本站返回 403），抽签结果和收获统计只在那里公布；本州的数据来自 LDWF 官方 2026-27 狩猎规则手册（eRegulations 托管的网页版和 PDF）和路易斯安那州行政法规（LAC 第 76 编）。",
+    "rows": [
+      {
+        "speciesZh": "WMA 火鸡抽签（Youth / General Turkey Lottery）",
+        "speciesIds": [
+          "wild-turkey"
+        ],
+        "choices": "只能在 LDWF 网站网上申请（本站不链接），**2027 年 2 月 8 日截止**；手册没印申请费、开放日期、志愿数或组队规则",
+        "firstRoundZh": "「pre-application lottery」——手册和州法规（LAC 76:XIX.111）都没有积分、优先或加权的字样，按纯随机理解",
+        "splitZh": "普通抽签：Bogue Chitto、Clear Creek、J.C. Sonny Gilbert、Pearl River、Sabine、Tunica Hills、West Bay（2027 年 4 月）；青少年抽签：Clear Creek、Fort Polk-Vernon、Fort Polk North、Sandy Hollow、Tunica Hills、West Bay（3 月 26–28 日间）。每次抽签猎只准打 1 只；名额和申请人数只在 LDWF 网站",
+        "nonresidentZh": "**能报**，没有居住限制；中了要非居民基本执照 + 火鸡执照（$200 + $50，或 5 天 $65 + $35）和 WMA 通行许可；青少年用 $5 青少年执照",
+        "resetZh": "没有积分，每年从零开始"
+      },
+      {
+        "speciesZh": "WMA 鹿抽签（青少年、BOW 女性猎、残障猎）",
+        "speciesIds": [
+          "whitetail-deer"
+        ],
+        "choices": "网上申请，「no later than Aug. 31」（2026-27 的已过；2027-28 的日期还没公布）",
+        "firstRoundZh": "同上，纯随机（未印选法细节）",
+        "splitZh": "青少年鹿抽签：Alexander State Forest、Buckhorn、Dewey W. Wills、Floy Ward McElroy、Pointe-Aux-Chenes、Richard K. Yancey、Sherburne；Floy Ward McElroy 另有普通鹿抽签和「Beyond Becoming an Outdoors Woman」猎（要先完成 BOW 鹿管理课程）；部分 WMA 的残障（PCHP）鹿猎是抽签；陆军工程兵团 Indian Bayou 有青少年鹿抽签",
+        "nonresidentZh": "没写居住限制，但成人能报的只有 Floy Ward McElroy 鹿抽签、BOW 猎和残障猎；私人土地和多数 WMA 的鹿季都不用抽签",
+        "resetZh": "没有积分"
+      },
+      {
+        "speciesZh": "WMA 水禽和哀鸽抽签（Sherburne / South Farm、Elbow Slough）",
+        "speciesIds": [
+          "ducks",
+          "geese",
+          "mourning-dove"
+        ],
+        "choices": "水禽「no later than Sept. 30」（2026-27 的已过）；哀鸽没印截止日",
+        "firstRoundZh": "纯随机（未印选法细节）",
+        "splitZh": "Sherburne WMA 青少年水禽抽签和 South Farm 普通水禽抽签（South Farm 平时只开放抽签猎和少数候鸟日）；Elbow Slough WMA 哀鸽开季头 8 天（2026 年 9 月 5–12 日）只给抽中的人",
+        "nonresidentZh": "没写居住限制",
+        "resetZh": "没有积分"
+      },
+      {
+        "speciesZh": "White Lake 湿地保育区抽签（向导水禽猎）",
+        "speciesIds": [
+          "ducks"
+        ],
+        "choices": "LDWF 每季在网站公布申请；LAC 76:III.335 印了费用",
+        "firstRoundZh": "「Currently all public hunting and fishing activities are done through a lottery system.」选法未印",
+        "splitZh": "小水鸭抽签猎每次 $250（每猎棚最多 2 人）、沼泽水禽 $350（2 人）、稻田水禽 $225（3 人）、团体猎 $30,000；有向导，上午 9 点（稻田 9:30）前结束；不需要 WMA 许可；青少年 / 残障猎第一个周末免费（青少年按州内 7 个地区各选 1 人 + 全州 1 人）",
+        "nonresidentZh": "没写居住限制（青少年抽签按路州地区分配）",
+        "resetZh": "没有积分"
+      },
+      {
+        "speciesZh": "黑熊抽签（只限居民）",
+        "speciesIds": [
+          "black-bear"
+        ],
+        "choices": "每季前向 LDWF 申请，「All applications require a non-refundable application fee」（金额未印）；要持居民基本执照和熊执照",
+        "firstRoundZh": "加权随机：没中的人每多报一年加 1 分，「Each preference point serves as an additional lottery opportunity」，最多 5 分",
+        "splitZh": "7 个熊区；3、4 区分 WMA、私人地主、普通三种许可，1、2 区私人地主和普通，5–7 区只有普通；每人每季 1 张、1 头熊；2026 年季节 12 月 5–20 日（已结束）",
+        "nonresidentZh": "**不能报**：要居民执照，地主许可也只能转给路州居民",
+        "resetZh": "必须每年都报才保留积分（断报清零）；中签后 2 年内不能再报"
+      },
+      {
+        "speciesZh": "休闲短吻鳄抽签（只限居民，2026 年新设）",
+        "speciesIds": [
+          "american-alligator"
+        ],
+        "choices": "抽签日期和费用本站查不到；每个中签的区给 2 个标签，最多 5,000 个名额（10,000 个标签）",
+        "firstRoundZh": "「Recreational hide tags shall be issued through a lottery.」没写积分",
+        "splitZh": "8 个区（A–H，按堂区划分），10 月 1–31 日；只准用钓线或抛钩、在有地主书面许可的地上；不准带向导或收费",
+        "nonresidentZh": "**不能报**；非居民只能在中签居民身边一起猎，要非居民基本执照 + $150 非居民休闲短吻鳄执照",
+        "resetZh": "没有积分；没按时验证收获的人以后不能再报"
+      },
+      {
+        "speciesZh": "国家野生动物保护区和联邦土地",
+        "speciesIds": [
+          "whitetail-deer",
+          "wild-turkey",
+          "ducks"
+        ],
+        "choices": "各保护区自己的许可系统（Tensas River、Bayou Cocodrie 用 RecAccess 网站，本站不访问）；每个保护区都要自己的许可",
+        "firstRoundZh": "保护区自定（Tensas River 有「quota modern firearm hunts」）",
+        "splitZh": "2027 年 Bayou Cocodrie NWR 3 月 27–28 日、Lake Ophelia NWR 3 月 27 日的火鸡只给抽中的青少年；陆军工程兵团 Indian Bayou 青少年鹿抽签（找项目办公室）；Kisatchie 国家森林不抽签",
+        "nonresidentZh": "联邦页面没写居住限制",
+        "resetZh": "没有州积分"
+      }
+    ],
+    "keyPointsZh": [
+      "**鹿和火鸡不用抽签**：非居民基本执照 $200 + 鹿执照 $100（含当季标签）或火鸡执照 $50；短途买 5 天版（$65 + $35）。",
+      "**WMA 火鸡抽签 2 月 8 日截止**（7 个 WMA 普通抽签 + 6 个青少年抽签），只能在 LDWF 网站申请，每次抽签猎 1 只；非居民可报，没有积分。",
+      "**黑熊和休闲短吻鳄抽签只限居民**；非居民打短吻鳄只能跟着有标签的商业猎人（sport 执照 $150）或中签的居民。",
+      "**执照从购买日起 365 天有效**，不按年度；WMA 要 $20 年度或 $5 五天通行许可，每天进出都要自助登记。",
+      "**现在（2026 年 12 月下旬）能做的**：东区野鸭到 1 月 31 日、西区到 1 月 24 日；雁到 2 月 7 日；小丘鹬到 1 月 31 日；各鹿区的枪猎和弓猎季多数开到 1 月，5、6、9 区弓猎到 2 月 15 日。"
+    ]
+  },
+  "deadlines": [
+    {
+      "id": "la-2026-alligator-season-close",
+      "titleZh": "野生短吻鳄（商业 / 地主标签）季节结束；非居民 sport 执照跟猎到此为止",
+      "date": "2026-12-31",
+      "speciesIds": [
+        "american-alligator"
+      ],
+      "noteZh": "LAC 76:V.701：东区 8 月最后一个周三、西区 9 月第一个周三开季，「will remain open until December 31 thereafter in each zone」。2027 年按同一规则推算是 8 月 25 日（东区）和 9 月 1 日（西区）开季。短吻鳄执照也在 12 月 31 日到期。",
+      "url": "https://www.doa.la.gov/media/ln5kb5vu/76.docx"
+    },
+    {
+      "id": "la-2027-crow-close",
+      "titleZh": "短嘴鸦季结束（9 月 1 日–1 月 1 日，不限量）",
+      "date": "2027-01-01",
+      "speciesIds": [
+        "american-crow"
+      ],
+      "noteZh": "「Sept. 1 - Jan. 1.」不限只数，只要基本执照。",
+      "url": "https://www.eregulations.com/louisiana/hunting/quadrupeds-resident-game-birds-seasons"
+    },
+    {
+      "id": "la-2027-rails-gallinules-close",
+      "titleZh": "秧鸡和水鸡第二段结束",
+      "date": "2027-01-06",
+      "speciesIds": [
+        "rails",
+        "gallinules"
+      ],
+      "noteZh": "11 月 7 日–1 月 6 日：王秧鸡和长嘴秧鸡合计每天 15 只，索拉和弗吉尼亚秧鸡合计 25 只，水鸡 15 只；WMA 上要无毒弹。",
+      "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-seasons"
+    },
+    {
+      "id": "la-2027-south-dove-snipe-close",
+      "titleZh": "南区哀鸽第三段、威氏沙锥第一段结束；3、7、8、10 鹿区晚段前装枪结束",
+      "date": "2027-01-10",
+      "speciesIds": [
+        "mourning-dove",
+        "white-winged-dove",
+        "eurasian-collared-dove",
+        "wilsons-snipe",
+        "whitetail-deer"
+      ],
+      "noteZh": "南区鸽 12 月 12 日–1 月 10 日（北区到 1 月 17 日），每天合计 15 只；威氏沙锥 10 月 31 日–1 月 10 日，1 月 25 日–2 月 28 日第二段；3、7、8、10 区前装枪 1 月 4–10 日。",
+      "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-seasons"
+    },
+    {
+      "id": "la-2027-deer-archery-close-areas-3-7-8-10",
+      "titleZh": "3、7、8、10 鹿区弓猎季结束（9 月 19 日–1 月 15 日）",
+      "date": "2027-01-15",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "1、2、4 区弓猎到 1 月 31 日；5、6、9 区到 2 月 15 日。",
+      "url": "https://www.eregulations.com/louisiana/hunting/deer-hunting-area-1"
+    },
+    {
+      "id": "la-2027-north-dove-close",
+      "titleZh": "北区哀鸽第三段结束；2 鹿区带狗枪猎段结束",
+      "date": "2027-01-17",
+      "speciesIds": [
+        "mourning-dove",
+        "white-winged-dove",
+        "eurasian-collared-dove",
+        "whitetail-deer"
+      ],
+      "noteZh": "北区鸽 12 月 19 日–1 月 17 日；2 区「Firearms (With or w/o dogs)」12 月 10 日–1 月 17 日，之后 1 月 18–24 日前装枪。",
+      "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-seasons"
+    },
+    {
+      "id": "la-2027-west-zone-duck-close",
+      "titleZh": "西区野鸭、骨顶和秋沙鸭季结束；1、4、5、6、9 鹿区现代枪猎结束",
+      "date": "2027-01-24",
+      "speciesIds": [
+        "ducks",
+        "mottled-duck",
+        "american-coot",
+        "whitetail-deer"
+      ],
+      "noteZh": "西区 11 月 14 日–12 月 6 日、12 月 19 日–1 月 24 日（1 月 30 日青少年和退伍军人日）；1、4 区 1 月 4–24 日只准守猎，5、6、9 区带狗段到 1 月 24 日（5、9 区 12 月 21 日起只准公鹿）。1、4、5、6、9 区前装枪 1 月 25–31 日。WMA 上水禽中午 12 点后禁猎。",
+      "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-seasons"
+    },
+    {
+      "id": "la-2027-late-primitive-snipe-open",
+      "titleZh": "1、4、5、6、9 鹿区晚段前装枪季开始（1 月 25–31 日）；威氏沙锥第二段开始",
+      "date": "2027-01-25",
+      "speciesIds": [
+        "whitetail-deer",
+        "wilsons-snipe"
+      ],
+      "noteZh": "1、4、6 区前装枪 1 月 25–31 日公母不限，5、9 区这段只准公鹿；前装枪季只准守猎。威氏沙锥 1 月 25 日–2 月 28 日，每天 8 只。",
+      "url": "https://www.eregulations.com/louisiana/hunting/deer-hunting-area-1"
+    },
+    {
+      "id": "la-2027-west-zone-youth-veterans-day",
+      "titleZh": "西区青少年和退伍军人水禽日",
+      "date": "2027-01-30",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "american-coot"
+      ],
+      "noteZh": "只限 17 岁以下青少年（成人陪同、成人不能打）和退伍 / 现役军人（带服役证明、水禽执照、HIP、联邦印花）；限额同常规季（斑背潜鸭 2、北美斑鸭 1）。",
+      "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-regulations"
+    },
+    {
+      "id": "la-2027-east-zone-duck-close",
+      "titleZh": "东区野鸭、骨顶和秋沙鸭季结束；小丘鹬季结束；1、2、4 鹿区弓猎结束",
+      "date": "2027-01-31",
+      "speciesIds": [
+        "ducks",
+        "mottled-duck",
+        "american-coot",
+        "american-woodcock",
+        "whitetail-deer"
+      ],
+      "noteZh": "东区 11 月 21 日–12 月 6 日、12 月 19 日–1 月 31 日（2 月 6 日青少年和退伍军人日）；小丘鹬 12 月 18 日–1 月 31 日，每天 3 只。",
+      "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-seasons"
+    },
+    {
+      "id": "la-2027-east-zone-youth-veterans-day",
+      "titleZh": "东区青少年和退伍军人水禽日",
+      "date": "2027-02-06",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "american-coot"
+      ],
+      "noteZh": "规则同西区 1 月 30 日。",
+      "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-regulations"
+    },
+    {
+      "id": "la-2027-goose-close",
+      "titleZh": "加拿大雁、白额雁和白雁常规季结束",
+      "date": "2027-02-07",
+      "speciesIds": [
+        "geese",
+        "snow-goose",
+        "rosss-goose"
+      ],
+      "noteZh": "东西两区都是 11 月 14 日–12 月 6 日、12 月 19 日–2 月 7 日：加拿大雁每天 1 只（西南部一块沿海区域不开放）、白额雁 3 只、白雁 20 只。",
+      "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-seasons"
+    },
+    {
+      "id": "la-2027-light-goose-co-open",
+      "titleZh": "白雁保护令第二段开始（2 月 8 日–3 月 7 日）",
+      "date": "2027-02-08",
+      "speciesIds": [
+        "snow-goose",
+        "rosss-goose"
+      ],
+      "noteZh": "只准打雪雁、蓝雁和细嘴雁，不限只数和持有量，可用电子哨和不加塞的霰弹枪，射猎到日落后半小时。",
+      "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-regulations"
+    },
+    {
+      "id": "la-2027-wma-turkey-draw-deadline",
+      "titleZh": "WMA 火鸡抽签（青少年和普通）申请截止",
+      "date": "2027-02-08",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "「Online lottery applications must be returned no later than Feb. 8 for all pre-application lottery turkey hunts.」只能在 LDWF 网站网上申请（本站不链接）；手册没印申请费、开放日期或志愿数。普通抽签：Bogue Chitto、Clear Creek、J.C. Sonny Gilbert、Pearl River、Sabine、Tunica Hills、West Bay；青少年抽签：Clear Creek、Fort Polk-Vernon、Fort Polk North、Sandy Hollow、Tunica Hills、West Bay。每次抽签猎只准打 1 只。非居民没有限制。",
+      "url": "https://www.eregulations.com/louisiana/hunting/wildlife-management-areas"
+    },
+    {
+      "id": "la-2027-deer-archery-close-areas-5-6-9",
+      "titleZh": "5、6、9 鹿区弓猎季结束（最晚的鹿季）",
+      "date": "2027-02-15",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "5、6、9 区弓猎 10 月 1–15 日只准公鹿、10 月 16 日–2 月 15 日公母不限（只准公鹿的枪猎段除外）。",
+      "url": "https://www.eregulations.com/louisiana/hunting/deer-hunting-area-1"
+    },
+    {
+      "id": "la-2027-small-game-close",
+      "titleZh": "山齿鹑、兔、松鼠、威氏沙锥和河狸鼠休闲季结束",
+      "date": "2027-02-28",
+      "speciesIds": [
+        "bobwhite-quail",
+        "ring-necked-pheasant",
+        "cottontail-rabbit",
+        "tree-squirrel",
+        "wilsons-snipe",
+        "nutria"
+      ],
+      "noteZh": "山齿鹑 11 月 21 日–2 月 28 日（每天 10 只），兔和松鼠 10 月 3 日–2 月 28 日（各 8 只），环颈雉随鹑季；河狸鼠 9 月 1 日–2 月 28 日（4 个沿海 WMA 到 3 月 31 日）。",
+      "url": "https://www.eregulations.com/louisiana/hunting/quadrupeds-resident-game-birds-seasons"
+    },
+    {
+      "id": "la-2027-light-goose-co-close",
+      "titleZh": "白雁保护令结束；2026-27 候鸟季最后一天",
+      "date": "2027-03-07",
+      "speciesIds": [
+        "snow-goose",
+        "rosss-goose"
+      ],
+      "noteZh": "2027-28 的候鸟季节 LDWF 还没公布。Biloxi、Boeuf、Russell Sage WMA 的水禽保护区到这一天之前都禁止进入。",
+      "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-seasons"
+    },
+    {
+      "id": "la-2027-youth-turkey-open",
+      "titleZh": "青少年和残障火鸡季（私人土地 3 月 26–28 日）；WMA 青少年火鸡抽签猎",
+      "date": "2027-03-26",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "「restricted to youth and wheelchair confined physically challenged hunters - Areas A, B and C on private land only」；WMA 青少年抽签猎在 3 月 26–28 日之间，Bayou Cocodrie NWR（3 月 27–28 日）和 Lake Ophelia NWR（3 月 27 日）也只限抽中的青少年。",
+      "url": "https://www.eregulations.com/louisiana/hunting/turkey-seasons"
+    },
+    {
+      "id": "la-2027-trapping-close",
+      "titleZh": "诱捕季结束（11 月 20 日–3 月 31 日）",
+      "date": "2027-03-31",
+      "speciesIds": [
+        "red-fox",
+        "gray-fox",
+        "river-otter",
+        "mink",
+        "muskrat",
+        "beaver",
+        "skunk"
+      ],
+      "noteZh": "LAC 76:V.129：「The statewide open trapping season for nongame quadrupeds shall open on November 20 and close on March 31.」狐只能在这段时间用陷阱捕取；诱捕执照价格见LDWF 诱捕手册（本站无法访问）。",
+      "url": "https://www.doa.la.gov/media/ln5kb5vu/76.docx"
+    },
+    {
+      "id": "la-2027-turkey-open",
+      "titleZh": "火鸡季开始（A / B / C 区私人土地，4 月 3 日起）",
+      "date": "2027-04-03",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "A 区 4 月 3 日–5 月 2 日，B 区 4 月 3–25 日，C 区 4 月 3–18 日，都只在私人土地；WMA、保护区和联邦土地另有日期（多个 WMA 4 月是抽签猎）。每天 1 只、每季 2 只成年公火鸡；不抽签，非居民买 $200 基本执照 + $50 火鸡执照（或 5 天 $65 + $35）。",
+      "url": "https://www.eregulations.com/louisiana/hunting/turkey-seasons"
+    },
+    {
+      "id": "la-2027-spring-squirrel-open",
+      "titleZh": "春季松鼠季（5 月 1–23 日，每天 3 只）",
+      "date": "2027-05-01",
+      "speciesIds": [
+        "tree-squirrel"
+      ],
+      "noteZh": "Kisatchie 国家森林、部分国家野生动物保护区、陆军工程兵团土地和部分 WMA 不开放春季松鼠。",
+      "url": "https://www.eregulations.com/louisiana/hunting/quadrupeds-resident-game-birds-seasons"
+    },
+    {
+      "id": "la-2027-turkey-area-a-close",
+      "titleZh": "火鸡 A 区季节结束（C 区 4 月 18 日、B 区 4 月 25 日已结束）",
+      "date": "2027-05-02",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "每只火鸡打到后马上挂标签，72 小时内验证（短信、网上或打 (225) 267-9998）。",
+      "url": "https://www.eregulations.com/louisiana/hunting/turkey-regulations"
+    },
+    {
+      "id": "la-2027-recreational-alligator-open",
+      "titleZh": "休闲短吻鳄季（只限居民中签者，10 月 1–31 日）",
+      "date": "2027-10-01",
+      "speciesIds": [
+        "american-alligator"
+      ],
+      "noteZh": "LAC 76:V.703（2026 年 8 月新规）：「Recreational Alligator Harvest for all Zones—October 1 through October 31.」只有居民能报抽签；非居民只能在中签居民身边一起猎，要非居民基本执照和 $150 非居民休闲短吻鳄执照。2027 年的抽签日期本站查不到。",
+      "url": "https://www.doa.la.gov/media/ln5kb5vu/76.docx"
+    }
+  ],
+  "rules": [
+    {
+      "id": "la-data-sources",
+      "titleZh": "数据来源：LDWF 官网本站访问不了，所以没有抽签人数和收获统计",
+      "essential": true,
+      "summaryZh": "LDWF 官网对本站的抓取程序返回 403；本州的数据来自 LDWF 官方 2026-27 狩猎规则手册（eRegulations 托管）和路易斯安那州行政法规（LAC 第 76 编）。抽签人数、中签率和收获统计只在 LDWF 官网，所以本站全部空着。",
+      "bodyZh": "- **本站访问不了 LDWF 官网**（www.wlf.louisiana.gov、wlf.la.gov 对本站的抓取程序返回 403），也不访问它的执照、抽签申请、LA Wallet 和登录页面。LDWF 只在自己的网站公布 **WMA 抽签的申请人数和中签人数、鹿和火鸡的收获统计、CWD 管理区最新地图**，所以本站路州的猎区**没有中签率、没有成功率**，这是数据缺失，不是没有竞争。\n- **本站用的官方资料**：LDWF《2026-2027 Louisiana Hunting & WMA Regulations》手册（eRegulations 托管的 PDF 和网页版，PDF 封面「UPDATED DECEMBER 7, 2026」；网页版各页 2026 年 9–12 月更新）、一页的 2026-27 季节总表、路易斯安那州行政法规第 76 编（州务登记处 2026 年 11 月 30 日版：黑熊、休闲短吻鳄、White Lake、诱捕季等新规手册里还没有）、USFWS 各国家野生动物保护区的狩猎页面。\n- 手册里给的网址（申请抽签、买执照、验证收获）本站只作文字转述，不作链接。买执照、报抽签、查结果请自己去 LDWF 官网或打信息热线 (800) 256-2749。",
+      "url": "https://www.eregulations.com/assets/docs/guides/26LAHD-LR4.pdf"
+    },
+    {
+      "id": "la-nonresident-licenses",
+      "titleZh": "非居民要买什么（价格）",
+      "essential": true,
+      "summaryZh": "非居民基本狩猎执照 $200（5 天 $65）+ 鹿执照 $100（含标签，5 天 $35）或火鸡执照 $50（5 天 $35）或水禽执照 $50（5 天 $35）；野鸭和雁另加联邦电子印花 $27.72 和免费 HIP；进 WMA 加 $20 / 年或 $5 / 5 天。执照从购买日起 365 天有效。",
+      "bodyZh": "- **基本狩猎执照**（Basic Hunting）：非居民 **$200**，或 **5 天 $65**；18 岁以上打任何鸟兽都要，「A Basic Hunting License is required of all persons to hunt, take, possess or cause to be transported by any other person any wild bird or quadruped.」\n- **鹿执照** $100（5 天 $35）：「This license includes deer tags, archery, and primitive privileges.」**火鸡执照** $50（5 天 $35）：「This license includes turkey tags and archery.」**水禽执照** $50（5 天 $35）——路州没有单独的州鸭印花，这就是州的水禽权限。\n- **组合执照 Sportsman's Paradise**：非居民 $400 / 5 天 $120，含基本狩猎、鹿、火鸡、水禽、WMA 通行和钓鱼，但「all privileges above EXCEPT Lottery Hunts, WMA Camping Permit and Federal Duck Stamp」。\n- **联邦电子鸭票**（Federal Electronic Duck Stamp）：手册价 **$27.72**（联邦印花面值 $25），16 岁以上打野鸭和雁要；**HIP** 免费，18 岁以上打任何候鸟要，每个州都要单独登记。**红嘴树鸭许可**免费（10 月专季）。\n- **WMA 通行许可**：$20 / 年或 $5 / 5 天，居民非居民同价，18 岁以上进 LDWF 管理的土地都要；露营 $7 / 天 / 组。\n- **17 岁以下**：$5 青少年执照（居民非居民同价，含鹿和火鸡标签，不用居住证明）；不用 WMA 通行许可和 HIP。\n- **有效期**：「(Licenses valid for 365 Days from Purchase)」——从购买日起算 365 天，不按 7 月–6 月的年度（向导执照除外）。\n- **按居民价**：现役军人及其配偶和家属（「may be issued a license for hunting or recreational fishing in Louisiana for the same fee as that required of Louisiana residents」）；在路州出生的非居民出示出生证明可买 Native 执照（基本 $20、鹿 $15，最长 10 天）。\n- **手册没印价格的**：黑熊许可和抽签申请费（只限居民）、诱捕执照、钓鱼执照（打牛蛙和捉龟要用）、WMA 抽签猎的申请费。",
+      "url": "https://www.eregulations.com/louisiana/hunting/licenses-fees"
+    },
+    {
+      "id": "la-hunter-education",
+      "titleZh": "猎人教育（1969 年 9 月 1 日以后出生）",
+      "essential": true,
+      "summaryZh": "1969 年 9 月 1 日及以后出生的人必须有 LDWF 认可的猎人教育证书；手册没写外州证书怎么处理，州的课程按 IHEA-USA 标准。没证书可以在有资格的成人直接监督下打。",
+      "bodyZh": "- 「No person born on or after Sept. 1, 1969, shall hunt unless that person has been issued a certificate of satisfactorily completion of a Hunter Education course approved by LDWF.」最小考证年龄 9 岁（网课 16 岁）。\n- **外州证书**：手册和州法规只说「approved by LDWF」，**没写外州或 IHEA 证书是否认可**；路州课程本身「shall meet the minimum performance guidelines for the basic hunter education course as set forth by the International Hunter Education Association-USA Hunter Education Standards」（LAC 76:I.312）。持外州证书的人出发前向 LDWF 确认，并随身带证书。\n- **没证书也能打的情况**：在 1969 年 9 月 1 日前出生、持有效执照的人，或 18 岁以上有猎人教育证明的人的「direct supervision」下（声音能及、视线之内）。11 岁及以下即使有证也必须在监督下打。现役和退伍军人、POST 认证执法人员可以申请豁免。\n- 黑熊和休闲短吻鳄（只限居民）要求必须有证。",
+      "url": "https://www.eregulations.com/louisiana/hunting/general-hunting-info"
+    },
+    {
+      "id": "la-orange",
+      "titleZh": "荧光橙或荧光粉（枪猎鹿季）",
+      "essential": true,
+      "summaryZh": "枪猎鹿季期间，带鹿弹、独头弹、前装枪或中心发火枪打任何猎物都要穿 400 平方英寸荧光橙或荧光粉；私人土地可只戴橙色帽，私人地上的高架树台免。WMA 上弓猎、小型猎物和诱捕的人也要（打水禽和鸽的除外）。",
+      "bodyZh": "- 「Any person hunting any wildlife during the open firearms deer hunting season and possessing buckshot, slugs, a primitive firearm, or a centerfire firearm shall display on their head, chest and/or back a total of not less than 400 square inches of “Hunter Orange” or “Blaze Pink.”」\n- **私人土地**：可以只戴 Hunter Orange 或 Blaze Pink 的帽子；在私人地的高架树台上不用穿，但走去走回要穿。只准弓猎的地（地主约定不准用枪）上的弓猎者不用。\n- **WMA 更严**：「All hunters (including archers and small game hunters) and trappers, EXCEPT waterfowl hunters and mourning dove hunters on WMAs must display 400 square inches of “Hunter Orange” or “Blaze Pink” and wear a “Hunter Orange” or “Blaze Pink” hat or cap during open firearms seasons for deer.」在隐蔽猎棚里打鹿的要在猎棚上方或四周挂 400 平方英寸，360 度都看得见。打鹑和小丘鹬的、参加带狗打兔 / 松鼠 / 野猪专季的至少戴橙色帽。\n- 黑熊季（只限居民）也要 400 平方英寸。",
+      "url": "https://www.eregulations.com/louisiana/hunting/deer-hunting"
+    },
+    {
+      "id": "la-tagging",
+      "titleZh": "鹿和火鸡：打猎前拿标签，猎获后马上挂标签，72 小时内验证",
+      "essential": true,
+      "summaryZh": "打鹿或火鸡前必须先有当季的纸质或电子标签（执照自带）；猎获后移动前挂标签、记录日期和堂区，72 小时内通过短信、网上或打 (225) 267-9998 验证。分割后的肉要贴占有标签。",
+      "bodyZh": "- **打猎前**：「Prior to hunting deer, all deer hunters, regardless of age or license status, must obtain either carcass or electronic deer tags for the current season.」火鸡同样。标签只能本人用，借给别人会被没收当季剩余标签。\n- **猎获后**：「Immediately upon harvesting a deer, the hunter must tag the deer with the appropriate carcass or electronic tag before it is moved from the harvest site.」记录猎获日期和堂区（parish）；标签一直挂到运回住处或冷库。\n- **验证**：「Within 72 hours the hunter must validate the harvest.」方式：短信验证（text-to-tag）、LDWF 网站或 LA Wallet、电话 (225) 267-9998。\n- **性别证据**：鹿头或生殖器、火鸡头或腿要留在猎物上，直到标签验证或运回住处 / 冷库。\n- **占有标签**：分割的鹿肉或火鸡肉要写上猎人姓名、日期、地址、LDWF 编号（鹿还要性别）——可用 LDWF 的「Resident Game Possession Tag」表（本站来源里的 PDF）。在营地放肉也要遵守。\n- 加入 DMAP（鹿管理援助计划）的土地用 DMAP 标签，按 LDWF 给的说明做。",
+      "url": "https://www.eregulations.com/louisiana/hunting/deer-hunting"
+    },
+    {
+      "id": "la-cwd",
+      "titleZh": "CWD：外州鹿尸进口限制、CWD 管理区不准外运",
+      "essential": true,
+      "summaryZh": "从外州带回的鹿科动物只准带剔骨或分割包装的肉、不带脊椎和头的四分体、鹿角、干净的头骨板、毛皮和成品标本等，且要贴占有标签；CWD 管理区（Catahoula、Concordia、Ouachita、Tensas 一带）的鹿尸不准运出；只用认证过的鹿尿诱剂。",
+      "bodyZh": "- **进口**：「No person shall import, transport or possess any cervid carcass or part of a cervid carcass originating outside of Louisiana, except for」切割包装或剔骨的肉、不带脊椎和头的四分体、鹿角、带角的干净头骨板、无组织的干净头骨、披肩毛皮（cape）、鞣制的皮、成品标本、干净的牙。这些部分要贴占有标签（猎人姓名、外州执照号、地址、物种、日期和县 / 州）；违规的没收。\n- **CWD 管理区**（2026 年由「CWD Control Area」改名）：「The export of any cervid carcass or part of a cervid carcass originating within a LDWF designated CWD Management Zone is prohibited, with the above exceptions.」整头送管理区外的路州标本师要走豁免程序。管理区内 9 月 1 日–3 月 31 日按条件可以投饵和补饲，其余时间禁止。\n- **诱剂**：天然鹿尿等体液诱剂禁用，除非是参加 Responsible Hunting Scent Association 或 Archery Trade Association Deer Protection Program 并检测过没有 CWD、有标签的产品。\n- 1、2、6 鹿区在 CWD 管理区内的私人土地有早段弓猎季（只准公鹿）。最新管理区地图在 LDWF 官网（本站地图用的是 LDWF 官方 GIS 图层的 2026 年 6 月版）。",
+      "url": "https://www.eregulations.com/louisiana/hunting/chronic-wasting-disease"
+    },
+    {
+      "id": "la-wma-permits",
+      "titleZh": "WMA：通行许可 + 每天自助登记（Self-Clearing Permit）",
+      "essential": true,
+      "summaryZh": "18 岁以上进 WMA、州保护区和湿地保育区都要 WMA 通行许可（$20 / 年或 $5 / 5 天）；所有活动都要做自助登记（进出各一次，可提前一天登记），凌晨 4 点前不能进，日落后 2 小时内出来。WMA 鹿只准守猎（不带狗），不准投饵和固定树台。",
+      "bodyZh": "- **通行许可**：「A WMA Access Permit shall be required for use of LDWF- administered lands including wildlife refuges, wildlife management areas (WMAs) and wildlife conservation areas (WCAs).」只是穿过（走最近的路、不停留）不用。Sportsman's Paradise 和终身执照已含。\n- **自助登记**：「A Self-Clearing Permit is required for ALL ACTIVITIES on WMAs.」分进（Check In）和出（Check Out）两部分，在登记站填表投箱或用 LDWF 的 App / 网站；「Users may check in one day in advance of use.」\n- **时间**：「Hunters may enter the WMA no earlier than 4 a.m. unless otherwise specified.」每天要登记离开，日落后 2 小时内出 WMA。WMA 上水禽**中午 12 点后禁猎**（Atchafalaya Delta 和 Pass-a-Loutre 除外）。\n- **鹿**：「Deer hunting on WMAs is restricted to still hunting only.」不准驱赶；「Baiting, hunting over bait, or possession of bait is prohibited on all WMAs」；不准固定树台和固定猎棚，便携树台只能在开季前一天放、闭季后一天内拿走，留在场上的要处于不能打猎的位置并贴标签。WMA 上的鹿算进所在鹿区的季节限额。\n- **其他**：WMA 上打威氏沙锥、秧鸡、水鸡要用无毒弹，打鸽用 6 号以下无毒弹；禁止有偿向导；露营只准在指定营地，最长连住 16 天。",
+      "url": "https://www.eregulations.com/louisiana/hunting/wildlife-management-areas"
+    },
+    {
+      "id": "la-wma-lotteries",
+      "titleZh": "WMA 抽签猎（pre-application lottery）：纯抽签，非居民可报，只能在 LDWF 网站申请",
+      "essential": true,
+      "summaryZh": "WMA 的火鸡、青少年鹿、水禽和哀鸽抽签猎是没有积分的纯抽签；鹿 8 月 31 日、水禽 9 月 30 日、火鸡 2 月 8 日截止（下一个是 2027 年 2 月 8 日的火鸡抽签）。手册没印申请费、志愿数和组队规则；抽签人数只在 LDWF 网站，本站没有中签率。",
+      "bodyZh": "- **申请**：「Lottery hunt applications will only be available online at www.wlf.la.gov/page/lottery-hunts」（本站不链接）。截止：「Online lottery applications must be returned no later than Aug. 31 for all pre-application lottery deer hunts.」「Online lottery applications must be returned no later than Feb. 8 for all pre-application lottery turkey hunts.」水禽「no later than Sept. 30」。\n- **选法**：手册和州法规（LAC 76:XIX.111）都**没有积分、优先或加权**的字样，按纯随机理解；**没印申请费、志愿数或能否组队**。组合执照不含抽签猎（「EXCEPT Lottery Hunts」）。\n- **有哪些**：普通火鸡抽签 7 个 WMA（Bogue Chitto、Clear Creek、J.C. Sonny Gilbert、Pearl River、Sabine、Tunica Hills、West Bay），「Only one turkey per hunter is allowed to be taken during lottery hunts.」青少年火鸡抽签 6 个 WMA，青少年鹿抽签 7 个 WMA，Floy Ward McElroy WMA 的鹿抽签和 BOW 女性猎，Sherburne 的青少年水禽抽签和 South Farm 普通水禽抽签，Elbow Slough WMA 的哀鸽抽签（「Hunting by pre-application lottery only.」），部分 WMA 的残障猎。有青少年火鸡抽签的 WMA 在抽签猎当天对其他活动关闭。\n- **非居民**：手册**没有居住限制**；青少年抽签用 $5 青少年执照（居民非居民同价）。\n- **White Lake 湿地保育区**（LAC 76:III.335）：公共狩猎「Currently all public hunting and fishing activities are done through a lottery system.」——小水鸭 $250、沼泽水禽 $350（每猎棚 2 人）、稻田水禽 $225（3 人）、团体猎 $30,000；有 LDWF 安排的向导，不用 WMA 许可。\n- **中签率**：LDWF 只在自己的网站公布申请和中签人数，本站访问不了，所以**全部没有**。",
+      "url": "https://www.eregulations.com/louisiana/hunting/wildlife-management-areas"
+    },
+    {
+      "id": "la-feral-hogs",
+      "titleZh": "野猪、郊狼、犰狳（outlaw quadrupeds）：全年白天，持基本执照",
+      "essential": true,
+      "summaryZh": "持狩猎执照全年白天可打野猪、郊狼和犰狳，不限只数；私人土地上地主（或持书面许可的租户 / 代理人）可以夜猎，要在 24 小时内通知堂区警长。野猪不准活体运输；笼式陷阱顶部开口至少 22×22 英寸，用套索要诱捕执照。WMA 上只能在当时开放的季节用该季合法的工具打。",
+      "bodyZh": "- 「Holders of a hunting license may take coyotes, feral hogs and armadillos year round during legal daylight shooting hours」——非居民买 $200（或 5 天 $65）基本执照即可，不用标签，不限只数。\n- **夜猎**（私人土地）：地主或带书面许可和地主联系方式的租户 / 代理人可以全年夜间打 outlaw quadrupeds、河狸鼠和河狸，可用灯、红外、激光和夜视；要在打之前 24 小时内或打到后立即通知该堂区警长。三类以上野生动物违规定罪 5 年内的人不能参加。\n- **陷阱**：用笼式或围栏陷阱要基本狩猎执照，「Hog traps must have an opening in the top measuring at least 22 x 22 inches or 25 inches in diameter.」用套索要诱捕执照（有熊的地方不建议）。\n- **不准活体运输**：「Feral hogs shall not be transported alive unless done so by a feral swine authorized transporter registered with the Board of Animal Health」（LAC 76:V.130）。\n- **WMA**：「Feral hogs may be taken during any legal hunting season on WMAs by properly licensed and/or permitted hunters bearing a license and gear legal for specified seasons in progress」，夜间浣熊季除外；一般不准带狗，2 月在 Attakapas、Bodcau、Clear Creek、Little River、Pearl River、Sabine、Sabine Island、West Bay 和 Dewey W. Wills 北部可以带狗（打到马上杀死）；Atchafalaya Delta、Pass-a-Loutre、Pointe-aux-Chenes、Salvador/Timken 2 月 16 日–3 月 31 日有野猪专季。\n- 带狗打郊狼：火鸡季在火鸡猎区禁止；鹿的守猎段和弓猎季只准追不准杀。",
+      "url": "https://www.eregulations.com/louisiana/hunting/quadrupeds-resident-game-birds-regulations"
+    },
+    {
+      "id": "la-deer",
+      "titleZh": "白尾鹿：限额、枪械、季节类型",
+      "essential": false,
+      "summaryZh": "每天 1 头有角 + 1 头无角；每季 6 头（不超过 3 头有角或 4 头无角），1 区 6 头（2 头有角 / 5 头无角）、4 区 4 头、10 区 3 头。有角鹿包括 3 英寸以上的绒角。前装枪季和弓猎季只准守猎；带狗只在各区的「With or Without Dogs」段。",
+      "bodyZh": "- **限额**：「Season limit is six, not to exceed three antlered OR four antlerless deer」，1 区 6 头（不超过 2 头有角或 5 头无角），4 区 4 头（2 / 2），10 区 3 头（2 / 2）。只准公鹿的段、Floy Ward McElroy WMA 和部分联邦土地每天 1 头。2026-27 起有角鹿包括「antlered bucks with velvet covered antlers 3 inches or longer」。\n- **枪械**：中心发火 .22 口径以上、边缘发火 .30 以上、霰弹枪只准鹿弹或独头弹；手枪可以；预充气枪（.30 口径、150 格令以上）只在现代枪猎季。不准打游泳中的鹿、不准在装好马达的船上打。\n- **前装枪季**（Primitive Firearms）：.44 口径以上前装枪、10 号以下前装霰弹枪、.35 口径以上的单发外露击锤后装枪；只准守猎。17 岁以下、65 岁以上和残障退伍军人可在前装枪季用任何合法枪。\n- **弓猎**：拉力 30 磅以上，十字弓可以；只准守猎。\n- **私人土地的特别季**：10 月 3–4 日残障猎人季（要 PCHP 许可）；青少年和退伍军人季（1、4、5、6、9 区 10 月 31 日–11 月 6 日，2 区 10 月 10–16 日，3、7、8、10 区 9 月 26 日–10 月 2 日）只限 17 岁以下和**路州居民**退伍军人——非居民成人不能参加。\n- 用狗追踪受伤鹿只在私人土地、每组 1 条狗；无人机只能在狩猎时段之外、私人土地上找已致命受伤的鹿或熊。",
+      "url": "https://www.eregulations.com/louisiana/hunting/deer-hunting"
+    },
+    {
+      "id": "la-turkey",
+      "titleZh": "火鸡：2027 年春季（私人土地 A / B / C 区）",
+      "essential": false,
+      "summaryZh": "A 区 4 月 3 日–5 月 2 日，B 区 4 月 3–25 日，C 区 4 月 3–18 日（只在私人土地）；青少年和轮椅残障猎 3 月 26–28 日。每天 1 只、每季 2 只成年公火鸡；只准霰弹枪（10 号以下、不大于 2 号铅弹或 BB 钢弹）和弓；不准带狗、投饵、电子哨和活体或电动诱子。",
+      "bodyZh": "- **执照**：基本执照 + 火鸡执照（含标签），17 岁以下用青少年执照。WMA、国家野生动物保护区和 Kisatchie 国家森林另有日期，WMA 上「closed unless otherwise specified」，多处是抽签猎。\n- **限额**：每天 1 只成年公火鸡（翼羽白斑到尖、尾羽等长、胡须 6 英寸以上或距 1/2 英寸以上），每季 2 只；青少年每季可打 1 只亚成年公火鸡（jake）。不准打母火鸡（包括有胡须的）。\n- **禁止**：「Use of dogs, baiting, electronic calling devices and live decoys.」「Use of motorized decoys.」在投饵区 200 码内打猎；投饵区清理后 15 天仍算投饵区。\n- **枪械**：霰弹枪（含前装霰弹枪）不大于 10 号，铅弹不大于 #2、无毒弹 #2、钢弹 BB，最多装 3 发；各种弓和十字弓。\n- **标签**：打到后移动前挂标签，72 小时内验证（见「鹿和火鸡：打猎前拿标签……」一条）。\n- **国家野生动物保护区**：Bayou Cocodrie 3 月 27–28 日（只限抽中的青少年）、Lake Ophelia 3 月 27 日（只限抽中的青少年）和 4 月 3–18 日、Tensas River 3 月 27–28 日（青少年）和 4 月 3–11 日。",
+      "url": "https://www.eregulations.com/louisiana/hunting/turkey-regulations"
+    },
+    {
+      "id": "la-migratory",
+      "titleZh": "候鸟：东西两个水禽区、南北两个鸽区（2026-27）",
+      "essential": false,
+      "summaryZh": "野鸭东区 11 月 21 日–12 月 6 日和 12 月 19 日–1 月 31 日，西区 11 月 14 日–12 月 6 日和 12 月 19 日–1 月 24 日；雁两区都到 2 月 7 日；每天 6 只野鸭（绿头鸭 4 只含母 2 只、林鸳鸯 3、针尾鸭 3、帆布潜鸭 2、红头潜鸭 2、黑鸭 1）。WMA 上中午 12 点后禁猎。",
+      "bodyZh": "- **野鸭限额**：「Daily bag limit on ducks is 6 and may include no more than 4 mallards (no more than 2 females), 3 wood ducks, 2 canvasbacks, 2 redheads, 1 black duck and 3 pintails (no more than 1 female).」斑背潜鸭开季头 15 天每天 1 只、之后 2 只；北美斑鸭头 15 天不准打、之后每天 1 只。骨顶每天 15 只；秋沙鸭 5 只（冠秋沙鸭最多 2 只），另算。持有量是每日限额的 3 倍。\n- **雁**：11 月 14 日–12 月 6 日、12 月 19 日–2 月 7 日：加拿大雁每天 1 只（西南部 LA 82 号公路以南一带不开放）、白额雁 3 只、白雁 20 只。白雁保护令 12 月 7–18 日、2 月 8 日–3 月 7 日，不限只数，可用电子哨和不加塞的霰弹枪。\n- **其他候鸟**：小水鸭 9 月 19–27 日（6 只）；红嘴树鸭 10 月 3–11 日（4 只，要免费许可和季后上报）；鸽北区 9 月 5–27 日、10 月 10 日–11 月 15 日、12 月 19 日–1 月 17 日，南区 9 月 5–20 日、10 月 17 日–11 月 29 日、12 月 12 日–1 月 10 日（合计 15 只；保留整翅和头的灰斑鸠和巴巴里鸽不限只数）；小丘鹬 12 月 18 日–1 月 31 日（3 只）；威氏沙锥 10 月 31 日–1 月 10 日、1 月 25 日–2 月 28 日（8 只）；秧鸡和水鸡 9 月 19–27 日、11 月 7 日–1 月 6 日。\n- **青少年和退伍军人日**：东区 11 月 14 日和 2 月 6 日，西区 11 月 7 日和 1 月 30 日；退伍军人要带服役证明、水禽执照、HIP 和联邦印花。\n- **WMA**：「Hunting after 12 noon is prohibited on all WMAs EXCEPT for Atchafalaya Delta and Pass-a-Loutre WMAs.」Biloxi、Boeuf、Russell Sage 的水禽保护区 11 月 1 日起到白雁保护令结束都禁止进入。\n- 霰弹枪最多装 3 发（保护令期间除外），打水禽要无毒弹（联邦规定）。",
+      "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-regulations"
+    },
+    {
+      "id": "la-black-bear",
+      "titleZh": "黑熊：2026 年重开的抽签季只限居民",
+      "essential": false,
+      "summaryZh": "LAC 76:XIX.109 在 7 个熊区开了 2026 年黑熊季（12 月 5–20 日，已结束），许可只靠抽签，普通和 WMA 许可要居民执照——**非居民不能报**。积分每年加 1，每分多一次抽签机会，最多 5 分。2026-27 手册还没写熊季。",
+      "bodyZh": "- 「Bear season opens the first Saturday in December and remains open through Sunday following the third Saturday in December.」——2026 年是 12 月 5–20 日；2027 年按此规则是 12 月 4–19 日（推算，规则可能每年改）。\n- **只靠抽签**：「Except as otherwise provided by law, bear harvest permits shall only be issued by lottery.」「All applications require a non-refundable application fee.」（金额未印）普通和 WMA 许可的申请人「must possess a valid resident basic hunting license and bear hunting license」。私人地主许可要 40 英亩以上连片土地，只能转给路州居民。\n- **积分**：「Each preference point serves as an additional lottery opportunity. Preference points are capped at five.」断报清零；中签后 2 年不能再报。\n- **规则**：每张许可 1 头，只准守猎、不准带狗，不准打幼熊（75 磅以下）和带幼崽的母熊；中签者要上 LDWF 的熊猎培训课才发标签；11 月 1 日起可投饵；要 400 平方英寸荧光橙或粉。\n- 2026-27 手册的联邦土地页还写着旧文字「help bring about the day when legal bear hunting will once again occur in Louisiana」——手册没跟上 2026 年的新规，熊季以 LAC 76:XIX.109 为准。",
+      "url": "https://www.doa.la.gov/media/ln5kb5vu/76.docx"
+    },
+    {
+      "id": "la-alligator",
+      "titleZh": "短吻鳄：商业 / 地主标签（非居民只能跟猎）和只限居民的休闲抽签",
+      "essential": false,
+      "summaryZh": "野生短吻鳄按土地栖息地面积给地主发 CITES 标签，东区 8 月最后一个周三、西区 9 月第一个周三开季，到 12 月 31 日。非居民只能买 $150 的 sport 执照，跟有标签的商业 / 地主猎人一起打；2026 年新设的休闲短吻鳄抽签（10 月）只限居民。",
+      "bodyZh": "- **商业 / 地主标签**（LAC 76:V.701）：标签按地主土地的栖息地面积发；季节「will remain open until December 31 thereafter in each zone」。执照：居民 $25，「Nonresident Alligator Hunter's License (including landowner and sport classes)—$150」，12 月 31 日到期。\n- **sport 类**（非居民能用的路）：「licensed by the department and guided by a commercial, nonresident landowner or helper alligator hunter(s) during alligator harvest activities; alligator hide tags cannot be issued to a sport license holder」。\n- **休闲短吻鳄抽签**（LAC 76:V.703，2026 年新设）：「Only bona fide residents age 16 and older who are hunter education certified shall be eligible to apply for and be selected in the recreational alligator harvest lottery.」A–H 8 个区（按堂区划），10 月 1–31 日，每个中签的区 2 个标签，最多 5,000 个名额；只准用钓线或抛钩，不准用杆钩和自由射击，不准带向导或收费，猎物不准出售。非居民只能在中签居民身边一起猎，要非居民基本执照和「Nonresident Recreational Alligator Hunting License」（$150）。\n- 公共湖泊的商业标签另有抽签（16 岁以上）；短吻鳄蛋采集要许可。",
+      "url": "https://www.doa.la.gov/media/ln5kb5vu/76.docx"
+    },
+    {
+      "id": "la-federal-lands",
+      "titleZh": "国家野生动物保护区、Kisatchie 国家森林和陆军工程兵团土地",
+      "essential": false,
+      "summaryZh": "路州有 23 个国家野生动物保护区，各要自己的许可（多数免费、网上办），季节和抽签由保护区定；Kisatchie 国家森林不用抽签，按州季节和森林的特别规定。",
+      "bodyZh": "- **保护区许可**：每个国家野生动物保护区都要自己的狩猎许可（Tensas River、Bayou Cocodrie 等用 RecAccess 网站办理，本站不访问）；有的限额猎（如 Tensas River 的「quota modern firearm hunts」）和青少年猎靠抽签。保护区页面没有申请人数。\n- **2027 年保护区火鸡**：Bayou Cocodrie 3 月 27–28 日（只限抽中的青少年）、Lake Ophelia 3 月 27 日（只限抽中的青少年）、4 月 3–18 日，Tensas River 3 月 27–28 日（青少年）、4 月 3–11 日。\n- **Kisatchie 国家森林**：按手册「Federal Lands Schedules」的日期和规定（2 区内的森林有特别规定；Catahoula 和 Red Dirt 国家野生动物管理保护区有自己的季节），春季松鼠不开放。\n- **陆军工程兵团**：Indian Bayou、Old River Control、Bonnet Carre Spillway 有各自的季节和许可；Indian Bayou 有青少年鹿抽签（向项目办公室申请）。\n- 黑熊、联邦保护区内的短尾猫季节等州规不适用的地方以联邦规定为准。",
+      "url": "https://www.eregulations.com/louisiana/hunting/federal-lands-schedules"
+    },
+    {
+      "id": "la-small-game",
+      "titleZh": "小型猎物：山齿鹑、兔、松鼠、短尾猫、浣熊、河狸鼠",
+      "essential": false,
+      "summaryZh": "山齿鹑 11 月 21 日–2 月 28 日（10 只）；兔和松鼠 10 月 3 日–2 月 28 日（各 8 只），春季松鼠 5 月 1–23 日（3 只）；短尾猫全年试验季每年 1 只；浣熊和负鼠全年每天各 2 只；河狸鼠 9 月 1 日–2 月 28 日不限量。都只要基本执照。",
+      "bodyZh": "- **时段**：日出前半小时到日落后半小时；浣熊和负鼠白天晚上都行（晚上用灯必须带狗，只准 .22 边缘发火）。\n- **枪械**：打松鼠和兔不准用 .22 以上的后装步枪或手枪、中心发火步枪、.36 以上前装枪；霰弹枪不大于 10 号、最多 3 发。气枪可打松鼠、兔、浣熊、负鼠和 outlaw quadrupeds。\n- **短尾猫**：「Experimental Year Round Season」，「One per calendar year.」用打鹿合法的枪械和弓；不适用于州保护区和联邦保护区及联邦土地，WMA 和 Kisatchie 国家森林上只在用这些工具的季节。\n- **河狸鼠**：休闲猎不准剥皮、出售或保留断尾，不准把尸体留在野外；WMA 上只准无毒霰弹和 .22 边缘发火。\n- **短嘴鸦** 9 月 1 日–1 月 1 日、**环颈雉**随山齿鹑季，都不限只数。\n- **狩猎保护区**：10 月 1 日–4 月 30 日，只限人工饲养的鸟，不限只数。",
+      "url": "https://www.eregulations.com/louisiana/hunting/quadrupeds-resident-game-birds-seasons"
+    },
+    {
+      "id": "la-trapping",
+      "titleZh": "诱捕：11 月 20 日–3 月 31 日（狐只能在诱捕季用陷阱）",
+      "essential": false,
+      "summaryZh": "非游猎四足兽（河狸、短尾猫、郊狼、灰狐、赤狐、水貂、麝鼠、河狸鼠、负鼠、水獭、浣熊、臭鼬）的诱捕季是 11 月 20 日–3 月 31 日，要诱捕执照（价格手册没印）。狐平时只准追不准杀；出售毛皮要诱捕执照，短尾猫和水獭皮要挂占有标签换出口标签。",
+      "bodyZh": "- 「The statewide open trapping season for nongame quadrupeds shall open on November 20 and close on March 31.」（LAC 76:V.129）\n- 州法规定义的非游猎四足兽：「alligators, beavers, bobcats, coyotes, grey foxes, minks, muskrats, nutrias, opossums, otters, raccoons, red foxes, skunks and other wild quadrupeds valuable for their furs or skins」。\n- **狐**：「Foxes are protected quadrupeds and may be taken only with traps by licensed trappers during the trapping season.」其余时间持猎照的人只能带狗追逐。\n- **毛皮**：出售浣熊、负鼠的皮或尸体要诱捕执照且只在诱捕季；短尾猫（红标签）和水獭（蓝标签）的皮出售时要填占有标签。\n- **滋扰动物**：地主可以不申请许可清除造成损害的河狸和河狸鼠；诱捕季外打的不准剥皮出售。\n- 诱捕执照价格和诱捕规则在 LDWF 的诱捕手册（本站访问不了）；这份狩猎手册没印。",
+      "url": "https://www.doa.la.gov/media/ln5kb5vu/76.docx"
+    },
+    {
+      "id": "la-reptiles-amphibians",
+      "titleZh": "牛蛙、猪蛙和龟：要钓鱼执照，不是狩猎执照",
+      "essential": false,
+      "summaryZh": "牛蛙和美国青蛙（猪蛙）除 4、5 月外全年可捕，牛蛙至少 5 英寸、猪蛙至少 3 英寸；休闲捕龟每人受限龟合计最多 10 只、每种最多 2 只（真鳄龟 1 只），不准捡龟蛋，本地龟不准商业捕取。都要基本休闲钓鱼执照；在 LDWF 土地上另要 WMA 通行许可和爬行 / 两栖动物 WMA 使用许可。",
+      "bodyZh": "- **蛙**：「bullfrogs (Lithobates catesbeianus) and pig frogs (Lithobates grylio) may be taken year round except during the months of April and May」；牛蛙不小于 5 英寸、猪蛙不小于 3 英寸（吻端到后腿间）。\n- **龟**：「No person shall collect or possess more than 10 restricted turtles, as listed in Paragraph G.3 herein, in any combination, with no individual species to exceed two per person at any time」，真鳄龟每天 1 只、持有 1 只。受限龟包括拟鳄龟、滑鳖、刺鳖、红耳龟、箱龟等。「Collection of eggs of any native turtle species is prohibited.」\n- **执照**：「Persons engaged in collection and possession of native turtles for recreational purposes shall possess a basic recreational fishing license.」在 LDWF 土地上还要 WMA 通行许可和「Reptile/Amphibian WMA Use Permit」（向州爬行动物学家申请，要上报）。钓鱼执照价格不在狩猎手册里。\n- 在 LDWF 土地上商业采集爬行和两栖动物只限路州居民。",
+      "url": "https://www.doa.la.gov/media/ln5kb5vu/76.docx"
+    }
+  ],
+  "sources": [
+    {
+      "label": "LDWF：2026-2027 Louisiana Hunting & WMA Regulations（官方狩猎和 WMA 规则手册 PDF，80 页，2026 年 12 月 7 日更新版，eRegulations 托管）",
+      "url": "https://www.eregulations.com/assets/docs/guides/26LAHD-LR4.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "LDWF：2026-2027 Louisiana Hunting Schedules（全州鹿、候鸟、火鸡和小型猎物季节一页总表 PDF）",
+      "url": "https://www.eregulations.com/assets/docs/resources/LA/2026-2027-Louisiana-Hunting-Schedules.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "LDWF：Resident Game Possession Tag（分割猎物用的占有标签 PDF）",
+      "url": "https://www.eregulations.com/assets/docs/resources/LA/Resident-Game-Possession-Tags.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Licenses & Fees（2026-27 居民 / 非居民 / 5 天执照价格、WMA 通行许可、组合执照；2026 年 9 月 15 日更新）",
+      "url": "https://www.eregulations.com/louisiana/hunting/licenses-fees",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：License Information（军人、居民定义、路州出生非居民执照）",
+      "url": "https://www.eregulations.com/louisiana/hunting/license-information",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：General Hunting Info（基本执照、猎人教育要求）",
+      "url": "https://www.eregulations.com/louisiana/hunting/general-hunting-info",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Department of Wildlife & Fisheries（LDWF 地址、热线、各地办公室）",
+      "url": "https://www.eregulations.com/louisiana/hunting/department-of-wildlife-fisheries",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Deer Hunting（鹿标签和 72 小时验证、限额、荧光橙、前装枪和弓猎、青少年和退伍军人季；2026 年 9 月 15 日更新）",
+      "url": "https://www.eregulations.com/louisiana/hunting/deer-hunting",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Deer Hunting Areas Map（10 个鹿区）",
+      "url": "https://www.eregulations.com/louisiana/hunting/deer-hunting-areas-map",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Deer Hunting - Area 1（各鹿区季节和堂区范围，Area 1–10 同格式）",
+      "url": "https://www.eregulations.com/louisiana/hunting/deer-hunting-area-1",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Chronic Wasting Disease（外州鹿尸进口限制、CWD 管理区；2026 年 9 月 15 日更新）",
+      "url": "https://www.eregulations.com/louisiana/hunting/chronic-wasting-disease",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Turkey Regulations（火鸡执照、限额、标签和验证；2026 年 12 月 7 日更新）",
+      "url": "https://www.eregulations.com/louisiana/hunting/turkey-regulations",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Turkey Seasons（2027 年火鸡 A / B / C 区季节、国家野生动物保护区火鸡季）",
+      "url": "https://www.eregulations.com/louisiana/hunting/turkey-seasons",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Migratory Birds Regulations（水禽和鸽区、限额、红嘴树鸭许可、HIP、联邦印花）",
+      "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-regulations",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Migratory Birds Seasons（2026-27 候鸟季节和限额）",
+      "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-seasons",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Quadrupeds & Resident Game Birds Regulations（猎法、Outlaw Quadrupeds、夜猎；2026 年 10 月 26 日更新）",
+      "url": "https://www.eregulations.com/louisiana/hunting/quadrupeds-resident-game-birds-regulations",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Quadrupeds & Resident Game Birds Seasons（山齿鹑、兔、松鼠、短尾猫、浣熊、河狸鼠、短嘴鸦、环颈雉）",
+      "url": "https://www.eregulations.com/louisiana/hunting/quadrupeds-resident-game-birds-seasons",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Other Seasons（鹰猎、狩猎保护区）",
+      "url": "https://www.eregulations.com/louisiana/hunting/other-seasons",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Wildlife Management Areas（2026-27 WMA 规定、通行和自助登记许可、抽签猎；2026 年 9 月 15 日更新）",
+      "url": "https://www.eregulations.com/louisiana/hunting/wildlife-management-areas",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：WMA Basic Season Schedule（WMA 小型猎物、野猪、水禽基本季节）",
+      "url": "https://www.eregulations.com/louisiana/hunting/wma-basic-season-schedule",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Individual WMA Schedules A-K（各 WMA 季节和抽签猎）",
+      "url": "https://www.eregulations.com/louisiana/hunting/individual-wma-schedules-a-k",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Individual WMA Schedules L-Z（各 WMA 季节和抽签猎）",
+      "url": "https://www.eregulations.com/louisiana/hunting/individual-wma-schedules-l-z",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Federal Lands Schedules（Kisatchie 国家森林、陆军工程兵团土地）",
+      "url": "https://www.eregulations.com/louisiana/hunting/federal-lands-schedules",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：National Wildlife Refuge System（路州 23 个国家野生动物保护区，各需保护区许可）",
+      "url": "https://www.eregulations.com/louisiana/hunting/national-wildlife-refuge-system",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Louisiana Administrative Code 第 76 编 Wildlife and Fisheries（州务登记处 docx，2026 年 11 月 30 日版：76:XIX.109 黑熊、76:XIX.111 WMA、76:V.701 / 703 短吻鳄、76:V.129 诱捕季、76:III.335 White Lake、76:XV.101 爬行和两栖动物）",
+      "url": "https://www.doa.la.gov/media/ln5kb5vu/76.docx",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Louisiana Office of the State Register：Louisiana Administrative Code（各编下载页）",
+      "url": "https://www.doa.la.gov/doa/osr/louisiana-administrative-code/",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "USFWS：Tensas River National Wildlife Refuge - Hunting（限额现代枪猎、许可在 RecAccess 网站）",
+      "url": "https://www.fws.gov/refuge/tensas-river/visit-us/activities/hunting",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "USFWS：Bayou Cocodrie National Wildlife Refuge - Hunting（年度公共使用许可）",
+      "url": "https://www.fws.gov/refuge/bayou-cocodrie/visit-us/activities/hunting",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "USFWS：Lake Ophelia National Wildlife Refuge - Hunting（2026-2027 狩猎规定小册子）",
+      "url": "https://www.fws.gov/refuge/lake-ophelia/visit-us/activities/hunting",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verifiedAt": "2026-12-21"
+}

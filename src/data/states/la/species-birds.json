@@ -1,0 +1,808 @@
+[
+  {
+    "speciesId": "ducks",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "野鸭**直接买执照**：非居民基本执照 $200 + 水禽执照 $50 + 联邦电子印花 $27.72 + 免费 HIP（5 天版 $65 + $35 + $27.72）。2026-27 东区到 **1 月 31 日**、西区到 **1 月 24 日**，每天 6 只（绿头鸭 4 只含母 2 只、林鸳鸯 3、针尾鸭 3 含母 1、帆布潜鸭 2、红头潜鸭 2、黑鸭 1；斑背潜鸭和北美斑鸭开季头 15 天另有限制），秋沙鸭每天 5 只另算。WMA 上中午 12 点后禁猎（Atchafalaya Delta、Pass-a-Loutre 除外），Sherburne / South Farm 有水禽抽签；White Lake 湿地保育区的向导水禽猎全部抽签。",
+    "seasonsZh": "- **东区**：11 月 21 日–12 月 6 日、12 月 19 日–1 月 31 日；青少年和退伍军人日 11 月 14 日、2 月 6 日\n- **西区**：11 月 14 日–12 月 6 日、12 月 19 日–1 月 24 日；青少年和退伍军人日 11 月 7 日、1 月 30 日\n- 小水鸭专季 9 月 19–27 日（已过）；WMA 上中午 12 点后禁猎",
+    "bagLimitZh": "每天 6 只（绿头鸭 4 含母 2、林鸳鸯 3、针尾鸭 3 含母 1、帆布潜鸭 2、红头潜鸭 2、黑鸭 1、斑背潜鸭头 15 天 1 只之后 2 只、北美斑鸭头 15 天 0 之后 1 只）；秋沙鸭 5 只（冠秋沙鸭 2）另算；持有量 3 倍",
+    "tagFees": [
+      {
+        "nameZh": "非居民水禽执照（Waterfowl License，路州的州鸭票）",
+        "nameEn": "Non-Resident Waterfowl License (state waterfowl privilege)",
+        "residentFee": 12,
+        "nonresidentFee": 50,
+        "noteZh": "**非居民 $50**（居民 $12；5 天非居民 $35）。路州**没有单独的州鸭印花**，这张执照就是：「Persons 18 years and older hunting ducks, geese and coots must have a basic and state waterfowl license or an equivalent combination licenses that grants those privileges」。打鸽、小丘鹬、威氏沙锥、秧鸡、水鸡不用它（只要基本执照 + HIP）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp，16 岁以上；路州印的电子印花价）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp (Federal Electronic Duck Stamp)",
+        "residentFee": 27.72,
+        "nonresidentFee": 27.72,
+        "noteZh": "**手册印的价格是 $27.72**（「Federal Electronic Duck Stamp」，含电子销售费用；联邦印花本身的面值是 $25）。「Persons 16 years of age and older who hunt ducks and geese must have a Migratory Bird Hunting Conservation Stamp (Federal Duck Stamp).」电子印花「valid from the time of purchase through the end of season in June 2027」；「No physical stamps will be sent out before March 10, 2027」。打骨顶、鸽、秧鸡、小丘鹬、威氏沙锥不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (HIP) certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费**，18 岁以上持照打候鸟都要：「Licensed hunters, 18-years and older, of migratory game birds (doves, ducks, geese, woodcock, rails, snipe, coots or gallinules) in Louisiana must be HIP certified」；「You must get HIP certified in every state you hunt migratory birds.」打猎时要带登记证明（网上或 LDWF 总部办理；本站不链接）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天水禽执照（Non-Resident 5-Day Waterfowl）",
+        "nameEn": "Non-Resident 5-Day Waterfowl License",
+        "nonresidentFee": 35,
+        "noteZh": "**$35**，配 5 天基本执照（$65）。",
+        "group": "validation",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Birds Seasons（2026-27 候鸟季节和限额）",
+        "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-seasons",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Migratory Birds Regulations（水禽和鸽区、限额、红嘴树鸭许可、HIP、联邦印花）",
+        "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-regulations",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Licenses & Fees（2026-27 居民 / 非居民 / 5 天执照价格、WMA 通行许可、组合执照；2026 年 9 月 15 日更新）",
+        "url": "https://www.eregulations.com/louisiana/hunting/licenses-fees",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：WMA Basic Season Schedule（WMA 小型猎物、野猪、水禽基本季节）",
+        "url": "https://www.eregulations.com/louisiana/hunting/wma-basic-season-schedule",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "black-bellied-whistling-duck",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "2026-27 新开的**红嘴树鸭专季 10 月 3–11 日**（已结束），每天 4 只，要免费的红嘴树鸭许可，并在 10 月 12–26 日上报努力和收获；只在专季打，日出到日落。执照同野鸭（基本 + 水禽 + 联邦印花 + HIP）。",
+    "seasonsZh": "- 2026 年 10 月 3–11 日（已结束）；2027 年的日期还没公布",
+    "bagLimitZh": "每天 4 只，持有 12 只",
+    "tagFees": [
+      {
+        "nameZh": "非居民水禽执照（Waterfowl License，路州的州鸭票）",
+        "nameEn": "Non-Resident Waterfowl License (state waterfowl privilege)",
+        "residentFee": 12,
+        "nonresidentFee": 50,
+        "noteZh": "**非居民 $50**（居民 $12；5 天非居民 $35）。路州**没有单独的州鸭印花**，这张执照就是：「Persons 18 years and older hunting ducks, geese and coots must have a basic and state waterfowl license or an equivalent combination licenses that grants those privileges」。打鸽、小丘鹬、威氏沙锥、秧鸡、水鸡不用它（只要基本执照 + HIP）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp，16 岁以上；路州印的电子印花价）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp (Federal Electronic Duck Stamp)",
+        "residentFee": 27.72,
+        "nonresidentFee": 27.72,
+        "noteZh": "**手册印的价格是 $27.72**（「Federal Electronic Duck Stamp」，含电子销售费用；联邦印花本身的面值是 $25）。「Persons 16 years of age and older who hunt ducks and geese must have a Migratory Bird Hunting Conservation Stamp (Federal Duck Stamp).」电子印花「valid from the time of purchase through the end of season in June 2027」；「No physical stamps will be sent out before March 10, 2027」。打骨顶、鸽、秧鸡、小丘鹬、威氏沙锥不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (HIP) certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费**，18 岁以上持照打候鸟都要：「Licensed hunters, 18-years and older, of migratory game birds (doves, ducks, geese, woodcock, rails, snipe, coots or gallinules) in Louisiana must be HIP certified」；「You must get HIP certified in every state you hunt migratory birds.」打猎时要带登记证明（网上或 LDWF 总部办理；本站不链接）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "红嘴树鸭狩猎许可（Black-bellied Whistling Duck Permit，免费，2026-27 新增）",
+        "nameEn": "Black-bellied Whistling Duck Permit (free)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费**，10 月 3–11 日的红嘴树鸭专季要：「Required of all black-bellied whistling duck hunters in addition to all other requirements. Post-season reporting of effort and harvest is required.」季后 10 月 12–26 日必须上报。2026 年专季已过。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Birds Seasons（2026-27 候鸟季节和限额）",
+        "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-seasons",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Migratory Birds Regulations（水禽和鸽区、限额、红嘴树鸭许可、HIP、联邦印花）",
+        "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-regulations",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Licenses & Fees（2026-27 居民 / 非居民 / 5 天执照价格、WMA 通行许可、组合执照；2026 年 9 月 15 日更新）",
+        "url": "https://www.eregulations.com/louisiana/hunting/licenses-fees",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "mottled-duck",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "北美斑鸭随野鸭季打，但**常规季开头 15 天不准打**，之后每天 1 只（算在 6 只野鸭里）；青少年和退伍军人日如在常规季之前也是 0 只。执照同野鸭。",
+    "seasonsZh": "- **东区**：11 月 21 日–12 月 6 日、12 月 19 日–1 月 31 日；青少年和退伍军人日 11 月 14 日、2 月 6 日\n- **西区**：11 月 14 日–12 月 6 日、12 月 19 日–1 月 24 日；青少年和退伍军人日 11 月 7 日、1 月 30 日\n- 小水鸭专季 9 月 19–27 日（已过）；WMA 上中午 12 点后禁猎",
+    "bagLimitZh": "常规季头 15 天 0 只，之后每天 1 只（含在 6 只野鸭内）",
+    "tagFees": [
+      {
+        "nameZh": "非居民水禽执照（Waterfowl License，路州的州鸭票）",
+        "nameEn": "Non-Resident Waterfowl License (state waterfowl privilege)",
+        "residentFee": 12,
+        "nonresidentFee": 50,
+        "noteZh": "**非居民 $50**（居民 $12；5 天非居民 $35）。路州**没有单独的州鸭印花**，这张执照就是：「Persons 18 years and older hunting ducks, geese and coots must have a basic and state waterfowl license or an equivalent combination licenses that grants those privileges」。打鸽、小丘鹬、威氏沙锥、秧鸡、水鸡不用它（只要基本执照 + HIP）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp，16 岁以上；路州印的电子印花价）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp (Federal Electronic Duck Stamp)",
+        "residentFee": 27.72,
+        "nonresidentFee": 27.72,
+        "noteZh": "**手册印的价格是 $27.72**（「Federal Electronic Duck Stamp」，含电子销售费用；联邦印花本身的面值是 $25）。「Persons 16 years of age and older who hunt ducks and geese must have a Migratory Bird Hunting Conservation Stamp (Federal Duck Stamp).」电子印花「valid from the time of purchase through the end of season in June 2027」；「No physical stamps will be sent out before March 10, 2027」。打骨顶、鸽、秧鸡、小丘鹬、威氏沙锥不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (HIP) certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费**，18 岁以上持照打候鸟都要：「Licensed hunters, 18-years and older, of migratory game birds (doves, ducks, geese, woodcock, rails, snipe, coots or gallinules) in Louisiana must be HIP certified」；「You must get HIP certified in every state you hunt migratory birds.」打猎时要带登记证明（网上或 LDWF 总部办理；本站不链接）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天水禽执照（Non-Resident 5-Day Waterfowl）",
+        "nameEn": "Non-Resident 5-Day Waterfowl License",
+        "nonresidentFee": 35,
+        "noteZh": "**$35**，配 5 天基本执照（$65）。",
+        "group": "validation",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Birds Regulations（水禽和鸽区、限额、红嘴树鸭许可、HIP、联邦印花）",
+        "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-regulations",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Migratory Birds Seasons（2026-27 候鸟季节和限额）",
+        "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-seasons",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "american-coot",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "美洲骨顶随野鸭季（东区到 1 月 31 日、西区到 1 月 24 日），每天 15 只；要基本执照、水禽执照和 HIP，**不用联邦印花**。",
+    "seasonsZh": "- **东区**：11 月 21 日–12 月 6 日、12 月 19 日–1 月 31 日；青少年和退伍军人日 11 月 14 日、2 月 6 日\n- **西区**：11 月 14 日–12 月 6 日、12 月 19 日–1 月 24 日；青少年和退伍军人日 11 月 7 日、1 月 30 日\n- 小水鸭专季 9 月 19–27 日（已过）；WMA 上中午 12 点后禁猎",
+    "bagLimitZh": "每天 15 只，持有 45 只",
+    "tagFees": [
+      {
+        "nameZh": "非居民水禽执照（Waterfowl License，路州的州鸭票）",
+        "nameEn": "Non-Resident Waterfowl License (state waterfowl privilege)",
+        "residentFee": 12,
+        "nonresidentFee": 50,
+        "noteZh": "**非居民 $50**（居民 $12；5 天非居民 $35）。路州**没有单独的州鸭印花**，这张执照就是：「Persons 18 years and older hunting ducks, geese and coots must have a basic and state waterfowl license or an equivalent combination licenses that grants those privileges」。打鸽、小丘鹬、威氏沙锥、秧鸡、水鸡不用它（只要基本执照 + HIP）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (HIP) certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费**，18 岁以上持照打候鸟都要：「Licensed hunters, 18-years and older, of migratory game birds (doves, ducks, geese, woodcock, rails, snipe, coots or gallinules) in Louisiana must be HIP certified」；「You must get HIP certified in every state you hunt migratory birds.」打猎时要带登记证明（网上或 LDWF 总部办理；本站不链接）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天水禽执照（Non-Resident 5-Day Waterfowl）",
+        "nameEn": "Non-Resident 5-Day Waterfowl License",
+        "nonresidentFee": 35,
+        "noteZh": "**$35**，配 5 天基本执照（$65）。",
+        "group": "validation",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Birds Regulations（水禽和鸽区、限额、红嘴树鸭许可、HIP、联邦印花）",
+        "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-regulations",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Migratory Birds Seasons（2026-27 候鸟季节和限额）",
+        "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-seasons",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "geese",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "雁**直接买执照**（同野鸭：基本 + 水禽 + 联邦印花 + HIP）。东西两区 11 月 14 日–12 月 6 日、12 月 19 日–**2 月 7 日**：加拿大雁每天 1 只（西南部 LA 82 号公路一带沿海区域不开放）、白额雁 3 只、白雁 20 只；之后白雁保护令到 3 月 7 日。",
+    "seasonsZh": "- 东西两区：11 月 14 日–12 月 6 日、12 月 19 日–2 月 7 日（加拿大雁西南部一块沿海区域不开放）\n- 白雁保护令：12 月 7–18 日、2 月 8 日–3 月 7 日",
+    "bagLimitZh": "加拿大雁每天 1 只、白额雁 3 只、白雁（雪雁、蓝雁、细嘴雁）20 只；保护令期间白雁不限",
+    "tagFees": [
+      {
+        "nameZh": "非居民水禽执照（Waterfowl License，路州的州鸭票）",
+        "nameEn": "Non-Resident Waterfowl License (state waterfowl privilege)",
+        "residentFee": 12,
+        "nonresidentFee": 50,
+        "noteZh": "**非居民 $50**（居民 $12；5 天非居民 $35）。路州**没有单独的州鸭印花**，这张执照就是：「Persons 18 years and older hunting ducks, geese and coots must have a basic and state waterfowl license or an equivalent combination licenses that grants those privileges」。打鸽、小丘鹬、威氏沙锥、秧鸡、水鸡不用它（只要基本执照 + HIP）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp，16 岁以上；路州印的电子印花价）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp (Federal Electronic Duck Stamp)",
+        "residentFee": 27.72,
+        "nonresidentFee": 27.72,
+        "noteZh": "**手册印的价格是 $27.72**（「Federal Electronic Duck Stamp」，含电子销售费用；联邦印花本身的面值是 $25）。「Persons 16 years of age and older who hunt ducks and geese must have a Migratory Bird Hunting Conservation Stamp (Federal Duck Stamp).」电子印花「valid from the time of purchase through the end of season in June 2027」；「No physical stamps will be sent out before March 10, 2027」。打骨顶、鸽、秧鸡、小丘鹬、威氏沙锥不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (HIP) certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费**，18 岁以上持照打候鸟都要：「Licensed hunters, 18-years and older, of migratory game birds (doves, ducks, geese, woodcock, rails, snipe, coots or gallinules) in Louisiana must be HIP certified」；「You must get HIP certified in every state you hunt migratory birds.」打猎时要带登记证明（网上或 LDWF 总部办理；本站不链接）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天水禽执照（Non-Resident 5-Day Waterfowl）",
+        "nameEn": "Non-Resident 5-Day Waterfowl License",
+        "nonresidentFee": 35,
+        "noteZh": "**$35**，配 5 天基本执照（$65）。",
+        "group": "validation",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Birds Seasons（2026-27 候鸟季节和限额）",
+        "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-seasons",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Migratory Birds Regulations（水禽和鸽区、限额、红嘴树鸭许可、HIP、联邦印花）",
+        "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-regulations",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "snow-goose",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "雪雁（含蓝雁）常规季每天 20 只（和细嘴雁合计）；**白雁保护令** 12 月 7–18 日和 **2 月 8 日–3 月 7 日**不限只数和持有量，可用电子哨和不加塞霰弹枪，射猎到日落后半小时。执照同野鸭。",
+    "seasonsZh": "- 东西两区：11 月 14 日–12 月 6 日、12 月 19 日–2 月 7 日（加拿大雁西南部一块沿海区域不开放）\n- 白雁保护令：12 月 7–18 日、2 月 8 日–3 月 7 日",
+    "bagLimitZh": "常规季每天 20 只（白雁合计）；保护令期间不限",
+    "tagFees": [
+      {
+        "nameZh": "非居民水禽执照（Waterfowl License，路州的州鸭票）",
+        "nameEn": "Non-Resident Waterfowl License (state waterfowl privilege)",
+        "residentFee": 12,
+        "nonresidentFee": 50,
+        "noteZh": "**非居民 $50**（居民 $12；5 天非居民 $35）。路州**没有单独的州鸭印花**，这张执照就是：「Persons 18 years and older hunting ducks, geese and coots must have a basic and state waterfowl license or an equivalent combination licenses that grants those privileges」。打鸽、小丘鹬、威氏沙锥、秧鸡、水鸡不用它（只要基本执照 + HIP）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp，16 岁以上；路州印的电子印花价）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp (Federal Electronic Duck Stamp)",
+        "residentFee": 27.72,
+        "nonresidentFee": 27.72,
+        "noteZh": "**手册印的价格是 $27.72**（「Federal Electronic Duck Stamp」，含电子销售费用；联邦印花本身的面值是 $25）。「Persons 16 years of age and older who hunt ducks and geese must have a Migratory Bird Hunting Conservation Stamp (Federal Duck Stamp).」电子印花「valid from the time of purchase through the end of season in June 2027」；「No physical stamps will be sent out before March 10, 2027」。打骨顶、鸽、秧鸡、小丘鹬、威氏沙锥不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (HIP) certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费**，18 岁以上持照打候鸟都要：「Licensed hunters, 18-years and older, of migratory game birds (doves, ducks, geese, woodcock, rails, snipe, coots or gallinules) in Louisiana must be HIP certified」；「You must get HIP certified in every state you hunt migratory birds.」打猎时要带登记证明（网上或 LDWF 总部办理；本站不链接）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天水禽执照（Non-Resident 5-Day Waterfowl）",
+        "nameEn": "Non-Resident 5-Day Waterfowl License",
+        "nonresidentFee": 35,
+        "noteZh": "**$35**，配 5 天基本执照（$65）。",
+        "group": "validation",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Birds Seasons（2026-27 候鸟季节和限额）",
+        "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-seasons",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Migratory Birds Regulations（水禽和鸽区、限额、红嘴树鸭许可、HIP、联邦印花）",
+        "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-regulations",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "rosss-goose",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "细嘴雁和雪雁同规则：常规季每天合计 20 只，白雁保护令（12 月 7–18 日、2 月 8 日–3 月 7 日）不限只数。",
+    "seasonsZh": "- 东西两区：11 月 14 日–12 月 6 日、12 月 19 日–2 月 7 日（加拿大雁西南部一块沿海区域不开放）\n- 白雁保护令：12 月 7–18 日、2 月 8 日–3 月 7 日",
+    "bagLimitZh": "常规季每天 20 只（白雁合计）；保护令期间不限",
+    "tagFees": [
+      {
+        "nameZh": "非居民水禽执照（Waterfowl License，路州的州鸭票）",
+        "nameEn": "Non-Resident Waterfowl License (state waterfowl privilege)",
+        "residentFee": 12,
+        "nonresidentFee": 50,
+        "noteZh": "**非居民 $50**（居民 $12；5 天非居民 $35）。路州**没有单独的州鸭印花**，这张执照就是：「Persons 18 years and older hunting ducks, geese and coots must have a basic and state waterfowl license or an equivalent combination licenses that grants those privileges」。打鸽、小丘鹬、威氏沙锥、秧鸡、水鸡不用它（只要基本执照 + HIP）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp，16 岁以上；路州印的电子印花价）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp (Federal Electronic Duck Stamp)",
+        "residentFee": 27.72,
+        "nonresidentFee": 27.72,
+        "noteZh": "**手册印的价格是 $27.72**（「Federal Electronic Duck Stamp」，含电子销售费用；联邦印花本身的面值是 $25）。「Persons 16 years of age and older who hunt ducks and geese must have a Migratory Bird Hunting Conservation Stamp (Federal Duck Stamp).」电子印花「valid from the time of purchase through the end of season in June 2027」；「No physical stamps will be sent out before March 10, 2027」。打骨顶、鸽、秧鸡、小丘鹬、威氏沙锥不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (HIP) certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费**，18 岁以上持照打候鸟都要：「Licensed hunters, 18-years and older, of migratory game birds (doves, ducks, geese, woodcock, rails, snipe, coots or gallinules) in Louisiana must be HIP certified」；「You must get HIP certified in every state you hunt migratory birds.」打猎时要带登记证明（网上或 LDWF 总部办理；本站不链接）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 5 天水禽执照（Non-Resident 5-Day Waterfowl）",
+        "nameEn": "Non-Resident 5-Day Waterfowl License",
+        "nonresidentFee": 35,
+        "noteZh": "**$35**，配 5 天基本执照（$65）。",
+        "group": "validation",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Birds Seasons（2026-27 候鸟季节和限额）",
+        "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-seasons",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Migratory Birds Regulations（水禽和鸽区、限额、红嘴树鸭许可、HIP、联邦印花）",
+        "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-regulations",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "mourning-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "哀鸽**只要基本执照 + 免费 HIP**（非居民 $200 或 5 天 $65），分南北两区三段：北区第三段 12 月 19 日–**1 月 17 日**，南区 12 月 12 日–**1 月 10 日**；和白翅哀鸽、去皮的灰斑鸠 / 巴巴里鸽合计每天 15 只。Elbow Slough WMA 开季头几天只给抽中的人。",
+    "seasonsZh": "- **北区**：9 月 5–27 日、10 月 10 日–11 月 15 日、12 月 19 日–1 月 17 日\n- **南区**：9 月 5–20 日、10 月 17 日–11 月 29 日、12 月 12 日–1 月 10 日\n- 日出前半小时到日落；WMA 上用 6 号以下无毒弹",
+    "bagLimitZh": "每天 15 只（合计），持有 45 只",
+    "tagFees": [
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (HIP) certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费**，18 岁以上持照打候鸟都要：「Licensed hunters, 18-years and older, of migratory game birds (doves, ducks, geese, woodcock, rails, snipe, coots or gallinules) in Louisiana must be HIP certified」；「You must get HIP certified in every state you hunt migratory birds.」打猎时要带登记证明（网上或 LDWF 总部办理；本站不链接）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "dove-zones",
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Birds Seasons（2026-27 候鸟季节和限额）",
+        "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-seasons",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Migratory Birds Regulations（水禽和鸽区、限额、红嘴树鸭许可、HIP、联邦印花）",
+        "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-regulations",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "white-winged-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "白翅哀鸽和哀鸽同季同限额（合计每天 15 只），只要基本执照和 HIP。",
+    "seasonsZh": "- **北区**：9 月 5–27 日、10 月 10 日–11 月 15 日、12 月 19 日–1 月 17 日\n- **南区**：9 月 5–20 日、10 月 17 日–11 月 29 日、12 月 12 日–1 月 10 日\n- 日出前半小时到日落；WMA 上用 6 号以下无毒弹",
+    "bagLimitZh": "和哀鸽合计每天 15 只",
+    "tagFees": [
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (HIP) certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费**，18 岁以上持照打候鸟都要：「Licensed hunters, 18-years and older, of migratory game birds (doves, ducks, geese, woodcock, rails, snipe, coots or gallinules) in Louisiana must be HIP certified」；「You must get HIP certified in every state you hunt migratory birds.」打猎时要带登记证明（网上或 LDWF 总部办理；本站不链接）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "dove-zones",
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Birds Seasons（2026-27 候鸟季节和限额）",
+        "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-seasons",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Migratory Birds Regulations（水禽和鸽区、限额、红嘴树鸭许可、HIP、联邦印花）",
+        "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-regulations",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "eurasian-collared-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "灰斑鸠只能在鸽季内打；「There is no bag limit on Eurasian collared doves or ringed turtle doves provided that a fully feathered wing and head remain attached to the carcass of the bird.」去掉翅膀或头的要算进 15 只的鸽限额。",
+    "seasonsZh": "- **北区**：9 月 5–27 日、10 月 10 日–11 月 15 日、12 月 19 日–1 月 17 日\n- **南区**：9 月 5–20 日、10 月 17 日–11 月 29 日、12 月 12 日–1 月 10 日\n- 日出前半小时到日落；WMA 上用 6 号以下无毒弹",
+    "bagLimitZh": "保留整翅和头不限只数；否则算进鸽的 15 只",
+    "tagFees": [
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (HIP) certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费**，18 岁以上持照打候鸟都要：「Licensed hunters, 18-years and older, of migratory game birds (doves, ducks, geese, woodcock, rails, snipe, coots or gallinules) in Louisiana must be HIP certified」；「You must get HIP certified in every state you hunt migratory birds.」打猎时要带登记证明（网上或 LDWF 总部办理；本站不链接）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "dove-zones",
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Birds Regulations（水禽和鸽区、限额、红嘴树鸭许可、HIP、联邦印花）",
+        "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-regulations",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Migratory Birds Seasons（2026-27 候鸟季节和限额）",
+        "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-seasons",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "ringed-turtle-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "巴巴里鸽（环颈斑鸠的家化型）和灰斑鸠同规则：只能在鸽季内打，保留整翅和头不限只数。",
+    "seasonsZh": "- **北区**：9 月 5–27 日、10 月 10 日–11 月 15 日、12 月 19 日–1 月 17 日\n- **南区**：9 月 5–20 日、10 月 17 日–11 月 29 日、12 月 12 日–1 月 10 日\n- 日出前半小时到日落；WMA 上用 6 号以下无毒弹",
+    "bagLimitZh": "保留整翅和头不限只数；否则算进鸽的 15 只",
+    "tagFees": [
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (HIP) certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费**，18 岁以上持照打候鸟都要：「Licensed hunters, 18-years and older, of migratory game birds (doves, ducks, geese, woodcock, rails, snipe, coots or gallinules) in Louisiana must be HIP certified」；「You must get HIP certified in every state you hunt migratory birds.」打猎时要带登记证明（网上或 LDWF 总部办理；本站不链接）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "dove-zones",
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Birds Regulations（水禽和鸽区、限额、红嘴树鸭许可、HIP、联邦印花）",
+        "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-regulations",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Migratory Birds Seasons（2026-27 候鸟季节和限额）",
+        "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-seasons",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "american-woodcock",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "小丘鹬 12 月 18 日–**1 月 31 日**，每天 3 只；基本执照 + HIP。WMA 上打小丘鹬至少戴橙色帽。",
+    "seasonsZh": "- 12 月 18 日–1 月 31 日（全州）",
+    "bagLimitZh": "每天 3 只，持有 9 只",
+    "tagFees": [
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (HIP) certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费**，18 岁以上持照打候鸟都要：「Licensed hunters, 18-years and older, of migratory game birds (doves, ducks, geese, woodcock, rails, snipe, coots or gallinules) in Louisiana must be HIP certified」；「You must get HIP certified in every state you hunt migratory birds.」打猎时要带登记证明（网上或 LDWF 总部办理；本站不链接）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Birds Seasons（2026-27 候鸟季节和限额）",
+        "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-seasons",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Migratory Birds Regulations（水禽和鸽区、限额、红嘴树鸭许可、HIP、联邦印花）",
+        "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-regulations",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Wildlife Management Areas（2026-27 WMA 规定、通行和自助登记许可、抽签猎；2026 年 9 月 15 日更新）",
+        "url": "https://www.eregulations.com/louisiana/hunting/wildlife-management-areas",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "wilsons-snipe",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "威氏沙锥两段：10 月 31 日–1 月 10 日、**1 月 25 日–2 月 28 日**，每天 8 只；基本执照 + HIP；WMA 上要无毒弹。Iberia 堂区 Spanish Lake 休闲区下午 2 点停猎。",
+    "seasonsZh": "- 10 月 31 日–1 月 10 日\n- 1 月 25 日–2 月 28 日",
+    "bagLimitZh": "每天 8 只，持有 24 只",
+    "tagFees": [
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (HIP) certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费**，18 岁以上持照打候鸟都要：「Licensed hunters, 18-years and older, of migratory game birds (doves, ducks, geese, woodcock, rails, snipe, coots or gallinules) in Louisiana must be HIP certified」；「You must get HIP certified in every state you hunt migratory birds.」打猎时要带登记证明（网上或 LDWF 总部办理；本站不链接）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Birds Seasons（2026-27 候鸟季节和限额）",
+        "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-seasons",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Migratory Birds Regulations（水禽和鸽区、限额、红嘴树鸭许可、HIP、联邦印花）",
+        "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-regulations",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：WMA Basic Season Schedule（WMA 小型猎物、野猪、水禽基本季节）",
+        "url": "https://www.eregulations.com/louisiana/hunting/wma-basic-season-schedule",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "rails",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "秧鸡两段：9 月 19–27 日、11 月 7 日–**1 月 6 日**。王秧鸡和长嘴秧鸡合计每天 15 只，索拉秧鸡和弗吉尼亚秧鸡合计 25 只；基本执照 + HIP，WMA 上要无毒弹。",
+    "seasonsZh": "- 9 月 19–27 日\n- 11 月 7 日–1 月 6 日",
+    "bagLimitZh": "王秧鸡 + 长嘴秧鸡每天 15 只；索拉秧鸡 + 弗吉尼亚秧鸡每天 25 只；持有量 3 倍",
+    "tagFees": [
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (HIP) certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费**，18 岁以上持照打候鸟都要：「Licensed hunters, 18-years and older, of migratory game birds (doves, ducks, geese, woodcock, rails, snipe, coots or gallinules) in Louisiana must be HIP certified」；「You must get HIP certified in every state you hunt migratory birds.」打猎时要带登记证明（网上或 LDWF 总部办理；本站不链接）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Birds Seasons（2026-27 候鸟季节和限额）",
+        "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-seasons",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "gallinules",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "水鸡（美洲黑水鸡、紫青水鸡）和秧鸡同季：9 月 19–27 日、11 月 7 日–1 月 6 日，每天 15 只；基本执照 + HIP。",
+    "seasonsZh": "- 9 月 19–27 日\n- 11 月 7 日–1 月 6 日",
+    "bagLimitZh": "每天 15 只，持有 45 只",
+    "tagFees": [
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (HIP) certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费**，18 岁以上持照打候鸟都要：「Licensed hunters, 18-years and older, of migratory game birds (doves, ducks, geese, woodcock, rails, snipe, coots or gallinules) in Louisiana must be HIP certified」；「You must get HIP certified in every state you hunt migratory birds.」打猎时要带登记证明（网上或 LDWF 总部办理；本站不链接）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Birds Seasons（2026-27 候鸟季节和限额）",
+        "url": "https://www.eregulations.com/louisiana/hunting/migratory-birds-seasons",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "american-crow",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "短嘴鸦 9 月 1 日–**1 月 1 日**，不限只数，只要基本执照。",
+    "seasonsZh": "- 9 月 1 日–1 月 1 日",
+    "bagLimitZh": "不限",
+    "sources": [
+      {
+        "label": "eRegulations：Quadrupeds & Resident Game Birds Seasons（山齿鹑、兔、松鼠、短尾猫、浣熊、河狸鼠、短嘴鸦、环颈雉）",
+        "url": "https://www.eregulations.com/louisiana/hunting/quadrupeds-resident-game-birds-seasons",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "bobwhite-quail",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "山齿鹑 11 月 21 日–**2 月 28 日**，每天 10 只；只要基本执照。野生鹑数量不多；持照狩猎保护区（10 月 1 日–4 月 30 日）可打放养鸟、不限只数。WMA 上打鹑至少戴橙色帽。",
+    "seasonsZh": "- 11 月 21 日–2 月 28 日\n- 狩猎保护区：10 月 1 日–4 月 30 日（人工饲养的鸟）",
+    "bagLimitZh": "每天 10 只，持有 30 只",
+    "tagFees": [
+      {
+        "nameZh": "狩猎保护区执照（Hunting Preserve，10 月 1 日–4 月 30 日，放养鸟）",
+        "nameEn": "Hunting Preserve License (Oct. 1 - April 30)",
+        "nonresidentFee": 15,
+        "noteZh": "手册价格表在非居民一栏印 **$15**；只用于持照商业狩猎保护区（Licensed Hunting Preserve）打人工饲养的鸟，10 月 1 日–4 月 30 日，不限只数。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Quadrupeds & Resident Game Birds Seasons（山齿鹑、兔、松鼠、短尾猫、浣熊、河狸鼠、短嘴鸦、环颈雉）",
+        "url": "https://www.eregulations.com/louisiana/hunting/quadrupeds-resident-game-birds-seasons",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Other Seasons（鹰猎、狩猎保护区）",
+        "url": "https://www.eregulations.com/louisiana/hunting/other-seasons",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "ring-necked-pheasant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "路州没有野生环颈雉种群；规则上环颈雉季「Open concurrently with Quail Season」（11 月 21 日–2 月 28 日），不限只数，基本执照即可。实际多在持照狩猎保护区打放养鸟。",
+    "seasonsZh": "- 随山齿鹑季：11 月 21 日–2 月 28 日\n- 狩猎保护区：10 月 1 日–4 月 30 日",
+    "bagLimitZh": "不限",
+    "tagFees": [
+      {
+        "nameZh": "狩猎保护区执照（Hunting Preserve，10 月 1 日–4 月 30 日，放养鸟）",
+        "nameEn": "Hunting Preserve License (Oct. 1 - April 30)",
+        "nonresidentFee": 15,
+        "noteZh": "手册价格表在非居民一栏印 **$15**；只用于持照商业狩猎保护区（Licensed Hunting Preserve）打人工饲养的鸟，10 月 1 日–4 月 30 日，不限只数。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Quadrupeds & Resident Game Birds Seasons（山齿鹑、兔、松鼠、短尾猫、浣熊、河狸鼠、短嘴鸦、环颈雉）",
+        "url": "https://www.eregulations.com/louisiana/hunting/quadrupeds-resident-game-birds-seasons",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Other Seasons（鹰猎、狩猎保护区）",
+        "url": "https://www.eregulations.com/louisiana/hunting/other-seasons",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Louisiana Administrative Code 第 76 编 Wildlife and Fisheries（州务登记处 docx，2026 年 11 月 30 日版：76:XIX.109 黑熊、76:XIX.111 WMA、76:V.701 / 703 短吻鳄、76:V.129 诱捕季、76:III.335 White Lake、76:XV.101 爬行和两栖动物）",
+        "url": "https://www.doa.la.gov/media/ln5kb5vu/76.docx",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  }
+]
