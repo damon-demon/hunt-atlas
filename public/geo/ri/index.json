@@ -1,0 +1,803 @@
+{
+  "mapNoteZh": "罗得岛州共 6 个地图层，没有从 PDF 地图或图片描图。边界数据来源：罗得岛州环境管理局（Rhode Island Department of Environmental Management，RIDEM）在 ArcGIS Online 发布的“RIDEM Outdoor Recreation Map v2_WFL1”——鹿管理区（Deer Management Zone 1—4：Zone 1 和 Zone 2 按镇界划分，Zone 3 是 Patience 和 Prudence 岛，Zone 4 是 Block Island）、36 处合作狩猎地和特别狩猎区（The Nature Conservancy 的鹿合作地、Bristol 镇 4 块地、Providence Water Supply 12 块地、Grills Preserve I 和 II、Rhode Island Veterans Home、South Shore 管理区 6 个狩猎区）和 Snake Den 州立公园；罗得岛地理信息系统（Rhode Island Geographic Information System，RIGIS）的“State Conservation Lands”——2026—27 年规则手册公共狩猎地表所列的 44 处州管理区、州立公园和公共保留地（只取标为可以打猎的记录，同一管理区合并成一块）；美国鱼类及野生动物管理局（USFWS）2026—2027 年狩猎单元图层里 Block Island、John H. Chafee、Ninigret、Trustom Pond 四个国家野生动物保护区的 16 个可打猎单元（Trustom Pond 的三个单元合并成一块）；美国人口普查局 TIGER/Line 2025 县界（5 个县，含近岸和海湾水域）。加拿大雁晚季（Canada Goose Late Season，2027 年 1 月 30 日—2 月 13 日）狩猎区按规则手册的边界文字（RIHR §9.11(B)(3)(d)）沿 TIGER/Line 道路画：Providence、Bristol、Kent 三县全部，加上 Washington 县在 I-95、Rt. 138、Glen Rock Rd.、Mail Rd.、Rt. 2、Exeter Rd.、Indian Corner Rd.、West Allenton Rd.、Rt. 4、Rt. 1（Tower Hill Rd.）和 Rt. 138（到 Jamestown 桥）一线以北的部分；边界文字第 12—15 点所说的 Newport 县海湾水域（Jamestown 以北 1,000 英尺、Portsmouth 西岸外 1,000 英尺的线，经 Melville 船坡外到 Mount Hope 桥，再横过 Mount Hope 湾到马萨诸塞州界）没有画，因为没有可用的数据能定位这些线；Portsmouth 大陆一侧沿岸不准打猎。South Shore 管理区在晚季关闭。RIDEM 的网站（dem.ri.gov）和许可证系统（rio.ri.gov）不允许本站访问，所以没有用它们的地图和说明；规则手册里的地图只读了文字标注。没有画：Gull Cove（2026—27 年新增的管理区，两个图层里都还没有）、Block Island 州有土地里的 Black Rock（没有图层标出它；Block Island 州有土地的抽签狩猎用 Rodman Hollow）、关闭的 Dutch Island、Gould Island、Hillsdale 和 Sachuest Point 国家野生动物保护区、禁止或限制水禽狩猎的水域、镇界，以及规则手册表里没有的其他州有土地和 RIDEM 特别区。不同图层的公共土地可能重叠。各边界只供规划参考，现场以标示为准；USFWS 说明狩猎单元图层只供参考，不是法律测量。为了加载快做了简化：只删减多余的点，相邻分区共用的边界简化后仍重合，边界一般偏离不到约 10 米（省略小洞或细条的地方偏离更多）；很小的岛和地块会被省略。数据来源：RIGIS 和 RIDEM（URI EDC, RIGIS, Rhode Island Department of Environmental Management）；RIGIS 的数据使用说明随数据一起发布在 geo/ri/metadata/。RIDEM 要求的声明：These data were created by RIDEM for informational, planning and guidance use only. They are meant for use as a general reference, not a legally authoritative source for the location of natural or manmade features. Proper interpretation of these data may requre the assistance of appropriate professional services. Locations have not been verified by a RI Registered Professional Land Surveyor and are not intended to be used in place of a survey. RIDEM makes no warranty, express or implied, related to the accuracy, reliability, completeness, or currentness of this map.",
+  "center": [
+    41.6,
+    -71.55
+  ],
+  "zoom": 9,
+  "layers": [
+    {
+      "layer": "counties",
+      "nameZh": "县界（5 个县，含近岸和海湾水域）",
+      "file": "counties.geojson",
+      "source": {
+        "label": "U.S. Census Bureau, TIGER/Line 2025 counties (tl_2025_us_county; Rhode Island, STATEFP 44)",
+        "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUNTY/tl_2025_us_county.zip",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "RIDEM Division of Fish & Wildlife, 2026-2027 Rhode Island Hunting & Trapping Guide (eRegulations), Migratory Bird Seasons and Limits (Canada Goose Late Season \"Limited to Providence, Bristol and Kent counties and portions of Washington County as described in RIHR §9.11(B)(3)(d)\")",
+          "url": "https://www.eregulations.com/rhodeisland/hunting/migratory-bird-seasons-and-limits",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "bristol",
+          "name": "Bristol County"
+        },
+        {
+          "zoneId": "kent",
+          "name": "Kent County"
+        },
+        {
+          "zoneId": "newport",
+          "name": "Newport County"
+        },
+        {
+          "zoneId": "providence",
+          "name": "Providence County"
+        },
+        {
+          "zoneId": "washington",
+          "name": "Washington County"
+        }
+      ]
+    },
+    {
+      "layer": "deer-zones",
+      "nameZh": "鹿管理区（Zone 1、2 按镇界划分；Zone 3 是 Patience 和 Prudence 岛；Zone 4 是 Block Island）",
+      "file": "deer-zones.geojson",
+      "source": {
+        "label": "Rhode Island Department of Environmental Management (RIDEM), ArcGIS Online \"RIDEM Outdoor Recreation Map v2_WFL1\", layer 12 \"Hunting - Deer Management Zone\" (one polygon per town, field DeerMU 1-4)",
+        "url": "https://services1.arcgis.com/HAt3zp2GOzn12Lxk/arcgis/rest/services/RIDEM_Outdoor_Recreation_Map_v2_WFL1/FeatureServer/12",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"RIDEM Outdoor Recreation Map v2_WFL1\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=05204e5a38e34b229a53d060dbd4057b",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "RIDEM Division of Fish & Wildlife, 2026-2027 Rhode Island Hunting & Trapping Guide (eRegulations), Deer Hunting Seasons and Limits (seasons and bag limits by Zone 1-4)",
+          "url": "https://www.eregulations.com/rhodeisland/hunting/deer-hunting-seasons-and-limits",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "RIDEM Division of Fish & Wildlife, 2026-2027 Rhode Island Hunting & Trapping Guide (eRegulations), Deer Hunting (deer management zones; Patience and Prudence Islands; Block Island; cooperative and special hunting areas; Block Island State Land lottery; national wildlife refuges)",
+          "url": "https://www.eregulations.com/rhodeisland/hunting/deer-hunting",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "RIDEM Division of Fish & Wildlife, 2026-2027 Rhode Island Hunting & Trapping Guide (eRegulations), Public Lands Hunting Areas (table of state, cooperative and federal hunting areas with code, town, type, acres, deer management zone and open species)",
+          "url": "https://www.eregulations.com/rhodeisland/hunting/public-lands-hunting-areas",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Deer Management Zone 1"
+        },
+        {
+          "zoneId": "2",
+          "name": "Deer Management Zone 2"
+        },
+        {
+          "zoneId": "3",
+          "name": "Deer Management Zone 3 (Patience & Prudence Islands)"
+        },
+        {
+          "zoneId": "4",
+          "name": "Deer Management Zone 4 (Block Island)"
+        }
+      ]
+    },
+    {
+      "layer": "state-lands",
+      "nameZh": "州管理区、州立公园和公共保留地（规则手册公共狩猎地表所列，含 Block Island 的 Rodman Hollow）",
+      "file": "state-lands.geojson",
+      "source": {
+        "label": "Rhode Island Geographic Information System (RIGIS) / RIDEM, \"State Conservation Lands\" (URI EDC; conservation land protected by the State of Rhode Island, records with HUNTING \"Yes\" or \"P\", dissolved by DEM_AREA). Acknowledgement: RIGIS and RIDEM. Disclaimer: \"These data were created by RIDEM for informational, planning and guidance use only. They are meant for use as a general reference, not a legally authoritative source for the location of natural or manmade features. Proper interpretation of these data may requre the assistance of appropriate professional services. Locations have not been verified by a RI Registered Professional Land Surveyor and are not intended to be used in place of a survey. RIDEM makes no warranty, express or implied, related to the accuracy, reliability, completeness, or currentness of this map.\"",
+        "url": "https://services2.arcgis.com/S8zZg9pg23JUEexQ/arcgis/rest/services/ENV_Conservation_Lands_State_spf/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"State Conservation Lands\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=25e8c5b45ddb4a4e8aa75b370c4c5858",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Rhode Island Department of Environmental Management (RIDEM), ArcGIS Online \"RIDEM Outdoor Recreation Map v2_WFL1\", layer 13 \"Hunting - State Hunting Land\" (field DEM_AREA; used for Snake Den)",
+          "url": "https://services1.arcgis.com/HAt3zp2GOzn12Lxk/arcgis/rest/services/RIDEM_Outdoor_Recreation_Map_v2_WFL1/FeatureServer/13",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "RIDEM Division of Fish & Wildlife, 2026-2027 Rhode Island Hunting & Trapping Guide (eRegulations), Public Lands Hunting Areas (table of state, cooperative and federal hunting areas with code, town, type, acres, deer management zone and open species)",
+          "url": "https://www.eregulations.com/rhodeisland/hunting/public-lands-hunting-areas",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "RIDEM Division of Fish & Wildlife, 2026-2027 Rhode Island Hunting & Trapping Guide (eRegulations), State Lands (management area rules; undeveloped state parks and public reservations open to hunting; Bay Islands)",
+          "url": "https://www.eregulations.com/rhodeisland/hunting/state-lands",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "RIDEM Division of Fish & Wildlife, 2026-2027 Rhode Island Hunting & Trapping Guide (eRegulations), Deer Hunting (deer management zones; Patience and Prudence Islands; Block Island; cooperative and special hunting areas; Block Island State Land lottery; national wildlife refuges)",
+          "url": "https://www.eregulations.com/rhodeisland/hunting/deer-hunting",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "adamsville",
+          "name": "Adamsville"
+        },
+        {
+          "zoneId": "arcadia",
+          "name": "Arcadia"
+        },
+        {
+          "zoneId": "beavertail",
+          "name": "Beavertail"
+        },
+        {
+          "zoneId": "big-river",
+          "name": "Big River"
+        },
+        {
+          "zoneId": "black-farm",
+          "name": "Black Farm"
+        },
+        {
+          "zoneId": "black-hut",
+          "name": "Black Hut"
+        },
+        {
+          "zoneId": "buck-hill",
+          "name": "Buck Hill"
+        },
+        {
+          "zoneId": "burlingame",
+          "name": "Burlingame"
+        },
+        {
+          "zoneId": "burlingame-north-camp",
+          "name": "Burlingame North Camp"
+        },
+        {
+          "zoneId": "camp-nokewa",
+          "name": "Camp Nokewa"
+        },
+        {
+          "zoneId": "carolina",
+          "name": "Carolina"
+        },
+        {
+          "zoneId": "cocumscussoc-park",
+          "name": "Cocumscussoc Park"
+        },
+        {
+          "zoneId": "diamond-hill",
+          "name": "Diamond Hill"
+        },
+        {
+          "zoneId": "durfee-hill",
+          "name": "Durfee Hill"
+        },
+        {
+          "zoneId": "dyer-island",
+          "name": "Dyer Island"
+        },
+        {
+          "zoneId": "east-beach",
+          "name": "East Beach"
+        },
+        {
+          "zoneId": "eight-rod-farm",
+          "name": "Eight Rod Farm"
+        },
+        {
+          "zoneId": "galilee-bird-sanctuary",
+          "name": "Galilee Bird Sanctuary"
+        },
+        {
+          "zoneId": "george-washington",
+          "name": "George Washington"
+        },
+        {
+          "zoneId": "great-swamp",
+          "name": "Great Swamp"
+        },
+        {
+          "zoneId": "hope-island",
+          "name": "Hope Island"
+        },
+        {
+          "zoneId": "j-l-curran",
+          "name": "J. L. Curran"
+        },
+        {
+          "zoneId": "killingly-pond",
+          "name": "Killingly Pond"
+        },
+        {
+          "zoneId": "mary-donavan-marsh",
+          "name": "Mary Donavan Marsh"
+        },
+        {
+          "zoneId": "newton-swamp",
+          "name": "Newton Swamp"
+        },
+        {
+          "zoneId": "nicholas-farm",
+          "name": "Nicholas Farm"
+        },
+        {
+          "zoneId": "one-hundred-acre-cove",
+          "name": "One Hundred Acre Cove"
+        },
+        {
+          "zoneId": "patience-island",
+          "name": "Patience Island"
+        },
+        {
+          "zoneId": "ponagansett-river-corridor",
+          "name": "Ponagansett River Corridor"
+        },
+        {
+          "zoneId": "prudence-island-north",
+          "name": "Prudence Island North"
+        },
+        {
+          "zoneId": "prudence-island-south",
+          "name": "Prudence Island South"
+        },
+        {
+          "zoneId": "rockville",
+          "name": "Rockville"
+        },
+        {
+          "zoneId": "rodman-hollow",
+          "name": "Rodman Hollow"
+        },
+        {
+          "zoneId": "round-top",
+          "name": "Round Top"
+        },
+        {
+          "zoneId": "sapowet-marsh",
+          "name": "Sapowet Marsh"
+        },
+        {
+          "zoneId": "silver-spring",
+          "name": "Silver Spring"
+        },
+        {
+          "zoneId": "simmons-mill",
+          "name": "Simmons Mill"
+        },
+        {
+          "zoneId": "snake-den",
+          "name": "Snake Den"
+        },
+        {
+          "zoneId": "succotash-marsh",
+          "name": "Succotash Marsh"
+        },
+        {
+          "zoneId": "taney-brook",
+          "name": "Taney Brook"
+        },
+        {
+          "zoneId": "tillinghast",
+          "name": "Tillinghast"
+        },
+        {
+          "zoneId": "town-pond",
+          "name": "Town Pond"
+        },
+        {
+          "zoneId": "washington-grove",
+          "name": "Washington Grove"
+        },
+        {
+          "zoneId": "wickaboxet",
+          "name": "Wickaboxet"
+        },
+        {
+          "zoneId": "woody-hill",
+          "name": "Woody Hill"
+        }
+      ]
+    },
+    {
+      "layer": "special-areas",
+      "nameZh": "合作狩猎地和特别狩猎区（TNC 鹿合作地、Bristol 镇、Providence Water Supply、Grills Preserve、South Shore 管理区 6 个区）",
+      "file": "special-areas.geojson",
+      "source": {
+        "label": "Rhode Island Department of Environmental Management (RIDEM), ArcGIS Online \"RIDEM Outdoor Recreation Map v2_WFL1\", layer 14 \"Hunting - Special Hunting Area\" (cooperative and special hunting areas, field Abrv = the guide's property code)",
+        "url": "https://services1.arcgis.com/HAt3zp2GOzn12Lxk/arcgis/rest/services/RIDEM_Outdoor_Recreation_Map_v2_WFL1/FeatureServer/14",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"RIDEM Outdoor Recreation Map v2_WFL1\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=05204e5a38e34b229a53d060dbd4057b",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "RIDEM Division of Fish & Wildlife, 2026-2027 Rhode Island Hunting & Trapping Guide (eRegulations), Public Lands Hunting Areas (table of state, cooperative and federal hunting areas with code, town, type, acres, deer management zone and open species)",
+          "url": "https://www.eregulations.com/rhodeisland/hunting/public-lands-hunting-areas",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "RIDEM Division of Fish & Wildlife, 2026-2027 Rhode Island Hunting & Trapping Guide (eRegulations), Deer Hunting (deer management zones; Patience and Prudence Islands; Block Island; cooperative and special hunting areas; Block Island State Land lottery; national wildlife refuges)",
+          "url": "https://www.eregulations.com/rhodeisland/hunting/deer-hunting",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "RIDEM Division of Fish & Wildlife, 2026-2027 Rhode Island Hunting & Trapping Guide (eRegulations), Goose Hunting (South Shore Management Area goose hunting cooperative; areas 1-6)",
+          "url": "https://www.eregulations.com/rhodeisland/hunting/goose-hunting",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "beaver-river-preserve",
+          "name": "Beaver River Preserve (TNC)"
+        },
+        {
+          "zoneId": "canonchet-preserve",
+          "name": "Canonchet Preserve (TNC)"
+        },
+        {
+          "zoneId": "cuttyhunk-brook-preserve-north",
+          "name": "Cuttyhunk Brook Preserve – North (TNC)"
+        },
+        {
+          "zoneId": "cuttyhunk-brook-preserve-south",
+          "name": "Cuttyhunk Brook Preserve – South (TNC)"
+        },
+        {
+          "zoneId": "francis-carter-preserve",
+          "name": "Francis Carter Preserve (TNC)"
+        },
+        {
+          "zoneId": "grass-pond-reserve",
+          "name": "Grass Pond Reserve (TNC)"
+        },
+        {
+          "zoneId": "grills-preserve-i",
+          "name": "Grills Preserve I"
+        },
+        {
+          "zoneId": "grills-preserve-ii",
+          "name": "Grills Preserve II"
+        },
+        {
+          "zoneId": "harrington-preserve",
+          "name": "Harrington Preserve (TNC)"
+        },
+        {
+          "zoneId": "how-davey-preserve",
+          "name": "How Davey Preserve (TNC)"
+        },
+        {
+          "zoneId": "king-preserve",
+          "name": "King Preserve (TNC)"
+        },
+        {
+          "zoneId": "pocassett-ridge-conservation-area",
+          "name": "Pocassett Ridge Conservation Area (TNC)"
+        },
+        {
+          "zoneId": "queens-river-preserve",
+          "name": "Queens River Preserve (TNC)"
+        },
+        {
+          "zoneId": "rhode-island-veterans-home",
+          "name": "Rhode Island Veterans Home"
+        },
+        {
+          "zoneId": "town-of-bristol-hopeworth",
+          "name": "Town of Bristol – Hopeworth"
+        },
+        {
+          "zoneId": "town-of-bristol-minturn",
+          "name": "Town of Bristol – Minturn"
+        },
+        {
+          "zoneId": "town-of-bristol-skaters-pond",
+          "name": "Town of Bristol – Skaters Pond"
+        },
+        {
+          "zoneId": "town-of-bristol-100-acre-woods",
+          "name": "Town of Bristol – 100 Acre Woods"
+        },
+        {
+          "zoneId": "providence-water-supply-ashland",
+          "name": "Providence Water Supply – Ashland"
+        },
+        {
+          "zoneId": "providence-water-supply-betty-pond",
+          "name": "Providence Water Supply – Betty Pond"
+        },
+        {
+          "zoneId": "providence-water-supply-cork-brook",
+          "name": "Providence Water Supply – Cork Brook"
+        },
+        {
+          "zoneId": "providence-water-supply-joslin-farm",
+          "name": "Providence Water Supply – Joslin Farm"
+        },
+        {
+          "zoneId": "providence-water-supply-peeptoad",
+          "name": "Providence Water Supply – Peeptoad"
+        },
+        {
+          "zoneId": "providence-water-supply-quonopaug",
+          "name": "Providence Water Supply – Quonopaug"
+        },
+        {
+          "zoneId": "providence-water-supply-riverview",
+          "name": "Providence Water Supply – Riverview"
+        },
+        {
+          "zoneId": "providence-water-supply-swamp-brook",
+          "name": "Providence Water Supply – Swamp Brook"
+        },
+        {
+          "zoneId": "providence-water-supply-trimtown",
+          "name": "Providence Water Supply – Trimtown"
+        },
+        {
+          "zoneId": "providence-water-supply-tunk-hill",
+          "name": "Providence Water Supply – Tunk Hill"
+        },
+        {
+          "zoneId": "providence-water-supply-waterman",
+          "name": "Providence Water Supply – Waterman"
+        },
+        {
+          "zoneId": "providence-water-supply-westconnaug",
+          "name": "Providence Water Supply – Westconnaug"
+        },
+        {
+          "zoneId": "south-shore-area-1",
+          "name": "South Shore Management Area – Area #1"
+        },
+        {
+          "zoneId": "south-shore-area-2",
+          "name": "South Shore Management Area – Area #2"
+        },
+        {
+          "zoneId": "south-shore-area-3",
+          "name": "South Shore Management Area – Area #3"
+        },
+        {
+          "zoneId": "south-shore-area-4",
+          "name": "South Shore Management Area – Area #4"
+        },
+        {
+          "zoneId": "south-shore-area-5",
+          "name": "South Shore Management Area – Area #5"
+        },
+        {
+          "zoneId": "south-shore-area-6",
+          "name": "South Shore Management Area – Area #6"
+        }
+      ]
+    },
+    {
+      "layer": "refuges",
+      "nameZh": "国家野生动物保护区的可狩猎单元（Block Island、John H. Chafee、Ninigret、Trustom Pond）",
+      "file": "refuges.geojson",
+      "source": {
+        "label": "U.S. Fish and Wildlife Service, \"FWS National Hunt Units 2026-2027\" (FWS_NWRS_HQ_PublicHuntUnits_view; hunt units of Block Island, John H. Chafee, Ninigret and Trustom Pond NWRs, field Huntable)",
+        "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"FWS National Hunt Units 2026-2027\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=efe1c85829524b8895412b7faf17e90e",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "RIDEM Division of Fish & Wildlife, 2026-2027 Rhode Island Hunting & Trapping Guide (eRegulations), Deer Hunting (\"Four National Wildlife Refuges (NWR) in the state are open for hunting on designated units\"; \"Trustom Pond NWR is by lottery permit only\")",
+          "url": "https://www.eregulations.com/rhodeisland/hunting/deer-hunting",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "RIDEM Division of Fish & Wildlife, 2026-2027 Rhode Island Hunting & Trapping Guide (eRegulations), Public Lands Hunting Areas (table of state, cooperative and federal hunting areas with code, town, type, acres, deer management zone and open species)",
+          "url": "https://www.eregulations.com/rhodeisland/hunting/public-lands-hunting-areas",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "block-island-nwr-beane-point",
+          "name": "Block Island NWR – Beane Point Unit"
+        },
+        {
+          "zoneId": "block-island-nwr-grove-point",
+          "name": "Block Island NWR – Grove Point Unit"
+        },
+        {
+          "zoneId": "block-island-nwr-sandy-point",
+          "name": "Block Island NWR – Sandy Point"
+        },
+        {
+          "zoneId": "block-island-nwr-skippers-island",
+          "name": "Block Island NWR – Skippers Island Unit"
+        },
+        {
+          "zoneId": "block-island-nwr-wash-pond",
+          "name": "Block Island NWR – Wash Pond Unit"
+        },
+        {
+          "zoneId": "john-h-chafee-nwr-congdon-cove",
+          "name": "John H. Chafee NWR – Congdon Cove"
+        },
+        {
+          "zoneId": "john-h-chafee-nwr-foddering-farm",
+          "name": "John H. Chafee NWR – Foddering Farm"
+        },
+        {
+          "zoneId": "john-h-chafee-nwr-middlebridge",
+          "name": "John H. Chafee NWR – Middlebridge"
+        },
+        {
+          "zoneId": "john-h-chafee-nwr-sedge-island",
+          "name": "John H. Chafee NWR – Sedge Island"
+        },
+        {
+          "zoneId": "john-h-chafee-nwr-starr-drive",
+          "name": "John H. Chafee NWR – Starr Drive"
+        },
+        {
+          "zoneId": "john-h-chafee-nwr-stedman",
+          "name": "John H. Chafee NWR – Stedman"
+        },
+        {
+          "zoneId": "ninigret-nwr-barrier-beach",
+          "name": "Ninigret NWR – Barrier Beach Unit"
+        },
+        {
+          "zoneId": "ninigret-nwr-kettle-pond",
+          "name": "Ninigret NWR – Kettle Pond Unit"
+        },
+        {
+          "zoneId": "ninigret-nwr-lewis",
+          "name": "Ninigret NWR – Lewis Unit"
+        },
+        {
+          "zoneId": "ninigret-nwr-salt-pond",
+          "name": "Ninigret NWR – Salt Pond Unit"
+        },
+        {
+          "zoneId": "trustom-pond-nwr",
+          "name": "Trustom Pond NWR"
+        }
+      ]
+    },
+    {
+      "layer": "waterfowl",
+      "nameZh": "加拿大雁晚季狩猎区（Providence、Bristol、Kent 三县和 Washington 县北部，按边界文字沿 TIGER 道路画）",
+      "file": "waterfowl.geojson",
+      "source": {
+        "label": "U.S. Census Bureau, TIGER/Line 2025 edges, faces and feature names of the five Rhode Island counties (tl_2025_44ccc_edges / _faces / _featnames: roads of the border description, county lines, shoreline)",
+        "url": "https://www2.census.gov/geo/tiger/TIGER2025/EDGES/",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "RIDEM Division of Fish & Wildlife, 2026-2027 Rhode Island Hunting & Trapping Guide (eRegulations), Migratory Bird Seasons and Limits (Canada Goose Late Season \"Limited to Providence, Bristol and Kent counties and portions of Washington County as described in RIHR §9.11(B)(3)(d)\")",
+          "url": "https://www.eregulations.com/rhodeisland/hunting/migratory-bird-seasons-and-limits",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "RIDEM Division of Fish & Wildlife, 2026-2027 Rhode Island Hunting & Trapping Guide (full PDF on eRegulations: pp. 16-17 map legend and \"Canada Goose Late Hunting Season Only Border Description\" read as text, never traced)",
+          "url": "https://www.eregulations.com/assets/docs/guides/26RIHD_LR5.pdf",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 counties (tl_2025_us_county; Rhode Island, STATEFP 44)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUNTY/tl_2025_us_county.zip",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "late-canada-goose-area",
+          "name": "Canada Goose Late Season Area (RIHR §9.11(B)(3)(d))"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "state-lands",
+      "nameZh": "规则手册表里的 Gull Cove（新增，图层里还没有）、关闭的 Dutch Island、Gould Island、Hillsdale，Block Island 的 Black Rock，以及表里没有的其他州有土地",
+      "source": {
+        "label": "Rhode Island Geographic Information System (RIGIS) / RIDEM, \"State Conservation Lands\" (URI EDC; conservation land protected by the State of Rhode Island, records with HUNTING \"Yes\" or \"P\", dissolved by DEM_AREA). Acknowledgement: RIGIS and RIDEM. Disclaimer: \"These data were created by RIDEM for informational, planning and guidance use only. They are meant for use as a general reference, not a legally authoritative source for the location of natural or manmade features. Proper interpretation of these data may requre the assistance of appropriate professional services. Locations have not been verified by a RI Registered Professional Land Surveyor and are not intended to be used in place of a survey. RIDEM makes no warranty, express or implied, related to the accuracy, reliability, completeness, or currentness of this map.\"",
+        "url": "https://services2.arcgis.com/S8zZg9pg23JUEexQ/arcgis/rest/services/ENV_Conservation_Lands_State_spf/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "RIDEM Division of Fish & Wildlife, 2026-2027 Rhode Island Hunting & Trapping Guide (eRegulations), Public Lands Hunting Areas (table of state, cooperative and federal hunting areas with code, town, type, acres, deer management zone and open species)",
+          "url": "https://www.eregulations.com/rhodeisland/hunting/public-lands-hunting-areas",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "RIDEM Division of Fish & Wildlife, 2026-2027 Rhode Island Hunting & Trapping Guide (eRegulations), State Lands (management area rules; undeveloped state parks and public reservations open to hunting; Bay Islands)",
+          "url": "https://www.eregulations.com/rhodeisland/hunting/state-lands",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "RIDEM Division of Fish & Wildlife, 2026-2027 Rhode Island Hunting & Trapping Guide (eRegulations), Deer Hunting (deer management zones; Patience and Prudence Islands; Block Island; cooperative and special hunting areas; Block Island State Land lottery; national wildlife refuges)",
+          "url": "https://www.eregulations.com/rhodeisland/hunting/deer-hunting",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "gull-cove",
+          "reason": "Gull Cove (Portsmouth, 86 acres, marked \"NEW\" in the 2026–27 table \"Public Lands Hunting Areas\"): neither the RIGIS nor the RIDEM layer has it yet → use `deer-zones` [\"2\"] (the table's zone) or leave zoneIds off."
+        },
+        {
+          "zoneId": "dutch-island",
+          "reason": "Dutch Island (Jamestown): table \"Closed to All Public Access\"; State Lands, Other Restrictions: \"Dutch Island: Closed to hunting and all other access.\""
+        },
+        {
+          "zoneId": "gould-island",
+          "reason": "Gould Island (Jamestown): table \"Temporarily Closed to All Access/Hunting Due to Remediation\"."
+        },
+        {
+          "zoneId": "hillsdale",
+          "reason": "Hillsdale (Richmond, 1,825 acres): table \"Closed to All Hunting\"."
+        },
+        {
+          "zoneId": "black-rock",
+          "reason": "Block Island State Land \"Black Rock\" (Deer Hunting: \"Block Island State Land (Black Rock / Rodman Hollow) ... special permit only, selected by lottery\"): no layer names it and the table lists only Rodman Hollow → use [\"rodman-hollow\"] for the lottery hunt."
+        },
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: state conservation land not in the guide's hunting table (fishing access areas, developed state parks, beaches, water-supply land, bike paths, the 5-acre \"Mount Hope Bay\" and \"Sakonnet River\" parcels) and RIGIS records marked HUNTING \"No\" (incl. RIGIS's \"Snake Den\" records; Snake Den is drawn from the RIDEM hunting layer instead). The RIGIS \"Grills Preserve\", \"South Shore Management Area\" and \"Canonchet\" records are drawn in `special-areas` from the RIDEM layer."
+        }
+      ]
+    },
+    {
+      "layer": "refuges",
+      "nameZh": "Sachuest Point 国家野生动物保护区（规则手册：不开放狩猎）和 USFWS 标为不开放狩猎的单元",
+      "source": {
+        "label": "U.S. Fish and Wildlife Service, \"FWS National Hunt Units 2026-2027\" (FWS_NWRS_HQ_PublicHuntUnits_view; hunt units of Block Island, John H. Chafee, Ninigret and Trustom Pond NWRs, field Huntable)",
+        "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "RIDEM Division of Fish & Wildlife, 2026-2027 Rhode Island Hunting & Trapping Guide (eRegulations), Public Lands Hunting Areas (table of state, cooperative and federal hunting areas with code, town, type, acres, deer management zone and open species)",
+          "url": "https://www.eregulations.com/rhodeisland/hunting/public-lands-hunting-areas",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "RIDEM Division of Fish & Wildlife, 2026-2027 Rhode Island Hunting & Trapping Guide (eRegulations), Deer Hunting (\"Four National Wildlife Refuges (NWR) in the state are open for hunting on designated units\"; \"Trustom Pond NWR is by lottery permit only\")",
+          "url": "https://www.eregulations.com/rhodeisland/hunting/deer-hunting",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "sachuest-point-nwr",
+          "reason": "the guide's table: \"Sachuest ... USFWS ... Closed to All Hunting\"; Migratory Bird Hunting: \"Sachuest Point (NWR) shoreline below mean high water to mean low water ... is closed to all hunting\". The USFWS hunt-unit layer has a 141-acre \"Mentored Hunt\" unit (\"Special Regulations Apply\"); the guide does not open it."
+        },
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: USFWS units \"Closed to Hunting\" (John H. Chafee 123 acres, Ninigret 31, Sachuest Point 103, Trustom Pond 295)."
+        }
+      ]
+    },
+    {
+      "layer": "special-areas",
+      "nameZh": "规则手册表里没有的 RIDEM 特别区（Providence Water Supply 的 5 块地、Bristol Town Forest）",
+      "source": {
+        "label": "Rhode Island Department of Environmental Management (RIDEM), ArcGIS Online \"RIDEM Outdoor Recreation Map v2_WFL1\", layer 14 \"Hunting - Special Hunting Area\" (cooperative and special hunting areas, field Abrv = the guide's property code)",
+        "url": "https://services1.arcgis.com/HAt3zp2GOzn12Lxk/arcgis/rest/services/RIDEM_Outdoor_Recreation_Map_v2_WFL1/FeatureServer/14",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "RIDEM Division of Fish & Wildlife, 2026-2027 Rhode Island Hunting & Trapping Guide (eRegulations), Public Lands Hunting Areas (table of state, cooperative and federal hunting areas with code, town, type, acres, deer management zone and open species)",
+          "url": "https://www.eregulations.com/rhodeisland/hunting/public-lands-hunting-areas",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: RIDEM special-area polygons the guide's table does not list (Providence Water Supply \"Indian Rock\", \"Hemlock Rd\", \"Barden\", \"Burnt Hill\", \"Remington\"; \"Bristol Town Forest\"); the RIDEM polygons of Burlingame North Camp, Beavertail and Rodman Hollow are the same land as the `state-lands` features."
+        }
+      ]
+    },
+    {
+      "layer": "waterfowl",
+      "nameZh": "加拿大雁晚季狩猎区在 Newport 县的海湾水域（边界文字第 12—15 点），以及禁止或限制水禽狩猎的水域",
+      "source": {
+        "label": "Rhode Island Department of Environmental Management (RIDEM), ArcGIS Online \"RIDEM Outdoor Recreation Map v2_WFL1\", layer 10 \"Hunting - Restricted Waterfowl Area\" (not drawn)",
+        "url": "https://services1.arcgis.com/HAt3zp2GOzn12Lxk/arcgis/rest/services/RIDEM_Outdoor_Recreation_Map_v2_WFL1/FeatureServer/10",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "RIDEM Division of Fish & Wildlife, 2026-2027 Rhode Island Hunting & Trapping Guide (eRegulations), Migratory Bird Seasons and Limits (Canada Goose Late Season \"Limited to Providence, Bristol and Kent counties and portions of Washington County as described in RIHR §9.11(B)(3)(d)\")",
+          "url": "https://www.eregulations.com/rhodeisland/hunting/migratory-bird-seasons-and-limits",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "RIDEM Division of Fish & Wildlife, 2026-2027 Rhode Island Hunting & Trapping Guide (full PDF on eRegulations: pp. 16-17 map legend and \"Canada Goose Late Hunting Season Only Border Description\" read as text, never traced)",
+          "url": "https://www.eregulations.com/assets/docs/guides/26RIHD_LR5.pdf",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "RIDEM Division of Fish & Wildlife, 2026-2027 Rhode Island Hunting & Trapping Guide (eRegulations), Migratory Bird Hunting (Closed Areas, Additional Restrictions)",
+          "url": "https://www.eregulations.com/rhodeisland/hunting/migratory-bird-hunting",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "the Newport County part of the late-goose area (border description points 12–15: \"Extending north/northeast along the Washington/Newport county line. Extending east, 1,000 feet north of the northerly most point of Jamestown to a point 1,000 feet offshore of the Melville Boat Launch, Portsmouth. (No hunting along the shoreline of mainland Portsmouth.) North following a line 1,000 feet offshore of Portsmouth's western shoreline to the Mount Hope Bridge. Extending east/northeast across Mt. Hope Bay from the bridge to the RI/MA border.\"): bay water of Newport County west of Portsmouth (around Prudence and Patience Islands) and the Newport County part of Mount Hope Bay are not drawn — the 1,000-ft offset lines and the boat launch are not in any allowed GIS layer. The drawn feature is Providence, Kent and Bristol counties (incl. their waters) plus Washington County north of the road line of points 1–11; for a hunt in those Newport County waters say so in the hunt notes."
+        },
+        {
+          "zoneId": "restricted-waterfowl-areas",
+          "reason": "the closed / restricted waterfowl areas (\"Closed Areas\" and \"Additional Restrictions\" on the Migratory Bird Hunting page; RIDEM layer \"Hunting - Restricted Waterfowl Area\") are closures, not hunt zones."
+        }
+      ]
+    },
+    {
+      "layer": "counties",
+      "nameZh": "镇界（鹿管理区按镇界划分，按鹿管理区使用）",
+      "source": {
+        "label": "U.S. Census Bureau, TIGER/Line 2025 counties (tl_2025_us_county; Rhode Island, STATEFP 44)",
+        "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUNTY/tl_2025_us_county.zip",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "RIDEM Division of Fish & Wildlife, 2026-2027 Rhode Island Hunting & Trapping Guide (eRegulations), Deer Hunting (deer management zones; Patience and Prudence Islands; Block Island; cooperative and special hunting areas; Block Island State Land lottery; national wildlife refuges)",
+          "url": "https://www.eregulations.com/rhodeisland/hunting/deer-hunting",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: towns are not drawn (deer zones follow town lines; use `deer-zones`)."
+        }
+      ]
+    },
+    {
+      "layer": "cwd",
+      "nameZh": "CWD 管理区（2026—27 年规则手册没有）",
+      "source": {
+        "label": "RIDEM Division of Fish & Wildlife, 2026-2027 Rhode Island Hunting & Trapping Guide (full PDF on eRegulations: pp. 16-17 map legend and \"Canada Goose Late Hunting Season Only Border Description\" read as text, never traced)",
+        "url": "https://www.eregulations.com/assets/docs/guides/26RIHD_LR5.pdf",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "no CWD management zone in the 2026–27 guide."
+        }
+      ]
+    }
+  ]
+}
