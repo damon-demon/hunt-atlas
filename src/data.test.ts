@@ -49,7 +49,10 @@ describe('referential integrity', () => {
   });
 
   it('ids are unique', () => {
-    const dup = (ids: string[]) => ids.filter((id, i) => ids.indexOf(id) !== i);
+    const dup = (ids: string[]) => {
+      const seen = new Set<string>();
+      return ids.filter((id) => seen.has(id) || !seen.add(id));
+    };
     expect(dup(hunts.map((h) => h.id))).toEqual([]);
     expect(dup(businesses.map((b) => b.id))).toEqual([]);
   });

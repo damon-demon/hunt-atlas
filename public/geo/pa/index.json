@@ -1,0 +1,2398 @@
+{
+  "mapNoteZh": "宾夕法尼亚州共 11 个地图层，边界全部来自宾夕法尼亚州狩猎委员会（PGC）ArcGIS Online 上的官方数据（野生动物管理单元、县界、州狩猎地、马鹿狩猎区、野鸭和加拿大雁分区、特别规定区、Middle Creek 和 Pymatuning 野生动物管理区分区、公共雉鸡投放地点，以及 PGC CWD 地图所用的镇区边界）；没有从 PDF 地图或图片描图。野生动物管理单元（WMU）：现行的 22 个单元（1A—5D），鹿、熊、火鸡的季节和无角鹿许可都按 WMU。县界：67 个县（PennDOT 县界，只到伊利湖岸）。州狩猎地：313 块 State Game Lands（约 154 万英亩；PGC 各地区总部地块不算）。马鹿狩猎区：2026 年起启用的新分区 300—310，其中 300 区（Benezette 镇和马鹿游客中心一带）禁猎，310 区不发许可。CWD：2026-27 年起 PGC 不再划疾病管理区（DMA），改按 WMU 管理；图上画的是 PGC 标为“已检出 CWD”的 11 个 WMU（2C、2D、2E、2F、4A、4B、4C、4D、4E、5A、5B，与规则手册地图一致），以及 PGC CWD 地图按行政命令划定的禁止投喂鹿区域（13 个整县加上 Cambria、Clearfield、Indiana、Jefferson、Somerset 五县的部分镇区，共 445 个市镇）。野鸭分区：Lake Erie、Northwest、North、South 四区；Lake Erie 区是湖面加 Presque Isle，在宾州—俄亥俄州界的经线处截断。加拿大雁分区：Atlantic Population 区和 Resident Population 区，原 Southern James Bay Population 区 2026-27 年已并入后者。九月加拿大雁例外区：只画了 Lancaster / Lebanon 两县交界一带（日限 1 只）；西 Crawford / 西北 Mercer 的例外区没有画，因为 PGC 的 GIS 边界与 2026-27 年规定写的范围（198 号州道以南、I-79 以西、358 号州道以北）不符。特别规定区：Allegheny 县，以及 Bucks、Chester、Delaware、Montgomery、Philadelphia 五县（东南特别规定区）。Middle Creek 和 Pymatuning：画了抽签狩猎的控制区和各狩猎小区、繁殖区（禁入）和 Middle Creek 的公共游憩区（禁猎水禽）；Pymatuning 鹿狩猎第 6、7 区按 PGC 的 L、J 两块控制区画；Middle Creek 一月燧发枪 / 弓猎鹿狩猎的 A、B、C 区没有单独边界。公共雉鸡投放地点：州狩猎地以外的 50 处（州立公园、陆军工程兵团水库、Allegheny 国家森林等）。没有画：已取消的 CWD 疾病管理区、猎雁 / 猎鸭掩体位置、其他州狩猎地上的繁殖区和水禽保护区、DMAP 单元、管理鸽场、Allegheny 国家森林（规定与其他土地相同）、合作野生动物管理区和私人土地开放项目。为了加载快做了简化：只删减多余的点，相邻分区共用的边界简化后仍重合，边界最多偏离约 16 米；不到约 0.1 公顷的小地块会被省略。边界以 PGC 的规定和现场标示为准。",
+  "center": [
+    40.95,
+    -77.75
+  ],
+  "zoom": 7,
+  "layers": [
+    {
+      "layer": "wmus",
+      "nameZh": "野生动物管理单元 WMU（22 个：鹿、熊、火鸡季节和无角鹿许可都按 WMU；CWD 规定也按 WMU）",
+      "file": "wmus.geojson",
+      "source": {
+        "label": "Pennsylvania Game Commission ArcGIS, \"PGC Boundaries\" layer 301 \"PGC Wildlife Management Units\" (records with wmu_status = Active; field wmu_id)",
+        "url": "https://services1.arcgis.com/k8yxvICm95iIFicb/arcgis/rest/services/PGC_Boundaries/FeatureServer/301",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Pennsylvania Game Commission, 2026-27 Pennsylvania Hunting & Trapping Digest, Wildlife Management Units (WMU map and seasons by WMU)",
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/pa%20game%20hunttrap%20digest%2026-27.pdf",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1a",
+          "name": "WMU 1A"
+        },
+        {
+          "zoneId": "1b",
+          "name": "WMU 1B"
+        },
+        {
+          "zoneId": "2a",
+          "name": "WMU 2A"
+        },
+        {
+          "zoneId": "2b",
+          "name": "WMU 2B"
+        },
+        {
+          "zoneId": "2c",
+          "name": "WMU 2C"
+        },
+        {
+          "zoneId": "2d",
+          "name": "WMU 2D"
+        },
+        {
+          "zoneId": "2e",
+          "name": "WMU 2E"
+        },
+        {
+          "zoneId": "2f",
+          "name": "WMU 2F"
+        },
+        {
+          "zoneId": "2g",
+          "name": "WMU 2G"
+        },
+        {
+          "zoneId": "3a",
+          "name": "WMU 3A"
+        },
+        {
+          "zoneId": "3b",
+          "name": "WMU 3B"
+        },
+        {
+          "zoneId": "3c",
+          "name": "WMU 3C"
+        },
+        {
+          "zoneId": "3d",
+          "name": "WMU 3D"
+        },
+        {
+          "zoneId": "4a",
+          "name": "WMU 4A"
+        },
+        {
+          "zoneId": "4b",
+          "name": "WMU 4B"
+        },
+        {
+          "zoneId": "4c",
+          "name": "WMU 4C"
+        },
+        {
+          "zoneId": "4d",
+          "name": "WMU 4D"
+        },
+        {
+          "zoneId": "4e",
+          "name": "WMU 4E"
+        },
+        {
+          "zoneId": "5a",
+          "name": "WMU 5A"
+        },
+        {
+          "zoneId": "5b",
+          "name": "WMU 5B"
+        },
+        {
+          "zoneId": "5c",
+          "name": "WMU 5C"
+        },
+        {
+          "zoneId": "5d",
+          "name": "WMU 5D"
+        }
+      ]
+    },
+    {
+      "layer": "counties",
+      "nameZh": "县界（67 个县：按县的规则，如特别规定区、CWD 禁止投喂区等）",
+      "file": "counties.geojson",
+      "source": {
+        "label": "Pennsylvania Game Commission ArcGIS, \"PA Civic Boundaries\" layer 301 \"PA County\" (PennDOT county geometry; field cnty_name_title)",
+        "url": "https://services1.arcgis.com/k8yxvICm95iIFicb/arcgis/rest/services/PA_Civic_Boundaries/FeatureServer/301",
+        "accessed": "2026-12-20"
+      },
+      "sources": [],
+      "zones": [
+        {
+          "zoneId": "adams",
+          "name": "Adams County"
+        },
+        {
+          "zoneId": "allegheny",
+          "name": "Allegheny County"
+        },
+        {
+          "zoneId": "armstrong",
+          "name": "Armstrong County"
+        },
+        {
+          "zoneId": "beaver",
+          "name": "Beaver County"
+        },
+        {
+          "zoneId": "bedford",
+          "name": "Bedford County"
+        },
+        {
+          "zoneId": "berks",
+          "name": "Berks County"
+        },
+        {
+          "zoneId": "blair",
+          "name": "Blair County"
+        },
+        {
+          "zoneId": "bradford",
+          "name": "Bradford County"
+        },
+        {
+          "zoneId": "bucks",
+          "name": "Bucks County"
+        },
+        {
+          "zoneId": "butler",
+          "name": "Butler County"
+        },
+        {
+          "zoneId": "cambria",
+          "name": "Cambria County"
+        },
+        {
+          "zoneId": "cameron",
+          "name": "Cameron County"
+        },
+        {
+          "zoneId": "carbon",
+          "name": "Carbon County"
+        },
+        {
+          "zoneId": "centre",
+          "name": "Centre County"
+        },
+        {
+          "zoneId": "chester",
+          "name": "Chester County"
+        },
+        {
+          "zoneId": "clarion",
+          "name": "Clarion County"
+        },
+        {
+          "zoneId": "clearfield",
+          "name": "Clearfield County"
+        },
+        {
+          "zoneId": "clinton",
+          "name": "Clinton County"
+        },
+        {
+          "zoneId": "columbia",
+          "name": "Columbia County"
+        },
+        {
+          "zoneId": "crawford",
+          "name": "Crawford County"
+        },
+        {
+          "zoneId": "cumberland",
+          "name": "Cumberland County"
+        },
+        {
+          "zoneId": "dauphin",
+          "name": "Dauphin County"
+        },
+        {
+          "zoneId": "delaware",
+          "name": "Delaware County"
+        },
+        {
+          "zoneId": "elk",
+          "name": "Elk County"
+        },
+        {
+          "zoneId": "erie",
+          "name": "Erie County"
+        },
+        {
+          "zoneId": "fayette",
+          "name": "Fayette County"
+        },
+        {
+          "zoneId": "forest",
+          "name": "Forest County"
+        },
+        {
+          "zoneId": "franklin",
+          "name": "Franklin County"
+        },
+        {
+          "zoneId": "fulton",
+          "name": "Fulton County"
+        },
+        {
+          "zoneId": "greene",
+          "name": "Greene County"
+        },
+        {
+          "zoneId": "huntingdon",
+          "name": "Huntingdon County"
+        },
+        {
+          "zoneId": "indiana",
+          "name": "Indiana County"
+        },
+        {
+          "zoneId": "jefferson",
+          "name": "Jefferson County"
+        },
+        {
+          "zoneId": "juniata",
+          "name": "Juniata County"
+        },
+        {
+          "zoneId": "lackawanna",
+          "name": "Lackawanna County"
+        },
+        {
+          "zoneId": "lancaster",
+          "name": "Lancaster County"
+        },
+        {
+          "zoneId": "lawrence",
+          "name": "Lawrence County"
+        },
+        {
+          "zoneId": "lebanon",
+          "name": "Lebanon County"
+        },
+        {
+          "zoneId": "lehigh",
+          "name": "Lehigh County"
+        },
+        {
+          "zoneId": "luzerne",
+          "name": "Luzerne County"
+        },
+        {
+          "zoneId": "lycoming",
+          "name": "Lycoming County"
+        },
+        {
+          "zoneId": "mckean",
+          "name": "McKean County"
+        },
+        {
+          "zoneId": "mercer",
+          "name": "Mercer County"
+        },
+        {
+          "zoneId": "mifflin",
+          "name": "Mifflin County"
+        },
+        {
+          "zoneId": "monroe",
+          "name": "Monroe County"
+        },
+        {
+          "zoneId": "montgomery",
+          "name": "Montgomery County"
+        },
+        {
+          "zoneId": "montour",
+          "name": "Montour County"
+        },
+        {
+          "zoneId": "northampton",
+          "name": "Northampton County"
+        },
+        {
+          "zoneId": "northumberland",
+          "name": "Northumberland County"
+        },
+        {
+          "zoneId": "perry",
+          "name": "Perry County"
+        },
+        {
+          "zoneId": "philadelphia",
+          "name": "Philadelphia County"
+        },
+        {
+          "zoneId": "pike",
+          "name": "Pike County"
+        },
+        {
+          "zoneId": "potter",
+          "name": "Potter County"
+        },
+        {
+          "zoneId": "schuylkill",
+          "name": "Schuylkill County"
+        },
+        {
+          "zoneId": "snyder",
+          "name": "Snyder County"
+        },
+        {
+          "zoneId": "somerset",
+          "name": "Somerset County"
+        },
+        {
+          "zoneId": "sullivan",
+          "name": "Sullivan County"
+        },
+        {
+          "zoneId": "susquehanna",
+          "name": "Susquehanna County"
+        },
+        {
+          "zoneId": "tioga",
+          "name": "Tioga County"
+        },
+        {
+          "zoneId": "union",
+          "name": "Union County"
+        },
+        {
+          "zoneId": "venango",
+          "name": "Venango County"
+        },
+        {
+          "zoneId": "warren",
+          "name": "Warren County"
+        },
+        {
+          "zoneId": "washington",
+          "name": "Washington County"
+        },
+        {
+          "zoneId": "wayne",
+          "name": "Wayne County"
+        },
+        {
+          "zoneId": "westmoreland",
+          "name": "Westmoreland County"
+        },
+        {
+          "zoneId": "wyoming",
+          "name": "Wyoming County"
+        },
+        {
+          "zoneId": "york",
+          "name": "York County"
+        }
+      ]
+    },
+    {
+      "layer": "state-game-lands",
+      "nameZh": "州狩猎地 State Game Lands（PGC 拥有的公共狩猎地，约 150 万英亩）",
+      "file": "state-game-lands.geojson",
+      "source": {
+        "label": "Pennsylvania Game Commission ArcGIS, \"State Game Lands Boundaries\" layer 300 (field sgl)",
+        "url": "https://services1.arcgis.com/k8yxvICm95iIFicb/arcgis/rest/services/State_Game_Lands_Boundaries/FeatureServer/300",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Pennsylvania Game Commission, 2026-27 Pennsylvania Hunting & Trapping Digest, \"State Game Lands Regulations\" (printed page 12)",
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/pa%20game%20hunttrap%20digest%2026-27.pdf",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "sgl-100",
+          "name": "State Game Lands 100"
+        },
+        {
+          "zoneId": "sgl-101",
+          "name": "State Game Lands 101"
+        },
+        {
+          "zoneId": "sgl-102",
+          "name": "State Game Lands 102"
+        },
+        {
+          "zoneId": "sgl-103",
+          "name": "State Game Lands 103"
+        },
+        {
+          "zoneId": "sgl-104",
+          "name": "State Game Lands 104"
+        },
+        {
+          "zoneId": "sgl-105",
+          "name": "State Game Lands 105"
+        },
+        {
+          "zoneId": "sgl-106",
+          "name": "State Game Lands 106"
+        },
+        {
+          "zoneId": "sgl-107",
+          "name": "State Game Lands 107"
+        },
+        {
+          "zoneId": "sgl-108",
+          "name": "State Game Lands 108"
+        },
+        {
+          "zoneId": "sgl-109",
+          "name": "State Game Lands 109"
+        },
+        {
+          "zoneId": "sgl-110",
+          "name": "State Game Lands 110"
+        },
+        {
+          "zoneId": "sgl-111",
+          "name": "State Game Lands 111"
+        },
+        {
+          "zoneId": "sgl-112",
+          "name": "State Game Lands 112"
+        },
+        {
+          "zoneId": "sgl-113",
+          "name": "State Game Lands 113"
+        },
+        {
+          "zoneId": "sgl-114",
+          "name": "State Game Lands 114"
+        },
+        {
+          "zoneId": "sgl-115",
+          "name": "State Game Lands 115"
+        },
+        {
+          "zoneId": "sgl-116",
+          "name": "State Game Lands 116"
+        },
+        {
+          "zoneId": "sgl-117",
+          "name": "State Game Lands 117"
+        },
+        {
+          "zoneId": "sgl-118",
+          "name": "State Game Lands 118"
+        },
+        {
+          "zoneId": "sgl-119",
+          "name": "State Game Lands 119"
+        },
+        {
+          "zoneId": "sgl-12",
+          "name": "State Game Lands 12"
+        },
+        {
+          "zoneId": "sgl-120",
+          "name": "State Game Lands 120"
+        },
+        {
+          "zoneId": "sgl-121",
+          "name": "State Game Lands 121"
+        },
+        {
+          "zoneId": "sgl-122",
+          "name": "State Game Lands 122"
+        },
+        {
+          "zoneId": "sgl-123",
+          "name": "State Game Lands 123"
+        },
+        {
+          "zoneId": "sgl-124",
+          "name": "State Game Lands 124"
+        },
+        {
+          "zoneId": "sgl-126",
+          "name": "State Game Lands 126"
+        },
+        {
+          "zoneId": "sgl-127",
+          "name": "State Game Lands 127"
+        },
+        {
+          "zoneId": "sgl-128",
+          "name": "State Game Lands 128"
+        },
+        {
+          "zoneId": "sgl-129",
+          "name": "State Game Lands 129"
+        },
+        {
+          "zoneId": "sgl-13",
+          "name": "State Game Lands 13"
+        },
+        {
+          "zoneId": "sgl-130",
+          "name": "State Game Lands 130"
+        },
+        {
+          "zoneId": "sgl-131",
+          "name": "State Game Lands 131"
+        },
+        {
+          "zoneId": "sgl-132",
+          "name": "State Game Lands 132"
+        },
+        {
+          "zoneId": "sgl-133",
+          "name": "State Game Lands 133"
+        },
+        {
+          "zoneId": "sgl-134",
+          "name": "State Game Lands 134"
+        },
+        {
+          "zoneId": "sgl-135",
+          "name": "State Game Lands 135"
+        },
+        {
+          "zoneId": "sgl-136",
+          "name": "State Game Lands 136"
+        },
+        {
+          "zoneId": "sgl-137",
+          "name": "State Game Lands 137"
+        },
+        {
+          "zoneId": "sgl-138",
+          "name": "State Game Lands 138"
+        },
+        {
+          "zoneId": "sgl-139",
+          "name": "State Game Lands 139"
+        },
+        {
+          "zoneId": "sgl-14",
+          "name": "State Game Lands 14"
+        },
+        {
+          "zoneId": "sgl-140",
+          "name": "State Game Lands 140"
+        },
+        {
+          "zoneId": "sgl-141",
+          "name": "State Game Lands 141"
+        },
+        {
+          "zoneId": "sgl-142",
+          "name": "State Game Lands 142"
+        },
+        {
+          "zoneId": "sgl-143",
+          "name": "State Game Lands 143"
+        },
+        {
+          "zoneId": "sgl-144",
+          "name": "State Game Lands 144"
+        },
+        {
+          "zoneId": "sgl-145",
+          "name": "State Game Lands 145"
+        },
+        {
+          "zoneId": "sgl-146",
+          "name": "State Game Lands 146"
+        },
+        {
+          "zoneId": "sgl-147",
+          "name": "State Game Lands 147"
+        },
+        {
+          "zoneId": "sgl-148",
+          "name": "State Game Lands 148"
+        },
+        {
+          "zoneId": "sgl-149",
+          "name": "State Game Lands 149"
+        },
+        {
+          "zoneId": "sgl-150",
+          "name": "State Game Lands 150"
+        },
+        {
+          "zoneId": "sgl-151",
+          "name": "State Game Lands 151"
+        },
+        {
+          "zoneId": "sgl-152",
+          "name": "State Game Lands 152"
+        },
+        {
+          "zoneId": "sgl-153",
+          "name": "State Game Lands 153"
+        },
+        {
+          "zoneId": "sgl-154",
+          "name": "State Game Lands 154"
+        },
+        {
+          "zoneId": "sgl-155",
+          "name": "State Game Lands 155"
+        },
+        {
+          "zoneId": "sgl-156",
+          "name": "State Game Lands 156"
+        },
+        {
+          "zoneId": "sgl-157",
+          "name": "State Game Lands 157"
+        },
+        {
+          "zoneId": "sgl-158",
+          "name": "State Game Lands 158"
+        },
+        {
+          "zoneId": "sgl-159",
+          "name": "State Game Lands 159"
+        },
+        {
+          "zoneId": "sgl-160",
+          "name": "State Game Lands 160"
+        },
+        {
+          "zoneId": "sgl-161",
+          "name": "State Game Lands 161"
+        },
+        {
+          "zoneId": "sgl-162",
+          "name": "State Game Lands 162"
+        },
+        {
+          "zoneId": "sgl-163",
+          "name": "State Game Lands 163"
+        },
+        {
+          "zoneId": "sgl-164",
+          "name": "State Game Lands 164"
+        },
+        {
+          "zoneId": "sgl-165",
+          "name": "State Game Lands 165"
+        },
+        {
+          "zoneId": "sgl-166",
+          "name": "State Game Lands 166"
+        },
+        {
+          "zoneId": "sgl-167",
+          "name": "State Game Lands 167"
+        },
+        {
+          "zoneId": "sgl-168",
+          "name": "State Game Lands 168"
+        },
+        {
+          "zoneId": "sgl-169",
+          "name": "State Game Lands 169"
+        },
+        {
+          "zoneId": "sgl-170",
+          "name": "State Game Lands 170"
+        },
+        {
+          "zoneId": "sgl-171",
+          "name": "State Game Lands 171"
+        },
+        {
+          "zoneId": "sgl-172",
+          "name": "State Game Lands 172"
+        },
+        {
+          "zoneId": "sgl-173",
+          "name": "State Game Lands 173"
+        },
+        {
+          "zoneId": "sgl-174",
+          "name": "State Game Lands 174"
+        },
+        {
+          "zoneId": "sgl-175",
+          "name": "State Game Lands 175"
+        },
+        {
+          "zoneId": "sgl-176",
+          "name": "State Game Lands 176"
+        },
+        {
+          "zoneId": "sgl-178",
+          "name": "State Game Lands 178"
+        },
+        {
+          "zoneId": "sgl-179",
+          "name": "State Game Lands 179"
+        },
+        {
+          "zoneId": "sgl-180",
+          "name": "State Game Lands 180"
+        },
+        {
+          "zoneId": "sgl-181",
+          "name": "State Game Lands 181"
+        },
+        {
+          "zoneId": "sgl-182",
+          "name": "State Game Lands 182"
+        },
+        {
+          "zoneId": "sgl-183",
+          "name": "State Game Lands 183"
+        },
+        {
+          "zoneId": "sgl-184",
+          "name": "State Game Lands 184"
+        },
+        {
+          "zoneId": "sgl-185",
+          "name": "State Game Lands 185"
+        },
+        {
+          "zoneId": "sgl-186",
+          "name": "State Game Lands 186"
+        },
+        {
+          "zoneId": "sgl-187",
+          "name": "State Game Lands 187"
+        },
+        {
+          "zoneId": "sgl-188",
+          "name": "State Game Lands 188"
+        },
+        {
+          "zoneId": "sgl-189",
+          "name": "State Game Lands 189"
+        },
+        {
+          "zoneId": "sgl-190",
+          "name": "State Game Lands 190"
+        },
+        {
+          "zoneId": "sgl-191",
+          "name": "State Game Lands 191"
+        },
+        {
+          "zoneId": "sgl-192",
+          "name": "State Game Lands 192"
+        },
+        {
+          "zoneId": "sgl-193",
+          "name": "State Game Lands 193"
+        },
+        {
+          "zoneId": "sgl-194",
+          "name": "State Game Lands 194"
+        },
+        {
+          "zoneId": "sgl-195",
+          "name": "State Game Lands 195"
+        },
+        {
+          "zoneId": "sgl-196",
+          "name": "State Game Lands 196"
+        },
+        {
+          "zoneId": "sgl-197",
+          "name": "State Game Lands 197"
+        },
+        {
+          "zoneId": "sgl-198",
+          "name": "State Game Lands 198"
+        },
+        {
+          "zoneId": "sgl-199",
+          "name": "State Game Lands 199"
+        },
+        {
+          "zoneId": "sgl-200",
+          "name": "State Game Lands 200"
+        },
+        {
+          "zoneId": "sgl-201",
+          "name": "State Game Lands 201"
+        },
+        {
+          "zoneId": "sgl-202",
+          "name": "State Game Lands 202"
+        },
+        {
+          "zoneId": "sgl-203",
+          "name": "State Game Lands 203"
+        },
+        {
+          "zoneId": "sgl-204",
+          "name": "State Game Lands 204"
+        },
+        {
+          "zoneId": "sgl-205",
+          "name": "State Game Lands 205"
+        },
+        {
+          "zoneId": "sgl-206",
+          "name": "State Game Lands 206"
+        },
+        {
+          "zoneId": "sgl-207",
+          "name": "State Game Lands 207"
+        },
+        {
+          "zoneId": "sgl-208",
+          "name": "State Game Lands 208"
+        },
+        {
+          "zoneId": "sgl-209",
+          "name": "State Game Lands 209"
+        },
+        {
+          "zoneId": "sgl-210",
+          "name": "State Game Lands 210"
+        },
+        {
+          "zoneId": "sgl-211",
+          "name": "State Game Lands 211"
+        },
+        {
+          "zoneId": "sgl-212",
+          "name": "State Game Lands 212"
+        },
+        {
+          "zoneId": "sgl-213",
+          "name": "State Game Lands 213"
+        },
+        {
+          "zoneId": "sgl-214",
+          "name": "State Game Lands 214 (Pymatuning Wildlife Management Area)"
+        },
+        {
+          "zoneId": "sgl-215",
+          "name": "State Game Lands 215"
+        },
+        {
+          "zoneId": "sgl-216",
+          "name": "State Game Lands 216"
+        },
+        {
+          "zoneId": "sgl-217",
+          "name": "State Game Lands 217"
+        },
+        {
+          "zoneId": "sgl-218",
+          "name": "State Game Lands 218"
+        },
+        {
+          "zoneId": "sgl-219",
+          "name": "State Game Lands 219"
+        },
+        {
+          "zoneId": "sgl-220",
+          "name": "State Game Lands 220"
+        },
+        {
+          "zoneId": "sgl-221",
+          "name": "State Game Lands 221"
+        },
+        {
+          "zoneId": "sgl-222",
+          "name": "State Game Lands 222"
+        },
+        {
+          "zoneId": "sgl-223",
+          "name": "State Game Lands 223"
+        },
+        {
+          "zoneId": "sgl-224",
+          "name": "State Game Lands 224"
+        },
+        {
+          "zoneId": "sgl-225",
+          "name": "State Game Lands 225"
+        },
+        {
+          "zoneId": "sgl-226",
+          "name": "State Game Lands 226"
+        },
+        {
+          "zoneId": "sgl-227",
+          "name": "State Game Lands 227"
+        },
+        {
+          "zoneId": "sgl-228",
+          "name": "State Game Lands 228"
+        },
+        {
+          "zoneId": "sgl-229",
+          "name": "State Game Lands 229"
+        },
+        {
+          "zoneId": "sgl-230",
+          "name": "State Game Lands 230"
+        },
+        {
+          "zoneId": "sgl-231",
+          "name": "State Game Lands 231"
+        },
+        {
+          "zoneId": "sgl-232",
+          "name": "State Game Lands 232"
+        },
+        {
+          "zoneId": "sgl-233",
+          "name": "State Game Lands 233"
+        },
+        {
+          "zoneId": "sgl-234",
+          "name": "State Game Lands 234"
+        },
+        {
+          "zoneId": "sgl-235",
+          "name": "State Game Lands 235"
+        },
+        {
+          "zoneId": "sgl-236",
+          "name": "State Game Lands 236"
+        },
+        {
+          "zoneId": "sgl-237",
+          "name": "State Game Lands 237"
+        },
+        {
+          "zoneId": "sgl-238",
+          "name": "State Game Lands 238"
+        },
+        {
+          "zoneId": "sgl-239",
+          "name": "State Game Lands 239"
+        },
+        {
+          "zoneId": "sgl-24",
+          "name": "State Game Lands 24"
+        },
+        {
+          "zoneId": "sgl-242",
+          "name": "State Game Lands 242"
+        },
+        {
+          "zoneId": "sgl-243",
+          "name": "State Game Lands 243"
+        },
+        {
+          "zoneId": "sgl-244",
+          "name": "State Game Lands 244"
+        },
+        {
+          "zoneId": "sgl-245",
+          "name": "State Game Lands 245"
+        },
+        {
+          "zoneId": "sgl-246",
+          "name": "State Game Lands 246"
+        },
+        {
+          "zoneId": "sgl-247",
+          "name": "State Game Lands 247"
+        },
+        {
+          "zoneId": "sgl-248",
+          "name": "State Game Lands 248"
+        },
+        {
+          "zoneId": "sgl-249",
+          "name": "State Game Lands 249"
+        },
+        {
+          "zoneId": "sgl-25",
+          "name": "State Game Lands 25"
+        },
+        {
+          "zoneId": "sgl-250",
+          "name": "State Game Lands 250"
+        },
+        {
+          "zoneId": "sgl-251",
+          "name": "State Game Lands 251"
+        },
+        {
+          "zoneId": "sgl-252",
+          "name": "State Game Lands 252"
+        },
+        {
+          "zoneId": "sgl-253",
+          "name": "State Game Lands 253"
+        },
+        {
+          "zoneId": "sgl-254",
+          "name": "State Game Lands 254"
+        },
+        {
+          "zoneId": "sgl-255",
+          "name": "State Game Lands 255"
+        },
+        {
+          "zoneId": "sgl-256",
+          "name": "State Game Lands 256"
+        },
+        {
+          "zoneId": "sgl-257",
+          "name": "State Game Lands 257"
+        },
+        {
+          "zoneId": "sgl-258",
+          "name": "State Game Lands 258"
+        },
+        {
+          "zoneId": "sgl-259",
+          "name": "State Game Lands 259"
+        },
+        {
+          "zoneId": "sgl-26",
+          "name": "State Game Lands 26"
+        },
+        {
+          "zoneId": "sgl-260",
+          "name": "State Game Lands 260"
+        },
+        {
+          "zoneId": "sgl-261",
+          "name": "State Game Lands 261"
+        },
+        {
+          "zoneId": "sgl-262",
+          "name": "State Game Lands 262"
+        },
+        {
+          "zoneId": "sgl-263",
+          "name": "State Game Lands 263"
+        },
+        {
+          "zoneId": "sgl-264",
+          "name": "State Game Lands 264"
+        },
+        {
+          "zoneId": "sgl-265",
+          "name": "State Game Lands 265"
+        },
+        {
+          "zoneId": "sgl-266",
+          "name": "State Game Lands 266"
+        },
+        {
+          "zoneId": "sgl-267",
+          "name": "State Game Lands 267"
+        },
+        {
+          "zoneId": "sgl-268",
+          "name": "State Game Lands 268"
+        },
+        {
+          "zoneId": "sgl-269",
+          "name": "State Game Lands 269"
+        },
+        {
+          "zoneId": "sgl-270",
+          "name": "State Game Lands 270"
+        },
+        {
+          "zoneId": "sgl-271",
+          "name": "State Game Lands 271"
+        },
+        {
+          "zoneId": "sgl-272",
+          "name": "State Game Lands 272"
+        },
+        {
+          "zoneId": "sgl-273",
+          "name": "State Game Lands 273"
+        },
+        {
+          "zoneId": "sgl-274",
+          "name": "State Game Lands 274"
+        },
+        {
+          "zoneId": "sgl-275",
+          "name": "State Game Lands 275"
+        },
+        {
+          "zoneId": "sgl-276",
+          "name": "State Game Lands 276"
+        },
+        {
+          "zoneId": "sgl-277",
+          "name": "State Game Lands 277"
+        },
+        {
+          "zoneId": "sgl-278",
+          "name": "State Game Lands 278"
+        },
+        {
+          "zoneId": "sgl-279",
+          "name": "State Game Lands 279"
+        },
+        {
+          "zoneId": "sgl-28",
+          "name": "State Game Lands 28"
+        },
+        {
+          "zoneId": "sgl-280",
+          "name": "State Game Lands 280"
+        },
+        {
+          "zoneId": "sgl-281",
+          "name": "State Game Lands 281"
+        },
+        {
+          "zoneId": "sgl-282",
+          "name": "State Game Lands 282"
+        },
+        {
+          "zoneId": "sgl-283",
+          "name": "State Game Lands 283"
+        },
+        {
+          "zoneId": "sgl-284",
+          "name": "State Game Lands 284"
+        },
+        {
+          "zoneId": "sgl-285",
+          "name": "State Game Lands 285"
+        },
+        {
+          "zoneId": "sgl-286",
+          "name": "State Game Lands 286"
+        },
+        {
+          "zoneId": "sgl-287",
+          "name": "State Game Lands 287"
+        },
+        {
+          "zoneId": "sgl-288",
+          "name": "State Game Lands 288"
+        },
+        {
+          "zoneId": "sgl-289",
+          "name": "State Game Lands 289"
+        },
+        {
+          "zoneId": "sgl-29",
+          "name": "State Game Lands 29"
+        },
+        {
+          "zoneId": "sgl-290",
+          "name": "State Game Lands 290"
+        },
+        {
+          "zoneId": "sgl-291",
+          "name": "State Game Lands 291"
+        },
+        {
+          "zoneId": "sgl-292",
+          "name": "State Game Lands 292"
+        },
+        {
+          "zoneId": "sgl-293",
+          "name": "State Game Lands 293"
+        },
+        {
+          "zoneId": "sgl-294",
+          "name": "State Game Lands 294"
+        },
+        {
+          "zoneId": "sgl-295",
+          "name": "State Game Lands 295"
+        },
+        {
+          "zoneId": "sgl-296",
+          "name": "State Game Lands 296"
+        },
+        {
+          "zoneId": "sgl-297",
+          "name": "State Game Lands 297"
+        },
+        {
+          "zoneId": "sgl-298",
+          "name": "State Game Lands 298"
+        },
+        {
+          "zoneId": "sgl-299",
+          "name": "State Game Lands 299"
+        },
+        {
+          "zoneId": "sgl-30",
+          "name": "State Game Lands 30"
+        },
+        {
+          "zoneId": "sgl-300",
+          "name": "State Game Lands 300"
+        },
+        {
+          "zoneId": "sgl-301",
+          "name": "State Game Lands 301"
+        },
+        {
+          "zoneId": "sgl-302",
+          "name": "State Game Lands 302"
+        },
+        {
+          "zoneId": "sgl-303",
+          "name": "State Game Lands 303"
+        },
+        {
+          "zoneId": "sgl-304",
+          "name": "State Game Lands 304"
+        },
+        {
+          "zoneId": "sgl-305",
+          "name": "State Game Lands 305"
+        },
+        {
+          "zoneId": "sgl-306",
+          "name": "State Game Lands 306"
+        },
+        {
+          "zoneId": "sgl-307",
+          "name": "State Game Lands 307"
+        },
+        {
+          "zoneId": "sgl-309",
+          "name": "State Game Lands 309"
+        },
+        {
+          "zoneId": "sgl-31",
+          "name": "State Game Lands 31"
+        },
+        {
+          "zoneId": "sgl-310",
+          "name": "State Game Lands 310"
+        },
+        {
+          "zoneId": "sgl-311",
+          "name": "State Game Lands 311"
+        },
+        {
+          "zoneId": "sgl-312",
+          "name": "State Game Lands 312"
+        },
+        {
+          "zoneId": "sgl-313",
+          "name": "State Game Lands 313"
+        },
+        {
+          "zoneId": "sgl-314",
+          "name": "State Game Lands 314"
+        },
+        {
+          "zoneId": "sgl-315",
+          "name": "State Game Lands 315"
+        },
+        {
+          "zoneId": "sgl-316",
+          "name": "State Game Lands 316"
+        },
+        {
+          "zoneId": "sgl-317",
+          "name": "State Game Lands 317"
+        },
+        {
+          "zoneId": "sgl-318",
+          "name": "State Game Lands 318"
+        },
+        {
+          "zoneId": "sgl-319",
+          "name": "State Game Lands 319"
+        },
+        {
+          "zoneId": "sgl-320",
+          "name": "State Game Lands 320"
+        },
+        {
+          "zoneId": "sgl-321",
+          "name": "State Game Lands 321"
+        },
+        {
+          "zoneId": "sgl-322",
+          "name": "State Game Lands 322"
+        },
+        {
+          "zoneId": "sgl-323",
+          "name": "State Game Lands 323"
+        },
+        {
+          "zoneId": "sgl-324",
+          "name": "State Game Lands 324"
+        },
+        {
+          "zoneId": "sgl-325",
+          "name": "State Game Lands 325"
+        },
+        {
+          "zoneId": "sgl-326",
+          "name": "State Game Lands 326"
+        },
+        {
+          "zoneId": "sgl-327",
+          "name": "State Game Lands 327"
+        },
+        {
+          "zoneId": "sgl-328",
+          "name": "State Game Lands 328"
+        },
+        {
+          "zoneId": "sgl-329",
+          "name": "State Game Lands 329"
+        },
+        {
+          "zoneId": "sgl-33",
+          "name": "State Game Lands 33"
+        },
+        {
+          "zoneId": "sgl-330",
+          "name": "State Game Lands 330"
+        },
+        {
+          "zoneId": "sgl-331",
+          "name": "State Game Lands 331"
+        },
+        {
+          "zoneId": "sgl-332",
+          "name": "State Game Lands 332"
+        },
+        {
+          "zoneId": "sgl-333",
+          "name": "State Game Lands 333"
+        },
+        {
+          "zoneId": "sgl-334",
+          "name": "State Game Lands 334"
+        },
+        {
+          "zoneId": "sgl-335",
+          "name": "State Game Lands 335"
+        },
+        {
+          "zoneId": "sgl-336",
+          "name": "State Game Lands 336"
+        },
+        {
+          "zoneId": "sgl-337",
+          "name": "State Game Lands 337"
+        },
+        {
+          "zoneId": "sgl-338",
+          "name": "State Game Lands 338"
+        },
+        {
+          "zoneId": "sgl-339",
+          "name": "State Game Lands 339"
+        },
+        {
+          "zoneId": "sgl-34",
+          "name": "State Game Lands 34"
+        },
+        {
+          "zoneId": "sgl-340",
+          "name": "State Game Lands 340"
+        },
+        {
+          "zoneId": "sgl-35",
+          "name": "State Game Lands 35"
+        },
+        {
+          "zoneId": "sgl-36",
+          "name": "State Game Lands 36"
+        },
+        {
+          "zoneId": "sgl-37",
+          "name": "State Game Lands 37"
+        },
+        {
+          "zoneId": "sgl-38",
+          "name": "State Game Lands 38"
+        },
+        {
+          "zoneId": "sgl-39",
+          "name": "State Game Lands 39"
+        },
+        {
+          "zoneId": "sgl-40",
+          "name": "State Game Lands 40"
+        },
+        {
+          "zoneId": "sgl-41",
+          "name": "State Game Lands 41"
+        },
+        {
+          "zoneId": "sgl-42",
+          "name": "State Game Lands 42"
+        },
+        {
+          "zoneId": "sgl-43",
+          "name": "State Game Lands 43"
+        },
+        {
+          "zoneId": "sgl-44",
+          "name": "State Game Lands 44"
+        },
+        {
+          "zoneId": "sgl-45",
+          "name": "State Game Lands 45"
+        },
+        {
+          "zoneId": "sgl-46",
+          "name": "State Game Lands 46 (Middle Creek Wildlife Management Area)"
+        },
+        {
+          "zoneId": "sgl-47",
+          "name": "State Game Lands 47"
+        },
+        {
+          "zoneId": "sgl-48",
+          "name": "State Game Lands 48"
+        },
+        {
+          "zoneId": "sgl-49",
+          "name": "State Game Lands 49"
+        },
+        {
+          "zoneId": "sgl-50",
+          "name": "State Game Lands 50"
+        },
+        {
+          "zoneId": "sgl-51",
+          "name": "State Game Lands 51"
+        },
+        {
+          "zoneId": "sgl-52",
+          "name": "State Game Lands 52"
+        },
+        {
+          "zoneId": "sgl-53",
+          "name": "State Game Lands 53"
+        },
+        {
+          "zoneId": "sgl-54",
+          "name": "State Game Lands 54"
+        },
+        {
+          "zoneId": "sgl-55",
+          "name": "State Game Lands 55"
+        },
+        {
+          "zoneId": "sgl-56",
+          "name": "State Game Lands 56"
+        },
+        {
+          "zoneId": "sgl-57",
+          "name": "State Game Lands 57"
+        },
+        {
+          "zoneId": "sgl-58",
+          "name": "State Game Lands 58"
+        },
+        {
+          "zoneId": "sgl-59",
+          "name": "State Game Lands 59"
+        },
+        {
+          "zoneId": "sgl-60",
+          "name": "State Game Lands 60"
+        },
+        {
+          "zoneId": "sgl-61",
+          "name": "State Game Lands 61"
+        },
+        {
+          "zoneId": "sgl-62",
+          "name": "State Game Lands 62"
+        },
+        {
+          "zoneId": "sgl-63",
+          "name": "State Game Lands 63"
+        },
+        {
+          "zoneId": "sgl-64",
+          "name": "State Game Lands 64"
+        },
+        {
+          "zoneId": "sgl-65",
+          "name": "State Game Lands 65"
+        },
+        {
+          "zoneId": "sgl-66",
+          "name": "State Game Lands 66"
+        },
+        {
+          "zoneId": "sgl-67",
+          "name": "State Game Lands 67"
+        },
+        {
+          "zoneId": "sgl-68",
+          "name": "State Game Lands 68"
+        },
+        {
+          "zoneId": "sgl-69",
+          "name": "State Game Lands 69"
+        },
+        {
+          "zoneId": "sgl-70",
+          "name": "State Game Lands 70"
+        },
+        {
+          "zoneId": "sgl-71",
+          "name": "State Game Lands 71"
+        },
+        {
+          "zoneId": "sgl-72",
+          "name": "State Game Lands 72"
+        },
+        {
+          "zoneId": "sgl-73",
+          "name": "State Game Lands 73"
+        },
+        {
+          "zoneId": "sgl-74",
+          "name": "State Game Lands 74"
+        },
+        {
+          "zoneId": "sgl-75",
+          "name": "State Game Lands 75"
+        },
+        {
+          "zoneId": "sgl-76",
+          "name": "State Game Lands 76"
+        },
+        {
+          "zoneId": "sgl-77",
+          "name": "State Game Lands 77"
+        },
+        {
+          "zoneId": "sgl-78",
+          "name": "State Game Lands 78"
+        },
+        {
+          "zoneId": "sgl-79",
+          "name": "State Game Lands 79"
+        },
+        {
+          "zoneId": "sgl-80",
+          "name": "State Game Lands 80"
+        },
+        {
+          "zoneId": "sgl-81",
+          "name": "State Game Lands 81"
+        },
+        {
+          "zoneId": "sgl-82",
+          "name": "State Game Lands 82"
+        },
+        {
+          "zoneId": "sgl-83",
+          "name": "State Game Lands 83"
+        },
+        {
+          "zoneId": "sgl-84",
+          "name": "State Game Lands 84"
+        },
+        {
+          "zoneId": "sgl-85",
+          "name": "State Game Lands 85"
+        },
+        {
+          "zoneId": "sgl-86",
+          "name": "State Game Lands 86"
+        },
+        {
+          "zoneId": "sgl-87",
+          "name": "State Game Lands 87"
+        },
+        {
+          "zoneId": "sgl-88",
+          "name": "State Game Lands 88"
+        },
+        {
+          "zoneId": "sgl-89",
+          "name": "State Game Lands 89"
+        },
+        {
+          "zoneId": "sgl-90",
+          "name": "State Game Lands 90"
+        },
+        {
+          "zoneId": "sgl-91",
+          "name": "State Game Lands 91"
+        },
+        {
+          "zoneId": "sgl-92",
+          "name": "State Game Lands 92"
+        },
+        {
+          "zoneId": "sgl-93",
+          "name": "State Game Lands 93"
+        },
+        {
+          "zoneId": "sgl-94",
+          "name": "State Game Lands 94"
+        },
+        {
+          "zoneId": "sgl-95",
+          "name": "State Game Lands 95"
+        },
+        {
+          "zoneId": "sgl-96",
+          "name": "State Game Lands 96"
+        },
+        {
+          "zoneId": "sgl-97",
+          "name": "State Game Lands 97"
+        },
+        {
+          "zoneId": "sgl-98",
+          "name": "State Game Lands 98"
+        },
+        {
+          "zoneId": "sgl-99",
+          "name": "State Game Lands 99"
+        }
+      ]
+    },
+    {
+      "layer": "elk-zones",
+      "nameZh": "马鹿狩猎区（2026 年起的新分区 300-310：抽签马鹿许可按区发放）",
+      "file": "elk-zones.geojson",
+      "source": {
+        "label": "Pennsylvania Game Commission ArcGIS, \"PGC Hunting Boundaries\" layer 301 \"PGC Elk Hunt Zones\" (2026 zones, ehz_id_year EHZ-300-2026 ... EHZ-310-2026, active from 2026-07-01)",
+        "url": "https://services1.arcgis.com/k8yxvICm95iIFicb/arcgis/rest/services/PGC_Hunting_Boundaries/FeatureServer/301",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Pennsylvania Game Commission, Elk Hunt Zone descriptions 2026 (zones 300-310 with acres)",
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/hunting/documents/elk%20hunt%20zone%20descriptions%202026.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Pennsylvania Game Commission, 2026 Elk Hunt Zones legal descriptions",
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/wildlife/wildlifespecies/elk/documents/2026_elk_hunt_zones_legal_descriptions.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Pennsylvania Game Commission, Elk Hunting",
+          "url": "https://www.pa.gov/agencies/pgc/huntingandtrapping/get-started-hunting/elk-hunting",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "300",
+          "name": "Elk Hunt Zone 300 (closed to elk hunting: Benezette and the Elk Country Visitor Center)"
+        },
+        {
+          "zoneId": "301",
+          "name": "Elk Hunt Zone 301"
+        },
+        {
+          "zoneId": "302",
+          "name": "Elk Hunt Zone 302"
+        },
+        {
+          "zoneId": "303",
+          "name": "Elk Hunt Zone 303"
+        },
+        {
+          "zoneId": "304",
+          "name": "Elk Hunt Zone 304"
+        },
+        {
+          "zoneId": "305",
+          "name": "Elk Hunt Zone 305"
+        },
+        {
+          "zoneId": "306",
+          "name": "Elk Hunt Zone 306"
+        },
+        {
+          "zoneId": "307",
+          "name": "Elk Hunt Zone 307"
+        },
+        {
+          "zoneId": "308",
+          "name": "Elk Hunt Zone 308"
+        },
+        {
+          "zoneId": "309",
+          "name": "Elk Hunt Zone 309"
+        },
+        {
+          "zoneId": "310",
+          "name": "Elk Hunt Zone 310 (no elk licenses allocated)"
+        }
+      ]
+    },
+    {
+      "layer": "cwd-areas",
+      "nameZh": "CWD（慢性消耗病）：已检出 CWD 的 WMU，以及禁止投喂鹿的区域",
+      "file": "cwd-areas.geojson",
+      "source": {
+        "label": "Pennsylvania Game Commission, \"Chronic Wasting Disease (CWD) Information Web Map\" (layer \"CWD Prohibited Feeding Area\": the municipalities of the feeding-ban executive order; \"Wildlife Management Units\" with cwd_detection_status)",
+        "url": "https://www.arcgis.com/home/item.html?id=8b9f644d0aa8493197ff988c8ea27878",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Pennsylvania Game Commission, 2026-27 Pennsylvania Hunting & Trapping Digest, \"Chronic Wasting Disease\" (printed pages 30-31: \"The Game Commission is now using Wildlife Management Units to manage CWD instead of unique disease management areas\"; map \"Where has CWD been detected?\")",
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/pa%20game%20hunttrap%20digest%2026-27.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Pennsylvania Game Commission, Chronic Wasting Disease page (CWD interactive map, executive order on prohibited feeding areas)",
+          "url": "https://www.pa.gov/agencies/pgc/wildlife/wildlife-health/wildlife-diseases/chronic-wasting-disease",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Pennsylvania Game Commission ArcGIS, \"PGC Boundaries\" layer 301 \"PGC Wildlife Management Units\" (records with wmu_status = Active; field wmu_id)",
+          "url": "https://services1.arcgis.com/k8yxvICm95iIFicb/arcgis/rest/services/PGC_Boundaries/FeatureServer/301",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Pennsylvania Game Commission ArcGIS, \"PA Civic Boundaries\" layer 300 \"PA Municipality\" (the municipalities of the CWD prohibited feeding area)",
+          "url": "https://services1.arcgis.com/k8yxvICm95iIFicb/arcgis/rest/services/PA_Civic_Boundaries/FeatureServer/300",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "cwd-detected-wmus",
+          "name": "WMUs where CWD has been detected in wild deer (2C, 2D, 2E, 2F, 4A, 4B, 4C, 4D, 4E, 5A, 5B)"
+        },
+        {
+          "zoneId": "prohibited-feeding-area",
+          "name": "CWD prohibited deer feeding area (executive order; Adams, Bedford, Blair, Cumberland, Dauphin, Franklin, Fulton, Huntingdon, Juniata, Mifflin, Perry, Snyder and York counties and parts of Cambria, Clearfield, Indiana, Jefferson and Somerset counties)"
+        }
+      ]
+    },
+    {
+      "layer": "duck-zones",
+      "nameZh": "野鸭分区（Lake Erie、Northwest、North、South 四区）",
+      "file": "duck-zones.geojson",
+      "source": {
+        "label": "Pennsylvania Game Commission ArcGIS, \"PGC Hunting Boundaries\" layer 304 \"PGC Duck Zones\"",
+        "url": "https://services1.arcgis.com/k8yxvICm95iIFicb/arcgis/rest/services/PGC_Hunting_Boundaries/FeatureServer/304",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Pennsylvania Game Commission, 2026-27 Pennsylvania Hunting & Trapping Digest, \"Ducks, Mergansers & Coots\" (printed page 42: \"Duck Zone Boundaries\")",
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/pa%20game%20hunttrap%20digest%2026-27.pdf",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "lake-erie",
+          "name": "Lake Erie Zone"
+        },
+        {
+          "zoneId": "north",
+          "name": "North Zone"
+        },
+        {
+          "zoneId": "northwest",
+          "name": "Northwest Zone"
+        },
+        {
+          "zoneId": "south",
+          "name": "South Zone"
+        }
+      ]
+    },
+    {
+      "layer": "goose-zones",
+      "nameZh": "加拿大雁分区（Atlantic Population 区和 Resident Population 区）",
+      "file": "goose-zones.geojson",
+      "source": {
+        "label": "Pennsylvania Game Commission ArcGIS, \"PGC Hunting Boundaries\" layer 305 \"PGC Goose Zones\" (AP, RP and the former SJBP zone)",
+        "url": "https://services1.arcgis.com/k8yxvICm95iIFicb/arcgis/rest/services/PGC_Hunting_Boundaries/FeatureServer/305",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Pennsylvania Game Commission, 2026-27 Pennsylvania Hunting & Trapping Digest, \"Canada Geese\" (printed page 43: \"Goose Zone Boundaries\"; the Southern James Bay Population Zone \"has been dissolved and its area incorporated into the resident population zone\"; September season exceptions 1 and 2)",
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/pa%20game%20hunttrap%20digest%2026-27.pdf",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "atlantic-population-zone",
+          "name": "Atlantic Population Zone"
+        },
+        {
+          "zoneId": "resident-population-zone",
+          "name": "Resident Population Zone (includes the former Southern James Bay Population Zone)"
+        }
+      ]
+    },
+    {
+      "layer": "controlled-goose-areas",
+      "nameZh": "九月加拿大雁例外区（Lancaster / Lebanon 两县交界一带：日限 1 只，Middle Creek 关闭）",
+      "file": "controlled-goose-areas.geojson",
+      "source": {
+        "label": "Pennsylvania Game Commission ArcGIS, \"PGC Hunting Boundaries\" layer 306 \"PGC Controlled Goose Areas\"",
+        "url": "https://services1.arcgis.com/k8yxvICm95iIFicb/arcgis/rest/services/PGC_Hunting_Boundaries/FeatureServer/306",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Pennsylvania Game Commission, 2026-27 Pennsylvania Hunting & Trapping Digest, \"Canada Geese\" (printed page 43: \"Goose Zone Boundaries\"; the Southern James Bay Population Zone \"has been dissolved and its area incorporated into the resident population zone\"; September season exceptions 1 and 2)",
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/pa%20game%20hunttrap%20digest%2026-27.pdf",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "lancaster-lebanon",
+          "name": "September Canada goose exception area 2: Lancaster and Lebanon counties north of the Pennsylvania Turnpike (I-76), east of SR 501, south of SR 419, west of the Berks County line and SR 1053 (daily limit 1; closed on SGL 46, Middle Creek WMA)"
+        }
+      ]
+    },
+    {
+      "layer": "special-regulation-areas",
+      "nameZh": "特别规定区 Special Regulations Areas（Allegheny 县和东南五县：枪械、弹药和诱饵规定不同）",
+      "file": "special-regulation-areas.geojson",
+      "source": {
+        "label": "Pennsylvania Game Commission ArcGIS, \"PGC Hunting Boundaries\" layer 300 \"PGC Special Regulation Areas\" (the six counties)",
+        "url": "https://services1.arcgis.com/k8yxvICm95iIFicb/arcgis/rest/services/PGC_Hunting_Boundaries/FeatureServer/300",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Pennsylvania Game Commission, 2026-27 Pennsylvania Hunting & Trapping Digest, \"Special Regulations Areas\" (printed page 13: \"In western Pennsylvania, all of Allegheny County. In southeastern Pennsylvania, all of Bucks, Chester, Delaware, Montgomery and Philadelphia counties\")",
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/pa%20game%20hunttrap%20digest%2026-27.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Pennsylvania Game Commission ArcGIS, \"PA Civic Boundaries\" layer 301 \"PA County\" (PennDOT county geometry; field cnty_name_title)",
+          "url": "https://services1.arcgis.com/k8yxvICm95iIFicb/arcgis/rest/services/PA_Civic_Boundaries/FeatureServer/301",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "allegheny-county",
+          "name": "Special Regulations Area: Allegheny County (western Pennsylvania)"
+        },
+        {
+          "zoneId": "southeast",
+          "name": "Southeast Special Regulations Area: Bucks, Chester, Delaware, Montgomery and Philadelphia counties"
+        }
+      ]
+    },
+    {
+      "layer": "wma-hunt-areas",
+      "nameZh": "Middle Creek 和 Pymatuning 野生动物管理区内的抽签狩猎区、繁殖区和公共游憩区",
+      "file": "wma-hunt-areas.geojson",
+      "source": {
+        "label": "Pennsylvania Game Commission ArcGIS, \"PGC Hunting Boundaries\" layer 308 \"PGC Special Wildlife Management Areas\" (Middle Creek and Pymatuning area types and zones)",
+        "url": "https://services1.arcgis.com/k8yxvICm95iIFicb/arcgis/rest/services/PGC_Hunting_Boundaries/FeatureServer/308",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Pennsylvania Game Commission, Special & Mentored Hunt Applications (Middle Creek and Pymatuning special hunts, 2026-27 dates)",
+          "url": "https://www.pa.gov/agencies/pgc/huntingandtrapping/licenses-and-permits/special-hunt-applications",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Pennsylvania Game Commission, 2026-27 Pennsylvania Hunting & Trapping Digest, \"Special Hunts\" (printed page 45: drawings for special hunts at Pymatuning and Middle Creek)",
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/pa%20game%20hunttrap%20digest%2026-27.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Pennsylvania Game Commission, Pymatuning Deer Hunt Zones map (zones 1-7)",
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/licensesandpermits/pymatuning%20deer%20hunt%20zones.pdf",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "middle-creek-controlled-area",
+          "name": "Middle Creek WMA (SGL 46) Controlled Area (permit only: drawn waterfowl blinds, dove, archery and flintlock deer hunts; Hunt Zones 1-5 and the restricted controlled area)"
+        },
+        {
+          "zoneId": "middle-creek-hunt-zone-1",
+          "name": "Middle Creek WMA (SGL 46) Controlled Area, Hunt Zone 1"
+        },
+        {
+          "zoneId": "middle-creek-hunt-zone-2",
+          "name": "Middle Creek WMA (SGL 46) Controlled Area, Hunt Zone 2"
+        },
+        {
+          "zoneId": "middle-creek-hunt-zone-3",
+          "name": "Middle Creek WMA (SGL 46) Controlled Area, Hunt Zone 3"
+        },
+        {
+          "zoneId": "middle-creek-hunt-zone-4",
+          "name": "Middle Creek WMA (SGL 46) Controlled Area, Hunt Zone 4"
+        },
+        {
+          "zoneId": "middle-creek-hunt-zone-5",
+          "name": "Middle Creek WMA (SGL 46) Controlled Area, Hunt Zone 5"
+        },
+        {
+          "zoneId": "middle-creek-propagation-area",
+          "name": "Middle Creek WMA (SGL 46) Propagation Area (closed to all entry except the one-day January flintlock / archery deer hunt; includes the lake)"
+        },
+        {
+          "zoneId": "middle-creek-public-recreation-areas",
+          "name": "Middle Creek WMA (SGL 46) Public Recreation Areas (waterfowl hunting prohibited; other hunting permitted, dogs on a leash)"
+        },
+        {
+          "zoneId": "pymatuning-area-j",
+          "name": "Pymatuning WMA (SGL 214) Controlled Area J (controlled duck hunting; Controlled Deer Hunt Zone 7)"
+        },
+        {
+          "zoneId": "pymatuning-area-l",
+          "name": "Pymatuning WMA (SGL 214) Controlled Area L (controlled duck hunting; Controlled Deer Hunt Zone 6)"
+        },
+        {
+          "zoneId": "pymatuning-controlled-goose-area",
+          "name": "Pymatuning WMA (SGL 214) Controlled Goose Area (drawn goose blinds)"
+        },
+        {
+          "zoneId": "pymatuning-deer-hunt-zone-1",
+          "name": "Pymatuning WMA (SGL 214) Deer Hunt Zone 1"
+        },
+        {
+          "zoneId": "pymatuning-deer-hunt-zone-2",
+          "name": "Pymatuning WMA (SGL 214) Deer Hunt Zone 2"
+        },
+        {
+          "zoneId": "pymatuning-deer-hunt-zone-3",
+          "name": "Pymatuning WMA (SGL 214) Deer Hunt Zone 3"
+        },
+        {
+          "zoneId": "pymatuning-deer-hunt-zone-4",
+          "name": "Pymatuning WMA (SGL 214) Deer Hunt Zone 4"
+        },
+        {
+          "zoneId": "pymatuning-deer-hunt-zone-5",
+          "name": "Pymatuning WMA (SGL 214) Deer Hunt Zone 5"
+        },
+        {
+          "zoneId": "pymatuning-propagation-area",
+          "name": "Pymatuning WMA (SGL 214) Propagation Area (closed to public access year-round)"
+        }
+      ]
+    },
+    {
+      "layer": "pheasant-release-areas",
+      "nameZh": "州狩猎地以外的公共雉鸡投放地点（州立公园、陆军工程兵团水库等）",
+      "file": "pheasant-release-areas.geojson",
+      "source": {
+        "label": "Pennsylvania Game Commission ArcGIS, \"PGC Hunting Boundaries\" layer 303 \"PGC Public Pheasant Release Locations\"",
+        "url": "https://services1.arcgis.com/k8yxvICm95iIFicb/arcgis/rest/services/PGC_Hunting_Boundaries/FeatureServer/303",
+        "accessed": "2026-12-20"
+      },
+      "sources": [],
+      "zones": [
+        {
+          "zoneId": "allegheny-national-forest",
+          "name": "Allegheny National Forest"
+        },
+        {
+          "zoneId": "beltzville-state-park",
+          "name": "Beltzville State Park"
+        },
+        {
+          "zoneId": "blue-marsh-lake",
+          "name": "Blue Marsh Lake"
+        },
+        {
+          "zoneId": "buchanan-state-forest",
+          "name": "Buchanan State Forest"
+        },
+        {
+          "zoneId": "canoe-creek-state-park",
+          "name": "Canoe Creek State Park"
+        },
+        {
+          "zoneId": "chiques-park",
+          "name": "Chiques Park"
+        },
+        {
+          "zoneId": "codorus-state-park",
+          "name": "Codorus State Park"
+        },
+        {
+          "zoneId": "conemaugh-river-lake",
+          "name": "Conemaugh River Lake"
+        },
+        {
+          "zoneId": "cross-creek-park",
+          "name": "Cross Creek Park"
+        },
+        {
+          "zoneId": "delaware-water-gap-nra",
+          "name": "Delaware Water Gap NRA"
+        },
+        {
+          "zoneId": "dry-dam",
+          "name": "Dry Dam"
+        },
+        {
+          "zoneId": "erie-bluffs-state-park",
+          "name": "Erie Bluffs State Park"
+        },
+        {
+          "zoneId": "faylor-lake",
+          "name": "Faylor Lake"
+        },
+        {
+          "zoneId": "frances-slocum-state-park",
+          "name": "Frances Slocum State Park"
+        },
+        {
+          "zoneId": "francis-e-walter-res",
+          "name": "Francis E. Walter Res."
+        },
+        {
+          "zoneId": "indian-rock-dam-and-reservoir",
+          "name": "Indian Rock Dam and Reservoir"
+        },
+        {
+          "zoneId": "lackawanna-state-park",
+          "name": "Lackawanna State Park"
+        },
+        {
+          "zoneId": "limestone-run",
+          "name": "Limestone Run"
+        },
+        {
+          "zoneId": "little-buffalo-state-park",
+          "name": "Little Buffalo State Park"
+        },
+        {
+          "zoneId": "loyalhanna-lake",
+          "name": "Loyalhanna Lake"
+        },
+        {
+          "zoneId": "mahoning-creek-lake",
+          "name": "Mahoning Creek Lake"
+        },
+        {
+          "zoneId": "marsh-creek-state-park",
+          "name": "Marsh Creek State Park"
+        },
+        {
+          "zoneId": "maurice-k-goddard-state-park",
+          "name": "Maurice K. Goddard State Park"
+        },
+        {
+          "zoneId": "moraine-state-park",
+          "name": "Moraine State Park"
+        },
+        {
+          "zoneId": "mount-pisgah-state-park",
+          "name": "Mount Pisgah State Park"
+        },
+        {
+          "zoneId": "muddy-run",
+          "name": "Muddy Run"
+        },
+        {
+          "zoneId": "nescopeck-state-park",
+          "name": "Nescopeck State Park"
+        },
+        {
+          "zoneId": "nockamixon-state-park",
+          "name": "Nockamixon State Park"
+        },
+        {
+          "zoneId": "ohiopyle-state-park",
+          "name": "Ohiopyle State Park"
+        },
+        {
+          "zoneId": "ontelaunee-reading-watershed",
+          "name": "Ontelaunee-Reading Watershed"
+        },
+        {
+          "zoneId": "oswayo-fish-hatchery",
+          "name": "Oswayo Fish Hatchery"
+        },
+        {
+          "zoneId": "prince-gallitzin-state-park",
+          "name": "Prince Gallitzin State Park"
+        },
+        {
+          "zoneId": "prompton-army-corp",
+          "name": "Prompton Army Corp"
+        },
+        {
+          "zoneId": "psu-toftrees",
+          "name": "PSU Toftrees"
+        },
+        {
+          "zoneId": "raccoon-creek-state-park",
+          "name": "Raccoon Creek State Park"
+        },
+        {
+          "zoneId": "raystown-lake",
+          "name": "Raystown Lake"
+        },
+        {
+          "zoneId": "reading-anthracite-swatara",
+          "name": "Reading Anthracite, Swatara"
+        },
+        {
+          "zoneId": "ricketts-glen-state-park",
+          "name": "Ricketts Glen State Park"
+        },
+        {
+          "zoneId": "robert-g-struble-lake",
+          "name": "Robert G. Struble Lake"
+        },
+        {
+          "zoneId": "safe-harbor-park",
+          "name": "Safe Harbor Park"
+        },
+        {
+          "zoneId": "salt-spring-state-park",
+          "name": "Salt Spring State Park"
+        },
+        {
+          "zoneId": "shawnee-state-park",
+          "name": "Shawnee State Park"
+        },
+        {
+          "zoneId": "shenango-river-lake",
+          "name": "Shenango River Lake"
+        },
+        {
+          "zoneId": "speedwell-forge-cty-park",
+          "name": "Speedwell Forge Cty Park"
+        },
+        {
+          "zoneId": "tioga-hammond-lakes",
+          "name": "Tioga-Hammond Lakes"
+        },
+        {
+          "zoneId": "tionesta-lake",
+          "name": "Tionesta Lake"
+        },
+        {
+          "zoneId": "two-mile-run-cty-park",
+          "name": "Two Mile Run Cty Park"
+        },
+        {
+          "zoneId": "walker-lake",
+          "name": "Walker Lake"
+        },
+        {
+          "zoneId": "woodcock-creek-lake",
+          "name": "Woodcock Creek Lake"
+        },
+        {
+          "zoneId": "yellow-creek-state-park",
+          "name": "Yellow Creek State Park"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "wma-hunt-areas",
+      "nameZh": "Middle Creek 和 Pymatuning 没有单独边界的抽签狩猎区",
+      "source": {
+        "label": "Pennsylvania Game Commission, Special & Mentored Hunt Applications (Middle Creek and Pymatuning special hunts, 2026-27 dates)",
+        "url": "https://www.pa.gov/agencies/pgc/huntingandtrapping/licenses-and-permits/special-hunt-applications",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Pennsylvania Game Commission ArcGIS, \"PGC Hunting Boundaries\" layer 308 \"PGC Special Wildlife Management Areas\" (Middle Creek and Pymatuning area types and zones)",
+          "url": "https://services1.arcgis.com/k8yxvICm95iIFicb/arcgis/rest/services/PGC_Hunting_Boundaries/FeatureServer/308",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Pennsylvania Game Commission, Pymatuning Deer Hunt Zones map (zones 1-7)",
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/licensesandpermits/pymatuning%20deer%20hunt%20zones.pdf",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "pymatuning-deer-hunt-zone-6",
+          "reason": "Pymatuning Controlled Deer Hunt \"Zone 6\" and \"Zone 7\" have no polygons of that name (PGC's layer has Deer Hunt Zones 1-5); they are drawn as the controlled Areas L and J (see the Pymatuning table): use `pymatuning-area-l` for Zone 6 and `pymatuning-area-j` for Zone 7."
+        },
+        {
+          "zoneId": "middle-creek-flintlock-zones-a-b-c",
+          "reason": "Middle Creek January Flintlock/Archery Deer Hunt \"Zone A\", \"Zone B\" and \"Zone C\" (PGC map: 238, 281 and 108 acres, inside the area otherwise closed to entry); no polygons in the PGC layers; use `middle-creek-propagation-area` (they lie in and beside it) or `state-game-lands` [\"sgl-46\"]."
+        }
+      ]
+    },
+    {
+      "layer": "wma-hunt-areas",
+      "nameZh": "掩体位置、停车区、其他繁殖区 / 水禽保护区和州立公园抽签狩猎",
+      "source": {
+        "label": "Pennsylvania Game Commission, 2026-27 Pennsylvania Hunting & Trapping Digest, \"Special Hunts\" (printed page 45: drawings for special hunts at Pymatuning and Middle Creek)",
+        "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/pa%20game%20hunttrap%20digest%2026-27.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Pennsylvania Game Commission ArcGIS, \"PGC Hunting Boundaries\" layer 308 \"PGC Special Wildlife Management Areas\" (Middle Creek and Pymatuning area types and zones)",
+          "url": "https://services1.arcgis.com/k8yxvICm95iIFicb/arcgis/rest/services/PGC_Hunting_Boundaries/FeatureServer/308",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: Middle Creek and Pymatuning goose / duck blind sites and parking areas, the Middle Creek and Pymatuning \"Open public hunting and trapping areas\" (= the rest of SGL 46 / SGL 214: use `state-game-lands`), Poquessing Creek (SGL 339, permit-only archery: use [\"sgl-339\"]), the 30 other PGC propagation areas / waterfowl refuges on game lands and cooperator lands, and the Ridley Creek / Tyler state park controlled hunts (use `counties` [\"delaware\"] / [\"bucks\"])."
+        }
+      ]
+    },
+    {
+      "layer": "state-game-lands",
+      "nameZh": "PGC 总部地块、DMAP 单元、管理鸽场和靶场",
+      "source": {
+        "label": "Pennsylvania Game Commission, 2026-27 Pennsylvania Hunting & Trapping Digest, \"State Game Lands Regulations\" (printed page 12)",
+        "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/pa%20game%20hunttrap%20digest%2026-27.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Pennsylvania Game Commission ArcGIS, \"State Game Lands Boundaries\" layer 300 (field sgl)",
+          "url": "https://services1.arcgis.com/k8yxvICm95iIFicb/arcgis/rest/services/State_Game_Lands_Boundaries/FeatureServer/300",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: the seven PGC regional / Harrisburg headquarters tracts in the State Game Lands layer (numbers 1101-1701) are not game lands and are not drawn; State Game Lands DMAP units, managed dove fields, shooting ranges and roads are not drawn (use the game land id, e.g. managed dove fields on SGL 82 = [\"sgl-82\"])."
+        }
+      ]
+    },
+    {
+      "layer": "cwd-areas",
+      "nameZh": "CWD 疾病管理区 DMA（2026-27 起取消，改按 WMU 管理）",
+      "source": {
+        "label": "Pennsylvania Game Commission, 2026-27 Pennsylvania Hunting & Trapping Digest, \"Chronic Wasting Disease\" (printed pages 30-31: \"The Game Commission is now using Wildlife Management Units to manage CWD instead of unique disease management areas\"; map \"Where has CWD been detected?\")",
+        "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/pa%20game%20hunttrap%20digest%2026-27.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Pennsylvania Game Commission ArcGIS, \"CWD\" layer 300 \"CWD Disease Management Areas\" (DMA 1-10; every record inactive, the last ones ended 2026-06-30)",
+          "url": "https://services1.arcgis.com/k8yxvICm95iIFicb/arcgis/rest/services/CWD/FeatureServer/300",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "disease-management-areas",
+          "reason": "CWD Disease Management Areas (DMA 1-10): **retired** - every DMA record in PGC's CWD layer ended 2026-06-30 and the 2026-27 digest says \"The Game Commission is now using Wildlife Management Units to manage CWD instead of unique disease management areas\". Not drawn; use `cwd-areas` [\"cwd-detected-wmus\"] or `wmus` [2c, 2d, 2e, 2f, 4a, 4b, 4c, 4d, 4e, 5a, 5b]."
+        }
+      ]
+    },
+    {
+      "layer": "goose-zones",
+      "nameZh": "Southern James Bay Population 区（2026-27 并入 Resident Population 区）",
+      "source": {
+        "label": "Pennsylvania Game Commission, 2026-27 Pennsylvania Hunting & Trapping Digest, \"Canada Geese\" (printed page 43: \"Goose Zone Boundaries\"; the Southern James Bay Population Zone \"has been dissolved and its area incorporated into the resident population zone\"; September season exceptions 1 and 2)",
+        "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/pa%20game%20hunttrap%20digest%2026-27.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Pennsylvania Game Commission ArcGIS, \"PGC Hunting Boundaries\" layer 305 \"PGC Goose Zones\" (AP, RP and the former SJBP zone)",
+          "url": "https://services1.arcgis.com/k8yxvICm95iIFicb/arcgis/rest/services/PGC_Hunting_Boundaries/FeatureServer/305",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "southern-james-bay-population-zone",
+          "reason": "Southern James Bay Population (SJBP) Zone: dissolved for 2026-27 (\"This zone has been dissolved and its area incorporated into the resident population zone\"); its area is part of `resident-population-zone`."
+        }
+      ]
+    },
+    {
+      "layer": "controlled-goose-areas",
+      "nameZh": "九月加拿大雁例外区 1（西 Crawford / 西北 Mercer：PGC 的 GIS 边界与 2026-27 规定不符）",
+      "source": {
+        "label": "Pennsylvania Game Commission, 2026-27 Pennsylvania Hunting & Trapping Digest, \"Canada Geese\" (printed page 43: \"Goose Zone Boundaries\"; the Southern James Bay Population Zone \"has been dissolved and its area incorporated into the resident population zone\"; September season exceptions 1 and 2)",
+        "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/pa%20game%20hunttrap%20digest%2026-27.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Pennsylvania Game Commission ArcGIS, \"PGC Hunting Boundaries\" layer 306 \"PGC Controlled Goose Areas\"",
+          "url": "https://services1.arcgis.com/k8yxvICm95iIFicb/arcgis/rest/services/PGC_Hunting_Boundaries/FeatureServer/306",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "western-crawford-mercer",
+          "reason": "(id withdrawn from the first v0 list) September Canada goose exception area 1 / the regular-season \"western Crawford County & northwestern Mercer County\" limits: \"In the area south of SR 198 from the Ohio state line to intersection of I-79, west of I-79 to SR 358, north of SR 358 to the Ohio state line\". PGC's only GIS polygon for it (\"Western CrawfordCnty\", 474 km2, Crawford County only, ending about 8 km west of I-79, with a former rule text \"Season Sept.1-16 ... possession limit 13\") does not match the 2026-27 text, and TIGER/Line has no complete SR 198 / SR 358 line to cut it; use `counties` [\"crawford\", \"mercer\"] or no zoneIds."
+        }
+      ]
+    },
+    {
+      "layer": "counties",
+      "nameZh": "Allegheny 国家森林（狩猎规定与其他土地相同）",
+      "source": {
+        "label": "Pennsylvania Game Commission, 2026-27 Pennsylvania Hunting & Trapping Digest, Wildlife Management Units (WMU map and seasons by WMU)",
+        "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/pa%20game%20hunttrap%20digest%2026-27.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Pennsylvania Game Commission ArcGIS, \"ANF Boundary\" (Allegheny National Forest)",
+          "url": "https://services1.arcgis.com/k8yxvICm95iIFicb/arcgis/rest/services/ANF_Boundary/FeatureServer/1",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "allegheny-national-forest",
+          "reason": "Allegheny National Forest: no PGC hunting rule in the 2026-27 digest differs on national forest land (ANF is open under the statewide / WMU rules); not drawn as a layer (PGC has an \"ANF Boundary\" service). Use `wmus` (ANF lies in WMUs 1B, 2F, 3A) or `counties` (Elk, Forest, McKean, Warren)."
+        }
+      ]
+    },
+    {
+      "layer": "counties",
+      "nameZh": "镇区（township / borough）和私人土地项目",
+      "source": {
+        "label": "Pennsylvania Game Commission, 2026-27 Pennsylvania Hunting & Trapping Digest, \"State Game Lands Regulations\" (printed page 12)",
+        "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/law/pa%20game%20hunttrap%20digest%2026-27.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Pennsylvania Game Commission ArcGIS, \"PA Civic Boundaries\" layer 301 \"PA County\" (PennDOT county geometry; field cnty_name_title)",
+          "url": "https://services1.arcgis.com/k8yxvICm95iIFicb/arcgis/rest/services/PA_Civic_Boundaries/FeatureServer/301",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: municipalities (townships, boroughs, cities) are not drawn except inside the CWD prohibited feeding area; Cooperative Wildlife Management Areas, Hunter Access properties, DMAP / Ag Tag properties and other private land programs are not drawn (private land; out of scope)."
+        }
+      ]
+    }
+  ]
+}
