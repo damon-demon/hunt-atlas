@@ -1,0 +1,846 @@
+[
+  {
+    "speciesId": "ducks",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "野鸭（含秋沙鸭）2026-27 季：North Zone（95 号州际以北）10 月 10–17 日、11 月 7–11 日、11 月 14 日–2027 年 1 月 9 日；South Zone 10 月 10–12 日、11 月 11 日、11 月 14 日–1 月 19 日；**周日全停**。每天 6 只（绿头鸭 4 其中母 2、林鸳鸯 3、黑鸭 2、红头潜鸭 2、针尾鸭 3、帆背潜鸭 2、斑背潜鸭 1–2）。非居民：执照（3 天鸟类执照 $35 或枪猎执照 $91）+ 州候鸟印花 $17（含 HIP）+ 联邦印花 $25。不抽签；康州没有州管水禽掩体抽签。只准无毒弹。",
+    "seasonsZh": "2026–27 年（周日不准打；射猎时间日出前半小时到日落）：\n- **North Zone**：10 月 10–17 日；11 月 7–11 日；11 月 14 日–2027 年 1 月 9 日\n- **South Zone**：10 月 10–12 日；11 月 11 日；11 月 14 日–2027 年 1 月 19 日\n- 青少年水禽猎日 2026 年 10 月 3 日、10 月 31 日（已过）；2027-28 季节还没公布",
+    "bagLimitZh": "- 每天 6 只（持有 18）：绿头鸭 4（最多 2 只母）、林鸳鸯 3、黑鸭 2、红头潜鸭 2、针尾鸭 3、帆背潜鸭 2\n- 斑背潜鸭每天 1 只；北区 11 月 14 日–1 月 9 日、南区 12 月 26 日–1 月 19 日每天 2 只\n- 秋沙鸭算在 6 只里，没有单独限额；海鸭见海鸭条目",
+    "tagFees": [
+      {
+        "nameZh": "康州候鸟保育印花（Connecticut Migratory Bird Conservation Stamp，含 HIP）",
+        "nameEn": "Connecticut Migratory Bird Conservation Stamp (includes HIP)",
+        "residentFee": 17,
+        "nonresidentFee": 17,
+        "noteZh": "**$17**（非居民 12 岁以上同价；居民 12–17 岁 $9），按日历年有效。DEEP：「This stamp has been merged with the $4 HIP permit into a single stamp, which is required for anyone, including junior hunters, hunting waterfowl, rails, snipe, woodcock, and crows.」「The state stamp no longer needs to be signed or carried while hunting.」在代理点（商店、镇书记处）买的，HIP 要打 1-877-337-4868 或上网做完调查才生效。**2027 年 1 月的鸭、雁季要用 2027 年的印花**。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp，16 岁以上）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp (Federal Duck Stamp)",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "**$25**（康州手册印的价格「(Fees: $25 Resident, $25 Non-resident)」，也是联邦价），7 月 1 日–次年 6 月 30 日有效，要用墨水在正面签名；12–15 岁免。打野鸭、海鸭、雁、黑雁要（骨顶、秧鸡、丘鹬、沙锥、短嘴鸦不用）。邮局有卖；「DEEP's online system currently is unable to process Federal Duck Stamp purchases」——可以在别的州的系统买电子印花（E-Stamp）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天鸟类执照（3-Day Out-of-State Bird Hunting License）",
+        "nameEn": "Non-Resident 3-Day Bird Hunting License",
+        "nonresidentFee": 35,
+        "noteZh": "**$35，只卖给非居民**：连续 3 个「privilege days」打候鸟和猎鸟（环颈雉、山齿鹑、石鸡、灰山鹑、披肩榛鸡和野火鸡）。手册：「One of the 3 days for hunters pursuing resident game birds (pheasant, quail, chukar, partridge, ruffed grouse and wild turkey) may include a Sunday if the hunter is hunting only on private land.」「Migratory bird hunting is not allowed on Sundays on any land type.」（DEEP 环颈雉网页还写着旧的「Sundays not included」。）还要按物种另买州候鸟印花和 / 或 Resident Game Bird Conservation Stamp；**不能打鹿、兔、松鼠或毛皮动物，秋季弓猎火鸡也不行**（那要弓猎许可）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "DEEP：Season Dates and Bag Limits（2026-2027 候鸟季节和限额、North / South 区、迁徙加拿大雁分区；2026 年 11 月 13 日更新）",
+        "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/season-dates-and-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DEEP：2026-2027 Connecticut Migratory Bird Hunting Guide（候鸟手册 PDF）",
+        "url": "https://portal.ct.gov/-/media/deep/hunting_trapping/pdf_files/mgbguide2026-2027.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DEEP：State and Federal Stamps and HIP（州候鸟保育印花、HIP、联邦候鸟印花）",
+        "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/state-and-federal-stamps-and-hip",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DEEP：News and Notes（2026-2027 候鸟季新规、$17 印花）",
+        "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/news-and-notes",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DEEP：Hunting and Trapping Licenses（2027 年居民 / 非居民执照、弓猎许可、3 天鸟类执照、印花、鹿许可、猎人教育；2026 年 11 月 30 日更新）",
+        "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/hunting-and-trapping-licenses",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "sea-ducks",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "海鸭和野鸭同季（North / South Zone），算在每天 6 只野鸭里：海鸭每天最多 4 只，其中黑海番鸭等海番鸭最多 3、长尾鸭（手册写 Oldsquaw）3、绒鸭 3（母的最多 1）。「Season for Harlequin Ducks is closed.」长岛海峡沿岸打海鸭注意潮间带建筑 250 英尺的规定。",
+    "seasonsZh": "2026–27 年同野鸭：\n- **North Zone**：10 月 10–17 日；11 月 7–11 日；11 月 14 日–2027 年 1 月 9 日\n- **South Zone**：10 月 10–12 日；11 月 11 日；11 月 14 日–2027 年 1 月 19 日",
+    "bagLimitZh": "- 每天 4 只（算在 6 只野鸭里；持有 12）：海番鸭最多 3、长尾鸭 3、绒鸭 3（母 1）\n- 丑鸭禁猎",
+    "tagFees": [
+      {
+        "nameZh": "康州候鸟保育印花（Connecticut Migratory Bird Conservation Stamp，含 HIP）",
+        "nameEn": "Connecticut Migratory Bird Conservation Stamp (includes HIP)",
+        "residentFee": 17,
+        "nonresidentFee": 17,
+        "noteZh": "**$17**（非居民 12 岁以上同价；居民 12–17 岁 $9），按日历年有效。DEEP：「This stamp has been merged with the $4 HIP permit into a single stamp, which is required for anyone, including junior hunters, hunting waterfowl, rails, snipe, woodcock, and crows.」「The state stamp no longer needs to be signed or carried while hunting.」在代理点（商店、镇书记处）买的，HIP 要打 1-877-337-4868 或上网做完调查才生效。**2027 年 1 月的鸭、雁季要用 2027 年的印花**。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp，16 岁以上）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp (Federal Duck Stamp)",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "**$25**（康州手册印的价格「(Fees: $25 Resident, $25 Non-resident)」，也是联邦价），7 月 1 日–次年 6 月 30 日有效，要用墨水在正面签名；12–15 岁免。打野鸭、海鸭、雁、黑雁要（骨顶、秧鸡、丘鹬、沙锥、短嘴鸦不用）。邮局有卖；「DEEP's online system currently is unable to process Federal Duck Stamp purchases」——可以在别的州的系统买电子印花（E-Stamp）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天鸟类执照（3-Day Out-of-State Bird Hunting License）",
+        "nameEn": "Non-Resident 3-Day Bird Hunting License",
+        "nonresidentFee": 35,
+        "noteZh": "**$35，只卖给非居民**：连续 3 个「privilege days」打候鸟和猎鸟（环颈雉、山齿鹑、石鸡、灰山鹑、披肩榛鸡和野火鸡）。手册：「One of the 3 days for hunters pursuing resident game birds (pheasant, quail, chukar, partridge, ruffed grouse and wild turkey) may include a Sunday if the hunter is hunting only on private land.」「Migratory bird hunting is not allowed on Sundays on any land type.」（DEEP 环颈雉网页还写着旧的「Sundays not included」。）还要按物种另买州候鸟印花和 / 或 Resident Game Bird Conservation Stamp；**不能打鹿、兔、松鼠或毛皮动物，秋季弓猎火鸡也不行**（那要弓猎许可）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "DEEP：Season Dates and Bag Limits（2026-2027 候鸟季节和限额、North / South 区、迁徙加拿大雁分区；2026 年 11 月 13 日更新）",
+        "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/season-dates-and-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DEEP：2026-2027 Connecticut Migratory Bird Hunting Guide（候鸟手册 PDF）",
+        "url": "https://portal.ct.gov/-/media/deep/hunting_trapping/pdf_files/mgbguide2026-2027.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "harlequin-duck",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "康州丑鸭禁猎：候鸟手册「Season for Harlequin Ducks is closed.」（大西洋路线全线关闭）。",
+    "sources": [
+      {
+        "label": "DEEP：Season Dates and Bag Limits（2026-2027 候鸟季节和限额、North / South 区、迁徙加拿大雁分区；2026 年 11 月 13 日更新）",
+        "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/season-dates-and-bag-limits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-coot",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "美洲骨顶和野鸭同季同区，每天 15 只（持有 45）；要州候鸟印花（含 HIP），不用联邦印花；只准无毒弹；周日不准打。",
+    "seasonsZh": "2026–27 年同野鸭：\n- **North Zone**：10 月 10–17 日；11 月 7–11 日；11 月 14 日–2027 年 1 月 9 日\n- **South Zone**：10 月 10–12 日；11 月 11 日；11 月 14 日–2027 年 1 月 19 日",
+    "bagLimitZh": "- 每天 15 只，持有 45",
+    "tagFees": [
+      {
+        "nameZh": "康州候鸟保育印花（Connecticut Migratory Bird Conservation Stamp，含 HIP）",
+        "nameEn": "Connecticut Migratory Bird Conservation Stamp (includes HIP)",
+        "residentFee": 17,
+        "nonresidentFee": 17,
+        "noteZh": "**$17**（非居民 12 岁以上同价；居民 12–17 岁 $9），按日历年有效。DEEP：「This stamp has been merged with the $4 HIP permit into a single stamp, which is required for anyone, including junior hunters, hunting waterfowl, rails, snipe, woodcock, and crows.」「The state stamp no longer needs to be signed or carried while hunting.」在代理点（商店、镇书记处）买的，HIP 要打 1-877-337-4868 或上网做完调查才生效。**2027 年 1 月的鸭、雁季要用 2027 年的印花**。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天鸟类执照（3-Day Out-of-State Bird Hunting License）",
+        "nameEn": "Non-Resident 3-Day Bird Hunting License",
+        "nonresidentFee": 35,
+        "noteZh": "**$35，只卖给非居民**：连续 3 个「privilege days」打候鸟和猎鸟（环颈雉、山齿鹑、石鸡、灰山鹑、披肩榛鸡和野火鸡）。手册：「One of the 3 days for hunters pursuing resident game birds (pheasant, quail, chukar, partridge, ruffed grouse and wild turkey) may include a Sunday if the hunter is hunting only on private land.」「Migratory bird hunting is not allowed on Sundays on any land type.」（DEEP 环颈雉网页还写着旧的「Sundays not included」。）还要按物种另买州候鸟印花和 / 或 Resident Game Bird Conservation Stamp；**不能打鹿、兔、松鼠或毛皮动物，秋季弓猎火鸡也不行**（那要弓猎许可）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "DEEP：Season Dates and Bag Limits（2026-2027 候鸟季节和限额、North / South 区、迁徙加拿大雁分区；2026 年 11 月 13 日更新）",
+        "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/season-dates-and-bag-limits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "geese",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "加拿大雁分 9 月季和三个迁徙雁单元：**AP**（Litchfield 县和 Hartford 县西部，只在北区）、**NAP-H**（东部）、**AFRP**（其余地区），另有南区 Quinnipiac River 以东的 NAP-H 晚季；每个镇属于哪个单元看 DEEP 的按镇表。2026-27：9 月季每天 15 只；AP 每天 3 只（2026 年从 1 只提高）、AP 晚季 12 月 15 日–2 月 13 日 5 只；AFRP 到 2 月 13 日 5 只；NAP-H 2 只。每天限额含白额雁。非居民要执照 + $17 州候鸟印花 + $25 联邦印花；周日不准打。1 月以后的雁季要 2027 年的执照和印花。",
+    "seasonsZh": "2026–27 年（周日不准打）：\n- **9 月季**：北区 9 月 1–30 日、南区 9 月 15–30 日（射猎到日落后半小时，可不装弹塞）\n- **AP 单元**（只在北区）：10 月 10–17 日、11 月 21 日–12 月 14 日；AP 晚季 12 月 15 日–2027 年 2 月 13 日\n- **AFRP 单元**：10 月 10–17 日、11 月 21 日–2027 年 2 月 13 日\n- **NAP-H 单元**：北区 10 月 10–17 日、11 月 10 日–2027 年 1 月 9 日；南区 10 月 10–12 日、11 月 9 日–2027 年 1 月 14 日\n- **NAP-H 晚季**（南区 Quinnipiac River 以东）：2027 年 1 月 15 日–2 月 13 日",
+    "bagLimitZh": "- 9 月季每天 15 只（持有 45）\n- AP 常规每天 3 只（持有 9）；AP 晚季 5 只（15）\n- AFRP 每天 5 只（15）\n- NAP-H 每天 2 只（6）；NAP-H 晚季 5 只（15）",
+    "tagFees": [
+      {
+        "nameZh": "康州候鸟保育印花（Connecticut Migratory Bird Conservation Stamp，含 HIP）",
+        "nameEn": "Connecticut Migratory Bird Conservation Stamp (includes HIP)",
+        "residentFee": 17,
+        "nonresidentFee": 17,
+        "noteZh": "**$17**（非居民 12 岁以上同价；居民 12–17 岁 $9），按日历年有效。DEEP：「This stamp has been merged with the $4 HIP permit into a single stamp, which is required for anyone, including junior hunters, hunting waterfowl, rails, snipe, woodcock, and crows.」「The state stamp no longer needs to be signed or carried while hunting.」在代理点（商店、镇书记处）买的，HIP 要打 1-877-337-4868 或上网做完调查才生效。**2027 年 1 月的鸭、雁季要用 2027 年的印花**。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp，16 岁以上）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp (Federal Duck Stamp)",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "**$25**（康州手册印的价格「(Fees: $25 Resident, $25 Non-resident)」，也是联邦价），7 月 1 日–次年 6 月 30 日有效，要用墨水在正面签名；12–15 岁免。打野鸭、海鸭、雁、黑雁要（骨顶、秧鸡、丘鹬、沙锥、短嘴鸦不用）。邮局有卖；「DEEP's online system currently is unable to process Federal Duck Stamp purchases」——可以在别的州的系统买电子印花（E-Stamp）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天鸟类执照（3-Day Out-of-State Bird Hunting License）",
+        "nameEn": "Non-Resident 3-Day Bird Hunting License",
+        "nonresidentFee": 35,
+        "noteZh": "**$35，只卖给非居民**：连续 3 个「privilege days」打候鸟和猎鸟（环颈雉、山齿鹑、石鸡、灰山鹑、披肩榛鸡和野火鸡）。手册：「One of the 3 days for hunters pursuing resident game birds (pheasant, quail, chukar, partridge, ruffed grouse and wild turkey) may include a Sunday if the hunter is hunting only on private land.」「Migratory bird hunting is not allowed on Sundays on any land type.」（DEEP 环颈雉网页还写着旧的「Sundays not included」。）还要按物种另买州候鸟印花和 / 或 Resident Game Bird Conservation Stamp；**不能打鹿、兔、松鼠或毛皮动物，秋季弓猎火鸡也不行**（那要弓猎许可）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "goose-zones",
+    "sources": [
+      {
+        "label": "DEEP：Season Dates and Bag Limits（2026-2027 候鸟季节和限额、North / South 区、迁徙加拿大雁分区；2026 年 11 月 13 日更新）",
+        "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/season-dates-and-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DEEP：2026-2027 Connecticut Migratory Bird Hunting Guide（候鸟手册 PDF）",
+        "url": "https://portal.ct.gov/-/media/deep/hunting_trapping/pdf_files/mgbguide2026-2027.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DEEP：News and Notes（2026-2027 候鸟季新规、$17 印花）",
+        "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/news-and-notes",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "snow-goose",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "雪雁（含蓝色型）北区和南区都是 2026 年 10 月 1 日–2027 年 1 月 9 日、2 月 16 日–3 月 10 日，每天 25 只、不限持有；要州候鸟印花和联邦印花，周日不准打。康州候鸟手册没有春季保护令季。",
+    "seasonsZh": "2026–27 年：\n- 10 月 1 日–2027 年 1 月 9 日\n- 2027 年 2 月 16 日–3 月 10 日",
+    "bagLimitZh": "- 每天 25 只，不限持有",
+    "tagFees": [
+      {
+        "nameZh": "康州候鸟保育印花（Connecticut Migratory Bird Conservation Stamp，含 HIP）",
+        "nameEn": "Connecticut Migratory Bird Conservation Stamp (includes HIP)",
+        "residentFee": 17,
+        "nonresidentFee": 17,
+        "noteZh": "**$17**（非居民 12 岁以上同价；居民 12–17 岁 $9），按日历年有效。DEEP：「This stamp has been merged with the $4 HIP permit into a single stamp, which is required for anyone, including junior hunters, hunting waterfowl, rails, snipe, woodcock, and crows.」「The state stamp no longer needs to be signed or carried while hunting.」在代理点（商店、镇书记处）买的，HIP 要打 1-877-337-4868 或上网做完调查才生效。**2027 年 1 月的鸭、雁季要用 2027 年的印花**。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp，16 岁以上）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp (Federal Duck Stamp)",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "**$25**（康州手册印的价格「(Fees: $25 Resident, $25 Non-resident)」，也是联邦价），7 月 1 日–次年 6 月 30 日有效，要用墨水在正面签名；12–15 岁免。打野鸭、海鸭、雁、黑雁要（骨顶、秧鸡、丘鹬、沙锥、短嘴鸦不用）。邮局有卖；「DEEP's online system currently is unable to process Federal Duck Stamp purchases」——可以在别的州的系统买电子印花（E-Stamp）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天鸟类执照（3-Day Out-of-State Bird Hunting License）",
+        "nameEn": "Non-Resident 3-Day Bird Hunting License",
+        "nonresidentFee": 35,
+        "noteZh": "**$35，只卖给非居民**：连续 3 个「privilege days」打候鸟和猎鸟（环颈雉、山齿鹑、石鸡、灰山鹑、披肩榛鸡和野火鸡）。手册：「One of the 3 days for hunters pursuing resident game birds (pheasant, quail, chukar, partridge, ruffed grouse and wild turkey) may include a Sunday if the hunter is hunting only on private land.」「Migratory bird hunting is not allowed on Sundays on any land type.」（DEEP 环颈雉网页还写着旧的「Sundays not included」。）还要按物种另买州候鸟印花和 / 或 Resident Game Bird Conservation Stamp；**不能打鹿、兔、松鼠或毛皮动物，秋季弓猎火鸡也不行**（那要弓猎许可）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "DEEP：Season Dates and Bag Limits（2026-2027 候鸟季节和限额、North / South 区、迁徙加拿大雁分区；2026 年 11 月 13 日更新）",
+        "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/season-dates-and-bag-limits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "brant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "黑雁北区 2026 年 12 月 7 日–2027 年 1 月 9 日，南区 12 月 16 日–1 月 19 日，每天 1 只（持有 3）；要州候鸟印花和联邦印花，周日不准打。",
+    "seasonsZh": "2026–27 年：\n- **North Zone**：12 月 7 日–2027 年 1 月 9 日\n- **South Zone**：12 月 16 日–2027 年 1 月 19 日",
+    "bagLimitZh": "- 每天 1 只，持有 3",
+    "tagFees": [
+      {
+        "nameZh": "康州候鸟保育印花（Connecticut Migratory Bird Conservation Stamp，含 HIP）",
+        "nameEn": "Connecticut Migratory Bird Conservation Stamp (includes HIP)",
+        "residentFee": 17,
+        "nonresidentFee": 17,
+        "noteZh": "**$17**（非居民 12 岁以上同价；居民 12–17 岁 $9），按日历年有效。DEEP：「This stamp has been merged with the $4 HIP permit into a single stamp, which is required for anyone, including junior hunters, hunting waterfowl, rails, snipe, woodcock, and crows.」「The state stamp no longer needs to be signed or carried while hunting.」在代理点（商店、镇书记处）买的，HIP 要打 1-877-337-4868 或上网做完调查才生效。**2027 年 1 月的鸭、雁季要用 2027 年的印花**。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp，16 岁以上）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp (Federal Duck Stamp)",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "**$25**（康州手册印的价格「(Fees: $25 Resident, $25 Non-resident)」，也是联邦价），7 月 1 日–次年 6 月 30 日有效，要用墨水在正面签名；12–15 岁免。打野鸭、海鸭、雁、黑雁要（骨顶、秧鸡、丘鹬、沙锥、短嘴鸦不用）。邮局有卖；「DEEP's online system currently is unable to process Federal Duck Stamp purchases」——可以在别的州的系统买电子印花（E-Stamp）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天鸟类执照（3-Day Out-of-State Bird Hunting License）",
+        "nameEn": "Non-Resident 3-Day Bird Hunting License",
+        "nonresidentFee": 35,
+        "noteZh": "**$35，只卖给非居民**：连续 3 个「privilege days」打候鸟和猎鸟（环颈雉、山齿鹑、石鸡、灰山鹑、披肩榛鸡和野火鸡）。手册：「One of the 3 days for hunters pursuing resident game birds (pheasant, quail, chukar, partridge, ruffed grouse and wild turkey) may include a Sunday if the hunter is hunting only on private land.」「Migratory bird hunting is not allowed on Sundays on any land type.」（DEEP 环颈雉网页还写着旧的「Sundays not included」。）还要按物种另买州候鸟印花和 / 或 Resident Game Bird Conservation Stamp；**不能打鹿、兔、松鼠或毛皮动物，秋季弓猎火鸡也不行**（那要弓猎许可）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "DEEP：Season Dates and Bag Limits（2026-2027 候鸟季节和限额、North / South 区、迁徙加拿大雁分区；2026 年 11 月 13 日更新）",
+        "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/season-dates-and-bag-limits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "rails",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "秧鸡 2026 年 9 月 1 日–10 月 15 日、10 月 23 日–11 月 27 日（2026-27 季已结束）；弗吉尼亚秧鸡和黑腹秧鸡合计每天 25 只，长嘴秧鸡和王秧鸡合计每天 10 只（王秧鸡最多 1 只）。要州候鸟印花（含 HIP），不用联邦印花；只准无毒弹；周日不准打。10 月 9–16 日的禁猎期允许在沼泽打秧鸡。",
+    "seasonsZh": "2026–27 年：\n- 9 月 1 日–10 月 15 日\n- 10 月 23 日–11 月 27 日\n- 2027-28 季节还没公布",
+    "bagLimitZh": "- 弗吉尼亚秧鸡和黑腹秧鸡：每天 25 只（持有 75）\n- 长嘴秧鸡和王秧鸡：每天 10 只（持有 30），王秧鸡最多 1 只",
+    "tagFees": [
+      {
+        "nameZh": "康州候鸟保育印花（Connecticut Migratory Bird Conservation Stamp，含 HIP）",
+        "nameEn": "Connecticut Migratory Bird Conservation Stamp (includes HIP)",
+        "residentFee": 17,
+        "nonresidentFee": 17,
+        "noteZh": "**$17**（非居民 12 岁以上同价；居民 12–17 岁 $9），按日历年有效。DEEP：「This stamp has been merged with the $4 HIP permit into a single stamp, which is required for anyone, including junior hunters, hunting waterfowl, rails, snipe, woodcock, and crows.」「The state stamp no longer needs to be signed or carried while hunting.」在代理点（商店、镇书记处）买的，HIP 要打 1-877-337-4868 或上网做完调查才生效。**2027 年 1 月的鸭、雁季要用 2027 年的印花**。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天鸟类执照（3-Day Out-of-State Bird Hunting License）",
+        "nameEn": "Non-Resident 3-Day Bird Hunting License",
+        "nonresidentFee": 35,
+        "noteZh": "**$35，只卖给非居民**：连续 3 个「privilege days」打候鸟和猎鸟（环颈雉、山齿鹑、石鸡、灰山鹑、披肩榛鸡和野火鸡）。手册：「One of the 3 days for hunters pursuing resident game birds (pheasant, quail, chukar, partridge, ruffed grouse and wild turkey) may include a Sunday if the hunter is hunting only on private land.」「Migratory bird hunting is not allowed on Sundays on any land type.」（DEEP 环颈雉网页还写着旧的「Sundays not included」。）还要按物种另买州候鸟印花和 / 或 Resident Game Bird Conservation Stamp；**不能打鹿、兔、松鼠或毛皮动物，秋季弓猎火鸡也不行**（那要弓猎许可）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "DEEP：Season Dates and Bag Limits（2026-2027 候鸟季节和限额、North / South 区、迁徙加拿大雁分区；2026 年 11 月 13 日更新）",
+        "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/season-dates-and-bag-limits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "gallinules",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "康州 2026-27 候鸟季节表只有野鸭、骨顶、雁、黑雁、沙锥、秧鸡、丘鹬和短嘴鸦，**没有水鸡（gallinule / moorhen）猎季**。",
+    "sources": [
+      {
+        "label": "DEEP：Season Dates and Bag Limits（2026-2027 候鸟季节和限额、North / South 区、迁徙加拿大雁分区；2026 年 11 月 13 日更新）",
+        "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/season-dates-and-bag-limits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-woodcock",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "小丘鹬 2026 年 10 月 22 日–12 月 12 日（已结束），每天 3 只（持有 9）；要州候鸟印花（含 HIP），不用联邦印花，不要求无毒弹；周日不准打。Yale-Myers Forest 不准打。",
+    "seasonsZh": "2026–27 年：\n- 10 月 22 日–12 月 12 日\n- 2027 年季节还没公布",
+    "bagLimitZh": "- 每天 3 只，持有 9",
+    "tagFees": [
+      {
+        "nameZh": "康州候鸟保育印花（Connecticut Migratory Bird Conservation Stamp，含 HIP）",
+        "nameEn": "Connecticut Migratory Bird Conservation Stamp (includes HIP)",
+        "residentFee": 17,
+        "nonresidentFee": 17,
+        "noteZh": "**$17**（非居民 12 岁以上同价；居民 12–17 岁 $9），按日历年有效。DEEP：「This stamp has been merged with the $4 HIP permit into a single stamp, which is required for anyone, including junior hunters, hunting waterfowl, rails, snipe, woodcock, and crows.」「The state stamp no longer needs to be signed or carried while hunting.」在代理点（商店、镇书记处）买的，HIP 要打 1-877-337-4868 或上网做完调查才生效。**2027 年 1 月的鸭、雁季要用 2027 年的印花**。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天鸟类执照（3-Day Out-of-State Bird Hunting License）",
+        "nameEn": "Non-Resident 3-Day Bird Hunting License",
+        "nonresidentFee": 35,
+        "noteZh": "**$35，只卖给非居民**：连续 3 个「privilege days」打候鸟和猎鸟（环颈雉、山齿鹑、石鸡、灰山鹑、披肩榛鸡和野火鸡）。手册：「One of the 3 days for hunters pursuing resident game birds (pheasant, quail, chukar, partridge, ruffed grouse and wild turkey) may include a Sunday if the hunter is hunting only on private land.」「Migratory bird hunting is not allowed on Sundays on any land type.」（DEEP 环颈雉网页还写着旧的「Sundays not included」。）还要按物种另买州候鸟印花和 / 或 Resident Game Bird Conservation Stamp；**不能打鹿、兔、松鼠或毛皮动物，秋季弓猎火鸡也不行**（那要弓猎许可）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "DEEP：Season Dates and Bag Limits（2026-2027 候鸟季节和限额、North / South 区、迁徙加拿大雁分区；2026 年 11 月 13 日更新）",
+        "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/season-dates-and-bag-limits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "wilsons-snipe",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "沙锥（手册写 Common Snipe）2026 年 9 月 1 日–10 月 10 日、10 月 17 日–2027 年 1 月 8 日，每天 8 只（持有 24）；要州候鸟印花（含 HIP），不用联邦印花；周日不准打。",
+    "seasonsZh": "2026–27 年：\n- 9 月 1 日–10 月 10 日\n- 10 月 17 日–2027 年 1 月 8 日",
+    "bagLimitZh": "- 每天 8 只，持有 24",
+    "tagFees": [
+      {
+        "nameZh": "康州候鸟保育印花（Connecticut Migratory Bird Conservation Stamp，含 HIP）",
+        "nameEn": "Connecticut Migratory Bird Conservation Stamp (includes HIP)",
+        "residentFee": 17,
+        "nonresidentFee": 17,
+        "noteZh": "**$17**（非居民 12 岁以上同价；居民 12–17 岁 $9），按日历年有效。DEEP：「This stamp has been merged with the $4 HIP permit into a single stamp, which is required for anyone, including junior hunters, hunting waterfowl, rails, snipe, woodcock, and crows.」「The state stamp no longer needs to be signed or carried while hunting.」在代理点（商店、镇书记处）买的，HIP 要打 1-877-337-4868 或上网做完调查才生效。**2027 年 1 月的鸭、雁季要用 2027 年的印花**。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天鸟类执照（3-Day Out-of-State Bird Hunting License）",
+        "nameEn": "Non-Resident 3-Day Bird Hunting License",
+        "nonresidentFee": 35,
+        "noteZh": "**$35，只卖给非居民**：连续 3 个「privilege days」打候鸟和猎鸟（环颈雉、山齿鹑、石鸡、灰山鹑、披肩榛鸡和野火鸡）。手册：「One of the 3 days for hunters pursuing resident game birds (pheasant, quail, chukar, partridge, ruffed grouse and wild turkey) may include a Sunday if the hunter is hunting only on private land.」「Migratory bird hunting is not allowed on Sundays on any land type.」（DEEP 环颈雉网页还写着旧的「Sundays not included」。）还要按物种另买州候鸟印花和 / 或 Resident Game Bird Conservation Stamp；**不能打鹿、兔、松鼠或毛皮动物，秋季弓猎火鸡也不行**（那要弓猎许可）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "DEEP：Season Dates and Bag Limits（2026-2027 候鸟季节和限额、North / South 区、迁徙加拿大雁分区；2026 年 11 月 13 日更新）",
+        "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/season-dates-and-bag-limits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "mourning-dove",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "康州 2026-27 候鸟季节表**没有哀鸽猎季**（季节和限额只列野鸭、骨顶、雁、黑雁、沙锥、秧鸡、丘鹬和短嘴鸦）。",
+    "sources": [
+      {
+        "label": "DEEP：Season Dates and Bag Limits（2026-2027 候鸟季节和限额、North / South 区、迁徙加拿大雁分区；2026 年 11 月 13 日更新）",
+        "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/season-dates-and-bag-limits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-crow",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "短嘴鸦只在指定日子打：2026 年 12 月 21 日–2027 年 3 月 20 日周一至周六；2027 年 8 月 7 日–10 月 9 日、10 月 18 日–11 月 27 日周三、周五、周六；2027 年 12 月 20 日–2028 年 3 月 18 日。不限量。算候鸟：要州候鸟印花（含 HIP），周日不准打；可以用步枪（州有地限 .22 边缘发火）和电子鸣叫器；从掩体打可以不穿荧光橙。",
+    "seasonsZh": "- 2026 年 12 月 21 日–2027 年 3 月 20 日：周一至周六\n- 2027 年 8 月 7 日–10 月 9 日、10 月 18 日–11 月 27 日：周三、周五、周六\n- 2027 年 12 月 20 日–2028 年 3 月 18 日",
+    "bagLimitZh": "- 不限量",
+    "tagFees": [
+      {
+        "nameZh": "康州候鸟保育印花（Connecticut Migratory Bird Conservation Stamp，含 HIP）",
+        "nameEn": "Connecticut Migratory Bird Conservation Stamp (includes HIP)",
+        "residentFee": 17,
+        "nonresidentFee": 17,
+        "noteZh": "**$17**（非居民 12 岁以上同价；居民 12–17 岁 $9），按日历年有效。DEEP：「This stamp has been merged with the $4 HIP permit into a single stamp, which is required for anyone, including junior hunters, hunting waterfowl, rails, snipe, woodcock, and crows.」「The state stamp no longer needs to be signed or carried while hunting.」在代理点（商店、镇书记处）买的，HIP 要打 1-877-337-4868 或上网做完调查才生效。**2027 年 1 月的鸭、雁季要用 2027 年的印花**。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天鸟类执照（3-Day Out-of-State Bird Hunting License）",
+        "nameEn": "Non-Resident 3-Day Bird Hunting License",
+        "nonresidentFee": 35,
+        "noteZh": "**$35，只卖给非居民**：连续 3 个「privilege days」打候鸟和猎鸟（环颈雉、山齿鹑、石鸡、灰山鹑、披肩榛鸡和野火鸡）。手册：「One of the 3 days for hunters pursuing resident game birds (pheasant, quail, chukar, partridge, ruffed grouse and wild turkey) may include a Sunday if the hunter is hunting only on private land.」「Migratory bird hunting is not allowed on Sundays on any land type.」（DEEP 环颈雉网页还写着旧的「Sundays not included」。）还要按物种另买州候鸟印花和 / 或 Resident Game Bird Conservation Stamp；**不能打鹿、兔、松鼠或毛皮动物，秋季弓猎火鸡也不行**（那要弓猎许可）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "DEEP：Season Dates and Bag Limits（2026-2027 候鸟季节和限额、North / South 区、迁徙加拿大雁分区；2026 年 11 月 13 日更新）",
+        "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/season-dates-and-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DEEP：Small Game and Pheasant Hunting（2027 年猎鸟、小型猎物、毛皮动物狩猎季和周六环颈雉许可）",
+        "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/small-game-and-pheasant-hunting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DEEP：2027 Connecticut Hunting and Trapping Guide（PDF，60 页，2026 年 12 月版）",
+        "url": "https://portal.ct.gov/-/media/deep/hunting_trapping/pdf_files/2027-ct-hunting-guide.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "ring-necked-pheasant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "环颈雉主要是 DEEP 放养的鸟：州有地、州管理地和需要许可的合作猎区从 10 月第三个周六前开始放养到 12 月初。2027 年 1 月 1 日–2 月 28 日、10 月 16 日–12 月 31 日，每天 2 只、每季 10 只。非居民：$28 猎鸟保育印花 + 3 天鸟类执照 $35（**$63**）或枪猎执照 $91。10 月 16 日–11 月 13 日的周六，Eversource Skiff Mountain 和 Naugatuck SF West Block 要先到先得的周六许可。周日只准私有地。",
+    "seasonsZh": "- 2027 年 1 月 1 日–2 月 28 日；10 月 16 日–12 月 31 日\n- 青少年环颈雉日：2027 年 10 月 9 日\n- 2026 年季节 10 月 17 日–12 月 31 日",
+    "bagLimitZh": "- 每天 2 只、每季 10 只",
+    "tagFees": [
+      {
+        "nameZh": "猎鸟保育印花（Resident Game Bird Conservation Stamp，非居民也要）",
+        "nameEn": "Connecticut Resident Game Bird Conservation Stamp",
+        "residentFee": 28,
+        "nonresidentFee": 28,
+        "noteZh": "**$28**（非居民 12 岁以上同价；居民 12–17 岁 $14），按日历年有效，名字里的「Resident」是指本地留鸟，不是居民。「This stamp is required to hunt pheasant, ruffed grouse, quail, partridge, AND wild turkey.」「Turkey permits have been replaced by the Resident Game Bird Conservation Stamp.」——火鸡不再有单独的许可或标签，靠这张印花加执照（春季 5 只有须火鸡、秋季弓猎 2 只、秋季枪猎 3 只）。要先有枪猎执照、弓猎许可或 3 天鸟类执照。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天鸟类执照（3-Day Out-of-State Bird Hunting License）",
+        "nameEn": "Non-Resident 3-Day Bird Hunting License",
+        "nonresidentFee": 35,
+        "noteZh": "**$35，只卖给非居民**：连续 3 个「privilege days」打候鸟和猎鸟（环颈雉、山齿鹑、石鸡、灰山鹑、披肩榛鸡和野火鸡）。手册：「One of the 3 days for hunters pursuing resident game birds (pheasant, quail, chukar, partridge, ruffed grouse and wild turkey) may include a Sunday if the hunter is hunting only on private land.」「Migratory bird hunting is not allowed on Sundays on any land type.」（DEEP 环颈雉网页还写着旧的「Sundays not included」。）还要按物种另买州候鸟印花和 / 或 Resident Game Bird Conservation Stamp；**不能打鹿、兔、松鼠或毛皮动物，秋季弓猎火鸡也不行**（那要弓猎许可）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民弓猎许可（Small Game and Deer Archery Permit，16 岁以上）",
+        "nameEn": "Non-Resident Small Game and Deer Archery Permit (age 16+)",
+        "residentFee": 41,
+        "nonresidentFee": 135,
+        "noteZh": "**非居民 $135**（居民成人 $41、16–17 岁 $21；青少年 12–15 岁居民 $10 / **非居民 $19**）。按日历年有效。「This permit is required for all forms of archery hunting.」——弓猎鹿（州有地和私有地，**自带弓猎季的鹿标签**：2 头公母不限 + 2 头无角，11、12 区 1 月私有地再加 1 + 1）、秋季弓猎火鸡和用弓打小型猎物都靠它，不用另买枪猎执照或鹿许可。买时要出示弓猎教育证书（外州的可以，要写明 Bowhunter Education）；以前的弓猎执照不再算数。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "地主免费鹿许可和免费猎鸟印花（10 英亩以上，居民和非居民地主都可以）",
+        "nameEn": "Free Landowner Deer Permit / Landowner Resident Game Bird Stamp",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费**：「Deer Landowner Permits and Landowner Resident Game Bird Stamps are free for resident and non-resident landowners who plan to hunt on 10 or more contiguous acres that they own in the State of Connecticut.」地主季 11 月 1 日–12 月 31 日，2 头鹿（1 头公母不限 + 1 头无角）；配偶、直系亲属、父母、祖父母和兄弟姐妹也可以领。地主不住在那块地上时要有相应的狩猎执照；用弓要弓猎教育证书。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "hunting-areas",
+    "sources": [
+      {
+        "label": "DEEP：2027 Connecticut Hunting and Trapping Guide（PDF，60 页，2026 年 12 月版）",
+        "url": "https://portal.ct.gov/-/media/deep/hunting_trapping/pdf_files/2027-ct-hunting-guide.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DEEP：Small Game and Pheasant Hunting（2027 年猎鸟、小型猎物、毛皮动物狩猎季和周六环颈雉许可）",
+        "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/small-game-and-pheasant-hunting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DEEP：Pheasant Hunting（环颈雉放养地点和每季放养数）",
+        "url": "https://portal.ct.gov/deep/hunting/pheasant-hunting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DEEP：Hunting and Trapping Licenses（2027 年居民 / 非居民执照、弓猎许可、3 天鸟类执照、印花、鹿许可、猎人教育；2026 年 11 月 30 日更新）",
+        "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/hunting-and-trapping-licenses",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "ruffed-grouse",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "披肩榛鸡 2027 年 10 月 16 日–11 月 30 日，每天 1 只、每季 8 只；要猎鸟保育印花 $28。DEEP 请猎人填 Ruffed Grouse Hunter Log（有没有打到都填）；Yale-Myers Forest 不准打。",
+    "seasonsZh": "- 2027 年 10 月 16 日–11 月 30 日",
+    "bagLimitZh": "- 每天 1 只、每季 8 只",
+    "tagFees": [
+      {
+        "nameZh": "猎鸟保育印花（Resident Game Bird Conservation Stamp，非居民也要）",
+        "nameEn": "Connecticut Resident Game Bird Conservation Stamp",
+        "residentFee": 28,
+        "nonresidentFee": 28,
+        "noteZh": "**$28**（非居民 12 岁以上同价；居民 12–17 岁 $14），按日历年有效，名字里的「Resident」是指本地留鸟，不是居民。「This stamp is required to hunt pheasant, ruffed grouse, quail, partridge, AND wild turkey.」「Turkey permits have been replaced by the Resident Game Bird Conservation Stamp.」——火鸡不再有单独的许可或标签，靠这张印花加执照（春季 5 只有须火鸡、秋季弓猎 2 只、秋季枪猎 3 只）。要先有枪猎执照、弓猎许可或 3 天鸟类执照。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天鸟类执照（3-Day Out-of-State Bird Hunting License）",
+        "nameEn": "Non-Resident 3-Day Bird Hunting License",
+        "nonresidentFee": 35,
+        "noteZh": "**$35，只卖给非居民**：连续 3 个「privilege days」打候鸟和猎鸟（环颈雉、山齿鹑、石鸡、灰山鹑、披肩榛鸡和野火鸡）。手册：「One of the 3 days for hunters pursuing resident game birds (pheasant, quail, chukar, partridge, ruffed grouse and wild turkey) may include a Sunday if the hunter is hunting only on private land.」「Migratory bird hunting is not allowed on Sundays on any land type.」（DEEP 环颈雉网页还写着旧的「Sundays not included」。）还要按物种另买州候鸟印花和 / 或 Resident Game Bird Conservation Stamp；**不能打鹿、兔、松鼠或毛皮动物，秋季弓猎火鸡也不行**（那要弓猎许可）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民弓猎许可（Small Game and Deer Archery Permit，16 岁以上）",
+        "nameEn": "Non-Resident Small Game and Deer Archery Permit (age 16+)",
+        "residentFee": 41,
+        "nonresidentFee": 135,
+        "noteZh": "**非居民 $135**（居民成人 $41、16–17 岁 $21；青少年 12–15 岁居民 $10 / **非居民 $19**）。按日历年有效。「This permit is required for all forms of archery hunting.」——弓猎鹿（州有地和私有地，**自带弓猎季的鹿标签**：2 头公母不限 + 2 头无角，11、12 区 1 月私有地再加 1 + 1）、秋季弓猎火鸡和用弓打小型猎物都靠它，不用另买枪猎执照或鹿许可。买时要出示弓猎教育证书（外州的可以，要写明 Bowhunter Education）；以前的弓猎执照不再算数。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "地主免费鹿许可和免费猎鸟印花（10 英亩以上，居民和非居民地主都可以）",
+        "nameEn": "Free Landowner Deer Permit / Landowner Resident Game Bird Stamp",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费**：「Deer Landowner Permits and Landowner Resident Game Bird Stamps are free for resident and non-resident landowners who plan to hunt on 10 or more contiguous acres that they own in the State of Connecticut.」地主季 11 月 1 日–12 月 31 日，2 头鹿（1 头公母不限 + 1 头无角）；配偶、直系亲属、父母、祖父母和兄弟姐妹也可以领。地主不住在那块地上时要有相应的狩猎执照；用弓要弓猎教育证书。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "DEEP：2027 Connecticut Hunting and Trapping Guide（PDF，60 页，2026 年 12 月版）",
+        "url": "https://portal.ct.gov/-/media/deep/hunting_trapping/pdf_files/2027-ct-hunting-guide.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DEEP：Small Game and Pheasant Hunting（2027 年猎鸟、小型猎物、毛皮动物狩猎季和周六环颈雉许可）",
+        "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/small-game-and-pheasant-hunting",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "bobwhite-quail",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "山齿鹑 2027 年 10 月 16–30 日，每天 2 只、每季 10 只；Nod Brook WMA 和 Flaherty、Mansfield、Sugarbrook 训犬场另有 1 月 1 日–2 月 28 日等延长季（以放养鸟为主）。要猎鸟保育印花 $28。",
+    "seasonsZh": "- 2027 年 10 月 16–30 日\n- 部分州有地延长季（见手册）",
+    "bagLimitZh": "- 每天 2 只、每季 10 只",
+    "tagFees": [
+      {
+        "nameZh": "猎鸟保育印花（Resident Game Bird Conservation Stamp，非居民也要）",
+        "nameEn": "Connecticut Resident Game Bird Conservation Stamp",
+        "residentFee": 28,
+        "nonresidentFee": 28,
+        "noteZh": "**$28**（非居民 12 岁以上同价；居民 12–17 岁 $14），按日历年有效，名字里的「Resident」是指本地留鸟，不是居民。「This stamp is required to hunt pheasant, ruffed grouse, quail, partridge, AND wild turkey.」「Turkey permits have been replaced by the Resident Game Bird Conservation Stamp.」——火鸡不再有单独的许可或标签，靠这张印花加执照（春季 5 只有须火鸡、秋季弓猎 2 只、秋季枪猎 3 只）。要先有枪猎执照、弓猎许可或 3 天鸟类执照。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天鸟类执照（3-Day Out-of-State Bird Hunting License）",
+        "nameEn": "Non-Resident 3-Day Bird Hunting License",
+        "nonresidentFee": 35,
+        "noteZh": "**$35，只卖给非居民**：连续 3 个「privilege days」打候鸟和猎鸟（环颈雉、山齿鹑、石鸡、灰山鹑、披肩榛鸡和野火鸡）。手册：「One of the 3 days for hunters pursuing resident game birds (pheasant, quail, chukar, partridge, ruffed grouse and wild turkey) may include a Sunday if the hunter is hunting only on private land.」「Migratory bird hunting is not allowed on Sundays on any land type.」（DEEP 环颈雉网页还写着旧的「Sundays not included」。）还要按物种另买州候鸟印花和 / 或 Resident Game Bird Conservation Stamp；**不能打鹿、兔、松鼠或毛皮动物，秋季弓猎火鸡也不行**（那要弓猎许可）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民弓猎许可（Small Game and Deer Archery Permit，16 岁以上）",
+        "nameEn": "Non-Resident Small Game and Deer Archery Permit (age 16+)",
+        "residentFee": 41,
+        "nonresidentFee": 135,
+        "noteZh": "**非居民 $135**（居民成人 $41、16–17 岁 $21；青少年 12–15 岁居民 $10 / **非居民 $19**）。按日历年有效。「This permit is required for all forms of archery hunting.」——弓猎鹿（州有地和私有地，**自带弓猎季的鹿标签**：2 头公母不限 + 2 头无角，11、12 区 1 月私有地再加 1 + 1）、秋季弓猎火鸡和用弓打小型猎物都靠它，不用另买枪猎执照或鹿许可。买时要出示弓猎教育证书（外州的可以，要写明 Bowhunter Education）；以前的弓猎执照不再算数。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "地主免费鹿许可和免费猎鸟印花（10 英亩以上，居民和非居民地主都可以）",
+        "nameEn": "Free Landowner Deer Permit / Landowner Resident Game Bird Stamp",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费**：「Deer Landowner Permits and Landowner Resident Game Bird Stamps are free for resident and non-resident landowners who plan to hunt on 10 or more contiguous acres that they own in the State of Connecticut.」地主季 11 月 1 日–12 月 31 日，2 头鹿（1 头公母不限 + 1 头无角）；配偶、直系亲属、父母、祖父母和兄弟姐妹也可以领。地主不住在那块地上时要有相应的狩猎执照；用弓要弓猎教育证书。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "DEEP：2027 Connecticut Hunting and Trapping Guide（PDF，60 页，2026 年 12 月版）",
+        "url": "https://portal.ct.gov/-/media/deep/hunting_trapping/pdf_files/2027-ct-hunting-guide.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DEEP：Small Game and Pheasant Hunting（2027 年猎鸟、小型猎物、毛皮动物狩猎季和周六环颈雉许可）",
+        "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/small-game-and-pheasant-hunting",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "chukar",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "石鸡（放养）和环颈雉同季：2027 年 1 月 1 日–2 月 28 日、10 月 16 日–12 月 31 日；手册把石鸡和灰山鹑列在同一行，每天 2 只、每季 10 只；要猎鸟保育印花 $28。",
+    "seasonsZh": "- 2027 年 1 月 1 日–2 月 28 日；10 月 16 日–12 月 31 日",
+    "bagLimitZh": "- 每天 2 只、每季 10 只",
+    "tagFees": [
+      {
+        "nameZh": "猎鸟保育印花（Resident Game Bird Conservation Stamp，非居民也要）",
+        "nameEn": "Connecticut Resident Game Bird Conservation Stamp",
+        "residentFee": 28,
+        "nonresidentFee": 28,
+        "noteZh": "**$28**（非居民 12 岁以上同价；居民 12–17 岁 $14），按日历年有效，名字里的「Resident」是指本地留鸟，不是居民。「This stamp is required to hunt pheasant, ruffed grouse, quail, partridge, AND wild turkey.」「Turkey permits have been replaced by the Resident Game Bird Conservation Stamp.」——火鸡不再有单独的许可或标签，靠这张印花加执照（春季 5 只有须火鸡、秋季弓猎 2 只、秋季枪猎 3 只）。要先有枪猎执照、弓猎许可或 3 天鸟类执照。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天鸟类执照（3-Day Out-of-State Bird Hunting License）",
+        "nameEn": "Non-Resident 3-Day Bird Hunting License",
+        "nonresidentFee": 35,
+        "noteZh": "**$35，只卖给非居民**：连续 3 个「privilege days」打候鸟和猎鸟（环颈雉、山齿鹑、石鸡、灰山鹑、披肩榛鸡和野火鸡）。手册：「One of the 3 days for hunters pursuing resident game birds (pheasant, quail, chukar, partridge, ruffed grouse and wild turkey) may include a Sunday if the hunter is hunting only on private land.」「Migratory bird hunting is not allowed on Sundays on any land type.」（DEEP 环颈雉网页还写着旧的「Sundays not included」。）还要按物种另买州候鸟印花和 / 或 Resident Game Bird Conservation Stamp；**不能打鹿、兔、松鼠或毛皮动物，秋季弓猎火鸡也不行**（那要弓猎许可）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民弓猎许可（Small Game and Deer Archery Permit，16 岁以上）",
+        "nameEn": "Non-Resident Small Game and Deer Archery Permit (age 16+)",
+        "residentFee": 41,
+        "nonresidentFee": 135,
+        "noteZh": "**非居民 $135**（居民成人 $41、16–17 岁 $21；青少年 12–15 岁居民 $10 / **非居民 $19**）。按日历年有效。「This permit is required for all forms of archery hunting.」——弓猎鹿（州有地和私有地，**自带弓猎季的鹿标签**：2 头公母不限 + 2 头无角，11、12 区 1 月私有地再加 1 + 1）、秋季弓猎火鸡和用弓打小型猎物都靠它，不用另买枪猎执照或鹿许可。买时要出示弓猎教育证书（外州的可以，要写明 Bowhunter Education）；以前的弓猎执照不再算数。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "地主免费鹿许可和免费猎鸟印花（10 英亩以上，居民和非居民地主都可以）",
+        "nameEn": "Free Landowner Deer Permit / Landowner Resident Game Bird Stamp",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费**：「Deer Landowner Permits and Landowner Resident Game Bird Stamps are free for resident and non-resident landowners who plan to hunt on 10 or more contiguous acres that they own in the State of Connecticut.」地主季 11 月 1 日–12 月 31 日，2 头鹿（1 头公母不限 + 1 头无角）；配偶、直系亲属、父母、祖父母和兄弟姐妹也可以领。地主不住在那块地上时要有相应的狩猎执照；用弓要弓猎教育证书。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "DEEP：2027 Connecticut Hunting and Trapping Guide（PDF，60 页，2026 年 12 月版）",
+        "url": "https://portal.ct.gov/-/media/deep/hunting_trapping/pdf_files/2027-ct-hunting-guide.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DEEP：Small Game and Pheasant Hunting（2027 年猎鸟、小型猎物、毛皮动物狩猎季和周六环颈雉许可）",
+        "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/small-game-and-pheasant-hunting",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "gray-partridge",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "灰山鹑（手册写 Hungarian Partridge，放养）和石鸡同季、列在同一行：2027 年 1 月 1 日–2 月 28 日、10 月 16 日–12 月 31 日，每天 2 只、每季 10 只；要猎鸟保育印花 $28。",
+    "seasonsZh": "- 2027 年 1 月 1 日–2 月 28 日；10 月 16 日–12 月 31 日",
+    "bagLimitZh": "- 每天 2 只、每季 10 只",
+    "tagFees": [
+      {
+        "nameZh": "猎鸟保育印花（Resident Game Bird Conservation Stamp，非居民也要）",
+        "nameEn": "Connecticut Resident Game Bird Conservation Stamp",
+        "residentFee": 28,
+        "nonresidentFee": 28,
+        "noteZh": "**$28**（非居民 12 岁以上同价；居民 12–17 岁 $14），按日历年有效，名字里的「Resident」是指本地留鸟，不是居民。「This stamp is required to hunt pheasant, ruffed grouse, quail, partridge, AND wild turkey.」「Turkey permits have been replaced by the Resident Game Bird Conservation Stamp.」——火鸡不再有单独的许可或标签，靠这张印花加执照（春季 5 只有须火鸡、秋季弓猎 2 只、秋季枪猎 3 只）。要先有枪猎执照、弓猎许可或 3 天鸟类执照。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天鸟类执照（3-Day Out-of-State Bird Hunting License）",
+        "nameEn": "Non-Resident 3-Day Bird Hunting License",
+        "nonresidentFee": 35,
+        "noteZh": "**$35，只卖给非居民**：连续 3 个「privilege days」打候鸟和猎鸟（环颈雉、山齿鹑、石鸡、灰山鹑、披肩榛鸡和野火鸡）。手册：「One of the 3 days for hunters pursuing resident game birds (pheasant, quail, chukar, partridge, ruffed grouse and wild turkey) may include a Sunday if the hunter is hunting only on private land.」「Migratory bird hunting is not allowed on Sundays on any land type.」（DEEP 环颈雉网页还写着旧的「Sundays not included」。）还要按物种另买州候鸟印花和 / 或 Resident Game Bird Conservation Stamp；**不能打鹿、兔、松鼠或毛皮动物，秋季弓猎火鸡也不行**（那要弓猎许可）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民弓猎许可（Small Game and Deer Archery Permit，16 岁以上）",
+        "nameEn": "Non-Resident Small Game and Deer Archery Permit (age 16+)",
+        "residentFee": 41,
+        "nonresidentFee": 135,
+        "noteZh": "**非居民 $135**（居民成人 $41、16–17 岁 $21；青少年 12–15 岁居民 $10 / **非居民 $19**）。按日历年有效。「This permit is required for all forms of archery hunting.」——弓猎鹿（州有地和私有地，**自带弓猎季的鹿标签**：2 头公母不限 + 2 头无角，11、12 区 1 月私有地再加 1 + 1）、秋季弓猎火鸡和用弓打小型猎物都靠它，不用另买枪猎执照或鹿许可。买时要出示弓猎教育证书（外州的可以，要写明 Bowhunter Education）；以前的弓猎执照不再算数。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "地主免费鹿许可和免费猎鸟印花（10 英亩以上，居民和非居民地主都可以）",
+        "nameEn": "Free Landowner Deer Permit / Landowner Resident Game Bird Stamp",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费**：「Deer Landowner Permits and Landowner Resident Game Bird Stamps are free for resident and non-resident landowners who plan to hunt on 10 or more contiguous acres that they own in the State of Connecticut.」地主季 11 月 1 日–12 月 31 日，2 头鹿（1 头公母不限 + 1 头无角）；配偶、直系亲属、父母、祖父母和兄弟姐妹也可以领。地主不住在那块地上时要有相应的狩猎执照；用弓要弓猎教育证书。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "DEEP：2027 Connecticut Hunting and Trapping Guide（PDF，60 页，2026 年 12 月版）",
+        "url": "https://portal.ct.gov/-/media/deep/hunting_trapping/pdf_files/2027-ct-hunting-guide.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DEEP：Small Game and Pheasant Hunting（2027 年猎鸟、小型猎物、毛皮动物狩猎季和周六环颈雉许可）",
+        "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/small-game-and-pheasant-hunting",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  }
+]

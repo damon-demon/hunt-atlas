@@ -1,0 +1,1086 @@
+{
+  "code": "CT",
+  "nameZh": "康涅狄格州",
+  "nameEn": "Connecticut",
+  "agency": {
+    "name": "Connecticut Department of Energy and Environmental Protection (DEEP), Wildlife Division",
+    "url": "https://portal.ct.gov/deep/hunting/ct-hunting-and-trapping"
+  },
+  "licenseYear": "2027（执照按日历年：2027 年 1 月 1 日–12 月 31 日）",
+  "center": [
+    41.55,
+    -72.7
+  ],
+  "zoom": 8,
+  "mapNoteZh": "康涅狄格州共 8 个地图层，边界全部来自官方 GIS：康涅狄格州能源与环境保护部（DEEP）在 ArcGIS Online 上发布的镇界（169 个镇）和县界（8 个历史县），以及 DEEP 网上狩猎地地图（Hunting Areas）用的私有土地鹿和火鸡管理区、迁徙加拿大雁分区和公共狩猎地图层；水禽 North / South 两区是用美国人口普查局 TIGER/Line 2025 的 95 号州际公路中心线切开 DEEP 镇界得到的；没有从 PDF 地图或图片描图。镇界和县界只画陆地和内陆水面，不含长岛海峡（Long Island Sound）水面；康涅狄格州 1960 年起已没有县政府，但 DEEP 的规定仍按 8 个县描述。鹿和火鸡管理区：1、2、3、4A、4B、5—12 共 13 个区，按镇划分，只适用于私有土地（州有土地的季节和限额另有规定）；11 区（Fairfield 县）和 12 区（Milford 到 Stonington 的 19 个沿海和近海镇）有 1 月私有土地加季、额外无角鹿标签和替换标签，2 区和 4A 区“Antlerless Only”标签无效。水禽分区：North Zone = 95 号州际公路以北，South Zone = 以南的沿海地带。迁徙加拿大雁分区：AP（Litchfield 县和 Hartford 县西部）、NAP-H（东部）、AFRP（其余地区）三个单元，有的镇分属两个单元；NAP-H 晚季只在 South Zone 中 Quinnipiac River 以东（另画一层）。公共狩猎地：158 处（约 22.7 万英亩），包括州立森林、野生动物管理区（WMA）、可以打猎的州立公园、防洪区、陆军工程兵团水库、需要每日许可的狩猎区（Permit-Required Areas）和 Stewart B. McKinney、Silvio O. Conte 两个国家野生动物保护区里凭许可打猎的单元；另画了 12 处只准弓猎的区段（和所属狩猎地重叠）。鹿抽签区：2027 年 15 个抽签区画出 10 个（区号同 DEEP）；52、58、64、66、67 区（Bristol Water Company 和 MDC 水库）DEEP 没有发布边界，没有画。没有画：狩猎地里关闭的部分、建筑物 500 英尺安全距离、沿海水禽禁猎区和掩体，DEEP 名单里没有边界的 7 处狩猎地（Bristol Water Company、MDC 的 4 个水库区块、Thomaston Dam、South Central CT Regional Water Authority）。DEEP 说明这些狩猎地边界是近似的、不完整也不精确，只供规划，现场以标示为准。为了加载快做了简化：只删减多余的点，相邻分区共用的边界简化后仍重合，边界最多偏离约 16 米；很小的岛和地块会被省略。",
+  "licenses": [
+    {
+      "id": "firearms-hunting-license",
+      "nameZh": "非居民枪猎执照（Firearms Hunting License，16 岁以上）",
+      "nameEn": "Non-Resident Firearms Hunting License (age 16+)",
+      "residentFee": 19,
+      "nonresidentFee": 91,
+      "noteZh": "**非居民 $91**（居民 18–64 岁 $19、16–17 岁 $10、65 岁以上免费）。按**日历年**有效（2027 年 1 月 1 日–12 月 31 日）。能用枪打小型猎物、猎鸟、毛皮动物和候鸟，也是所有枪猎鹿许可和秋季枪猎火鸡的前提：「A current firearms hunting license is required to purchase firearms deer permits.」**本身不含任何鹿或火鸡标签**——鹿要另买按季节分的鹿许可（非居民每个 $68），火鸡、环颈雉、披肩榛鸡、山齿鹑、石鸡、灰山鹑要另买 $28 的 Resident Game Bird Conservation Stamp，候鸟要 $17 的州候鸟印花（含 HIP）。只用弓的人改买弓猎许可（$135）即可。另有和钓鱼执照的组合：枪猎 + 内陆钓鱼 $110、+ 全水域 $120、+ 海洋 $94（非居民价）。第一次买要出示猎人教育证书（外州的承认）。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey",
+        "ducks",
+        "sea-ducks",
+        "american-coot",
+        "geese",
+        "snow-goose",
+        "brant",
+        "rails",
+        "american-woodcock",
+        "wilsons-snipe",
+        "american-crow",
+        "ring-necked-pheasant",
+        "ruffed-grouse",
+        "bobwhite-quail",
+        "chukar",
+        "gray-partridge",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "european-hare",
+        "snowshoe-hare",
+        "groundhog",
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "opossum"
+      ],
+      "required": true
+    },
+    {
+      "id": "junior-firearms-license",
+      "nameZh": "青少年枪猎执照（Junior Firearms Hunting，12–15 岁）",
+      "nameEn": "Junior Firearms Hunting License (age 12-15)",
+      "residentFee": 11,
+      "nonresidentFee": 11,
+      "noteZh": "**$11**（居民和非居民同价）。12–15 岁要有执照，并由 18 岁以上的持照猎人陪同（每个成人最多带 2 名未成年人）；12 岁以下不能打猎。青少年也要买州候鸟印花（居民 12–17 岁 $9，非居民 $17）；联邦候鸟印花 12–15 岁免。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey",
+        "ducks",
+        "sea-ducks",
+        "american-coot",
+        "geese",
+        "snow-goose",
+        "brant",
+        "rails",
+        "american-woodcock",
+        "wilsons-snipe",
+        "american-crow",
+        "ring-necked-pheasant",
+        "ruffed-grouse",
+        "bobwhite-quail",
+        "chukar",
+        "gray-partridge",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "european-hare",
+        "snowshoe-hare",
+        "groundhog",
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "opossum"
+      ],
+      "optional": true
+    },
+    {
+      "id": "archery-permit",
+      "nameZh": "非居民弓猎许可（Small Game and Deer Archery Permit，16 岁以上）",
+      "nameEn": "Non-Resident Small Game and Deer Archery Permit (age 16+)",
+      "residentFee": 41,
+      "nonresidentFee": 135,
+      "noteZh": "**非居民 $135**（居民成人 $41、16–17 岁 $21；青少年 12–15 岁居民 $10 / **非居民 $19**）。按日历年有效。「This permit is required for all forms of archery hunting.」——弓猎鹿（州有地和私有地，**自带弓猎季的鹿标签**：2 头公母不限 + 2 头无角，11、12 区 1 月私有地再加 1 + 1）、秋季弓猎火鸡和用弓打小型猎物都靠它，不用另买枪猎执照或鹿许可。买时要出示弓猎教育证书（外州的可以，要写明 Bowhunter Education）；以前的弓猎执照不再算数。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "european-hare",
+        "snowshoe-hare",
+        "groundhog",
+        "ring-necked-pheasant",
+        "ruffed-grouse",
+        "bobwhite-quail",
+        "chukar",
+        "gray-partridge",
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "opossum"
+      ],
+      "optional": true
+    },
+    {
+      "id": "three-day-bird-license",
+      "nameZh": "非居民 3 天鸟类执照（3-Day Out-of-State Bird Hunting License）",
+      "nameEn": "Non-Resident 3-Day Bird Hunting License",
+      "nonresidentFee": 35,
+      "noteZh": "**$35，只卖给非居民**：连续 3 个「privilege days」打候鸟和猎鸟（环颈雉、山齿鹑、石鸡、灰山鹑、披肩榛鸡和野火鸡）。手册：「One of the 3 days for hunters pursuing resident game birds (pheasant, quail, chukar, partridge, ruffed grouse and wild turkey) may include a Sunday if the hunter is hunting only on private land.」「Migratory bird hunting is not allowed on Sundays on any land type.」（DEEP 环颈雉网页还写着旧的「Sundays not included」。）还要按物种另买州候鸟印花和 / 或 Resident Game Bird Conservation Stamp；**不能打鹿、兔、松鼠或毛皮动物，秋季弓猎火鸡也不行**（那要弓猎许可）。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "american-coot",
+        "geese",
+        "snow-goose",
+        "brant",
+        "rails",
+        "american-woodcock",
+        "wilsons-snipe",
+        "american-crow",
+        "ring-necked-pheasant",
+        "ruffed-grouse",
+        "bobwhite-quail",
+        "chukar",
+        "gray-partridge",
+        "wild-turkey"
+      ],
+      "optional": true
+    },
+    {
+      "id": "private-land-deer-permit",
+      "nameZh": "私有地霰弹枪 / 步枪鹿许可（Private Land Shotgun/Rifle Deer Permit）",
+      "nameEn": "Private Land Shotgun/Rifle Deer Permit",
+      "residentFee": 19,
+      "nonresidentFee": 68,
+      "noteZh": "**非居民 $68**（居民成人 $19、12–17 岁 $10）：私有地枪猎季 **11 月 17 日–12 月 7 日**；全州 1 头公母不限 + 1 头无角（2、4A 区只有 1 头公母不限，7 区再加 1 头无角，11、12 区再加 2 头无角）。要先有枪猎执照和地主签的 DEEP 书面许可表；步枪（6 mm / .243 以上）只准在 10 英亩以上、地主在表上允许的土地。CGS 26-86a：「The fee for a firearms permit shall be nineteen dollars for residents of the state and sixty-eight dollars for nonresidents」。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ]
+    },
+    {
+      "id": "private-land-muzzleloader-permit",
+      "nameZh": "私有地前装枪鹿许可（Private Land Muzzleloader Deer Permit）",
+      "nameEn": "Private Land Muzzleloader Deer Permit",
+      "residentFee": 19,
+      "nonresidentFee": 68,
+      "noteZh": "**非居民 $68**：私有地前装枪季 **12 月 8–31 日**，限额同私有地枪猎季（全州 1 头公母不限 + 1 头无角，2、4A 区只有 1 头公母不限）。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "state-land-no-lottery-permit",
+      "nameZh": "州有地免抽签霰弹枪鹿许可（State Land No-Lottery Permit）",
+      "nameEn": "State Land No-Lottery Deer Permit",
+      "residentFee": 19,
+      "nonresidentFee": 68,
+      "noteZh": "**非居民 $68**：州有地（不需抽签的区域）霰弹枪季 **11 月 17 日–12 月 7 日**，1 头公母不限；只准 12、16、20 号霰弹枪独头弹，弹仓最多 3 发。「No one may purchase both a State Land Lottery Permit and a State Land No-Lottery Permit.」——没抽中的人还能买这个。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "state-land-muzzleloader-permit",
+      "nameZh": "州有地前装枪鹿许可（State Land Muzzleloader Deer Permit）",
+      "nameEn": "State Land Muzzleloader Deer Permit",
+      "residentFee": 19,
+      "nonresidentFee": 68,
+      "noteZh": "**非居民 $68**：州有地前装枪季 **12 月 8–21 日**，1 头公母不限。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "state-land-lottery-permit",
+      "nameZh": "州有地 / 管制猎区抽签鹿许可（State Land Lottery Permit，抽中后买）",
+      "nameEn": "State Land / Controlled Hunt Lottery Deer Permit",
+      "residentFee": 19,
+      "nonresidentFee": 68,
+      "noteZh": "**抽签不收费，抽中后买许可：非居民 $68**（居民 $19、12–17 岁 $10；青少年抽签的非居民也是 $68）。2027 年 1 月 4 日上午 9:30–1 月 31 日网上申请，当场出结果，中了要在 1 月 31 日前买，否则作废、3 月 15 日起先到先得。抽签区季节：Area 51 Yale-Myers「A」季 11 月 17–26 日，其余 12 个区 11 月 17 日–12 月 7 日；州有地每人 1 头公母不限（管制猎区按区规定）。每年只能买一种州有地霰弹枪鹿许可。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "revolver-endorsement",
+      "nameZh": "左轮手枪猎鹿背书（Revolver Deer Endorsement，只限居民和地主）",
+      "nameEn": "Revolver Deer Endorsement (residents / landowners only)",
+      "residentFee": 5,
+      "noteZh": "**$5**：只给「Connecticut residents hunting with a Private Land Shotgun/Rifle Permit」和持免费地主许可的人，在 10 英亩以上私有地用 .357 以上左轮打鹿；**非居民（非地主）不能用左轮打鹿**。还要持枪许可。",
+      "group": "other",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "landowner-deer-permit",
+      "nameZh": "地主免费鹿许可和免费猎鸟印花（10 英亩以上，居民和非居民地主都可以）",
+      "nameEn": "Free Landowner Deer Permit / Landowner Resident Game Bird Stamp",
+      "residentFee": 0,
+      "nonresidentFee": 0,
+      "noteZh": "**免费**：「Deer Landowner Permits and Landowner Resident Game Bird Stamps are free for resident and non-resident landowners who plan to hunt on 10 or more contiguous acres that they own in the State of Connecticut.」地主季 11 月 1 日–12 月 31 日，2 头鹿（1 头公母不限 + 1 头无角）；配偶、直系亲属、父母、祖父母和兄弟姐妹也可以领。地主不住在那块地上时要有相应的狩猎执照；用弓要弓猎教育证书。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey",
+        "ring-necked-pheasant",
+        "ruffed-grouse",
+        "bobwhite-quail",
+        "chukar",
+        "gray-partridge"
+      ],
+      "optional": true
+    },
+    {
+      "id": "game-bird-stamp",
+      "nameZh": "猎鸟保育印花（Resident Game Bird Conservation Stamp，非居民也要）",
+      "nameEn": "Connecticut Resident Game Bird Conservation Stamp",
+      "residentFee": 28,
+      "nonresidentFee": 28,
+      "noteZh": "**$28**（非居民 12 岁以上同价；居民 12–17 岁 $14），按日历年有效，名字里的「Resident」是指本地留鸟，不是居民。「This stamp is required to hunt pheasant, ruffed grouse, quail, partridge, AND wild turkey.」「Turkey permits have been replaced by the Resident Game Bird Conservation Stamp.」——火鸡不再有单独的许可或标签，靠这张印花加执照（春季 5 只有须火鸡、秋季弓猎 2 只、秋季枪猎 3 只）。要先有枪猎执照、弓猎许可或 3 天鸟类执照。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "wild-turkey",
+        "ring-necked-pheasant",
+        "ruffed-grouse",
+        "bobwhite-quail",
+        "chukar",
+        "gray-partridge"
+      ]
+    },
+    {
+      "id": "migratory-bird-stamp",
+      "nameZh": "康州候鸟保育印花（Connecticut Migratory Bird Conservation Stamp，含 HIP）",
+      "nameEn": "Connecticut Migratory Bird Conservation Stamp (includes HIP)",
+      "residentFee": 17,
+      "nonresidentFee": 17,
+      "noteZh": "**$17**（非居民 12 岁以上同价；居民 12–17 岁 $9），按日历年有效。DEEP：「This stamp has been merged with the $4 HIP permit into a single stamp, which is required for anyone, including junior hunters, hunting waterfowl, rails, snipe, woodcock, and crows.」「The state stamp no longer needs to be signed or carried while hunting.」在代理点（商店、镇书记处）买的，HIP 要打 1-877-337-4868 或上网做完调查才生效。**2027 年 1 月的鸭、雁季要用 2027 年的印花**。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "american-coot",
+        "geese",
+        "snow-goose",
+        "brant",
+        "rails",
+        "american-woodcock",
+        "wilsons-snipe",
+        "american-crow"
+      ]
+    },
+    {
+      "id": "federal-duck-stamp",
+      "nameZh": "联邦候鸟印花（Federal Duck Stamp，16 岁以上）",
+      "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp (Federal Duck Stamp)",
+      "residentFee": 25,
+      "nonresidentFee": 25,
+      "noteZh": "**$25**（康州手册印的价格「(Fees: $25 Resident, $25 Non-resident)」，也是联邦价），7 月 1 日–次年 6 月 30 日有效，要用墨水在正面签名；12–15 岁免。打野鸭、海鸭、雁、黑雁要（骨顶、秧鸡、丘鹬、沙锥、短嘴鸦不用）。邮局有卖；「DEEP's online system currently is unable to process Federal Duck Stamp purchases」——可以在别的州的系统买电子印花（E-Stamp）。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "snow-goose",
+        "brant"
+      ]
+    },
+    {
+      "id": "trapping-license",
+      "nameZh": "非居民诱捕执照（Trapping License，16 岁以上）",
+      "nameEn": "Non-Resident Trapping License (age 16+)",
+      "residentFee": 34,
+      "nonresidentFee": 250,
+      "noteZh": "**非居民 $250**（居民 18–64 岁 $34、16–17 岁 $17、16 岁以下青少年诱捕执照 $11、65 岁以上免费）。按日历年有效；第一次买要有诱捕课证书或近 5 年内的康州居民诱捕执照。水獭、河狸、狐、郊狼、渔貂、水貂的毛皮要在 DEEP 指定日期免费挂标签；渔貂尸体必须交 DEEP。不准用任何套索。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "beaver",
+        "mink",
+        "muskrat",
+        "river-otter",
+        "fisher",
+        "weasel",
+        "skunk",
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "opossum"
+      ],
+      "optional": true
+    },
+    {
+      "id": "state-land-trapping-permit",
+      "nameZh": "州有地诱捕许可（State Land Trapping Permit，每个单元 $60）",
+      "nameEn": "State Land Trapping Permit (per unit)",
+      "residentFee": 60,
+      "nonresidentFee": 60,
+      "noteZh": "**每个单元 $60**（康涅狄格河以东、以西各一个单元），向 Sessions Woods 的野生动物处邮寄申请；有效期 11 月–次年 3 月 31 日（不是日历年）。DEEP 没印怎么选人和居住限制，要先问野生动物处。",
+      "group": "access",
+      "stage": "apply",
+      "speciesIds": [
+        "beaver",
+        "mink",
+        "muskrat",
+        "river-otter",
+        "fisher",
+        "weasel",
+        "skunk",
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "opossum"
+      ],
+      "optional": true
+    },
+    {
+      "id": "snapping-turtle-endorsement",
+      "nameZh": "拟鳄龟诱捕背书（Snapping Turtle Trapping Endorsement，免费）",
+      "nameEn": "Snapping Turtle Trapping Endorsement (free)",
+      "residentFee": 0,
+      "nonresidentFee": 0,
+      "noteZh": "「Using traps to catch snapping turtles requires a Snapping Turtle Trapping Endorsement.」网上或 DEEP 办公室免费领；每人最多 3 个龟笼。手抓、抄网、龟钩或钓线是否另要执照，DEEP 页面没写。",
+      "group": "other",
+      "stage": "buy",
+      "speciesIds": [
+        "common-snapping-turtle"
+      ],
+      "optional": true
+    },
+    {
+      "id": "inland-fishing-license",
+      "nameZh": "非居民内陆钓鱼执照（Inland Waters Fishing License，抓蛙用）",
+      "nameEn": "Non-Resident Inland Waters Fishing License (frogs as bait species)",
+      "residentFee": 28,
+      "nonresidentFee": 55,
+      "noteZh": "**非居民 $55**（居民 18–64 岁 $28；非居民 3 天内陆 $22、全水域 $63；2026 年钓鱼手册的价格）。康州钓鱼法规把「frogs (except northern leopard frog)」列为饵料物种，个人用途可以抓，要有休闲钓鱼执照（2026 年钓鱼手册）。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "american-bullfrog"
+      ],
+      "optional": true
+    }
+  ],
+  "feesNoteZh": "价格来自 2027 年康涅狄格州狩猎和诱捕手册第 8–11 页（DEEP「Hunting and Trapping Licenses」网页相同，2026 年 11 月 30 日更新）；**执照、许可和州印花都按日历年**（2027 年 1 月 1 日–12 月 31 日），联邦印花按 7 月 1 日–次年 6 月 30 日。**非居民最低花费**：私有地枪猎鹿 = 枪猎执照 **$91** + 鹿许可 **$68** = **$159**（每个季节一张 $68 的许可：私有地枪猎、私有地前装枪、州有地免抽签、州有地前装枪、抽中的抽签区）；**弓猎鹿 = 弓猎许可 $135**（自带弓猎鹿标签，不用枪猎执照）；**春季火鸡 = 3 天鸟类执照 $35 + 猎鸟保育印花 $28 = $63**（只管连续 3 天）或 $91 + $28 = $119（整年）；秋季弓猎火鸡 = $135 + $28；**野鸭和雁 = $35 + 州候鸟印花 $17 + 联邦印花 $25 = $77**（3 天）或 $91 + $17 + $25 = **$133**；丘鹬、沙锥、秧鸡、短嘴鸦 = 执照 + $17；环颈雉、披肩榛鸡、山齿鹑 = $35 或 $91 + $28；兔、松鼠、狐、郊狼、浣熊 = **$91**（3 天执照不行）；诱捕 = **$250**（计算器仍会把枪猎执照算进去）。康州**没有**单独的火鸡许可、鹿标签费或抽签申请费。现役军人按居民价；肢体残疾者的免费执照只给有对等待遇州的非居民。居民对照：枪猎执照 $19、弓猎许可 $41、鹿许可 $19、猎鸟印花 $28、候鸟印花 $17、诱捕 $34。",
+  "pointSystem": {
+    "type": "random",
+    "summaryZh": "康州**没有积分**。唯一的抽签是州有地和管制猎区的鹿抽签（2027 年 13 个区共 754 个名额，另有 2 个只准弓猎的区和青少年抽签）：**2027 年 1 月 4 日上午 9:30–1 月 31 日**网上申请、不收费，最多选 6 个区，按下一步当场出结果；名额越抽越少，越早越好。非居民和居民同一个池子，中了买 $68 的许可。DEEP 不公布申请人数，没有几率数字。没卖出的许可 3 月 15 日起先到先得。其余鹿、火鸡、猎鸟、水禽和小型猎物都直接买执照。",
+    "headlineZh": "纯随机、当场出结果的鹿抽签（1 月 4–31 日，免费，非居民同池）；没有积分，其余都直接买。",
+    "explainZh": "**康州没有任何积分：唯一真正的抽签是州有地 / 管制猎区的鹿抽签，当场随机出结果**\n- **抽什么**：「The Deer Lottery is conducted annually to award a limited number of permits for deer hunting on certain state lands and Controlled Hunt areas.」2027 年 13 个霰弹枪 / 前装枪抽签区共 754 个名额：26 区 15、28 区 25、51 区 230、52 区 75、56 区 170、58 区 40、60 区 20、62 区 20、63 区 15、64 区 40、67 区 40、68 区 35、70 区 29（51 区 Yale-Myers Forest 是 11 月 17–26 日的「A」季、只准无毒弹；70 区 Quanduck Brook WMA 是 2027 年新增）；其余 12 个区 11 月 17 日–12 月 7 日。州有地每人 1 头公母不限。另有只准弓猎的 66、69 区（共 40 个）和 12–17 岁的青少年抽签。\n- **怎么报**：「Is there a fee associated with the application process? No.」只能网上（Online Outdoor Licensing System，本站不链接、不访问），「Can I apply by mail? No.」时间：「You can apply starting on January 4, 2027, starting at 9:30 AM. You have until January 31, 2027, to apply for and purchase your permit.」要先有或同时买枪猎执照（非居民 $91）；组里每个人都要有。「Applicants will be able to specify up to 6 areas.」18 岁以上可以组队：「The maximum number of hunters in a group is four.」每人只能组队申请一次。\n- **怎么选**：按下一步就当场为你选的区抽签、马上告诉你中没中。DEEP：「All applicants will have an equal chance of being selected. However, the number of available permits will decrease over time. It is best to apply as early as possible to maximize your chances.」——机会取决于什么时候报，所以本站**不给几率数字**。没中的人可以接着报还没报过的区；中了的许可进购物车，要在 1 月 31 日前付款（非居民 $68）。法律（CGS 26-86a）：「The commissioner shall provide for a fair and equitable random method for the selection of successful applicants who may obtain shotgun and muzzleloader permits for hunting deer on state lands.」\n- **非居民**：手册、抽签说明和州法都没有居住限制或名额上限，非居民和居民在同一个池子里、同样当场随机；手册的许可价格表给抽签许可印了非居民价 $68。MDC 的四个区（58、64、66、67）要 18 岁以上、9 月 8 日到 Burlington 参加赛前会、通过 MDC 背景调查并签免责书，周日不准打——外州猎人报之前想清楚。\n- **限制**：「No one may purchase both a State Land Lottery Permit and a State Land No-Lottery Permit. If you are rejected for a lottery permit, you may still purchase a State Land No-Lottery Permit.」每年只能买一种州有地霰弹枪鹿许可。\n- **剩余许可**：「On March 15, 2027, unissued permits will be made available for sale, starting at 9:30 AM, on a first come, first serve basis.」只给当年还没买抽签或免抽签许可的人。\n- **公布的数字**：DEEP 不公布申请人数，只在 2025 年鹿计划总结里给出各区名额发放比例（含先到先得部分）：13 个区里 10 个 100%，51 区 63%、60 区 95%、68 区 69%；「In 2025, 622 hunters were selected to hunt during the state land lottery and controlled hunt seasons」。这不是中签率，本站只当说明文字。\n\n**其他都不抽签**\n- 私有地鹿（枪猎、前装枪、弓猎）、州有地免抽签和州有地前装枪鹿、春季和秋季火鸡、环颈雉、小型猎物、水禽和毛皮动物都直接买执照和许可。\n- 先到先得：周六环颈雉 / 小型猎物许可（Eversource Skiff Mountain、Naugatuck SF West Block，10 月 16 日–11 月 13 日的周六，前一个周一上午 7 点放出）；Permit-Required 狩猎区每日许可（免费，提前 3–5 天）；Yale-Myers 季节通行证（到 2027 年 3 月 31 日）；州有地诱捕许可（邮寄申请，每单元 $60）。\n- Stewart B. McKinney 和 Silvio O. Conte 国家野生动物保护区的单元要随身带签名的 USFWS Hunt Brochure，不抽签。",
+    "rows": [
+      {
+        "speciesZh": "鹿抽签（Deer Lottery）——州有地和管制猎区，霰弹枪 / 前装枪",
+        "speciesIds": [
+          "whitetail-deer"
+        ],
+        "choices": "网上申请，**不收申请费**，**2027 年 1 月 4 日上午 9:30–1 月 31 日**；最多选 6 个区（按偏好）；18 岁以上单人或最多 4 人一组（每人只能组队申请一次）",
+        "firstRoundZh": "按「下一步」当场抽签、马上出结果；每个申请人机会相同，但名额随时间减少（越早申请越好）；没中的可以再申请还没报过的区，组里的人也可以各自再报",
+        "splitZh": "2027 年 13 个区共 754 个名额（26 区 15、28 区 25、51 区 230、52 区 75、56 区 170、58 区 40、60 区 20、62 区 20、63 区 15、64 区 40、67 区 40、68 区 35、70 区 29）；DEEP 不公布申请人数。2025 年 622 人中签，13 个区里 10 个发完，51 区 63%、60 区 95%、68 区 69%（含先到先得的剩余许可）",
+        "nonresidentZh": "**能报，和居民同一个池子**，没有名额上限或排序差别；中了买非居民许可 $68，要有枪猎执照（非居民 $91，可在申请时一起买）；MDC 区要 18 岁以上并到康州参加赛前会",
+        "resetZh": "没有积分，每年从零开始；中了要在 1 月 31 日前买，否则作废并在 3 月 15 日起先到先得"
+      },
+      {
+        "speciesZh": "只准弓猎的抽签（Archery-only Lottery）——66、69 区",
+        "speciesIds": [
+          "whitetail-deer"
+        ],
+        "choices": "同一系统、同一时间（1 月 4–31 日）；要有弓猎许可（非居民 $135）；和枪猎抽签分开、互不影响",
+        "firstRoundZh": "当场随机；每人每年只能中 1 个只准弓猎的区；没中的人照常可以在其他开放弓猎的州有地打",
+        "splitZh": "66 区 MDC Nepaug Reservoir（Sweetheart Mt. Block）30 个、69 区 Centennial Watershed SF（Lakeville Reservoir Block）10 个；9 月 15 日–12 月 31 日，用弓猎许可的标签；不公布人数",
+        "nonresidentZh": "没写居住限制；12–17 岁不能报；66 区要 18 岁以上、赛前会、背景调查",
+        "resetZh": "没有积分"
+      },
+      {
+        "speciesZh": "青少年鹿抽签（Youth Lottery Permits，12–17 岁）",
+        "speciesIds": [
+          "whitetail-deer"
+        ],
+        "choices": "只能单人申请，同一时间；DEEP 建议成人先抽，再给青少年报同一个区",
+        "firstRoundZh": "「Youth applicants can apply and receive their area of choice unless the quota is filled.」",
+        "splitZh": "用成人抽签区的名额；不公布人数",
+        "nonresidentZh": "能报；非居民青少年许可也是 $68（没有非居民青少年价）",
+        "resetZh": "没有积分"
+      },
+      {
+        "speciesZh": "先到先得的许可（剩余抽签许可、周六环颈雉许可、需要许可的狩猎区、Yale-Myers 通行证）",
+        "speciesIds": [
+          "whitetail-deer",
+          "ring-necked-pheasant",
+          "cottontail-rabbit",
+          "ducks",
+          "wild-turkey"
+        ],
+        "choices": "剩余抽签鹿许可 3 月 15 日上午 9:30 起；周六环颈雉 / 小型猎物许可在猎日前的周一上午 7 点放出（每季最多 3 张，不能取消）；Permit-Required 狩猎区每日许可提前 3–5 天、免费；Yale-Myers 季节通行证 2026 年 12 月 1 日–2027 年 3 月 31 日",
+        "firstRoundZh": "**先到先得、不抽签**",
+        "splitZh": "不公布人数；2025 年 51、60、68 区的剩余鹿许可到季末都没卖完",
+        "nonresidentZh": "和居民一样，持有效执照即可",
+        "resetZh": "没有积分"
+      }
+    ],
+    "keyPointsZh": [
+      "**鹿不用抽签也能打**：非居民 $91 枪猎执照 + $68 私有地枪猎许可（11 月 17 日–12 月 7 日）或州有地免抽签许可；弓猎只要 $135 弓猎许可（9 月 15 日–12 月 31 日）。",
+      "**抽签只管 13 个州有地 / 管制猎区**：1 月 4 日上午 9:30 开放、当场出结果，越早报剩的名额越多；不收申请费，中了 1 月 31 日前买 $68 许可。",
+      "**火鸡不再有许可**：$28 猎鸟保育印花 + 执照（3 天鸟类执照 $35 也行），春季 5 只有须火鸡、秋季枪猎 3 只、秋季弓猎 2 只，都不抽签。",
+      "**执照按日历年**：2027 年 1 月的鸭、雁、兔、11–12 区弓猎都要 2027 年的执照和印花。",
+      "**现在（2026 年 12 月）能做的**：私有地弓猎和前装枪到 12 月 31 日；北区野鸭到 1 月 9 日、南区到 1 月 19 日；加拿大雁晚季到 2 月 13 日；雪雁到 3 月 10 日。"
+    ]
+  },
+  "deadlines": [
+    {
+      "id": "ct-2026-state-land-archery-late-open",
+      "titleZh": "州有地弓猎鹿和秋季弓猎火鸡第二段（2026 年 12 月 23–31 日）",
+      "date": "2026-12-23",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey"
+      ],
+      "noteZh": "2026 年手册：州有地弓猎 9 月 15 日–11 月 17 日和 12 月 23–31 日（州有地前装枪 12 月 9–22 日结束）；私有地弓猎和私有地前装枪到 12 月 31 日。2026 年的执照和许可只管到 12 月 31 日。",
+      "url": "https://portal.ct.gov/-/media/deep/hunting_trapping/pdf_files/2026-ct-hunting-guide.pdf"
+    },
+    {
+      "id": "ct-2026-license-year-end",
+      "titleZh": "2026 年执照、许可和州印花到期；环颈雉、石鸡、灰山鹑和私有地鹿季（第一段）结束",
+      "date": "2026-12-31",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey",
+        "ring-necked-pheasant",
+        "chukar",
+        "gray-partridge",
+        "ducks",
+        "geese"
+      ],
+      "noteZh": "康州执照按日历年：1 月还在开的鸭、雁、乌鸦、兔、松鼠、狐和 11、12 区的私有地弓猎都要 **2027 年的执照和印花**。候鸟手册：「You must purchase your 2027 hunting privileges prior to January 1, 2027.」",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/hunting-and-trapping-licenses"
+    },
+    {
+      "id": "ct-2027-january-seasons-open",
+      "titleZh": "2027 年执照生效；1–2 月猎季（11、12 区私有地弓猎鹿和火鸡，环颈雉、兔、松鼠、狐）",
+      "date": "2027-01-01",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey",
+        "ring-necked-pheasant",
+        "chukar",
+        "gray-partridge",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "european-hare",
+        "snowshoe-hare",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "opossum"
+      ],
+      "noteZh": "2027 年手册：11、12 区私有地弓猎鹿和火鸡 1 月 1–31 日（鹿额外 1 头公母不限 + 1 头无角）；环颈雉、石鸡、灰山鹑、灰松鼠、棉尾兔、欧洲野兔、狐 1 月 1 日–2 月 28 日；白靴兔 1 月 1–31 日；浣熊、负鼠 1 月 1–16 日；郊狼全年。周日只准在私有地打（候鸟除外）。",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/small-game-and-pheasant-hunting"
+    },
+    {
+      "id": "ct-2027-deer-draw-open",
+      "titleZh": "2027 鹿抽签开放（上午 9:30，网上，不收费）",
+      "date": "2027-01-04",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "「You can apply starting on January 4, 2027, starting at 9:30 AM.」枪猎抽签（13 个州有地 / 管制猎区）、只准弓猎的抽签（66、69 区）和青少年抽签同时开放；最多选 6 个区，按下一步当场出结果。「All applicants will have an equal chance of being selected. However, the number of available permits will decrease over time.」——名额越抽越少，越早越好。要先有（或同时买）枪猎执照（非居民 $91），弓猎抽签要弓猎许可（$135）。本站不链接申请系统。",
+      "url": "https://portal.ct.gov/-/media/deep/hunting_trapping/pdf_files/2027deerlottery.pdf"
+    },
+    {
+      "id": "ct-2027-north-zone-duck-close",
+      "titleZh": "北区野鸭、骨顶和黑雁季结束；雪雁第一段结束",
+      "date": "2027-01-09",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "american-coot",
+        "brant",
+        "snow-goose",
+        "geese"
+      ],
+      "noteZh": "North Zone（95 号州际公路以北）野鸭和骨顶 11 月 14 日–1 月 9 日，黑雁 12 月 7 日–1 月 9 日，NAP-H 加拿大雁北区 11 月 10 日–1 月 9 日；雪雁 10 月 1 日–1 月 9 日（2 月 16 日–3 月 10 日第二段）；沙锥 1 月 8 日结束。周日都不准打候鸟。",
+      "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/season-dates-and-bag-limits"
+    },
+    {
+      "id": "ct-2027-south-zone-duck-close",
+      "titleZh": "南区野鸭、骨顶和黑雁季结束（NAP-H 晚季 1 月 15 日起）",
+      "date": "2027-01-19",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "american-coot",
+        "brant",
+        "geese"
+      ],
+      "noteZh": "South Zone（95 号州际公路以南）野鸭 11 月 14 日–1 月 19 日（12 月 26 日起斑背潜鸭每天 2 只），黑雁 12 月 16 日–1 月 19 日；NAP-H 南区 1 月 14 日结束，Quinnipiac River 以东的 NAP-H 晚季 1 月 15 日–2 月 13 日（每天 5 只）。",
+      "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/season-dates-and-bag-limits"
+    },
+    {
+      "id": "ct-2027-deer-draw-deadline",
+      "titleZh": "2027 鹿抽签截止，抽中的许可也必须在当天前买好",
+      "date": "2027-01-31",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "「You have until January 31, 2027, to apply for and purchase your permit.」没买的许可作废，3 月 15 日起先到先得。抽签不收费；非居民许可 $68。同一天 11、12 区私有地 1 月弓猎季结束。",
+      "url": "https://portal.ct.gov/-/media/deep/hunting_trapping/pdf_files/2027deerlottery.pdf"
+    },
+    {
+      "id": "ct-2027-late-goose-close",
+      "titleZh": "加拿大雁晚季结束（AP 晚季、AFRP、NAP-H 晚季）",
+      "date": "2027-02-13",
+      "speciesIds": [
+        "geese"
+      ],
+      "noteZh": "AP 晚季（只在北区的 AP 单元）12 月 15 日–2 月 13 日每天 5 只；AFRP 单元 11 月 21 日–2 月 13 日每天 5 只；NAP-H 晚季 1 月 15 日–2 月 13 日每天 5 只。",
+      "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/season-dates-and-bag-limits"
+    },
+    {
+      "id": "ct-2027-snow-goose-late-open",
+      "titleZh": "雪雁第二段开始（2 月 16 日–3 月 10 日）",
+      "date": "2027-02-16",
+      "speciesIds": [
+        "snow-goose"
+      ],
+      "noteZh": "北区和南区都是 2 月 16 日–3 月 10 日，每天 25 只、不限持有；要州候鸟印花和联邦印花。康州候鸟手册没有雪雁春季保护令季。",
+      "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/season-dates-and-bag-limits"
+    },
+    {
+      "id": "ct-2027-small-game-close",
+      "titleZh": "环颈雉、石鸡、灰山鹑、松鼠、棉尾兔、欧洲野兔和狐狩猎季结束；荧光橙要求到此为止",
+      "date": "2027-02-28",
+      "speciesIds": [
+        "ring-necked-pheasant",
+        "chukar",
+        "gray-partridge",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "european-hare",
+        "red-fox",
+        "gray-fox"
+      ],
+      "noteZh": "「September 1 through the last day of February」期间要穿 400 平方英寸荧光橙；需要许可的狩猎区（Permit-Required Areas）的小型猎物季也到 2 月底。",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/small-game-and-pheasant-hunting"
+    },
+    {
+      "id": "ct-2027-snow-goose-close",
+      "titleZh": "雪雁季结束",
+      "date": "2027-03-10",
+      "speciesIds": [
+        "snow-goose"
+      ],
+      "noteZh": "2026-27 候鸟季最后一天；2027-28 的候鸟季节 DEEP 还没公布（通常夏季公布）。",
+      "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/season-dates-and-bag-limits"
+    },
+    {
+      "id": "ct-2027-leftover-deer-open",
+      "titleZh": "剩余抽签鹿许可先到先得（上午 9:30，网上或代理点）",
+      "date": "2027-03-15",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "「On March 15, 2027, unissued permits will be made available for sale, starting at 9:30 AM, on a first come, first serve basis.」只给还没买抽签许可或州有地免抽签许可的人；卖完为止。2025 年 51（Yale-Myers）、60、68 区到季末都没卖完。",
+      "url": "https://portal.ct.gov/-/media/deep/hunting_trapping/pdf_files/2027deerlottery.pdf"
+    },
+    {
+      "id": "ct-2027-trapping-close",
+      "titleZh": "多数诱捕季结束（河狸到 3 月 31 日）；土拨鼠季开始",
+      "date": "2027-03-15",
+      "speciesIds": [
+        "river-otter",
+        "mink",
+        "muskrat",
+        "weasel",
+        "skunk",
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "opossum",
+        "groundhog"
+      ],
+      "noteZh": "水獭、水貂、麝鼠、鼬、郊狼、狐、浣熊、负鼠、臭鼬诱捕 1 月 1 日–3 月 15 日（和 11 月 7 日–12 月 31 日）；河狸 1 月 1 日–3 月 31 日。毛皮标签日期：3 月 13、20、27 日和4 月 3 日。土拨鼠 3 月 15 日–11 月 15 日，不限量。",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/furbearer-trapping-seasons"
+    },
+    {
+      "id": "ct-2027-crow-close",
+      "titleZh": "短嘴鸦冬季段结束（周一至周六）",
+      "date": "2027-03-20",
+      "speciesIds": [
+        "american-crow"
+      ],
+      "noteZh": "2026 年 12 月 21 日–2027 年 3 月 20 日，周一至周六，不限量；要州候鸟印花。2027 年秋季段 8 月 7 日–10 月 9 日、10 月 18 日–11 月 27 日（周三、周五、周六）。",
+      "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/season-dates-and-bag-limits"
+    },
+    {
+      "id": "ct-2027-yale-myers-permit-deadline",
+      "titleZh": "Yale-Myers Forest 小型猎物 / 水禽 / 火鸡季节通行许可截止",
+      "date": "2027-03-31",
+      "speciesIds": [
+        "wild-turkey",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "ducks",
+        "geese"
+      ],
+      "noteZh": "「Yale-Meyers Forest season permits will ONLY be issued until March 31, 2027, for the season.」2026 年 12 月 1 日起在网上系统领；只准无毒弹，不准周日打，不准打披肩榛鸡和丘鹬。抽签区 51 的鹿猎靠鹿抽签。",
+      "url": "https://portal.ct.gov/-/media/deep/hunting_trapping/pdf_files/2027-ct-hunting-guide.pdf"
+    },
+    {
+      "id": "ct-2027-junior-turkey-open",
+      "titleZh": "青少年春季火鸡猎日（4 月 17–24 日，州有地周日除外）",
+      "date": "2027-04-17",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "12–15 岁有青少年执照和猎鸟保育印花，由 18 岁以上持照成人陪同；详见 DEEP 青少年猎日页。",
+      "url": "https://portal.ct.gov/deep/hunting/junior-hunter-training-days"
+    },
+    {
+      "id": "ct-2027-spring-turkey-open",
+      "titleZh": "春季火鸡季开始（4 月 28 日–5 月 29 日）",
+      "date": "2027-04-28",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "州有地和私有地合计 **5 只有须火鸡**；不抽签。非居民：猎鸟保育印花 $28 + 3 天鸟类执照 $35、枪猎执照 $91 或弓猎许可 $135 中的一种。私有地要地主签的书面许可表；周日只准在私有地。",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/wild-turkey-hunting"
+    },
+    {
+      "id": "ct-2027-spring-turkey-close",
+      "titleZh": "春季火鸡季结束",
+      "date": "2027-05-29",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "每只火鸡马上填好收获标签，24 小时内网上或打 1-877-337-4868 报告。",
+      "url": "https://portal.ct.gov/deep/hunting/tagging-and-reporting-deer-and-turkey-harvests"
+    },
+    {
+      "id": "ct-2027-mdc-pre-hunt-meeting",
+      "titleZh": "MDC 抽签区（58、64、66、67）中签者赛前会（Sessions Woods，Burlington）",
+      "date": "2027-09-08",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "中签者 8 月 15 日前收到通知；必须到场参加、通过 MDC 背景调查并签免责书，18 岁以上，这些区周日不准打猎。外州猎人要专门来一趟康州。",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/deer-hunting"
+    },
+    {
+      "id": "ct-2027-archery-open",
+      "titleZh": "弓猎鹿和秋季弓猎火鸡开始（9 月 15 日）",
+      "date": "2027-09-15",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey"
+      ],
+      "noteZh": "私有地和州有地只准弓猎区 9 月 15 日–12 月 31 日，州有地 9 月 15 日–11 月 16 日和 12 月 22–31 日；只准弓猎的抽签区 66、69 同一时间。灰松鼠 9 月 1 日起。",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/deer-hunting"
+    },
+    {
+      "id": "ct-2027-fall-turkey-firearms-open",
+      "titleZh": "秋季枪猎火鸡季（10 月 2–31 日）",
+      "date": "2027-10-02",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "州有地和私有地合计 3 只公母不限；20 号以上霰弹枪、4–7½ 号弹；私有地可以用狗。非居民：$28 印花 + 3 天执照或枪猎执照。",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/wild-turkey-hunting"
+    },
+    {
+      "id": "ct-2027-small-game-open",
+      "titleZh": "环颈雉、山齿鹑、披肩榛鸡、兔、浣熊和狐季开始（10 月 16 日）",
+      "date": "2027-10-16",
+      "speciesIds": [
+        "ring-necked-pheasant",
+        "bobwhite-quail",
+        "ruffed-grouse",
+        "chukar",
+        "gray-partridge",
+        "cottontail-rabbit",
+        "european-hare",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "opossum"
+      ],
+      "noteZh": "10 月 9 日–16 日日出前半小时是全州禁猎期（秧鸡、水禽、松鼠、鹿、火鸡、郊狼等除外）。环颈雉每天 2 只、每季 10 只；10 月 16 日–11 月 13 日的周六，Eversource Skiff Mountain 和 Naugatuck SF West Block 要周六许可（前一个周一上午 7 点网上放出，每季最多 3 张）。",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/small-game-and-pheasant-hunting"
+    },
+    {
+      "id": "ct-2027-firearms-deer-open",
+      "titleZh": "私有地枪猎、州有地免抽签和抽签区鹿季开始（11 月 17 日）",
+      "date": "2027-11-17",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "私有地霰弹枪 / 步枪 / 左轮和州有地免抽签 11 月 17 日–12 月 7 日；抽签「A」季（Yale-Myers）11 月 17–26 日、抽签常规季 11 月 17 日–12 月 7 日。弓猎的人这段时间也要穿荧光橙（10 英尺以上树台可脱）。青少年鹿猎日 11 月 6–13 日。",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/deer-hunting"
+    },
+    {
+      "id": "ct-2027-muzzleloader-open",
+      "titleZh": "前装枪鹿季开始（私有地 12 月 8–31 日，州有地 12 月 8–21 日）",
+      "date": "2027-12-08",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "私有地前装枪和州有地前装枪各要一张 $68 的许可（非居民）。",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/deer-hunting"
+    },
+    {
+      "id": "ct-2028-deer-lottery-open",
+      "titleZh": "2028 鹿抽签开放（上午 9:30）",
+      "date": "2028-01-03",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "「The 2028 Deer Lottery will open on January 3, 2028, at 9:30 AM.」——DEEP 已公布日期；规则和名额以 2028 年手册为准。",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/hunting-and-trapping-licenses"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ct-nonresident-licenses",
+      "essential": true,
+      "titleZh": "非居民执照：枪猎执照 $91、弓猎许可 $135、3 天鸟类执照 $35；鹿许可每张 $68，火鸡和猎鸟靠 $28 印花",
+      "summaryZh": "非居民枪猎执照 $91（日历年），不含任何鹿或火鸡标签：鹿按季节另买许可（每张 $68），火鸡、环颈雉、披肩榛鸡、山齿鹑、石鸡、灰山鹑要 $28 的猎鸟保育印花，候鸟要 $17 的州候鸟印花（含 HIP），野鸭和雁再加 $25 联邦印花。弓猎许可 $135 自带弓猎鹿标签。只打鸟可以买 $35 的 3 天执照。非居民不能用左轮打鹿。",
+      "bodyZh": "- **非居民价格**（2027 年手册第 8–11 页）：枪猎执照 **$91**（16 岁以上；青少年 12–15 岁 $11）；弓猎许可（Small Game and Deer Archery Permit）**$135**（青少年非居民 $19）；**3 天鸟类执照 $35**（只卖给非居民）；诱捕执照 **$250**；组合执照：枪猎 + 内陆钓鱼 $110、+ 全水域 $120、+ 海洋 $94。\n- **鹿许可**（每张非居民 **$68**，居民 $19）：私有地霰弹枪 / 步枪、私有地前装枪、州有地免抽签、州有地前装枪、抽签区（抽中后买）——每个季节一张，都要先有枪猎执照。左轮背书 $5 只给居民和地主：「Connecticut residents hunting with a Private Land Shotgun/Rifle Permit」。\n- **猎鸟保育印花**（Resident Game Bird Conservation Stamp）$28（非居民 12 岁以上同价）：「This stamp is required to hunt pheasant, ruffed grouse, quail, partridge, AND wild turkey.」名字里的「Resident」指本地留鸟。\n- **州候鸟保育印花**（含 HIP）$17：打水禽、秧鸡、沙锥、丘鹬和短嘴鸦都要，青少年也要；不用签名也不用随身带。**联邦候鸟印花** $25（手册印「(Fees: $25 Resident, $25 Non-resident)」），16 岁以上打野鸭、雁、黑雁要。\n- **3 天鸟类执照**：连续 3 天打候鸟和猎鸟（含野火鸡），其中一天可以是在私有地打猎鸟的周日；「Migratory bird hunting is not allowed on Sundays on any land type.」不能打鹿、兔、松鼠、毛皮动物。\n- **地主**：「Deer Landowner Permits and Landowner Resident Game Bird Stamps are free for resident and non-resident landowners who plan to hunt on 10 or more contiguous acres that they own in the State of Connecticut.」\n- **其他**：现役军人按居民价；肢体残疾的免费执照只给对康州居民有同样待遇的州的非居民；狩猎 / 钓鱼向导每年登记 $100。网上买的执照电子签名、存在手机里就行；在代理点买的要打印签名。本站不链接购买系统。\n- **居民对照**：枪猎执照 $19（16–17 岁 $10、65 岁以上免费）、弓猎许可 $41、鹿许可 $19、猎鸟印花 $28、候鸟印花 $17、诱捕 $34。",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/hunting-and-trapping-licenses"
+    },
+    {
+      "id": "ct-license-year",
+      "essential": true,
+      "titleZh": "执照年度：日历年（1 月 1 日–12 月 31 日）；联邦印花 7 月 1 日–6 月 30 日",
+      "summaryZh": "康州的执照、许可和州印花都按日历年：2026 年的执照 12 月 31 日到期，1 月还在开的鸭、雁、兔、松鼠、11–12 区弓猎都要买 2027 年的执照和印花。联邦候鸟印花另按 7 月–次年 6 月。",
+      "bodyZh": "- 候鸟手册：「All late season goose hunters are reminded that Connecticut has a calendar hunting license. You must purchase your 2027 hunting privileges prior to January 1, 2027.」\n- 2027 年手册的季节适用于 2027 年 1–12 月；2026 年 12 月还在开的季节（私有地弓猎和前装枪到 12 月 31 日、州有地弓猎 12 月 23–31 日）按 2026 年手册。\n- 2026-27 候鸟季（2026 年 9 月–2027 年 3 月）的日期在 2026-2027 候鸟手册；2027-28 的候鸟季还没公布。\n- 青少年执照当年满 16 岁不用重买。网上可以随时免费重新打印执照。",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/hunting-and-trapping-licenses"
+    },
+    {
+      "id": "ct-deer-lottery",
+      "essential": true,
+      "titleZh": "鹿抽签：1 月 4–31 日网上免费申请，当场随机出结果，非居民和居民同池；没有积分",
+      "summaryZh": "13 个州有地 / 管制猎区的霰弹枪 / 前装枪鹿要抽签（2027 年共 754 个名额），另有只准弓猎的 66、69 区和青少年抽签。最多选 6 个区，18 岁以上最多 4 人一组，按下一步当场出结果；名额越抽越少，越早越好。中了在 1 月 31 日前买许可（非居民 $68），剩余许可 3 月 15 日起先到先得。DEEP 不公布申请人数，本站没有几率。",
+      "bodyZh": "- 「Is there a fee associated with the application process? No.」只能网上；要有当年枪猎执照（可在申请时一起买），弓猎抽签要弓猎许可。\n- 「You can apply starting on January 4, 2027, starting at 9:30 AM. You have until January 31, 2027, to apply for and purchase your permit.」\n- 「Applicants will be able to specify up to 6 areas.」「The maximum number of hunters in a group is four. You may only apply as a group one time.」12–17 岁只能单人报青少年抽签。\n- 「All applicants will have an equal chance of being selected. However, the number of available permits will decrease over time.」没中的可以再报没报过的区。\n- **2027 年抽签区和名额**：26 区 15、28 区 25、51 区 230、52 区 75、56 区 170、58 区 40、60 区 20、62 区 20、63 区 15、64 区 40、67 区 40、68 区 35、70 区 29；只准弓猎：66 区 30、69 区 10。51 区 Yale-Myers 11 月 17–26 日（「A」季，只准无毒弹）；其余 11 月 17 日–12 月 7 日；只准弓猎区 9 月 15 日–12 月 31 日。\n- **MDC 区（58、64、66、67）**：18 岁以上；中签者要参加 2027 年 9 月 8 日在 Sessions Woods WMA（Burlington）的赛前会、通过 MDC 背景调查、签免责书；周日不准打猎，不准打郊狼和狐。\n- 中了的许可在 1 月 31 日前没买就作废；3 月 15 日上午 9:30 起剩余许可先到先得（网上或代理点）。2028 年抽签 2028 年 1 月 3 日开放。\n- 详细规则和非居民资格见本页「抽签」部分。",
+      "url": "https://portal.ct.gov/-/media/deep/hunting_trapping/pdf_files/2027deerlottery.pdf"
+    },
+    {
+      "id": "ct-first-come-permits",
+      "essential": false,
+      "titleZh": "先到先得的许可：周六环颈雉许可、需要许可的狩猎区、Yale-Myers 通行证、州有地诱捕",
+      "summaryZh": "除了鹿抽签，康州的其他限量许可都是先到先得：10 月 16 日–11 月 13 日周六在两处放养地打环颈雉 / 小型猎物要周六许可（前一个周一上午 7 点放出，每季最多 3 张）；Permit-Required 狩猎区要免费每日许可（提前 3–5 天）；Yale-Myers Forest 要季节通行证（到 3 月 31 日）。",
+      "bodyZh": "- **周六环颈雉和小型猎物许可**：「Saturday permits are required of any hunter wishing to hunt small game or pheasants on Saturdays between October 16 - November 13, 2027, at Eversource Skiff Mountain Cooperative WMA and Naugatuck State Forest (West Block).」「Only 3 Saturday permits can be secured for the season. Once secured, permits cannot be canceled.」\n- **Permit-Required Hunting Areas**：私人或镇有土地上的合作猎区，持有效执照的人免费领每日许可，先到先得，提前 3–5 天；这些地方不准用任何口径的步枪或手枪，霰弹不能大于 2 号。\n- **Yale-Myers Forest**：小型猎物、水禽和火鸡的季节通行证 2026 年 12 月 1 日起在网上系统领，2027 年 3 月 31 日后不再发；只准无毒弹，不准周日打，不准打披肩榛鸡和丘鹬。\n- **州有地诱捕许可**：每个单元（康涅狄格河以东 / 以西）$60，邮寄申请给 Sessions Woods，11 月–3 月 31 日有效。\n- **Aquarion Water Company** 的弓猎通行许可由水务公司另行申请（本站没访问）。\n- 替换无角鹿标签和 Earn-A-Buck 标签（只在 11、12 区用）在指定检查站按数量限量发放。",
+      "url": "https://portal.ct.gov/-/media/deep/hunting_trapping/pdf_files/2027-ct-hunting-guide.pdf"
+    },
+    {
+      "id": "ct-hunter-education",
+      "essential": true,
+      "titleZh": "猎人教育：外州证书承认（网上课程要有实地课），弓猎要写明 Bowhunter Education 的证书",
+      "summaryZh": "买执照要出示猎人教育证书或近 5 年内的康州居民执照；外州证书承认，但网上课程必须有实地课，外州的学徒 / 导师执照不算。弓猎许可要弓猎教育证书，外州的证书要写明是 Bowhunter Education；以前的弓猎执照不再算数。",
+      "bodyZh": "- 「No hunting or trapping licenses will be issued to any person unless proof is provided that they have held a RESIDENT license in the respective discipline within the last 5 years OR the person has a certificate indicating successful completion of a Connecticut Conservation Education/Firearms Safety (CE/FS) course (or recognized equivalent) in the respective discipline for which they are applying.」——外州居民只能用证书。\n- 「Hunter education coursework may have been completed online but MUST have been accompanied by a field day.」「“Apprentice” or “Mentored” hunting licenses issued in other states do not qualify.」\n- **弓猎**：「Certifications from another state or country must specify Bowhunter Education.」复印件可以，不要寄原件。\n- **诱捕**：要诱捕课证书（同样规则）；用带垫金属夹在陆地上捕郊狼（12 月 1 日–1 月 31 日）另要 DEEP 认可的郊狼诱捕课。\n- **年龄**：12 岁以上才能打猎；12–15 岁要有执照并由 18 岁以上持照猎人陪同，每个成人最多带 2 名。",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/hunting-and-trapping-licenses"
+    },
+    {
+      "id": "ct-orange",
+      "essential": true,
+      "titleZh": "荧光橙：9 月 1 日–2 月底至少 400 平方英寸；弓猎（11 月 17 日–12 月 31 日除外）、火鸡、水禽从掩体可免",
+      "summaryZh": "9 月 1 日到 2 月最后一天，打猎的人要在腰以上穿至少 400 平方英寸、四面可见的荧光橙。免穿：9 月 15 日–11 月 16 日和 1 月的弓猎鹿；11 月 17 日–12 月 31 日在 10 英尺以上树台的弓猎者；火鸡猎人；在船、掩体或固定位置打水禽和短嘴鸦；从掩体打郊狼和狐（枪猎鹿季和秋季枪猎火鸡季除外）；在自己土地上的地主。",
+      "bodyZh": "- 「During the period September 1 through the last day of February, hunters (including persons hunting with deer damage permits) are required to wear at least 400 square inches of fluorescent orange clothing above the waist and visible from all sides.」DEEP 建议另戴橙色帽子。\n- 免穿：弓猎鹿 9 月 15 日–11 月 16 日和 1 月 1–31 日；11 月 17 日–12 月 31 日在离地 10 英尺以上的树台上可以脱；枪猎和弓猎火鸡；在船、掩体或固定位置打水禽；在掩体或固定位置打短嘴鸦；从掩体打郊狼和狐（枪猎鹿季和秋季枪猎火鸡季除外）；夜间打浣熊和负鼠；在自己土地上打鹿的地主（家属仍要穿）。\n- 弓猎早季和晚季可以用假鹿，但搬运时要包上 400 平方英寸荧光橙；11 月 17 日–12 月 31 日不准用假鹿。",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/hunting-laws-and-regulations"
+    },
+    {
+      "id": "ct-reporting",
+      "essential": true,
+      "titleZh": "鹿和火鸡：马上填收获标签，24 小时内网上或电话报告；不用去检查站",
+      "summaryZh": "打到鹿或火鸡马上填好并签收获标签（可以复印或手写），一直和动物在一起直到分割食用；24 小时内网上或打 1-877-337-4868 报告，把确认号写在标签上。「Deer hunters are NO longer required to bring their deer to a check station.」",
+      "bodyZh": "- 标签：DEEP 的 Deer/Turkey Harvest Tag，手写的要签名，写上 Conservation ID、姓名、日期、时间、镇和许可类型；运输时可以放在口袋里，离开动物时要留在动物上。\n- 报告：「During the entire season, deer harvests must be reported via the Department's website or by calling 1-877-337-4868 within 24 hours.」报告要知道镇的 3 位数代码（州有地还要狩猎地代码）。本站不链接报告系统。\n- **替换标签（只在 11、12 区用）**：24 小时内报告、72 小时内把无角鹿尸体或头带到指定检查站，换一张替换无角鹿标签；同季在私有地登记 3 头无角鹿可以换 Earn-A-Buck （公母不限）标签。数量有限。\n- **猎鸟**：在私人狩猎场、训犬区和获批的豁免区打的放养鸟每只要挂写有姓名和日期的标签（可以手写）。\n- **狐和郊狼**：打到的要网上或电话报告，或者挂毛皮标签；水獭、河狸、狐、郊狼、渔貂、水貂的毛皮在出售或留用前要挂标签（免费，见诱捕规则）。",
+      "url": "https://portal.ct.gov/deep/hunting/tagging-and-reporting-deer-and-turkey-harvests"
+    },
+    {
+      "id": "ct-cwd",
+      "essential": true,
+      "titleZh": "CWD：外州（含加州）的鹿和马鹿只准带去骨肉进康州；禁止用天然鹿尿",
+      "summaryZh": "「CWD has not been found in Connecticut or New England.」康州禁止从发现 CWD 的州或省带入鹿和马鹿的尸体或部位，「unless the meat has been de-boned」（手册另列清理干净的头盖骨）；名单包括加州、纽约、宾州等。全州禁止使用天然鹿尿产品。",
+      "bodyZh": "- DEEP：「a state regulation prohibits all use of natural deer urine products」。\n- 「Another state regulation prohibits hunters from transporting into Connecticut any deer or elk carcasses or part thereof from any state where CWD has been documented, unless the meat has been de-boned.」2027 年名单有 New York、Pennsylvania、Maryland、Delaware、California 等 37 个州和 5 个加拿大省份（见手册第 35 页）。\n- **诱饵**：1–10 区和 11、12 区的州有地禁止用诱饵（任何给鹿吃的食物、矿物或化学品）打鹿；只有 11、12 区的私有地可以。\n- DEEP 网站有 CWD、EHD（2026 年没有确诊）和兔出血症（RHDV2）的信息。",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/deer-hunting"
+    },
+    {
+      "id": "ct-sunday",
+      "essential": true,
+      "titleZh": "周日：私有地所有物种都能打（Public Act 25-138），候鸟和州有地不行",
+      "summaryZh": "「Sunday hunting is permitted on private land for all species using any approved hunting implement allowed for the current open season」——鹿、火鸡、小型猎物和猎鸟周日只能在私有地打；候鸟（水禽、雁、丘鹬、沙锥、秧鸡、短嘴鸦）周日在任何土地都不准；离标记的公共步道 40 码内周日不准打；州有地和管制猎区周日不准打鹿。",
+      "bodyZh": "- 2027 年手册和「What Is New in 2027」：「Hunting migratory birds (waterfowl, geese, woodcock, snipe, rails, crows) remains prohibited on Sundays on all land types.」「Hunting on Sundays is not allowed within 40 yards of blazed public trails.」\n- 鹿和火鸡：「Deer hunting is allowed on Sundays on private land only with any legal hunting implement allowed for the deer season you are participating in.」鹿的禁止事项包括「Sunday hunting on state land or otherwise designated controlled hunting area.」——所以以前「周日只准私有地弓猎鹿」的限制已经放宽到所有合法武器。\n- 私有地许可：鹿和火鸡要地主书面许可，许可表上要写明是否允许周日打猎；小型猎物每天（包括周日）都要地主许可，口头即可。\n- 持照私人狩猎场和训犬区在镇允许时周日可以打；获批的野外选拔赛也可以。MDC 抽签区和 Yale-Myers Forest 周日不准打。\n- 候鸟手册：「Migratory bird hunters are reminded that the state law allowing Sunday hunting on private lands does not include migratory birds.」候鸟季节表「All Dates Inclusive - Except Sundays」。\n- 注意：州议会网站上的 CGS 26-73 条文和手册的法条索引还写着周日只有私人狩猎场和私有地弓猎鹿的例外，晚于 Public Act 25-138；以 DEEP 2027 年手册为准。",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/hunting-laws-and-regulations"
+    },
+    {
+      "id": "ct-private-land",
+      "essential": true,
+      "titleZh": "私有地：鹿和火鸡要地主签的 DEEP 书面许可表并随身带；小型猎物每天要许可（口头即可）",
+      "summaryZh": "在私有地打鹿或火鸡要带当季的 DEEP 官方许可表，写明允许的武器和周日是否可以打，有地主亲笔签名；用步枪或左轮打鹿要 10 英亩以上。2027 年起小型猎物每天（包括周日）都要地主许可，口头即可。诱捕要每年更新的书面许可。",
+      "bodyZh": "- 「The form must be dated for the current season, indicate the hunting implement types authorized by the landowner, indicate whether or not Sunday hunting is allowed, and have the landowner's original signature.」\n- 「A landowner must have a minimum of 10 acres to authorize the use of a rifle or revolver for deer hunting.」霰弹枪、前装枪和弓没有最小面积。\n- 新规：「Permission from private landowners to hunt small game is required every day of the week, including Sundays, but verbal permission is sufficient.」\n- 500 英尺规则：不准在有人或家畜的建筑 500 英尺内打猎、开枪或带上膛的枪（潮间带从岸上或靠岸掩体打水禽 250 英尺），除非有业主书面同意。\n- 诱捕：私有地要地主书面许可，每年更新。",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/hunting-laws-and-regulations"
+    },
+    {
+      "id": "ct-state-land",
+      "essential": true,
+      "titleZh": "州有地：不准用大于 .22 边缘发火的步枪 / 手枪，霰弹不大于 2 号，不准 ATV、永久树台和周日打猎",
+      "summaryZh": "州有地（州立森林、WMA、可以打猎的州立公园）上：步枪和手枪只准 .22 边缘发火以下（州租用地和需要许可的狩猎区什么口径都不准）；霰弹不能大于 2 号（水禽可用 BB 钢弹）；州有地打鹿只准 12、16、20 号霰弹枪独头弹或前装枪；不准 ATV；可以用便携树台、不准永久树台；只在指定射击场打靶；周日不准打猎；Westport 全镇禁猎。",
+      "bodyZh": "- 「Rifles or handguns using ammunition larger than .22 caliber rimfire are prohibited on state-owned land. Rifles or handguns of any caliber are prohibited on State-leased and Permit-Required Hunting Areas」。用步枪或手枪打火鸡和候鸟（短嘴鸦除外）全州都不准。\n- 霰弹：州有地不准带大于 2 号的霰弹（从船、掩体或固定位置打水禽可以用到 BB 钢弹）。州有地鹿季：12、16、20 号霰弹枪独头弹，弹仓最多 3 发，或前装枪。\n- 「The use of all-terrain vehicles is prohibited on state land」（残疾猎人例外）；不要把车停在大门前。\n- 树台：不要搭会伤树的永久树台，便携树台（爬树式、梯式、挂式）可以，季末请拆走；建议用全身安全带。\n- 「Trap or target shooting on any state property or public hunting area is prohibited unless the area is a designated shooting range.」\n- 「By special state regulation, hunting within Westport is prohibited.」车里的枪不准上膛。\n- 每块地开放哪些猎物看 DEEP 的公共狩猎地名单和互动地图；部分区段只准弓猎；州有地鹿和火鸡的季节不按私有地的管理区。",
+      "url": "https://portal.ct.gov/-/media/deep/hunting_trapping/pdf_files/2027-ct-hunting-guide.pdf"
+    },
+    {
+      "id": "ct-deer",
+      "essential": false,
+      "titleZh": "鹿：私有地按 13 个管理区，州有地另有季节；弓猎许可自带标签，枪猎每季一张 $68 许可",
+      "summaryZh": "2027 年：弓猎 9 月 15 日–12 月 31 日（州有地 9 月 15 日–11 月 16 日、12 月 22–31 日；11、12 区私有地加 1 月）；私有地霰弹枪 / 步枪 / 左轮和州有地免抽签 11 月 17 日–12 月 7 日；前装枪私有地 12 月 8–31 日、州有地 12 月 8–21 日；地主 11 月 1 日–12 月 31 日。射猎时间日出前半小时到日落。",
+      "bodyZh": "- **弓猎**：2 头公母不限 + 2 头无角（共 4 头），11、12 区 1 月私有地再加 1 + 1；只要弓猎许可；弓 40 磅以上，十字弓 125 磅以上、箭长 18 英寸以上，箭头至少两刃、7/8 英寸宽；弓猎时不准带枪；没有最小面积。\n- **私有地霰弹枪 / 步枪 / 左轮**（11 月 17 日–12 月 7 日）和**私有地前装枪**（12 月 8–31 日）：全州 1 头公母不限 + 1 头无角；2、4A 区只有 1 头公母不限（「Antlerless Only」标签无效）；7 区再加 1 头无角；11、12 区再加 2 头无角。步枪 6 mm（.243）以上、左轮 .357 以上，只在 10 英亩以上且地主允许的地。\n- **州有地**：免抽签霰弹枪 11 月 17 日–12 月 7 日 1 头公母不限；前装枪 12 月 8–21 日 1 头公母不限；抽签区见抽签规则；12、16、20 号霰弹枪独头弹，最多 3 发。\n- **青少年鹿猎日**：2027 年 11 月 6–13 日（州有地周日除外）。\n- 禁止：用狗追鹿、在机动车 / 雪地车 / ATV 上打猎、用灯、在 1–10 区和 11、12 区州有地用诱饵、在州有地和管制猎区周日打猎、从公路上或跨公路开枪、日落后打猎、用消音器打鹿、没有地主许可打猎。前装枪定义：「To qualify as a muzzleloader, the projectile must be loaded from the muzzle end.」",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/deer-hunting"
+    },
+    {
+      "id": "ct-turkey",
+      "essential": false,
+      "titleZh": "火鸡：春季 4 月 28 日–5 月 29 日 5 只有须火鸡；秋季弓猎 2 只、秋季枪猎 10 月 2–31 日 3 只；不抽签",
+      "summaryZh": "火鸡不再有许可或标签费：执照 + $28 猎鸟保育印花。春季州有地和私有地合计 5 只有须火鸡；秋季弓猎（同鹿弓猎日期）2 只公母不限；秋季枪猎 10 月 2–31 日 3 只公母不限。只准霰弹枪（20 号以上、4–7½ 号弹）和弓；不准用活诱子、诱饵和电子鸣叫器。",
+      "bodyZh": "- **非居民执照**：春季——猎鸟保育印花 + 3 天鸟类执照、枪猎执照或弓猎许可三者之一；秋季弓猎——弓猎许可 + 印花；秋季枪猎——3 天执照或枪猎执照 + 印花。\n- **限额**：春季「5 bearded birds (on private land, state land, or a combination of both)」；秋季弓猎「2 either sex」；秋季枪猎「3 either sex」。地主的免费印花不增加限额。\n- **武器**：霰弹枪 20 号以上、4、5、6、7、7½ 号弹，最多 3 发；弓同鹿；不准用步枪或手枪。可以用假火鸡，不准用活诱子；DEEP 劝阻用扇子潜近。\n- 私有地要地主书面许可表；周日只准在私有地；青少年春季猎日 4 月 17–24 日。\n- 东部部分火鸡有脚环，打到的除了报告还要报脚环号。",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/wild-turkey-hunting"
+    },
+    {
+      "id": "ct-migratory",
+      "essential": false,
+      "titleZh": "候鸟：North / South 两区（以 95 号州际为界），周日全停；州候鸟印花 $17 含 HIP，野鸭和雁加 $25 联邦印花",
+      "summaryZh": "2026-27：野鸭和骨顶北区 10 月 10–17 日、11 月 7–11 日、11 月 14 日–1 月 9 日，南区 10 月 10–12 日、11 月 11 日、11 月 14 日–1 月 19 日，每天 6 只；加拿大雁按 AP、AFRP、NAP-H 三个单元；雪雁到 3 月 10 日；黑雁每天 1 只。只准 10 号及以下霰弹枪，水禽、秧鸡和骨顶要无毒弹。",
+      "bodyZh": "- 「North Zone: The portion of the state north of Interstate 95」，South Zone 是 95 号州际以南。「All Dates Inclusive - Except Sundays」。射猎时间日出前半小时到日落（9 月加拿大雁季到日落后半小时，可以不装弹塞）。\n- **野鸭**每天 6 只：绿头鸭 4（最多 2 只母）、林鸳鸯 3、黑鸭 2、红头潜鸭 2、针尾鸭 3、帆背潜鸭 2、斑背潜鸭 1（北区 11 月 14 日起、南区 12 月 26 日起 2 只）；海鸭每天最多 4 只（含在 6 只内：黑海番鸭等 3、长尾鸭 3、绒鸭 3 其中母 1）；「Season for Harlequin Ducks is closed.」骨顶每天 15 只。\n- **加拿大雁**：9 月季北区 9 月 1–30 日、南区 9 月 15–30 日每天 15 只；AP 单元（只在北区）10 月 10–17 日、11 月 21 日–12 月 14 日每天 3 只，AP 晚季 12 月 15 日–2 月 13 日 5 只；AFRP 10 月 10–17 日、11 月 21 日–2 月 13 日 5 只；NAP-H 北区 10 月 10–17 日、11 月 10 日–1 月 9 日，南区 10 月 10–12 日、11 月 9 日–1 月 14 日 2 只；NAP-H 晚季（南区 Quinnipiac River 以东）1 月 15 日–2 月 13 日 5 只。各镇属于哪个单元见 DEEP 的按镇表。\n- **雪雁**10 月 1 日–1 月 9 日、2 月 16 日–3 月 10 日每天 25 只不限持有；**黑雁**北区 12 月 7 日–1 月 9 日、南区 12 月 16 日–1 月 19 日每天 1 只。\n- **丘鹬**10 月 22 日–12 月 12 日每天 3 只；**沙锥**9 月 1 日–10 月 10 日、10 月 17 日–1 月 8 日每天 8 只；**秧鸡**9 月 1 日–10 月 15 日、10 月 23 日–11 月 27 日（弗吉尼亚秧鸡和黑腹秧鸡 25 只，长嘴秧鸡和王秧鸡 10 只其中王秧鸡最多 1 只）；**短嘴鸦**见短嘴鸦条目。康州没有哀鸽、水鸡和天鹅猎季。\n- 枪：只准 10 号及以下霰弹枪（短嘴鸦除外），最多 3 发；水禽、秧鸡、骨顶只准无毒弹（不大于 BB 钢弹）；丘鹬、沙锥、短嘴鸦不要求无毒弹。2026-27 新变化：Old Lyme 的 Black Hall River 一段临时禁猎水禽。\n- 青少年水禽猎日 2026 年 10 月 3 日和 10 月 31 日（已过）。",
+      "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/season-dates-and-bag-limits"
+    },
+    {
+      "id": "ct-game-birds",
+      "essential": false,
+      "titleZh": "环颈雉等放养猎鸟：州有地和合作猎区放养，每天 2 只、每季 10 只；要 $28 猎鸟保育印花",
+      "summaryZh": "环颈雉、石鸡、灰山鹑 1 月 1 日–2 月 28 日、10 月 16 日–12 月 31 日，每天 2 只、每季 10 只；山齿鹑 10 月 16–30 日（部分地区延长）；披肩榛鸡 10 月 16 日–11 月 30 日每天 1 只、每季 8 只。DEEP 在州有地、州管理地和需要许可的狩猎区放养环颈雉（10 月第三个周六前开始到 12 月初）。",
+      "bodyZh": "- 执照：枪猎执照、弓猎许可或 3 天鸟类执照 + 猎鸟保育印花 $28。射猎时间日出前半小时到日落后半小时。\n- 青少年环颈雉日 2027 年 10 月 9 日；10 月 16 日–11 月 13 日的周六，Eversource Skiff Mountain 和 Naugatuck SF West Block 要周六许可（先到先得）。\n- 山齿鹑在 Nod Brook WMA 和 Flaherty、Mansfield、Sugarbrook 训犬场有延长季。\n- 披肩榛鸡猎人请填 DEEP 的 Ruffed Grouse Hunter Log；Yale-Myers 不准打披肩榛鸡和丘鹬。\n- 到放养的州有地打猎时，身上不要带私人狩猎场打的环颈雉（会算进当天限额）。",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/small-game-and-pheasant-hunting"
+    },
+    {
+      "id": "ct-furbearers",
+      "essential": false,
+      "titleZh": "毛皮动物：狩猎（浣熊、负鼠、狐、郊狼）和诱捕分开；毛皮要挂标签，不准用套索",
+      "summaryZh": "枪猎执照或弓猎许可就能打浣熊、负鼠（1 月 1–16 日、10 月 16 日–12 月 31 日）、狐（1 月 1 日–2 月 28 日、10 月 16 日–12 月 31 日，每天 3 只、每季 30 只）和郊狼（全年）。诱捕要诱捕执照（非居民 $250）：多数物种 11 月 7 日–3 月 15 日，河狸 12 月–3 月 31 日，渔貂 11 月 20 日–12 月 31 日（2 只）。",
+      "bodyZh": "- **狩猎**：浣熊每天 5 只；负鼠、郊狼不限；浣熊和负鼠夜里可以打（枪猎鹿季 11 月 17 日–12 月 7 日只能在夜里），夜里不准用大于 .22 边缘发火的枪或大于 2 号的霰弹；狐和郊狼日出前半小时到日落后半小时。电子鸣叫器只准用于短嘴鸦、郊狼、小型猎物和鹿。\n- **诱捕季**：水獭 1 月 1 日–3 月 15 日、11 月 7 日–12 月 31 日（8 只）；河狸 1 月 1 日–3 月 31 日、12 月 1–31 日；水貂、麝鼠、鼬、郊狼、灰狐、赤狐、浣熊、负鼠、臭鼬 1 月 1 日–3 月 15 日、11 月 7 日–12 月 31 日不限量；渔貂 11 月 20 日–12 月 31 日 2 只，尸体必须交 DEEP。\n- **陷阱**：「The use of any type of snare.」被禁止；不带垫的金属夹和钢丝夹只准在水下；带垫金属夹只准在洞穴或水下（上过郊狼课的人 12 月 1 日–1 月 31 日可以在 10 英亩以上、地主书面允许的私有地陆上捕郊狼）；24 小时内要巡一次夹子；夹子上要写名字。\n- **毛皮标签**：河狸、水獭、赤狐、灰狐、水貂、郊狼、渔貂的毛皮在出售或留用前要免费挂标签（2027 年 3 月 13、20、27 日和 4 月 3 日）；猎人打的狐和郊狼可以改为网上或电话报告。\n- **保护物种**：「Any skin, pelt, or carcass of protected species, including bobcat and black bear, may not be sold, purchased, or possessed unless」合法取得且另挂标签——康州没有短尾猫和黑熊的猎季。",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/furbearer-trapping-seasons"
+    },
+    {
+      "id": "ct-general",
+      "essential": false,
+      "titleZh": "一般规定：10 月 9–16 日禁猎期、500 英尺规则、车里的枪不准上膛、禁止从车上打猎",
+      "summaryZh": "2027 年 10 月 9 日到 10 月 16 日日出前半小时，除秧鸡、水禽、松鼠、鹿、火鸡、郊狼等外全州禁猎和禁止训犬。离有人或家畜的建筑 500 英尺内不准打猎。车里的枪不准上膛，不准从机动车上打猎。",
+      "bodyZh": "- 禁猎期：「No hunting and no training of dogs from October 9 through 1/2-hour before sunrise, EDT, on October 16, 2027, except for the hunting of rails in marshes; waterfowl hunting; legal squirrel, deer, turkey, and coyote hunting」以及持照狩猎场、选拔赛和获批的训犬。\n- 「It is prohibited to carry a loaded firearm in a vehicle.」（持康州手枪携带许可的人带手枪除外）；「Hunting or shooting from a motor vehicle is prohibited.」\n- 不准从公路上或跨公路开枪；不准朝射程内的人、建筑或家畜开枪。\n- 私有地鹿季用大于 .22 长步枪弹的枪，要有私有地鹿许可和地主许可表。.17 边缘发火在能用 .22 边缘发火的地方都可以用。\n- 用手枪打猎要有州和镇要求的持枪许可。",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/hunting-laws-and-regulations"
+    },
+    {
+      "id": "ct-refuges",
+      "essential": false,
+      "titleZh": "国家野生动物保护区：McKinney 和 Conte 的单元凭签名的 USFWS Hunt Brochure 打猎，不抽签",
+      "summaryZh": "Stewart B. McKinney 国家野生动物保护区的部分单元（Calf Island、Great Meadows、Chimon 和 Sheffield Islands、Salt Meadow）和 Silvio O. Conte 国家野生动物保护区的单元可以按规定打水禽或弓猎鹿等，猎人要随身带签名的 USFWS Hunt Brochure；各单元有自己的日期和物种限制。",
+      "bodyZh": "- 「Hunters must have a signed USFWS Hunt Brochure at all times.」\n- 例：Great Meadows 单元只准水禽和弓猎鹿，水禽在常规州季的周二、周三、周六；常规季后加拿大雁和雪雁除周日外每天可以打。\n- 具体单元和规则见 DEEP 2027 年手册第 51–52 页和 USFWS 的保护区页面（本站没读保护区 PDF）。",
+      "url": "https://portal.ct.gov/-/media/deep/hunting_trapping/pdf_files/2027-ct-hunting-guide.pdf"
+    },
+    {
+      "id": "ct-reptiles-amphibians",
+      "essential": false,
+      "titleZh": "拟鳄龟：7 月 15 日–9 月 30 日每天 5 只、背甲 13 英寸以上，禁止买卖；蛙按钓鱼法规",
+      "summaryZh": "拟鳄龟 7 月 15 日–9 月 30 日，每天 5 只、持有 10 只、每季 10 只，背甲至少 13 英寸；可以手抓、抄网、龟钩、龟笼（要免费背书）和钓线。「The commercial trade of snapping turtles is prohibited」。蛙（北方豹蛙除外）是钓鱼法规里的饵料物种，要钓鱼执照。",
+      "bodyZh": "- **拟鳄龟**：「Using traps to catch snapping turtles requires a Snapping Turtle Trapping Endorsement.」每人最多 3 个龟笼，龟笼要能让龟浮上来呼吸，网眼 1 英寸以上，有 7.5 英寸逃生口，挂上 Conservation ID 牌；龟蛋和龟巢受保护。\n- **蛙**：2026 年钓鱼手册的饵料物种包括「frogs (except northern leopard frog)」，个人用途可以抓（要休闲钓鱼执照），开放钓鱼季可以手抓、钓和抄网，不限量；只有持商业饵料执照才能卖。手册没有专门的牛蛙季。\n- 发现淡水龟走私请报 DEEP 的 TIP 热线 1-800-842-4357。",
+      "url": "https://portal.ct.gov/deep/hunting/snapping-turtle-regulations"
+    }
+  ],
+  "sources": [
+    {
+      "label": "DEEP：Hunting and Trapping（康涅狄格州狩猎和诱捕总页）",
+      "url": "https://portal.ct.gov/deep/hunting/ct-hunting-and-trapping",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DEEP：2027 Connecticut Hunting and Trapping Guide（PDF，60 页，2026 年 12 月版）",
+      "url": "https://portal.ct.gov/-/media/deep/hunting_trapping/pdf_files/2027-ct-hunting-guide.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DEEP：2027 Connecticut Hunting and Trapping Guide 网页版目录",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DEEP：2027 Summary of Hunting Season Dates（季节总表 PDF）",
+      "url": "https://portal.ct.gov/-/media/deep/hunting_trapping/pdf_files/seasonsummary2027.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DEEP：What Is New in 2027（2027 年新规：小型猎物口头许可、前装枪定义、周日狩猎、CWD 州名单）",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/what-is-new-in-2027",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DEEP：Hunting and Trapping Licenses（2027 年居民 / 非居民执照、弓猎许可、3 天鸟类执照、印花、鹿许可、猎人教育；2026 年 11 月 30 日更新）",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/hunting-and-trapping-licenses",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DEEP：Hunting Licenses and Permits（执照购买渠道、DEEP 办公室）",
+      "url": "https://portal.ct.gov/deep/hunting/hunting-licenses-and-permits",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DEEP：Hunting Laws and Regulations（周日狩猎、一般限制、合法枪支和弓、荧光橙、私有地许可、HIP）",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/hunting-laws-and-regulations",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DEEP：Deer Hunting（2027 年鹿季、限额、许可、抽签区和名额、CWD 提醒；2026 年 11 月 30 日更新）",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/deer-hunting",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DEEP：2027 Deer Lottery（抽签问答、申请说明和抽签区名单 PDF）",
+      "url": "https://portal.ct.gov/-/media/deep/hunting_trapping/pdf_files/2027deerlottery.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DEEP：Wild Turkey Hunting（2027 年春季、秋季弓猎和秋季枪猎火鸡季）",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/wild-turkey-hunting",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DEEP：Small Game and Pheasant Hunting（2027 年猎鸟、小型猎物、毛皮动物狩猎季和周六环颈雉许可）",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/small-game-and-pheasant-hunting",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DEEP：Furbearer Trapping Seasons（2027 年诱捕季、毛皮标签日期、州有地诱捕许可、合法陷阱；2026 年 12 月 4 日更新）",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/furbearer-trapping-seasons",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DEEP：Public and Permit-Required Hunting Areas（公共狩猎地和需要许可的狩猎区规定）",
+      "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/public-and-permit-required-hunting-areas",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DEEP：Connecticut Public Hunting Areas - 2027（公共狩猎地名单 PDF）",
+      "url": "https://portal.ct.gov/-/media/deep/hunting_trapping/pdf_files/2027huntingarealist.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DEEP：Public Hunting Areas（公共狩猎地和互动地图入口）",
+      "url": "https://portal.ct.gov/deep/hunting/public-hunting-areas",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DEEP：Deer and Turkey Management Zone Map（鹿和火鸡管理区地图）",
+      "url": "https://portal.ct.gov/deep/hunting/deer-and-turkey-management-zone-map",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DEEP：Tagging and Reporting Deer and Turkey Harvests（标签和 24 小时报告）",
+      "url": "https://portal.ct.gov/deep/hunting/tagging-and-reporting-deer-and-turkey-harvests",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DEEP：Pheasant Hunting（环颈雉放养地点和每季放养数）",
+      "url": "https://portal.ct.gov/deep/hunting/pheasant-hunting",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DEEP：Junior Hunter Training Days（青少年猎日）",
+      "url": "https://portal.ct.gov/deep/hunting/junior-hunter-training-days",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DEEP：Connecticut Hunter Education（猎人教育课程）",
+      "url": "https://portal.ct.gov/deep/hunting/cefs/connecticut-hunter-education",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DEEP：Snapping Turtle Regulations（拟鳄龟季节、限额、方法和免费诱捕背书；2026 年 9 月 16 日更新）",
+      "url": "https://portal.ct.gov/deep/hunting/snapping-turtle-regulations",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DEEP：2026-2027 Connecticut Migratory Bird Hunting Guide（候鸟手册 PDF）",
+      "url": "https://portal.ct.gov/-/media/deep/hunting_trapping/pdf_files/mgbguide2026-2027.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DEEP：Season Dates and Bag Limits（2026-2027 候鸟季节和限额、North / South 区、迁徙加拿大雁分区；2026 年 11 月 13 日更新）",
+      "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/season-dates-and-bag-limits",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DEEP：State and Federal Stamps and HIP（州候鸟保育印花、HIP、联邦候鸟印花）",
+      "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/state-and-federal-stamps-and-hip",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DEEP：Federal, State, and Local Regulations（候鸟的联邦和州规定）",
+      "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/federal-state-and-local-regulations",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DEEP：News and Notes（2026-2027 候鸟季新规、$17 印花）",
+      "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/news-and-notes",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DEEP：Waterfowl Hunting Areas（水禽狩猎地）",
+      "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/waterfowl-hunting-areas",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DEEP：2026 Connecticut Hunting and Trapping Guide（PDF；只用于 2026 年 12 月还在进行的季节）",
+      "url": "https://portal.ct.gov/-/media/deep/hunting_trapping/pdf_files/2026-ct-hunting-guide.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DEEP：2025 Connecticut Deer Program Summary（抽签区发放比例、2025 年 622 人中签）",
+      "url": "https://portal.ct.gov/-/media/deep/wildlife/pdf_files/game/deersum2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DEEP：2026 Connecticut Fishing Guide（饵料物种含蛙类、钓鱼执照价格）",
+      "url": "https://portal.ct.gov/-/media/deep/fishing/anglers_guide/2026-fishing-guide-october-2025-for-web.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "Connecticut General Statutes 第 490 章（Sec. 26-86a 鹿许可费和随机抽签、Sec. 26-73 周日狩猎）",
+      "url": "https://www.cga.ct.gov/current/pub/chap_490.htm",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "verifiedAt": "2026-12-20"
+}

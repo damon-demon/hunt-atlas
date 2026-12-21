@@ -1,0 +1,1969 @@
+{
+  "mapNoteZh": "康涅狄格州共 8 个地图层，边界全部来自官方 GIS：康涅狄格州能源与环境保护部（DEEP）在 ArcGIS Online 上发布的镇界（169 个镇）和县界（8 个历史县），以及 DEEP 网上狩猎地地图（Hunting Areas）用的私有土地鹿和火鸡管理区、迁徙加拿大雁分区和公共狩猎地图层；水禽 North / South 两区是用美国人口普查局 TIGER/Line 2025 的 95 号州际公路中心线切开 DEEP 镇界得到的；没有从 PDF 地图或图片描图。镇界和县界只画陆地和内陆水面，不含长岛海峡（Long Island Sound）水面；康涅狄格州 1960 年起已没有县政府，但 DEEP 的规定仍按 8 个县描述。鹿和火鸡管理区：1、2、3、4A、4B、5—12 共 13 个区，按镇划分，只适用于私有土地（州有土地的季节和限额另有规定）；11 区（Fairfield 县）和 12 区（Milford 到 Stonington 的 19 个沿海和近海镇）有 1 月私有土地加季、额外无角鹿标签和替换标签，2 区和 4A 区“Antlerless Only”标签无效。水禽分区：North Zone = 95 号州际公路以北，South Zone = 以南的沿海地带。迁徙加拿大雁分区：AP（Litchfield 县和 Hartford 县西部）、NAP-H（东部）、AFRP（其余地区）三个单元，有的镇分属两个单元；NAP-H 晚季只在 South Zone 中 Quinnipiac River 以东（另画一层）。公共狩猎地：158 处（约 22.7 万英亩），包括州立森林、野生动物管理区（WMA）、可以打猎的州立公园、防洪区、陆军工程兵团水库、需要每日许可的狩猎区（Permit-Required Areas）和 Stewart B. McKinney、Silvio O. Conte 两个国家野生动物保护区里凭许可打猎的单元；另画了 12 处只准弓猎的区段（和所属狩猎地重叠）。鹿抽签区：2027 年 15 个抽签区画出 10 个（区号同 DEEP）；52、58、64、66、67 区（Bristol Water Company 和 MDC 水库）DEEP 没有发布边界，没有画。没有画：狩猎地里关闭的部分、建筑物 500 英尺安全距离、沿海水禽禁猎区和掩体，DEEP 名单里没有边界的 7 处狩猎地（Bristol Water Company、MDC 的 4 个水库区块、Thomaston Dam、South Central CT Regional Water Authority）。DEEP 说明这些狩猎地边界是近似的、不完整也不精确，只供规划，现场以标示为准。为了加载快做了简化：只删减多余的点，相邻分区共用的边界简化后仍重合，边界最多偏离约 16 米；很小的岛和地块会被省略。",
+  "center": [
+    41.55,
+    -72.7
+  ],
+  "zoom": 8,
+  "layers": [
+    {
+      "layer": "towns",
+      "nameZh": "镇界（169 个镇：鹿和火鸡管理区、迁徙加拿大雁分区和狩猎地都按镇列出）",
+      "file": "towns.geojson",
+      "source": {
+        "label": "CT DEEP (ArcGIS Online), \"Connecticut Town Index\" (169 towns, field TOWN; licence CC0)",
+        "url": "https://services1.arcgis.com/FjPcSmEFuDYlIdKC/arcgis/rest/services/Connecticut_Town_Index/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "CT DEEP, Public Hunting Areas (\"Interactive Hunting Area Map\"; Deer/Turkey Management Zone Map; Connecticut Migrant Goose Zones; \"Content last updated on November 30, 2026\")",
+          "url": "https://portal.ct.gov/deep/hunting/public-hunting-areas",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "CT DEEP, Connecticut Migratory Bird Hunting Guide 2026-2027, Season Dates and Bag Limits (\"North Zone: The portion of the state north of Interstate 95\"; \"South Zone: The portion of the state south of Interstate 95\"; AP / AFRP / NAP-H goose units; \"H The portion of the South Zone east of the Quinnipiac River\"; migrant goose zones by town)",
+          "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/season-dates-and-bag-limits",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "andover",
+          "name": "Andover"
+        },
+        {
+          "zoneId": "ansonia",
+          "name": "Ansonia"
+        },
+        {
+          "zoneId": "ashford",
+          "name": "Ashford"
+        },
+        {
+          "zoneId": "avon",
+          "name": "Avon"
+        },
+        {
+          "zoneId": "barkhamsted",
+          "name": "Barkhamsted"
+        },
+        {
+          "zoneId": "beacon-falls",
+          "name": "Beacon Falls"
+        },
+        {
+          "zoneId": "berlin",
+          "name": "Berlin"
+        },
+        {
+          "zoneId": "bethany",
+          "name": "Bethany"
+        },
+        {
+          "zoneId": "bethel",
+          "name": "Bethel"
+        },
+        {
+          "zoneId": "bethlehem",
+          "name": "Bethlehem"
+        },
+        {
+          "zoneId": "bloomfield",
+          "name": "Bloomfield"
+        },
+        {
+          "zoneId": "bolton",
+          "name": "Bolton"
+        },
+        {
+          "zoneId": "bozrah",
+          "name": "Bozrah"
+        },
+        {
+          "zoneId": "branford",
+          "name": "Branford"
+        },
+        {
+          "zoneId": "bridgeport",
+          "name": "Bridgeport"
+        },
+        {
+          "zoneId": "bridgewater",
+          "name": "Bridgewater"
+        },
+        {
+          "zoneId": "bristol",
+          "name": "Bristol"
+        },
+        {
+          "zoneId": "brookfield",
+          "name": "Brookfield"
+        },
+        {
+          "zoneId": "brooklyn",
+          "name": "Brooklyn"
+        },
+        {
+          "zoneId": "burlington",
+          "name": "Burlington"
+        },
+        {
+          "zoneId": "canaan",
+          "name": "Canaan"
+        },
+        {
+          "zoneId": "canterbury",
+          "name": "Canterbury"
+        },
+        {
+          "zoneId": "canton",
+          "name": "Canton"
+        },
+        {
+          "zoneId": "chaplin",
+          "name": "Chaplin"
+        },
+        {
+          "zoneId": "cheshire",
+          "name": "Cheshire"
+        },
+        {
+          "zoneId": "chester",
+          "name": "Chester"
+        },
+        {
+          "zoneId": "clinton",
+          "name": "Clinton"
+        },
+        {
+          "zoneId": "colchester",
+          "name": "Colchester"
+        },
+        {
+          "zoneId": "colebrook",
+          "name": "Colebrook"
+        },
+        {
+          "zoneId": "columbia",
+          "name": "Columbia"
+        },
+        {
+          "zoneId": "cornwall",
+          "name": "Cornwall"
+        },
+        {
+          "zoneId": "coventry",
+          "name": "Coventry"
+        },
+        {
+          "zoneId": "cromwell",
+          "name": "Cromwell"
+        },
+        {
+          "zoneId": "danbury",
+          "name": "Danbury"
+        },
+        {
+          "zoneId": "darien",
+          "name": "Darien"
+        },
+        {
+          "zoneId": "deep-river",
+          "name": "Deep River"
+        },
+        {
+          "zoneId": "derby",
+          "name": "Derby"
+        },
+        {
+          "zoneId": "durham",
+          "name": "Durham"
+        },
+        {
+          "zoneId": "east-granby",
+          "name": "East Granby"
+        },
+        {
+          "zoneId": "east-haddam",
+          "name": "East Haddam"
+        },
+        {
+          "zoneId": "east-hampton",
+          "name": "East Hampton"
+        },
+        {
+          "zoneId": "east-hartford",
+          "name": "East Hartford"
+        },
+        {
+          "zoneId": "east-haven",
+          "name": "East Haven"
+        },
+        {
+          "zoneId": "east-lyme",
+          "name": "East Lyme"
+        },
+        {
+          "zoneId": "east-windsor",
+          "name": "East Windsor"
+        },
+        {
+          "zoneId": "eastford",
+          "name": "Eastford"
+        },
+        {
+          "zoneId": "easton",
+          "name": "Easton"
+        },
+        {
+          "zoneId": "ellington",
+          "name": "Ellington"
+        },
+        {
+          "zoneId": "enfield",
+          "name": "Enfield"
+        },
+        {
+          "zoneId": "essex",
+          "name": "Essex"
+        },
+        {
+          "zoneId": "fairfield",
+          "name": "Fairfield"
+        },
+        {
+          "zoneId": "farmington",
+          "name": "Farmington"
+        },
+        {
+          "zoneId": "franklin",
+          "name": "Franklin"
+        },
+        {
+          "zoneId": "glastonbury",
+          "name": "Glastonbury"
+        },
+        {
+          "zoneId": "goshen",
+          "name": "Goshen"
+        },
+        {
+          "zoneId": "granby",
+          "name": "Granby"
+        },
+        {
+          "zoneId": "greenwich",
+          "name": "Greenwich"
+        },
+        {
+          "zoneId": "griswold",
+          "name": "Griswold"
+        },
+        {
+          "zoneId": "groton",
+          "name": "Groton"
+        },
+        {
+          "zoneId": "guilford",
+          "name": "Guilford"
+        },
+        {
+          "zoneId": "haddam",
+          "name": "Haddam"
+        },
+        {
+          "zoneId": "hamden",
+          "name": "Hamden"
+        },
+        {
+          "zoneId": "hampton",
+          "name": "Hampton"
+        },
+        {
+          "zoneId": "hartford",
+          "name": "Hartford"
+        },
+        {
+          "zoneId": "hartland",
+          "name": "Hartland"
+        },
+        {
+          "zoneId": "harwinton",
+          "name": "Harwinton"
+        },
+        {
+          "zoneId": "hebron",
+          "name": "Hebron"
+        },
+        {
+          "zoneId": "kent",
+          "name": "Kent"
+        },
+        {
+          "zoneId": "killingly",
+          "name": "Killingly"
+        },
+        {
+          "zoneId": "killingworth",
+          "name": "Killingworth"
+        },
+        {
+          "zoneId": "lebanon",
+          "name": "Lebanon"
+        },
+        {
+          "zoneId": "ledyard",
+          "name": "Ledyard"
+        },
+        {
+          "zoneId": "lisbon",
+          "name": "Lisbon"
+        },
+        {
+          "zoneId": "litchfield",
+          "name": "Litchfield"
+        },
+        {
+          "zoneId": "lyme",
+          "name": "Lyme"
+        },
+        {
+          "zoneId": "madison",
+          "name": "Madison"
+        },
+        {
+          "zoneId": "manchester",
+          "name": "Manchester"
+        },
+        {
+          "zoneId": "mansfield",
+          "name": "Mansfield"
+        },
+        {
+          "zoneId": "marlborough",
+          "name": "Marlborough"
+        },
+        {
+          "zoneId": "meriden",
+          "name": "Meriden"
+        },
+        {
+          "zoneId": "middlebury",
+          "name": "Middlebury"
+        },
+        {
+          "zoneId": "middlefield",
+          "name": "Middlefield"
+        },
+        {
+          "zoneId": "middletown",
+          "name": "Middletown"
+        },
+        {
+          "zoneId": "milford",
+          "name": "Milford"
+        },
+        {
+          "zoneId": "monroe",
+          "name": "Monroe"
+        },
+        {
+          "zoneId": "montville",
+          "name": "Montville"
+        },
+        {
+          "zoneId": "morris",
+          "name": "Morris"
+        },
+        {
+          "zoneId": "naugatuck",
+          "name": "Naugatuck"
+        },
+        {
+          "zoneId": "new-britain",
+          "name": "New Britain"
+        },
+        {
+          "zoneId": "new-canaan",
+          "name": "New Canaan"
+        },
+        {
+          "zoneId": "new-fairfield",
+          "name": "New Fairfield"
+        },
+        {
+          "zoneId": "new-hartford",
+          "name": "New Hartford"
+        },
+        {
+          "zoneId": "new-haven",
+          "name": "New Haven"
+        },
+        {
+          "zoneId": "new-london",
+          "name": "New London"
+        },
+        {
+          "zoneId": "new-milford",
+          "name": "New Milford"
+        },
+        {
+          "zoneId": "newington",
+          "name": "Newington"
+        },
+        {
+          "zoneId": "newtown",
+          "name": "Newtown"
+        },
+        {
+          "zoneId": "norfolk",
+          "name": "Norfolk"
+        },
+        {
+          "zoneId": "north-branford",
+          "name": "North Branford"
+        },
+        {
+          "zoneId": "north-canaan",
+          "name": "North Canaan"
+        },
+        {
+          "zoneId": "north-haven",
+          "name": "North Haven"
+        },
+        {
+          "zoneId": "north-stonington",
+          "name": "North Stonington"
+        },
+        {
+          "zoneId": "norwalk",
+          "name": "Norwalk"
+        },
+        {
+          "zoneId": "norwich",
+          "name": "Norwich"
+        },
+        {
+          "zoneId": "old-lyme",
+          "name": "Old Lyme"
+        },
+        {
+          "zoneId": "old-saybrook",
+          "name": "Old Saybrook"
+        },
+        {
+          "zoneId": "orange",
+          "name": "Orange"
+        },
+        {
+          "zoneId": "oxford",
+          "name": "Oxford"
+        },
+        {
+          "zoneId": "plainfield",
+          "name": "Plainfield"
+        },
+        {
+          "zoneId": "plainville",
+          "name": "Plainville"
+        },
+        {
+          "zoneId": "plymouth",
+          "name": "Plymouth"
+        },
+        {
+          "zoneId": "pomfret",
+          "name": "Pomfret"
+        },
+        {
+          "zoneId": "portland",
+          "name": "Portland"
+        },
+        {
+          "zoneId": "preston",
+          "name": "Preston"
+        },
+        {
+          "zoneId": "prospect",
+          "name": "Prospect"
+        },
+        {
+          "zoneId": "putnam",
+          "name": "Putnam"
+        },
+        {
+          "zoneId": "redding",
+          "name": "Redding"
+        },
+        {
+          "zoneId": "ridgefield",
+          "name": "Ridgefield"
+        },
+        {
+          "zoneId": "rocky-hill",
+          "name": "Rocky Hill"
+        },
+        {
+          "zoneId": "roxbury",
+          "name": "Roxbury"
+        },
+        {
+          "zoneId": "salem",
+          "name": "Salem"
+        },
+        {
+          "zoneId": "salisbury",
+          "name": "Salisbury"
+        },
+        {
+          "zoneId": "scotland",
+          "name": "Scotland"
+        },
+        {
+          "zoneId": "seymour",
+          "name": "Seymour"
+        },
+        {
+          "zoneId": "sharon",
+          "name": "Sharon"
+        },
+        {
+          "zoneId": "shelton",
+          "name": "Shelton"
+        },
+        {
+          "zoneId": "sherman",
+          "name": "Sherman"
+        },
+        {
+          "zoneId": "simsbury",
+          "name": "Simsbury"
+        },
+        {
+          "zoneId": "somers",
+          "name": "Somers"
+        },
+        {
+          "zoneId": "south-windsor",
+          "name": "South Windsor"
+        },
+        {
+          "zoneId": "southbury",
+          "name": "Southbury"
+        },
+        {
+          "zoneId": "southington",
+          "name": "Southington"
+        },
+        {
+          "zoneId": "sprague",
+          "name": "Sprague"
+        },
+        {
+          "zoneId": "stafford",
+          "name": "Stafford"
+        },
+        {
+          "zoneId": "stamford",
+          "name": "Stamford"
+        },
+        {
+          "zoneId": "sterling",
+          "name": "Sterling"
+        },
+        {
+          "zoneId": "stonington",
+          "name": "Stonington"
+        },
+        {
+          "zoneId": "stratford",
+          "name": "Stratford"
+        },
+        {
+          "zoneId": "suffield",
+          "name": "Suffield"
+        },
+        {
+          "zoneId": "thomaston",
+          "name": "Thomaston"
+        },
+        {
+          "zoneId": "thompson",
+          "name": "Thompson"
+        },
+        {
+          "zoneId": "tolland",
+          "name": "Tolland"
+        },
+        {
+          "zoneId": "torrington",
+          "name": "Torrington"
+        },
+        {
+          "zoneId": "trumbull",
+          "name": "Trumbull"
+        },
+        {
+          "zoneId": "union",
+          "name": "Union"
+        },
+        {
+          "zoneId": "vernon",
+          "name": "Vernon"
+        },
+        {
+          "zoneId": "voluntown",
+          "name": "Voluntown"
+        },
+        {
+          "zoneId": "wallingford",
+          "name": "Wallingford"
+        },
+        {
+          "zoneId": "warren",
+          "name": "Warren"
+        },
+        {
+          "zoneId": "washington",
+          "name": "Washington"
+        },
+        {
+          "zoneId": "waterbury",
+          "name": "Waterbury"
+        },
+        {
+          "zoneId": "waterford",
+          "name": "Waterford"
+        },
+        {
+          "zoneId": "watertown",
+          "name": "Watertown"
+        },
+        {
+          "zoneId": "west-hartford",
+          "name": "West Hartford"
+        },
+        {
+          "zoneId": "west-haven",
+          "name": "West Haven"
+        },
+        {
+          "zoneId": "westbrook",
+          "name": "Westbrook"
+        },
+        {
+          "zoneId": "weston",
+          "name": "Weston"
+        },
+        {
+          "zoneId": "westport",
+          "name": "Westport"
+        },
+        {
+          "zoneId": "wethersfield",
+          "name": "Wethersfield"
+        },
+        {
+          "zoneId": "willington",
+          "name": "Willington"
+        },
+        {
+          "zoneId": "wilton",
+          "name": "Wilton"
+        },
+        {
+          "zoneId": "winchester",
+          "name": "Winchester"
+        },
+        {
+          "zoneId": "windham",
+          "name": "Windham"
+        },
+        {
+          "zoneId": "windsor",
+          "name": "Windsor"
+        },
+        {
+          "zoneId": "windsor-locks",
+          "name": "Windsor Locks"
+        },
+        {
+          "zoneId": "wolcott",
+          "name": "Wolcott"
+        },
+        {
+          "zoneId": "woodbridge",
+          "name": "Woodbridge"
+        },
+        {
+          "zoneId": "woodbury",
+          "name": "Woodbury"
+        },
+        {
+          "zoneId": "woodstock",
+          "name": "Woodstock"
+        }
+      ]
+    },
+    {
+      "layer": "counties",
+      "nameZh": "县界（8 个历史县：狩猎地清单分东西两部分、AP 雁区按县描述）",
+      "file": "counties.geojson",
+      "source": {
+        "label": "CT DEEP (ArcGIS Online), \"Connecticut County Index\" (the 8 historical counties, field COUNTY; licence CC0)",
+        "url": "https://services1.arcgis.com/FjPcSmEFuDYlIdKC/arcgis/rest/services/Connecticut_County_Index/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "CT DEEP, Connecticut Public Hunting Areas - 2027 (list from the 2027 printed guide: type of hunting, deer lottery area, code, towns, acres)",
+          "url": "https://portal.ct.gov/-/media/deep/hunting_trapping/pdf_files/2027huntingarealist.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "CT DEEP, Connecticut Migratory Bird Hunting Guide 2026-2027, Season Dates and Bag Limits (\"North Zone: The portion of the state north of Interstate 95\"; \"South Zone: The portion of the state south of Interstate 95\"; AP / AFRP / NAP-H goose units; \"H The portion of the South Zone east of the Quinnipiac River\"; migrant goose zones by town)",
+          "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/season-dates-and-bag-limits",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "fairfield",
+          "name": "Fairfield County"
+        },
+        {
+          "zoneId": "hartford",
+          "name": "Hartford County"
+        },
+        {
+          "zoneId": "litchfield",
+          "name": "Litchfield County"
+        },
+        {
+          "zoneId": "middlesex",
+          "name": "Middlesex County"
+        },
+        {
+          "zoneId": "new-haven",
+          "name": "New Haven County"
+        },
+        {
+          "zoneId": "new-london",
+          "name": "New London County"
+        },
+        {
+          "zoneId": "tolland",
+          "name": "Tolland County"
+        },
+        {
+          "zoneId": "windham",
+          "name": "Windham County"
+        }
+      ]
+    },
+    {
+      "layer": "deer-zones",
+      "nameZh": "鹿和火鸡管理区（Deer and Turkey Management Zones 1—12，含 4A、4B；私有土地的季节、标签和上报按区）",
+      "file": "deer-zones.geojson",
+      "source": {
+        "label": "CT DEEP Wildlife Division (ArcGIS Online), \"Deer Turkey Management Zones\" (\"Private Land deer and turkey hunting reporting zones by town\"; field zone: 1, 2, 3, 4a, 4b, 5-12; layer of DEEP's Hunting Areas map)",
+        "url": "https://services1.arcgis.com/FjPcSmEFuDYlIdKC/arcgis/rest/services/Deer_Turkey_Management_Zones/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "CT DEEP, 2027 Connecticut Hunting and Trapping Guide, Deer Hunting (\"Connecticut's 13 deer management zones\"; zones 2 and 4A, 7, 11 and 12 rules)",
+          "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/deer-hunting",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "CT DEEP, Deer and Turkey Management Zone Map (map image; \"Link to a map of Deer/Turkey reporting zones by town\")",
+          "url": "https://portal.ct.gov/deep/hunting/deer-and-turkey-management-zone-map",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "CT DEEP, 2027 Connecticut Hunting and Trapping Guide, Wild Turkey Hunting",
+          "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/wild-turkey-hunting",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Deer and Turkey Management Zone 1"
+        },
+        {
+          "zoneId": "2",
+          "name": "Deer and Turkey Management Zone 2"
+        },
+        {
+          "zoneId": "3",
+          "name": "Deer and Turkey Management Zone 3"
+        },
+        {
+          "zoneId": "4a",
+          "name": "Deer and Turkey Management Zone 4A"
+        },
+        {
+          "zoneId": "4b",
+          "name": "Deer and Turkey Management Zone 4B"
+        },
+        {
+          "zoneId": "5",
+          "name": "Deer and Turkey Management Zone 5"
+        },
+        {
+          "zoneId": "6",
+          "name": "Deer and Turkey Management Zone 6"
+        },
+        {
+          "zoneId": "7",
+          "name": "Deer and Turkey Management Zone 7"
+        },
+        {
+          "zoneId": "8",
+          "name": "Deer and Turkey Management Zone 8"
+        },
+        {
+          "zoneId": "9",
+          "name": "Deer and Turkey Management Zone 9"
+        },
+        {
+          "zoneId": "10",
+          "name": "Deer and Turkey Management Zone 10"
+        },
+        {
+          "zoneId": "11",
+          "name": "Deer and Turkey Management Zone 11"
+        },
+        {
+          "zoneId": "12",
+          "name": "Deer and Turkey Management Zone 12"
+        }
+      ]
+    },
+    {
+      "layer": "waterfowl-zones",
+      "nameZh": "水禽分区（North Zone / South Zone，以 95 号州际公路为界）",
+      "file": "waterfowl-zones.geojson",
+      "source": {
+        "label": "U.S. Census Bureau, TIGER/Line 2025 primary and secondary roads, Connecticut (I-95: the North / South waterfowl zone line; public domain)",
+        "url": "https://www2.census.gov/geo/tiger/TIGER2025/PRISECROADS/tl_2025_09_prisecroads.zip",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "CT DEEP, Connecticut Migratory Bird Hunting Guide 2026-2027, Season Dates and Bag Limits (\"North Zone: The portion of the state north of Interstate 95\"; \"South Zone: The portion of the state south of Interstate 95\"; AP / AFRP / NAP-H goose units; \"H The portion of the South Zone east of the Quinnipiac River\"; migrant goose zones by town)",
+          "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/season-dates-and-bag-limits",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "CT DEEP (ArcGIS Online), \"Connecticut Town Index\" (169 towns, field TOWN; licence CC0)",
+          "url": "https://services1.arcgis.com/FjPcSmEFuDYlIdKC/arcgis/rest/services/Connecticut_Town_Index/FeatureServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "north",
+          "name": "North Zone (north of Interstate 95)"
+        },
+        {
+          "zoneId": "south",
+          "name": "South Zone (south of Interstate 95)"
+        }
+      ]
+    },
+    {
+      "layer": "goose-zones",
+      "nameZh": "迁徙加拿大雁分区（AP、NAP-H、AFRP 三个单元）",
+      "file": "goose-zones.geojson",
+      "source": {
+        "label": "CT DEEP Wildlife Division (ArcGIS Online), \"Migrant Goose Zones\" (AP, NAP and AFRP goose hunting zones; field zone; layer of DEEP's Hunting Areas map)",
+        "url": "https://services1.arcgis.com/FjPcSmEFuDYlIdKC/arcgis/rest/services/Migrant_Goose_Zones/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "CT DEEP, Connecticut Migratory Bird Hunting Guide 2026-2027, Season Dates and Bag Limits (\"North Zone: The portion of the state north of Interstate 95\"; \"South Zone: The portion of the state south of Interstate 95\"; AP / AFRP / NAP-H goose units; \"H The portion of the South Zone east of the Quinnipiac River\"; migrant goose zones by town)",
+          "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/season-dates-and-bag-limits",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "CT DEEP, Public Hunting Areas (\"Interactive Hunting Area Map\"; Deer/Turkey Management Zone Map; Connecticut Migrant Goose Zones; \"Content last updated on November 30, 2026\")",
+          "url": "https://portal.ct.gov/deep/hunting/public-hunting-areas",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "ap",
+          "name": "AP Unit (Atlantic Population goose zone)"
+        },
+        {
+          "zoneId": "nap",
+          "name": "NAP-H Unit (North Atlantic Population goose zone)"
+        },
+        {
+          "zoneId": "afrp",
+          "name": "AFRP Unit (Atlantic Flyway Resident Population goose zone)"
+        }
+      ]
+    },
+    {
+      "layer": "late-goose-zone",
+      "nameZh": "NAP-H 晚季加拿大雁区（South Zone 中 Quinnipiac River 以东）",
+      "file": "late-goose-zone.geojson",
+      "source": {
+        "label": "CT DEEP Wildlife Division (ArcGIS Online), \"Migrant Goose Zones\" (AP, NAP and AFRP goose hunting zones; field zone; layer of DEEP's Hunting Areas map)",
+        "url": "https://services1.arcgis.com/FjPcSmEFuDYlIdKC/arcgis/rest/services/Migrant_Goose_Zones/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "CT DEEP, Connecticut Migratory Bird Hunting Guide 2026-2027, Season Dates and Bag Limits (\"North Zone: The portion of the state north of Interstate 95\"; \"South Zone: The portion of the state south of Interstate 95\"; AP / AFRP / NAP-H goose units; \"H The portion of the South Zone east of the Quinnipiac River\"; migrant goose zones by town)",
+          "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/season-dates-and-bag-limits",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 primary and secondary roads, Connecticut (I-95: the North / South waterfowl zone line; public domain)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/PRISECROADS/tl_2025_09_prisecroads.zip",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "south-zone-east-of-quinnipiac-river",
+          "name": "NAP-H late goose season area: the South Zone east of the Quinnipiac River"
+        }
+      ]
+    },
+    {
+      "layer": "hunting-areas",
+      "nameZh": "公共狩猎地（州立森林、野生动物管理区、州立公园、防洪区、需许可区和联邦保护区单元）",
+      "file": "hunting-areas.geojson",
+      "source": {
+        "label": "CT DEEP Wildlife Division (ArcGIS Online), \"Areas Open for Hunting\" (item \"Connecticut_Open_for_Hunting_New Schema\": state forests, wildlife management areas, state parks, federal, flood control, permit-required and other areas managed or leased by DEEP and open to hunting; field HuntAName; layer of DEEP's Hunting Areas map)",
+        "url": "https://services1.arcgis.com/FjPcSmEFuDYlIdKC/arcgis/rest/services/Connecticut_Open_for_Hunting_New_Schema/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "CT DEEP, Connecticut Public Hunting Areas - 2027 (list from the 2027 printed guide: type of hunting, deer lottery area, code, towns, acres)",
+          "url": "https://portal.ct.gov/-/media/deep/hunting_trapping/pdf_files/2027huntingarealist.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "CT DEEP, 2027 Connecticut Hunting and Trapping Guide, Public and Permit-Required Hunting Areas",
+          "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/public-and-permit-required-hunting-areas",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "CT DEEP, Public Hunting Areas (\"Interactive Hunting Area Map\"; Deer/Turkey Management Zone Map; Connecticut Migrant Goose Zones; \"Content last updated on November 30, 2026\")",
+          "url": "https://portal.ct.gov/deep/hunting/public-hunting-areas",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "CT DEEP, Pheasant Hunting (pheasant stocking areas)",
+          "url": "https://portal.ct.gov/deep/hunting/pheasant-hunting",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "aldo-leopold-wma",
+          "name": "Aldo Leopold WMA"
+        },
+        {
+          "zoneId": "algonquin-state-forest",
+          "name": "Algonquin State Forest"
+        },
+        {
+          "zoneId": "american-legion-state-forest",
+          "name": "American Legion State Forest"
+        },
+        {
+          "zoneId": "assekonk-swamp-wma",
+          "name": "Assekonk Swamp WMA"
+        },
+        {
+          "zoneId": "babcock-pond-wma",
+          "name": "Babcock Pond WMA"
+        },
+        {
+          "zoneId": "barber-pond-wma",
+          "name": "Barber Pond WMA"
+        },
+        {
+          "zoneId": "barn-island-wma",
+          "name": "Barn Island WMA"
+        },
+        {
+          "zoneId": "bartlett-brook-wma",
+          "name": "Bartlett Brook WMA"
+        },
+        {
+          "zoneId": "bartlett-brook-wma-archery-only-area",
+          "name": "Bartlett Brook WMA – archery only area"
+        },
+        {
+          "zoneId": "bear-hill-wma",
+          "name": "Bear Hill WMA"
+        },
+        {
+          "zoneId": "beaver-brook-state-park",
+          "name": "Beaver Brook State Park"
+        },
+        {
+          "zoneId": "bennetts-pond-state-park",
+          "name": "Bennett’s Pond State Park"
+        },
+        {
+          "zoneId": "bigelow-hollow-state-park",
+          "name": "Bigelow Hollow State Park"
+        },
+        {
+          "zoneId": "bishop-swamp-wma",
+          "name": "Bishop Swamp WMA"
+        },
+        {
+          "zoneId": "black-pond-wma",
+          "name": "Black Pond WMA"
+        },
+        {
+          "zoneId": "black-rock-lake",
+          "name": "Black Rock Lake (Army Corps)"
+        },
+        {
+          "zoneId": "bloomfield-flood-control-area-site-1",
+          "name": "Bloomfield Flood Control Area (Site 1)"
+        },
+        {
+          "zoneId": "bloomfield-flood-control-area-site-2",
+          "name": "Bloomfield Flood Control Area (Site 2)"
+        },
+        {
+          "zoneId": "camp-columbia-state-forest",
+          "name": "Camp Columbia State Forest"
+        },
+        {
+          "zoneId": "camp-columbia-state-forest-archery-only-area",
+          "name": "Camp Columbia State Forest – archery only area"
+        },
+        {
+          "zoneId": "candlewood-hill-wma",
+          "name": "Candlewood Hill WMA"
+        },
+        {
+          "zoneId": "cedar-swamp-wma",
+          "name": "Cedar Swamp WMA"
+        },
+        {
+          "zoneId": "centennial-watershed-state-forest-aquarion-permit-area",
+          "name": "Centennial Watershed State Forest (permit required from Aquarion)"
+        },
+        {
+          "zoneId": "centennial-watershed-state-forest-deer-lottery-area-56",
+          "name": "Centennial Watershed State Forest (Deer Lottery Area 56)"
+        },
+        {
+          "zoneId": "centennial-watershed-state-forest-lakeville-reservoir-block",
+          "name": "Centennial Watershed State Forest (Lakeville Reservoir Block)"
+        },
+        {
+          "zoneId": "centennial-watershed-state-forest-monroe-parcel",
+          "name": "Centennial Watershed State Forest – Monroe Parcel (Garder Rd.)"
+        },
+        {
+          "zoneId": "centennial-watershed-state-forest-wangum-lake-block",
+          "name": "Centennial Watershed State Forest (Wangum Lake Block)"
+        },
+        {
+          "zoneId": "charles-e-wheeler-wma",
+          "name": "Charles E. Wheeler WMA"
+        },
+        {
+          "zoneId": "cockaponset-state-forest",
+          "name": "Cockaponset State Forest"
+        },
+        {
+          "zoneId": "cockaponset-state-forest-archery-only-areas",
+          "name": "Cockaponset State Forest – archery only areas (incl. archery deer and turkey only parcels)"
+        },
+        {
+          "zoneId": "collis-p-huntington-state-park",
+          "name": "Collis P. Huntington State Park"
+        },
+        {
+          "zoneId": "cromwell-meadows-wma",
+          "name": "Cromwell Meadows WMA"
+        },
+        {
+          "zoneId": "dr-john-e-flaherty-field-trial-area-and-wma",
+          "name": "Dr. John E. Flaherty Field Trial Area and WMA"
+        },
+        {
+          "zoneId": "durham-meadows-wma",
+          "name": "Durham Meadows WMA"
+        },
+        {
+          "zoneId": "east-river-marsh-wma",
+          "name": "East River Marsh WMA"
+        },
+        {
+          "zoneId": "east-swamp-wma",
+          "name": "East Swamp WMA"
+        },
+        {
+          "zoneId": "east-twin-lakes-water-access-area",
+          "name": "East Twin Lakes Water Access Area"
+        },
+        {
+          "zoneId": "east-windsor-enfield-area",
+          "name": "East Windsor – Enfield Area (Scantic River State Park)"
+        },
+        {
+          "zoneId": "eightmile-river-wma",
+          "name": "Eightmile River WMA"
+        },
+        {
+          "zoneId": "ellithorpe-flood-control-area",
+          "name": "Ellithorpe Flood Control Area"
+        },
+        {
+          "zoneId": "enders-state-forest",
+          "name": "Enders State Forest (Worthen Parcel)"
+        },
+        {
+          "zoneId": "eversource-kings-island-cooperative-wma",
+          "name": "Eversource Kings Island Cooperative WMA"
+        },
+        {
+          "zoneId": "eversource-maromas-cooperative-wma",
+          "name": "Eversource Maromas Cooperative WMA"
+        },
+        {
+          "zoneId": "eversource-newgate-cooperative-wma",
+          "name": "Eversource Newgate Cooperative WMA"
+        },
+        {
+          "zoneId": "eversource-skiff-mountain-cooperative-wma",
+          "name": "Eversource Skiff Mountain Cooperative WMA"
+        },
+        {
+          "zoneId": "franklin-swamp-wma",
+          "name": "Franklin Swamp WMA"
+        },
+        {
+          "zoneId": "george-c-waldo-state-park",
+          "name": "George C. Waldo State Park"
+        },
+        {
+          "zoneId": "goshen-wma",
+          "name": "Goshen WMA"
+        },
+        {
+          "zoneId": "great-harbor-wma",
+          "name": "Great Harbor WMA"
+        },
+        {
+          "zoneId": "great-swamp-flood-control-area",
+          "name": "Great Swamp Flood Control Area"
+        },
+        {
+          "zoneId": "great-swamp-flood-control-area-archery-only-area",
+          "name": "Great Swamp Flood Control Area – archery only area"
+        },
+        {
+          "zoneId": "hancock-brook-lake",
+          "name": "Hancock Brook Lake (Army Corps)"
+        },
+        {
+          "zoneId": "harkness-memorial-state-park",
+          "name": "Harkness Memorial State Park (Verkade)"
+        },
+        {
+          "zoneId": "hebron-permit-required-area",
+          "name": "Hebron Permit-Required Area"
+        },
+        {
+          "zoneId": "higganum-meadows-wma",
+          "name": "Higganum Meadows WMA"
+        },
+        {
+          "zoneId": "higganum-reservoir-state-park",
+          "name": "Higganum Reservoir State Park"
+        },
+        {
+          "zoneId": "housatonic-river-wma",
+          "name": "Housatonic River WMA"
+        },
+        {
+          "zoneId": "housatonic-state-forest",
+          "name": "Housatonic State Forest"
+        },
+        {
+          "zoneId": "james-v-spignesi-jr-wma",
+          "name": "James V. Spignesi, Jr. WMA"
+        },
+        {
+          "zoneId": "john-a-minetto-state-park",
+          "name": "John A. Minetto State Park"
+        },
+        {
+          "zoneId": "killingly-pond-state-park",
+          "name": "Killingly Pond State Park"
+        },
+        {
+          "zoneId": "kollar-wma",
+          "name": "Kollar WMA"
+        },
+        {
+          "zoneId": "larson-lot-wma",
+          "name": "Larson Lot WMA"
+        },
+        {
+          "zoneId": "lebanon-coop-mgmt-area",
+          "name": "Lebanon Coop Mgmt. Area"
+        },
+        {
+          "zoneId": "little-river-wma",
+          "name": "Little River WMA"
+        },
+        {
+          "zoneId": "lords-cove-wma",
+          "name": "Lords Cove WMA"
+        },
+        {
+          "zoneId": "mad-river-dam-flood-control-area",
+          "name": "Mad River Dam Flood Control Area"
+        },
+        {
+          "zoneId": "mansfield-hollow-state-leased-field-trial-area",
+          "name": "Mansfield Hollow State-Leased Field Trial Area"
+        },
+        {
+          "zoneId": "mansfield-hollow-state-leased-wma",
+          "name": "Mansfield Hollow State-leased WMA"
+        },
+        {
+          "zoneId": "mansfield-hollow-state-leased-wma-archery-only-area",
+          "name": "Mansfield Hollow State-leased WMA – archery only area"
+        },
+        {
+          "zoneId": "mattatuck-state-forest",
+          "name": "Mattatuck State Forest"
+        },
+        {
+          "zoneId": "mdc-colebrook-reservoir-hogback-dam",
+          "name": "MDC – Colebrook Reservoir/Hogback Dam"
+        },
+        {
+          "zoneId": "mdc-greenwoods-pond",
+          "name": "MDC – Greenwoods Pond"
+        },
+        {
+          "zoneId": "mdc-lake-mcdonough",
+          "name": "MDC – Lake McDonough"
+        },
+        {
+          "zoneId": "meadow-brook-wma",
+          "name": "Meadow Brook WMA"
+        },
+        {
+          "zoneId": "menunketesuck-wma",
+          "name": "Menunketesuck WMA"
+        },
+        {
+          "zoneId": "meriden-rod-and-gun-club",
+          "name": "Meriden Rod and Gun Club"
+        },
+        {
+          "zoneId": "meshomasic-state-forest",
+          "name": "Meshomasic State Forest"
+        },
+        {
+          "zoneId": "messerschmidt-pond-wma",
+          "name": "Messerschmidt Pond WMA"
+        },
+        {
+          "zoneId": "millers-pond-state-park",
+          "name": "Millers Pond State Park"
+        },
+        {
+          "zoneId": "mohawk-state-forest-clark-pond-tract",
+          "name": "Mohawk State Forest – Clark Pond Tract"
+        },
+        {
+          "zoneId": "mohawk-state-forest-ziegler-johnson-tract",
+          "name": "Mohawk State Forest – Ziegler/Johnson Tract"
+        },
+        {
+          "zoneId": "mohegan-state-forest",
+          "name": "Mohegan State Forest"
+        },
+        {
+          "zoneId": "mono-pond-state-park",
+          "name": "Mono Pond State Park"
+        },
+        {
+          "zoneId": "mooween-state-park-red-cedar-lake",
+          "name": "Mooween State Park (Red Cedar Lake)"
+        },
+        {
+          "zoneId": "mount-riga-state-park",
+          "name": "Mount Riga State Park"
+        },
+        {
+          "zoneId": "nassahegon-state-forest",
+          "name": "Nassahegon State Forest"
+        },
+        {
+          "zoneId": "natchaug-state-forest",
+          "name": "Natchaug State Forest"
+        },
+        {
+          "zoneId": "natchaug-state-forest-archery-only-area",
+          "name": "Natchaug State Forest – archery only area"
+        },
+        {
+          "zoneId": "nathan-hale-state-forest",
+          "name": "Nathan Hale State Forest"
+        },
+        {
+          "zoneId": "naugatuck-state-forest",
+          "name": "Naugatuck State Forest"
+        },
+        {
+          "zoneId": "naugatuck-state-forest-great-hill-block",
+          "name": "Naugatuck State Forest (Great Hill Block)"
+        },
+        {
+          "zoneId": "naugatuck-state-forest-quillinan-reservoir-block",
+          "name": "Naugatuck State Forest (Quillinan Reservoir Block)"
+        },
+        {
+          "zoneId": "naugatuck-state-forest-quillinan-reservoir-block-archery-only-area",
+          "name": "Naugatuck State Forest (Quillinan Reservoir Block) – archery only area"
+        },
+        {
+          "zoneId": "nehantic-state-forest",
+          "name": "Nehantic State Forest"
+        },
+        {
+          "zoneId": "nehantic-state-forest-archery-only-area",
+          "name": "Nehantic State Forest – archery only area"
+        },
+        {
+          "zoneId": "nepaug-state-forest",
+          "name": "Nepaug State Forest"
+        },
+        {
+          "zoneId": "newgate-wma",
+          "name": "Newgate WMA"
+        },
+        {
+          "zoneId": "nipmuck-state-forest",
+          "name": "Nipmuck State Forest"
+        },
+        {
+          "zoneId": "nod-brook-wma-and-field-trial-area",
+          "name": "Nod Brook WMA and Field Trial Area"
+        },
+        {
+          "zoneId": "northfield-brook-lake",
+          "name": "Northfield Brook Lake (Army Corps)"
+        },
+        {
+          "zoneId": "norwich-permit-required-area",
+          "name": "Norwich Permit-Required Area"
+        },
+        {
+          "zoneId": "nott-island-wma",
+          "name": "Nott Island WMA"
+        },
+        {
+          "zoneId": "nye-holman-state-forest",
+          "name": "Nye Holman State Forest"
+        },
+        {
+          "zoneId": "nye-holman-state-forest-archery-only-area",
+          "name": "Nye Holman State Forest – archery only area"
+        },
+        {
+          "zoneId": "pachaug-state-forest",
+          "name": "Pachaug State Forest"
+        },
+        {
+          "zoneId": "pachaug-state-forest-archery-only-area",
+          "name": "Pachaug State Forest – archery only area"
+        },
+        {
+          "zoneId": "paugnut-state-forest",
+          "name": "Paugnut State Forest"
+        },
+        {
+          "zoneId": "paugussett-state-forest",
+          "name": "Paugussett State Forest"
+        },
+        {
+          "zoneId": "paugussett-state-forest-archery-only-area",
+          "name": "Paugussett State Forest – archery only area"
+        },
+        {
+          "zoneId": "pease-brook-wma",
+          "name": "Pease Brook WMA"
+        },
+        {
+          "zoneId": "peoples-state-forest",
+          "name": "Peoples State Forest"
+        },
+        {
+          "zoneId": "pequonnock-valley-wma",
+          "name": "Pequonnock Valley WMA"
+        },
+        {
+          "zoneId": "plum-bank-marsh-wma",
+          "name": "Plum Bank Marsh WMA"
+        },
+        {
+          "zoneId": "pomeroy-state-park",
+          "name": "Pomeroy State Park"
+        },
+        {
+          "zoneId": "pootatuck-state-forest",
+          "name": "Pootatuck State Forest"
+        },
+        {
+          "zoneId": "quaddick-state-forest",
+          "name": "Quaddick State Forest"
+        },
+        {
+          "zoneId": "quanduck-brook-wma",
+          "name": "Quanduck Brook WMA"
+        },
+        {
+          "zoneId": "quinebaug-river-wma",
+          "name": "Quinebaug River WMA"
+        },
+        {
+          "zoneId": "quinebaug-river-wma-aspinook-pond",
+          "name": "Quinebaug River WMA (Aspinook Pond)"
+        },
+        {
+          "zoneId": "quinnipiac-river-marsh-wma",
+          "name": "Quinnipiac River Marsh WMA"
+        },
+        {
+          "zoneId": "quinnipiac-river-state-park",
+          "name": "Quinnipiac River State Park"
+        },
+        {
+          "zoneId": "ragged-rock-creek-marsh-wma",
+          "name": "Ragged Rock Creek Marsh WMA"
+        },
+        {
+          "zoneId": "raymond-brook-wma",
+          "name": "Raymond Brook WMA"
+        },
+        {
+          "zoneId": "robbins-swamp-wma",
+          "name": "Robbins Swamp WMA"
+        },
+        {
+          "zoneId": "roger-tory-peterson-wma",
+          "name": "Roger Tory Peterson WMA"
+        },
+        {
+          "zoneId": "roraback-wma",
+          "name": "Roraback WMA"
+        },
+        {
+          "zoneId": "rose-hill-wma",
+          "name": "Rose Hill WMA"
+        },
+        {
+          "zoneId": "ross-marsh-wma",
+          "name": "Ross Marsh WMA"
+        },
+        {
+          "zoneId": "ross-pond-state-park",
+          "name": "Ross Pond State Park"
+        },
+        {
+          "zoneId": "salmon-river-cove-and-haddam-neck-wma",
+          "name": "Salmon River Cove and Haddam Neck WMA"
+        },
+        {
+          "zoneId": "salmon-river-state-forest",
+          "name": "Salmon River State Forest"
+        },
+        {
+          "zoneId": "scantic-river-state-park",
+          "name": "Scantic River State Park"
+        },
+        {
+          "zoneId": "scantic-river-state-park-archery-only-area",
+          "name": "Scantic River State Park – archery deer / turkey only area"
+        },
+        {
+          "zoneId": "selden-neck-state-park",
+          "name": "Selden Neck State Park"
+        },
+        {
+          "zoneId": "sessions-woods-wma",
+          "name": "Sessions Woods WMA"
+        },
+        {
+          "zoneId": "seymour-fish-and-game-club",
+          "name": "Seymour Fish & Game Club"
+        },
+        {
+          "zoneId": "shenipsit-state-forest",
+          "name": "Shenipsit State Forest"
+        },
+        {
+          "zoneId": "silvio-o-conte-nwr-deadmans-swamp-unit",
+          "name": "Silvio O. Conte NWR – Deadman’s Swamp Unit"
+        },
+        {
+          "zoneId": "silvio-o-conte-nwr-maromas-division",
+          "name": "Silvio O. Conte NWR – Maromas Division"
+        },
+        {
+          "zoneId": "silvio-o-conte-nwr-roger-tory-peterson-unit",
+          "name": "Silvio O. Conte NWR – Roger Tory Peterson Unit"
+        },
+        {
+          "zoneId": "silvio-o-conte-nwr-salmon-river-division",
+          "name": "Silvio O. Conte NWR – Salmon River Division"
+        },
+        {
+          "zoneId": "silvio-o-conte-nwr-whalebone-cove-division",
+          "name": "Silvio O. Conte NWR – Whalebone Cove Division"
+        },
+        {
+          "zoneId": "simsbury-wma",
+          "name": "Simsbury WMA"
+        },
+        {
+          "zoneId": "south-cove-wma",
+          "name": "South Cove WMA"
+        },
+        {
+          "zoneId": "sprague-town-land-permit-required-area",
+          "name": "Sprague Town Land Permit-Required Area"
+        },
+        {
+          "zoneId": "stanley-works-coop-wma",
+          "name": "Stanley Works Coop WMA"
+        },
+        {
+          "zoneId": "stewart-b-mckinney-nwr-calf-island-unit",
+          "name": "Stewart B. McKinney NWR – Calf Island Unit"
+        },
+        {
+          "zoneId": "stewart-b-mckinney-nwr-chimon-sheffield-islands",
+          "name": "Stewart B. McKinney NWR – Chimon/Sheffield Islands"
+        },
+        {
+          "zoneId": "stewart-b-mckinney-nwr-great-meadows-marsh",
+          "name": "Stewart B. McKinney NWR – Great Meadows Marsh"
+        },
+        {
+          "zoneId": "stewart-b-mckinney-nwr-salt-meadow-unit",
+          "name": "Stewart B. McKinney NWR – Salt Meadow Unit"
+        },
+        {
+          "zoneId": "sucker-brook-flood-control-area",
+          "name": "Sucker Brook Flood Control Area"
+        },
+        {
+          "zoneId": "suffield-wma",
+          "name": "Suffield WMA"
+        },
+        {
+          "zoneId": "sugarbrook-field-trial-area",
+          "name": "Sugarbrook Field Trial Area"
+        },
+        {
+          "zoneId": "sunnybrook-state-park",
+          "name": "Sunnybrook State Park (west of Newfield Rd.)"
+        },
+        {
+          "zoneId": "talbot-wma",
+          "name": "Talbot WMA"
+        },
+        {
+          "zoneId": "tankerhoosen-wma",
+          "name": "Tankerhoosen WMA"
+        },
+        {
+          "zoneId": "topsmead-state-forest",
+          "name": "Topsmead State Forest (north and west of Rte. 118)"
+        },
+        {
+          "zoneId": "trout-brook-valley-state-park",
+          "name": "Trout Brook Valley State Park"
+        },
+        {
+          "zoneId": "tunxis-state-forest",
+          "name": "Tunxis State Forest"
+        },
+        {
+          "zoneId": "wallingford-town-owned-area",
+          "name": "Wallingford Town Owned Area"
+        },
+        {
+          "zoneId": "wangunk-meadows-wma",
+          "name": "Wangunk Meadows WMA"
+        },
+        {
+          "zoneId": "west-thompson-dam",
+          "name": "West Thompson Dam (Army Corps)"
+        },
+        {
+          "zoneId": "whiting-river-flood-control-area",
+          "name": "Whiting River Flood Control Area"
+        },
+        {
+          "zoneId": "wood-creek-flood-control-area",
+          "name": "Wood Creek Flood Control Area"
+        },
+        {
+          "zoneId": "wooster-mountain-state-park",
+          "name": "Wooster Mountain State Park"
+        },
+        {
+          "zoneId": "wopowog-wma",
+          "name": "Wopowog WMA"
+        },
+        {
+          "zoneId": "wyantenock-state-forest",
+          "name": "Wyantenock State Forest"
+        },
+        {
+          "zoneId": "yale-myers-forest",
+          "name": "Yale-Myers Forest"
+        },
+        {
+          "zoneId": "zemko-pond-wma",
+          "name": "Zemko Pond WMA"
+        }
+      ]
+    },
+    {
+      "layer": "deer-lottery-areas",
+      "nameZh": "鹿抽签区（2027 Deer Lottery Areas，按区号）",
+      "file": "deer-lottery-areas.geojson",
+      "source": {
+        "label": "CT DEEP Wildlife Division (ArcGIS Online), \"Areas Open for Hunting\" (item \"Connecticut_Open_for_Hunting_New Schema\": state forests, wildlife management areas, state parks, federal, flood control, permit-required and other areas managed or leased by DEEP and open to hunting; field HuntAName; layer of DEEP's Hunting Areas map)",
+        "url": "https://services1.arcgis.com/FjPcSmEFuDYlIdKC/arcgis/rest/services/Connecticut_Open_for_Hunting_New_Schema/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "CT DEEP, 2027 Deer Lottery (\"2027 Deer Lottery Areas\": Areas 26-70)",
+          "url": "https://portal.ct.gov/-/media/deep/hunting_trapping/pdf_files/2027deerlottery.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "CT DEEP, Connecticut Public Hunting Areas - 2027 (list from the 2027 printed guide: type of hunting, deer lottery area, code, towns, acres)",
+          "url": "https://portal.ct.gov/-/media/deep/hunting_trapping/pdf_files/2027huntingarealist.pdf",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "26",
+          "name": "Deer Lottery Area 26 – Trout Brook Valley SP"
+        },
+        {
+          "zoneId": "28",
+          "name": "Deer Lottery Area 28 – Naugatuck SF Quillinan Reservoir Block"
+        },
+        {
+          "zoneId": "51",
+          "name": "Deer Lottery Area 51 – Yale-Myers Forest (\"A\" Season)"
+        },
+        {
+          "zoneId": "56",
+          "name": "Deer Lottery Area 56 – Centennial Watershed SF"
+        },
+        {
+          "zoneId": "60",
+          "name": "Deer Lottery Area 60 – Tankerhoosen WMA"
+        },
+        {
+          "zoneId": "62",
+          "name": "Deer Lottery Area 62 – Aldo Leopold WMA"
+        },
+        {
+          "zoneId": "63",
+          "name": "Deer Lottery Area 63 – Mohawk SF – Ziegler/Johnson Tract"
+        },
+        {
+          "zoneId": "68",
+          "name": "Deer Lottery Area 68 – Bishop Swamp WMA"
+        },
+        {
+          "zoneId": "69",
+          "name": "Deer Lottery Area 69 – Centennial Watershed State Forest, Lakeville Reservoir Block (\"Archery-only\" Season)"
+        },
+        {
+          "zoneId": "70",
+          "name": "Deer Lottery Area 70 – Quanduck Brook WMA"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "hunting-areas",
+      "nameZh": "DEEP 名单中没有边界的狩猎地（水务公司、MDC 水库区块、陆军工程兵团水库）",
+      "source": {
+        "label": "CT DEEP, Connecticut Public Hunting Areas - 2027 (list from the 2027 printed guide: type of hunting, deer lottery area, code, towns, acres)",
+        "url": "https://portal.ct.gov/-/media/deep/hunting_trapping/pdf_files/2027huntingarealist.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "CT DEEP Wildlife Division (ArcGIS Online), \"Areas Open for Hunting\" (item \"Connecticut_Open_for_Hunting_New Schema\": state forests, wildlife management areas, state parks, federal, flood control, permit-required and other areas managed or leased by DEEP and open to hunting; field HuntAName; layer of DEEP's Hunting Areas map)",
+          "url": "https://services1.arcgis.com/FjPcSmEFuDYlIdKC/arcgis/rest/services/Connecticut_Open_for_Hunting_New_Schema/FeatureServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "bristol-water-company",
+          "reason": "\"Bristol Water Company\" (Deer Lottery Area 52; in the 2027 list, but not in DEEP's \"Areas Open for Hunting\" layer: water company / MDC / Army Corps land with no published boundary): use `[]`."
+        },
+        {
+          "zoneId": "mdc-barkhamsted-reservoir-east-block",
+          "reason": "\"MDC Barkhamsted Reservoir – East Block\" (Deer Lottery Area 64; in the 2027 list, but not in DEEP's \"Areas Open for Hunting\" layer: water company / MDC / Army Corps land with no published boundary): use `[]`."
+        },
+        {
+          "zoneId": "mdc-barkhamsted-reservoir-west-block",
+          "reason": "\"MDC Barkhamsted Reservoir – West Block\" (Deer Lottery Area 67; in the 2027 list, but not in DEEP's \"Areas Open for Hunting\" layer: water company / MDC / Army Corps land with no published boundary): use `[]`."
+        },
+        {
+          "zoneId": "mdc-nepaug-reservoir-valentine-pine-hill-block",
+          "reason": "\"MDC Nepaug Reservoir - Valentine/Pine Hill Block\" (Deer Lottery Area 58; in the 2027 list, but not in DEEP's \"Areas Open for Hunting\" layer: water company / MDC / Army Corps land with no published boundary): use `[]`."
+        },
+        {
+          "zoneId": "mdc-nepaug-reservoir-sweetheart-mt-block",
+          "reason": "\"MDC Nepaug Reservoir - Sweetheart Mt. Block\" (Deer Lottery Area 66; in the 2027 list, but not in DEEP's \"Areas Open for Hunting\" layer: water company / MDC / Army Corps land with no published boundary): use `[]`."
+        },
+        {
+          "zoneId": "thomaston-dam",
+          "reason": "\"Thomaston Dam (Army Corps)*\" (in the 2027 list, but not in DEEP's \"Areas Open for Hunting\" layer: water company / MDC / Army Corps land with no published boundary): use `[]`."
+        },
+        {
+          "zoneId": "south-central-ct-regional-water-authority",
+          "reason": "\"South Central CT Regional Water Authority* (Archery deer hunting ONLY)\" (in the 2027 list, but not in DEEP's \"Areas Open for Hunting\" layer: water company / MDC / Army Corps land with no published boundary): use `[]`."
+        }
+      ]
+    },
+    {
+      "layer": "hunting-areas",
+      "nameZh": "州立森林中没有单独边界的区块（Naugatuck 的 West Block、Cockaponset 的 Aircraft Rd. 野鸡区）",
+      "source": {
+        "label": "CT DEEP, Pheasant Hunting (pheasant stocking areas)",
+        "url": "https://portal.ct.gov/deep/hunting/pheasant-hunting",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "CT DEEP Wildlife Division (ArcGIS Online), \"Areas Open for Hunting\" (item \"Connecticut_Open_for_Hunting_New Schema\": state forests, wildlife management areas, state parks, federal, flood control, permit-required and other areas managed or leased by DEEP and open to hunting; field HuntAName; layer of DEEP's Hunting Areas map)",
+          "url": "https://services1.arcgis.com/FjPcSmEFuDYlIdKC/arcgis/rest/services/Connecticut_Open_for_Hunting_New_Schema/FeatureServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "naugatuck-state-forest-west-block",
+          "reason": "Naugatuck State Forest \"West Block\" (Hunter's Mountain; Saturday pheasant / small game permits, junior pheasant day) and \"Mt. Sanford Block\" (pheasant stocking) are not separate records in DEEP's layer: use [\"naugatuck-state-forest\"]."
+        },
+        {
+          "zoneId": "cockaponset-state-forest-aircraft-road",
+          "reason": "\"Cockaponset SF Aircraft Rd.\" (pheasant area, birds stocked by club) is not a separate record: use [\"cockaponset-state-forest\"]."
+        }
+      ]
+    },
+    {
+      "layer": "hunting-areas",
+      "nameZh": "狩猎地中关闭的部分、500 英尺安全距离、沿海水禽禁猎区、掩体和田块",
+      "source": {
+        "label": "CT DEEP, Connecticut Public Hunting Areas - 2027 (list from the 2027 printed guide: type of hunting, deer lottery area, code, towns, acres)",
+        "url": "https://portal.ct.gov/-/media/deep/hunting_trapping/pdf_files/2027huntingarealist.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "CT DEEP Wildlife Division (ArcGIS Online), \"Areas Open for Hunting\" (item \"Connecticut_Open_for_Hunting_New Schema\": state forests, wildlife management areas, state parks, federal, flood control, permit-required and other areas managed or leased by DEEP and open to hunting; field HuntAName; layer of DEEP's Hunting Areas map)",
+          "url": "https://services1.arcgis.com/FjPcSmEFuDYlIdKC/arcgis/rest/services/Connecticut_Open_for_Hunting_New_Schema/FeatureServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: the parts of each area \"closed to hunting\", the 500-foot setbacks around buildings and the waterfowl closure areas (DEEP's separate \"Areas Closed to Hunting\" layer, not drawn), private inholdings, waterfowl blinds (e.g. the Babcock Pond WMA waterfowl hunting blind), field trial closures, the Lebanon Coop Mgmt. Area fields and the two Sessions Woods WMA sections (merged into their area), and DEEP lands not open to hunting."
+        }
+      ]
+    },
+    {
+      "layer": "deer-lottery-areas",
+      "nameZh": "没有边界的鹿抽签区（52、58、64、66、67）",
+      "source": {
+        "label": "CT DEEP, 2027 Deer Lottery (\"2027 Deer Lottery Areas\": Areas 26-70)",
+        "url": "https://portal.ct.gov/-/media/deep/hunting_trapping/pdf_files/2027deerlottery.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "CT DEEP Wildlife Division (ArcGIS Online), \"Areas Open for Hunting\" (item \"Connecticut_Open_for_Hunting_New Schema\": state forests, wildlife management areas, state parks, federal, flood control, permit-required and other areas managed or leased by DEEP and open to hunting; field HuntAName; layer of DEEP's Hunting Areas map)",
+          "url": "https://services1.arcgis.com/FjPcSmEFuDYlIdKC/arcgis/rest/services/Connecticut_Open_for_Hunting_New_Schema/FeatureServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "52",
+          "reason": "Deer Lottery Area 52 (Bristol Water Company): no DEEP boundary; use `[]`."
+        },
+        {
+          "zoneId": "58",
+          "reason": "Deer Lottery Area 58 (MDC Nepaug Reservoir – Valentine/Pine Hill Block): no DEEP boundary; use `[]`."
+        },
+        {
+          "zoneId": "64",
+          "reason": "Deer Lottery Area 64 (MDC Barkhamsted – East Block): no DEEP boundary; use `[]`."
+        },
+        {
+          "zoneId": "66",
+          "reason": "Deer Lottery Area 66 (MDC Nepaug Reservoir – Sweetheart Mt. Block): no DEEP boundary; use `[]`."
+        },
+        {
+          "zoneId": "67",
+          "reason": "Deer Lottery Area 67 (MDC Barkhamsted Reservoir – West Block): no DEEP boundary; use `[]`."
+        },
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: the youth deer lottery uses the same areas; state land \"no-lottery\" deer areas are not a lottery layer (use `hunting-areas`)."
+        }
+      ]
+    },
+    {
+      "layer": "deer-zones",
+      "nameZh": "州有土地（管理区只适用于私有土地）",
+      "source": {
+        "label": "CT DEEP, 2027 Connecticut Hunting and Trapping Guide, Deer Hunting (\"Connecticut's 13 deer management zones\"; zones 2 and 4A, 7, 11 and 12 rules)",
+        "url": "https://portal.ct.gov/deep/hunting/2027-connecticut-hunting-and-trapping-guide/deer-hunting",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "CT DEEP Wildlife Division (ArcGIS Online), \"Deer Turkey Management Zones\" (\"Private Land deer and turkey hunting reporting zones by town\"; field zone: 1, 2, 3, 4a, 4b, 5-12; layer of DEEP's Hunting Areas map)",
+          "url": "https://services1.arcgis.com/FjPcSmEFuDYlIdKC/arcgis/rest/services/Deer_Turkey_Management_Zones/FeatureServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "state-land",
+          "reason": "the zones are DEEP's \"Private Land\" deer and turkey zones; state land seasons and bag limits do not follow them (state land deer and turkey hunts: `hunting-areas` or `[]`). \"Zones 11-12\" = `deer-zones` [\"11\", \"12\"]."
+        }
+      ]
+    },
+    {
+      "layer": "waterfowl-zones",
+      "nameZh": "沿海水禽禁猎区和长岛海峡水面",
+      "source": {
+        "label": "CT DEEP, Connecticut Migratory Bird Hunting Guide 2026-2027, Season Dates and Bag Limits (\"North Zone: The portion of the state north of Interstate 95\"; \"South Zone: The portion of the state south of Interstate 95\"; AP / AFRP / NAP-H goose units; \"H The portion of the South Zone east of the Quinnipiac River\"; migrant goose zones by town)",
+        "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/season-dates-and-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 primary and secondary roads, Connecticut (I-95: the North / South waterfowl zone line; public domain)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/PRISECROADS/tl_2025_09_prisecroads.zip",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: the waterfowl closure areas along the coast (DEEP \"Areas Closed to Hunting\", not drawn) and the open waters of Long Island Sound beyond the town polygons."
+        }
+      ]
+    },
+    {
+      "layer": "goose-zones",
+      "nameZh": "按镇列出的迁徙加拿大雁分区表（用分区或镇的 id）",
+      "source": {
+        "label": "CT DEEP, Connecticut Migratory Bird Hunting Guide 2026-2027, Season Dates and Bag Limits (\"North Zone: The portion of the state north of Interstate 95\"; \"South Zone: The portion of the state south of Interstate 95\"; AP / AFRP / NAP-H goose units; \"H The portion of the South Zone east of the Quinnipiac River\"; migrant goose zones by town)",
+        "url": "https://portal.ct.gov/deep/hunting/connecticut-migratory-bird-hunting-guide/season-dates-and-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "CT DEEP Wildlife Division (ArcGIS Online), \"Migrant Goose Zones\" (AP, NAP and AFRP goose hunting zones; field zone; layer of DEEP's Hunting Areas map)",
+          "url": "https://services1.arcgis.com/FjPcSmEFuDYlIdKC/arcgis/rest/services/Migrant_Goose_Zones/FeatureServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: the town lists of DEEP's \"Migrant goose zones by town\" table are not a separate layer: use `goose-zones` (or `towns` for one town)."
+        }
+      ]
+    },
+    {
+      "layer": "towns",
+      "nameZh": "村、自治镇（borough）和印第安保留地",
+      "source": {
+        "label": "CT DEEP, Public Hunting Areas (\"Interactive Hunting Area Map\"; Deer/Turkey Management Zone Map; Connecticut Migrant Goose Zones; \"Content last updated on November 30, 2026\")",
+        "url": "https://portal.ct.gov/deep/hunting/public-hunting-areas",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "CT DEEP (ArcGIS Online), \"Connecticut Town Index\" (169 towns, field TOWN; licence CC0)",
+          "url": "https://services1.arcgis.com/FjPcSmEFuDYlIdKC/arcgis/rest/services/Connecticut_Town_Index/FeatureServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: villages, boroughs and tribal lands are not separate features (use the town)."
+        }
+      ]
+    },
+    {
+      "layer": "counties",
+      "nameZh": "规划区（2022 年起人口普查用的县级单位）",
+      "source": {
+        "label": "CT DEEP, Connecticut Public Hunting Areas - 2027 (list from the 2027 printed guide: type of hunting, deer lottery area, code, towns, acres)",
+        "url": "https://portal.ct.gov/-/media/deep/hunting_trapping/pdf_files/2027huntingarealist.pdf",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "CT DEEP (ArcGIS Online), \"Connecticut County Index\" (the 8 historical counties, field COUNTY; licence CC0)",
+          "url": "https://services1.arcgis.com/FjPcSmEFuDYlIdKC/arcgis/rest/services/Connecticut_County_Index/FeatureServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: Connecticut's nine planning regions (Census county equivalents since 2022) are not drawn; the 8 historical counties are the ones DEEP's texts name."
+        }
+      ]
+    }
+  ]
+}
