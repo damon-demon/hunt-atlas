@@ -1,0 +1,1575 @@
+{
+  "mapNoteZh": "田纳西州共 10 个地图层，没有从 PDF 地图或图片描图。县界、鹿管理单元（Deer Management Units 1—6，按县划分）、野生动物管理区（规则手册 Region I—IV 列出的 124 处 WMA、TWRA 保护区、州立森林和州立公园狩猎地）、公共狩猎区（PHA）和州立自然区、Big South Fork 国家河流和休闲区与 Land Between the Lakes 的田纳西部分、麋鹿狩猎区（EHZ 1—10，都在 North Cumberland WMA）和熊保护区都来自田纳西野生动物资源局（TWRA）在 ArcGIS Online 上发布的图层；国家野生动物保护区（NWR）用美国鱼类及野生动物管理局（USFWS）2026—2027 年狩猎单元图层里可以打猎的单元。TWRA 没有发布黑熊狩猎区（BHZ1—5 和 Transitional Zone）和沙丘鹤东南区（Southeast Crane Zone）的 GIS：这两层按 2026—27 年规则手册的文字在 TWRA 的县界上画，手册写的分界公路（I-40、US 411、111 号、I-75、63 号、US 25E、Old Lake City Hwy、Dutch Valley Rd，沙丘鹤区是 I-40 和 56 号公路）取自人口普查局 TIGER/Line 2025 年道路数据，BHZ3 扣除了 South Cherokee WMA；Anderson、Campbell、Claiborne 三县的 BHZ4 和 Transitional Zone 按一条连续的公路线（Dutch Valley Rd—Old Lake City Hwy—I-75—63 号公路—US 25E）划分，这是我们对手册文字的解读。鹿管理单元的县名单和 TWRA 图层逐县核对过；麋鹿狩猎区图层是 2024 年版，编号和名称与 2026—27 年手册的麋鹿区图例一致。没有画：CWD（鹿慢性消耗病）管理区（手册只有地图图片，县名单只在 TWRA 自己的网站上，我们的爬虫无法访问）、火鸡管理单元（火鸡季全州统一）、水禽分区（田纳西 2026—27 年鸭、雁季全州统一）、WMA 里的分区和保护区、Fort Campbell 和 Holston 陆军弹药厂、没有 GIS 边界的州立公园、州立森林和州立自然区。保护区里关闭的单元没有画。熊区里的熊保护区和 WMA（South Cherokee 除外）没有扣除，熊保护区另成一层。各边界只供规划参考，现场以标示为准；TWRA 说明它的 GIS 地图只是一般信息，不保证准确，也不是法律上的地界；USFWS 说明狩猎单元图层只供参考，不是法律测量。为了加载快做了简化：只删减多余的点，相邻分区共用的边界简化后仍重合，边界最多偏离约 21 米；很小的岛和地块会被省略。",
+  "center": [
+    35.85,
+    -86.35
+  ],
+  "zoom": 7,
+  "layers": [
+    {
+      "layer": "counties",
+      "nameZh": "县界（95 个县；鹿管理单元、熊区、秋季火鸡关闭县和私有土地麋鹿许可都按县描述）",
+      "file": "counties.geojson",
+      "source": {
+        "label": "TWRA (ArcGIS Online), \"DeerMgmtUnitCounties\" (\"Deer Management Units Adopted as standard 2024\": 95 counties, fields CONAME / Label and DMU)",
+        "url": "https://services3.arcgis.com/PWXNAH2YKmZY7lBq/arcgis/rest/services/DeerMgmtUnitCounties/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "TWRA, 2026-2027 Tennessee Hunting & Trapping Guide (eRegulations), Deer Regulations (\"White-tailed Deer Management Units (DMUs)\": Unit 1-6 county lists)",
+          "url": "https://www.eregulations.com/tennessee/hunting/deer-regulations",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "TWRA, 2026-2027 Tennessee Hunting & Trapping Guide (eRegulations), Bear Seasons & Bag Limits (\"Bear Hunt Zones (BHZ) and Seasons\": BHZ1-5, Transitional)",
+          "url": "https://www.eregulations.com/tennessee/hunting/bear-seasons-bag-limits",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "TWRA, 2026-2027 Tennessee Hunting & Trapping Guide (eRegulations), Elk Seasons & Bag Limits (\"EHZs are located on North Cumberland WMA only\")",
+          "url": "https://www.eregulations.com/tennessee/hunting/elk-seasons-bag-limits",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "anderson",
+          "name": "Anderson County"
+        },
+        {
+          "zoneId": "bedford",
+          "name": "Bedford County"
+        },
+        {
+          "zoneId": "benton",
+          "name": "Benton County"
+        },
+        {
+          "zoneId": "bledsoe",
+          "name": "Bledsoe County"
+        },
+        {
+          "zoneId": "blount",
+          "name": "Blount County"
+        },
+        {
+          "zoneId": "bradley",
+          "name": "Bradley County"
+        },
+        {
+          "zoneId": "campbell",
+          "name": "Campbell County"
+        },
+        {
+          "zoneId": "cannon",
+          "name": "Cannon County"
+        },
+        {
+          "zoneId": "carroll",
+          "name": "Carroll County"
+        },
+        {
+          "zoneId": "carter",
+          "name": "Carter County"
+        },
+        {
+          "zoneId": "cheatham",
+          "name": "Cheatham County"
+        },
+        {
+          "zoneId": "chester",
+          "name": "Chester County"
+        },
+        {
+          "zoneId": "claiborne",
+          "name": "Claiborne County"
+        },
+        {
+          "zoneId": "clay",
+          "name": "Clay County"
+        },
+        {
+          "zoneId": "cocke",
+          "name": "Cocke County"
+        },
+        {
+          "zoneId": "coffee",
+          "name": "Coffee County"
+        },
+        {
+          "zoneId": "crockett",
+          "name": "Crockett County"
+        },
+        {
+          "zoneId": "cumberland",
+          "name": "Cumberland County"
+        },
+        {
+          "zoneId": "davidson",
+          "name": "Davidson County"
+        },
+        {
+          "zoneId": "dekalb",
+          "name": "DeKalb County"
+        },
+        {
+          "zoneId": "decatur",
+          "name": "Decatur County"
+        },
+        {
+          "zoneId": "dickson",
+          "name": "Dickson County"
+        },
+        {
+          "zoneId": "dyer",
+          "name": "Dyer County"
+        },
+        {
+          "zoneId": "fayette",
+          "name": "Fayette County"
+        },
+        {
+          "zoneId": "fentress",
+          "name": "Fentress County"
+        },
+        {
+          "zoneId": "franklin",
+          "name": "Franklin County"
+        },
+        {
+          "zoneId": "gibson",
+          "name": "Gibson County"
+        },
+        {
+          "zoneId": "giles",
+          "name": "Giles County"
+        },
+        {
+          "zoneId": "grainger",
+          "name": "Grainger County"
+        },
+        {
+          "zoneId": "greene",
+          "name": "Greene County"
+        },
+        {
+          "zoneId": "grundy",
+          "name": "Grundy County"
+        },
+        {
+          "zoneId": "hamblen",
+          "name": "Hamblen County"
+        },
+        {
+          "zoneId": "hamilton",
+          "name": "Hamilton County"
+        },
+        {
+          "zoneId": "hancock",
+          "name": "Hancock County"
+        },
+        {
+          "zoneId": "hardeman",
+          "name": "Hardeman County"
+        },
+        {
+          "zoneId": "hardin",
+          "name": "Hardin County"
+        },
+        {
+          "zoneId": "hawkins",
+          "name": "Hawkins County"
+        },
+        {
+          "zoneId": "haywood",
+          "name": "Haywood County"
+        },
+        {
+          "zoneId": "henderson",
+          "name": "Henderson County"
+        },
+        {
+          "zoneId": "henry",
+          "name": "Henry County"
+        },
+        {
+          "zoneId": "hickman",
+          "name": "Hickman County"
+        },
+        {
+          "zoneId": "houston",
+          "name": "Houston County"
+        },
+        {
+          "zoneId": "humphreys",
+          "name": "Humphreys County"
+        },
+        {
+          "zoneId": "jackson",
+          "name": "Jackson County"
+        },
+        {
+          "zoneId": "jefferson",
+          "name": "Jefferson County"
+        },
+        {
+          "zoneId": "johnson",
+          "name": "Johnson County"
+        },
+        {
+          "zoneId": "knox",
+          "name": "Knox County"
+        },
+        {
+          "zoneId": "lake",
+          "name": "Lake County"
+        },
+        {
+          "zoneId": "lauderdale",
+          "name": "Lauderdale County"
+        },
+        {
+          "zoneId": "lawrence",
+          "name": "Lawrence County"
+        },
+        {
+          "zoneId": "lewis",
+          "name": "Lewis County"
+        },
+        {
+          "zoneId": "lincoln",
+          "name": "Lincoln County"
+        },
+        {
+          "zoneId": "loudon",
+          "name": "Loudon County"
+        },
+        {
+          "zoneId": "macon",
+          "name": "Macon County"
+        },
+        {
+          "zoneId": "madison",
+          "name": "Madison County"
+        },
+        {
+          "zoneId": "marion",
+          "name": "Marion County"
+        },
+        {
+          "zoneId": "marshall",
+          "name": "Marshall County"
+        },
+        {
+          "zoneId": "maury",
+          "name": "Maury County"
+        },
+        {
+          "zoneId": "mcminn",
+          "name": "McMinn County"
+        },
+        {
+          "zoneId": "mcnairy",
+          "name": "McNairy County"
+        },
+        {
+          "zoneId": "meigs",
+          "name": "Meigs County"
+        },
+        {
+          "zoneId": "monroe",
+          "name": "Monroe County"
+        },
+        {
+          "zoneId": "montgomery",
+          "name": "Montgomery County"
+        },
+        {
+          "zoneId": "moore",
+          "name": "Moore County"
+        },
+        {
+          "zoneId": "morgan",
+          "name": "Morgan County"
+        },
+        {
+          "zoneId": "obion",
+          "name": "Obion County"
+        },
+        {
+          "zoneId": "overton",
+          "name": "Overton County"
+        },
+        {
+          "zoneId": "perry",
+          "name": "Perry County"
+        },
+        {
+          "zoneId": "pickett",
+          "name": "Pickett County"
+        },
+        {
+          "zoneId": "polk",
+          "name": "Polk County"
+        },
+        {
+          "zoneId": "putnam",
+          "name": "Putnam County"
+        },
+        {
+          "zoneId": "rhea",
+          "name": "Rhea County"
+        },
+        {
+          "zoneId": "roane",
+          "name": "Roane County"
+        },
+        {
+          "zoneId": "robertson",
+          "name": "Robertson County"
+        },
+        {
+          "zoneId": "rutherford",
+          "name": "Rutherford County"
+        },
+        {
+          "zoneId": "scott",
+          "name": "Scott County"
+        },
+        {
+          "zoneId": "sequatchie",
+          "name": "Sequatchie County"
+        },
+        {
+          "zoneId": "sevier",
+          "name": "Sevier County"
+        },
+        {
+          "zoneId": "shelby",
+          "name": "Shelby County"
+        },
+        {
+          "zoneId": "smith",
+          "name": "Smith County"
+        },
+        {
+          "zoneId": "stewart",
+          "name": "Stewart County"
+        },
+        {
+          "zoneId": "sullivan",
+          "name": "Sullivan County"
+        },
+        {
+          "zoneId": "sumner",
+          "name": "Sumner County"
+        },
+        {
+          "zoneId": "tipton",
+          "name": "Tipton County"
+        },
+        {
+          "zoneId": "trousdale",
+          "name": "Trousdale County"
+        },
+        {
+          "zoneId": "unicoi",
+          "name": "Unicoi County"
+        },
+        {
+          "zoneId": "union",
+          "name": "Union County"
+        },
+        {
+          "zoneId": "van-buren",
+          "name": "Van Buren County"
+        },
+        {
+          "zoneId": "warren",
+          "name": "Warren County"
+        },
+        {
+          "zoneId": "washington",
+          "name": "Washington County"
+        },
+        {
+          "zoneId": "wayne",
+          "name": "Wayne County"
+        },
+        {
+          "zoneId": "weakley",
+          "name": "Weakley County"
+        },
+        {
+          "zoneId": "white",
+          "name": "White County"
+        },
+        {
+          "zoneId": "williamson",
+          "name": "Williamson County"
+        },
+        {
+          "zoneId": "wilson",
+          "name": "Wilson County"
+        }
+      ]
+    },
+    {
+      "layer": "deer-units",
+      "nameZh": "鹿管理单元（Deer Management Units 1—6；无角鹿限额按单元）",
+      "file": "deer-units.geojson",
+      "source": {
+        "label": "TWRA (ArcGIS Online), \"DeerMgmtUnitCounties\" (95 counties dissolved by field DMU 1-6, \"Deer Management Units Adopted as standard 2024\")",
+        "url": "https://services3.arcgis.com/PWXNAH2YKmZY7lBq/arcgis/rest/services/DeerMgmtUnitCounties/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "TWRA, 2026-2027 Tennessee Hunting & Trapping Guide (eRegulations), Deer Regulations (\"White-tailed Deer Management Units (DMUs)\": Unit 1-6 county lists)",
+          "url": "https://www.eregulations.com/tennessee/hunting/deer-regulations",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "TWRA, 2026-2027 Tennessee Hunting & Trapping Guide (eRegulations), Deer Seasons & Bag Limits (\"Units 1, 2, & 3 / Units 4, 5, & 6 Antlerless Bag Limits\")",
+          "url": "https://www.eregulations.com/tennessee/hunting/deer-seasons-bag-limits",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Deer Management Unit 1"
+        },
+        {
+          "zoneId": "2",
+          "name": "Deer Management Unit 2"
+        },
+        {
+          "zoneId": "3",
+          "name": "Deer Management Unit 3"
+        },
+        {
+          "zoneId": "4",
+          "name": "Deer Management Unit 4"
+        },
+        {
+          "zoneId": "5",
+          "name": "Deer Management Unit 5"
+        },
+        {
+          "zoneId": "6",
+          "name": "Deer Management Unit 6"
+        }
+      ]
+    },
+    {
+      "layer": "bear-zones",
+      "nameZh": "黑熊狩猎区（Bear Hunt Zones BHZ1—5 和 Transitional Zone；其余地区没有熊季）",
+      "file": "bear-zones.geojson",
+      "source": {
+        "label": "Census TIGER/Line 2025 edges (public domain) for the road lines named in the guide (I-40, US 411, SR 111, I-75, SR 63, US 25E, Old Lake City Hwy, Dutch Valley Rd), on TWRA's \"DeerMgmtUnitCounties\" county outlines; South Cherokee WMA cut out of BHZ3 with TWRA's \"HuntingAllowed\" polygon",
+        "url": "https://www2.census.gov/geo/tiger/TIGER2025/EDGES/",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "TWRA, 2026-2027 Tennessee Hunting & Trapping Guide (eRegulations), Bear Seasons & Bag Limits (\"Bear Hunt Zones (BHZ) and Seasons\": BHZ1-5, Transitional)",
+          "url": "https://www.eregulations.com/tennessee/hunting/bear-seasons-bag-limits",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Bear Hunt Zone 1 (BHZ1)"
+        },
+        {
+          "zoneId": "2",
+          "name": "Bear Hunt Zone 2 (BHZ2)"
+        },
+        {
+          "zoneId": "3",
+          "name": "Bear Hunt Zone 3 (BHZ3)"
+        },
+        {
+          "zoneId": "4",
+          "name": "Bear Hunt Zone 4 (BHZ4)"
+        },
+        {
+          "zoneId": "5",
+          "name": "Bear Hunt Zone 5 (BHZ5)"
+        },
+        {
+          "zoneId": "transitional",
+          "name": "Transitional Zone (bear)"
+        }
+      ]
+    },
+    {
+      "layer": "bear-reserves",
+      "nameZh": "熊保护区（Bear Reserves：除另有规定外禁止猎熊）",
+      "file": "bear-reserves.geojson",
+      "source": {
+        "label": "TWRA (ArcGIS Online), \"BearReserves\" (\"Bear reserves where no hunting is allowed\": 6 reserves, field Name2)",
+        "url": "https://services3.arcgis.com/PWXNAH2YKmZY7lBq/arcgis/rest/services/BearReserves/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "TWRA, 2026-2027 Tennessee Hunting & Trapping Guide (eRegulations), Bear Seasons & Bag Limits (\"Bear Hunt Zones (BHZ) and Seasons\": BHZ1-5, Transitional)",
+          "url": "https://www.eregulations.com/tennessee/hunting/bear-seasons-bag-limits",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "TWRA, 2026-2027 Tennessee Hunting & Trapping Guide (eRegulations), Bear Regulations (\"Restricted Bear Reserve Hunt\": Kettlefoot and Laurel Fork Bear Reserves)",
+          "url": "https://www.eregulations.com/tennessee/hunting/bear-regulations",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "TWRA, 2026-2027 Tennessee Hunting & Trapping Guide (eRegulations), Region III (Region III Wildlife Management Areas)",
+          "url": "https://www.eregulations.com/tennessee/hunting/region-iii",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "TWRA, 2026-2027 Tennessee Hunting & Trapping Guide (eRegulations), Region IV (Region IV Wildlife Management Areas)",
+          "url": "https://www.eregulations.com/tennessee/hunting/region-iv",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "andrew-johnson",
+          "name": "Andrew Johnson Bear Reserve"
+        },
+        {
+          "zoneId": "kettlefoot",
+          "name": "Kettlefoot Bear Reserve"
+        },
+        {
+          "zoneId": "laurel-fork",
+          "name": "Laurel Fork Bear Reserve"
+        },
+        {
+          "zoneId": "ocoee",
+          "name": "Ocoee Bear Reserve"
+        },
+        {
+          "zoneId": "tellico",
+          "name": "Tellico Bear Reserve"
+        },
+        {
+          "zoneId": "unicoi",
+          "name": "Unicoi Bear Reserve"
+        }
+      ]
+    },
+    {
+      "layer": "elk-zones",
+      "nameZh": "麋鹿狩猎区（Elk Hunting Zones EHZ 1—10，都在 North Cumberland WMA）",
+      "file": "elk-zones.geojson",
+      "source": {
+        "label": "TWRA (ArcGIS Online), \"ElkHuntZones_2024\" (\"Elk hunting zones as defined by proclamation\": EHZ 1-10 on North Cumberland WMA, fields MANAGEMENT / NAME)",
+        "url": "https://services3.arcgis.com/PWXNAH2YKmZY7lBq/arcgis/rest/services/ElkHuntZones_2024/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "TWRA, 2026-2027 Tennessee Hunting & Trapping Guide (eRegulations), Elk Seasons & Bag Limits (\"EHZs are located on North Cumberland WMA only\")",
+          "url": "https://www.eregulations.com/tennessee/hunting/elk-seasons-bag-limits",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "TWRA, 2026-2027 Tennessee Fishing, Hunting & Trapping Guide (full PDF on eRegulations, \"Effective August 1, 2026 to July 31, 2027\"; elk hunting zone map legend)",
+          "url": "https://www.eregulations.com/assets/docs/guides/26TNAB_LR.pdf",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "EHZ 1 - Chestnut Ridge/Fork Mtn."
+        },
+        {
+          "zoneId": "2",
+          "name": "EHZ 2 - Adkins/Turley Mtn."
+        },
+        {
+          "zoneId": "3",
+          "name": "EHZ 3 - Horse Gap/Wolf Ridge"
+        },
+        {
+          "zoneId": "4",
+          "name": "EHZ 4 - Anderson/Massengale"
+        },
+        {
+          "zoneId": "5",
+          "name": "EHZ 5 - Cross Mtn./Red Ash"
+        },
+        {
+          "zoneId": "6",
+          "name": "EHZ 6 - Braden Mtn."
+        },
+        {
+          "zoneId": "7",
+          "name": "EHZ 7 - Rock Creek"
+        },
+        {
+          "zoneId": "8",
+          "name": "EHZ 8 - Cooper Ridge"
+        },
+        {
+          "zoneId": "9",
+          "name": "EHZ 9 - Valley Creek"
+        },
+        {
+          "zoneId": "10",
+          "name": "EHZ 10 - Sundquist Unit"
+        }
+      ]
+    },
+    {
+      "layer": "crane-zones",
+      "nameZh": "沙丘鹤分区（Southeast Crane Zone：I-40 以南、56 号公路以东；其余为全州其他地区）",
+      "file": "crane-zones.geojson",
+      "source": {
+        "label": "Census TIGER/Line 2025 edges (public domain) for I-40 and State Route 56, on TWRA's \"DeerMgmtUnitCounties\" county outlines",
+        "url": "https://www2.census.gov/geo/tiger/TIGER2025/EDGES/",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "TWRA, 2026-2027 Tennessee Hunting & Trapping Guide (eRegulations), Duck & Sandhill Crane Seasons & Bag Limits (\"The Southeast Crane Zone is south of Interstate 40 and east of Highway 56.\")",
+          "url": "https://www.eregulations.com/tennessee/hunting/duck-sandhill-crane-seasons-bag-limits",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "southeast",
+          "name": "Southeast Crane Zone (south of I-40 and east of Hwy 56)"
+        },
+        {
+          "zoneId": "rest-of-state",
+          "name": "Rest of Tennessee (outside the Southeast Crane Zone)"
+        }
+      ]
+    },
+    {
+      "layer": "wmas",
+      "nameZh": "野生动物管理区（WMA 和 TWRA 保护区、州立森林、州立公园等，规则手册 Region I—IV 列出的 124 处）",
+      "file": "wmas.geojson",
+      "source": {
+        "label": "TWRA (ArcGIS Online), \"HuntingAllowed\" (\"boundaries of all TWRA owned and managed lands available for hunting\"; layer \"Hunting Allowed\" of TWRA's \"HuntableLandsMap\"; fields NAME / ERegLink), with \"QuotaHuntsOnly\" (Buffalo Ridge Refuge), \"TWRA Owned and Managed Lands (Field Map)\" (Oak Ridge WMA, Woods Reservoir Refuge; \"Last Updated: 11/10/2026\") and \"CatoosaRidgeRefuge_Bounday_view\" (Catoosa Ridge Refuge)",
+        "url": "https://services3.arcgis.com/PWXNAH2YKmZY7lBq/arcgis/rest/services/HuntingAllowed/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "TWRA, 2026-2027 Tennessee Hunting & Trapping Guide (eRegulations), Region I (Region I Wildlife Management Areas)",
+          "url": "https://www.eregulations.com/tennessee/hunting/region-i",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "TWRA, 2026-2027 Tennessee Hunting & Trapping Guide (eRegulations), Region II (Region II Wildlife Management Areas)",
+          "url": "https://www.eregulations.com/tennessee/hunting/region-ii",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "TWRA, 2026-2027 Tennessee Hunting & Trapping Guide (eRegulations), Region III (Region III Wildlife Management Areas)",
+          "url": "https://www.eregulations.com/tennessee/hunting/region-iii",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "TWRA, 2026-2027 Tennessee Hunting & Trapping Guide (eRegulations), Region IV (Region IV Wildlife Management Areas)",
+          "url": "https://www.eregulations.com/tennessee/hunting/region-iv",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "TWRA, 2026-2027 Tennessee Hunting & Trapping Guide (eRegulations), Wildlife Management Area General Regulations",
+          "url": "https://www.eregulations.com/tennessee/hunting/wildlife-management-area-general-regulations",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "aedc-and-woods-reservoir-refuge",
+          "name": "AEDC and Woods Reservoir Refuge"
+        },
+        {
+          "zoneId": "alpine-mountain",
+          "name": "Alpine Mountain WMA"
+        },
+        {
+          "zoneId": "bark-camp-barrens",
+          "name": "Bark Camp Barrens WMA"
+        },
+        {
+          "zoneId": "barkley",
+          "name": "Barkley WMA"
+        },
+        {
+          "zoneId": "bean-switch-refuge",
+          "name": "Bean Switch Refuge"
+        },
+        {
+          "zoneId": "bear-hollow-mountain",
+          "name": "Bear Hollow Mountain WMA"
+        },
+        {
+          "zoneId": "beason-creek",
+          "name": "Beason Creek WMA"
+        },
+        {
+          "zoneId": "beaver-dam-creek",
+          "name": "Beaver Dam Creek WMA"
+        },
+        {
+          "zoneId": "beech-river",
+          "name": "Beech River WMA"
+        },
+        {
+          "zoneId": "big-sandy",
+          "name": "Big Sandy (Gin Creek) WMA"
+        },
+        {
+          "zoneId": "black-bayou-refuge",
+          "name": "Black Bayou Refuge"
+        },
+        {
+          "zoneId": "blackburn-fork",
+          "name": "Blackburn Fork WMA"
+        },
+        {
+          "zoneId": "bogota",
+          "name": "Bogota WMA"
+        },
+        {
+          "zoneId": "bridgestone-firestone-centennial-wilderness",
+          "name": "Bridgestone/Firestone Centennial Wilderness"
+        },
+        {
+          "zoneId": "browntown",
+          "name": "Browntown WMA"
+        },
+        {
+          "zoneId": "buffalo-ridge-refuge-unit-ii",
+          "name": "Buffalo Ridge Refuge Unit II"
+        },
+        {
+          "zoneId": "buffalo-springs",
+          "name": "Buffalo Springs WMA"
+        },
+        {
+          "zoneId": "c-m-gooch",
+          "name": "C. M. Gooch WMA"
+        },
+        {
+          "zoneId": "camden",
+          "name": "Camden WMA"
+        },
+        {
+          "zoneId": "catoosa",
+          "name": "Catoosa WMA"
+        },
+        {
+          "zoneId": "catoosa-ridge-refuge",
+          "name": "Catoosa Ridge Refuge"
+        },
+        {
+          "zoneId": "cedar-hill-swamp",
+          "name": "Cedar Hill Swamp WMA"
+        },
+        {
+          "zoneId": "chambers-creek",
+          "name": "Chambers Creek WMA"
+        },
+        {
+          "zoneId": "charlotte-ann-finnell-neal",
+          "name": "Charlotte Ann Finnell Neal WMA"
+        },
+        {
+          "zoneId": "cheatham",
+          "name": "Cheatham WMA"
+        },
+        {
+          "zoneId": "cheatham-lake",
+          "name": "Cheatham Lake WMA"
+        },
+        {
+          "zoneId": "chickamauga",
+          "name": "Chickamauga WMA"
+        },
+        {
+          "zoneId": "chickasaw-state-forest",
+          "name": "Chickasaw State Forest"
+        },
+        {
+          "zoneId": "chuck-swan-state-forest",
+          "name": "Chuck Swan State Forest"
+        },
+        {
+          "zoneId": "colonel-forrest-v-durand",
+          "name": "Colonel Forrest V. Durand WMA"
+        },
+        {
+          "zoneId": "cordell-hull",
+          "name": "Cordell Hull WMA"
+        },
+        {
+          "zoneId": "cordell-hull-refuge",
+          "name": "Cordell Hull Refuge"
+        },
+        {
+          "zoneId": "cove-creek",
+          "name": "Cove Creek WMA"
+        },
+        {
+          "zoneId": "cypress-pond-refuge",
+          "name": "Cypress Pond Refuge"
+        },
+        {
+          "zoneId": "eagle-creek",
+          "name": "Eagle Creek WMA"
+        },
+        {
+          "zoneId": "eagle-lake-refuge",
+          "name": "Eagle Lake Refuge"
+        },
+        {
+          "zoneId": "edgar-evins-state-park",
+          "name": "Edgar Evins State Park"
+        },
+        {
+          "zoneId": "ernest-rice-sr",
+          "name": "Ernest Rice, Sr. WMA"
+        },
+        {
+          "zoneId": "fall-creek-falls-state-park",
+          "name": "Fall Creek Falls State Park"
+        },
+        {
+          "zoneId": "flintville-hatchery",
+          "name": "Flintville Hatchery"
+        },
+        {
+          "zoneId": "foothills",
+          "name": "Foothills WMA"
+        },
+        {
+          "zoneId": "forks-of-the-river",
+          "name": "Forks of the River WMA"
+        },
+        {
+          "zoneId": "fort-loudoun",
+          "name": "Fort Loudoun WMA"
+        },
+        {
+          "zoneId": "fort-ridge",
+          "name": "Fort Ridge WMA"
+        },
+        {
+          "zoneId": "fourth-fractional-township",
+          "name": "Fourth Fractional Township WMA"
+        },
+        {
+          "zoneId": "grays-creek",
+          "name": "Gray's Creek WMA"
+        },
+        {
+          "zoneId": "haley-jaqueth",
+          "name": "Haley-Jaqueth WMA"
+        },
+        {
+          "zoneId": "happy-hollow",
+          "name": "Happy Hollow WMA"
+        },
+        {
+          "zoneId": "harmon-creek",
+          "name": "Harmon Creek WMA"
+        },
+        {
+          "zoneId": "harp",
+          "name": "Harp WMA"
+        },
+        {
+          "zoneId": "harts-mill",
+          "name": "Hart's Mill WMA"
+        },
+        {
+          "zoneId": "hatchie-river",
+          "name": "Hatchie River WMA"
+        },
+        {
+          "zoneId": "haynes-bottom",
+          "name": "Haynes Bottom WMA"
+        },
+        {
+          "zoneId": "headwaters",
+          "name": "Headwaters WMA"
+        },
+        {
+          "zoneId": "henderson-island-refuge",
+          "name": "Henderson Island Refuge"
+        },
+        {
+          "zoneId": "hick-hill",
+          "name": "Hick Hill WMA"
+        },
+        {
+          "zoneId": "hickory-flats",
+          "name": "Hickory Flats WMA"
+        },
+        {
+          "zoneId": "hiwassee-refuge",
+          "name": "Hiwassee Refuge"
+        },
+        {
+          "zoneId": "hop-in-refuge",
+          "name": "Hop-In Refuge"
+        },
+        {
+          "zoneId": "horns-bluff-refuge",
+          "name": "Horns Bluff Refuge"
+        },
+        {
+          "zoneId": "jackson-swamp",
+          "name": "Jackson Swamp WMA"
+        },
+        {
+          "zoneId": "jarrell-switch-refuge",
+          "name": "Jarrell Switch Refuge"
+        },
+        {
+          "zoneId": "john-tully",
+          "name": "John Tully WMA"
+        },
+        {
+          "zoneId": "keyes-harrison",
+          "name": "Keyes-Harrison WMA"
+        },
+        {
+          "zoneId": "kyker-bottoms-refuge",
+          "name": "Kyker Bottoms Refuge"
+        },
+        {
+          "zoneId": "kyles-ford",
+          "name": "Kyles Ford WMA"
+        },
+        {
+          "zoneId": "laurel-hill",
+          "name": "Laurel Hill WMA"
+        },
+        {
+          "zoneId": "lick-creek",
+          "name": "Lick Creek WMA"
+        },
+        {
+          "zoneId": "lick-creek-bottoms",
+          "name": "Lick Creek Bottoms WMA"
+        },
+        {
+          "zoneId": "luper-mountain",
+          "name": "Luper Mountain WMA"
+        },
+        {
+          "zoneId": "maness-swamp-refuge",
+          "name": "Maness Swamp Refuge"
+        },
+        {
+          "zoneId": "maple-springs",
+          "name": "Maple Springs WMA"
+        },
+        {
+          "zoneId": "mcglothin-largen",
+          "name": "McGlothin-Largen WMA"
+        },
+        {
+          "zoneId": "meeman-shelby-forest-state-park-and-natural-area",
+          "name": "Meeman-Shelby Forest State Park and Natural Area"
+        },
+        {
+          "zoneId": "mingo-swamp",
+          "name": "Mingo Swamp WMA"
+        },
+        {
+          "zoneId": "moss-island",
+          "name": "Moss Island WMA"
+        },
+        {
+          "zoneId": "mt-roosevelt",
+          "name": "Mt. Roosevelt WMA"
+        },
+        {
+          "zoneId": "mtsu",
+          "name": "MTSU WMA"
+        },
+        {
+          "zoneId": "natchez-trace-state-forest",
+          "name": "Natchez Trace State Forest"
+        },
+        {
+          "zoneId": "new-hope",
+          "name": "New Hope WMA"
+        },
+        {
+          "zoneId": "nolichucky",
+          "name": "Nolichucky WMA"
+        },
+        {
+          "zoneId": "normandy",
+          "name": "Normandy WMA"
+        },
+        {
+          "zoneId": "north-cherokee",
+          "name": "North Cherokee WMA"
+        },
+        {
+          "zoneId": "north-chickamauga-creek",
+          "name": "North Chickamauga Creek WMA"
+        },
+        {
+          "zoneId": "north-cumberland",
+          "name": "North Cumberland WMA"
+        },
+        {
+          "zoneId": "oak-ridge",
+          "name": "Oak Ridge WMA"
+        },
+        {
+          "zoneId": "obion-river",
+          "name": "Obion River WMA"
+        },
+        {
+          "zoneId": "old-hickory",
+          "name": "Old Hickory WMA"
+        },
+        {
+          "zoneId": "old-hickory-lock-5-refuge",
+          "name": "Old Hickory Lock 5 Refuge"
+        },
+        {
+          "zoneId": "owl-hollow-mill",
+          "name": "Owl Hollow Mill WMA"
+        },
+        {
+          "zoneId": "paint-rock",
+          "name": "Paint Rock WMA"
+        },
+        {
+          "zoneId": "parker-branch",
+          "name": "Parker Branch WMA"
+        },
+        {
+          "zoneId": "pea-ridge",
+          "name": "Pea Ridge WMA"
+        },
+        {
+          "zoneId": "percy-priest",
+          "name": "Percy Priest WMA"
+        },
+        {
+          "zoneId": "perry-switch",
+          "name": "Perry Switch WMA"
+        },
+        {
+          "zoneId": "pickett-state-forest",
+          "name": "Pickett State Forest"
+        },
+        {
+          "zoneId": "prentice-cooper-state-forest",
+          "name": "Prentice Cooper State Forest"
+        },
+        {
+          "zoneId": "presidents-island",
+          "name": "Presidents Island WMA"
+        },
+        {
+          "zoneId": "rankin",
+          "name": "Rankin WMA"
+        },
+        {
+          "zoneId": "reelfoot",
+          "name": "Reelfoot WMA"
+        },
+        {
+          "zoneId": "sergeant-lee-russell-refuge",
+          "name": "Sergeant Lee Russell Refuge"
+        },
+        {
+          "zoneId": "shelton-ferry",
+          "name": "Shelton Ferry WMA"
+        },
+        {
+          "zoneId": "skinner-mountain",
+          "name": "Skinner Mountain WMA"
+        },
+        {
+          "zoneId": "south-cherokee",
+          "name": "South Cherokee WMA"
+        },
+        {
+          "zoneId": "south-fork-refuge",
+          "name": "South Fork Refuge"
+        },
+        {
+          "zoneId": "spring-creek",
+          "name": "Spring Creek WMA"
+        },
+        {
+          "zoneId": "standing-stone-state-forest",
+          "name": "Standing Stone State Forest"
+        },
+        {
+          "zoneId": "tellico-lake",
+          "name": "Tellico Lake WMA"
+        },
+        {
+          "zoneId": "the-boils",
+          "name": "The Boils WMA"
+        },
+        {
+          "zoneId": "thorny-cypress",
+          "name": "Thorny Cypress WMA"
+        },
+        {
+          "zoneId": "three-rivers",
+          "name": "Three Rivers WMA"
+        },
+        {
+          "zoneId": "tie-camp",
+          "name": "Tie Camp WMA"
+        },
+        {
+          "zoneId": "tigrett",
+          "name": "Tigrett WMA"
+        },
+        {
+          "zoneId": "tull-bottom",
+          "name": "Tull Bottom WMA"
+        },
+        {
+          "zoneId": "tumbleweed",
+          "name": "Tumbleweed WMA"
+        },
+        {
+          "zoneId": "watts-bar",
+          "name": "Watts Bar WMA"
+        },
+        {
+          "zoneId": "west-sandy",
+          "name": "West Sandy (Springville Bottoms) WMA"
+        },
+        {
+          "zoneId": "white-lake-refuge",
+          "name": "White Lake Refuge"
+        },
+        {
+          "zoneId": "white-oak",
+          "name": "White Oak WMA"
+        },
+        {
+          "zoneId": "whites-mill",
+          "name": "Whites Mill WMA"
+        },
+        {
+          "zoneId": "williamsport",
+          "name": "Williamsport WMA"
+        },
+        {
+          "zoneId": "wolf-river-and-ghost-river-state-natural-area",
+          "name": "Wolf River and Ghost River State Natural Area"
+        },
+        {
+          "zoneId": "yanahli",
+          "name": "Yanahli WMA"
+        },
+        {
+          "zoneId": "yuchi-refuge",
+          "name": "Yuchi Refuge"
+        }
+      ]
+    },
+    {
+      "layer": "public-hunting-areas",
+      "nameZh": "TWRA 公共狩猎区（PHA）和州立自然区（按全州季节开放的小块公共土地）",
+      "file": "public-hunting-areas.geojson",
+      "source": {
+        "label": "TWRA (ArcGIS Online), \"HuntingAllowed\" (Public Hunting Areas and state natural areas; field NAME)",
+        "url": "https://services3.arcgis.com/PWXNAH2YKmZY7lBq/arcgis/rest/services/HuntingAllowed/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "TWRA, 2026-2027 Tennessee Hunting & Trapping Guide (eRegulations), Public Hunting Information (Other Hunting Lands, Federal Refuges, TWRA Public Hunting Areas)",
+          "url": "https://www.eregulations.com/tennessee/hunting/public-hunting-information",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "anderson-pond-pha",
+          "name": "Anderson Pond PHA"
+        },
+        {
+          "zoneId": "battle-creek-pha",
+          "name": "Battle Creek PHA"
+        },
+        {
+          "zoneId": "big-springs-pha",
+          "name": "Big Springs PHA"
+        },
+        {
+          "zoneId": "cowan-swamp-pha",
+          "name": "Cowan Swamp PHA"
+        },
+        {
+          "zoneId": "hampton-crossroads-pha",
+          "name": "Hampton Crossroads PHA"
+        },
+        {
+          "zoneId": "henderson-swamp-pha",
+          "name": "Henderson Swamp PHA"
+        },
+        {
+          "zoneId": "long-branch-pha",
+          "name": "Long Branch PHA"
+        },
+        {
+          "zoneId": "mullins-island-pha",
+          "name": "Mullins Island PHA"
+        },
+        {
+          "zoneId": "oak-dain-wetland-pha",
+          "name": "Oak Dain Wetland PHA"
+        },
+        {
+          "zoneId": "shady-park-pha",
+          "name": "Shady Park PHA"
+        },
+        {
+          "zoneId": "walker-branch-sna",
+          "name": "Walker Branch SNA"
+        },
+        {
+          "zoneId": "whites-creek-pha",
+          "name": "Whites Creek PHA"
+        },
+        {
+          "zoneId": "william-r-davenport-refuge-sna",
+          "name": "William R. Davenport Refuge SNA"
+        },
+        {
+          "zoneId": "wolf-river-state-forest",
+          "name": "Wolf River State Forest"
+        }
+      ]
+    },
+    {
+      "layer": "refuges",
+      "nameZh": "国家野生动物保护区（NWR 的狩猎单元，美国鱼类及野生动物管理局）",
+      "file": "refuges.geojson",
+      "source": {
+        "label": "U.S. Fish and Wildlife Service, \"FWS National Hunt Units 2026-2027\" (FWS_NWRS_HQ_PublicHuntUnits_view; hunt units of the Tennessee national wildlife refuges, field Hunt_Unit_Name / Huntable; public domain)",
+        "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "TWRA, 2026-2027 Tennessee Hunting & Trapping Guide (eRegulations), Public Hunting Information (Other Hunting Lands, Federal Refuges, TWRA Public Hunting Areas)",
+          "url": "https://www.eregulations.com/tennessee/hunting/public-hunting-information",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "chickasaw-nwr",
+          "name": "Chickasaw NWR (hunt units)"
+        },
+        {
+          "zoneId": "cross-creeks-nwr",
+          "name": "Cross Creeks NWR (hunt units)"
+        },
+        {
+          "zoneId": "hatchie-nwr",
+          "name": "Hatchie NWR (hunt units)"
+        },
+        {
+          "zoneId": "lake-isom-nwr",
+          "name": "Lake Isom NWR (hunt units)"
+        },
+        {
+          "zoneId": "lower-hatchie-nwr",
+          "name": "Lower Hatchie NWR (hunt units)"
+        },
+        {
+          "zoneId": "reelfoot-nwr",
+          "name": "Reelfoot NWR (hunt units)"
+        },
+        {
+          "zoneId": "tennessee-nwr",
+          "name": "Tennessee NWR (hunt units)"
+        }
+      ]
+    },
+    {
+      "layer": "federal-lands",
+      "nameZh": "其他联邦土地（Big South Fork 国家河流和休闲区、Land Between the Lakes 的田纳西部分）",
+      "file": "federal-lands.geojson",
+      "source": {
+        "label": "TWRA (ArcGIS Online), \"HuntingAllowed\" (Big South Fork N.R.R.A., NPS; Land Between The Lakes, USFS: the Tennessee part; field NAME / MANAGEMENT)",
+        "url": "https://services3.arcgis.com/PWXNAH2YKmZY7lBq/arcgis/rest/services/HuntingAllowed/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "TWRA, 2026-2027 Tennessee Hunting & Trapping Guide (eRegulations), Public Hunting Information (Other Hunting Lands, Federal Refuges, TWRA Public Hunting Areas)",
+          "url": "https://www.eregulations.com/tennessee/hunting/public-hunting-information",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "big-south-fork",
+          "name": "Big South Fork National River and Recreation Area (Tennessee part)"
+        },
+        {
+          "zoneId": "land-between-the-lakes",
+          "name": "Land Between the Lakes (Tennessee part)"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "cwd",
+      "nameZh": "CWD（鹿慢性消耗病）管理区（手册只有地图图片，县名单在 TWRA 自己的网站上）",
+      "source": {
+        "label": "TWRA, 2026-2027 Tennessee Hunting & Trapping Guide (eRegulations), CWD in Tennessee",
+        "url": "https://www.eregulations.com/tennessee/hunting/cwd-in-tennessee",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "the CWD Management Zone (\"Deer carcass transportation restrictions apply to the CWD Management Zone\"; \"Deer baiting is not allowed within the CWD Management Zone\") is not drawn: the 2026-27 guide prints it only as a map image (\"CWDManagementZoneMap_2026_2027\") and sends readers to CWDinTennessee.com (TWRA's own site on www.tn.gov, off-limits) for the list of CWD-positive counties; TWRA's only GIS layer of it, \"Core_CWD_Management_Zone\" (Fayette, Hardeman, McNairy; data edited 2018-12-21), is the 2018 core and not the 2026-27 zone. Hunts: no zoneIds, the text names the rule."
+        }
+      ]
+    },
+    {
+      "layer": "turkey-units",
+      "nameZh": "火鸡管理单元（2026—27 年火鸡季全州统一，不需要分区）",
+      "source": {
+        "label": "TWRA, 2026-2027 Tennessee Hunting & Trapping Guide (eRegulations), Turkey Seasons & Bag Limits",
+        "url": "https://www.eregulations.com/tennessee/hunting/turkey-seasons-bag-limits",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "the Turkey Management Units on the guide's map are not drawn: 2026-27 spring and fall turkey seasons are statewide (\"Birds may be harvested from any combination of Turkey Management Units, not to exceed the statewide season limit\"); the fall-season closed counties use `counties`."
+        }
+      ]
+    },
+    {
+      "layer": "waterfowl-zones",
+      "nameZh": "水禽分区（田纳西 2026—27 年鸭、雁季全州统一，没有分区）",
+      "source": {
+        "label": "TWRA, 2026-2027 Tennessee Hunting & Trapping Guide (eRegulations), Duck & Sandhill Crane Seasons & Bag Limits",
+        "url": "https://www.eregulations.com/tennessee/hunting/duck-sandhill-crane-seasons-bag-limits",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "TWRA, 2026-2027 Tennessee Hunting & Trapping Guide (eRegulations), Goose Seasons & Bag Limits",
+          "url": "https://www.eregulations.com/tennessee/hunting/goose-seasons-bag-limits",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "Tennessee has no duck or goose zones in 2026-27 (every duck, coot, merganser, teal / wood duck, youth / veterans and goose season is \"Statewide\"): no layer. WMA waterfowl (Tier blinds, draw pools) → `wmas`."
+        }
+      ]
+    },
+    {
+      "layer": "regions",
+      "nameZh": "TWRA 的 Region I—IV（只用来给 WMA 分组）",
+      "source": {
+        "label": "TWRA, 2026-2027 Tennessee Hunting & Trapping Guide (eRegulations), Region I (Region I Wildlife Management Areas)",
+        "url": "https://www.eregulations.com/tennessee/hunting/region-i",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "TWRA Regions I-IV are not drawn (they only group the WMA pages): use `wmas` or `counties`."
+        }
+      ]
+    },
+    {
+      "layer": "bear-zones",
+      "nameZh": "熊区里的熊保护区和 WMA（不扣除；South Cherokee WMA 除外）",
+      "source": {
+        "label": "TWRA, 2026-2027 Tennessee Hunting & Trapping Guide (eRegulations), Bear Seasons & Bag Limits (\"Bear Hunt Zones (BHZ) and Seasons\": BHZ1-5, Transitional)",
+        "url": "https://www.eregulations.com/tennessee/hunting/bear-seasons-bag-limits",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "Census TIGER/Line 2025 edges (public domain) for the road lines named in the guide (I-40, US 411, SR 111, I-75, SR 63, US 25E, Old Lake City Hwy, Dutch Valley Rd), on TWRA's \"DeerMgmtUnitCounties\" county outlines; South Cherokee WMA cut out of BHZ3 with TWRA's \"HuntingAllowed\" polygon",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/EDGES/",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: the counties outside the six zones have no bear season; the bear reserves inside the zones (closed \"unless otherwise stated\") are not cut out (see `bear-reserves`); WMAs with their own bear seasons (North Cherokee, Catoosa, North Cumberland, Chuck Swan, …) are not cut out, except South Cherokee WMA, which BHZ3 excludes (\"excluding South Cherokee WMA\"); Mt. Roosevelt WMA, Scott State Forest, state parks and Great Smoky Mountains National Park (closed to bear hunting) are not cut out."
+        }
+      ]
+    },
+    {
+      "layer": "elk-zones",
+      "nameZh": "麋鹿许可的私有土地部分（按县）和麋鹿地图上的缓冲区",
+      "source": {
+        "label": "TWRA, 2026-2027 Tennessee Hunting & Trapping Guide (eRegulations), Elk Seasons & Bag Limits (\"EHZs are located on North Cumberland WMA only\")",
+        "url": "https://www.eregulations.com/tennessee/hunting/elk-seasons-bag-limits",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "TWRA (ArcGIS Online), \"ElkHuntZones_2024\" (\"Elk hunting zones as defined by proclamation\": EHZ 1-10 on North Cumberland WMA, fields MANAGEMENT / NAME)",
+          "url": "https://services3.arcgis.com/PWXNAH2YKmZY7lBq/arcgis/rest/services/ElkHuntZones_2024/FeatureServer/0",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "private-land-counties",
+          "reason": "the private-land part of the elk quota permits (\"Hunting on private lands within the following counties is allowed only with landowner permission: Anderson, Campbell, Claiborne, Morgan, and Scott counties\") is not an EHZ: use `counties` [\"anderson\", \"campbell\", \"claiborne\", \"morgan\", \"scott\"] in text."
+        },
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: the elk map's buffer zones and \"Elk Tower Road\", the Elk Restoration Zone (2000, TWRA layer \"ElkRestorationZone\") and the incidental-take rule areas are not drawn."
+        }
+      ]
+    },
+    {
+      "layer": "wmas",
+      "nameZh": "WMA 里的分区、内部保护区和 TWRA 湖泊",
+      "source": {
+        "label": "TWRA, 2026-2027 Tennessee Hunting & Trapping Guide (eRegulations), Wildlife Management Area General Regulations",
+        "url": "https://www.eregulations.com/tennessee/hunting/wildlife-management-area-general-regulations",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "TWRA (ArcGIS Online), \"HuntingAllowed\" (\"boundaries of all TWRA owned and managed lands available for hunting\"; layer \"Hunting Allowed\" of TWRA's \"HuntableLandsMap\"; fields NAME / ERegLink), with \"QuotaHuntsOnly\" (Buffalo Ridge Refuge), \"TWRA Owned and Managed Lands (Field Map)\" (Oak Ridge WMA, Woods Reservoir Refuge; \"Last Updated: 11/10/2026\") and \"CatoosaRidgeRefuge_Bounday_view\" (Catoosa Ridge Refuge)",
+          "url": "https://services3.arcgis.com/PWXNAH2YKmZY7lBq/arcgis/rest/services/HuntingAllowed/FeatureServer/0",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: WMA units and sub-areas named in the region pages (e.g. Barkley Unit I / Unit II, Oak Ridge Zones, Chickamauga and North Chickamauga Creek units, Bear Hollow Mountain and Catoosa tracts, refuges and sanctuaries inside WMAs such as Dyson Ditch and Pardue Pond Refuges at Cheatham Lake, Joachim Bible Refuge at Lick Creek Bottoms, Three Bend Refuge at Oak Ridge, waterfowl Tier 1 / 2 / 4 blinds and draw pools, dove fields, bear reserves and party hunt areas on North / South Cherokee) are part of their WMA polygon; TWRA lakes (Garrett, VFW, Whiteville, Coy Gaither Bedford, Laurel Hill, Carroll, Reelfoot-Indian Creek Watershed Lakes) are not drawn."
+        }
+      ]
+    },
+    {
+      "layer": "public-hunting-areas",
+      "nameZh": "没有 TWRA 边界的公共狩猎区、州立公园、州立森林和州立自然区",
+      "source": {
+        "label": "TWRA, 2026-2027 Tennessee Hunting & Trapping Guide (eRegulations), Public Hunting Information (Other Hunting Lands, Federal Refuges, TWRA Public Hunting Areas)",
+        "url": "https://www.eregulations.com/tennessee/hunting/public-hunting-information",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "TWRA (ArcGIS Online), \"HuntingAllowed\" (Public Hunting Areas and state natural areas; field NAME)",
+          "url": "https://services3.arcgis.com/PWXNAH2YKmZY7lBq/arcgis/rest/services/HuntingAllowed/FeatureServer/0",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "piperton-wetland-pha",
+          "reason": "Piperton Wetland PHA (Public Hunting Information, \"Open with statewide seasons\") has no polygon in TWRA's layers: use `counties` [\"fayette\"]."
+        },
+        {
+          "zoneId": "state-parks",
+          "reason": "the State Parks huntable lands on the Public Hunting Information page (Big Hill Pond State Park, Tims Ford State Park, Long Hunter State Park, Scott's Gulf Centennial Wilderness State Park PHA) have no TWRA polygon: use `counties` (McNairy; Franklin; Davidson / Rutherford; White / Van Buren). Edgar Evins, Fall Creek Falls and Meeman-Shelby Forest are WMA headings (`wmas`)."
+        },
+        {
+          "zoneId": "state-forests",
+          "reason": "the Tennessee Division of Forestry state forests \"open to hunting during statewide seasons\" (Bledsoe, Cedars of Lebanon, Franklin, Lone Mountain, Stewart State Forests) have no TWRA polygon; Wolf River State Forest is drawn (`wolf-river-state-forest`); the state forests that are WMA headings (Chickasaw, Natchez Trace, Pickett, Prentice Cooper, Standing Stone, Chuck Swan) are in `wmas`."
+        },
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: the state natural areas without a TWRA polygon (Duck River Complex, Elsie Quarterman Cedar Glade, Fate Sanders Barrens, Fall Creek Falls, Hicks Gap, Twin Arches, Big Cypress, Hampton Creek Cove, Reelfoot, Sunk Lake, Honey Creek SNAs; Ghost River SNA is part of `wmas` [\"wolf-river-and-ghost-river-state-natural-area\"]) are not drawn."
+        }
+      ]
+    },
+    {
+      "layer": "refuges",
+      "nameZh": "不能打猎的保护区单元和 Paint Rock River 国家野生动物保护区",
+      "source": {
+        "label": "TWRA, 2026-2027 Tennessee Hunting & Trapping Guide (eRegulations), Public Hunting Information (Other Hunting Lands, Federal Refuges, TWRA Public Hunting Areas)",
+        "url": "https://www.eregulations.com/tennessee/hunting/public-hunting-information",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "U.S. Fish and Wildlife Service, \"FWS National Hunt Units 2026-2027\" (FWS_NWRS_HQ_PublicHuntUnits_view; hunt units of the Tennessee national wildlife refuges, field Hunt_Unit_Name / Huntable; public domain)",
+          "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "paint-rock-river-nwr",
+          "reason": "Paint Rock River NWR: USFWS marks its only unit \"No Hunting\"; no hunt (not in the guide's Federal Refuges list)."
+        },
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: the individual hunt units of each refuge (e.g. Cross Creeks Hunt Areas 1-4, Tennessee NWR Big Sandy Peninsula / Busseltown / Duck River Bottoms / Duck River Remainder / Sulphur Wells-Britton Ford, Reelfoot Grassy Island and Long Point - TN units, Chickasaw / Hatchie / Lower Hatchie archery units and sanctuaries) are merged into one feature per refuge; units USFWS marks not huntable (Closed, Closed Area, No Hunt Zone, No Hunting, South Unit Sunk Lake) are left out."
+        }
+      ]
+    },
+    {
+      "layer": "federal-lands",
+      "nameZh": "Fort Campbell、Holston 陆军弹药厂和其他没有边界的联邦土地",
+      "source": {
+        "label": "TWRA, 2026-2027 Tennessee Hunting & Trapping Guide (eRegulations), Public Hunting Information (Other Hunting Lands, Federal Refuges, TWRA Public Hunting Areas)",
+        "url": "https://www.eregulations.com/tennessee/hunting/public-hunting-information",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "TWRA (ArcGIS Online), \"HuntingAllowed\" (Big South Fork N.R.R.A., NPS; Land Between The Lakes, USFS: the Tennessee part; field NAME / MANAGEMENT)",
+          "url": "https://services3.arcgis.com/PWXNAH2YKmZY7lBq/arcgis/rest/services/HuntingAllowed/FeatureServer/0",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "fort-campbell",
+          "reason": "Fort Campbell (Outdoor Recreation; hunting through its own permit system) has no polygon in TWRA's layers and its permit site is off-limits: not drawn; use `counties` [\"montgomery\", \"stewart\"]."
+        },
+        {
+          "zoneId": "holston-army-ammunition-plant",
+          "reason": "Holston Army Ammunition Plant (own hunts, phone only in the guide) has no polygon in TWRA's layers: not drawn; use `counties` [\"hawkins\", \"sullivan\"]."
+        },
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: the Kentucky parts of Land Between the Lakes and Big South Fork, Great Smoky Mountains National Park and Obed Wild and Scenic River (closed to the hunts in question), USFS Tapoco tract, Corps of Engineers and TVA lands outside WMAs are not drawn."
+        }
+      ]
+    }
+  ]
+}
