@@ -184,6 +184,8 @@ export function SpeciesStatePage() {
                   onSelectZone={selectZone}
                   businesses={pins}
                 />
+              ) : ss?.zonesNotDrawnZh ? (
+                <Empty title="没有分区地图">{ss.zonesNotDrawnZh}</Empty>
               ) : (
                 <Empty title="全州通用，没有分区地图">这个物种在{st.nameZh}按全州季节狩猎。</Empty>
               )}

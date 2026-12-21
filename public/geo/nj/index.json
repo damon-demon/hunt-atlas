@@ -1,0 +1,1212 @@
+{
+  "mapNoteZh": "新泽西州共 9 个地图层，没有从 PDF 地图或图片描图。边界数据来源：新泽西州环境保护部（New Jersey Department of Environmental Protection，NJDEP）鱼类和野生动物处的 GIS 数据——火鸡狩猎区（Turkey Hunting Areas，18 个）、黑熊管理区（Black Bear Management Zones，7 个）、水禽狩猎区（North / South / Coastal）、丘鹬狩猎区（North / South）和冬季特别加拿大雁季的两块狩猎区；美国地质调查局（USGS）保护地数据库 PAD-US 4.1——野生动物管理区（WMA）、2026—27 年规则手册列为公共狩猎地的州立公园、州立森林和休闲区，以及特拉华水峡国家休闲区（Delaware Water Gap National Recreation Area）新泽西一侧和三处军事基地；美国鱼类及野生动物管理局（USFWS）2026—2027 年狩猎单元图层——5 个国家野生动物保护区（NWR）里可以打猎的单元，每个保护区合并成一块；美国人口普查局 TIGER/Line 2025 县界（21 个县，含近岸和海湾水域）。鹿管理区（Deer Management Zones）没有画：NJDEP 鹿管理区图层的许可只允许内部使用，未经 NJDEP 许可不得复制或再分发；规则手册只印了鹿管理区地图，没有边界文字。新泽西州鱼类和野生动物处的网站不允许本站爬虫访问，那里的分区说明、配额和抽签结果都没有用。黑熊狩猎许可按管理区发放，规则手册没有列出各区的许可数量。水禽和丘鹬狩猎区里禁止猎候鸟的 7 小块水域（Cox Hall Creek WMA、Barnegat Inlet、Herring Island、Parkers Creek Branch、Manasquan River、Shark River、Oceanport Creek）留空。没有画：鹿管理区（包括鹿特别区）、特别海鸭区、WMA 内部的分区（训犬区、放养区等）、在 PAD-US 里找不到边界的 6 处公共狩猎地（Gibson Creek WMA、D.O.D. Ponds WMA、Stowe Creek State Park、Warren Grove Recreation Area、Bear Swamp Natural Area、Upper Great Egg Harbor Greenway）、县立公园和市属土地。公共狩猎地、保护区和联邦土地之间可能重叠。各边界只供规划参考，现场以标示为准；NJDEP 说明这些数据不是测量数据，USFWS 说明狩猎单元图层只供参考，不是法律测量。为了加载快做了简化：只删减多余的点，相邻分区共用的边界简化后仍重合，边界最多偏离约 16 米；很小的岛和地块会被省略。NJDEP 图层原来的坐标系是 NAD83 新泽西州平面坐标（英尺，EPSG:3424），由 NJDEP 的服务器转换成 WGS84 经纬度（EPSG:4326）后再简化；每个 NJDEP 图层的完整元数据原样放在本站 /geo/nj/metadata/ 目录。数据集提供者：新泽西州信息技术办公室地理信息系统办公室（NJ Office of Information Technology, Office of Geographic Information Systems，NJOIT-OGIS）。NJDEP 要求的声明：This (map/publication/report) was developed using New Jersey Department of Environmental Protection Geographic Information System digital data, but this secondary product has not been verified by NJDEP and is not state-authorized or endorsed.",
+  "center": [
+    40.15,
+    -74.65
+  ],
+  "zoom": 8,
+  "layers": [
+    {
+      "layer": "counties",
+      "nameZh": "县界（21 个县）",
+      "file": "counties.geojson",
+      "source": {
+        "label": "U.S. Census Bureau, TIGER/Line 2025 counties (tl_2025_us_county, New Jersey = STATEFP 34; public domain)",
+        "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUNTY/tl_2025_us_county.zip",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "NJDEP Fish & Wildlife, 2026 New Jersey Hunting & Trapping Digest (full PDF on eRegulations)",
+          "url": "https://www.eregulations.com/assets/docs/guides/26NJHD_LR2.pdf",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "atlantic",
+          "name": "Atlantic County"
+        },
+        {
+          "zoneId": "bergen",
+          "name": "Bergen County"
+        },
+        {
+          "zoneId": "burlington",
+          "name": "Burlington County"
+        },
+        {
+          "zoneId": "camden",
+          "name": "Camden County"
+        },
+        {
+          "zoneId": "cape-may",
+          "name": "Cape May County"
+        },
+        {
+          "zoneId": "cumberland",
+          "name": "Cumberland County"
+        },
+        {
+          "zoneId": "essex",
+          "name": "Essex County"
+        },
+        {
+          "zoneId": "gloucester",
+          "name": "Gloucester County"
+        },
+        {
+          "zoneId": "hudson",
+          "name": "Hudson County"
+        },
+        {
+          "zoneId": "hunterdon",
+          "name": "Hunterdon County"
+        },
+        {
+          "zoneId": "mercer",
+          "name": "Mercer County"
+        },
+        {
+          "zoneId": "middlesex",
+          "name": "Middlesex County"
+        },
+        {
+          "zoneId": "monmouth",
+          "name": "Monmouth County"
+        },
+        {
+          "zoneId": "morris",
+          "name": "Morris County"
+        },
+        {
+          "zoneId": "ocean",
+          "name": "Ocean County"
+        },
+        {
+          "zoneId": "passaic",
+          "name": "Passaic County"
+        },
+        {
+          "zoneId": "salem",
+          "name": "Salem County"
+        },
+        {
+          "zoneId": "somerset",
+          "name": "Somerset County"
+        },
+        {
+          "zoneId": "sussex",
+          "name": "Sussex County"
+        },
+        {
+          "zoneId": "union",
+          "name": "Union County"
+        },
+        {
+          "zoneId": "warren",
+          "name": "Warren County"
+        }
+      ]
+    },
+    {
+      "layer": "tha",
+      "nameZh": "火鸡狩猎区（Turkey Hunting Areas，THA：春季火鸡抽签许可按区 × 时段）",
+      "file": "tha.geojson",
+      "source": {
+        "label": "New Jersey Department of Environmental Protection (NJDEP), Division of Fish and Wildlife, \"Turkey Hunting Areas (THA) in New Jersey\" (ArcGIS Online, NJDEP Data Distribution Agreement; field THA; 18 areas)",
+        "url": "https://services1.arcgis.com/QWdNfRs7lkPq4g4Q/arcgis/rest/services/Turkey_Hunting_Areas_in_New_Jersey/FeatureServer/131",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "NJDEP Fish & Wildlife, 2026-27 New Jersey Hunting & Trapping Digest (eRegulations), Turkey Hunting (spring gobbler lottery by \"hunting period and Turkey Hunting Area (THA)\"; Public Turkey Hunting Land by THA)",
+          "url": "https://www.eregulations.com/newjersey/hunting/turkey-hunting",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Turkey Hunting Area 1"
+        },
+        {
+          "zoneId": "2",
+          "name": "Turkey Hunting Area 2"
+        },
+        {
+          "zoneId": "3",
+          "name": "Turkey Hunting Area 3"
+        },
+        {
+          "zoneId": "4",
+          "name": "Turkey Hunting Area 4"
+        },
+        {
+          "zoneId": "5",
+          "name": "Turkey Hunting Area 5"
+        },
+        {
+          "zoneId": "6",
+          "name": "Turkey Hunting Area 6"
+        },
+        {
+          "zoneId": "7",
+          "name": "Turkey Hunting Area 7"
+        },
+        {
+          "zoneId": "8",
+          "name": "Turkey Hunting Area 8"
+        },
+        {
+          "zoneId": "9",
+          "name": "Turkey Hunting Area 9"
+        },
+        {
+          "zoneId": "10",
+          "name": "Turkey Hunting Area 10"
+        },
+        {
+          "zoneId": "11",
+          "name": "Turkey Hunting Area 11"
+        },
+        {
+          "zoneId": "12",
+          "name": "Turkey Hunting Area 12"
+        },
+        {
+          "zoneId": "14",
+          "name": "Turkey Hunting Area 14"
+        },
+        {
+          "zoneId": "15",
+          "name": "Turkey Hunting Area 15"
+        },
+        {
+          "zoneId": "16",
+          "name": "Turkey Hunting Area 16"
+        },
+        {
+          "zoneId": "20",
+          "name": "Turkey Hunting Area 20"
+        },
+        {
+          "zoneId": "21",
+          "name": "Turkey Hunting Area 21"
+        },
+        {
+          "zoneId": "22",
+          "name": "Turkey Hunting Area 22"
+        }
+      ]
+    },
+    {
+      "layer": "bear-zones",
+      "nameZh": "黑熊管理区（Black Bear Management Zones，BMZ 1—7：黑熊狩猎许可按区）",
+      "file": "bear-zones.geojson",
+      "source": {
+        "label": "New Jersey Department of Environmental Protection (NJDEP), Division of Fish and Wildlife, \"Black Bear Management Zones (BMZ) in New Jersey\" (ArcGIS Online, NJDEP Data Distribution Agreement; field BMZ; zones 1-7)",
+        "url": "https://services1.arcgis.com/QWdNfRs7lkPq4g4Q/arcgis/rest/services/Black_Bear_Management_Zones_in_New_Jersey/FeatureServer/160",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "NJDEP Fish & Wildlife, 2026-27 New Jersey Hunting & Trapping Digest (eRegulations), Bear Hunting Regulations (\"Bear hunting permits are specific to a bear management zone\"; map of Black Bear Management Zones)",
+          "url": "https://www.eregulations.com/newjersey/hunting/bear-hunting-regulations",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Black Bear Management Zone 1"
+        },
+        {
+          "zoneId": "2",
+          "name": "Black Bear Management Zone 2"
+        },
+        {
+          "zoneId": "3",
+          "name": "Black Bear Management Zone 3"
+        },
+        {
+          "zoneId": "4",
+          "name": "Black Bear Management Zone 4"
+        },
+        {
+          "zoneId": "5",
+          "name": "Black Bear Management Zone 5"
+        },
+        {
+          "zoneId": "6",
+          "name": "Black Bear Management Zone 6"
+        },
+        {
+          "zoneId": "7",
+          "name": "Black Bear Management Zone 7"
+        }
+      ]
+    },
+    {
+      "layer": "waterfowl-zones",
+      "nameZh": "水禽狩猎区（North / South / Coastal：野鸭、雁、黑雁等按区）",
+      "file": "waterfowl-zones.geojson",
+      "source": {
+        "label": "New Jersey Department of Environmental Protection (NJDEP), Division of Fish and Wildlife, \"Waterfowl Hunting Zones in New Jersey\" (ArcGIS Online, NJDEP Data Distribution Agreement; field WHZ: 1 North, 2 South, 3 Coastal; areas closed to migratory bird hunting = -1)",
+        "url": "https://services1.arcgis.com/QWdNfRs7lkPq4g4Q/arcgis/rest/services/Waterfowl_Hunting_Zones_in_New_Jersey/FeatureServer/165",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "NJDEP Fish & Wildlife, 2026-27 New Jersey Hunting & Trapping Digest (eRegulations), Migratory Bird Regulations (North / South / Coastal Zones; Woodcock North / South Zone; Special Winter Canada Goose Season Hunting Areas)",
+          "url": "https://www.eregulations.com/newjersey/hunting/migratory-bird-regulations",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "north",
+          "name": "North Zone (waterfowl)"
+        },
+        {
+          "zoneId": "south",
+          "name": "South Zone (waterfowl)"
+        },
+        {
+          "zoneId": "coastal",
+          "name": "Coastal Zone (waterfowl)"
+        }
+      ]
+    },
+    {
+      "layer": "woodcock-zones",
+      "nameZh": "丘鹬狩猎区（North / South）",
+      "file": "woodcock-zones.geojson",
+      "source": {
+        "label": "New Jersey Department of Environmental Protection (NJDEP), Division of Fish and Wildlife, \"Woodcock Hunting Zones in New Jersey\" (ArcGIS Online, NJDEP Data Distribution Agreement; field AWHZ: 1 North, 2 South; closed areas = -1)",
+        "url": "https://services1.arcgis.com/QWdNfRs7lkPq4g4Q/arcgis/rest/services/Woodcock_Hunting_Zones_in_New_Jersey/FeatureServer/164",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "NJDEP Fish & Wildlife, 2026-27 New Jersey Hunting & Trapping Digest (eRegulations), Migratory Bird Regulations (North / South / Coastal Zones; Woodcock North / South Zone; Special Winter Canada Goose Season Hunting Areas)",
+          "url": "https://www.eregulations.com/newjersey/hunting/migratory-bird-regulations",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "north",
+          "name": "Woodcock North Zone"
+        },
+        {
+          "zoneId": "south",
+          "name": "Woodcock South Zone"
+        }
+      ]
+    },
+    {
+      "layer": "goose-areas",
+      "nameZh": "冬季特别加拿大雁季狩猎区（North / South 两块，其余地区不开放）",
+      "file": "goose-areas.geojson",
+      "source": {
+        "label": "New Jersey Department of Environmental Protection (NJDEP), Division of Fish and Wildlife, \"Special Winter Canada Goose Season Hunting Areas in New Jersey\" (ArcGIS Online, NJDEP Data Distribution Agreement; field SWCGSHA: 1 North, 2 South; rest of the state closed = -1)",
+        "url": "https://services1.arcgis.com/QWdNfRs7lkPq4g4Q/arcgis/rest/services/Special_Winter_Canada_Goose_Season_Hunting_Areas_in_New_Jersey/FeatureServer/14",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "NJDEP Fish & Wildlife, 2026-27 New Jersey Hunting & Trapping Digest (eRegulations), Migratory Bird Regulations (North / South / Coastal Zones; Woodcock North / South Zone; Special Winter Canada Goose Season Hunting Areas)",
+          "url": "https://www.eregulations.com/newjersey/hunting/migratory-bird-regulations",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "north",
+          "name": "Special Winter Canada Goose Season Hunting Area: North"
+        },
+        {
+          "zoneId": "south",
+          "name": "Special Winter Canada Goose Season Hunting Area: South"
+        }
+      ]
+    },
+    {
+      "layer": "wmas",
+      "nameZh": "公共狩猎地（州野生动物管理区 WMA，和规则手册列为公共狩猎地的州立公园、州立森林、休闲区）",
+      "file": "wmas.geojson",
+      "source": {
+        "label": "U.S. Geological Survey (USGS) Gap Analysis Project, Protected Areas Database of the United States (PAD-US) 4.1, \"Manager Name\" layer (public domain; New Jersey records managed by NJDEP Fish and Wildlife (SFW) and NJDEP parks and forests (SDNR))",
+        "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "NJDEP Fish & Wildlife, 2026-27 New Jersey Hunting & Trapping Digest (eRegulations), Public Deer Hunting Land (public land by deer management zone)",
+          "url": "https://www.eregulations.com/newjersey/hunting/public-deer-hunting-land",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "NJDEP Fish & Wildlife, 2026-27 New Jersey Hunting & Trapping Digest (eRegulations), Turkey Hunting (spring gobbler lottery by \"hunting period and Turkey Hunting Area (THA)\"; Public Turkey Hunting Land by THA)",
+          "url": "https://www.eregulations.com/newjersey/hunting/turkey-hunting",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "NJDEP Fish & Wildlife, 2026-27 New Jersey Hunting & Trapping Digest (eRegulations), Upland Game Birds (pheasant and quail stamp WMAs; quail only on Peaslee and Greenwood Forest WMAs)",
+          "url": "https://www.eregulations.com/newjersey/hunting/upland-game-birds",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "NJDEP Fish & Wildlife, 2026-27 New Jersey Hunting & Trapping Digest (eRegulations), Wildlife Management Areas",
+          "url": "https://www.eregulations.com/newjersey/hunting/wildlife-management-areas",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "NJDEP Fish & Wildlife, 2026-27 New Jersey Hunting & Trapping Digest (eRegulations), Deer Special Areas Information (special-area zones; additional deer hunting opportunities on public lands)",
+          "url": "https://www.eregulations.com/newjersey/hunting/deer-special-areas-information",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "abbotts-meadow",
+          "name": "Abbotts Meadow WMA"
+        },
+        {
+          "zoneId": "absecon",
+          "name": "Absecon WMA"
+        },
+        {
+          "zoneId": "alexauken-creek",
+          "name": "Alexauken Creek WMA"
+        },
+        {
+          "zoneId": "alpha-grasslands",
+          "name": "Alpha Grasslands WMA"
+        },
+        {
+          "zoneId": "amwell-lake",
+          "name": "Amwell Lake WMA"
+        },
+        {
+          "zoneId": "andaloro",
+          "name": "Andaloro WMA"
+        },
+        {
+          "zoneId": "assunpink",
+          "name": "Assunpink WMA"
+        },
+        {
+          "zoneId": "baldwin-lake",
+          "name": "Baldwin Lake WMA"
+        },
+        {
+          "zoneId": "bear-swamp",
+          "name": "Bear Swamp WMA"
+        },
+        {
+          "zoneId": "beaver-brook",
+          "name": "Beaver Brook WMA"
+        },
+        {
+          "zoneId": "beaver-swamp",
+          "name": "Beaver Swamp WMA"
+        },
+        {
+          "zoneId": "berkshire-valley",
+          "name": "Berkshire Valley WMA"
+        },
+        {
+          "zoneId": "black-river",
+          "name": "Black River WMA"
+        },
+        {
+          "zoneId": "buckhorn-creek",
+          "name": "Buckhorn Creek WMA"
+        },
+        {
+          "zoneId": "buckshutem",
+          "name": "Buckshutem WMA"
+        },
+        {
+          "zoneId": "budd-lake",
+          "name": "Budd Lake WMA"
+        },
+        {
+          "zoneId": "butterfly-bogs",
+          "name": "Butterfly Bogs WMA"
+        },
+        {
+          "zoneId": "cape-island",
+          "name": "Cape Island WMA"
+        },
+        {
+          "zoneId": "cape-may-coastal-wetlands",
+          "name": "Cape May Coastal Wetlands WMA"
+        },
+        {
+          "zoneId": "capoolong-creek",
+          "name": "Capoolong Creek WMA"
+        },
+        {
+          "zoneId": "cedar-lake",
+          "name": "Cedar Lake WMA"
+        },
+        {
+          "zoneId": "cedarville-ponds",
+          "name": "Cedarville Ponds WMA"
+        },
+        {
+          "zoneId": "clarks-pond",
+          "name": "Clarks Pond WMA"
+        },
+        {
+          "zoneId": "clinton",
+          "name": "Clinton WMA"
+        },
+        {
+          "zoneId": "cohansey-river",
+          "name": "Cohansey River WMA"
+        },
+        {
+          "zoneId": "colliers-mills",
+          "name": "Colliers Mills WMA"
+        },
+        {
+          "zoneId": "columbia",
+          "name": "Columbia WMA"
+        },
+        {
+          "zoneId": "cox-hall-creek",
+          "name": "Cox Hall Creek WMA"
+        },
+        {
+          "zoneId": "dennis-creek",
+          "name": "Dennis Creek WMA"
+        },
+        {
+          "zoneId": "dix",
+          "name": "Dix WMA"
+        },
+        {
+          "zoneId": "egg-island",
+          "name": "Egg Island WMA"
+        },
+        {
+          "zoneId": "elmer-lake",
+          "name": "Elmer Lake WMA"
+        },
+        {
+          "zoneId": "featherbed-lane",
+          "name": "Featherbed Lane WMA"
+        },
+        {
+          "zoneId": "flatbrook-roy",
+          "name": "Flatbrook-Roy WMA"
+        },
+        {
+          "zoneId": "forked-river-mountain",
+          "name": "Forked River Mountain WMA"
+        },
+        {
+          "zoneId": "fortescue",
+          "name": "Fortescue WMA"
+        },
+        {
+          "zoneId": "glassboro",
+          "name": "Glassboro WMA"
+        },
+        {
+          "zoneId": "great-bay-boulevard",
+          "name": "Great Bay Boulevard WMA"
+        },
+        {
+          "zoneId": "great-egg-harbor-river",
+          "name": "Great Egg Harbor River WMA"
+        },
+        {
+          "zoneId": "greenwood-forest",
+          "name": "Greenwood Forest WMA"
+        },
+        {
+          "zoneId": "gum-tree-corner",
+          "name": "Gum Tree Corner WMA"
+        },
+        {
+          "zoneId": "hainesville",
+          "name": "Hainesville WMA"
+        },
+        {
+          "zoneId": "hamburg-mountain",
+          "name": "Hamburg Mountain WMA"
+        },
+        {
+          "zoneId": "hammonton-creek",
+          "name": "Hammonton Creek WMA"
+        },
+        {
+          "zoneId": "harrisonville-lake",
+          "name": "Harrisonville Lake WMA"
+        },
+        {
+          "zoneId": "heislerville",
+          "name": "Heislerville WMA"
+        },
+        {
+          "zoneId": "higbee-beach",
+          "name": "Higbee Beach WMA"
+        },
+        {
+          "zoneId": "honey-run",
+          "name": "Honey Run WMA"
+        },
+        {
+          "zoneId": "imlaystown-lake",
+          "name": "Imlaystown Lake WMA"
+        },
+        {
+          "zoneId": "ken-lockwood-gorge",
+          "name": "Ken Lockwood Gorge WMA"
+        },
+        {
+          "zoneId": "lockatong",
+          "name": "Lockatong WMA"
+        },
+        {
+          "zoneId": "logan-pond",
+          "name": "Logan Pond WMA"
+        },
+        {
+          "zoneId": "mad-horse-creek",
+          "name": "Mad Horse Creek WMA"
+        },
+        {
+          "zoneId": "makepeace-lake",
+          "name": "Makepeace Lake WMA"
+        },
+        {
+          "zoneId": "malibu-beach",
+          "name": "Malibu Beach WMA"
+        },
+        {
+          "zoneId": "manahawkin",
+          "name": "Manahawkin WMA"
+        },
+        {
+          "zoneId": "manasquan-river",
+          "name": "Manasquan River WMA"
+        },
+        {
+          "zoneId": "manchester",
+          "name": "Manchester WMA"
+        },
+        {
+          "zoneId": "mantua-creek",
+          "name": "Mantua Creek WMA"
+        },
+        {
+          "zoneId": "maple-lake",
+          "name": "Maple Lake WMA"
+        },
+        {
+          "zoneId": "maskells-mill-pond",
+          "name": "Maskells Mill Pond WMA"
+        },
+        {
+          "zoneId": "medford",
+          "name": "Medford WMA"
+        },
+        {
+          "zoneId": "menantico-ponds",
+          "name": "Menantico Ponds WMA"
+        },
+        {
+          "zoneId": "millville",
+          "name": "Millville WMA"
+        },
+        {
+          "zoneId": "musconetcong-river",
+          "name": "Musconetcong River WMA"
+        },
+        {
+          "zoneId": "nantuxent",
+          "name": "Nantuxent WMA"
+        },
+        {
+          "zoneId": "navesink-river",
+          "name": "Navesink River WMA"
+        },
+        {
+          "zoneId": "new-sweden",
+          "name": "New Sweden WMA"
+        },
+        {
+          "zoneId": "paulinskill",
+          "name": "Paulinskill WMA"
+        },
+        {
+          "zoneId": "peaslee",
+          "name": "Peaslee WMA"
+        },
+        {
+          "zoneId": "pemberton-lake",
+          "name": "Pemberton Lake WMA"
+        },
+        {
+          "zoneId": "penbryn-pond",
+          "name": "Penbryn Pond WMA"
+        },
+        {
+          "zoneId": "pequest",
+          "name": "Pequest WMA"
+        },
+        {
+          "zoneId": "pleasant-run",
+          "name": "Pleasant Run WMA"
+        },
+        {
+          "zoneId": "pohatcong",
+          "name": "Pohatcong WMA"
+        },
+        {
+          "zoneId": "pork-island",
+          "name": "Pork Island WMA"
+        },
+        {
+          "zoneId": "port-republic",
+          "name": "Port Republic WMA"
+        },
+        {
+          "zoneId": "prospertown-lake",
+          "name": "Prospertown Lake WMA"
+        },
+        {
+          "zoneId": "raccoon-creek",
+          "name": "Raccoon Creek WMA"
+        },
+        {
+          "zoneId": "rainbow-lake",
+          "name": "Rainbow Lake WMA"
+        },
+        {
+          "zoneId": "rockaway-river",
+          "name": "Rockaway River WMA"
+        },
+        {
+          "zoneId": "rockport",
+          "name": "Rockport WMA"
+        },
+        {
+          "zoneId": "rowands-pond",
+          "name": "Rowands Pond WMA"
+        },
+        {
+          "zoneId": "salem-river",
+          "name": "Salem River WMA"
+        },
+        {
+          "zoneId": "sawmill-creek",
+          "name": "Sawmill Creek WMA"
+        },
+        {
+          "zoneId": "sedge-island",
+          "name": "Sedge Island WMA"
+        },
+        {
+          "zoneId": "south-branch",
+          "name": "South Branch WMA"
+        },
+        {
+          "zoneId": "sparta-mountain",
+          "name": "Sparta Mountain WMA"
+        },
+        {
+          "zoneId": "stafford-forge",
+          "name": "Stafford Forge WMA"
+        },
+        {
+          "zoneId": "swan-bay",
+          "name": "Swan Bay WMA"
+        },
+        {
+          "zoneId": "thundergut-pond",
+          "name": "Thundergut Pond WMA"
+        },
+        {
+          "zoneId": "trout-brook",
+          "name": "Trout Brook WMA"
+        },
+        {
+          "zoneId": "tuckahoe",
+          "name": "Tuckahoe WMA"
+        },
+        {
+          "zoneId": "turkey-swamp",
+          "name": "Turkey Swamp WMA"
+        },
+        {
+          "zoneId": "union-lake",
+          "name": "Union Lake WMA"
+        },
+        {
+          "zoneId": "upper-barnegat-bay",
+          "name": "Upper Barnegat Bay WMA"
+        },
+        {
+          "zoneId": "van-nest",
+          "name": "Van Nest WMA"
+        },
+        {
+          "zoneId": "wading-river",
+          "name": "Wading River WMA"
+        },
+        {
+          "zoneId": "walpack",
+          "name": "Walpack WMA"
+        },
+        {
+          "zoneId": "weldon-brook",
+          "name": "Weldon Brook WMA"
+        },
+        {
+          "zoneId": "white-lake",
+          "name": "White Lake WMA"
+        },
+        {
+          "zoneId": "white-oak-branch",
+          "name": "White Oak Branch WMA"
+        },
+        {
+          "zoneId": "whiting",
+          "name": "Whiting WMA"
+        },
+        {
+          "zoneId": "whittingham",
+          "name": "Whittingham WMA"
+        },
+        {
+          "zoneId": "wildcat-ridge",
+          "name": "Wildcat Ridge WMA"
+        },
+        {
+          "zoneId": "winslow",
+          "name": "Winslow WMA"
+        },
+        {
+          "zoneId": "abram-hewitt-state-forest",
+          "name": "Abram Hewitt State Forest"
+        },
+        {
+          "zoneId": "allaire-state-park",
+          "name": "Allaire State Park"
+        },
+        {
+          "zoneId": "allamuchy-mountain-state-park",
+          "name": "Allamuchy Mountain State Park"
+        },
+        {
+          "zoneId": "bass-river-state-forest",
+          "name": "Bass River State Forest"
+        },
+        {
+          "zoneId": "belleplain-state-forest",
+          "name": "Belleplain State Forest"
+        },
+        {
+          "zoneId": "brendan-t-byrne-state-forest",
+          "name": "Brendan T. Byrne State Forest"
+        },
+        {
+          "zoneId": "cheesequake-state-park",
+          "name": "Cheesequake State Park"
+        },
+        {
+          "zoneId": "double-trouble-state-park",
+          "name": "Double Trouble State Park"
+        },
+        {
+          "zoneId": "farny-state-park",
+          "name": "Farny State Park"
+        },
+        {
+          "zoneId": "hacklebarney-state-park",
+          "name": "Hacklebarney State Park"
+        },
+        {
+          "zoneId": "jenny-jump-state-forest",
+          "name": "Jenny Jump State Forest"
+        },
+        {
+          "zoneId": "kittatinny-valley-state-park",
+          "name": "Kittatinny Valley State Park"
+        },
+        {
+          "zoneId": "long-pond-ironworks-state-park",
+          "name": "Long Pond Ironworks State Park"
+        },
+        {
+          "zoneId": "norvin-green-state-forest",
+          "name": "Norvin Green State Forest"
+        },
+        {
+          "zoneId": "parvin-state-park",
+          "name": "Parvin State Park"
+        },
+        {
+          "zoneId": "penn-state-forest",
+          "name": "Penn State Forest"
+        },
+        {
+          "zoneId": "pigeon-swamp-state-park",
+          "name": "Pigeon Swamp State Park"
+        },
+        {
+          "zoneId": "ramapo-mountain-state-forest",
+          "name": "Ramapo Mountain State Forest"
+        },
+        {
+          "zoneId": "rancocas-state-park",
+          "name": "Rancocas State Park"
+        },
+        {
+          "zoneId": "ringwood-state-park",
+          "name": "Ringwood State Park"
+        },
+        {
+          "zoneId": "round-valley-recreation-area",
+          "name": "Round Valley Recreation Area"
+        },
+        {
+          "zoneId": "six-mile-run-reservoir-state-park",
+          "name": "Six Mile Run Reservoir State Park"
+        },
+        {
+          "zoneId": "spruce-run-recreation-area",
+          "name": "Spruce Run Recreation Area"
+        },
+        {
+          "zoneId": "stephens-state-park",
+          "name": "Stephens State Park"
+        },
+        {
+          "zoneId": "stokes-state-forest",
+          "name": "Stokes State Forest"
+        },
+        {
+          "zoneId": "swartswood-state-park",
+          "name": "Swartswood State Park"
+        },
+        {
+          "zoneId": "voorhees-state-park",
+          "name": "Voorhees State Park"
+        },
+        {
+          "zoneId": "washington-crossing-state-park",
+          "name": "Washington Crossing State Park"
+        },
+        {
+          "zoneId": "wawayanda-state-park",
+          "name": "Wawayanda State Park"
+        },
+        {
+          "zoneId": "wharton-state-forest",
+          "name": "Wharton State Forest"
+        },
+        {
+          "zoneId": "worthington-state-forest",
+          "name": "Worthington State Forest"
+        }
+      ]
+    },
+    {
+      "layer": "refuges",
+      "nameZh": "国家野生动物保护区（NWR 可狩猎单元）",
+      "file": "refuges.geojson",
+      "source": {
+        "label": "U.S. Fish and Wildlife Service, \"FWS National Hunt Units 2026-2027\" (FWS_NWRS_HQ_PublicHuntUnits_view; hunt units of the New Jersey national wildlife refuges, field Huntable)",
+        "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "NJDEP Fish & Wildlife, 2026-27 New Jersey Hunting & Trapping Digest (eRegulations), Where to Hunt in New Jersey (National Wildlife Refuges: 2026-27 Hunting Seasons)",
+          "url": "https://www.eregulations.com/newjersey/hunting/where-to-hunt-in-new-jersey",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "NJDEP Fish & Wildlife, 2026-27 New Jersey Hunting & Trapping Digest (eRegulations), Deer Special Areas Information (special-area zones; additional deer hunting opportunities on public lands)",
+          "url": "https://www.eregulations.com/newjersey/hunting/deer-special-areas-information",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "cape-may-nwr",
+          "name": "Cape May NWR"
+        },
+        {
+          "zoneId": "edwin-b-forsythe-nwr",
+          "name": "Edwin B. Forsythe NWR"
+        },
+        {
+          "zoneId": "great-swamp-nwr",
+          "name": "Great Swamp NWR"
+        },
+        {
+          "zoneId": "supawna-meadows-nwr",
+          "name": "Supawna Meadows NWR"
+        },
+        {
+          "zoneId": "wallkill-river-nwr",
+          "name": "Wallkill River NWR"
+        }
+      ]
+    },
+    {
+      "layer": "federal-lands",
+      "nameZh": "联邦土地（特拉华水峡国家休闲区新泽西一侧、军事基地）",
+      "file": "federal-lands.geojson",
+      "source": {
+        "label": "U.S. Geological Survey (USGS), PAD-US 4.1 \"Manager Name\" layer (public domain; Delaware Water Gap NRA fee boundary from the NPS, DOD installation boundaries)",
+        "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "NJDEP Fish & Wildlife, 2026-27 New Jersey Hunting & Trapping Digest (eRegulations), Upland Game Birds (pheasant and quail stamp WMAs; quail only on Peaslee and Greenwood Forest WMAs)",
+          "url": "https://www.eregulations.com/newjersey/hunting/upland-game-birds",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "NJDEP Fish & Wildlife, 2026-27 New Jersey Hunting & Trapping Digest (eRegulations), Turkey Hunting (spring gobbler lottery by \"hunting period and Turkey Hunting Area (THA)\"; Public Turkey Hunting Land by THA)",
+          "url": "https://www.eregulations.com/newjersey/hunting/turkey-hunting",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "NJDEP Fish & Wildlife, 2026-27 New Jersey Hunting & Trapping Digest (eRegulations), Public Deer Hunting Land (public land by deer management zone)",
+          "url": "https://www.eregulations.com/newjersey/hunting/public-deer-hunting-land",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "NJDEP Fish & Wildlife, 2026-27 New Jersey Hunting & Trapping Digest (eRegulations), Deer Special Areas Information (special-area zones; additional deer hunting opportunities on public lands)",
+          "url": "https://www.eregulations.com/newjersey/hunting/deer-special-areas-information",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "delaware-water-gap-nra",
+          "name": "Delaware Water Gap National Recreation Area (New Jersey side)"
+        },
+        {
+          "zoneId": "joint-base-mcguire-dix-lakehurst",
+          "name": "Joint Base McGuire-Dix-Lakehurst"
+        },
+        {
+          "zoneId": "naval-weapons-station-earle",
+          "name": "Naval Weapons Station Earle"
+        },
+        {
+          "zoneId": "picatinny-arsenal",
+          "name": "Picatinny Arsenal"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "deer-zones",
+      "nameZh": "鹿管理区（Deer Management Zones，含鹿特别区）：NJDEP 的许可只允许内部使用，未经许可不得再分发，所以没有画",
+      "source": {
+        "label": "NJDEP Fish & Wildlife, 2026-27 New Jersey Hunting & Trapping Digest (eRegulations), Deer Hunting Zone Map (map image only; zone boundaries are described only on NJDFW's website)",
+        "url": "https://www.eregulations.com/newjersey/hunting/deer-hunting-zone-map",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "NJDEP Fish & Wildlife, 2026-27 New Jersey Hunting & Trapping Digest (eRegulations), Public Deer Hunting Land (public land by deer management zone)",
+          "url": "https://www.eregulations.com/newjersey/hunting/public-deer-hunting-land",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "NJDEP Fish & Wildlife, 2026-27 New Jersey Hunting & Trapping Digest (eRegulations), Deer Special Areas Information (special-area zones; additional deer hunting opportunities on public lands)",
+          "url": "https://www.eregulations.com/newjersey/hunting/deer-special-areas-information",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "Deer Management Zones (DMZ 1–68 and the special-area zones): NJDEP's items \"Deer Management Zones (DMZ) in New Jersey\", \"Deer Management Zone Identifiers in New Jersey\", \"Deer Management Zone Labels in New Jersey\" carry the restrictive \"NJDEP Data Use and Distribution Agreement\": \"Digital data received from the NJDEP are to be used solely for internal purposes in the conduct of daily affairs.\" and \"Digital data received from the NJDEP may not be reproduced or redistributed for use by anyone without first obtaining permission from the NJDEP via email gisnet@dep.nj.gov.\" Only their item descriptions were read; no geometry was requested from them. The digest prints no DMZ boundary descriptions (only a map and a link to NJDFW's site, which is off-limits), maps are never traced, and no public-domain copy exists (PAD-US / TIGER do not carry DMZs). Deer hunts carry no zoneLayer."
+        }
+      ]
+    },
+    {
+      "layer": "wmas",
+      "nameZh": "在 PAD-US 里找不到边界的公共狩猎地、WMA 内部的分区、县立公园和市属土地",
+      "source": {
+        "label": "NJDEP Fish & Wildlife, 2026-27 New Jersey Hunting & Trapping Digest (eRegulations), Public Deer Hunting Land (public land by deer management zone)",
+        "url": "https://www.eregulations.com/newjersey/hunting/public-deer-hunting-land",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "NJDEP Fish & Wildlife, 2026-27 New Jersey Hunting & Trapping Digest (eRegulations), Turkey Hunting (spring gobbler lottery by \"hunting period and Turkey Hunting Area (THA)\"; Public Turkey Hunting Land by THA)",
+          "url": "https://www.eregulations.com/newjersey/hunting/turkey-hunting",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "NJDEP Fish & Wildlife, 2026-27 New Jersey Hunting & Trapping Digest (eRegulations), Deer Special Areas Information (special-area zones; additional deer hunting opportunities on public lands)",
+          "url": "https://www.eregulations.com/newjersey/hunting/deer-special-areas-information",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "U.S. Geological Survey (USGS) Gap Analysis Project, Protected Areas Database of the United States (PAD-US) 4.1, \"Manager Name\" layer (public domain; New Jersey records managed by NJDEP Fish and Wildlife (SFW) and NJDEP parks and forests (SDNR))",
+          "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "gibson-creek",
+          "reason": "Gibson Creek WMA (Public Deer Hunting Land \"Deer Management Zone 46\"; Public Turkey Hunting Land \"Turkey Hunting Area 22\"): no matching USGS PAD-US 4.1 record (NJDEP's own open-space layers are not used). Leave zoneIds off."
+        },
+        {
+          "zoneId": "dod-ponds",
+          "reason": "D.O.D. Ponds WMA (Public Deer Hunting Land \"Deer Management Zone 35\"): no matching USGS PAD-US 4.1 record (NJDEP's own open-space layers are not used). Leave zoneIds off."
+        },
+        {
+          "zoneId": "stowe-creek-state-park",
+          "reason": "Stowe Creek State Park (Public Deer Hunting Land \"Deer Management Zone 29\"): no matching USGS PAD-US 4.1 record (NJDEP's own open-space layers are not used). Leave zoneIds off."
+        },
+        {
+          "zoneId": "warren-grove-recreation-area",
+          "reason": "Warren Grove Recreation Area (Public Turkey Hunting Land \"Turkey Hunting Area 16\"): no matching USGS PAD-US 4.1 record (NJDEP's own open-space layers are not used). Leave zoneIds off."
+        },
+        {
+          "zoneId": "bear-swamp-natural-area",
+          "reason": "Bear Swamp Natural Area (Public Deer Hunting Land \"Deer Management Zone 30\" (\"closed Jan. 15–Aug. 1\")): no matching USGS PAD-US 4.1 record (NJDEP's own open-space layers are not used). Leave zoneIds off."
+        },
+        {
+          "zoneId": "upper-great-egg-harbor-greenway",
+          "reason": "Upper Great Egg Harbor Greenway (Public Deer Hunting Land \"Deer Management Zone 25\"): no matching USGS PAD-US 4.1 record (NJDEP's own open-space layers are not used). Leave zoneIds off."
+        },
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: the WMA sub-areas the digest names (dog training areas, pheasant / quail stocked fields, the Pond Creek Marsh Area of Higbee Beach WMA, the Lenape Farms Tract of Maple Lake / Tuckahoe, the Howardsville Section of Greenwood Forest, Bevan / MacNamara sections) are part of their WMA's polygon; DFW fishing access sites, hatcheries and boat ramps are left out; county parks, municipal land, Natural Lands Trust preserves, Bayside PSEG Tract, Lizard Tail Swamp and Newark Watershed (\"Additional Deer Hunting Opportunities on Public Lands\") are not drawn; High Point State Park (Zone 67), Monmouth Battlefield State Park (Zone 64), Atlantic County Parks (Zone 61) and Franklin Parker Preserve (Zone 68) are deer special-area zones and are not drawn (deer rule)."
+        }
+      ]
+    },
+    {
+      "layer": "refuges",
+      "nameZh": "保护区里 USFWS 标为不可打猎的单元",
+      "source": {
+        "label": "U.S. Fish and Wildlife Service, \"FWS National Hunt Units 2026-2027\" (FWS_NWRS_HQ_PublicHuntUnits_view; hunt units of the New Jersey national wildlife refuges, field Huntable)",
+        "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "NJDEP Fish & Wildlife, 2026-27 New Jersey Hunting & Trapping Digest (eRegulations), Where to Hunt in New Jersey (National Wildlife Refuges: 2026-27 Hunting Seasons)",
+          "url": "https://www.eregulations.com/newjersey/hunting/where-to-hunt-in-new-jersey",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: refuge hunt units USFWS marks not huntable (\"Closed\", \"Seasonally Closed Area\", \"Two Mile Beach\", \"Youth & Disability Hunt Area\", \"Goose Area\", and Supawna Meadows' \"Deer/Small Game Hunting Area\", marked Huntable \"No\" in the 2026-2027 layer) are left out; the individual hunt units of a refuge are merged into one feature."
+        }
+      ]
+    },
+    {
+      "layer": "waterfowl-zones",
+      "nameZh": "禁止猎候鸟的小块水域（留空）和特别海鸭区",
+      "source": {
+        "label": "NJDEP Fish & Wildlife, 2026-27 New Jersey Hunting & Trapping Digest (eRegulations), Migratory Bird Regulations (North / South / Coastal Zones; Woodcock North / South Zone; Special Winter Canada Goose Season Hunting Areas)",
+        "url": "https://www.eregulations.com/newjersey/hunting/migratory-bird-regulations",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "New Jersey Department of Environmental Protection (NJDEP), Division of Fish and Wildlife, \"Waterfowl Hunting Zones in New Jersey\" (ArcGIS Online, NJDEP Data Distribution Agreement; field WHZ: 1 North, 2 South, 3 Coastal; areas closed to migratory bird hunting = -1)",
+          "url": "https://services1.arcgis.com/QWdNfRs7lkPq4g4Q/arcgis/rest/services/Waterfowl_Hunting_Zones_in_New_Jersey/FeatureServer/165",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "the 7 small areas closed to migratory bird hunting in NJDEP's layer (Cox Hall Creek WMA, Barnegat Inlet, Herring Island, Parkers Creek Branch, Manasquan River, Shark River, Oceanport Creek) are holes, not features; the Special Sea Duck Area (\"Waters of the Atlantic Ocean seaward from the … COLREGS Demarcation Lines\") is not drawn: sea ducks follow the duck zones in 2026-27 (\"Same as ducks by zone.\")."
+        }
+      ]
+    },
+    {
+      "layer": "woodcock-zones",
+      "nameZh": "禁止猎候鸟的小块水域（留空）",
+      "source": {
+        "label": "NJDEP Fish & Wildlife, 2026-27 New Jersey Hunting & Trapping Digest (eRegulations), Migratory Bird Regulations (North / South / Coastal Zones; Woodcock North / South Zone; Special Winter Canada Goose Season Hunting Areas)",
+        "url": "https://www.eregulations.com/newjersey/hunting/migratory-bird-regulations",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "New Jersey Department of Environmental Protection (NJDEP), Division of Fish and Wildlife, \"Woodcock Hunting Zones in New Jersey\" (ArcGIS Online, NJDEP Data Distribution Agreement; field AWHZ: 1 North, 2 South; closed areas = -1)",
+          "url": "https://services1.arcgis.com/QWdNfRs7lkPq4g4Q/arcgis/rest/services/Woodcock_Hunting_Zones_in_New_Jersey/FeatureServer/164",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "the same closed areas are holes, not features."
+        }
+      ]
+    },
+    {
+      "layer": "goose-areas",
+      "nameZh": "冬季特别加拿大雁季不开放的其余地区",
+      "source": {
+        "label": "NJDEP Fish & Wildlife, 2026-27 New Jersey Hunting & Trapping Digest (eRegulations), Migratory Bird Regulations (North / South / Coastal Zones; Woodcock North / South Zone; Special Winter Canada Goose Season Hunting Areas)",
+        "url": "https://www.eregulations.com/newjersey/hunting/migratory-bird-regulations",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "New Jersey Department of Environmental Protection (NJDEP), Division of Fish and Wildlife, \"Special Winter Canada Goose Season Hunting Areas in New Jersey\" (ArcGIS Online, NJDEP Data Distribution Agreement; field SWCGSHA: 1 North, 2 South; rest of the state closed = -1)",
+          "url": "https://services1.arcgis.com/QWdNfRs7lkPq4g4Q/arcgis/rest/services/Special_Winter_Canada_Goose_Season_Hunting_Areas_in_New_Jersey/FeatureServer/14",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "the rest of the state (\"Closed to Special Winter Canada Goose Season Hunting\" in NJDEP's layer) is not a feature."
+        }
+      ]
+    },
+    {
+      "layer": "federal-lands",
+      "nameZh": "FAA 技术中心（鹿特别区 66）、Gateway 国家休闲区和国家历史公园",
+      "source": {
+        "label": "NJDEP Fish & Wildlife, 2026-27 New Jersey Hunting & Trapping Digest (eRegulations), Deer Special Areas Information (special-area zones; additional deer hunting opportunities on public lands)",
+        "url": "https://www.eregulations.com/newjersey/hunting/deer-special-areas-information",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "U.S. Geological Survey (USGS), PAD-US 4.1 \"Manager Name\" layer (public domain; Delaware Water Gap NRA fee boundary from the NPS, DOD installation boundaries)",
+          "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "the FAA William J. Hughes Technical Center (Zone 66; no PAD-US record of its own), Gateway NRA (Sandy Hook; no hunting in the digest), national historical parks."
+        }
+      ]
+    }
+  ]
+}

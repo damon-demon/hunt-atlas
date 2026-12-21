@@ -152,6 +152,7 @@ export const stateSpeciesSchema = z
     bagLimitZh: z.string().optional(),
     tagFees: z.array(fee).optional(),
     zoneLayer: z.string().optional(),
+    zonesNotDrawnZh: z.string().optional(),
     residentOnly: z.boolean().optional(),
     sources,
     verifiedAt: isoDate,

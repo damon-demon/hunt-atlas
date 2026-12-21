@@ -152,6 +152,7 @@ export interface StateSpecies {
   bagLimitZh?: string;
   tagFees?: Fee[];
   zoneLayer?: string; // name of public/geo/<code>/<layer>.geojson if zone based
+  zonesNotDrawnZh?: string; // zoned, but the zone map can't be shown (e.g. licence): why, shown instead of the map
   residentOnly?: boolean;
   sources: Source[];
   verifiedAt: ISODate;
