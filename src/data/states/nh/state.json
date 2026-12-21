@@ -1,0 +1,1122 @@
+{
+  "code": "NH",
+  "nameZh": "新罕布什尔州",
+  "nameEn": "New Hampshire",
+  "agency": {
+    "name": "New Hampshire Fish and Game Department (NHFG)",
+    "url": "https://www.wildlife.nh.gov/"
+  },
+  "licenseYear": "2026（日历年执照，1 月 1 日–12 月 31 日；2026–2027 年狩猎和诱捕摘要）",
+  "center": [
+    43.98,
+    -71.55
+  ],
+  "zoom": 7,
+  "mapNoteZh": "新罕布什尔州共 7 个地图层，没有从 PDF 地图或图片描图。边界数据来源：新罕布什尔州鱼类和狩猎局（New Hampshire Fish and Game Department，NHFG）在 ArcGIS Online 上发布的 GIS 图层——野生动物管理单元（WMU A—M，按手册 WMU 地图画 24 个单元：A 分 A1/A2，D2 分 D2-west/D2-east，E 分 E1/E2/E3，H2 分 H2N/H2S；手册只写字母或 D2、H2 时包括它的所有子单元）、水禽狩猎区（Northern、Inland、Connecticut River、Coastal 四区；手册季节表把 Inland 和 Connecticut River 合成一栏，季节相同）、124 处 NHFG 开放狩猎的土地（野生动物管理区 WMA，以及孵化场、自然保护区等；NHFG 说明这个图层只收了部分 WMA，不是完整名单）和两处禁猎棉尾兔的地区（新英格兰棉尾兔的已知分布区）；美国地质调查局（USGS）PAD-US 4.1 的 White Mountain 国家森林联邦土地（不含林内私有地）；美国鱼类及野生动物管理局（USFWS）2026—2027 年狩猎单元图层里 Lake Umbagog 国家野生动物保护区的新罕布什尔部分、Great Bay 国家野生动物保护区和 Silvio O. Conte 国家鱼类和野生动物保护区在新罕布什尔州的 5 个可打猎单元；美国人口普查局 TIGER/Line 2025 县界（10 个县）。Connecticut River 水禽区是新罕布什尔州和佛蒙特州共用的区，NHFG 图层也画了佛蒙特一侧，本图只画新罕布什尔境内部分。新罕布什尔州鱼类和狩猎局的网站不允许本站爬虫访问，没有使用，所以没有用它的 WMU 地图 PDF 和 WMA 介绍页；手册里的 WMU 地图只读了文字标注。没有画：驼鹿、熊、火鸡的管理区（手册按 WMU 公布季节）、水禽禁猎区、禁止用步枪猎鹿的镇（手册按县列出）、猞猁保护区（只涉及诱捕）、州立森林和州立公园、Connecticut Lakes Headwaters 保护地役权土地、镇界。手册没有 CWD 管理区。公共土地之间可能重叠。各边界只供规划参考，现场以标示为准；NHFG 说明数据只供参考、不能用于法律用途，以当年的新罕布什尔州狩猎手册为准；USFWS 说明狩猎单元图层只供参考，不是法律测量。数据来源：New Hampshire Fish and Game Department（NHFG）、USGS PAD-US、USFWS、U.S. Census Bureau。为了加载快做了简化：只删减多余的点，相邻分区共用的边界简化后仍重合，边界最多偏离约 16 米；很小的岛和地块会被省略。",
+  "licenses": [
+    {
+      "id": "hunting-license",
+      "nameZh": "常规狩猎执照（Regular Hunting License）",
+      "nameEn": "Regular Hunting License",
+      "residentFee": 32,
+      "nonresidentFee": 113,
+      "noteZh": "**非居民 $113**（居民 $32），**按日历年**：「Hunting licenses, valid Jan. 1 to Dec. 31 of each year」——2026 年的执照 12 月 31 日到期，2027 年 1 月 1 日起还开着的季节要用 2027 年执照。「Hunting license comes with 1 deer tag. Small Game is included.」——带 1 张枪猎鹿标签（常规枪季和前装枪季共用），能打小型猎物、毛皮兽和鸟；打熊、火鸡、雉鸡、水禽另买执照，前装枪季另买前装枪执照。买的时候要出示以前的狩猎执照或任何一州的猎人教育证书（见「猎人教育」）。另交每年 $2.50 栖息地费。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "moose",
+        "black-bear",
+        "wild-turkey",
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "snow-goose",
+        "brant",
+        "american-coot",
+        "american-woodcock",
+        "wilsons-snipe",
+        "american-crow",
+        "ruffed-grouse",
+        "ring-necked-pheasant",
+        "bobwhite-quail",
+        "chukar",
+        "gray-partridge",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "snowshoe-hare",
+        "red-squirrel",
+        "groundhog",
+        "porcupine",
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "opossum",
+        "skunk",
+        "weasel",
+        "mink",
+        "muskrat",
+        "fisher"
+      ],
+      "required": true
+    },
+    {
+      "id": "habitat-fee",
+      "nameZh": "栖息地费（Habitat Fee，每人每年一次）",
+      "nameEn": "Annual habitat fee",
+      "residentFee": 2.5,
+      "nonresidentFee": 2.5,
+      "noteZh": "**$2.50，居民和非居民同价**：「An annual habitat fee of $2.50 is required for all hunting licenses; this fee is charged once per year per hunter.」另外每张执照在代理点收 $2 手续费（网上 $2.75），不在这里算。",
+      "group": "other",
+      "stage": "always",
+      "required": true
+    },
+    {
+      "id": "combination-license",
+      "nameZh": "狩猎和钓鱼组合执照（Regular Combination Hunting and Fishing License）",
+      "nameEn": "Regular Combination Hunting and Fishing License",
+      "residentFee": 56,
+      "nonresidentFee": 151,
+      "noteZh": "**非居民 $151**（居民 $56）：常规狩猎执照加淡水钓鱼执照，打猎的权利一样（「Wherever the term “Regular NH Hunting License” is used in this Hunting Digest, it is understood to include the Combination NH Hunting and Fishing License.」）。只打猎不用买。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "moose",
+        "black-bear",
+        "wild-turkey",
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "snow-goose",
+        "brant",
+        "american-coot",
+        "american-woodcock",
+        "wilsons-snipe",
+        "american-crow",
+        "ruffed-grouse",
+        "ring-necked-pheasant",
+        "bobwhite-quail",
+        "chukar",
+        "gray-partridge",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "snowshoe-hare",
+        "red-squirrel",
+        "groundhog",
+        "porcupine",
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "opossum",
+        "skunk",
+        "weasel",
+        "mink",
+        "muskrat",
+        "fisher"
+      ],
+      "optional": true
+    },
+    {
+      "id": "archery-license",
+      "nameZh": "弓猎执照（Archery License）",
+      "nameEn": "Archery License",
+      "residentFee": 32,
+      "nonresidentFee": 83,
+      "noteZh": "**非居民 $83**（居民 $32），自带 1 张弓猎鹿标签：「allows the taking of one deer of either sex using a bow and arrow during the archery deer season」（9 月 15 日–12 月 15 日，WMU A 到 12 月 8 日）。**只弓猎的人不用另买常规狩猎执照**；它也能当熊、火鸡、小型猎物和水禽的基础执照，但只能用弓（「Take other species with a bow and arrow, provided you have the appropriate license or permit.」）。弩：68 岁以上全州可用，其他人只在 WMU D2W、G1、G2、H1、H2、I1、I2、J1、J2、K、L、M。买的时候要以前的弓猎执照或弓猎教育证书（「Previous Archery license or Bowhunter or combined Hunter/Bow Education card required.」）。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "black-bear",
+        "wild-turkey",
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "snow-goose",
+        "brant",
+        "american-coot",
+        "american-woodcock",
+        "wilsons-snipe",
+        "american-crow",
+        "ruffed-grouse",
+        "ring-necked-pheasant",
+        "bobwhite-quail",
+        "chukar",
+        "gray-partridge",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "snowshoe-hare",
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "opossum",
+        "skunk",
+        "weasel",
+        "mink",
+        "muskrat",
+        "fisher"
+      ],
+      "optional": true
+    },
+    {
+      "id": "special-archery-deer-permit",
+      "nameZh": "弓猎第二头鹿许可（Special Archery Deer Permit）",
+      "nameEn": "Special Archery Deer Permit",
+      "residentFee": 26,
+      "nonresidentFee": 26,
+      "noteZh": "**$26，居民和非居民同价**，必须和弓猎执照同时买（「Must be purchased at the same time as Archery License; cannot be sold separately.」）：弓猎季再打 1 头**有角鹿**（「Antlered only.」）。每人限 1 张。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "muzzleloader-license",
+      "nameZh": "前装枪执照（Muzzleloader License）",
+      "nameEn": "Muzzleloader License",
+      "residentFee": 16,
+      "nonresidentFee": 41,
+      "noteZh": "**非居民 $41**（居民 $16），要常规狩猎执照（弓猎执照不行），**不带标签**：「No deer tag issued」——用常规执照的枪猎鹿标签，在常规枪季前的 11 天（2026 年 10 月 31 日–11 月 10 日）用前装枪、弩或弓打 1 头。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "special-unit-l-permit",
+      "nameZh": "WMU L 无角鹿许可（Special Unit L Deer Permit）",
+      "nameEn": "Special Unit L Deer Permit",
+      "residentFee": 26,
+      "nonresidentFee": 26,
+      "noteZh": "**$26，居民和非居民同价**，带 1 张无角鹿标签，只在 WMU L。**2026 年起先到先得，不再抽签**（「Both now issued first-come, first-served, available near the end of July online and at NHFG Headquarters」），最多 3,500 人。在任何有执照的鹿季（弓猎、前装枪、枪猎）任何一天都能用，包括只准有角鹿的日子。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "special-unit-m-permit",
+      "nameZh": "WMU M 无角鹿许可（Special Unit M Deer Permit）",
+      "nameEn": "Special Unit M Deer Permit",
+      "residentFee": 36,
+      "nonresidentFee": 36,
+      "noteZh": "**$36，居民和非居民同价**，带 2 张无角鹿标签，只在 WMU M；先到先得，最多 4,000 人；用法同 WMU L 许可。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "bear-license",
+      "nameZh": "黑熊执照（Bear License）",
+      "nameEn": "Bear License",
+      "residentFee": 16,
+      "nonresidentFee": 48,
+      "noteZh": "**非居民 $48**（居民 $16），带标签，在常规狩猎执照或弓猎执照之外买：「Hunters can buy a Bear License online or at any license agent—no lottery needed.」全州 1 头。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "black-bear"
+      ]
+    },
+    {
+      "id": "additional-bear-license",
+      "nameZh": "第二头黑熊执照（Additional Bear License）",
+      "nameEn": "Additional Bear License",
+      "residentFee": 16,
+      "nonresidentFee": 48,
+      "noteZh": "**非居民 $48**（居民 $16）：「For an additional bear in select WMUs. Must purchase Bear license first.」第二头熊只能在 WMU C1、D2、E、F 打，要先登记第一头。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "black-bear"
+      ],
+      "optional": true
+    },
+    {
+      "id": "turkey-license",
+      "nameZh": "火鸡执照（Turkey License）",
+      "nameEn": "Turkey License",
+      "residentFee": 16,
+      "nonresidentFee": 31,
+      "noteZh": "**非居民 $31**（居民 $16），要常规狩猎执照或弓猎执照（「Small Game License not allowed」），「Each Turkey License comes with 2 tags」：春季 2 只有须火鸡（第二只只能在 WMU H1、H2、J2、K、L、M），或春季 1 只 + 秋季 1 只。直接买，不抽签。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "wild-turkey"
+      ]
+    },
+    {
+      "id": "pheasant-license",
+      "nameZh": "雉鸡执照（Pheasant License）",
+      "nameEn": "Pheasant License",
+      "residentFee": 31,
+      "nonresidentFee": 31,
+      "noteZh": "**$31，居民和非居民同价**，16 岁以上打雉鸡要（青少年雉鸡周末不用）；基础执照用常规狩猎执照、弓猎执照或非居民小型猎物执照（「Current NH Regular Hunting, Archery or Small Game license required.」）。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "ring-necked-pheasant"
+      ]
+    },
+    {
+      "id": "small-game-license",
+      "nameZh": "非居民小型猎物执照（Nonresident Small Game Hunting License）",
+      "nameEn": "Nonresident Small Game Hunting License",
+      "nonresidentFee": 53,
+      "noteZh": "**只卖非居民，$53**：只打小型猎物（披肩榛鸡、雉鸡、鹌鹑、灰山鹑、石鸡、棉尾兔、白靴兔、灰松鼠和候鸟）的外州人可以用它代替 $113 的常规执照；「Pheasant and migratory waterfowl require additional license/stamp.」**不能打火鸡和毛皮兽**（「A Small Game License does not allow for the hunting of furbearers.」），也不能打鹿、熊、驼鹿。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "snow-goose",
+        "brant",
+        "american-coot",
+        "american-woodcock",
+        "wilsons-snipe",
+        "american-crow",
+        "ruffed-grouse",
+        "ring-necked-pheasant",
+        "bobwhite-quail",
+        "chukar",
+        "gray-partridge",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "snowshoe-hare"
+      ],
+      "optional": true
+    },
+    {
+      "id": "small-game-3day-license",
+      "nameZh": "非居民 3 天小型猎物执照（Nonresident 3-Day Small Game Hunting License）",
+      "nameEn": "Nonresident 3-Day Small Game Hunting License",
+      "nonresidentFee": 25,
+      "noteZh": "**只卖非居民，$25**，连续 3 天（「Consecutive days only.」），范围同 $53 的小型猎物执照；雉鸡和水禽同样另买执照和印花。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "snow-goose",
+        "brant",
+        "american-coot",
+        "american-woodcock",
+        "wilsons-snipe",
+        "american-crow",
+        "ruffed-grouse",
+        "ring-necked-pheasant",
+        "bobwhite-quail",
+        "chukar",
+        "gray-partridge",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "snowshoe-hare"
+      ],
+      "optional": true
+    },
+    {
+      "id": "migratory-waterfowl-license",
+      "nameZh": "州候鸟水禽执照（Migratory Waterfowl License）",
+      "nameEn": "Migratory Waterfowl License",
+      "residentFee": 11,
+      "nonresidentFee": 11,
+      "noteZh": "**$11，居民和非居民同价**：16 岁以上打野鸭、秋沙鸭、骨顶、雁（含 9 月加拿大雁）、黑雁和海鸭要；还要联邦印花和 HIP。打丘鹬、沙锥、乌鸦不用。非居民的基础执照可以是常规狩猎执照、弓猎执照或小型猎物执照。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "snow-goose",
+        "brant",
+        "american-coot"
+      ]
+    },
+    {
+      "id": "federal-duck-stamp",
+      "nameZh": "联邦水禽印花（Federal Duck Stamp）",
+      "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+      "residentFee": 25,
+      "nonresidentFee": 25,
+      "noteZh": "**$25**（联邦价；新罕布什尔摘要没印价格，只写「The Federal Duck Stamp can be purchased at many U.S. Post Offices.」）。16 岁以上打水禽要，并且要「with the hunter’s name signed across the face」。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "snow-goose",
+        "brant",
+        "american-coot"
+      ]
+    },
+    {
+      "id": "hip-registration",
+      "nameZh": "HIP 候鸟登记（免费）",
+      "nameEn": "Harvest Information Program (HIP) certification",
+      "residentFee": 0,
+      "nonresidentFee": 0,
+      "noteZh": "**免费**：「HIP applicants must call (800) 207-6183 or go to the online licensing site」拿号码「at no cost」。打野鸭、雁、丘鹬和沙锥都要；打乌鸦不用。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "snow-goose",
+        "brant",
+        "american-coot",
+        "american-woodcock",
+        "wilsons-snipe"
+      ]
+    },
+    {
+      "id": "moose-lottery-application",
+      "nameZh": "驼鹿抽签申请费（Moose Lottery Application）",
+      "nameEn": "Moose Hunt Lottery application",
+      "residentFee": 15,
+      "nonresidentFee": 25,
+      "noteZh": "**非居民 $25、居民 $15，不退**（规则：「A non-refundable fee of $15 for residents or $25 for nonresidents」）。每人每年 1 份。2027 年申请「will be available in late January 2027」，截止按规则是 5 月最后一个星期五（2027 年5 月 28 日），6 月抽签。没中签自动加 1 个 bonus point；申请表上也可以只买积分（「Whether he or she wishes to apply for a bonus point only.」）。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "moose"
+      ]
+    },
+    {
+      "id": "moose-permit",
+      "nameZh": "驼鹿许可（中签后买，Moose Permit）",
+      "nameEn": "Moose permit",
+      "residentFee": 150,
+      "nonresidentFee": 500,
+      "noteZh": "**中签后付：非居民 $500**（居民 $150；规则 Fis 1102.09，摘要没印价格），7 月最后一个工作日前交到 Concord 总部。付了费积分清零，并且「not be eligible to submit an application for the next 3 application periods」。中签人可以带 1 名副许可人（subpermittee，任何年龄、「There shall be no residency requirements for the subpermittee.」），两人合计 1 头；16 岁以上的都要带狩猎执照。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "moose"
+      ]
+    },
+    {
+      "id": "apprentice-hunting-license",
+      "nameZh": "学徒狩猎执照（Apprentice Hunting License，一生一次）",
+      "nameEn": "Apprentice Hunting License",
+      "residentFee": 32,
+      "nonresidentFee": 113,
+      "noteZh": "**价格同常规狩猎执照**（「The fees for the Apprentice Hunting License are the same as for a resident or nonresident.」）：没上过猎人教育、也拿不出以前执照的人一生可以买一次，管一年，必须由 18 岁以上持证人在视线和听力范围内陪同；只在 Concord 总部卖；「The Apprentice Hunting License is not valid to take moose」。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "moose",
+        "black-bear",
+        "wild-turkey",
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "snow-goose",
+        "brant",
+        "american-coot",
+        "american-woodcock",
+        "wilsons-snipe",
+        "american-crow",
+        "ruffed-grouse",
+        "ring-necked-pheasant",
+        "bobwhite-quail",
+        "chukar",
+        "gray-partridge",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "snowshoe-hare",
+        "red-squirrel",
+        "groundhog",
+        "porcupine",
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "opossum",
+        "skunk",
+        "weasel",
+        "mink",
+        "muskrat",
+        "fisher"
+      ],
+      "optional": true
+    },
+    {
+      "id": "trapping-license",
+      "nameZh": "诱捕执照（Trapping License）",
+      "nameEn": "Trapping License",
+      "residentFee": 36,
+      "nonresidentFee": 301,
+      "noteZh": "**非居民 $301**（居民 $36），**7 月 1 日–次年 6 月 30 日**，只在 Concord 总部或邮寄买；要 3 年内的 NH 诱捕执照或诱捕教育证书；「Available only if hunter's state of residence permits nonresident trappers.」**河狸和水獭只准居民诱捕**（「Only New Hampshire residents may trap beaver and otter during the N.H. open seasons.」）。只用枪或弓打毛皮兽不用这张。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "beaver",
+        "river-otter",
+        "mink",
+        "muskrat",
+        "weasel",
+        "fisher",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "opossum",
+        "skunk",
+        "coyote"
+      ],
+      "optional": true
+    }
+  ],
+  "feesNoteZh": "价格来自 2026–2027 New Hampshire Hunting & Trapping Digest 的 License Fees 表（eRegulations 同表，2026 年 8 月 27 日更新）；驼鹿许可费摘要没印，按规则 Fis 1102.09 填。**狩猎执照按日历年**（「Hunting licenses, valid Jan. 1 to Dec. 31 of each year」），诱捕执照 7 月 1 日–次年 6 月 30 日。每人每年另交 **$2.50 栖息地费**；价格里已含 $1 代理费，代理点每张另收 $2 手续费（网上 $2.75）。**非居民最低花费**（加 $2.50 栖息地费，不含手续费）：枪猎鹿 = 常规执照 **$113**；只弓猎鹿 = 弓猎执照 **$83**（不用常规执照，计算器仍按常规执照算）；前装枪鹿 = $113 + $41 = **$154**；黑熊 = $113 + $48 = **$161**（只用弓 $83 + $48）；火鸡 = $113 + $31 = **$144**；野鸭和雁 = $113 + 州水禽执照 $11 + 联邦印花 $25 = **$149**（HIP 免费），只打鸟可以用 **$53** 小型猎物执照（连续 3 天 $25）代替 $113；雉鸡另加 $31；驼鹿 = 每份抽签 **$25**（不退），中签再付 **$500**。居民对照：常规狩猎执照 $32，组合 $56。",
+  "pointSystem": {
+    "type": "bonus",
+    "summaryZh": "新罕布什尔只有**驼鹿**要抽签：每人每年 1 份（非居民 $25 不退），6 月电脑随机抽，**每个 bonus point 多 1 次机会**；现行规则每年 33 张许可、全部不分公母，非居民中签比例不超过上一年非居民执照占比；中签付 $500，之后 3 次不能再报。其余都直接买。抽签人数和结果只在 NHFG 网站，本站访问不了，所以没有中签率。",
+    "headlineZh": "只有驼鹿抽签：bonus point 加权随机，每年 33 张，非居民 $25 一份；其余直接买执照。",
+    "explainZh": "新罕布什尔**只有驼鹿要抽签**。鹿（弓猎、前装枪、枪猎和弓猎第二头有角鹿许可）、黑熊（含 WMU C1、D2、E、F 的第二头熊）、火鸡、小型猎物、雉鸡和水禽都是**直接买执照**；WMU L / M 的无角鹿许可 2026 年起也改成**先到先得**（以前是抽签）。\n\n**驼鹿**（法律 RSA 208:1-a、规则 Fis 301.09）：每人每年 1 份申请（非居民 $25、居民 $15，不退），6 月电脑随机抽签，**bonus point 加权**——「Each point entitles that applicant to one chance in the lottery.」每连续一年没中签加 1 分，哪年没申请就清零；可以只买积分。现行规则每年 **33 张**许可（A1 3、A2 7、B 8、C1 4、C2 5、D1 1、L 3、M 2），全部不分公母；**非居民中签比例不超过上一年非居民狩猎执照的占比**。中签付许可费（非居民 $500），之后积分清零、**接下来 3 次不能申请**。另有 1 张拍卖许可。\n\n**申请人数、中签率和按区成功率只在 NHFG 网站**，本站访问不了，所以新罕布什尔没有中签率；本站也不模拟积分的效果。",
+    "rows": [
+      {
+        "speciesZh": "驼鹿抽签（N.H. Moose Hunt Lottery）",
+        "speciesIds": [
+          "moose"
+        ],
+        "choices": "每人每年 1 份（「Only one application per person shall be entered in the lottery」），16 岁以上；按偏好填驼鹿 WMU，并选是否接受只限无角驼鹿的许可；也可以只买积分（「Whether he or she wishes to apply for a bonus point only.」）。每份 **$25 非居民 / $15 居民，不退**；2027 年申请 1 月下旬开放，截止按规则 5 月最后一个星期五（2027 年5 月 28 日），6 月抽签",
+        "firstRoundZh": "**按积分加权的随机抽签**：「Selection of winning numbers shall be done by computer selection of random numbers」；每个积分多 1 次机会（「Each point entitles that applicant to one chance in the lottery.」）。先抽 33 个号码、再抽 500 个候补，按抽中顺序分到申请表上填的 WMU",
+        "splitZh": "现行规则（Fis 301.09，2025 年 7 月 10 日生效）每年 **33 张**，全部不分公母：A1 3、A2 7、B 8、C1 4、C2 5、D1 1、L 3、M 2（其余驼鹿 WMU 0 张）；另有 1 张 Wildlife Heritage Foundation of NH 拍卖许可（不分公母）。中签人可带 1 名副许可人，两人合计 1 头",
+        "nonresidentZh": "能报；**非居民中签比例不超过上一年非居民狩猎执照的占比**：「The percentage of nonresident numbers drawn shall not be greater than the percentage of nonresident hunting licenses sold during the previous calendar year」，并随机分到各 WMU；中签再付 **$500**",
+        "resetZh": "每年没中签 +1 分（「No person shall accrue more than one point in a given year’s lottery.」）；**哪年没交申请就清零**；中签付费后清零，而且「not be eligible to submit an application for the next 3 application periods」（10 月 1 日前退回许可除外）"
+      },
+      {
+        "speciesZh": "WMU L / M 无角鹿许可（Special Unit L and M Permits）",
+        "speciesIds": [
+          "whitetail-deer"
+        ],
+        "choices": "**不抽签**：2026 年起「Both now issued first-come, first-served, available near the end of July online and at NHFG Headquarters」；L $26（1 张标签）、M $36（2 张标签）",
+        "firstRoundZh": "先到先得，卖完为止（具体开卖日期只在 NHFG 网站）",
+        "splitZh": "WMU L 最多 3,500 人、WMU M 最多 4,000 人；在任何有执照的鹿季都能用",
+        "nonresidentZh": "能买，价格和居民一样；没写非居民名额",
+        "resetZh": "没有积分"
+      }
+    ],
+    "keyPointsZh": [
+      "**大部分不用抽签**：非居民常规狩猎执照 **$113** 就带 1 张鹿标签；只弓猎买 **$83** 弓猎执照；黑熊加 $48、火鸡加 $31；每人每年另交 $2.50 栖息地费。",
+      "**驼鹿**：每年 1 份申请（$25 不退），积得越多机会越多；33 张许可集中在北部（A1、A2、B、C1、C2、D1）和南部 L、M；中签付 $500，可带 1 名副许可人。",
+      "**2027 年驼鹿抽签**：申请 1 月下旬开放，截止按规则是 2027 年5 月 28 日（5 月最后一个星期五），6 月抽签；驼鹿季按规则推算 10 月 16 日–10 月 24 日。",
+      "**中签率、许可分配结果和收获统计都没有**：NHFG 只在自己的网站公布，本站的抓取程序不允许访问。",
+      "**现在（2026 年 12 月下旬）能做的**：内陆区水禽到 12 月 24 日、沿海区到 2027 年 1 月 17 日；雉鸡、榛鸡到 12 月 31 日；灰松鼠到 1 月 31 日；WMU H2、K、L、M 的棉尾兔到 3 月 15 日；白靴兔、狐和浣熊到 3 月 31 日；郊狼全年（1 月 1 日起可夜猎）。1 月 1 日起要用 2027 年执照。"
+    ]
+  },
+  "deadlines": [
+    {
+      "id": "nh-2026-inland-waterfowl-close",
+      "titleZh": "内陆和康涅狄格河水禽区：野鸭、秋沙鸭、骨顶、加拿大雁、雪雁季最后一天",
+      "date": "2026-12-24",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "snow-goose",
+        "american-coot"
+      ],
+      "noteZh": "2026–27 内陆和康涅狄格河区（Inland & Ct. River Zone）第二段 11 月 25 日–12 月 24 日；北部区 11 月 30 日已结束；沿海区开到 2027 年 1 月 17 日。",
+      "url": "https://www.eregulations.com/newhampshire/hunting/waterfowl-migratory-bird-hunting-seasons-bag-limits"
+    },
+    {
+      "id": "nh-2026-upland-close",
+      "titleZh": "2026 年雉鸡、披肩榛鸡、鹌鹑、石鸡、灰山鹑季最后一天；WMU A–F 狐、浣熊、负鼠、臭鼬诱捕和渔貂诱捕也到今天",
+      "date": "2026-12-31",
+      "speciesIds": [
+        "ruffed-grouse",
+        "ring-necked-pheasant",
+        "bobwhite-quail",
+        "chukar",
+        "gray-partridge",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "opossum",
+        "skunk",
+        "fisher"
+      ],
+      "noteZh": "小型猎物 10 月 1 日–12 月 31 日。诱捕：渔貂 12 月 1–31 日（全州）；狐、负鼠、臭鼬、浣熊 WMU A–F 10 月 15 日–12 月 31 日（G–M 开到 1 月 15 日）。2026 年的狩猎执照也在 12 月 31 日到期。",
+      "url": "https://www.eregulations.com/newhampshire/hunting/small-game-hunting-seasons"
+    },
+    {
+      "id": "nh-2027-licenses-open",
+      "titleZh": "2027 年狩猎执照生效；郊狼夜猎开始（到 3 月 31 日）",
+      "date": "2027-01-01",
+      "speciesIds": [
+        "coyote"
+      ],
+      "noteZh": "「Hunting licenses, valid Jan. 1 to Dec. 31 of each year」——1 月起还开着的季节（沿海区水禽、灰松鼠、兔和野兔、狐、渔貂、水边诱捕等）要用 2027 年执照。郊狼 1 月 1 日–3 月 31 日可以夜猎（可用灯，但不准从车上照；在别人地上夜猎要地主书面许可并交给当地执法官）。",
+      "url": "https://www.eregulations.com/newhampshire/hunting/license-information"
+    },
+    {
+      "id": "nh-2027-gm-fox-trapping-close",
+      "titleZh": "WMU G–M 狐、浣熊、负鼠、臭鼬诱捕季最后一天",
+      "date": "2027-01-15",
+      "speciesIds": [
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "opossum",
+        "skunk"
+      ],
+      "noteZh": "WMU G–M 诱捕 2026 年 11 月 1 日–2027 年 1 月 15 日；狩猎开到 3 月 31 日，不限量。",
+      "url": "https://www.eregulations.com/newhampshire/hunting/furbearer-hunting-trapping-seasons"
+    },
+    {
+      "id": "nh-2027-coastal-waterfowl-close",
+      "titleZh": "沿海水禽区：野鸭、秋沙鸭、海鸭、骨顶、加拿大雁、雪雁季最后一天",
+      "date": "2027-01-17",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "snow-goose",
+        "american-coot"
+      ],
+      "noteZh": "2026–27 沿海区（Coastal Zone）10 月 6–12 日、11 月 26 日–2027 年 1 月 17 日；沿海黑雁 12 月 18 日已结束。",
+      "url": "https://www.eregulations.com/newhampshire/hunting/waterfowl-migratory-bird-hunting-seasons-bag-limits"
+    },
+    {
+      "id": "nh-2027-veteran-military-waterfowl",
+      "titleZh": "退伍军人和现役军人水禽周末（1 月 23–24 日）",
+      "date": "2027-01-23",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "snow-goose",
+        "american-coot"
+      ],
+      "noteZh": "全州，限额同常规季；只限退伍军人（38 U.S.C. § 101 定义）和现役军人（含现役国民警卫队和预备役），要随身带资格证明和联邦印花；「These special waterfowl hunting days apply to hunters licensed in New Hampshire only.」",
+      "url": "https://www.eregulations.com/newhampshire/hunting/waterfowl-migratory-bird-hunting-seasons-bag-limits"
+    },
+    {
+      "id": "nh-2027-squirrel-fisher-close",
+      "titleZh": "灰松鼠季和渔貂狩猎季最后一天",
+      "date": "2027-01-31",
+      "speciesIds": [
+        "tree-squirrel",
+        "fisher"
+      ],
+      "noteZh": "灰松鼠 2026 年 9 月 1 日–2027 年 1 月 31 日，每天 5 只；渔貂狩猎 2026 年 12 月 1 日–2027 年 1 月 31 日，狩猎和诱捕合计每季 2 只，季末 10 天内封印（交下颌）。",
+      "url": "https://www.eregulations.com/newhampshire/hunting/small-game-hunting-seasons"
+    },
+    {
+      "id": "nh-2027-cottontail-close",
+      "titleZh": "棉尾兔季最后一天（只在 WMU H2、K、L、M）",
+      "date": "2027-03-15",
+      "speciesIds": [
+        "cottontail-rabbit"
+      ],
+      "noteZh": "2026 年 10 月 1 日–2027 年 3 月 15 日，每天 4 只，只在 WMU H2、K、L、M，新英格兰棉尾兔分布的禁猎区除外。",
+      "url": "https://www.eregulations.com/newhampshire/hunting/small-game-hunting-seasons"
+    },
+    {
+      "id": "nh-2027-crow-spring-open",
+      "titleZh": "短嘴鸦春季段（3 月 16–31 日）",
+      "date": "2027-03-16",
+      "speciesIds": [
+        "american-crow"
+      ],
+      "noteZh": "2026–27 乌鸦两段：2026 年 8 月 15 日–11 月 30 日、2027 年 3 月 16–31 日，不限量；不要 HIP、州水禽执照和联邦印花。",
+      "url": "https://www.eregulations.com/newhampshire/hunting/waterfowl-migratory-bird-hunting-seasons-bag-limits"
+    },
+    {
+      "id": "nh-2027-hare-fox-coyote-close",
+      "titleZh": "白靴兔、狐、浣熊、负鼠、臭鼬狩猎季和郊狼诱捕、夜猎最后一天",
+      "date": "2027-03-31",
+      "speciesIds": [
+        "snowshoe-hare",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "opossum",
+        "skunk",
+        "coyote",
+        "american-crow"
+      ],
+      "noteZh": "白靴兔 2026 年 10 月 1 日–2027 年 3 月 31 日（北部 WMU 每天 3 只、南部 2 只）；狐、浣熊、负鼠、臭鼬狩猎 2026 年 9 月 1 日–2027 年 3 月 31 日；郊狼诱捕和夜猎到 3 月 31 日（白天狩猎全年）；乌鸦春季段也到今天。",
+      "url": "https://www.eregulations.com/newhampshire/hunting/furbearer-hunting-trapping-seasons"
+    },
+    {
+      "id": "nh-2027-water-furbearer-close",
+      "titleZh": "河狸、水獭、麝鼠、水貂、鼬诱捕季和麝鼠、水貂、鼬狩猎季最后一天",
+      "date": "2027-04-10",
+      "speciesIds": [
+        "beaver",
+        "river-otter",
+        "muskrat",
+        "mink",
+        "weasel"
+      ],
+      "noteZh": "WMU A–F 2026 年 10 月 15 日起、G–M 11 月 1 日起，到 2027 年 4 月 10 日；水獭每季 10 只、季末 10 天内封印。**河狸和水獭只准居民诱捕**，也没有狩猎季。",
+      "url": "https://www.eregulations.com/newhampshire/hunting/furbearer-hunting-trapping-seasons"
+    },
+    {
+      "id": "nh-2027-youth-turkey",
+      "titleZh": "青少年火鸡周末（4 月 24–25 日）",
+      "date": "2027-04-24",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "16 岁以下，由 18 岁以上持证人陪同（陪同的人不准带枪弓、不准打）；可打 1–2 只有须火鸡，春季的 WMU 规定和登记照样适用。",
+      "url": "https://www.eregulations.com/newhampshire/hunting/youth-hunting"
+    },
+    {
+      "id": "nh-2027-trapper-report-due",
+      "titleZh": "2026–27 年度诱捕报告截止",
+      "date": "2027-04-30",
+      "speciesIds": [
+        "beaver",
+        "river-otter",
+        "mink",
+        "muskrat",
+        "weasel",
+        "fisher",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "opossum",
+        "skunk",
+        "coyote"
+      ],
+      "noteZh": "「Annual Trapper’s Report due April 30」——持诱捕执照的人都要交，没诱捕也要交。",
+      "url": "https://www.eregulations.com/newhampshire/hunting/furbearer-hunting-trapping"
+    },
+    {
+      "id": "nh-2027-spring-turkey-open",
+      "titleZh": "春季火鸡季开始（到 5 月 31 日）",
+      "date": "2027-05-01",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "5 月 1–31 日，日出前半小时到中午 12 点；1 只全州，第二只只在 WMU H1、H2、J2、K、L、M（要先登记第一只）。直接买火鸡执照（非居民 $31），不抽签。",
+      "url": "https://www.eregulations.com/newhampshire/hunting/turkey-hunting-seasons"
+    },
+    {
+      "id": "nh-2027-moose-draw-deadline",
+      "titleZh": "2027 年驼鹿抽签申请截止（按规则推算）",
+      "date": "2027-05-28",
+      "speciesIds": [
+        "moose"
+      ],
+      "noteZh": "摘要只写「Applications for the 2027 Moose Hunt Lottery will be available in late January 2027」，没印截止日；规则 Fis 301.09(j) 写申请要在「the last Friday in May」之前交（网上交易要在当晚 12 点〔美东夏令时〕前开始）——2027 年推算是 **5 月 28 日**。每人 1 份，非居民 $25 不退；6 月电脑抽签，没中签加 1 个 bonus point。去之前在 NHFG 网站核对（本站访问不了）。",
+      "url": "https://gc.nh.gov/rules/state_agencies/fis300.html"
+    },
+    {
+      "id": "nh-2027-moose-permit-deadline",
+      "titleZh": "驼鹿中签人交许可费截止（按规则推算）",
+      "date": "2027-07-30",
+      "speciesIds": [
+        "moose"
+      ],
+      "noteZh": "规则 Fis 301.09(n)：中签人要在「the last working day in July」前到 Concord 总部交清许可费（非居民 $500），邮寄的要在 7 月第三个星期五前盖邮戳——2027 年推算 7 月 30 日。不交就由候补递补。",
+      "url": "https://gc.nh.gov/rules/state_agencies/fis300.html"
+    },
+    {
+      "id": "nh-2027-bear-bait-permit-deadline",
+      "titleZh": "私有地熊诱饵许可申请截止（8 月第一个星期一）",
+      "date": "2027-08-02",
+      "speciesIds": [
+        "black-bear"
+      ],
+      "noteZh": "摘要：私有地熊诱饵许可和地图要在「the first Monday in August」前寄到或盖邮戳（2027 年是 8 月 2 日）；州有地和 White Mountain 国家森林的熊诱饵许可只在 6 月第一个星期一到 8 月第一个星期一之间收（先到先得，Connecticut Lakes Headwaters Forest 抽签）。许可不收费；每人最多 2 处诱饵点。",
+      "url": "https://www.eregulations.com/newhampshire/hunting/bear-hunting"
+    },
+    {
+      "id": "nh-2027-archery-deer-open",
+      "titleZh": "鹿弓猎季和秋季火鸡弓猎季开始（按规则）",
+      "date": "2027-09-15",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey"
+      ],
+      "noteZh": "规则 Fis 301.03(d) 和 Fis 302.01(d)：鹿和秋季火鸡弓猎都是 9 月 15 日–12 月 15 日（WMU A 到 12 月 8 日）；摘要也写「a long archery season starting September 15」。2027 年的季节表要等 2027–2028 摘要。",
+      "url": "https://gc.nh.gov/rules/state_agencies/fis300.html"
+    },
+    {
+      "id": "nh-2027-fall-turkey-shotgun-open",
+      "titleZh": "秋季火鸡霰弹枪季开始（7 天，部分 WMU；按规则推算）",
+      "date": "2027-10-11",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "规则 Fis 302.01(d)(2)：WMU D2、H1、H2、I1、J2、K、L、M 的霰弹枪季 7 天，「beginning 5 days immediately preceding the moose season」——2027 年推算 10 月 11 日–10 月 17 日（2026 年是 10 月 12–18 日）。秋季全年 1 只。",
+      "url": "https://gc.nh.gov/rules/state_agencies/fis300.html"
+    },
+    {
+      "id": "nh-2027-moose-season-open",
+      "titleZh": "驼鹿季开始（9 天；按规则推算）",
+      "date": "2027-10-16",
+      "speciesIds": [
+        "moose"
+      ],
+      "noteZh": "规则 Fis 301.07(c)：「The moose season shall be 9 consecutive days and shall open on the third Saturday in October.」——2027 年推算 10 月 16 日–10 月 24 日（2026 年是 10 月 17–25 日）。只给中签的人和副许可人。",
+      "url": "https://gc.nh.gov/rules/state_agencies/fis300.html"
+    },
+    {
+      "id": "nh-2027-muzzleloader-deer-open",
+      "titleZh": "前装枪鹿季开始（11 天；按规则推算）",
+      "date": "2027-10-30",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "规则 Fis 301.03(e)：前装枪季是常规枪季前的 11 天——2027 年推算 10 月 30 日–11 月 9 日；要常规狩猎执照 + 前装枪执照（非居民 $113 + $41），用常规执照的鹿标签。any deer 天数按 WMU。",
+      "url": "https://gc.nh.gov/rules/state_agencies/fis300.html"
+    },
+    {
+      "id": "nh-2027-firearm-deer-open",
+      "titleZh": "2027 年常规枪猎鹿季开幕",
+      "date": "2027-11-10",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "摘要印的：「2027 Firearms Opening Day – November 10, 2027」。规则：11 月第二个星期三起 26 天（WMU A 19 天），每个 WMU 头几天 any deer、之后只准有角鹿。只要常规狩猎执照（非居民 $113，自带 1 张鹿标签）。",
+      "url": "https://www.eregulations.com/newhampshire/hunting/deer-hunting-seasons"
+    }
+  ],
+  "rules": [
+    {
+      "id": "nh-data-sources",
+      "titleZh": "本站新罕布什尔数据从哪来：NHFG 官网本站访问不了",
+      "essential": true,
+      "summaryZh": "新罕布什尔的季节、限额、执照价格和规定来自 NHFG 官方 2026–2027 年狩猎和诱捕摘要（eRegulations 托管），驼鹿抽签规则和许可费来自州法律（RSA）和 Fish and Game 规则（Fis）。NHFG 官网 wildlife.nh.gov / huntnh.com 本站的抓取程序不访问，所以驼鹿抽签人数、按区和 WMU 的成功率、收获统计和 WMA 页面都拿不到：**没有中签率、没有成功率**。",
+      "bodyZh": "- **用了什么**：NHFG 官方《2026–2027 New Hampshire Hunting & Trapping Digest》的网页版（eRegulations，2026 年 8 月 27 日更新）和 PDF；gc.nh.gov 上的 New Hampshire 法律（RSA 第 207、208、214 章）和 Fish and Game 规则（Fis 300、Fis 1100：驼鹿抽签、许可分配表、许可费、鹿和火鸡季的规则写法、CWD 进口）。\n- **没用什么**：NHFG 官网（wildlife.nh.gov，huntnh.com 会跳转到那里）和网上执照 / 抽签系统本站都不访问。摘要让人去官网看的内容——驼鹿抽签统计和「success rates by region and WMU」、Wildlife Harvest Summary、WMA 地图和介绍、水禽禁猎区清单、登记站最新名单、Unit L / M 许可开卖日——都没核对。\n- **所以**：驼鹿只写抽签规则，不写中签率；成功率和区域质量都空着（2025 年全州收获 14,387 头鹿是总数，不是成功率，只写在说明里）。去之前在 NHFG 网站或打 (603) 271-3421（总部）/ (603) 271-3127（狩猎法规）确认。\n- **年份**：执照按日历年。摘要是 2026–2027 版（2026 年 9 月–2027 年 8 月）：2026 年秋季的季节多数已结束，本站写明每个日期属于哪一年；2027 年秋季的日期摘要只印了枪猎鹿开幕日（2027 年 11 月 10 日），其余按规则的写法推算并注明。",
+      "url": "https://www.eregulations.com/newhampshire/hunting"
+    },
+    {
+      "id": "nh-nonresident-licenses",
+      "titleZh": "非居民执照：$113 常规执照带 1 张鹿标签，弓猎 $83，熊 $48，火鸡 $31",
+      "essential": true,
+      "summaryZh": "非居民常规狩猎执照 **$113**（日历年，带 1 张枪猎鹿标签，含小型猎物）；弓猎执照 $83（带弓猎鹿标签，只弓猎不用常规执照）；前装枪 $41、黑熊 $48、第二头熊 $48、火鸡 $31、雉鸡 $31、州水禽执照 $11；只打小型猎物和鸟可以买 $53 小型猎物执照（3 天 $25）。每人每年另交 $2.50 栖息地费。",
+      "bodyZh": "- **常规狩猎执照（Regular Hunting License）**：非居民 $113，居民 $32；组合（加钓鱼）$151。「Hunting license comes with 1 deer tag. Small Game is included.」\n- **小型猎物（只卖非居民）**：$53，或连续 3 天 $25；不能打火鸡和毛皮兽，雉鸡和水禽另买执照 / 印花。\n- **弓猎执照** $83（带 1 张不分公母的弓猎鹿标签）+ 可选 **Special Archery Deer Permit** $26（再 1 头有角鹿，要同时买）。\n- **前装枪执照** $41（不带标签，用常规执照的鹿标签）；**黑熊** $48；**第二头熊** $48（WMU C1、D2、E、F）；**火鸡** $31（2 张标签）；**雉鸡** $31；**州候鸟水禽执照** $11（加联邦印花 $25、HIP 免费）；**WMU L / M 无角鹿许可** $26 / $36（先到先得）；**诱捕** $301（只在家乡州允许外州人诱捕时才卖）。\n- **驼鹿**（规则，摘要没印许可费）：每份抽签 $25，中签付 $500。\n- **另外**：每人每年 $2.50 栖息地费；价格已含 $1 代理费，代理点每张另收 $2（网上 $2.75）。\n- **居民身份**：要出示新罕布什尔驾照或州发的带照片身份证；常驻新罕布什尔的现役军人可以按居民价买（不能网上或在沃尔玛买）；在新罕布什尔读书、每学期 12 学分以上的全日制学生也可以按居民价（只在 Concord 总部或邮寄）。\n- **地主豁免只限居民**：「Resident landowners and their minor children under the age of 16 may hunt and trap on their own land, in season, without a regular hunting or trapping license.」\n- 在网上（NHFG 的执照网站，本站不链接）、执照代理点或 Concord 总部买；要随身带签了名的执照。",
+      "url": "https://www.eregulations.com/newhampshire/hunting/licenses-fees"
+    },
+    {
+      "id": "nh-hunter-education",
+      "titleZh": "猎人教育：任何州的证书或以前的执照都认；纯网上课不认",
+      "essential": true,
+      "summaryZh": "买枪猎或弓猎执照要出示以前的狩猎 / 弓猎执照，或任何州、任何年份的猎人 / 弓猎教育证书：「from any year, any state」。纯网上课不认。买弓猎执照要以前的弓猎执照或弓猎（或猎人 + 弓猎合并）教育证书。",
+      "bodyZh": "- 「Anyone applying to hunt with a firearm or bow must present a previous hunting or archery license or a Certificate of Completion from an approved Hunter or Bowhunter Education course from any year, any state. Online-only courses are not accepted in NH.」\n- **弓猎执照**：「Previous Archery license or Bowhunter or combined Hunter/Bow Education card required.」——只有枪猎的猎人教育证书、没有以前弓猎执照的话，先确认你的证书算不算合并课程。\n- **网上和沃尔玛买执照**：「you must have held a hunting or archery license or taken Hunter Education or Bowhunter Education in NH in the year 2000 or later」——外州人第一次买通常要在代理点出示证书。\n- **学徒执照（Apprentice Hunting License）**：没上过课也没持过执照的人一生可以买一次（价格同常规执照，只在 Concord 总部卖），管一年，由 18 岁以上持证人陪同；不能打驼鹿，也不能用在 3 天小型猎物执照上。\n- **16 岁以下**不用猎人教育、不用常规狩猎或弓猎执照（但打熊、火鸡等仍要专项执照和标签），必须由 18 岁以上持证人陪同。",
+      "url": "https://www.eregulations.com/newhampshire/hunting/hunter-education"
+    },
+    {
+      "id": "nh-moose-lottery",
+      "titleZh": "驼鹿抽签：bonus point 加权，每年 33 张，非居民比例有上限",
+      "essential": true,
+      "summaryZh": "每人每年 1 份申请（非居民 $25 不退），6 月电脑随机抽签，每个积分多 1 次机会；现行规则每年 33 张不分公母的许可（A1 3、A2 7、B 8、C1 4、C2 5、D1 1、L 3、M 2）；非居民中签比例不超过上一年非居民执照占比；中签付 $500，之后 3 次不能申请。申请人数和中签率只在 NHFG 网站。",
+      "bodyZh": "- 「These permits are awarded through a random lottery drawing held in June by the N.H. Fish and Game Department.」「Your odds of winning improve every consecutive year you apply, thanks to a bonus point system.」\n- **积分**（RSA 208:1-a II-a）：「the moose permit lottery shall allow a person to accumulate one point for each consecutive year that person legally purchases an application for a permit but is not selected to receive a permit. Each point entitles that applicant to one chance in the lottery.」中签或哪年没买申请就清零。\n- **2027 年**：申请「will be available in late January 2027」；规则 Fis 301.09(j) 截止是「the last Friday in May」（推算 2027 年5 月 28 日）；申请人要在截止日前满 16 岁；纸质申请当天下午 4 点前交到总部或当晚 12 点前盖邮戳，网上要在当晚 12 点（美东夏令时）前开始交易。\n- **许可**（Fis 301.09 Table 300.02，2025 年 7 月 10 日生效）：抽 33 个号码和 500 个候补；A1 3、A2 7、B 8、C1 4、C2 5、D1 1、L 3、M 2，共 33 张，全部不分公母；按抽中顺序分到申请表上填的 WMU。**非居民**：「The percentage of nonresident numbers drawn shall not be greater than the percentage of nonresident hunting licenses sold during the previous calendar year」。\n- **中签后**：7 月最后一个工作日前交许可费（非居民 $500、居民 $150）；可以指定 1 名副许可人（不限居住地、任何年龄），两人只在分到的 WMU 打、合计 1 头；16 岁以上都要带狩猎执照；付费后积分清零、接下来 3 次不能申请。\n- **季节**：「The moose season shall be 9 consecutive days and shall open on the third Saturday in October.」2026 年 10 月 17–25 日；2027 年推算 10 月 16 日–10 月 24 日。不准带狗、不准诱饵、不准在 I–V 级公路 300 英尺内打；24 小时内到生物检查站登记。\n- **拍卖**：「The Wildlife Heritage Foundation of New Hampshire auctions one moose hunting permit」——春季发投标资料，8 月初开标。",
+      "url": "https://www.eregulations.com/newhampshire/hunting/n-h-moose-hunt-lottery"
+    },
+    {
+      "id": "nh-deer",
+      "titleZh": "鹿：执照自带标签；any deer 日按 WMU；WMU L / M 无角鹿许可先到先得",
+      "summaryZh": "常规执照 1 张鹿标签（枪猎和前装枪季共用），弓猎执照 1 张，弓猎第二头有角鹿许可 1 张；「Antlered Deer: Deer with at least one antler three (3) or more inches long.」每个 WMU 在前装枪季和枪猎季开头几天可以打 any deer，之后只准有角鹿；WMU L、M 另有先到先得的无角鹿许可。",
+      "bodyZh": "- **标签**：常规狩猎执照 1 张（枪猎季、前装枪季、青少年周末共用）；弓猎执照 1 张（不分公母）；Special Archery Deer Permit 1 张（有角鹿）；WMU L 许可 1 张、WMU M 许可 2 张（无角鹿，任何有执照的鹿季都能用）。「It is not required to register a harvested deer before taking another.」\n- **2026 年季节**（已结束）：弓猎 9 月 15 日–12 月 15 日（WMU A 到 12 月 8 日）；青少年周末 10 月 24–25 日；前装枪 10 月 31 日–11 月 10 日；枪猎 11 月 11 日–12 月 6 日（WMU A 到 11 月 29 日）。\n- **2027 年**：枪猎开幕 11 月 10 日（摘要印的）；规则写弓猎 9 月 15 日起、前装枪是枪猎前 11 天。\n- **方法**：不准用边缘发火枪；霰弹枪只准独头弹或 00 号以上鹿弹（Auburn、Chester、Greenland、Newington、Portsmouth、Stratham 不准鹿弹）；前装枪 .40 口径以上单管单发；弓至少 40 磅、箭头 7/8–1½ 英寸；弩至少 125 磅；联合驱赶不超过 6 人。\n- **限制武器的镇**（摘要「Towns with Special Rules」：Belknap、Hillsborough、Merrimack、Rockingham、Strafford 县的一批镇，多在南部）：只准弓、弩、霰弹枪、气枪、前装步枪、.357 以上直壁手枪弹步枪和 .327 Federal Magnum、.357 Magnum 以上的手枪（最多装 6 发）。\n- **诱饵**：鹿诱饵季 WMU A–L 10 月 21 日–11 月 18 日、WMU M 9 月 15 日–12 月 15 日（2026 年），要诱饵许可。\n- **大鹿**：NH Antler and Skull Trophy Club 记录去内脏 200 磅以上的鹿；州纪录枪猎 289.25 磅（Coos 县，1985）。",
+      "url": "https://www.eregulations.com/newhampshire/hunting/deer-hunting-regulations"
+    },
+    {
+      "id": "nh-registration",
+      "titleZh": "登记：鹿和火鸡 24 小时内网上或到站；熊带生殖器官；驼鹿到检查站",
+      "essential": true,
+      "summaryZh": "鹿和火鸡 24 小时内网上或到最近的登记站登记（前装枪季头 2 天、枪猎季头 3 天的鹿必须到站）；熊 24 小时内带生殖器官给执法官或登记站；驼鹿 24 小时内到生物检查站；毛皮兽网上登记，渔貂和水獭季末 10 天内封印。登记前不准运出州。",
+      "bodyZh": "- **鹿**：「Deer must be registered online or at the closest open registration station within 24 hours.」「Online registration will be unavailable during the first 2 days of muzzleloader season and first 3 days of firearms season」。确认号要写在执照上；可以在野外分块，但头和皮要带出来。\n- **火鸡**：打到马上挂标签；24 小时内网上或到站登记「a fully feathered intact carcass」；有脚环要报环号。\n- **熊**：24 小时内给执法官、NHFG 人员或指定登记站看熊（带生殖器官）；可以先处理，但要带齐肉、腿和脚、完整头骨、皮和生殖器官（母熊含乳头）。\n- **驼鹿**：24 小时内到最近的生物检查站，带下颌、鹿角、卵巢等（Fis 301.08）。\n- **毛皮兽**：狩猎打到的要网上登记；渔貂和水獭季末 10 天内封印（渔貂交下颌）。\n- 「Harvested species requiring a registration cannot leave the state until they have been properly registered by the hunter.」\n- 登记站名单在摘要里（按县），NHFG 网站上有更新版（本站没核对）。",
+      "url": "https://www.eregulations.com/newhampshire/hunting/deer-turkey-registration-stations"
+    },
+    {
+      "id": "nh-hunter-orange",
+      "titleZh": "荧光橙：法律不要求，只是建议",
+      "summaryZh": "新罕布什尔不强制穿荧光橙：「Any person hunting with a firearm or bow and arrow during New Hampshire hunting seasons, except for a person legally hunting waterfowl, should wear a hat, vest or other suitable article of clothing of material in the color of hunter orange visible from all sides at a minimum distance of 200 feet.」",
+      "bodyZh": "- 摘要写的是「should wear」（建议），不是必须。\n- 火鸡猎人：「Always wear blaze orange as you enter and leave an area.」\n- 雉鸡猎人：头、背、胸都穿橙色，戴护目镜（雉鸡放养点人多）。",
+      "url": "https://www.eregulations.com/newhampshire/hunting/where-can-i-hunt-in-new-hampshire"
+    },
+    {
+      "id": "nh-cwd",
+      "titleZh": "CWD：从加州等 CWD 州带鹿肉回来有限制；NHFG 建议别用天然尿液诱饵",
+      "essential": true,
+      "summaryZh": "新罕布什尔没有发现 CWD（2002 年以来测了 9,000 多头鹿）。从 CWD 州和省（**包括加州**）不准带进鹿科动物的尸体或部位，只准带去骨肉、角、清理干净的头盖骨和角、上犬齿、不带头的皮和成品标本。天然尿液诱饵 NHFG 建议不用（摘要和规则都没写禁止）。",
+      "bodyZh": "- 「The importation of hunter-killed carcasses of any member of the deer family (Cervidae) including white-tailed deer, black-tailed mule deer, moose or elk from CWD-positive jurisdictions is prohibited except for:」去骨肉、角、去净软组织的头盖骨连角、上犬齿、不带头的皮或披肩、成品标本（规则 Fis 309.01 还加了实验室样本）。\n- **CWD 州**：Alabama、Arkansas、**California**、Colorado、Delaware、Florida、Georgia、Idaho、Illinois、Indiana、Iowa、Kansas、Kentucky、Louisiana、Maryland、Michigan、Minnesota、Mississippi、Missouri、Montana、Nebraska、New Mexico、New York、North Carolina、North Dakota、Ohio、Oklahoma、Pennsylvania、South Dakota、Tennessee、Texas、Utah、Virginia、Washington、West Virginia、Wisconsin、Wyoming；省：Alberta、British Columbia、Manitoba、Quebec、Saskatchewan。「It is possible for new CWD-positive jurisdictions to be added following publication of this digest.」\n- **尿液诱饵**：「N.H. Fish and Game recommends using one of many effective synthetic lures on the market」——是建议，不是禁令（别的州可能禁止）。\n- 「Please do not feed deer—ever.」",
+      "url": "https://www.eregulations.com/newhampshire/hunting/chronic-wasting-disease"
+    },
+    {
+      "id": "nh-baiting",
+      "titleZh": "诱饵：要许可（不收费）；每人最多 2 处；火鸡、驼鹿、水禽不准诱饵",
+      "summaryZh": "在任何诱饵点放诱饵都要诱饵许可（不收费；自己地上的地主不用）；每人全州最多 2 个活跃诱饵点；4 月 15 日–8 月 31 日不准放；离住房、公路、小路至少 300 英尺；「It is illegal to bait for turkey, moose, or migratory waterfowl」熊诱饵不准含巧克力（白巧克力可以）。",
+      "bodyZh": "- **私有地**：要地主签字；熊的许可在「the first Monday in August」前收到或盖邮戳，其他物种在 10 月第一个星期一前（郊狼 12 月 1 日起收下一年的）。\n- **州有地和 White Mountain 国家森林**：鹿和熊的许可只在 6 月第一个星期一到 8 月第一个星期一之间收，先到先得；**Connecticut Lakes Headwaters Forest 抽签**（40 个熊诱饵点、20 个其他物种诱饵点）；每个诱捕单元最多 1 处。\n- 诱饵点要挂 3×6 英寸的牌子（许可人和最多 2 名副许可人的名字和地址），只有这 3 人能在那里打。\n- 不准用 100% 盐制品和不能吃的东西；熊诱饵季结束到 12 月 15 日郊狼诱饵只准用肉、动物部位、腐肉或鱼。",
+      "url": "https://www.eregulations.com/newhampshire/hunting/general-hunting-regulations"
+    },
+    {
+      "id": "nh-bear",
+      "titleZh": "黑熊：直接买；三种季按 WMU；带狗要免费许可（非居民有条件）",
+      "summaryZh": "「Hunters can buy a Bear License online or at any license agent—no lottery needed.」潜行（general）、诱饵和带狗三种季，按 WMU 定日期；全州 1 头，C1、D2、E、F 可买第二头。非居民只有来自允许带狗猎熊、并且不限制新罕布什尔居民的州或省才能带狗来——加州不准带狗猎熊。",
+      "bodyZh": "- **2026 年季节**（已结束）：潜行 9 月 1 日–11 月 10 日（A、B、C2、D1、H1、I2）或 9 月 1 日–11 月 30 日（其余 WMU）；诱饵 9 月 1–28 日或 9 月 1 日–10 月 5 日；带狗 9 月 21 日–11 月 10 日（H2、K、L、M 不开放）。2027 年的季节摘要和规则都还没印。\n- **方法**：大于 .22 边缘发火的枪、独头弹霰弹枪、.40 以上前装枪、弓（至少 40 磅）或弩、规定的气枪；不准在岛上和湖面打；不准打被狗围住、你又不是同组的熊。\n- **带狗**：「A free Take Bear With Dogs Permit is mandatory for anyone attempting to take bear with hounds.」「Nonresidents from states or provinces or territories of Canada that allow the training of dogs for bear hunting or taking of bear with dogs, and who do not limit or prohibit N.H. residents from training dogs or hunting bear with N.H. dogs, are the only nonresidents allowed to bring dogs into N.H. to train dogs or take bears.」\n- **NHFG 请猎人别打带幼崽的母熊**（「Hunters are asked to refrain from shooting females with cubs.」）。",
+      "url": "https://www.eregulations.com/newhampshire/hunting/bear-hunting"
+    },
+    {
+      "id": "nh-methods",
+      "titleZh": "方法和射击限制：半自动步枪最多 6 发；不准无人机、智能步枪；离住房 300 英尺",
+      "summaryZh": "不准用全自动枪；半自动步枪不准装 6 发以上（边缘发火除外）；不准用全金属被甲弹；不准用无人机找猎物、不准用「smart rifles」；不准从车上打；离常住住房 300 英尺内要主人同意才能开枪或射箭；离公路行车道 15 英尺内、跨公路不准开枪。",
+      "bodyZh": "- 「It is also illegal to hunt with a semi-automatic rifle loaded with more than six cartridges (except rimfire rifles and pistols).」\n- **气枪**：外部高压气源的气枪可以打小型猎物（.22 以上、12 英尺磅）、鹿和熊（.35 以上、400 英尺磅）和驼鹿（.45 以上）；不能打候鸟、火鸡和毛皮兽。\n- **弩**：68 岁以上全州弓猎季可用；其他人弓猎季只在 WMU D2W、G1、G2、H1、H2、I1、I2、J1、J2、K、L、M；前装枪季和枪猎季都能用；火鸡、熊、驼鹿和小型猎物都能用弩。\n- **夜间**：9 月 1 日–12 月 31 日不准用灯照野生动物（Coos 县部分公路看驼鹿除外）；带枪找或照野生动物违法（郊狼夜猎、浣熊和夜里查夹子除外）。\n- **猎物相机**：放在别人地上要地主许可、要标名字；「No person shall take, or attempt to take, a game animal or fur-bearing animal within the same calendar day of remotely viewing any image or video of that animal from a game camera in that area.」\n- **拴绳追踪犬**：有 NHFG 执照的志愿者可以（夜里也行）帮忙找受伤的鹿、驼鹿和熊。",
+      "url": "https://www.eregulations.com/newhampshire/hunting/general-hunting-regulations"
+    },
+    {
+      "id": "nh-sunday-hours",
+      "titleZh": "星期日可以打猎；射猎时间日出前半小时到日落后半小时",
+      "summaryZh": "新罕布什尔星期日照常打猎（「We’ve got big bucks, gobblers galore, Sunday hunting, and special youth hunts.」），摘要和规则没有一般性的星期日禁猎（只有 Long Island、Governor’s Island 两个岛的专门鹿许可 10 月底前不准周六周日）。一般射猎时间日出前半小时到日落后半小时；春季火鸡到中午；水禽、丘鹬、沙锥到日落。",
+      "bodyZh": "- **鹿、熊、小型猎物、毛皮兽、秋季火鸡**：½ hour before sunrise to ½ hour after sunset。\n- **春季火鸡**：日出前半小时到中午 12 点。\n- **水禽、丘鹬、沙锥**：「½ hour before sunrise to sunset.」；乌鸦到日落后半小时。\n- **雉鸡**：10 月放养日（周四周五 10 月 8–9、15–16、22–23 日）全州到下午 2 点才开放。\n- 日出日落表在摘要里（eRegulations 的 Sunrise-Sunset Table）。",
+      "url": "https://www.eregulations.com/newhampshire/hunting/new-hampshire-welcomes-hunters"
+    },
+    {
+      "id": "nh-private-land",
+      "titleZh": "土地：没标示就能进；树架、相机、ATV 要地主许可",
+      "summaryZh": "「In New Hampshire, we are fortunate that all state, federal, municipal, county, and private lands are considered open to hunting unless posted otherwise.」NHFG 仍建议先问地主；树架、相机和 ATV 要地主许可；8 成林地是私有的。",
+      "bodyZh": "- **树架和掩体**：便携 / 临时树架 4 月 25 日–6 月 1 日和 8 月 1 日–12 月 31 日可以放在别人地上，要标名字和联系方式，6 月 1 日前拆走；会伤树的（钉入金属等）、要砍树的、地坑掩体和永久树架要地主**书面**许可并随身带；州有地上不准永久树架。地主许可 12 月 31 日到期。\n- **ATV / UTV**：要地主书面许可（官方 ATV 道除外），离开自己地要登记。\n- 进入标示禁猎的地、拆或损坏篱笆和标示违法。\n- 大片私有林地多数开放，但随时可能关闸；给运木材的车让路、别堵路口。",
+      "url": "https://www.eregulations.com/newhampshire/hunting/where-can-i-hunt-in-new-hampshire"
+    },
+    {
+      "id": "nh-public-land",
+      "titleZh": "公共土地：White Mountain 国家森林 75.1 万英亩、约 100 处 WMA、保护区",
+      "summaryZh": "White Mountain 国家森林（751,000 英亩）全林可以打猎；州立公园约 75,000 英亩、州有林近 96,000 英亩多数可以打猎；NHFG 有约 53,000 英亩、近 100 块地（多数是 WMA）；Connecticut Lakes Headwaters 一带有 146,000 多英亩准许打猎的保护地役权；Lake Umbagog NWR 和 Silvio O. Conte NWR 的几个单元也能打。",
+      "bodyZh": "- **White Mountain 国家森林**：「Hunting is permitted throughout the Forest; however, discharging a firearm is prohibited within 150 yards of a campsite, developed recreation site, occupied area, or on or across a Forest Service road or trail.」ATV 只准冬季在开放的雪地车道上；林内诱饵也要 NHFG 许可。\n- **WMA**：地图和介绍在 NHFG 网站（本站访问不了）；本站地图的 WMA 图层来自 NHFG 的公开 GIS 数据。\n- **Great Bay NWR**：打鹿要 USFWS 的专门许可（见本站联邦猎区条目）。\n- **Bear Brook 禁猎区**：只准持弓猎执照的人用弓打鹿。",
+      "url": "https://www.eregulations.com/newhampshire/hunting/where-can-i-hunt-in-new-hampshire"
+    },
+    {
+      "id": "nh-migratory-birds",
+      "titleZh": "候鸟：狩猎或小型猎物执照 + 州水禽执照 $11 + 联邦印花 + HIP；三个水禽区",
+      "essential": true,
+      "summaryZh": "打野鸭、雁、骨顶、黑雁和海鸭要：基础执照（非居民常规、弓猎或小型猎物执照）、州候鸟水禽执照 $11、签名的联邦印花和免费的 HIP 号码；丘鹬和沙锥只要 HIP；乌鸦都不要。水禽区：北部（Northern）、内陆和康涅狄格河（Inland & Ct. River）、沿海（Coastal）。",
+      "bodyZh": "- 「It is unlawful to hunt migratory game birds with an air rifle, a shotgun larger than 10 gauge or use a shotgun capable of holding more than 3 rounds of ammunition」（9 月加拿大雁季不要求塞子）；打水禽不准带铅弹（丘鹬、沙锥不限）；可以用弓。\n- **不准诱饵**：「Placing bait or hunting over baited areas is prohibited.」机动船要完全停下才能打；沿海海鸭区可以从机动船补射受伤的水禽。\n- **2026–27 水禽季**：北部区 10 月 2 日–11 月 30 日；内陆和康涅狄格河区 10 月 13 日–11 月 11 日、11 月 25 日–12 月 24 日；沿海区 10 月 6–12 日、11 月 26 日–2027 年 1 月 17 日；9 月加拿大雁全州 9 月 1–25 日；青少年周末 2026 年 9 月 26–27 日；退伍军人和现役军人周末 2027 年 1 月 23–24 日。\n- **康涅狄格河区**：摘要把内陆区和康涅狄格河区合成一栏，季节和限额相同；退伍军人和现役军人周末可以在康涅狄格河区打，但「must launch from New Hampshire」。\n- **禁猎区**：「Certain areas are closed to waterfowl hunting.」名单只在 NHFG 办公室和网站（本站没核对）。\n- 联邦规则（50 CFR 20）同样适用；不准卖做成标本的候鸟。",
+      "url": "https://www.eregulations.com/newhampshire/hunting/waterfowl-migratory-bird-hunting-regulations"
+    },
+    {
+      "id": "nh-trapping",
+      "titleZh": "诱捕：非居民 $301（看家乡州）；河狸和水獭只准居民；4 月 30 日交报告",
+      "summaryZh": "诱捕执照非居民 $301，7 月 1 日–次年 6 月 30 日，只在 Concord 总部或邮寄买，而且只卖给家乡州允许外州人诱捕的人；「Only New Hampshire residents may trap beaver and otter during the N.H. open seasons.」在别人地上诱捕要地主签字的书面许可并交给执法官；每天查夹子；所有持证人 4 月 30 日前交年度报告。",
+      "bodyZh": "- **要证书**：3 年内的 NH 诱捕执照或诱捕教育证书。\n- **地主许可**：「No person may set, arrange, or tend any trap/snare upon any land or from the shores of any waters of which he or she is not the owner or occupant unless he or she has signed, written permission」（公共水域和摘要列的河流除外）。\n- **查夹子**：「A trapper must visit set traps at least once each calendar day.」冰下河狸夹 72 小时一次。\n- **猞猁保护区**（WMU A、B、C1、C2、D1、D2-east、E、F）：陆地脚夹要加转环，体夹（4 英寸以上）只能放在水里、5 英尺以上的斜杆或猞猁隔离装置里。\n- **州管土地诱捕**：每两年抽一次签（偶数年），「The next lottery will be in August 2028.」\n- 夹子要刻名字；不准用带齿的脚夹、死落陷阱；离外露诱饵 50 英尺内不准下夹。",
+      "url": "https://www.eregulations.com/newhampshire/hunting/furbearer-hunting-trapping"
+    },
+    {
+      "id": "nh-closed-species",
+      "titleZh": "禁猎：短尾猫、加拿大猞猁、美洲貂、美洲狮、枞树鸡；新英格兰棉尾兔区",
+      "summaryZh": "「There is no open season on bobcat, lynx, or American marten.」美洲狮和加拿大猞猁受州法律保护（RSA 208:1-b、208:1-d），马鹿和驯鹿也不准打（RSA 208:1）；摘要没写的鸟都受保护（「All other birds not specifically covered in this digest are protected」），包括枞树鸡。棉尾兔只在 WMU H2、K、L、M 开放，新英格兰棉尾兔区禁猎。",
+      "bodyZh": "- 「Canada lynx are a federally listed Threatened Species. There is no open season for the trapping or hunting of lynx in New Hampshire.」误捕美洲貂或猞猁要马上报告 (603) 271-3361。\n- 「Know the difference between lynx and bobcat AND wolf and coyote.」\n- 棉尾兔：「The areas indicated below are known locations of New England cottontail rabbits (endangered in New Hampshire), and are closed to hunting of all cottontail rabbits.」\n- 野猪是逃逸的私人财产，只有主人同意才能打（见野猪）。",
+      "url": "https://www.eregulations.com/newhampshire/hunting/lynx-protection-zone-trap-restrictions"
+    },
+    {
+      "id": "nh-reptiles-amphibians",
+      "titleZh": "爬行和两栖动物：只准手抓；每天 2 只爬行动物、5 只两栖动物；5 月 15 日–7 月 15 日不准取龟",
+      "summaryZh": "只准手抓（含手持网）；每天最多 2 只爬行动物、5 只两栖动物，持有上限为每天的 2 倍；5 月 15 日–7 月 15 日不准取任何本地龟；拟鳄龟背甲只准小于 6 英寸或 12–15 英寸；本地爬行和两栖动物不准出售。",
+      "bodyZh": "- 「The taking of amphibians and reptiles shall be only by hand capture, including the use of hand-held nets.」\n- **禁取**：「No person shall take or possess a spotted turtle, Blanding’s turtle, wood turtle, Eastern box turtle, black racer, Eastern hognose snake, timber rattlesnake, marbled salamander, Fowler's toad, northern leopard frog, or any egg or part thereof.」\n- **每种持有上限**：拟鳄龟等 9 种本地爬行动物每种最多 2 只；美洲牛蛙、青铜蛙等 13 种本地两栖动物每种最多 5 只。\n- **执照**：摘要没写取蛙和龟要哪种执照；法律（RSA 214:1）要求取任何野生动物（RSA 207:1：「Wild Animals: All animals other than domestic animals.」）都要有效执照——去之前向 NHFG（(603) 271-3127）确认。",
+      "url": "https://www.eregulations.com/newhampshire/hunting/other-nongame-wildlife"
+    },
+    {
+      "id": "nh-feral-swine",
+      "titleZh": "野猪：属于逃逸的私人财产，只有主人同意才能打",
+      "summaryZh": "「In New Hampshire, feral swine are considered escaped private property and may only be hunted with permission of their owner.」看到野猪或痕迹要马上报告 USDA/APHIS Wildlife Services 在 Concord 的办公室（联系方式见摘要的 Report Feral Swine 页）。",
+      "bodyZh": "- 新罕布什尔有零星野猪（「now found in 39 states, including New Hampshire」），不是狩猎对象。\n- 发现死野猪也要尽快通知 Wildlife Services 采样。",
+      "url": "https://www.eregulations.com/newhampshire/hunting/report-feral-swine"
+    }
+  ],
+  "sources": [
+    {
+      "label": "NHFG：2026–2027 New Hampshire Hunting & Trapping Digest（官方狩猎和诱捕摘要 PDF，44 页，eRegulations 托管）",
+      "url": "https://www.eregulations.com/assets/docs/guides/26NHHD_LR2.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：New Hampshire Hunting（2026–2027 摘要网页版目录和 PDF 下载；2026 年 11 月 3 日更新）",
+      "url": "https://www.eregulations.com/newhampshire/hunting",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：License Information（谁要执照、执照年度、居民身份、弓猎和弩；2026 年 8 月 27 日更新）",
+      "url": "https://www.eregulations.com/newhampshire/hunting/license-information",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Licenses & Fees（执照价格表；2026 年 8 月 27 日更新）",
+      "url": "https://www.eregulations.com/newhampshire/hunting/licenses-fees",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Hunter Education（猎人教育；2026 年 8 月 27 日更新）",
+      "url": "https://www.eregulations.com/newhampshire/hunting/hunter-education",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Hunt with an Apprentice（学徒执照；2026 年 8 月 27 日更新）",
+      "url": "https://www.eregulations.com/newhampshire/hunting/hunt-with-an-apprentice",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Youth Hunting（青少年狩猎和青少年周末；2026 年 8 月 27 日更新）",
+      "url": "https://www.eregulations.com/newhampshire/hunting/youth-hunting",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：General Hunting Regulations（诱饵、射击距离、树架、违法行为；2026 年 8 月 27 日更新）",
+      "url": "https://www.eregulations.com/newhampshire/hunting/general-hunting-regulations",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Deer Hunting Regulations（鹿的执照、标签、登记、Unit L / M 许可；2026 年 8 月 27 日更新）",
+      "url": "https://www.eregulations.com/newhampshire/hunting/deer-hunting-regulations",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Deer Hunting Seasons（2026 年鹿季，按 WMU；2026 年 8 月 27 日更新）",
+      "url": "https://www.eregulations.com/newhampshire/hunting/deer-hunting-seasons",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Trophy Deer Program（200 磅以上鹿的记录和州纪录；2026 年 8 月 27 日更新）",
+      "url": "https://www.eregulations.com/newhampshire/hunting/trophy-deer-program",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Deer/Turkey Registration Stations（鹿和火鸡登记站；2026 年 9 月 9 日更新）",
+      "url": "https://www.eregulations.com/newhampshire/hunting/deer-turkey-registration-stations",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Small Game Hunting（小型猎物、雉鸡、榛鸡；2026 年 8 月 27 日更新）",
+      "url": "https://www.eregulations.com/newhampshire/hunting/small-game-hunting",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Small Game Hunting Seasons（2026–2027 小型猎物季；2026 年 8 月 27 日更新）",
+      "url": "https://www.eregulations.com/newhampshire/hunting/small-game-hunting-seasons",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Waterfowl/Migratory Bird Hunting Regulations（候鸟执照、印花、HIP、方法；2026 年 8 月 27 日更新）",
+      "url": "https://www.eregulations.com/newhampshire/hunting/waterfowl-migratory-bird-hunting-regulations",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Waterfowl/Migratory Bird Hunting Seasons & Bag Limits（2026–2027 候鸟季和限额；2026 年 8 月 27 日更新）",
+      "url": "https://www.eregulations.com/newhampshire/hunting/waterfowl-migratory-bird-hunting-seasons-bag-limits",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Furbearer Hunting & Trapping（毛皮兽狩猎和诱捕规定；2026 年 8 月 27 日更新）",
+      "url": "https://www.eregulations.com/newhampshire/hunting/furbearer-hunting-trapping",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Furbearer Hunting & Trapping Seasons（2026–2027 毛皮兽季；2026 年 8 月 27 日更新）",
+      "url": "https://www.eregulations.com/newhampshire/hunting/furbearer-hunting-trapping-seasons",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Lynx Protection Zone & Trap Restrictions（猞猁保护区和夹子限制；2026 年 8 月 27 日更新）",
+      "url": "https://www.eregulations.com/newhampshire/hunting/lynx-protection-zone-trap-restrictions",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Bear Hunting（黑熊执照、登记、诱饵、带狗；2026 年 8 月 27 日更新）",
+      "url": "https://www.eregulations.com/newhampshire/hunting/bear-hunting",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Bear Hunting Seasons（2026 年黑熊季，按 WMU；2026 年 8 月 27 日更新）",
+      "url": "https://www.eregulations.com/newhampshire/hunting/bear-hunting-seasons",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Turkey Hunting（火鸡执照、限额、方法、登记；2026 年 8 月 27 日更新）",
+      "url": "https://www.eregulations.com/newhampshire/hunting/turkey-hunting",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Turkey Hunting Seasons（2026 秋季和 2027 春季火鸡季；2026 年 8 月 27 日更新）",
+      "url": "https://www.eregulations.com/newhampshire/hunting/turkey-hunting-seasons",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Other/Nongame Wildlife（爬行和两栖动物、不受限制的物种；2026 年 8 月 27 日更新）",
+      "url": "https://www.eregulations.com/newhampshire/hunting/other-nongame-wildlife",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Where Can I Hunt in New Hampshire?（公共土地、荧光橙建议；2026 年 8 月 27 日更新）",
+      "url": "https://www.eregulations.com/newhampshire/hunting/where-can-i-hunt-in-new-hampshire",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Chronic Wasting Disease（CWD、尿液诱饵、进口限制；2026 年 8 月 27 日更新）",
+      "url": "https://www.eregulations.com/newhampshire/hunting/chronic-wasting-disease",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：N.H. Moose Hunt Lottery（驼鹿抽签和拍卖许可；2026 年 8 月 27 日更新）",
+      "url": "https://www.eregulations.com/newhampshire/hunting/n-h-moose-hunt-lottery",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Report Feral Swine（野猪；2026 年 8 月 27 日更新）",
+      "url": "https://www.eregulations.com/newhampshire/hunting/report-feral-swine",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Fish & Game Department（NHFG 联系电话和办公室；2026 年 8 月 27 日更新）",
+      "url": "https://www.eregulations.com/newhampshire/hunting/fish-game-department",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Message from the Fish and Game Department（2026 年新规和 2025 年收获总数；2026 年 8 月 27 日更新）",
+      "url": "https://www.eregulations.com/newhampshire/hunting/message-from-the-fish-and-game-department",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：New Hampshire Welcomes Hunters（给外州猎人的介绍；2026 年 8 月 27 日更新）",
+      "url": "https://www.eregulations.com/newhampshire/hunting/new-hampshire-welcomes-hunters",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "NH RSA 第 207 章（定义：猎物、小型猎物、毛皮兽、野生动物、居民）",
+      "url": "https://gc.nh.gov/rsa/html/XVIII/207/207-mrg.htm",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "NH RSA 第 208 章（§ 208:1-a 驼鹿和 bonus point、§ 208:1-b 美洲狮、§ 208:1-d 加拿大猞猁）",
+      "url": "https://gc.nh.gov/rsa/html/XVIII/208/208-mrg.htm",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "NH RSA 第 214 章（执照：§ 214:1 要执照、§ 214:9 执照种类、§ 214:36 12 月 31 日到期）",
+      "url": "https://gc.nh.gov/rsa/html/XVIII/214/214-mrg.htm",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "NH Fish and Game 规则 Fis 300（Fis 301.03 鹿季、301.07 驼鹿季、301.09 驼鹿抽签和许可分配表、302.01 火鸡、302.12–302.13 高地鸟、309.01 CWD）",
+      "url": "https://gc.nh.gov/rules/state_agencies/fis300.html",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "NH Fish and Game 规则 Fis 1100（Fis 1102.08 驼鹿抽签申请表、1102.09 驼鹿许可费）",
+      "url": "https://gc.nh.gov/rules/state_agencies/fis1100.html",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verifiedAt": "2026-12-21"
+}

@@ -1,0 +1,1207 @@
+{
+  "mapNoteZh": "新罕布什尔州共 7 个地图层，没有从 PDF 地图或图片描图。边界数据来源：新罕布什尔州鱼类和狩猎局（New Hampshire Fish and Game Department，NHFG）在 ArcGIS Online 上发布的 GIS 图层——野生动物管理单元（WMU A—M，按手册 WMU 地图画 24 个单元：A 分 A1/A2，D2 分 D2-west/D2-east，E 分 E1/E2/E3，H2 分 H2N/H2S；手册只写字母或 D2、H2 时包括它的所有子单元）、水禽狩猎区（Northern、Inland、Connecticut River、Coastal 四区；手册季节表把 Inland 和 Connecticut River 合成一栏，季节相同）、124 处 NHFG 开放狩猎的土地（野生动物管理区 WMA，以及孵化场、自然保护区等；NHFG 说明这个图层只收了部分 WMA，不是完整名单）和两处禁猎棉尾兔的地区（新英格兰棉尾兔的已知分布区）；美国地质调查局（USGS）PAD-US 4.1 的 White Mountain 国家森林联邦土地（不含林内私有地）；美国鱼类及野生动物管理局（USFWS）2026—2027 年狩猎单元图层里 Lake Umbagog 国家野生动物保护区的新罕布什尔部分、Great Bay 国家野生动物保护区和 Silvio O. Conte 国家鱼类和野生动物保护区在新罕布什尔州的 5 个可打猎单元；美国人口普查局 TIGER/Line 2025 县界（10 个县）。Connecticut River 水禽区是新罕布什尔州和佛蒙特州共用的区，NHFG 图层也画了佛蒙特一侧，本图只画新罕布什尔境内部分。新罕布什尔州鱼类和狩猎局的网站不允许本站爬虫访问，没有使用，所以没有用它的 WMU 地图 PDF 和 WMA 介绍页；手册里的 WMU 地图只读了文字标注。没有画：驼鹿、熊、火鸡的管理区（手册按 WMU 公布季节）、水禽禁猎区、禁止用步枪猎鹿的镇（手册按县列出）、猞猁保护区（只涉及诱捕）、州立森林和州立公园、Connecticut Lakes Headwaters 保护地役权土地、镇界。手册没有 CWD 管理区。公共土地之间可能重叠。各边界只供规划参考，现场以标示为准；NHFG 说明数据只供参考、不能用于法律用途，以当年的新罕布什尔州狩猎手册为准；USFWS 说明狩猎单元图层只供参考，不是法律测量。数据来源：New Hampshire Fish and Game Department（NHFG）、USGS PAD-US、USFWS、U.S. Census Bureau。为了加载快做了简化：只删减多余的点，相邻分区共用的边界简化后仍重合，边界最多偏离约 16 米；很小的岛和地块会被省略。",
+  "center": [
+    43.98,
+    -71.55
+  ],
+  "zoom": 7,
+  "layers": [
+    {
+      "layer": "counties",
+      "nameZh": "县界（10 个县）",
+      "file": "counties.geojson",
+      "source": {
+        "label": "U.S. Census Bureau, TIGER/Line 2025 counties (tl_2025_us_county; New Hampshire, STATEFP 33)",
+        "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUNTY/tl_2025_us_county.zip",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "New Hampshire Fish and Game Department, 2026/27 New Hampshire Hunting & Trapping Digest (full PDF on eRegulations; the WMU map is read for its printed labels only)",
+          "url": "https://www.eregulations.com/assets/docs/guides/26NHHD_LR2.pdf",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "belknap",
+          "name": "Belknap County"
+        },
+        {
+          "zoneId": "carroll",
+          "name": "Carroll County"
+        },
+        {
+          "zoneId": "cheshire",
+          "name": "Cheshire County"
+        },
+        {
+          "zoneId": "coos",
+          "name": "Coos County"
+        },
+        {
+          "zoneId": "grafton",
+          "name": "Grafton County"
+        },
+        {
+          "zoneId": "hillsborough",
+          "name": "Hillsborough County"
+        },
+        {
+          "zoneId": "merrimack",
+          "name": "Merrimack County"
+        },
+        {
+          "zoneId": "rockingham",
+          "name": "Rockingham County"
+        },
+        {
+          "zoneId": "strafford",
+          "name": "Strafford County"
+        },
+        {
+          "zoneId": "sullivan",
+          "name": "Sullivan County"
+        }
+      ]
+    },
+    {
+      "layer": "wmus",
+      "nameZh": "野生动物管理单元（WMU A—M：手册地图上的 24 个单元，A 分 A1/A2、E 分 E1/E2/E3、H2 分 H2N/H2S；鹿、熊、火鸡的季节按单元）",
+      "file": "wmus.geojson",
+      "source": {
+        "label": "New Hampshire Fish and Game Department (NHFG), ArcGIS Online \"NHFG Wildlife Management Units\" (layer NH_Wildlife_Management_Units: the 24 units of the digest's WMU map, field WMU)",
+        "url": "https://services8.arcgis.com/hg1B9Egwk1I5p300/arcgis/rest/services/WMU/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"NHFG Wildlife Management Units\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=e15cde961cd64ec5bdfd225907f29796",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "New Hampshire Fish and Game Department, 2026/27 New Hampshire Hunting & Trapping Digest (eRegulations), Wildlife Management Units (boundary descriptions of Units A-M; \"the single letter reference includes all of the area enclosed by those sub-units\")",
+          "url": "https://www.eregulations.com/newhampshire/hunting/wildlife-management-units",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "New Hampshire Fish and Game Department, 2026/27 New Hampshire Hunting & Trapping Digest (eRegulations), Deer Hunting Seasons (2026 seasons by WMU)",
+          "url": "https://www.eregulations.com/newhampshire/hunting/deer-hunting-seasons",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "New Hampshire Fish and Game Department, 2026/27 New Hampshire Hunting & Trapping Digest (eRegulations), Bear Hunting Seasons (2026 seasons by WMU)",
+          "url": "https://www.eregulations.com/newhampshire/hunting/bear-hunting-seasons",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "New Hampshire Fish and Game Department, 2026/27 New Hampshire Hunting & Trapping Digest (eRegulations), Turkey Hunting Seasons (fall 2026 and spring 2027 by WMU)",
+          "url": "https://www.eregulations.com/newhampshire/hunting/turkey-hunting-seasons",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "New Hampshire Fish and Game Department, 2026/27 New Hampshire Hunting & Trapping Digest (full PDF on eRegulations; the WMU map is read for its printed labels only)",
+          "url": "https://www.eregulations.com/assets/docs/guides/26NHHD_LR2.pdf",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "a1",
+          "name": "WMU A1 (WMU A)"
+        },
+        {
+          "zoneId": "a2",
+          "name": "WMU A2 (WMU A)"
+        },
+        {
+          "zoneId": "b",
+          "name": "WMU B"
+        },
+        {
+          "zoneId": "c1",
+          "name": "WMU C1"
+        },
+        {
+          "zoneId": "c2",
+          "name": "WMU C2"
+        },
+        {
+          "zoneId": "d1",
+          "name": "WMU D1"
+        },
+        {
+          "zoneId": "d2w",
+          "name": "WMU D2-west (D2W; WMU D2)"
+        },
+        {
+          "zoneId": "d2e",
+          "name": "WMU D2-east (D2E; WMU D2)"
+        },
+        {
+          "zoneId": "e1",
+          "name": "WMU E1 (WMU E)"
+        },
+        {
+          "zoneId": "e2",
+          "name": "WMU E2 (WMU E)"
+        },
+        {
+          "zoneId": "e3",
+          "name": "WMU E3 (WMU E)"
+        },
+        {
+          "zoneId": "f",
+          "name": "WMU F"
+        },
+        {
+          "zoneId": "g1",
+          "name": "WMU G1"
+        },
+        {
+          "zoneId": "g2",
+          "name": "WMU G2"
+        },
+        {
+          "zoneId": "h1",
+          "name": "WMU H1"
+        },
+        {
+          "zoneId": "h2n",
+          "name": "WMU H2N (WMU H2)"
+        },
+        {
+          "zoneId": "h2s",
+          "name": "WMU H2S (WMU H2)"
+        },
+        {
+          "zoneId": "i1",
+          "name": "WMU I1"
+        },
+        {
+          "zoneId": "i2",
+          "name": "WMU I2"
+        },
+        {
+          "zoneId": "j1",
+          "name": "WMU J1"
+        },
+        {
+          "zoneId": "j2",
+          "name": "WMU J2"
+        },
+        {
+          "zoneId": "k",
+          "name": "WMU K"
+        },
+        {
+          "zoneId": "l",
+          "name": "WMU L"
+        },
+        {
+          "zoneId": "m",
+          "name": "WMU M"
+        }
+      ]
+    },
+    {
+      "layer": "waterfowl-zones",
+      "nameZh": "水禽狩猎区（Northern、Inland、Connecticut River、Coastal；手册把 Inland 和 Connecticut River 两区合成一栏，季节相同；只画新罕布什尔州境内部分）",
+      "file": "waterfowl-zones.geojson",
+      "source": {
+        "label": "New Hampshire Fish and Game Department (NHFG), ArcGIS Online \"NH Waterfowl Hunting Zones\" (Northern, Inland, Connecticut River and Coastal zones, field ZONE)",
+        "url": "https://services8.arcgis.com/hg1B9Egwk1I5p300/arcgis/rest/services/NH_Waterfowl_Hunting_Zones/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"NH Waterfowl Hunting Zones\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=a54c744d9c9d4ae3b4fe9cb6e5af7c41",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "New Hampshire Fish and Game Department, 2026/27 New Hampshire Hunting & Trapping Digest (eRegulations), 2026-2027 Migratory Bird Hunting Seasons (columns \"Northern zone\", \"Inland & Ct. River Zone\", \"Coastal Zone\")",
+          "url": "https://www.eregulations.com/newhampshire/hunting/waterfowl-migratory-bird-hunting-seasons-bag-limits",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "New Hampshire Fish and Game Department, 2026/27 New Hampshire Hunting & Trapping Digest (eRegulations), Waterfowl and Migratory Bird Hunting Regulations",
+          "url": "https://www.eregulations.com/newhampshire/hunting/waterfowl-migratory-bird-hunting-regulations",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "northern",
+          "name": "Northern Zone"
+        },
+        {
+          "zoneId": "inland",
+          "name": "Inland Zone"
+        },
+        {
+          "zoneId": "connecticut-river",
+          "name": "Connecticut River Zone"
+        },
+        {
+          "zoneId": "coastal",
+          "name": "Coastal Zone"
+        }
+      ]
+    },
+    {
+      "layer": "wmas",
+      "nameZh": "野生动物管理区（WMA 等新罕布什尔州鱼类和狩猎局的可狩猎土地）",
+      "file": "wmas.geojson",
+      "source": {
+        "label": "New Hampshire Fish and Game Department (NHFG), ArcGIS Online \"NHFG Wildlife Management Areas\" (layer NHFG_WMA_online, records with HUNTING \"Y\")",
+        "url": "https://services8.arcgis.com/hg1B9Egwk1I5p300/arcgis/rest/services/NHFG_WMA_online/FeatureServer/2",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"NHFG Wildlife Management Areas\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=a542b5f0083246a2983bedde4b08e919",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "New Hampshire Fish and Game Department, 2026/27 New Hampshire Hunting & Trapping Digest (eRegulations), Where Can I Hunt in New Hampshire? (White Mountain National Forest, Lake Umbagog NWR, Silvio Conte NWR units, WMAs)",
+          "url": "https://www.eregulations.com/newhampshire/hunting/where-can-i-hunt-in-new-hampshire",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "New Hampshire Fish and Game Department, 2026/27 New Hampshire Hunting & Trapping Digest (full PDF on eRegulations; the WMU map is read for its printed labels only)",
+          "url": "https://www.eregulations.com/assets/docs/guides/26NHHD_LR2.pdf",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "adams-point-wma",
+          "name": "Adams Point WMA"
+        },
+        {
+          "zoneId": "androscoggin-wma",
+          "name": "Androscoggin WMA"
+        },
+        {
+          "zoneId": "barden-wma",
+          "name": "Barden WMA"
+        },
+        {
+          "zoneId": "beaver-brook-wma",
+          "name": "Beaver Brook WMA"
+        },
+        {
+          "zoneId": "bellamy-river-wma-east",
+          "name": "Bellamy River WMA - East"
+        },
+        {
+          "zoneId": "bellamy-river-wma-west",
+          "name": "Bellamy River WMA - West"
+        },
+        {
+          "zoneId": "black-brook-wma",
+          "name": "Black Brook WMA"
+        },
+        {
+          "zoneId": "bofinger-conservation-area",
+          "name": "Bofinger Conservation Area"
+        },
+        {
+          "zoneId": "brackett-brook-wma",
+          "name": "Brackett Brook WMA"
+        },
+        {
+          "zoneId": "brown-wma",
+          "name": "Brown WMA"
+        },
+        {
+          "zoneId": "bunker-creek-wma",
+          "name": "Bunker Creek WMA"
+        },
+        {
+          "zoneId": "carpenters-marsh-wma",
+          "name": "Carpenters Marsh WMA"
+        },
+        {
+          "zoneId": "carter-brook-wma",
+          "name": "Carter Brook WMA"
+        },
+        {
+          "zoneId": "cascade-marsh-wma",
+          "name": "Cascade Marsh WMA"
+        },
+        {
+          "zoneId": "cemetery-hill-wma",
+          "name": "Cemetery Hill WMA"
+        },
+        {
+          "zoneId": "chadwick-meadows-wma",
+          "name": "Chadwick Meadows WMA"
+        },
+        {
+          "zoneId": "chase-island-wma",
+          "name": "Chase Island WMA"
+        },
+        {
+          "zoneId": "church-hill-wma",
+          "name": "Church Hill WMA"
+        },
+        {
+          "zoneId": "clarada-wma",
+          "name": "Clarada WMA"
+        },
+        {
+          "zoneId": "cocheco-river-wma",
+          "name": "Cocheco River WMA"
+        },
+        {
+          "zoneId": "coldrain-pond-wma",
+          "name": "Coldrain Pond WMA"
+        },
+        {
+          "zoneId": "connecticut-lakes-nature-preserve",
+          "name": "Connecticut Lakes Nature Preserve"
+        },
+        {
+          "zoneId": "connecticut-lakes-wma-north-east",
+          "name": "Connecticut Lakes WMA North (East)"
+        },
+        {
+          "zoneId": "connecticut-lakes-wma-north-west",
+          "name": "Connecticut Lakes WMA North (West)"
+        },
+        {
+          "zoneId": "connecticut-lakes-wma-south-bay-bog",
+          "name": "Connecticut Lakes WMA South Bay Bog"
+        },
+        {
+          "zoneId": "connecticut-river-drivers-wma",
+          "name": "Connecticut River Drivers WMA"
+        },
+        {
+          "zoneId": "conner-farm-wma",
+          "name": "Conner Farm WMA"
+        },
+        {
+          "zoneId": "copps-pond-waterfowl-mgmt-area",
+          "name": "Copps Pond Waterfowl Mgmt Area"
+        },
+        {
+          "zoneId": "corey-wma",
+          "name": "Corey WMA"
+        },
+        {
+          "zoneId": "cornish-wma",
+          "name": "Cornish WMA"
+        },
+        {
+          "zoneId": "crommet-creek-wma",
+          "name": "Crommet Creek WMA"
+        },
+        {
+          "zoneId": "currier-wma",
+          "name": "Currier WMA"
+        },
+        {
+          "zoneId": "danbury-bog-wma",
+          "name": "Danbury Bog WMA"
+        },
+        {
+          "zoneId": "deer-hill-wma",
+          "name": "Deer Hill WMA"
+        },
+        {
+          "zoneId": "doles-marsh-wma",
+          "name": "Doles Marsh WMA"
+        },
+        {
+          "zoneId": "dumpling-brook-wma",
+          "name": "Dumpling Brook WMA"
+        },
+        {
+          "zoneId": "ellingwood-street-wma",
+          "name": "Ellingwood Street WMA"
+        },
+        {
+          "zoneId": "ellis-r-hatch-jr-wma",
+          "name": "Ellis R. Hatch Jr. WMA"
+        },
+        {
+          "zoneId": "evas-marsh-wma",
+          "name": "Evas Marsh WMA"
+        },
+        {
+          "zoneId": "farrar-marsh-wma",
+          "name": "Farrar Marsh WMA"
+        },
+        {
+          "zoneId": "forest-peters-wma",
+          "name": "Forest Peters WMA"
+        },
+        {
+          "zoneId": "fort-hill-wma",
+          "name": "Fort Hill WMA"
+        },
+        {
+          "zoneId": "gallop-marsh-wma",
+          "name": "Gallop Marsh WMA"
+        },
+        {
+          "zoneId": "garland-pond-wma",
+          "name": "Garland Pond WMA"
+        },
+        {
+          "zoneId": "glen-lake-gregg-falls-wma",
+          "name": "Glen Lake + Gregg Falls WMA"
+        },
+        {
+          "zoneId": "glenn-cove-wma",
+          "name": "Glenn Cove WMA"
+        },
+        {
+          "zoneId": "glover-farm-wma",
+          "name": "Glover Farm WMA"
+        },
+        {
+          "zoneId": "goat-island-wma",
+          "name": "Goat Island WMA"
+        },
+        {
+          "zoneId": "goodrich-marsh-wma",
+          "name": "Goodrich Marsh WMA"
+        },
+        {
+          "zoneId": "gordon-wma",
+          "name": "Gordon WMA"
+        },
+        {
+          "zoneId": "gray-wma",
+          "name": "Gray WMA"
+        },
+        {
+          "zoneId": "great-bay-wma",
+          "name": "Great Bay WMA"
+        },
+        {
+          "zoneId": "great-bog-wma",
+          "name": "Great Bog WMA"
+        },
+        {
+          "zoneId": "great-island-wma",
+          "name": "Great Island WMA"
+        },
+        {
+          "zoneId": "greenough-ponds-wma",
+          "name": "Greenough Ponds WMA"
+        },
+        {
+          "zoneId": "hackett-hill-wma",
+          "name": "Hackett Hill WMA"
+        },
+        {
+          "zoneId": "hedgehog-brook-wma",
+          "name": "Hedgehog Brook WMA"
+        },
+        {
+          "zoneId": "henry-laramie-wma",
+          "name": "Henry Laramie WMA"
+        },
+        {
+          "zoneId": "herbert-l-webster-wma",
+          "name": "Herbert L. Webster WMA"
+        },
+        {
+          "zoneId": "hirst-wma",
+          "name": "Hirst WMA"
+        },
+        {
+          "zoneId": "hoit-road-marsh-wma",
+          "name": "Hoit Road Marsh WMA"
+        },
+        {
+          "zoneId": "horne-brook-wma",
+          "name": "Horne Brook WMA"
+        },
+        {
+          "zoneId": "hosmer-wma",
+          "name": "Hosmer WMA"
+        },
+        {
+          "zoneId": "hubbard-farms-wma",
+          "name": "Hubbard Farms WMA"
+        },
+        {
+          "zoneId": "kearsarge-wma",
+          "name": "Kearsarge WMA"
+        },
+        {
+          "zoneId": "kimball-hill-wma",
+          "name": "Kimball Hill WMA"
+        },
+        {
+          "zoneId": "kimball-wma",
+          "name": "Kimball WMA"
+        },
+        {
+          "zoneId": "kinson-wma",
+          "name": "Kinson WMA"
+        },
+        {
+          "zoneId": "knights-meadow-marsh-wma",
+          "name": "Knights Meadow Marsh WMA"
+        },
+        {
+          "zoneId": "kona-wma",
+          "name": "Kona WMA"
+        },
+        {
+          "zoneId": "lamontagne-wma",
+          "name": "Lamontagne WMA"
+        },
+        {
+          "zoneId": "lamprey-river-wma",
+          "name": "Lamprey River WMA"
+        },
+        {
+          "zoneId": "lebanon-wma",
+          "name": "Lebanon WMA"
+        },
+        {
+          "zoneId": "leonard-wma",
+          "name": "Leonard WMA"
+        },
+        {
+          "zoneId": "little-bay-wma",
+          "name": "Little Bay WMA"
+        },
+        {
+          "zoneId": "little-cohas-marsh-wma",
+          "name": "Little Cohas Marsh WMA"
+        },
+        {
+          "zoneId": "lower-shaker-wma",
+          "name": "Lower Shaker WMA"
+        },
+        {
+          "zoneId": "marks-wma",
+          "name": "Marks WMA"
+        },
+        {
+          "zoneId": "mascoma-river-wma",
+          "name": "Mascoma River WMA"
+        },
+        {
+          "zoneId": "mcdaniels-marsh-wma",
+          "name": "McDaniels Marsh WMA"
+        },
+        {
+          "zoneId": "merrymeeting-marsh-wma",
+          "name": "Merrymeeting Marsh WMA"
+        },
+        {
+          "zoneId": "milford-fish-hatchery",
+          "name": "Milford Fish Hatchery"
+        },
+        {
+          "zoneId": "morrill-pond-wma",
+          "name": "Morrill Pond WMA"
+        },
+        {
+          "zoneId": "mount-kelsey-wma",
+          "name": "Mount Kelsey WMA"
+        },
+        {
+          "zoneId": "muchyedo-banks-wma",
+          "name": "Muchyedo Banks WMA"
+        },
+        {
+          "zoneId": "musquash-swamp-wma",
+          "name": "Musquash Swamp WMA"
+        },
+        {
+          "zoneId": "new-hampton-fish-hatchery",
+          "name": "New Hampton Fish Hatchery"
+        },
+        {
+          "zoneId": "owl-brook-training-facility",
+          "name": "Owl Brook Training Facility"
+        },
+        {
+          "zoneId": "pearly-lake-wma",
+          "name": "Pearly Lake WMA"
+        },
+        {
+          "zoneId": "pemigewasset-wma",
+          "name": "Pemigewasset WMA"
+        },
+        {
+          "zoneId": "perkins-pond-wma",
+          "name": "Perkins Pond WMA"
+        },
+        {
+          "zoneId": "peterson-wma",
+          "name": "Peterson WMA"
+        },
+        {
+          "zoneId": "pinchard-wma",
+          "name": "Pinchard WMA"
+        },
+        {
+          "zoneId": "piscassic-river-wma",
+          "name": "Piscassic River WMA"
+        },
+        {
+          "zoneId": "piscataquog-wma",
+          "name": "Piscataquog WMA"
+        },
+        {
+          "zoneId": "powder-mill-pond-wma",
+          "name": "Powder Mill Pond WMA"
+        },
+        {
+          "zoneId": "powdermill-fish-hatchery",
+          "name": "Powdermill Fish Hatchery"
+        },
+        {
+          "zoneId": "powwow-river-wma",
+          "name": "Powwow River WMA"
+        },
+        {
+          "zoneId": "reeds-wma",
+          "name": "Reeds WMA"
+        },
+        {
+          "zoneId": "richard-sargent-wma",
+          "name": "Richard Sargent WMA"
+        },
+        {
+          "zoneId": "robb-reservoir",
+          "name": "Robb Reservoir"
+        },
+        {
+          "zoneId": "robert-w-durant-natural-area",
+          "name": "Robert W. Durant Natural Area"
+        },
+        {
+          "zoneId": "ryan-wma",
+          "name": "Ryan WMA"
+        },
+        {
+          "zoneId": "saltmarsh-wma",
+          "name": "Saltmarsh WMA"
+        },
+        {
+          "zoneId": "sewalls-falls-multi-use-recreation-area",
+          "name": "Sewall's Falls Multi-Use Recreation Area"
+        },
+        {
+          "zoneId": "shackford-point-wma",
+          "name": "Shackford Point WMA"
+        },
+        {
+          "zoneId": "soucook-river-wma",
+          "name": "Soucook River WMA"
+        },
+        {
+          "zoneId": "souhegan-river-wma",
+          "name": "Souhegan River WMA"
+        },
+        {
+          "zoneId": "spaulding-wma",
+          "name": "Spaulding WMA"
+        },
+        {
+          "zoneId": "squamscott-river-wma",
+          "name": "Squamscott River WMA"
+        },
+        {
+          "zoneId": "stonehouse-pond-wma",
+          "name": "Stonehouse Pond WMA"
+        },
+        {
+          "zoneId": "theodore-w-walski-wma",
+          "name": "Theodore W. Walski WMA"
+        },
+        {
+          "zoneId": "thornton-wma",
+          "name": "Thornton WMA"
+        },
+        {
+          "zoneId": "tuttle-swamp-wma",
+          "name": "Tuttle Swamp WMA"
+        },
+        {
+          "zoneId": "twin-mountain-fish-hatchery",
+          "name": "Twin Mountain Fish Hatchery"
+        },
+        {
+          "zoneId": "union-meadows-wma",
+          "name": "Union Meadows WMA"
+        },
+        {
+          "zoneId": "upper-ammonoosuc-river-wma",
+          "name": "Upper Ammonoosuc River WMA"
+        },
+        {
+          "zoneId": "warren-fish-hatchery",
+          "name": "Warren Fish Hatchery"
+        },
+        {
+          "zoneId": "webster-lake-wma",
+          "name": "Webster Lake WMA"
+        },
+        {
+          "zoneId": "wendall-marsh-wma",
+          "name": "Wendall Marsh WMA"
+        },
+        {
+          "zoneId": "wilder-wma",
+          "name": "Wilder WMA"
+        },
+        {
+          "zoneId": "william-b-ruger-jr-wma-north",
+          "name": "William B. Ruger, Jr. WMA - North"
+        },
+        {
+          "zoneId": "william-b-ruger-jr-wma-south",
+          "name": "William B. Ruger, Jr. WMA - South"
+        },
+        {
+          "zoneId": "woodman-marsh-wma",
+          "name": "Woodman Marsh WMA"
+        }
+      ]
+    },
+    {
+      "layer": "national-forests",
+      "nameZh": "国家森林（White Mountain National Forest 在新罕布什尔州的联邦土地，不含林内私有地）",
+      "file": "national-forests.geojson",
+      "source": {
+        "label": "USGS, Protected Areas Database of the United States (PAD-US) 4.1, \"PAD-US Manager Name\" (fee land managed by the U.S. Forest Service in New Hampshire: \"White Mountain National Forest\" and \"White Mountain Purchase Unit\")",
+        "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"PAD-US Manager Name\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=d1c464bac63d44bc88a4a059dc69d259",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "New Hampshire Fish and Game Department, 2026/27 New Hampshire Hunting & Trapping Digest (eRegulations), Where Can I Hunt in New Hampshire? (White Mountain National Forest, Lake Umbagog NWR, Silvio Conte NWR units, WMAs)",
+          "url": "https://www.eregulations.com/newhampshire/hunting/where-can-i-hunt-in-new-hampshire",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "white-mountain-national-forest",
+          "name": "White Mountain National Forest"
+        }
+      ]
+    },
+    {
+      "layer": "refuges",
+      "nameZh": "国家野生动物保护区（Lake Umbagog NWR、Great Bay NWR 和 Silvio O. Conte 保护区在新罕布什尔州的可狩猎单元）",
+      "file": "refuges.geojson",
+      "source": {
+        "label": "U.S. Fish and Wildlife Service, \"FWS National Hunt Units 2026-2027\" (FWS_NWRS_HQ_PublicHuntUnits_view; hunt units in New Hampshire of Umbagog NWR, Great Bay NWR and the Silvio O. Conte NFWR, field Huntable)",
+        "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"FWS National Hunt Units 2026-2027\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=efe1c85829524b8895412b7faf17e90e",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "U.S. Fish and Wildlife Service, Umbagog National Wildlife Refuge, Hunting (\"Covering more than 37,000 acres in New Hampshire and Maine\")",
+          "url": "https://www.fws.gov/locations/umbagog-national-wildlife-refuge/hunting",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "U.S. Fish and Wildlife Service, Great Bay National Wildlife Refuge, Hunting (annual two-day shotgun deer hunt by drawing, fall archery deer and turkey, spring turkey; refuge permit required)",
+          "url": "https://www.fws.gov/locations/great-bay-national-wildlife-refuge/hunting",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "U.S. Fish and Wildlife Service, Silvio O. Conte National Fish and Wildlife Refuge, Hunting (\"All four Refuge Divisions in New Hampshire offer opportunities to hunt various game species. The largest division in New Hampshire, the Pondicherry Division, ...\")",
+          "url": "https://www.fws.gov/refuge/silvio-o-conte/visit-us/activities/hunting",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "New Hampshire Fish and Game Department, 2026/27 New Hampshire Hunting & Trapping Digest (eRegulations), Where Can I Hunt in New Hampshire? (White Mountain National Forest, Lake Umbagog NWR, Silvio Conte NWR units, WMAs)",
+          "url": "https://www.eregulations.com/newhampshire/hunting/where-can-i-hunt-in-new-hampshire",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "lake-umbagog-nwr",
+          "name": "Lake Umbagog NWR (New Hampshire part)"
+        },
+        {
+          "zoneId": "great-bay-nwr",
+          "name": "Great Bay NWR"
+        },
+        {
+          "zoneId": "silvio-o-conte-nwr-pondicherry",
+          "name": "Silvio O. Conte NWR – Pondicherry Division"
+        },
+        {
+          "zoneId": "silvio-o-conte-nwr-mascoma",
+          "name": "Silvio O. Conte NWR – Mascoma unit"
+        },
+        {
+          "zoneId": "silvio-o-conte-nwr-blueberry-swamp",
+          "name": "Silvio O. Conte NWR – Blueberry Swamp unit"
+        },
+        {
+          "zoneId": "silvio-o-conte-nwr-fairgrounds",
+          "name": "Silvio O. Conte NWR – Fairgrounds unit"
+        },
+        {
+          "zoneId": "silvio-o-conte-nwr-saddle-island",
+          "name": "Silvio O. Conte NWR – Saddle Island unit"
+        }
+      ]
+    },
+    {
+      "layer": "cottontail-closed",
+      "nameZh": "禁猎棉尾兔区（新英格兰棉尾兔已知分布区，所有棉尾兔都不准猎）",
+      "file": "cottontail-closed.geojson",
+      "source": {
+        "label": "New Hampshire Fish and Game Department (NHFG), ArcGIS Online \"NH Closed_to_Cottontail_rabbit_hunting\" (\"Area closed to cottontail rabbit hunting\", 2 polygons)",
+        "url": "https://services8.arcgis.com/hg1B9Egwk1I5p300/arcgis/rest/services/Closed_to_Cottontail_rabbit_hunting/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"NH Closed_to_Cottontail_rabbit_hunting\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=df87da228b3b4d32aa6fe232cd18ec55",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "New Hampshire Fish and Game Department, 2026/27 New Hampshire Hunting & Trapping Digest (eRegulations), Small Game Hunting Seasons (cottontail rabbit in WMUs H2, K, L, M \"except for closed areas\")",
+          "url": "https://www.eregulations.com/newhampshire/hunting/small-game-hunting-seasons",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "dover-durham-area",
+          "name": "Closed to cottontail hunting: Dover, Durham, Lee, Madbury, Newfields, Newmarket, Rollinsford, Somersworth and parts of Rochester and Epping"
+        },
+        {
+          "zoneId": "manchester-nashua-area",
+          "name": "Closed to cottontail hunting: Amherst, Bedford, Hollis, Hudson, Litchfield, Londonderry, Merrimack, Nashua, Pelham, Windham, most of Manchester and parts of nearby towns"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "wmus",
+      "nameZh": "WMU A、C、D、D2、E、G、H、H2、I、J 整体（图层只画子单元；手册写整个单元时用它的全部子单元）",
+      "source": {
+        "label": "New Hampshire Fish and Game Department (NHFG), ArcGIS Online \"NHFG Wildlife Management Units\" (layer NH_Wildlife_Management_Units: the 24 units of the digest's WMU map, field WMU)",
+        "url": "https://services8.arcgis.com/hg1B9Egwk1I5p300/arcgis/rest/services/WMU/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "New Hampshire Fish and Game Department, 2026/27 New Hampshire Hunting & Trapping Digest (eRegulations), Wildlife Management Units (boundary descriptions of Units A-M; \"the single letter reference includes all of the area enclosed by those sub-units\")",
+          "url": "https://www.eregulations.com/newhampshire/hunting/wildlife-management-units",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "a",
+          "reason": "WMU A as a whole: drawn only as its parts (digest: \"the single letter reference includes all of the area enclosed by those sub-units\"); a rule printed for \"WMU A\" covers all of them → `wmus` [\"a1\", \"a2\"]."
+        },
+        {
+          "zoneId": "c",
+          "reason": "WMU C as a whole: drawn only as its parts (digest: \"the single letter reference includes all of the area enclosed by those sub-units\"); a rule printed for \"WMU C\" covers all of them → `wmus` [\"c1\", \"c2\"]."
+        },
+        {
+          "zoneId": "d",
+          "reason": "WMU D as a whole: drawn only as its parts (digest: \"the single letter reference includes all of the area enclosed by those sub-units\"); a rule printed for \"WMU D\" covers all of them → `wmus` [\"d1\", \"d2w\", \"d2e\"]."
+        },
+        {
+          "zoneId": "d2",
+          "reason": "WMU D2 as a whole: drawn only as its parts (digest: \"the single letter reference includes all of the area enclosed by those sub-units\"); a rule printed for \"WMU D2\" covers all of them → `wmus` [\"d2w\", \"d2e\"]."
+        },
+        {
+          "zoneId": "e",
+          "reason": "WMU E as a whole: drawn only as its parts (digest: \"the single letter reference includes all of the area enclosed by those sub-units\"); a rule printed for \"WMU E\" covers all of them → `wmus` [\"e1\", \"e2\", \"e3\"]."
+        },
+        {
+          "zoneId": "g",
+          "reason": "WMU G as a whole: drawn only as its parts (digest: \"the single letter reference includes all of the area enclosed by those sub-units\"); a rule printed for \"WMU G\" covers all of them → `wmus` [\"g1\", \"g2\"]."
+        },
+        {
+          "zoneId": "h",
+          "reason": "WMU H as a whole: drawn only as its parts (digest: \"the single letter reference includes all of the area enclosed by those sub-units\"); a rule printed for \"WMU H\" covers all of them → `wmus` [\"h1\", \"h2n\", \"h2s\"]."
+        },
+        {
+          "zoneId": "h2",
+          "reason": "WMU H2 as a whole: drawn only as its parts (digest: \"the single letter reference includes all of the area enclosed by those sub-units\"); a rule printed for \"WMU H2\" covers all of them → `wmus` [\"h2n\", \"h2s\"]."
+        },
+        {
+          "zoneId": "i",
+          "reason": "WMU I as a whole: drawn only as its parts (digest: \"the single letter reference includes all of the area enclosed by those sub-units\"); a rule printed for \"WMU I\" covers all of them → `wmus` [\"i1\", \"i2\"]."
+        },
+        {
+          "zoneId": "j",
+          "reason": "WMU J as a whole: drawn only as its parts (digest: \"the single letter reference includes all of the area enclosed by those sub-units\"); a rule printed for \"WMU J\" covers all of them → `wmus` [\"j1\", \"j2\"]."
+        }
+      ]
+    },
+    {
+      "layer": "moose-regions",
+      "nameZh": "驼鹿管理区和驼鹿 WMU（手册没有按区或单元公布驼鹿许可和季节）",
+      "source": {
+        "label": "New Hampshire Fish and Game Department (NHFG), ArcGIS Online \"NHFG Wildlife Management Units\" (species layers moose_regions, turkey_regions, bear_regions; not drawn)",
+        "url": "https://services8.arcgis.com/hg1B9Egwk1I5p300/arcgis/rest/services/WMU/FeatureServer",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "New Hampshire Fish and Game Department, 2026/27 New Hampshire Hunting & Trapping Digest (eRegulations), N.H. Moose Hunt Lottery",
+          "url": "https://www.eregulations.com/newhampshire/hunting/n-h-moose-hunt-lottery",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "the NHFG moose regions (layer moose_regions: CT Lakes, North, White Mountains, East Central, West Central, Southwest, Southeast) and moose WMUs (layer wmu_moose): the 2026/27 digest prints no moose permits, seasons or rules by region or WMU (one statewide lottery; season Oct. 17–25, 2026); NHFG publishes permits and \"success rates by region and WMU\" only on its own site (off-limits). Use `wmus` if a later round needs WMUs (the moose WMUs D2 and G are `wmus` [\"d2w\", \"d2e\"] and [\"g1\", \"g2\"])."
+        }
+      ]
+    },
+    {
+      "layer": "turkey-regions",
+      "nameZh": "火鸡管理区（手册按 WMU 公布火鸡季节）",
+      "source": {
+        "label": "New Hampshire Fish and Game Department (NHFG), ArcGIS Online \"NHFG Wildlife Management Units\" (species layers moose_regions, turkey_regions, bear_regions; not drawn)",
+        "url": "https://services8.arcgis.com/hg1B9Egwk1I5p300/arcgis/rest/services/WMU/FeatureServer",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "New Hampshire Fish and Game Department, 2026/27 New Hampshire Hunting & Trapping Digest (eRegulations), Turkey Hunting Seasons (fall 2026 and spring 2027 by WMU)",
+          "url": "https://www.eregulations.com/newhampshire/hunting/turkey-hunting-seasons",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "NHFG turkey management regions (layer turkey_regions): the digest gives turkey seasons by WMU; use `wmus`."
+        }
+      ]
+    },
+    {
+      "layer": "bear-regions",
+      "nameZh": "熊管理区（手册按 WMU 公布熊季节）",
+      "source": {
+        "label": "New Hampshire Fish and Game Department (NHFG), ArcGIS Online \"NHFG Wildlife Management Units\" (species layers moose_regions, turkey_regions, bear_regions; not drawn)",
+        "url": "https://services8.arcgis.com/hg1B9Egwk1I5p300/arcgis/rest/services/WMU/FeatureServer",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "New Hampshire Fish and Game Department, 2026/27 New Hampshire Hunting & Trapping Digest (eRegulations), Bear Hunting Seasons (2026 seasons by WMU)",
+          "url": "https://www.eregulations.com/newhampshire/hunting/bear-hunting-seasons",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "NHFG bear management regions (layer bear_regions): the digest gives bear seasons by WMU; use `wmus`."
+        }
+      ]
+    },
+    {
+      "layer": "waterfowl-zones",
+      "nameZh": "Connecticut River 水禽区的佛蒙特一侧；水禽禁猎区（没有狩猎按它们分区）",
+      "source": {
+        "label": "New Hampshire Fish and Game Department (NHFG), ArcGIS Online \"NH Waterfowl Hunting Zones\" (Northern, Inland, Connecticut River and Coastal zones, field ZONE)",
+        "url": "https://services8.arcgis.com/hg1B9Egwk1I5p300/arcgis/rest/services/NH_Waterfowl_Hunting_Zones/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "New Hampshire Fish and Game Department, 2026/27 New Hampshire Hunting & Trapping Digest (eRegulations), 2026-2027 Migratory Bird Hunting Seasons (columns \"Northern zone\", \"Inland & Ct. River Zone\", \"Coastal Zone\")",
+          "url": "https://www.eregulations.com/newhampshire/hunting/waterfowl-migratory-bird-hunting-seasons-bag-limits",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "New Hampshire Fish and Game Department, 2026/27 New Hampshire Hunting & Trapping Digest (eRegulations), Waterfowl and Migratory Bird Hunting Regulations",
+          "url": "https://www.eregulations.com/newhampshire/hunting/waterfowl-migratory-bird-hunting-regulations",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: the Vermont part of the NHFG Connecticut River Zone polygon (about 580 km2: Vermont east of I-91 / VT 2 / VT 102 / VT 253; it is `public/geo/vt` `waterfowl-zones` [\"connecticut-river\"]); waterfowl closed areas (NHFG layer \"NH Waterfowl Closed Areas\", Sept. 2023: \"Certain areas are closed to waterfowl hunting\") are not drawn: no hunt is zoned by them."
+        }
+      ]
+    },
+    {
+      "layer": "wmas",
+      "nameZh": "NHFG 图层里没有标“可狩猎”的记录、保护地役权土地、州立森林和州立公园、Connecticut Lakes Headwaters 地役权土地",
+      "source": {
+        "label": "New Hampshire Fish and Game Department (NHFG), ArcGIS Online \"NHFG Wildlife Management Areas\" (layer NHFG_WMA_online, records with HUNTING \"Y\")",
+        "url": "https://services8.arcgis.com/hg1B9Egwk1I5p300/arcgis/rest/services/NHFG_WMA_online/FeatureServer/2",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "New Hampshire Fish and Game Department, 2026/27 New Hampshire Hunting & Trapping Digest (eRegulations), Where Can I Hunt in New Hampshire? (White Mountain National Forest, Lake Umbagog NWR, Silvio Conte NWR units, WMAs)",
+          "url": "https://www.eregulations.com/newhampshire/hunting/where-can-i-hunt-in-new-hampshire",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: NHFG layer records not marked HUNTING \"Y\" (Great Bay Discovery Center (HUNTING \"blank\"); Turtletown Pond WMA (HUNTING \"blank\"); Owl Brook Training Facility (HUNTING \"N\")); NHFG conservation easements, state forests and state parks (\"some 75,000 acres of state parks and almost 96,000 acres of state forests\"), the Connecticut Lakes Headwaters easement land (\"an easement that allows hunting on more than 146,000 acres\"; its bear / deer bait-site lottery is a baiting-permit rule, not a hunt zone) and town / county land are not drawn. NHFG: \"this map is not a comprehensive list of WMAs in New Hampshire, but a selection of WMAs\"."
+        }
+      ]
+    },
+    {
+      "layer": "rifles-prohibited",
+      "nameZh": "禁止用步枪猎鹿的镇（手册按县列出，没有狩猎按它分区）",
+      "source": {
+        "label": "New Hampshire Fish and Game Department (NHFG), ArcGIS Online \"NH Rifles_Prohibited_Deer_Hunting\" (not drawn)",
+        "url": "https://services8.arcgis.com/hg1B9Egwk1I5p300/arcgis/rest/services/Rifles_Prohibited_Deer_Hunting/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "New Hampshire Fish and Game Department, 2026/27 New Hampshire Hunting & Trapping Digest (eRegulations), Deer Hunting Regulations (\"Towns with Special Rules\")",
+          "url": "https://www.eregulations.com/newhampshire/hunting/deer-hunting-regulations",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "the NHFG layer \"NH Rifles_Prohibited_Deer_Hunting\" (56 town areas, Sept. 2023) is not drawn: the 2026 digest lists the towns by county under \"Towns with Special Rules\" and no hunt is zoned by them (a method rule for deer hunts, mostly in WMUs J2, K, L, M)."
+        }
+      ]
+    },
+    {
+      "layer": "lynx-protection-zone",
+      "nameZh": "猞猁保护区（只涉及诱捕限制）",
+      "source": {
+        "label": "New Hampshire Fish and Game Department, 2026/27 New Hampshire Hunting & Trapping Digest (eRegulations), Lynx Protection Zone Trap Restrictions (text only)",
+        "url": "https://www.eregulations.com/newhampshire/hunting/lynx-protection-zone-trap-restrictions",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "New Hampshire Fish and Game Department, 2026/27 New Hampshire Hunting & Trapping Digest (eRegulations), Lynx Protection Zone Trap Restrictions",
+          "url": "https://www.eregulations.com/newhampshire/hunting/lynx-protection-zone-trap-restrictions",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "trapping restrictions only (\"a lynx protection zone in the northern and White Mountains area where special regulations are in effect\"); no hunt uses it."
+        }
+      ]
+    },
+    {
+      "layer": "national-forests",
+      "nameZh": "White Mountain 国家森林内的荒野区、风景区和无路区不单独画；缅因州部分不画",
+      "source": {
+        "label": "USGS, Protected Areas Database of the United States (PAD-US) 4.1, \"PAD-US Manager Name\" (fee land managed by the U.S. Forest Service in New Hampshire: \"White Mountain National Forest\" and \"White Mountain Purchase Unit\")",
+        "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "New Hampshire Fish and Game Department, 2026/27 New Hampshire Hunting & Trapping Digest (eRegulations), Where Can I Hunt in New Hampshire? (White Mountain National Forest, Lake Umbagog NWR, Silvio Conte NWR units, WMAs)",
+          "url": "https://www.eregulations.com/newhampshire/hunting/where-can-i-hunt-in-new-hampshire",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: the forest's wilderness, scenic and roadless areas (PAD-US designations) are part of the forest feature; the Maine part of the forest is not drawn (the PAD-US New Hampshire records end at the state line)."
+        }
+      ]
+    },
+    {
+      "layer": "refuges",
+      "nameZh": "不开放狩猎的 USFWS 单元（John Hay NWR、Wapack NWR、Nashua 国家鱼类孵化场等）和 Umbagog NWR 的缅因州单元",
+      "source": {
+        "label": "U.S. Fish and Wildlife Service, \"FWS National Hunt Units 2026-2027\" (FWS_NWRS_HQ_PublicHuntUnits_view; hunt units in New Hampshire of Umbagog NWR, Great Bay NWR and the Silvio O. Conte NFWR, field Huntable)",
+        "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "New Hampshire Fish and Game Department, 2026/27 New Hampshire Hunting & Trapping Digest (eRegulations), Where Can I Hunt in New Hampshire? (White Mountain National Forest, Lake Umbagog NWR, Silvio Conte NWR units, WMAs)",
+          "url": "https://www.eregulations.com/newhampshire/hunting/where-can-i-hunt-in-new-hampshire",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: USFWS units marked not huntable (John Hay NWR, Wapack NWR, Nashua National Fish Hatchery, Merrimack River Atlantic Salmon Smolt Release Site) and the Maine unit of Umbagog NWR (Maine rules and licence)."
+        }
+      ]
+    },
+    {
+      "layer": "counties",
+      "nameZh": "镇界（WMU 边界沿公路和河流，按 WMU 使用）",
+      "source": {
+        "label": "U.S. Census Bureau, TIGER/Line 2025 counties (tl_2025_us_county; New Hampshire, STATEFP 33)",
+        "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUNTY/tl_2025_us_county.zip",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "New Hampshire Fish and Game Department, 2026/27 New Hampshire Hunting & Trapping Digest (eRegulations), Wildlife Management Units (boundary descriptions of Units A-M; \"the single letter reference includes all of the area enclosed by those sub-units\")",
+          "url": "https://www.eregulations.com/newhampshire/hunting/wildlife-management-units",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: towns are not drawn (WMU boundaries follow roads and rivers; use `wmus`, or `counties` for county lists)."
+        }
+      ]
+    },
+    {
+      "layer": "cwd",
+      "nameZh": "CWD 管理区（手册没有；只有尿液诱饵和进口规定）",
+      "source": {
+        "label": "New Hampshire Fish and Game Department, 2026/27 New Hampshire Hunting & Trapping Digest (eRegulations), Chronic Wasting Disease",
+        "url": "https://www.eregulations.com/newhampshire/hunting/chronic-wasting-disease",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "no CWD management zone: the digest's CWD page has urine-lure and carcass-import rules only."
+        }
+      ]
+    }
+  ]
+}
