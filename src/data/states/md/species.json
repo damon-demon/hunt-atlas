@@ -1,0 +1,310 @@
+[
+  {
+    "speciesId": "whitetail-deer",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "白尾鹿遍布全州，**直接买执照、不抽签、没有鹿标签**：非居民狩猎执照 **$160** 就能在枪猎季打（16 岁以下 $80）；弓猎季加弓猎印花 $25、前装枪季加前装枪印花 $25，Region B 想打第 3 头带角鹿加加赠带角鹿印花 $25（3 天执照不能打鹿）。两个管理区：Region A（Allegany、Garrett、Washington 西部）母鹿限额严，Region B 母鹿多（弓猎 15 头、郊区五县不限）。枪猎季 11 月 28 日–12 月 12 日，Region B 1 月 8–10 日再开；弓猎 9 月 11 日–1 月 31 日分段；2 月 1–3 日原始武器日。私有地可以用诱饵；周日只在部分县开。少数公共地块的枪猎首日和管理鹿猎要免费抽签。",
+    "seasonsZh": "2026–27 年（周日只在部分县，见周日狩猎规定）：\n- **弓猎**：9 月 11 日–10 月 21 日、10 月 25 日–11 月 27 日、12 月 14–18 日、2027 年 1 月 3–7 日、1 月 8–10 日（只限 Region A）、1 月 11–31 日\n- **前装枪**：10 月 22–24 日、12 月 19 日–1 月 2 日；Region B 另有 10 月 26–31 日（只限无角鹿）；Region A 无角鹿 12 月 26 日–1 月 2 日\n- **枪猎**：11 月 28 日–12 月 12 日（Region A 无角鹿 12 月 5–12 日）；Region B 另有 2027 年 1 月 8–10 日\n- **青少年猎鹿日**：11 月 14 日（全州），11 月 15 日周日部分县\n- **原始武器日**：2027 年 2 月 1–3 日（长弓、反曲弓、燧发 / 侧锤前装枪）",
+    "bagLimitZh": "- **带角白尾鹿**：全州每年 2 头、每个武器季最多 1 头、每天 1 头；Region B 可用加赠带角鹿印花打第 3 头（10 月 22–24 日不能用）\n- 只有 1 头可以不满「一边至少 3 个叉」（16 岁以下不限）\n- **无角鹿**：Region A 全年 2 头、每天 1 头（原始武器日另加 1 头）；Region B 弓猎 15 头（郊区五县不限）、前装枪 10 头、枪猎 10 头\n- 24 小时内登记；CWD 管理区七县有尸体运出限制",
+    "tagFees": [
+      {
+        "nameZh": "非居民狩猎执照（Nonresident Hunting License，16–64 岁）",
+        "nameEn": "Nonresident Hunting License (ages 16 to 64)",
+        "residentFee": 35,
+        "nonresidentFee": 160,
+        "noteZh": "**非居民 $160**（居民 Regular $35）：「A Full Season Hunting License allows a person to hunt all legal game birds and mammals that are in season. There are additional stamps or permits required for hunting deer, migratory game birds, furbearers and bear」——**枪猎季打鹿、野火鸡、小型猎物只要这张**；弓猎季 / 前装枪季打鹿加对应印花，梅花鹿加梅花鹿印花，候鸟加州候鸟印花（水禽再加联邦印花），毛皮动物加毛皮许可，熊要抽中熊许可。从购买日起有效到下一个 7 月 31 日（执照年度 8 月 1 日–7 月 31 日）。买执照要 DNRid（免费）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "弓猎印花（Archery Stamp）",
+        "nameEn": "Archery Stamp",
+        "residentFee": 6,
+        "nonresidentFee": 25,
+        "noteZh": "**非居民 $25**（居民 $6）：「An Archery Stamp is required to hunt deer during the Archery Season」，原始武器日（2 月 1–3 日）用弓也要它；枪猎季、青少年日用弓不用另买。",
+        "group": "validation",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "前装枪印花（Muzzleloader Stamp）",
+        "nameEn": "Muzzleloader Stamp",
+        "residentFee": 6,
+        "nonresidentFee": 25,
+        "noteZh": "**非居民 $25**（居民 $6）：「A Muzzleloader Stamp is required to hunt deer during the Muzzleloader Season」，原始武器日用前装枪也要它。",
+        "group": "validation",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "加赠带角鹿印花（Bonus Antlered Deer Stamp）",
+        "nameEn": "Bonus Antlered Deer Stamp",
+        "residentFee": 10,
+        "nonresidentFee": 25,
+        "noteZh": "**非居民 $25**（居民 $10）：每个执照年度 1 张，可以多打 1 头带角白尾鹿（第 3 头只能在 Region B，Region A 最多 2 头），**10 月 22–24 日前装枪季不能用**，不能用在梅花鹿上。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "deer-regions",
+    "sources": [
+      {
+        "label": "eRegulations：Deer Seasons & Bag Limits 2026–2027（白尾鹿、梅花鹿、青少年日、原始武器日、加赠带角鹿印花、角叉限制）",
+        "url": "https://www.eregulations.com/maryland/hunting/deer-seasons-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：General Deer Hunting Rules（两个鹿管理区、印花、限额规则、诱饵、追踪伤鹿）",
+        "url": "https://www.eregulations.com/maryland/hunting/general-deer-hunting-rules",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Deer Regs for Archery, Muzzleloader, Firearms & Airguns（各季节可用器械、指定步枪县）",
+        "url": "https://www.eregulations.com/maryland/hunting/deer-regs-for-archery-muzzleloader-firearms-airguns",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Hunting Licenses（执照年度、猎人教育、2026-27 各执照 / 印花 / 许可价格、免执照的人、DNRid）",
+        "url": "https://www.eregulations.com/maryland/hunting/licenses-stamps-permits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Deer & Turkey Tagging & Checking（野外标签、24 小时内登记、公共 / 私有土地代码）",
+        "url": "https://www.eregulations.com/maryland/hunting/deer-turkey-tagging-checking",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Chronic Wasting Disease（2026 年 CWD 管理区加入 Howard 县、尸体运输和进口规定）",
+        "url": "https://www.eregulations.com/maryland/hunting/chronic-wasting-disease",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Sunday Deer Hunting 2026-2027（各县开放的周日、土地和时间）",
+        "url": "https://www.eregulations.com/maryland/hunting/sunday-deer-hunting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DNR：Free Public Hunting Permit Program 2026-2027（公共猎地免费许可、预约规则、枪猎首日抽签、环颈雉导师猎；2026 年 7 月 16 日更新）",
+        "url": "https://dnr.maryland.gov/wildlife/Documents/Free-Public-Hunting-Permit-Program.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Managed Deer Hunting Programs（Shooter Qualification、SERC、Anne Arundel County、Seneca Creek）",
+        "url": "https://www.eregulations.com/maryland/hunting/managed-deer-hunting-programs",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "sika-deer",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "马里兰是美国少数能打梅花鹿的州，**不抽签**：非居民狩猎执照 $160 + **梅花鹿印花 $200**（居民 $10），弓猎 / 前装枪季再加对应印花 $25。季节和白尾鹿相同，每个武器季 3 头（最多 1 头带角），限额和白尾鹿分开，不能用加赠带角鹿印花。登记和白尾鹿一样 24 小时内。",
+    "seasonsZh": "2026–27 年，和白尾鹿同一套日期：弓猎 9 月 11 日–10 月 21 日、10 月 25 日–11 月 27 日、12 月 14–18 日、1 月 3–7 日、1 月 11–31 日；前装枪 10 月 22–24 日和 12 月 19 日–1 月 2 日（10 月 26–31 日只限 Region B 无角）；枪猎 11 月 28 日–12 月 12 日、1 月 8–10 日；原始武器日 2 月 1–3 日",
+    "bagLimitZh": "- 每个武器季（弓猎、前装枪、枪猎）各 3 头，其中最多 1 头带角（角露出毛发就算带角）\n- 和白尾鹿限额分开；不能用加赠带角鹿印花",
+    "tagFees": [
+      {
+        "nameZh": "非居民狩猎执照（Nonresident Hunting License，16–64 岁）",
+        "nameEn": "Nonresident Hunting License (ages 16 to 64)",
+        "residentFee": 35,
+        "nonresidentFee": 160,
+        "noteZh": "**非居民 $160**（居民 Regular $35）：「A Full Season Hunting License allows a person to hunt all legal game birds and mammals that are in season. There are additional stamps or permits required for hunting deer, migratory game birds, furbearers and bear」——**枪猎季打鹿、野火鸡、小型猎物只要这张**；弓猎季 / 前装枪季打鹿加对应印花，梅花鹿加梅花鹿印花，候鸟加州候鸟印花（水禽再加联邦印花），毛皮动物加毛皮许可，熊要抽中熊许可。从购买日起有效到下一个 7 月 31 日（执照年度 8 月 1 日–7 月 31 日）。买执照要 DNRid（免费）。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "梅花鹿印花（Sika Deer Stamp）",
+        "nameEn": "Sika Deer Stamp",
+        "residentFee": 10,
+        "nonresidentFee": 200,
+        "noteZh": "**非居民 $200**（居民 $10）：「An annual Sika Deer Stamp is required to hunt sika deer during any of the deer hunting seasons」；弓猎季、前装枪季打梅花鹿还要弓猎 / 前装枪印花。",
+        "group": "tag",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "弓猎印花（Archery Stamp）",
+        "nameEn": "Archery Stamp",
+        "residentFee": 6,
+        "nonresidentFee": 25,
+        "noteZh": "**非居民 $25**（居民 $6）：「An Archery Stamp is required to hunt deer during the Archery Season」，原始武器日（2 月 1–3 日）用弓也要它；枪猎季、青少年日用弓不用另买。",
+        "group": "validation",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "前装枪印花（Muzzleloader Stamp）",
+        "nameEn": "Muzzleloader Stamp",
+        "residentFee": 6,
+        "nonresidentFee": 25,
+        "noteZh": "**非居民 $25**（居民 $6）：「A Muzzleloader Stamp is required to hunt deer during the Muzzleloader Season」，原始武器日用前装枪也要它。",
+        "group": "validation",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "deer-regions",
+    "sources": [
+      {
+        "label": "eRegulations：Deer Seasons & Bag Limits 2026–2027（白尾鹿、梅花鹿、青少年日、原始武器日、加赠带角鹿印花、角叉限制）",
+        "url": "https://www.eregulations.com/maryland/hunting/deer-seasons-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：General Deer Hunting Rules（两个鹿管理区、印花、限额规则、诱饵、追踪伤鹿）",
+        "url": "https://www.eregulations.com/maryland/hunting/general-deer-hunting-rules",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Hunting Licenses（执照年度、猎人教育、2026-27 各执照 / 印花 / 许可价格、免执照的人、DNRid）",
+        "url": "https://www.eregulations.com/maryland/hunting/licenses-stamps-permits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Deer & Turkey Tagging & Checking（野外标签、24 小时内登记、公共 / 私有土地代码）",
+        "url": "https://www.eregulations.com/maryland/hunting/deer-turkey-tagging-checking",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "black-bear",
+    "status": "limited",
+    "access": [
+      "draw"
+    ],
+    "summaryZh": "黑熊**只能抽签**：每年 7 月 15 日–8 月 31 日报名（2027 年按 2026 年推算），**$15 不退、每人 1 次**，9 月 3 日抽；积分线性加权（积分 + 1 次机会），2026 年起断报不丢分。**居民和非居民同池同价**，DNR 没印非居民上限（2024–2026 年每年约 10% 的许可给了非居民）。2026 年 4,819 人报名（9 月抽签新闻写 4,820）抢 1 区（Allegany、Frederick、Garrett、Washington）950 张，没中的可以加报 2 区（Frederick、Washington）100 张。中签后要狩猎执照（非居民 $160），可以带最多 2 名副持证人，一队打 1 头。2026 年熊季 10 月 26–31 日、猎获 89 头。不准诱饵、不准用狗打。",
+    "seasonsZh": "- 2026 年：**10 月 26–31 日**（6 天），只在 Allegany、Frederick、Garrett、Washington（2 区许可只限 Frederick、Washington）\n- 射猎时间日出前半小时到日落后半小时\n- 2027 年季节 DNR 还没公布；报名按 2026 年推算 7 月 15 日–8 月 31 日，9 月 3 日抽",
+    "bagLimitZh": "- 每张许可一队（持证人 + 最多 2 名副持证人）共 1 头，每人每季 1 头\n- 移动前挂野外标签，24 小时内送熊检查站",
+    "tagFees": [
+      {
+        "nameZh": "黑熊抽签申请费（Black Bear Hunt Lottery Application Fee）",
+        "nameEn": "Black Bear Hunt Lottery Application Fee",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "**$15，不退**，居民和非居民同价，每人每年只能报 1 次：「A Black Bear Hunting Permit is only available through the Maryland Black Bear Lottery process」。报名不用先有狩猎执照（要符合猎人教育要求），**中签后要打熊才需要狩猎执照**（非居民 $160）。不想今年打的人可以花 $15 只买 1 个积分（不进今年的抽签）。熊许可本身不另收费，马里兰也没有熊印花。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "nameZh": "非居民狩猎执照（Nonresident Hunting License，16–64 岁）",
+        "nameEn": "Nonresident Hunting License (ages 16 to 64)",
+        "residentFee": 35,
+        "nonresidentFee": 160,
+        "noteZh": "**非居民 $160**（居民 Regular $35）：「A Full Season Hunting License allows a person to hunt all legal game birds and mammals that are in season. There are additional stamps or permits required for hunting deer, migratory game birds, furbearers and bear」——**枪猎季打鹿、野火鸡、小型猎物只要这张**；弓猎季 / 前装枪季打鹿加对应印花，梅花鹿加梅花鹿印花，候鸟加州候鸟印花（水禽再加联邦印花），毛皮动物加毛皮许可，熊要抽中熊许可。从购买日起有效到下一个 7 月 31 日（执照年度 8 月 1 日–7 月 31 日）。买执照要 DNRid（免费）。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "bear-zones",
+    "sources": [
+      {
+        "label": "eRegulations：Black Bear Hunting（2026 年熊季 10 月 26–31 日、抽签、积分规则、副持证人、检查）",
+        "url": "https://www.eregulations.com/maryland/hunting/black-bear-hunting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DNR：Guide to Hunting Black Bears in Maryland（2026 熊季要点、2026 抽签结果页，2026 年 9 月 3 日更新）",
+        "url": "https://dnr.maryland.gov/huntersguide/Pages/BlackBearHunt.aspx",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DNR 新闻 2026-07-15：Maryland Black Bear Hunt Lottery Applications Open for 2026 Season（7 月 15 日–8 月 31 日，积分不再过期，次抽签 100 张）",
+        "url": "https://news.maryland.gov/dnr/2026/07/15/maryland-black-bear-hunt-lottery-applications-open-for-2026-season/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DNR 新闻 2026-09-03：Black Bear Hunt Lottery Winners Selected for 2026 Season（「A total of 4,820 hunters applied」，Zone 1 950 张、Zone 2 100 张，10% 给非居民）",
+        "url": "https://news.maryland.gov/dnr/2026/09/03/black-bear-hunt-lottery-winners-selected-for-2026-season/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DNR 新闻 2026-11-02：Hunters Harvest 89 Black Bears During Maryland’s 2026 Season（猎获 89 头、各县；「4,819 hunters applied for a permit」）",
+        "url": "https://news.maryland.gov/dnr/2026/11/02/hunters-harvest-89-black-bears-during-marylands-2026-season/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DNR 新闻 2025-09-03：Maryland 2025 Black Bear Hunt Lottery Results Announced（4,410 人报名，950 + 100 张）",
+        "url": "https://news.maryland.gov/dnr/2025/09/03/maryland-2025-black-bear-hunt-lottery-results-announced/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DNR 新闻 2024-09-04：Maryland 2024 Black Bear Hunt Lottery Results Announced（4,507 人报名，950 张）",
+        "url": "https://news.maryland.gov/dnr/2024/09/04/maryland-2024-black-bear-hunt-lottery-results-announced/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DNR：An Overview of Maryland’s Black Bear Hunting Seasons 2004-2023（Table 1：每年许可、申请数、猎获、队伍成功率）",
+        "url": "https://dnr.maryland.gov/huntersguide/Pages/BearHunt_SeasonsOverview.aspx",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Hunting Licenses（执照年度、猎人教育、2026-27 各执照 / 印花 / 许可价格、免执照的人、DNRid）",
+        "url": "https://www.eregulations.com/maryland/hunting/licenses-stamps-permits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "wild-turkey",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "野火鸡**不抽签、没有火鸡印花**：非居民狩猎执照 $160 就能打（3 天执照不包括野火鸡）。春季 2027 年 4 月 19 日–5 月 24 日全州（5 月 10 日前到中午），每天 1 只、全季 2 只有须火鸡；4 月 17 日青少年日。秋季 2026 年 10 月 31 日–11 月 8 日只在西部三县，冬季 2027 年 1 月 21–23 日全州，秋冬合计 1 只。打野火鸡不用穿荧光色；春季周日只在部分县开。部分公共猎地春季要免费公共狩猎许可和预约。",
+    "seasonsZh": "- **春季**（只限有须火鸡）：2027 年 4 月 19 日–5 月 24 日；5 月 10 日前到中午，5 月 11 日起到日落\n- **青少年火鸡日**：2027 年 4 月 17 日（全州），4 月 18 日周日部分县\n- **秋季**（公母都可以）：2026 年 10 月 31 日–11 月 8 日，只在 Allegany、Garrett、Washington\n- **冬季**（公母都可以）：2027 年 1 月 21–23 日，全州",
+    "bagLimitZh": "- 春季每天 1 只、全季 2 只有须火鸡（青少年日计入）\n- 秋季和冬季合计 1 只（公母都可以）\n- 24 小时内登记",
+    "tagFees": [
+      {
+        "nameZh": "非居民狩猎执照（Nonresident Hunting License，16–64 岁）",
+        "nameEn": "Nonresident Hunting License (ages 16 to 64)",
+        "residentFee": 35,
+        "nonresidentFee": 160,
+        "noteZh": "**非居民 $160**（居民 Regular $35）：「A Full Season Hunting License allows a person to hunt all legal game birds and mammals that are in season. There are additional stamps or permits required for hunting deer, migratory game birds, furbearers and bear」——**枪猎季打鹿、野火鸡、小型猎物只要这张**；弓猎季 / 前装枪季打鹿加对应印花，梅花鹿加梅花鹿印花，候鸟加州候鸟印花（水禽再加联邦印花），毛皮动物加毛皮许可，熊要抽中熊许可。从购买日起有效到下一个 7 月 31 日（执照年度 8 月 1 日–7 月 31 日）。买执照要 DNRid（免费）。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "counties",
+    "sources": [
+      {
+        "label": "eRegulations：Turkey Seasons & Limits（2026 秋季、2027 冬季、2027 青少年日和春季）",
+        "url": "https://www.eregulations.com/maryland/hunting/turkey-seasons-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Wild Turkey Hunting（火鸡一般规定、器械）",
+        "url": "https://www.eregulations.com/maryland/hunting/wild-turkey-hunting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Hunting Licenses（执照年度、猎人教育、2026-27 各执照 / 印花 / 许可价格、免执照的人、DNRid）",
+        "url": "https://www.eregulations.com/maryland/hunting/licenses-stamps-permits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Deer & Turkey Tagging & Checking（野外标签、24 小时内登记、公共 / 私有土地代码）",
+        "url": "https://www.eregulations.com/maryland/hunting/deer-turkey-tagging-checking",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Sunday Wild Turkey Hunting 2026–2027",
+        "url": "https://www.eregulations.com/maryland/hunting/sunday-wild-turkey-hunting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DNR：Free Public Hunting Permit Program 2026-2027（公共猎地免费许可、预约规则、枪猎首日抽签、环颈雉导师猎；2026 年 7 月 16 日更新）",
+        "url": "https://dnr.maryland.gov/wildlife/Documents/Free-Public-Hunting-Permit-Program.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  }
+]

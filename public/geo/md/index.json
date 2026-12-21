@@ -1,0 +1,1172 @@
+{
+  "mapNoteZh": "马里兰州共 10 个地图层，边界来自马里兰州政府 iMAP 地理数据服务器上的官方数据（县界、自然资源部 DNR 所属土地、联邦土地）和马里兰州自然资源部（DNR）ArcGIS Online 上“水禽狩猎分区地图”的官方图层；鹿管理区在 Washington 县境内的分界线按规则写明的公路（494、57、40 号公路、Big Spring 路、56 号公路、Charles Mill 路）用美国人口普查局 TIGER/Line 2025 道路中心线切开；没有从 PDF 地图或图片描图。县界：23 个县和巴尔的摩市（Baltimore City，不属于任何县），按政治边界画，包括切萨皮克湾、波托马克河和大西洋沿岸的水域。鹿管理区：Region A = Allegany、Garrett 两县和 Washington 县西部，其余各县和巴尔的摩市为 Region B。黑熊狩猎区：1 区 = Allegany、Frederick、Garrett、Washington 四县（主抽签），2 区 = Frederick、Washington 两县（次抽签），两区重叠。CWD 管理区：Allegany、Baltimore、Carroll、Frederick、Howard、Montgomery、Washington 七县（2026 年新增 Howard 县；不含巴尔的摩市）。公共狩猎地：137 块（约 50 万英亩），包括 DNR 的 64 个野生动物管理区（WMA）、州立森林和示范林、Chesapeake Forest Lands（各片区合为一块）、规则列出可以打猎的州立公园、自然资源管理区（NRMA）和自然环境区（NEA），以及 C & D 运河的管理狩猎区和史密森尼环境研究中心（SERC，抽签鹿狩猎）；州立公园和 NRMA 往往只有一部分可以打猎，以规定为准。水禽分区用 DNR 自己的图层（含切萨皮克湾和沿海水面）：野鸭 Eastern / Western 两区；加拿大雁常规季 Atlantic Population 区、南部和西部晚季留鸟雁区；九月留鸟雁 Eastern / Western 两区（九月小水鸭季开放范围同 Eastern 区）；雪雁 2027 年 2—3 月东部区（不含海鸭区）；海鸭区和近海水禽狩猎区（两者重叠）。没有画：城乡结合部鹿管理区、Frederick 和 Worcester 县只准用霰弹枪或直壁弹步枪的区域、合作野生动物管理区（CWMA）和巴尔的摩市水库、Swanson Creek 和 Heater’s Island 两个 WMA（DNR GIS 里还没有）、WMA 里的掩体和公共鸽场、国家野生动物保护区和军事用地。为了加载快做了简化：只删减多余的点，相邻分区共用的边界简化后仍重合，边界最多偏离约 16 米；很小的岛和地块会被省略。边界以 DNR 的规定和现场标示为准。",
+  "center": [
+    38.8,
+    -77.25
+  ],
+  "zoom": 8,
+  "layers": [
+    {
+      "layer": "counties",
+      "nameZh": "县界（23 个县和巴尔的摩市：周日狩猎、火鸡秋季季节等按县的规定）",
+      "file": "counties.geojson",
+      "source": {
+        "label": "Maryland iMAP, \"MD Political Boundaries\" layer 1 \"County Boundaries\" (the political county boundaries, Chesapeake Bay, Potomac and Atlantic waters included; field COUNTY; 23 counties and Baltimore City)",
+        "url": "https://mdgeodata.md.gov/imap/rest/services/Boundaries/MD_PoliticalBoundaries/MapServer/1",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Maryland DNR, Maryland Guide to Hunting & Trapping 2026-2027 (eRegulations), Sunday Deer Hunting (chart by county)",
+          "url": "https://www.eregulations.com/maryland/hunting/sunday-deer-hunting",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "allegany",
+          "name": "Allegany County"
+        },
+        {
+          "zoneId": "anne-arundel",
+          "name": "Anne Arundel County"
+        },
+        {
+          "zoneId": "baltimore",
+          "name": "Baltimore County"
+        },
+        {
+          "zoneId": "baltimore-city",
+          "name": "Baltimore City"
+        },
+        {
+          "zoneId": "calvert",
+          "name": "Calvert County"
+        },
+        {
+          "zoneId": "caroline",
+          "name": "Caroline County"
+        },
+        {
+          "zoneId": "carroll",
+          "name": "Carroll County"
+        },
+        {
+          "zoneId": "cecil",
+          "name": "Cecil County"
+        },
+        {
+          "zoneId": "charles",
+          "name": "Charles County"
+        },
+        {
+          "zoneId": "dorchester",
+          "name": "Dorchester County"
+        },
+        {
+          "zoneId": "frederick",
+          "name": "Frederick County"
+        },
+        {
+          "zoneId": "garrett",
+          "name": "Garrett County"
+        },
+        {
+          "zoneId": "harford",
+          "name": "Harford County"
+        },
+        {
+          "zoneId": "howard",
+          "name": "Howard County"
+        },
+        {
+          "zoneId": "kent",
+          "name": "Kent County"
+        },
+        {
+          "zoneId": "montgomery",
+          "name": "Montgomery County"
+        },
+        {
+          "zoneId": "prince-georges",
+          "name": "Prince George's County"
+        },
+        {
+          "zoneId": "queen-annes",
+          "name": "Queen Anne's County"
+        },
+        {
+          "zoneId": "somerset",
+          "name": "Somerset County"
+        },
+        {
+          "zoneId": "st-marys",
+          "name": "St. Mary's County"
+        },
+        {
+          "zoneId": "talbot",
+          "name": "Talbot County"
+        },
+        {
+          "zoneId": "washington",
+          "name": "Washington County"
+        },
+        {
+          "zoneId": "wicomico",
+          "name": "Wicomico County"
+        },
+        {
+          "zoneId": "worcester",
+          "name": "Worcester County"
+        }
+      ]
+    },
+    {
+      "layer": "deer-regions",
+      "nameZh": "鹿管理区 Region A / Region B（季节、无角鹿和额外有角鹿规定按区）",
+      "file": "deer-regions.geojson",
+      "source": {
+        "label": "Maryland iMAP, \"MD Political Boundaries\" layer 1 \"County Boundaries\" (the political county boundaries, Chesapeake Bay, Potomac and Atlantic waters included; field COUNTY; 23 counties and Baltimore City)",
+        "url": "https://mdgeodata.md.gov/imap/rest/services/Boundaries/MD_PoliticalBoundaries/MapServer/1",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Maryland DNR, Maryland Guide to Hunting & Trapping 2026-2027 (eRegulations), Deer Seasons & Bag Limits (\"REGION A: Allegany County, Garrett County and the western portion of Washington County ...\")",
+          "url": "https://www.eregulations.com/maryland/hunting/deer-seasons-bag-limits",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 roads, Washington County, Maryland (tl_2025_24043_roads; MD 494, MD 57, US 40, Big Spring Rd, MD 56, Charles Mill Rd)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/ROADS/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "region-a",
+          "name": "Region A (Allegany, Garrett and western Washington County)"
+        },
+        {
+          "zoneId": "region-b",
+          "name": "Region B (all other counties, Baltimore City and eastern Washington County)"
+        }
+      ]
+    },
+    {
+      "layer": "bear-zones",
+      "nameZh": "黑熊狩猎区：1 区（四个县，主抽签）和 2 区（Frederick、Washington 两县，次抽签）",
+      "file": "bear-zones.geojson",
+      "source": {
+        "label": "Maryland iMAP, \"MD Political Boundaries\" layer 1 \"County Boundaries\" (the political county boundaries, Chesapeake Bay, Potomac and Atlantic waters included; field COUNTY; 23 counties and Baltimore City)",
+        "url": "https://mdgeodata.md.gov/imap/rest/services/Boundaries/MD_PoliticalBoundaries/MapServer/1",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Maryland DNR, Maryland Guide to Hunting & Trapping 2026-2027 (eRegulations), Black Bear Hunting (\"Black Bear hunting season is open in Allegany, Frederick, Garrett and Washington counties only\"; permits \"valid in Allegany, Frederick, Garrett and Washington counties and a limited number valid only in Frederick or Washington counties\")",
+          "url": "https://www.eregulations.com/maryland/hunting/black-bear-hunting",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Black Bear Hunt Zone 1 (Allegany, Frederick, Garrett and Washington counties; primary lottery)"
+        },
+        {
+          "zoneId": "2",
+          "name": "Black Bear Hunt Zone 2 (Frederick and Washington counties only; secondary lottery)"
+        }
+      ]
+    },
+    {
+      "layer": "cwd-area",
+      "nameZh": "CWD（慢性消耗病）管理区（7 个县：鹿尸体运出限制）",
+      "file": "cwd-area.geojson",
+      "source": {
+        "label": "Maryland iMAP, \"MD Political Boundaries\" layer 1 \"County Boundaries\" (the political county boundaries, Chesapeake Bay, Potomac and Atlantic waters included; field COUNTY; 23 counties and Baltimore City)",
+        "url": "https://mdgeodata.md.gov/imap/rest/services/Boundaries/MD_PoliticalBoundaries/MapServer/1",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Maryland DNR, Maryland Guide to Hunting & Trapping 2026-2027 (eRegulations), Chronic Wasting Disease (\"Chronic Wasting Disease Management Area (Allegany, Baltimore, Carroll, Frederick, Howard, Montgomery and Washington counties)\"; Howard County added for 2026)",
+          "url": "https://www.eregulations.com/maryland/hunting/chronic-wasting-disease",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "cwd-management-area",
+          "name": "Chronic Wasting Disease Management Area (Allegany, Baltimore, Carroll, Frederick, Howard, Montgomery and Washington counties)"
+        }
+      ]
+    },
+    {
+      "layer": "wmas",
+      "nameZh": "公共狩猎地：野生动物管理区 WMA、州立森林、Chesapeake Forest Lands、可打猎的州立公园和 NRMA 等",
+      "file": "wmas.geojson",
+      "source": {
+        "label": "Maryland iMAP, \"MD Protected Lands\" layer 0 \"DNR Owned Lands and Conservation Easements\" (DNR owned property with DESIG WMA, SF, SFD, CFL, NRMA, NEA, SP, FMA; field DNRName) and \"MD Federal Lands\" (C & D Canal managed hunting areas, SERC)",
+        "url": "https://mdgeodata.md.gov/imap/rest/services/Environment/MD_ProtectedLands/MapServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Maryland DNR, Maryland Guide to Hunting & Trapping 2026-2027 (eRegulations), Public Hunting Lands (list by county)",
+          "url": "https://www.eregulations.com/maryland/hunting/public-hunting-lands",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Maryland DNR, Maryland Guide to Hunting & Trapping 2026-2027 (eRegulations), Managed Deer Hunting Programs",
+          "url": "https://www.eregulations.com/maryland/hunting/managed-deer-hunting-programs",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Maryland iMAP, \"MD Federal Lands\" layer 0 \"Federal Lands\" (field NAME)",
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_FederalLands/MapServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "assateague-state-park",
+          "name": "Assateague State Park"
+        },
+        {
+          "zoneId": "avondale-wma",
+          "name": "Avondale WMA"
+        },
+        {
+          "zoneId": "ayton-tree-nursery",
+          "name": "Ayton Tree Nursery (John S. Ayton State Forest Tree Nursery)"
+        },
+        {
+          "zoneId": "belle-grove-wma",
+          "name": "Belle Grove WMA"
+        },
+        {
+          "zoneId": "belt-woods-nea",
+          "name": "Belt Woods NEA"
+        },
+        {
+          "zoneId": "billingsley-nrma",
+          "name": "Billingsley NRMA"
+        },
+        {
+          "zoneId": "billmeyer-wma",
+          "name": "Billmeyer WMA"
+        },
+        {
+          "zoneId": "bodkin-island-wma",
+          "name": "Bodkin Island WMA"
+        },
+        {
+          "zoneId": "bohemia-river-state-park",
+          "name": "Bohemia River State Park"
+        },
+        {
+          "zoneId": "bowen-wma",
+          "name": "Bowen WMA"
+        },
+        {
+          "zoneId": "browns-branch-wma",
+          "name": "Browns Branch WMA"
+        },
+        {
+          "zoneId": "c-and-d-canal-lands",
+          "name": "C & D Canal Lands (Bethel, Courthouse Point, Elk Forest, Grove Neck, Stemmers Run, Welch Point)"
+        },
+        {
+          "zoneId": "calvert-cliffs-state-park",
+          "name": "Calvert Cliffs State Park"
+        },
+        {
+          "zoneId": "cedar-island-wma",
+          "name": "Cedar Island WMA"
+        },
+        {
+          "zoneId": "cedar-point-wma",
+          "name": "Cedar Point WMA"
+        },
+        {
+          "zoneId": "cedarville-state-forest",
+          "name": "Cedarville State Forest"
+        },
+        {
+          "zoneId": "chapel-point-state-park",
+          "name": "Chapel Point State Park"
+        },
+        {
+          "zoneId": "chapman-state-park",
+          "name": "Chapman State Park"
+        },
+        {
+          "zoneId": "cheltenham-wma",
+          "name": "Cheltenham WMA"
+        },
+        {
+          "zoneId": "chesapeake-forest-lands",
+          "name": "Chesapeake Forest Lands (all complexes)"
+        },
+        {
+          "zoneId": "chicamuxen-wma",
+          "name": "Chicamuxen WMA"
+        },
+        {
+          "zoneId": "chicone-creek-wma",
+          "name": "Chicone Creek WMA"
+        },
+        {
+          "zoneId": "cunningham-falls-state-park",
+          "name": "Cunningham Falls State Park"
+        },
+        {
+          "zoneId": "cunningham-swamp-wma",
+          "name": "Cunningham Swamp WMA"
+        },
+        {
+          "zoneId": "cypress-branch-state-park",
+          "name": "Cypress Branch State Park (Cypress Branch NRMA)"
+        },
+        {
+          "zoneId": "dans-mountain-wma",
+          "name": "Dan’s Mountain WMA"
+        },
+        {
+          "zoneId": "deal-island-wma",
+          "name": "Deal Island WMA"
+        },
+        {
+          "zoneId": "deep-creek-lake-nrma",
+          "name": "Deep Creek Lake NRMA"
+        },
+        {
+          "zoneId": "deep-creek-lake-state-park",
+          "name": "Deep Creek Lake State Park"
+        },
+        {
+          "zoneId": "devil-island-area-wma",
+          "name": "Devil Island Area WMA"
+        },
+        {
+          "zoneId": "dierssen-wma",
+          "name": "Dierssen WMA"
+        },
+        {
+          "zoneId": "doncaster-demonstration-forest",
+          "name": "Doncaster Demonstration Forest"
+        },
+        {
+          "zoneId": "e-a-vaughn-wma",
+          "name": "E. A. Vaughn WMA"
+        },
+        {
+          "zoneId": "earleville-wma",
+          "name": "Earleville WMA"
+        },
+        {
+          "zoneId": "elk-neck-state-forest",
+          "name": "Elk Neck State Forest"
+        },
+        {
+          "zoneId": "elk-neck-state-park",
+          "name": "Elk Neck State Park"
+        },
+        {
+          "zoneId": "ellis-bay-wma",
+          "name": "Ellis Bay WMA"
+        },
+        {
+          "zoneId": "elms-cwma",
+          "name": "Elms CWMA (DNR Elms Property)"
+        },
+        {
+          "zoneId": "fair-hill-nrma",
+          "name": "Fair Hill NRMA"
+        },
+        {
+          "zoneId": "fairmount-wma",
+          "name": "Fairmount WMA"
+        },
+        {
+          "zoneId": "fishing-bay-wma",
+          "name": "Fishing Bay WMA"
+        },
+        {
+          "zoneId": "fort-frederick-state-park",
+          "name": "Fort Frederick State Park"
+        },
+        {
+          "zoneId": "fort-hill-wma",
+          "name": "Fort Hill WMA"
+        },
+        {
+          "zoneId": "gathland-state-park",
+          "name": "Gathland State Park"
+        },
+        {
+          "zoneId": "globe-comm-wma",
+          "name": "Globe Comm WMA"
+        },
+        {
+          "zoneId": "gravel-hill-swamp-wma",
+          "name": "Gravel Hill Swamp WMA"
+        },
+        {
+          "zoneId": "green-ridge-state-forest",
+          "name": "Green Ridge State Forest"
+        },
+        {
+          "zoneId": "greenbrier-state-park",
+          "name": "Greenbrier State Park"
+        },
+        {
+          "zoneId": "greenwell-state-park",
+          "name": "Greenwell State Park"
+        },
+        {
+          "zoneId": "grove-farm-wma",
+          "name": "Grove Farm WMA"
+        },
+        {
+          "zoneId": "gunpowder-falls-state-park",
+          "name": "Gunpowder Falls State Park"
+        },
+        {
+          "zoneId": "gwynnbrook-wma",
+          "name": "Gwynnbrook WMA"
+        },
+        {
+          "zoneId": "hall-creek-nrma",
+          "name": "Hall Creek NRMA"
+        },
+        {
+          "zoneId": "hart-miller-island-state-park",
+          "name": "Hart-Miller Island (Gunpowder Falls State Park waterfowl area)"
+        },
+        {
+          "zoneId": "hopkins-branch-wma",
+          "name": "Hopkins Branch WMA"
+        },
+        {
+          "zoneId": "hugg-thomas-wma",
+          "name": "Hugg-Thomas WMA"
+        },
+        {
+          "zoneId": "idylwild-wma",
+          "name": "Idylwild WMA"
+        },
+        {
+          "zoneId": "indian-creek-nrma",
+          "name": "Indian Creek NRMA"
+        },
+        {
+          "zoneId": "indian-springs-wma",
+          "name": "Indian Springs WMA"
+        },
+        {
+          "zoneId": "islands-of-the-potomac-wma",
+          "name": "Islands of the Potomac WMA"
+        },
+        {
+          "zoneId": "isle-of-wight-wma",
+          "name": "Isle of Wight WMA"
+        },
+        {
+          "zoneId": "janes-island-state-park",
+          "name": "Janes Island State Park"
+        },
+        {
+          "zoneId": "johnson-wma",
+          "name": "Johnson WMA"
+        },
+        {
+          "zoneId": "kent-island-research-wma",
+          "name": "Kent Island Research WMA"
+        },
+        {
+          "zoneId": "kings-landing-nrma",
+          "name": "King’s Landing NRMA (hunting only in the Huntingtown Area)"
+        },
+        {
+          "zoneId": "lecompte-wma",
+          "name": "LeCompte WMA"
+        },
+        {
+          "zoneId": "linkwood-wma",
+          "name": "Linkwood WMA"
+        },
+        {
+          "zoneId": "little-patuxent-oxbow-wma",
+          "name": "Little Patuxent Oxbow WMA"
+        },
+        {
+          "zoneId": "maryland-marine-properties-wma",
+          "name": "Maryland Marine Properties WMA"
+        },
+        {
+          "zoneId": "maxwell-hall-nrma",
+          "name": "Maxwell Hall NRMA"
+        },
+        {
+          "zoneId": "mccoole-fma",
+          "name": "McCoole FMA"
+        },
+        {
+          "zoneId": "mcintosh-run-wma",
+          "name": "McIntosh Run WMA"
+        },
+        {
+          "zoneId": "mckee-beshers-wma",
+          "name": "McKee-Beshers WMA"
+        },
+        {
+          "zoneId": "merkle-nrma",
+          "name": "Merkle NRMA"
+        },
+        {
+          "zoneId": "millington-wma",
+          "name": "Millington WMA"
+        },
+        {
+          "zoneId": "milltown-landing-nrma",
+          "name": "Milltown Landing NRMA"
+        },
+        {
+          "zoneId": "monocacy-nrma",
+          "name": "Monocacy NRMA"
+        },
+        {
+          "zoneId": "morgan-run-nea",
+          "name": "Morgan Run NEA"
+        },
+        {
+          "zoneId": "mt-nebo-wma",
+          "name": "Mt. Nebo WMA"
+        },
+        {
+          "zoneId": "myrtle-grove-wma",
+          "name": "Myrtle Grove WMA"
+        },
+        {
+          "zoneId": "nanjemoy-creek-wma",
+          "name": "Nanjemoy Creek WMA"
+        },
+        {
+          "zoneId": "nanjemoy-wma",
+          "name": "Nanjemoy WMA"
+        },
+        {
+          "zoneId": "nanticoke-river-wma",
+          "name": "Nanticoke River WMA"
+        },
+        {
+          "zoneId": "newtowne-neck-state-park",
+          "name": "Newtowne Neck State Park"
+        },
+        {
+          "zoneId": "north-point-state-park",
+          "name": "North Point State Park"
+        },
+        {
+          "zoneId": "old-bohemia-wma",
+          "name": "Old Bohemia WMA"
+        },
+        {
+          "zoneId": "parkers-creek-wma",
+          "name": "Parkers Creek WMA"
+        },
+        {
+          "zoneId": "patapsco-valley-state-park",
+          "name": "Patapsco Valley State Park"
+        },
+        {
+          "zoneId": "patuxent-river-state-park",
+          "name": "Patuxent River State Park"
+        },
+        {
+          "zoneId": "pocomoke-river-wma",
+          "name": "Pocomoke River WMA"
+        },
+        {
+          "zoneId": "pocomoke-sound-wma",
+          "name": "Pocomoke Sound WMA"
+        },
+        {
+          "zoneId": "pocomoke-state-forest",
+          "name": "Pocomoke State Forest"
+        },
+        {
+          "zoneId": "point-lookout-state-park",
+          "name": "Point Lookout State Park (hunting on the Jacobs Tract only)"
+        },
+        {
+          "zoneId": "poirier-wma",
+          "name": "Poirier WMA"
+        },
+        {
+          "zoneId": "popes-creek-wma",
+          "name": "Popes Creek WMA"
+        },
+        {
+          "zoneId": "potomac-garrett-state-forest",
+          "name": "Potomac-Garrett State Forest"
+        },
+        {
+          "zoneId": "prathers-neck-wma",
+          "name": "Prather’s Neck WMA"
+        },
+        {
+          "zoneId": "ridenour-swamp-wma",
+          "name": "Ridenour Swamp WMA"
+        },
+        {
+          "zoneId": "riverside-wma",
+          "name": "Riverside WMA"
+        },
+        {
+          "zoneId": "rocks-state-park",
+          "name": "Rocks State Park"
+        },
+        {
+          "zoneId": "rocky-gap-state-park",
+          "name": "Rocky Gap State Park"
+        },
+        {
+          "zoneId": "rosaryville-state-park",
+          "name": "Rosaryville State Park"
+        },
+        {
+          "zoneId": "salem-state-forest",
+          "name": "Salem State Forest (Salem Tract)"
+        },
+        {
+          "zoneId": "sandy-point-state-park",
+          "name": "Sandy Point State Park"
+        },
+        {
+          "zoneId": "sang-run-state-park",
+          "name": "Sang Run State Park"
+        },
+        {
+          "zoneId": "sassafras-nrma",
+          "name": "Sassafras NRMA"
+        },
+        {
+          "zoneId": "savage-river-state-forest",
+          "name": "Savage River State Forest"
+        },
+        {
+          "zoneId": "seneca-creek-state-park",
+          "name": "Seneca Creek State Park"
+        },
+        {
+          "zoneId": "seth-demonstration-forest",
+          "name": "Seth Demonstration Forest"
+        },
+        {
+          "zoneId": "severn-run-nea",
+          "name": "Severn Run NEA"
+        },
+        {
+          "zoneId": "sideling-hill-wma",
+          "name": "Sideling Hill WMA"
+        },
+        {
+          "zoneId": "sinepuxent-bay-wma",
+          "name": "Sinepuxent Bay WMA"
+        },
+        {
+          "zoneId": "smallwood-state-park",
+          "name": "Smallwood State Park"
+        },
+        {
+          "zoneId": "smithsonian-environmental-research-center",
+          "name": "Smithsonian Environmental Research Center (SERC)"
+        },
+        {
+          "zoneId": "soldiers-delight-nea",
+          "name": "Soldiers Delight NEA"
+        },
+        {
+          "zoneId": "south-marsh-island-wma",
+          "name": "South Marsh Island WMA"
+        },
+        {
+          "zoneId": "south-mountain-state-park",
+          "name": "South Mountain State Park"
+        },
+        {
+          "zoneId": "spice-creek-nrma",
+          "name": "Spice Creek NRMA"
+        },
+        {
+          "zoneId": "st-clements-island-state-park",
+          "name": "St. Clement’s Island State Park"
+        },
+        {
+          "zoneId": "st-inigoes-state-forest",
+          "name": "St. Inigoes State Forest"
+        },
+        {
+          "zoneId": "st-marys-river-state-park",
+          "name": "St. Mary’s River State Park"
+        },
+        {
+          "zoneId": "stoney-demonstration-forest",
+          "name": "Stoney Demonstration Forest"
+        },
+        {
+          "zoneId": "strider-wma",
+          "name": "Strider WMA"
+        },
+        {
+          "zoneId": "susquehanna-state-park",
+          "name": "Susquehanna State Park"
+        },
+        {
+          "zoneId": "tar-bay-wma",
+          "name": "Tar Bay WMA"
+        },
+        {
+          "zoneId": "taylors-island-wma",
+          "name": "Taylors Island WMA"
+        },
+        {
+          "zoneId": "tuckahoe-state-park",
+          "name": "Tuckahoe State Park"
+        },
+        {
+          "zoneId": "urbana-fma",
+          "name": "Urbana FMA (Urbana Lake)"
+        },
+        {
+          "zoneId": "warrior-mountain-wma",
+          "name": "Warrior Mountain WMA"
+        },
+        {
+          "zoneId": "wellington-wma",
+          "name": "Wellington WMA"
+        },
+        {
+          "zoneId": "wetipquin-wma",
+          "name": "Wetipquin WMA"
+        },
+        {
+          "zoneId": "wicomico-demonstration-forest",
+          "name": "Wicomico Demonstration Forest"
+        },
+        {
+          "zoneId": "wolf-den-run-state-park",
+          "name": "Wolf Den Run State Park"
+        },
+        {
+          "zoneId": "woodmont-nrma",
+          "name": "Woodmont NRMA"
+        },
+        {
+          "zoneId": "wye-island-nrma",
+          "name": "Wye Island NRMA"
+        },
+        {
+          "zoneId": "youghiogheny-wild-river-nea",
+          "name": "Youghiogheny Wild River NEA"
+        },
+        {
+          "zoneId": "zekiah-swamp-nea",
+          "name": "Zekiah Swamp NEA"
+        }
+      ]
+    },
+    {
+      "layer": "duck-zones",
+      "nameZh": "野鸭分区（Eastern / Western 两区）",
+      "file": "duck-zones.geojson",
+      "source": {
+        "label": "Maryland DNR ArcGIS Online, \"Waterfowl Hunting Zones Map\" (web map behind the Maryland Hunting Zone Map Viewer linked from the 2026-27 guide)",
+        "url": "https://www.arcgis.com/home/item.html?id=3d55484d3a5448d89c8f76985a523c9c",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Maryland DNR ArcGIS Online, feature collection \"Eastern Duck Hunting Zone\"",
+          "url": "https://www.arcgis.com/home/item.html?id=347c5dfef03f4c63a12e03509bdd0d17",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Maryland DNR ArcGIS Online, feature collection \"Western Duck Hunting Zone\"",
+          "url": "https://www.arcgis.com/home/item.html?id=34de05906f794b0d9b842b64e6f05fc3",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Maryland DNR, Maryland Guide to Hunting & Trapping 2026-2027 (eRegulations), Migratory Game Bird Seasons & Limits (duck, goose, teal, light goose and sea duck zones)",
+          "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-seasons-limits",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "eastern",
+          "name": "Eastern Duck Season Zone"
+        },
+        {
+          "zoneId": "western",
+          "name": "Western Duck Season Zone"
+        }
+      ]
+    },
+    {
+      "layer": "goose-zones",
+      "nameZh": "加拿大雁常规季分区（Atlantic Population 区、南部和西部晚季留鸟雁区）",
+      "file": "goose-zones.geojson",
+      "source": {
+        "label": "Maryland DNR ArcGIS Online, \"Waterfowl Hunting Zones Map\" (web map behind the Maryland Hunting Zone Map Viewer linked from the 2026-27 guide)",
+        "url": "https://www.arcgis.com/home/item.html?id=3d55484d3a5448d89c8f76985a523c9c",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Maryland DNR ArcGIS Online, feature collection \"Atlantic population\" (Atlantic Population (migratory) Canada Goose Zone)",
+          "url": "https://www.arcgis.com/home/item.html?id=5e195d49219e43af8f3a2f6d77f033f1",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Maryland DNR ArcGIS Online, \"Late Southern Maryland Resident Canada Goose Zone\" (feature service Southern_Late_Residential_Goose_Zone)",
+          "url": "https://services.arcgis.com/njFNhDsUCentVYJW/arcgis/rest/services/Southern_Late_Residential_Goose_Zone/FeatureServer/0",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Maryland DNR ArcGIS Online, \"Late Western Maryland Resident Canada Goose Zone\" (feature service Western_Late_Residential_Goose_Zone)",
+          "url": "https://services.arcgis.com/njFNhDsUCentVYJW/arcgis/rest/services/Western_Late_Residential_Goose_Zone/FeatureServer/0",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Maryland DNR, Maryland Guide to Hunting & Trapping 2026-2027 (eRegulations), Migratory Game Bird Seasons & Limits (duck, goose, teal, light goose and sea duck zones)",
+          "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-seasons-limits",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "atlantic-population-zone",
+          "name": "Atlantic Population (migratory) Canada Goose Hunt Zone"
+        },
+        {
+          "zoneId": "late-southern-resident-zone",
+          "name": "Late Southern Maryland Resident Canada Goose Zone"
+        },
+        {
+          "zoneId": "late-western-resident-zone",
+          "name": "Late Western Maryland Resident Canada Goose Zone"
+        }
+      ]
+    },
+    {
+      "layer": "september-goose-zones",
+      "nameZh": "九月留鸟加拿大雁季分区（Eastern / Western；九月小水鸭季 = Eastern 区）",
+      "file": "september-goose-zones.geojson",
+      "source": {
+        "label": "Maryland DNR ArcGIS Online, \"Waterfowl Hunting Zones Map\" (web map behind the Maryland Hunting Zone Map Viewer linked from the 2026-27 guide)",
+        "url": "https://www.arcgis.com/home/item.html?id=3d55484d3a5448d89c8f76985a523c9c",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Maryland DNR ArcGIS Online, feature collection \"SeptEastGoose\" (Eastern Early Canada Goose Zone)",
+          "url": "https://www.arcgis.com/home/item.html?id=673cf65f0b97467c9f662f8490b73b67",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Maryland DNR ArcGIS Online, feature collection \"SeptGooseWest\" (Western Early Canada Goose Zone)",
+          "url": "https://www.arcgis.com/home/item.html?id=c4ba95b06d124644aee6337ca8d0ead4",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Maryland DNR ArcGIS Online, feature collection \"EarlyTealOpen\" (September Teal Hunting Zone)",
+          "url": "https://www.arcgis.com/home/item.html?id=39dce5dff2774b05bddb152f3e7d5324",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Maryland DNR, Maryland Guide to Hunting & Trapping 2026-2027 (eRegulations), Migratory Game Bird Seasons & Limits (duck, goose, teal, light goose and sea duck zones)",
+          "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-seasons-limits",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "eastern",
+          "name": "Early Resident Canada Goose Season, Eastern Zone (also the September Teal Season area)"
+        },
+        {
+          "zoneId": "western",
+          "name": "Early Resident Canada Goose Season, Western Zone"
+        }
+      ]
+    },
+    {
+      "layer": "light-goose-zone",
+      "nameZh": "雪雁（light goose）东部区（2027 年 2—3 月那一段，不含海鸭区）",
+      "file": "light-goose-zone.geojson",
+      "source": {
+        "label": "Maryland DNR ArcGIS Online, \"Waterfowl Hunting Zones Map\" layer \"Light Goose Eastern Zone\" (polygon \"Light Goose Conservation Order Inclusion\")",
+        "url": "https://www.arcgis.com/home/item.html?id=3d55484d3a5448d89c8f76985a523c9c",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Maryland DNR, Maryland Guide to Hunting & Trapping 2026-2027 (eRegulations), Migratory Game Bird Seasons & Limits (duck, goose, teal, light goose and sea duck zones)",
+          "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-seasons-limits",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "eastern-zone",
+          "name": "Light Goose Season Eastern Zone (Feb. 8 - Mar. 10, 2027 segment; the Special Sea Duck Zone is excluded)"
+        }
+      ]
+    },
+    {
+      "layer": "sea-duck-zone",
+      "nameZh": "海鸭区 Special Sea Duck Zone 和近海水禽狩猎区",
+      "file": "sea-duck-zone.geojson",
+      "source": {
+        "label": "Maryland DNR ArcGIS Online, feature collection \"Sea Duck Zone\"",
+        "url": "https://www.arcgis.com/home/item.html?id=8e41735d42db45119c1ecf5a4fb5f3f1",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Maryland DNR ArcGIS Online, feature collection \"Offshore_Waterfowl_Hunting_Zone_Layer\"",
+          "url": "https://www.arcgis.com/home/item.html?id=4e3991ce16bb405aa2d1cc8681716626",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Maryland DNR, Maryland Guide to Hunting & Trapping 2026-2027 (eRegulations), Migratory Game Bird Seasons & Limits (duck, goose, teal, light goose and sea duck zones)",
+          "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-seasons-limits",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Maryland DNR, Sea Ducks page (Special Sea Duck Zone: written description, \"Nonresidents must be accompanied by a Maryland resident at all times\")",
+          "url": "https://dnr.maryland.gov/wildlife/Pages/hunt_trap/seaducks.aspx",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "offshore-waterfowl-zone",
+          "name": "Offshore Waterfowl Hunting Zone"
+        },
+        {
+          "zoneId": "sea-duck-zone",
+          "name": "Special Sea Duck Zone"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "wmas",
+      "nameZh": "规则里写成一处、GIS 里分成两块的 WMA（Billmeyer-Belle Grove）",
+      "source": {
+        "label": "Maryland DNR, Maryland Guide to Hunting & Trapping 2026-2027 (eRegulations), Public Hunting Lands (list by county)",
+        "url": "https://www.eregulations.com/maryland/hunting/public-hunting-lands",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Maryland iMAP, \"MD Protected Lands\" layer 0 \"DNR Owned Lands and Conservation Easements\" (DNR owned property; fields DNRName, DESIG)",
+          "url": "https://mdgeodata.md.gov/imap/rest/services/Environment/MD_ProtectedLands/MapServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "billmeyer-belle-grove-wma",
+          "reason": "the guide's \"Billmeyer-Belle Grove WMA\" (Allegany, 1,114 acres) is two DNR tracts in the iMAP layer: use [\"billmeyer-wma\", \"belle-grove-wma\"]."
+        }
+      ]
+    },
+    {
+      "layer": "wmas",
+      "nameZh": "DNR GIS 里还没有边界的公共狩猎地（Swanson Creek WMA、Heater’s Island WMA）",
+      "source": {
+        "label": "Maryland DNR, Maryland Guide to Hunting & Trapping 2026-2027 (eRegulations), Public Hunting Lands (list by county)",
+        "url": "https://www.eregulations.com/maryland/hunting/public-hunting-lands",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Maryland iMAP, \"MD Protected Lands\" layer 0 \"DNR Owned Lands and Conservation Easements\" (DNR owned property; fields DNRName, DESIG)",
+          "url": "https://mdgeodata.md.gov/imap/rest/services/Environment/MD_ProtectedLands/MapServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "swanson-creek-wma",
+          "reason": "Swanson Creek WMA (Charles County, 70 acres, \"New for 2026\") is not in the iMAP DNR lands layer yet: use `counties` [\"charles\"]."
+        },
+        {
+          "zoneId": "heaters-island-wma",
+          "reason": "Heater’s Island WMA (Frederick County, 194 acres, Potomac River island, boat access only) has no record in the iMAP DNR lands layer: use `counties` [\"frederick\"]."
+        }
+      ]
+    },
+    {
+      "layer": "wmas",
+      "nameZh": "Chesapeake Forest Lands 各片区和 Gunpowder Falls 州立公园各狩猎区（没有单独边界）",
+      "source": {
+        "label": "Maryland DNR, Maryland Guide to Hunting & Trapping 2026-2027 (eRegulations), Public Hunting Lands (list by county)",
+        "url": "https://www.eregulations.com/maryland/hunting/public-hunting-lands",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Maryland iMAP, \"MD Protected Lands\" layer 0 \"DNR Owned Lands and Conservation Easements\" (DNR owned property; fields DNRName, DESIG)",
+          "url": "https://mdgeodata.md.gov/imap/rest/services/Environment/MD_ProtectedLands/MapServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "chesapeake-forest-lands-complexes",
+          "reason": "the individual Chesapeake Forest Lands complexes (Foster, Greenhill, Lewis, Marshyhope, Wells, Shockley, Twigg Fooks ...): the iMAP layer names every tract \"CHESAPEAKE FOREST LANDS\", so they are drawn together as `chesapeake-forest-lands`; add `counties` (Caroline, Dorchester, Somerset, Talbot, Wicomico, Worcester) if a hunt names one complex."
+        },
+        {
+          "zoneId": "gunpowder-falls-state-park-areas",
+          "reason": "Gunpowder Falls State Park hunting areas (Hammerman, Days Cove and North Point waterfowl areas; Hereford, Jarrettsville Pike, Sweet Air, Franklinville and Dundee Creek archery areas) have no separate polygons: use `gunpowder-falls-state-park` (Hart-Miller Island is drawn as `hart-miller-island-state-park`)."
+        }
+      ]
+    },
+    {
+      "layer": "wmas",
+      "nameZh": "合作野生动物管理区（CWMA）、巴尔的摩市水库、县公园、掩体 / 鸽场和联邦保护区等",
+      "source": {
+        "label": "Maryland DNR, Maryland Guide to Hunting & Trapping 2026-2027 (eRegulations), Public Hunting Lands (list by county)",
+        "url": "https://www.eregulations.com/maryland/hunting/public-hunting-lands",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Maryland iMAP, \"MD Protected Lands\" layer 0 \"DNR Owned Lands and Conservation Easements\" (DNR owned property; fields DNRName, DESIG)",
+          "url": "https://mdgeodata.md.gov/imap/rest/services/Environment/MD_ProtectedLands/MapServer/0",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Maryland iMAP, \"MD Federal Lands\" layer 0 \"Federal Lands\" (field NAME)",
+          "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_FederalLands/MapServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: Cooperative Wildlife Management Areas (CWMAs: Crownsville, Biscoe Gray Heritage Farm, Flag Ponds Park, Hughes Tree Farm, Farver, Hahn, Hanover Watershed, Maring, Sawmill, Speigel, Woodbrook, Frederick City Watershed, Youghiogheny Reservoir, Cherrington, Aquasco Farm, Gardner Road Park, Marlboro Natural Area, Queen Anne Bridge Rd., Historic St. Mary’s City, Myrtle Point; owned by counties, cities or others and not in the DNR layer), the Baltimore City reservoirs (Liberty, Loch Raven, Prettyboy: use `counties` [\"baltimore\", \"carroll\"]), Holly Beach Farm NRMA, Nottingham NRMA, Tayloes Neck Tract, Bridgetown Ponds and the National Park Service blind sites (no DNR polygons: use `counties`), the Anne Arundel County managed deer hunt parks (use `counties` [\"anne-arundel\"]), waterfowl blind sites, impoundments and public dove fields inside a WMA (use the WMA id), and federal refuges / military lands that DNR does not list (Blackwater, Eastern Neck, Martin and Patuxent refuges, Assateague Island National Seashore, Aberdeen Proving Ground: hunts there are run by the federal agencies)."
+        }
+      ]
+    },
+    {
+      "layer": "deer-regions",
+      "nameZh": "城乡结合部鹿管理区和 Washington 县 Zone 1 / Zone 2",
+      "source": {
+        "label": "Maryland DNR, Maryland Guide to Hunting & Trapping 2026-2027 (eRegulations), Deer Seasons & Bag Limits (\"REGION A: Allegany County, Garrett County and the western portion of Washington County ...\")",
+        "url": "https://www.eregulations.com/maryland/hunting/deer-seasons-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 roads, Washington County, Maryland (tl_2025_24043_roads; MD 494, MD 57, US 40, Big Spring Rd, MD 56, Charles Mill Rd)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/ROADS/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "urban-suburban-deer-management-zones",
+          "reason": "DNR's deer regions map also shows \"Urban/Suburban Deer Management Zones\"; the 2026-27 guide text gives no boundary or rule for them and DNR publishes no GIS layer: not drawn."
+        },
+        {
+          "zoneId": "washington-county-zones-1-2",
+          "reason": "Washington County Deer Management \"Zone 1\" (Private Land Code Area 252) and \"Zone 2\" (Areas 250 and 251) are the Region B and Region A parts of Washington County: use `deer-regions` [\"region-b\"] / [\"region-a\"] (or `counties` [\"washington\"])."
+        }
+      ]
+    },
+    {
+      "layer": "counties",
+      "nameZh": "Frederick / Worcester 县只准用霰弹枪或直壁弹的区域、梅花鹿区和其他行政区划",
+      "source": {
+        "label": "Maryland DNR, Maryland Guide to Hunting & Trapping 2026-2027 (eRegulations), Deer Seasons & Bag Limits (\"REGION A: Allegany County, Garrett County and the western portion of Washington County ...\")",
+        "url": "https://www.eregulations.com/maryland/hunting/deer-seasons-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Maryland iMAP, \"MD Political Boundaries\" layer 1 \"County Boundaries\" (the political county boundaries, Chesapeake Bay, Potomac and Atlantic waters included; field COUNTY; 23 counties and Baltimore City)",
+          "url": "https://mdgeodata.md.gov/imap/rest/services/Boundaries/MD_PoliticalBoundaries/MapServer/1",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "shotgun-straight-wall-areas",
+          "reason": "the Frederick County and Worcester County sections \"where only shotguns or straight-walled cartridge rifles and handguns may be used to hunt deer\" (DNR's Frederick County deer hunting zones map) are not drawn: use `counties` [\"frederick\"] / [\"worcester\"]."
+        },
+        {
+          "zoneId": "sika-area",
+          "reason": "no sika deer area: the 2026-27 sika seasons and bag limits are statewide (Region B segments by deer region); use `[]` or `deer-regions`."
+        },
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: municipalities, election districts, DNR private / public land codes (check-in codes) and Maryland’s Chesapeake Bay waters outside the county shoreline polygons are not drawn."
+        }
+      ]
+    },
+    {
+      "layer": "september-goose-zones",
+      "nameZh": "九月小水鸭季开放区（与九月留鸟雁 Eastern 区相同）",
+      "source": {
+        "label": "Maryland DNR, Maryland Guide to Hunting & Trapping 2026-2027 (eRegulations), Migratory Game Bird Seasons & Limits (duck, goose, teal, light goose and sea duck zones)",
+        "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-seasons-limits",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Maryland DNR ArcGIS Online, feature collection \"EarlyTealOpen\" (September Teal Hunting Zone)",
+          "url": "https://www.arcgis.com/home/item.html?id=39dce5dff2774b05bddb152f3e7d5324",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "september-teal-area",
+          "reason": "the September Teal Season area is the same county list as the Eastern Early Resident Canada Goose Zone (DNR's \"EarlyTealOpen\" polygon): use `september-goose-zones` [\"eastern\"]."
+        }
+      ]
+    },
+    {
+      "layer": "goose-zones",
+      "nameZh": "雪雁保护令季分区（2026-27 年不开放）",
+      "source": {
+        "label": "Maryland DNR, Maryland Guide to Hunting & Trapping 2026-2027 (eRegulations), Migratory Game Bird Seasons & Limits (duck, goose, teal, light goose and sea duck zones)",
+        "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-seasons-limits",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Maryland DNR ArcGIS Online, \"Waterfowl Hunting Zones Map\" layer \"Light Goose Eastern Zone\" (polygon \"Light Goose Conservation Order Inclusion\")",
+          "url": "https://www.arcgis.com/home/item.html?id=3d55484d3a5448d89c8f76985a523c9c",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "light-goose-conservation-order-zone",
+          "reason": "\"There will be no 2026-2027 Light Goose Conservation Order Season\"; its zone is the Atlantic Population county list: use `goose-zones` [\"atlantic-population-zone\"]. The light goose regular season Eastern Zone segment (Feb. 8 - Mar. 10, 2027) is `light-goose-zone` [\"eastern-zone\"]."
+        }
+      ]
+    }
+  ]
+}

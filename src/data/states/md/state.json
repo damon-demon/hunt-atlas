@@ -1,0 +1,1271 @@
+{
+  "code": "MD",
+  "nameZh": "马里兰州",
+  "nameEn": "Maryland",
+  "agency": {
+    "name": "Maryland Department of Natural Resources (DNR), Wildlife and Heritage Service",
+    "url": "https://dnr.maryland.gov/huntersguide/Pages/default.aspx"
+  },
+  "licenseYear": "2026-27（执照年度 2026 年 8 月 1 日–2027 年 7 月 31 日）",
+  "center": [
+    38.8,
+    -77.25
+  ],
+  "zoom": 8,
+  "mapNoteZh": "马里兰州共 10 个地图层，边界来自马里兰州政府 iMAP 地理数据服务器上的官方数据（县界、自然资源部 DNR 所属土地、联邦土地）和马里兰州自然资源部（DNR）ArcGIS Online 上“水禽狩猎分区地图”的官方图层；鹿管理区在 Washington 县境内的分界线按规则写明的公路（494、57、40 号公路、Big Spring 路、56 号公路、Charles Mill 路）用美国人口普查局 TIGER/Line 2025 道路中心线切开；没有从 PDF 地图或图片描图。县界：23 个县和巴尔的摩市（Baltimore City，不属于任何县），按政治边界画，包括切萨皮克湾、波托马克河和大西洋沿岸的水域。鹿管理区：Region A = Allegany、Garrett 两县和 Washington 县西部，其余各县和巴尔的摩市为 Region B。黑熊狩猎区：1 区 = Allegany、Frederick、Garrett、Washington 四县（主抽签），2 区 = Frederick、Washington 两县（次抽签），两区重叠。CWD 管理区：Allegany、Baltimore、Carroll、Frederick、Howard、Montgomery、Washington 七县（2026 年新增 Howard 县；不含巴尔的摩市）。公共狩猎地：137 块（约 50 万英亩），包括 DNR 的 64 个野生动物管理区（WMA）、州立森林和示范林、Chesapeake Forest Lands（各片区合为一块）、规则列出可以打猎的州立公园、自然资源管理区（NRMA）和自然环境区（NEA），以及 C & D 运河的管理狩猎区和史密森尼环境研究中心（SERC，抽签鹿狩猎）；州立公园和 NRMA 往往只有一部分可以打猎，以规定为准。水禽分区用 DNR 自己的图层（含切萨皮克湾和沿海水面）：野鸭 Eastern / Western 两区；加拿大雁常规季 Atlantic Population 区、南部和西部晚季留鸟雁区；九月留鸟雁 Eastern / Western 两区（九月小水鸭季开放范围同 Eastern 区）；雪雁 2027 年 2—3 月东部区（不含海鸭区）；海鸭区和近海水禽狩猎区（两者重叠）。没有画：城乡结合部鹿管理区、Frederick 和 Worcester 县只准用霰弹枪或直壁弹步枪的区域、合作野生动物管理区（CWMA）和巴尔的摩市水库、Swanson Creek 和 Heater’s Island 两个 WMA（DNR GIS 里还没有）、WMA 里的掩体和公共鸽场、国家野生动物保护区和军事用地。为了加载快做了简化：只删减多余的点，相邻分区共用的边界简化后仍重合，边界最多偏离约 16 米；很小的岛和地块会被省略。边界以 DNR 的规定和现场标示为准。",
+  "licenses": [
+    {
+      "id": "hunting-license",
+      "nameZh": "非居民狩猎执照（Nonresident Hunting License，16–64 岁）",
+      "nameEn": "Nonresident Hunting License (ages 16 to 64)",
+      "residentFee": 35,
+      "nonresidentFee": 160,
+      "noteZh": "**非居民 $160**（居民 Regular $35）：「A Full Season Hunting License allows a person to hunt all legal game birds and mammals that are in season. There are additional stamps or permits required for hunting deer, migratory game birds, furbearers and bear」——**枪猎季打鹿、野火鸡、小型猎物只要这张**；弓猎季 / 前装枪季打鹿加对应印花，梅花鹿加梅花鹿印花，候鸟加州候鸟印花（水禽再加联邦印花），毛皮动物加毛皮许可，熊要抽中熊许可。从购买日起有效到下一个 7 月 31 日（执照年度 8 月 1 日–7 月 31 日）。买执照要 DNRid（免费）。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "sika-deer",
+        "black-bear",
+        "wild-turkey",
+        "ducks",
+        "sea-ducks",
+        "american-coot",
+        "geese",
+        "snow-goose",
+        "brant",
+        "mourning-dove",
+        "american-woodcock",
+        "wilsons-snipe",
+        "rails",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "ruffed-grouse",
+        "ring-necked-pheasant",
+        "bobwhite-quail",
+        "american-crow",
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "opossum",
+        "skunk",
+        "fisher",
+        "beaver",
+        "weasel",
+        "mink",
+        "muskrat",
+        "river-otter"
+      ],
+      "required": true
+    },
+    {
+      "id": "junior-license",
+      "nameZh": "非居民青少年狩猎执照（Nonresident Junior，16 岁以下）",
+      "nameEn": "Nonresident Junior Hunting License (under 16)",
+      "residentFee": 15,
+      "nonresidentFee": 80,
+      "noteZh": "**非居民 $80**（居民 $15）：16 岁以下，要家长或监护人书面同意；居民青少年上完猎人教育课可以免费领一次执照和弓猎、梅花鹿、前装枪印花，非居民没有这项。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "sika-deer",
+        "black-bear",
+        "wild-turkey",
+        "ducks",
+        "sea-ducks",
+        "american-coot",
+        "geese",
+        "snow-goose",
+        "brant",
+        "mourning-dove",
+        "american-woodcock",
+        "wilsons-snipe",
+        "rails",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "ruffed-grouse",
+        "ring-necked-pheasant",
+        "bobwhite-quail",
+        "american-crow",
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "opossum",
+        "skunk",
+        "fisher",
+        "beaver",
+        "weasel",
+        "mink",
+        "muskrat",
+        "river-otter"
+      ],
+      "optional": true
+    },
+    {
+      "id": "senior-license",
+      "nameZh": "非居民老年狩猎执照（Nonresident Senior，65 岁以上）",
+      "nameEn": "Nonresident Senior Hunting License (65 and older)",
+      "residentFee": 5,
+      "nonresidentFee": 65,
+      "noteZh": "**非居民 $65**（居民 $5）：满 65 岁那一年就能买。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "sika-deer",
+        "black-bear",
+        "wild-turkey",
+        "ducks",
+        "sea-ducks",
+        "american-coot",
+        "geese",
+        "snow-goose",
+        "brant",
+        "mourning-dove",
+        "american-woodcock",
+        "wilsons-snipe",
+        "rails",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "ruffed-grouse",
+        "ring-necked-pheasant",
+        "bobwhite-quail",
+        "american-crow",
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "opossum",
+        "skunk",
+        "fisher",
+        "beaver",
+        "weasel",
+        "mink",
+        "muskrat",
+        "river-otter"
+      ],
+      "optional": true
+    },
+    {
+      "id": "apprentice-license",
+      "nameZh": "学徒狩猎执照（Apprentice Hunting License）",
+      "nameEn": "Apprentice Hunting License",
+      "residentFee": 15,
+      "nonresidentFee": 40,
+      "noteZh": "**非居民 $40**（居民 $15）：17 岁以上、从没持过马里兰狩猎执照的人**一生只能买一次**（16 岁以下每年可买）；先上一个简短的网上安全课，要由 18 岁以上、持马里兰正式狩猎执照的**马里兰居民**导师直接看着（导师要能马上控制学徒的枪）——外州来的非居民一般找不到这样的导师。上过完整猎人教育课、有证书的学徒可以单独打。鹿和候鸟照样要买对应印花。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "sika-deer",
+        "black-bear",
+        "wild-turkey",
+        "ducks",
+        "sea-ducks",
+        "american-coot",
+        "geese",
+        "snow-goose",
+        "brant",
+        "mourning-dove",
+        "american-woodcock",
+        "wilsons-snipe",
+        "rails",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "ruffed-grouse",
+        "ring-necked-pheasant",
+        "bobwhite-quail",
+        "american-crow",
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "opossum",
+        "skunk",
+        "fisher",
+        "beaver",
+        "weasel",
+        "mink",
+        "muskrat",
+        "river-otter"
+      ],
+      "optional": true
+    },
+    {
+      "id": "three-day-license",
+      "nameZh": "非居民 3 天水禽和小型猎物执照（Nonresident 3-Day Waterfowl and Small Game）",
+      "nameEn": "Nonresident 3-Day Waterfowl and Small Game License",
+      "nonresidentFee": 65,
+      "noteZh": "**只限非居民 $65**，连续 3 个合法狩猎日：「hunt all legal game in season except deer, bear and turkey」——不能打鹿、熊、野火鸡。打候鸟另加州候鸟印花（水禽再加联邦印花），打毛皮动物加毛皮许可；**只打野生水禽的话不用猎人教育证书**。诱捕不行（非居民诱捕要正式狩猎执照 + 诱捕执照）。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "american-coot",
+        "geese",
+        "snow-goose",
+        "brant",
+        "mourning-dove",
+        "american-woodcock",
+        "wilsons-snipe",
+        "rails",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "ruffed-grouse",
+        "ring-necked-pheasant",
+        "bobwhite-quail",
+        "american-crow",
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "opossum",
+        "skunk",
+        "fisher"
+      ],
+      "optional": true
+    },
+    {
+      "id": "archery-stamp",
+      "nameZh": "弓猎印花（Archery Stamp）",
+      "nameEn": "Archery Stamp",
+      "residentFee": 6,
+      "nonresidentFee": 25,
+      "noteZh": "**非居民 $25**（居民 $6）：「An Archery Stamp is required to hunt deer during the Archery Season」，原始武器日（2 月 1–3 日）用弓也要它；枪猎季、青少年日用弓不用另买。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "sika-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "muzzleloader-stamp",
+      "nameZh": "前装枪印花（Muzzleloader Stamp）",
+      "nameEn": "Muzzleloader Stamp",
+      "residentFee": 6,
+      "nonresidentFee": 25,
+      "noteZh": "**非居民 $25**（居民 $6）：「A Muzzleloader Stamp is required to hunt deer during the Muzzleloader Season」，原始武器日用前装枪也要它。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "sika-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "bonus-antlered-stamp",
+      "nameZh": "加赠带角鹿印花（Bonus Antlered Deer Stamp）",
+      "nameEn": "Bonus Antlered Deer Stamp",
+      "residentFee": 10,
+      "nonresidentFee": 25,
+      "noteZh": "**非居民 $25**（居民 $10）：每个执照年度 1 张，可以多打 1 头带角白尾鹿（第 3 头只能在 Region B，Region A 最多 2 头），**10 月 22–24 日前装枪季不能用**，不能用在梅花鹿上。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "sika-stamp",
+      "nameZh": "梅花鹿印花（Sika Deer Stamp）",
+      "nameEn": "Sika Deer Stamp",
+      "residentFee": 10,
+      "nonresidentFee": 200,
+      "noteZh": "**非居民 $200**（居民 $10）：「An annual Sika Deer Stamp is required to hunt sika deer during any of the deer hunting seasons」；弓猎季、前装枪季打梅花鹿还要弓猎 / 前装枪印花。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "sika-deer"
+      ]
+    },
+    {
+      "id": "bear-lottery",
+      "nameZh": "黑熊抽签申请费（Black Bear Hunt Lottery Application Fee）",
+      "nameEn": "Black Bear Hunt Lottery Application Fee",
+      "residentFee": 15,
+      "nonresidentFee": 15,
+      "noteZh": "**$15，不退**，居民和非居民同价，每人每年只能报 1 次：「A Black Bear Hunting Permit is only available through the Maryland Black Bear Lottery process」。报名不用先有狩猎执照（要符合猎人教育要求），**中签后要打熊才需要狩猎执照**（非居民 $160）。不想今年打的人可以花 $15 只买 1 个积分（不进今年的抽签）。熊许可本身不另收费，马里兰也没有熊印花。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "black-bear"
+      ]
+    },
+    {
+      "id": "mgb-stamp",
+      "nameZh": "马里兰候鸟印花（Maryland Migratory Game Bird Stamp，含 HIP）",
+      "nameEn": "Maryland Migratory Game Bird Stamp (with HIP certification)",
+      "residentFee": 15,
+      "nonresidentFee": 15,
+      "noteZh": "**$15**（居民和非居民同价）：「required of all hunters to hunt all migratory game birds in Maryland」——野鸭、雁、黑雁、美洲骨顶、哀鸽、小丘鹬、威氏沙锥、秧鸡都要；现在是印在狩猎执照上的确认；买的时候回答 HIP 问题（免费），打猎时要带着。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "american-coot",
+        "geese",
+        "snow-goose",
+        "brant",
+        "mourning-dove",
+        "american-woodcock",
+        "wilsons-snipe",
+        "rails"
+      ]
+    },
+    {
+      "id": "federal-duck-stamp",
+      "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+      "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+      "residentFee": 25,
+      "nonresidentFee": 25,
+      "noteZh": "「required of all hunters 16 years of age or older to hunt brant, coots, ducks and geese」——16 岁以上打野鸭、雁、黑雁、美洲骨顶要它。马里兰手册印的价格：「available at National Wildlife Refuges, U.S. Post Offices, and through the Federal Duck Stamp online store for $25」；「From MD Outdoors OR any Licensing and Registration Service Center OR a Sport License agent - $29」——跟马里兰执照一起买是 **$29**。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "american-coot",
+        "geese",
+        "snow-goose",
+        "brant"
+      ]
+    },
+    {
+      "id": "furbearer-permit",
+      "nameZh": "毛皮许可（Individual Furbearer Permit）",
+      "nameEn": "Individual Furbearer Permit",
+      "residentFee": 5,
+      "nonresidentFee": 5,
+      "noteZh": "**$5**（团体许可 $50）：「A Furbearer Permit is required to hunt, chase or trap any furbearer」——郊狼、狐、浣熊、北美负鼠、臭鼬、渔貂、北美河狸、鼬、美洲水貂、麝鼠、北美水獭都要（土拨鼠不用）。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "opossum",
+        "skunk",
+        "fisher",
+        "beaver",
+        "weasel",
+        "mink",
+        "muskrat",
+        "river-otter"
+      ]
+    },
+    {
+      "id": "trapping-license",
+      "nameZh": "非居民诱捕执照（Nonresident Trapping License）",
+      "nameEn": "Nonresident Trapping License",
+      "nonresidentFee": 50,
+      "noteZh": "**只限非居民 $50**：「required for nonresidents to trap furbearers in Maryland in addition to a Nonresident Hunting License and an Individual Furbearer Permit」——非居民诱捕 = $160 + $50 + $5。诱捕还要上马里兰的诱捕课（Trapper Education）。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "opossum",
+        "skunk",
+        "fisher",
+        "beaver",
+        "weasel",
+        "mink",
+        "muskrat",
+        "river-otter"
+      ],
+      "optional": true
+    },
+    {
+      "id": "snow-goose-co-permit",
+      "nameZh": "雪雁保护令季许可（Snow Goose Conservation Order Permit）",
+      "nameEn": "Snow Goose Conservation Order Hunting Season Permit",
+      "residentFee": 5,
+      "nonresidentFee": 5,
+      "noteZh": "**$5**：只用于浅色雁保护令季——但「There will be no 2026-2027 Light Goose Conservation Order Season」，2026-27 用不上；常规浅色雁季不需要。",
+      "group": "other",
+      "stage": "buy",
+      "speciesIds": [
+        "snow-goose"
+      ],
+      "optional": true
+    },
+    {
+      "id": "public-hunting-permit",
+      "nameZh": "免费公共狩猎许可（Free Public Hunting Permit）",
+      "nameEn": "Free Public Hunting Permit",
+      "residentFee": 0,
+      "nonresidentFee": 0,
+      "noteZh": "免费：部分 DNR 公共猎地（中部、南部、东部区的很多 WMA、州立公园、CWMA）要它，很多还要电话预约；在 MD Outdoors（本站不链接）或 Gwynnbrook / Myrtle Grove 办公室领。非居民有执照就能领。",
+      "group": "access",
+      "stage": "buy",
+      "optional": true
+    },
+    {
+      "id": "blind-site-license",
+      "nameZh": "近海猎棚和猎棚点执照（Stationary Blind and Blind Site License）",
+      "nameEn": "Stationary Blind and Blind Site License",
+      "residentFee": 20,
+      "noteZh": "**$20 / 个点，只限马里兰居民**：在马里兰公共水域设近海水禽猎棚或猎棚点要它；「Hunters must be Maryland residents」，开放头几天按抽签排队，之后预约。非居民可以去别人登记的猎棚（须对方同意）或用公共猎地的水禽点。",
+      "group": "access",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "brant"
+      ],
+      "optional": true
+    }
+  ],
+  "feesNoteZh": "价格来自 DNR 2026–2027 狩猎和诱捕手册第 8–13 页（eRegulations 网页版相同）；**执照年度 8 月 1 日–次年 7 月 31 日**，整季执照从购买日起有效到下一个 7 月 31 日。**非居民最低花费**：枪猎季打鹿或野火鸡 = 狩猎执照 **$160**；弓猎季鹿 +$25 弓猎印花，前装枪季 +$25；加赠带角鹿 +$25；**梅花鹿 = $160 + 梅花鹿印花 $200 = $360**（弓猎 / 前装枪季再加 $25）；**黑熊 = 抽签 $15，中签后 $160 狩猎执照**（没有熊印花）；野鸭和雁 = $160（或 3 天执照 $65）+ 州候鸟印花 $15 + 联邦印花 $25（经马里兰系统买 $29）= **$200**（3 天：$105）；哀鸽、小丘鹬、威氏沙锥、秧鸡 = $160 或 $65 + $15；棉尾兔、树松鼠、环颈雉、披肩榛鸡、山齿鹑 = $160 或 $65；狐、浣熊、郊狼等 = $160 或 $65 + 毛皮许可 $5；诱捕 = $160 + 诱捕执照 $50 + $5；土拨鼠不用执照。居民对照：狩猎执照 $35、弓猎 / 前装枪印花各 $6、梅花鹿印花 $10、加赠带角鹿 $10。",
+  "pointSystem": {
+    "type": "bonus",
+    "summaryZh": "马里兰**只有黑熊抽签用积分**。DNR 叫偏好积分（preference points），但抽法是**按积分线性加权的随机抽签**——「Each preference point represents one chance in the next lottery drawing the applicant enters」，机会数 = 积分 + 1，没有按积分排队的优先轮。每人每年 $15 报一次（不退），居民和非居民**同一个池、同一个价**，DNR **没有印非居民上限**（2024–2026 年每年约 10% 的许可给了非居民）；2026 年起不报名也不会丢积分；中签（主抽签或次抽签）就清零，放弃许可也清零。2026 年 4,819 人报名（9 月抽签新闻写 4,820），1 区（Allegany、Frederick、Garrett、Washington）950 张；没中的人可以加报 2 区（只限 Frederick、Washington）次抽签，100 张。其他抽签——SERC、Seneca Creek、Wye Island 管理鹿猎，中部区枪猎首日，公共猎地水禽点，环颈雉导师猎——都是**免费、纯随机、没有积分**，DNR 不公布报名人数；Anne Arundel County 管理鹿猎和近海猎棚点**只限马里兰居民**。鹿、野火鸡、小型猎物、水禽都直接买执照和印花，不用抽签。",
+    "headlineZh": "黑熊积分线性加权（积分 + 1 次机会，2026 年起断报不清零），非居民同池同价、没有印上限（近年约 10%）；2027 年按 2026 年推算 7 月 15 日–8 月 31 日报名、9 月 3 日抽。",
+    "explainZh": "**黑熊抽签（Maryland Black Bear Hunt Lottery）：积分线性加权的随机抽签**\n- **谁能报**：有 DNRid、符合猎人教育要求的人都能报，居民和非居民一样：「Each applicant must pay a $15 nonrefundable application fee and may only enter once」；「Applicants must comply with the Hunter Education and Safety Requirement」。报名不用先买狩猎执照，**中签后打熊要狩猎执照**（非居民 $160；3 天水禽和小型猎物执照不包括熊）。在 MD Outdoors 或任何执照代理点报（本站不链接）。\n- **积分**：「Applicants of the bear permit lottery receive one preference point for each year that they enter the drawing but are not selected. Each preference point represents one chance in the next lottery drawing the applicant enters」——**5 分 = 6 次机会**，不是平方加权，也没有优先轮。不想今年打也可以花 $15 只买 1 个积分（「Hunters may elect to purchase a preference point in lieu of entering the lottery in a given year」）。DNR 没印积分上限。\n- **2026 年新规：断报不清零**：「Hunters will no longer lose accumulated preference points if they fail to enter the lottery drawing or purchase a preference point in a given year」（以前「Skipping a year forfeited all preference points」）。\n- **清零**：「Upon being selected in the permit lottery, the hunter’s preference point count resets to zero. This includes applicants that choose to give up their Bear Hunting Permit」；2026 年新闻：「If a hunter’s DNRid number is drawn for either lottery, preference points will default to zero」。当副持证人的人积分保留（「Applicants will retain their preference points if they participate in the bear hunt as a subpermittee」）。\n- **两个区**（2025 年起）：主抽签 1 区 = Allegany、Frederick、Garrett、Washington 四县，2026 年 **950 张**；「Hunters not selected in the primary lottery also may choose to enter a secondary lottery for a permit to hunt only in Frederick and Washington counties. If a hunter opts into the secondary lottery, their preference points will be applied」——2 区次抽签 **100 张**。DNR 不公布报 2 区的人数。\n- **非居民**：没有单独的池、价格和上限（2026-27 指南和 DNR 页面都没印）。DNR 结果新闻只给许可去向：2024 年「58% … Western Maryland residents, 32% to all other Maryland residents, and 10% to non-residents」，2025、2026 年 52% / 38% / 10%。\n- **组队**：不能组队报名；中签的人（permittee）「may designate up to two sub-permittees who will be allowed to participate in every aspect of the hunt」，「each hunting party may harvest one bear under the permit」——每队 1 头、每人每季 1 头。副持证人可以不跟持证人一起打（「Sub-permittees may hunt black bears regardless of whether the permittee is actively hunting」）；副持证人的资格 DNR 没细写，打猎的人都要狩猎执照和荧光色衣服。\n- **时间**：2026 年「open to receive applications July 15 through August 31」，「The random lottery drawing will be held on September 3, 2026」，当天公布中签的 DNRid（本站不收录），9 月 17 日前没收到通知要联系 DNR。2027 年 DNR 还没公布，本站按 2026 年推算 7 月 15 日–8 月 31 日报名、9 月 3 日抽。熊季 2026 年是 10 月 26–31 日（6 天）。\n- **公布的数字**（全州合计）：报名 2024 年 4,507 人、2025 年 4,410 人、2026 年 4,819 人（11 月 2 日猎获新闻；9 月 3 日抽签新闻写 4,820）；许可 950（2024）、950 + 100（2025、2026）。1 区平均中签率 ≈ 950 ÷ 报名人数（2026 年约 20%），但每个人的机会按积分不同；2004–2023 年的许可、申请、猎获和队伍成功率见 DNR 的熊季回顾表。\n\n**其他抽签：免费、纯随机、没有积分，DNR 不公布报名人数**\n- **SERC 管理鹿猎**（Smithsonian Environmental Research Center，Anne Arundel County）：「Hunters will be chosen by lottery. Only one application allowed per hunter. Group applications of up to three hunters will be accepted」；要马里兰射击资格卡（Shooter Qualification Card，当个执照年度有效）、16 岁以上；2026-27 年 10 月 2 日截止、10 月 9 日抽，猎日 11 月 28 日、12 月 12 日、12 月 19 日、2027 年 1 月 9 日、1 月 23 日，10 月 31 日 / 11 月 1 日必须去踩点。没写居住限制。\n- **Anne Arundel County 管理鹿猎**（县 Recreation and Parks 办）：「limit of 140 hunters」，「Hunters and hunting dates will be chosen by lottery」，要背景审查和面谈、射击资格卡，「MD residency or active duty military with proof of station in MD is required」——**只限马里兰居民**（或驻马里兰的现役军人），另收费。\n- **Seneca Creek State Park 管理鹿猎**（Montgomery County）：「limit of 30 hunters」，在 DNR 中部区 WMA 页报；日期、截止 DNR 没印。2026 年还有一场 R3（新手 / 回归猎人优先）抽签猎（12 月 11 日，11 月 16 日截止）。\n- **Wye Island NRMA**（Queen Anne’s County）：一般猎人枪猎季抽签 2026 年 12 月 7–12 日，「fill out this online application by 4pm on October 29, 2026」；2026 年新设的 R3 抽签猎（早期前装枪、青少年日、枪猎季第一周，各 25 人或没写名额）9 月 21 日起报。\n- **中部区枪猎首日抽签**：「The opening day of deer firearms season (November 28, 2026) is reserved by lottery on the following properties: Avondale WMA, Hanover Watershed CWMA, Hugg-Thomas WMA, Maring CWMA, Sawmill CWMA, Spiegel CWMA, Woodbrook CWMA, Stoney Demonstration Forest, Seneca Creek SP Shaeffer Farm Tract」；「Lottery Due Date: October 23, 2026 @ 11:30am Drawing Date: October 26, 2026」；每人 1 份，最多 3 人一组；要免费公共狩猎许可。\n- **公共猎地水禽点抽签**（南区和 Gunpowder Falls / North Point）：每个鸭季分段的开幕日按抽签分点，「Only one application may be submitted per individual」，抽中按第 1、第 2 志愿给点，每个点最多 4 人；2026 年第一段 9 月 11 日截止。\n- **环颈雉导师猎**（Mentored Hunt Program）：给青少年、学徒、第一次买整季执照和断猎多年的人，免费，2026 年 7 月 1 日–10 月 2 日报，猎日 11 月 21–22 日。\n- **近海猎棚点**（Offshore Blind Site）：「Beginning July 15, 2026 and ending on July 28, 2026 at 11:59 pm」免费报名排队抽签，「Hunters must be Maryland residents」——**只限马里兰居民**，每个点 $20。",
+    "rows": [
+      {
+        "speciesZh": "黑熊主抽签（1 区：Allegany、Frederick、Garrett、Washington）",
+        "speciesIds": [
+          "black-bear"
+        ],
+        "choices": "每人每年 1 次，**$15** 不退（或 $15 只买积分）；不用先有狩猎执照，中签后要（非居民 $160）；2027 年按 2026 年推算 7 月 15 日–8 月 31 日报名、9 月 3 日抽",
+        "firstRoundZh": "随机抽，**每个积分多一次机会**（机会 = 积分 + 1），没有优先轮",
+        "splitZh": "2026 年 950 张，4,819 人报名（9 月抽签新闻写 4,820；2025 年 4,410 人，2024 年 4,507 人）；每张许可 = 持证人 + 最多 2 名副持证人一队打 1 头",
+        "nonresidentZh": "**能报，同池同价，没有印上限**；2024–2026 年每年约 10% 的许可给了非居民",
+        "resetZh": "没中 +1 分；2026 年起不报名也不丢分；中签（任一个抽签）或放弃许可清零；当副持证人不清零"
+      },
+      {
+        "speciesZh": "黑熊次抽签（2 区：只限 Frederick、Washington）",
+        "speciesIds": [
+          "black-bear"
+        ],
+        "choices": "主抽签没中的人报名时选择加入，不另收费",
+        "firstRoundZh": "主抽签之后抽，**积分照样算**（机会 = 积分 + 1）",
+        "splitZh": "2025、2026 年各 100 张；报 2 区的人数 DNR 没公布，本站不给 2 区中签率",
+        "nonresidentZh": "和主抽签一样，能报、没有上限",
+        "resetZh": "中了清零（「drawn for either lottery」）"
+      },
+      {
+        "speciesZh": "SERC 管理鹿猎（Anne Arundel County，5 个猎日）",
+        "speciesIds": [
+          "whitetail-deer"
+        ],
+        "choices": "免费，每人 1 份，最多 3 人一组；2026 年 10 月 2 日截止、10 月 9 日抽；2027 年 10 月 2 日（按 2026 年推算）",
+        "firstRoundZh": "纯随机抽签",
+        "splitZh": "DNR 没印名额和报名人数；要射击资格卡、16 岁以上、必须参加踩点日",
+        "nonresidentZh": "没写居住限制（但射击资格卡要在马里兰的射击俱乐部考）",
+        "resetZh": "没有积分"
+      },
+      {
+        "speciesZh": "Anne Arundel County 县公园管理鹿猎",
+        "speciesIds": [
+          "whitetail-deer"
+        ],
+        "choices": "县 Recreation and Parks 部门报名，另收费；日期 DNR 没印",
+        "firstRoundZh": "抽签定猎人和猎日",
+        "splitZh": "最多 140 名猎人；要背景审查、面谈、射击资格卡",
+        "nonresidentZh": "**只限马里兰居民**（或驻马里兰的现役军人）",
+        "resetZh": "没有积分"
+      },
+      {
+        "speciesZh": "Seneca Creek State Park 和 Wye Island NRMA 管理鹿猎（含 R3 抽签猎）",
+        "speciesIds": [
+          "whitetail-deer"
+        ],
+        "choices": "免费，网上报；Wye Island 一般猎人枪猎季抽签 2026 年 10 月 29 日下午 4 点截止，2027 年 10 月 29 日（按 2026 年推算）；Seneca Creek 日期 DNR 没印",
+        "firstRoundZh": "纯随机抽签；R3 场次「reserve the right to prioritize」新手和断猎的人",
+        "splitZh": "Seneca Creek 最多 30 人；Wye Island 一般抽签是枪猎季第二周（2026 年 12 月 7–12 日），R3 场次各 25 人或没写名额",
+        "nonresidentZh": "没写居住限制",
+        "resetZh": "没有积分"
+      },
+      {
+        "speciesZh": "中部区枪猎首日抽签（Avondale、Hugg-Thomas、Stoney 等 9 块公共猎地）",
+        "speciesIds": [
+          "whitetail-deer"
+        ],
+        "choices": "免费，每人 1 份，最多 3 人一组；2026 年 10 月 23 日上午 11:30 截止、10 月 26 日抽；2027 年 10 月 23 日（按 2026 年推算）",
+        "firstRoundZh": "纯随机抽签，只通知中签的人",
+        "splitZh": "只管枪猎季第一天（2026 年 11 月 28 日）；剩下的名额和其他日子照常电话预约",
+        "nonresidentZh": "没写居住限制：有马里兰狩猎执照和免费公共狩猎许可就能报",
+        "resetZh": "没有积分"
+      },
+      {
+        "speciesZh": "公共猎地水禽点抽签（南区 WMA、Gunpowder Falls / North Point）",
+        "speciesIds": [
+          "ducks",
+          "geese"
+        ],
+        "choices": "免费，每个鸭季分段的开幕日各抽一次，每人 1 份、填第 1 / 第 2 志愿；2026 年第一段 9 月 11 日截止，2027 年 9 月 11 日（按 2026 年推算）",
+        "firstRoundZh": "纯随机抽签，抽中按志愿顺序给点",
+        "splitZh": "每个点最多 4 人；剩下的点打猎前 4 天起电话预约；DNR 不公布报名人数",
+        "nonresidentZh": "没写居住限制：「regardless of age or residency」都要免费公共狩猎许可和预约",
+        "resetZh": "没有积分"
+      },
+      {
+        "speciesZh": "近海猎棚点排队抽签（Offshore Blind Site）",
+        "speciesIds": [
+          "ducks",
+          "sea-ducks",
+          "geese"
+        ],
+        "choices": "免费报名排队，每人 1 次、选 1 个县；2026 年 7 月 15–28 日，2027 年 7 月 28 日截止（按 2026 年推算）；之后每个点 $20",
+        "firstRoundZh": "随机抽签排预约顺序，按顺序网上会面登记，每次最多 2 个点",
+        "splitZh": "开头几天按抽签顺序，之后先到先得（8 月中旬起预约）",
+        "nonresidentZh": "**只限马里兰居民**：「Hunters must be Maryland residents」",
+        "resetZh": "没有积分"
+      },
+      {
+        "speciesZh": "放养环颈雉导师猎（Mentored Hunt Program）",
+        "speciesIds": [
+          "ring-necked-pheasant"
+        ],
+        "choices": "免费；2026 年 7 月 1 日–10 月 2 日报名，2027 年（按 2026 年推算）",
+        "firstRoundZh": "纯随机抽签",
+        "splitZh": "4 块 WMA，2026 年 11 月 21–22 日；只给青少年、学徒、第一次买整季执照的人和断猎的人",
+        "nonresidentZh": "没写居住限制",
+        "resetZh": "没有积分"
+      }
+    ],
+    "keyPointsZh": [
+      "**黑熊是唯一用积分的抽签**：积分线性加权（积分 + 1 次机会），没有优先轮；2026 年起断报不清零，中签或放弃许可清零。",
+      "**非居民能报黑熊**，和居民同池、同价 $15，DNR 没有印上限；近三年每年约 10% 的许可给了非居民。报名不用执照，中签后要 $160 的狩猎执照。",
+      "**一张熊许可 = 一队**：持证人最多带 2 名副持证人，每队 1 头；2026 年 4,819 人抢 950 张（1 区）+ 100 张（2 区次抽签）。",
+      "**鹿、野火鸡、水禽、小型猎物不用抽签**：买执照和印花就能打；只有少数管理鹿猎和公共猎地的开幕日、水禽点是免费的纯随机抽签。",
+      "**现在（2026 年 12 月）能做的**：12 月 19 日–1 月 2 日前装枪季、1 月 3–31 日弓猎、Region B 1 月 8–10 日枪猎、2 月 1–3 日原始武器日；鸭雁到 1 月 30 日；熊抽签按 2026 年推算 2027 年 7 月 15 日开始报名。"
+    ]
+  },
+  "deadlines": [
+    {
+      "id": "md-2026-region-a-antlerless-muzzleloader-open",
+      "titleZh": "Region A 前装枪季开始可以打无角鹿（12 月 26 日–1 月 2 日）",
+      "date": "2026-12-26",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "前装枪季全州 12 月 19 日–2027 年 1 月 2 日（要前装枪印花，非居民 $25）；Region A（Allegany、Garrett、Washington 西部）的无角鹿从 12 月 26 日起才能打，每天 1 头、全年各季合计 2 头。",
+      "url": "https://www.eregulations.com/maryland/hunting/deer-seasons-bag-limits"
+    },
+    {
+      "id": "md-2027-muzzleloader-close",
+      "titleZh": "前装枪季结束；1 月 3 日起弓猎季再开",
+      "date": "2027-01-02",
+      "speciesIds": [
+        "whitetail-deer",
+        "sika-deer"
+      ],
+      "noteZh": "12 月 19 日–1 月 2 日这段前装枪季的最后一天；弓猎 1 月 3–7 日、1 月 8–10 日（只限 Region A）、1 月 11–31 日（要弓猎印花，非居民 $25）。",
+      "url": "https://www.eregulations.com/maryland/hunting/deer-seasons-bag-limits"
+    },
+    {
+      "id": "md-2027-region-b-firearms-late",
+      "titleZh": "Region B 1 月枪猎季（1 月 8–10 日）；Region A 同期只开弓猎",
+      "date": "2027-01-08",
+      "speciesIds": [
+        "whitetail-deer",
+        "sika-deer",
+        "ducks"
+      ],
+      "noteZh": "Region B 白尾鹿和梅花鹿枪猎 1 月 8 日–1 月 10 日（周日只在部分县，见周日狩猎规定）；Region A 这三天是弓猎。斑背潜鸭 / 小斑背潜鸭 1 月 8–30 日每天可打 2 只。",
+      "url": "https://www.eregulations.com/maryland/hunting/deer-seasons-bag-limits"
+    },
+    {
+      "id": "md-2027-dove-close",
+      "titleZh": "哀鸽第三段结束",
+      "date": "2027-01-09",
+      "speciesIds": [
+        "mourning-dove"
+      ],
+      "noteZh": "12 月 19 日–1 月 9 日，每天 15 只、持有 45 只；周日不准打候鸟。",
+      "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-seasons-limits"
+    },
+    {
+      "id": "md-2027-woodcock-late-open",
+      "titleZh": "小丘鹬第二段开始（1 月 11–27 日）",
+      "date": "2027-01-11",
+      "speciesIds": [
+        "american-woodcock"
+      ],
+      "noteZh": "每天 3 只、持有 9 只；要州候鸟印花（$15）和 HIP。",
+      "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-seasons-limits"
+    },
+    {
+      "id": "md-2027-quail-close",
+      "titleZh": "山齿鹑季结束",
+      "date": "2027-01-15",
+      "speciesIds": [
+        "bobwhite-quail"
+      ],
+      "noteZh": "11 月 7 日–1 月 15 日，每天 6 只；Allegany、Garrett 和萨斯奎汉纳河以东的 DNR 土地不开。",
+      "url": "https://www.eregulations.com/maryland/hunting/small-game-seasons-limits"
+    },
+    {
+      "id": "md-2027-winter-turkey",
+      "titleZh": "冬季火鸡季（1 月 21–23 日，全州）",
+      "date": "2027-01-21",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "公母都可以，和 2026 年秋季合计 1 只；只准霰弹枪（#4 或更小的弹丸）、十字弓、弓和发射箭的气枪。不用火鸡印花，有狩猎执照就行（3 天执照不包括野火鸡）。",
+      "url": "https://www.eregulations.com/maryland/hunting/turkey-seasons-limits"
+    },
+    {
+      "id": "md-2027-woodcock-close",
+      "titleZh": "小丘鹬季结束",
+      "date": "2027-01-27",
+      "speciesIds": [
+        "american-woodcock"
+      ],
+      "noteZh": "第二段 1 月 11–27 日的最后一天。",
+      "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-seasons-limits"
+    },
+    {
+      "id": "md-2027-snipe-close",
+      "titleZh": "威氏沙锥季结束",
+      "date": "2027-01-28",
+      "speciesIds": [
+        "wilsons-snipe"
+      ],
+      "noteZh": "9 月 26 日–1 月 28 日，每天 8 只；要无毒弹。",
+      "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-seasons-limits"
+    },
+    {
+      "id": "md-2027-duck-close",
+      "titleZh": "野鸭、黑鸭、海鸭、美洲骨顶、黑雁和 AP 区加拿大雁季结束",
+      "date": "2027-01-30",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "american-coot",
+        "geese",
+        "brant"
+      ],
+      "noteZh": "东西两个鸭区第三段都是 12 月 15 日–1 月 30 日；黑雁 12 月 28 日–1 月 30 日（每天 1 只）；Atlantic Population 区加拿大雁每天 2 只到 1 月 30 日。南部晚季留鸟雁区 2 月 1 日–3 月 10 日再开（每天 5 只），西部晚季留鸟雁区连续开到 3 月 10 日。",
+      "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-seasons-limits"
+    },
+    {
+      "id": "md-2027-archery-close",
+      "titleZh": "鹿弓猎季结束",
+      "date": "2027-01-31",
+      "speciesIds": [
+        "whitetail-deer",
+        "sika-deer"
+      ],
+      "noteZh": "2026-27 弓猎的最后一天；2 月 1–3 日还有原始武器日（只准长弓、反曲弓和燧发 / 侧锤前装枪）。",
+      "url": "https://www.eregulations.com/maryland/hunting/deer-seasons-bag-limits"
+    },
+    {
+      "id": "md-2027-primitive-deer-days",
+      "titleZh": "原始武器猎鹿日（2 月 1–3 日）；渔貂和长尾鼬季结束",
+      "date": "2027-02-01",
+      "speciesIds": [
+        "whitetail-deer",
+        "sika-deer",
+        "fisher",
+        "weasel",
+        "geese"
+      ],
+      "noteZh": "只准长弓、反曲弓、燧发枪和侧锤击发前装枪（不准瞄准镜、复合弓、十字弓），所有猎鹿的人都要穿荧光色衣服；用弓要弓猎印花、用前装枪要前装枪印花。Region A 可以多打 1 头无角鹿。渔貂和长尾鼬 10 月 31 日–2 月 1 日（合计每季 4 只）到这天；南部晚季留鸟雁区最后一段 2 月 1 日–3 月 10 日开始。",
+      "url": "https://www.eregulations.com/maryland/hunting/deer-seasons-bag-limits"
+    },
+    {
+      "id": "md-2027-youth-veteran-waterfowl",
+      "titleZh": "青少年、退伍军人和现役军人水禽日；浅色雁全州段结束",
+      "date": "2027-02-06",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "american-coot",
+        "geese",
+        "brant",
+        "snow-goose"
+      ],
+      "noteZh": "只限 16 岁以下（要 21 岁以上、不持枪的持照成人陪同）、退伍军人和现役军人；鸭 6 只、黑雁 1 只、加拿大雁 2 只（AP 区）或 5 只（留鸟雁区）、美洲骨顶 15 只、浅色雁 25 只。浅色雁全州段 11 月 30 日–2 月 6 日到这天，2 月 8 日起只在东部区。",
+      "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-seasons-limits"
+    },
+    {
+      "id": "md-2027-light-goose-eastern-open",
+      "titleZh": "浅色雁东部区最后一段（2 月 8 日–3 月 10 日，可用电子哨和不限弹仓）",
+      "date": "2027-02-08",
+      "speciesIds": [
+        "snow-goose"
+      ],
+      "noteZh": "每天 25 只、不限持有；这段可以用能装 3 发以上的霰弹枪和浅色雁电子哨，射猎时间到日落后半小时；海鸭区不包括在内。2026-27 没有浅色雁保护令季。",
+      "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-seasons-limits"
+    },
+    {
+      "id": "md-2027-trapping-west-close",
+      "titleZh": "西部狐、郊狼诱捕季和西部县美洲水貂 / 麝鼠诱捕结束",
+      "date": "2027-02-15",
+      "speciesIds": [
+        "red-fox",
+        "gray-fox",
+        "coyote",
+        "mink",
+        "muskrat"
+      ],
+      "noteZh": "狐（狩猎和诱捕）10 月 31 日–2 月 15 日：Allegany、Anne Arundel、Baltimore、Calvert、Carroll、Frederick、Garrett、Harford、Howard、Montgomery、Prince George’s、St. Mary’s、Washington；切萨皮克湾和萨斯奎汉纳河以西的郊狼诱捕到 2 月 15 日；美洲水貂 / 麝鼠在 Allegany、Carroll、Frederick、Garrett、Howard、Washington 到 2 月 15 日。郊狼狩猎全年。",
+      "url": "https://www.eregulations.com/maryland/hunting/furbearer-seasons-limits"
+    },
+    {
+      "id": "md-2027-small-game-close",
+      "titleZh": "棉尾兔、树松鼠、环颈雉季结束；东部狐、郊狼季结束",
+      "date": "2027-02-28",
+      "speciesIds": [
+        "cottontail-rabbit",
+        "tree-squirrel",
+        "ring-necked-pheasant",
+        "red-fox",
+        "gray-fox",
+        "coyote"
+      ],
+      "noteZh": "棉尾兔（每天 4 只）、灰松鼠 / 红松鼠 / 东部狐松鼠（每天 6 只）、环颈雉（每天 2 只，公母都可以）到 2 月 28 日；Caroline、Cecil、Kent、Queen Anne’s、Somerset、Talbot、Wicomico、Worcester 的狐和湾东的郊狼诱捕也到这天。",
+      "url": "https://www.eregulations.com/maryland/hunting/small-game-seasons-limits"
+    },
+    {
+      "id": "md-2027-goose-close",
+      "titleZh": "晚季留鸟加拿大雁和浅色雁季结束",
+      "date": "2027-03-10",
+      "speciesIds": [
+        "geese",
+        "snow-goose"
+      ],
+      "noteZh": "南部和西部晚季留鸟雁区（每天 5 只）、浅色雁东部区（每天 25 只）都到 3 月 10 日；周日不准打候鸟。",
+      "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-seasons-limits"
+    },
+    {
+      "id": "md-2027-furbearer-crow-close",
+      "titleZh": "短嘴鸦、浣熊、北美负鼠、臭鼬季和多数诱捕季结束",
+      "date": "2027-03-15",
+      "speciesIds": [
+        "american-crow",
+        "raccoon",
+        "opossum",
+        "skunk",
+        "beaver",
+        "mink",
+        "muskrat",
+        "river-otter"
+      ],
+      "noteZh": "短嘴鸦 8 月 15 日–3 月 15 日（只在周三到周六，不限量）；浣熊、北美负鼠狩猎 10 月 15 日–3 月 15 日（昼夜）；臭鼬狩猎和浣熊 / 臭鼬 / 北美负鼠诱捕、北美河狸、北美水獭、多数县的美洲水貂和麝鼠诱捕都到 3 月 15 日。Charles、Dorchester 的狐全年开放，郊狼全年可以打。",
+      "url": "https://www.eregulations.com/maryland/hunting/furbearer-seasons-limits"
+    },
+    {
+      "id": "md-2027-spring-turkey-reservations-open",
+      "titleZh": "公共猎地春季火鸡预约开始（南区，周一）",
+      "date": "2027-04-05",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "免费公共狩猎许可计划：Myrtle Grove（南区）2027 年 4 月 5 日–5 月 17 日每周一上午 8 点–12 点电话预约，Gwynnbrook（中部 / 东部区）4 月 12–19 日（周一）；要先有免费公共狩猎许可。",
+      "url": "https://dnr.maryland.gov/wildlife/Documents/Free-Public-Hunting-Permit-Program.pdf"
+    },
+    {
+      "id": "md-2027-junior-turkey",
+      "titleZh": "青少年火鸡日（4 月 17 日全州；4 月 18 日周日部分县）",
+      "date": "2027-04-17",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "16 岁以下，要 21 岁以上、持正式马里兰执照、不持枪的成人陪同；每天 1 只有须火鸡，计入春季限额。",
+      "url": "https://www.eregulations.com/maryland/hunting/turkey-seasons-limits"
+    },
+    {
+      "id": "md-2027-spring-turkey-open",
+      "titleZh": "春季火鸡季开始（4 月 19 日–5 月 24 日）",
+      "date": "2027-04-19",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "只限有须火鸡，每天 1 只、全季 2 只；5 月 10 日前日出前半小时到中午，5 月 11 日起到日落；周日只在部分县开。不用火鸡印花，非居民 $160 狩猎执照就行。",
+      "url": "https://www.eregulations.com/maryland/hunting/turkey-seasons-limits"
+    },
+    {
+      "id": "md-2027-spring-turkey-close",
+      "titleZh": "春季火鸡季结束",
+      "date": "2027-05-24",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "最后一天；5 月 11 日起可以打到日落。",
+      "url": "https://www.eregulations.com/maryland/hunting/turkey-seasons-limits"
+    },
+    {
+      "id": "md-2027-mentored-pheasant-open",
+      "titleZh": "放养环颈雉导师猎抽签开始报名（按 2026 年推算）",
+      "date": "2027-07-01",
+      "speciesIds": [
+        "ring-necked-pheasant"
+      ],
+      "noteZh": "2026 年 7 月 1 日–10 月 2 日报名，11 月 21–22 日在 4 块 WMA 猎；免费，只给青少年、学徒、第一次买整季执照和断猎的人。DNR 还没公布 2027 年的日期。",
+      "url": "https://dnr.maryland.gov/wildlife/Pages/hunt_trap/Mentored-Hunt-Program.aspx"
+    },
+    {
+      "id": "md-2027-bear-draw-open",
+      "titleZh": "2027 黑熊抽签开始报名（按 2026 年推算）",
+      "date": "2027-07-15",
+      "speciesIds": [
+        "black-bear"
+      ],
+      "noteZh": "2026 年「open to receive applications July 15 through August 31」；DNR 还没公布 2027 年的日期。$15 不退，每人 1 次；居民和非居民同池；积分线性加权（积分 + 1 次机会）。",
+      "url": "https://news.maryland.gov/dnr/2026/07/15/maryland-black-bear-hunt-lottery-applications-open-for-2026-season/"
+    },
+    {
+      "id": "md-2027-offshore-blind-permit-deadline",
+      "titleZh": "近海猎棚点排队抽签截止，只限马里兰居民（按 2026 年推算）",
+      "date": "2027-07-28",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "geese"
+      ],
+      "noteZh": "2026 年「Beginning July 15, 2026 and ending on July 28, 2026 at 11:59 pm」在 MD Outdoors 免费报名，按抽签顺序网上会面登记猎棚点（$20 / 个）；「Hunters must be Maryland residents」。DNR 还没公布 2027 年的日期。",
+      "url": "https://dnr.maryland.gov/wildlife/Pages/Licenses/Offshore-Blind-Site-Licensing-Information.aspx"
+    },
+    {
+      "id": "md-2027-license-year-end",
+      "titleZh": "2026-27 执照到期（8 月 1 日起新执照年度）",
+      "date": "2027-07-31",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey",
+        "black-bear",
+        "ducks",
+        "geese"
+      ],
+      "noteZh": "「A hunting license year is August 1 through the next July 31」——狩猎执照、印花和许可都到这天；熊季（10 月）用 2027-28 年度的执照。",
+      "url": "https://www.eregulations.com/maryland/hunting/licenses-stamps-permits"
+    },
+    {
+      "id": "md-2027-bear-draw-deadline",
+      "titleZh": "2027 黑熊抽签报名截止（按 2026 年推算）",
+      "date": "2027-08-31",
+      "speciesIds": [
+        "black-bear"
+      ],
+      "noteZh": "2026 年截止日是 8 月 31 日；DNR 还没公布 2027 年的日期。主抽签（1 区四个县）没中的人可以选加入 2 区（Frederick、Washington）次抽签；不想今年打可以花 $15 只买 1 个积分。",
+      "url": "https://news.maryland.gov/dnr/2026/07/15/maryland-black-bear-hunt-lottery-applications-open-for-2026-season/"
+    },
+    {
+      "id": "md-2027-bear-draw-results",
+      "titleZh": "2027 黑熊抽签结果（按 2026 年推算）",
+      "date": "2027-09-03",
+      "speciesIds": [
+        "black-bear"
+      ],
+      "noteZh": "2026 年「The random lottery drawing will be held on September 3, 2026」，当天下班前公布中签名单，再发邮件或信；本站按 2026 年推算，DNR 还没公布 2027 年的日期。",
+      "url": "https://news.maryland.gov/dnr/2026/07/15/maryland-black-bear-hunt-lottery-applications-open-for-2026-season/"
+    },
+    {
+      "id": "md-2027-waterfowl-lottery-permit-deadline",
+      "titleZh": "公共猎地水禽点抽签（第一段开幕日）截止（按 2026 年推算）",
+      "date": "2027-09-11",
+      "speciesIds": [
+        "ducks",
+        "geese"
+      ],
+      "noteZh": "2026 年南区和 Gunpowder Falls / North Point 的第一段开幕日水禽点 9 月 11 日截止、9 月 14 日抽；第二段 10 月 9 日截止，第三段 11 月 13 日截止。免费，每人 1 份，每个点最多 4 人。DNR 还没公布 2027 年的日期。",
+      "url": "https://dnr.maryland.gov/wildlife/Documents/Free-Public-Hunting-Waterfowl-Packet.pdf"
+    },
+    {
+      "id": "md-2027-serc-permit-deadline",
+      "titleZh": "SERC 管理鹿猎和环颈雉导师猎报名截止（按 2026 年推算）",
+      "date": "2027-10-02",
+      "speciesIds": [
+        "whitetail-deer",
+        "ring-necked-pheasant"
+      ],
+      "noteZh": "2026 年 SERC「Application Deadline – October 2, 2026」、10 月 9 日抽，最多 3 人一组，要射击资格卡；导师猎 2026 年也是 10 月 2 日截止。DNR 还没公布 2027 年的日期。",
+      "url": "https://dnr.maryland.gov/wildlife/Pages/publiclands/wmasouthern.aspx"
+    },
+    {
+      "id": "md-2027-opening-day-lottery-permit-deadline",
+      "titleZh": "中部区枪猎首日抽签截止（按 2026 年推算）",
+      "date": "2027-10-23",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "2026 年「Lottery Due Date: October 23, 2026 @ 11:30am Drawing Date: October 26, 2026」，管 Avondale、Hugg-Thomas、Stoney Demonstration Forest 等 9 块地的枪猎季第一天；每人 1 份，最多 3 人一组。DNR 还没公布 2027 年的日期。",
+      "url": "https://dnr.maryland.gov/wildlife/Documents/Free-Public-Hunting-Permit-Program.pdf"
+    },
+    {
+      "id": "md-2027-wye-island-permit-deadline",
+      "titleZh": "Wye Island NRMA 枪猎季鹿猎抽签截止（按 2026 年推算）",
+      "date": "2027-10-29",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "2026 年一般猎人枪猎季抽签「by 4pm on October 29, 2026」截止，猎期 12 月 7–12 日；R3 抽签猎 9 月 21 日起报、10 月 4 日 / 15 日 / 28 日截止。DNR 还没公布 2027 年的日期。",
+      "url": "https://dnr.maryland.gov/publiclands/Pages/eastern/WyeIsland/Hunting.aspx"
+    }
+  ],
+  "rules": [
+    {
+      "id": "md-nonresident-licenses",
+      "titleZh": "非居民执照：狩猎执照 $160 打底，按物种加印花",
+      "essential": true,
+      "summaryZh": "非居民狩猎执照（16–64 岁）$160 是基础，枪猎季打鹿、野火鸡和小型猎物只要这一张；弓猎季、前装枪季打鹿各加 $25 印花，梅花鹿加 $200 梅花鹿印花，加赠带角鹿 $25；候鸟加州候鸟印花 $15（水禽再加联邦印花 $25 / $29）；毛皮动物加 $5 毛皮许可；熊只能抽签（$15）。只打几天水禽或小型猎物可以买 3 天执照 $65（不包括鹿、熊、野火鸡）。",
+      "bodyZh": "- **非居民价格**（2026–2027 手册第 8–13 页）：狩猎执照 $160（16–64 岁）、青少年 $80（16 岁以下，要家长书面同意）、老年 $65（65 岁那一年起）、学徒 $40（17 岁以上一生一次）；3 天水禽和小型猎物 $65；诱捕 $50（另要狩猎执照和毛皮许可）。印花：弓猎 $25、前装枪 $25、加赠带角鹿 $25、**梅花鹿 $200**。居民和非居民同价：州候鸟印花 $15、毛皮许可 $5（团体 $50）、熊抽签 $15、雪雁保护令季许可 $5（2026-27 没有这个季）、免费公共狩猎许可 $0。\n- **整季执照**：「A Full Season Hunting License allows a person to hunt all legal game birds and mammals that are in season. There are additional stamps or permits required for hunting deer, migratory game birds, furbearers and bear」——马里兰**没有鹿标签和火鸡印花**：枪猎季的鹿和所有火鸡季只要狩猎执照；每头鹿、每只火鸡都要按规定登记。\n- **3 天执照**：「allows nonresidents of Maryland to hunt all legal game in season except deer, bear and turkey for three consecutive legal hunting days」；打候鸟加州候鸟印花，水禽加联邦印花，毛皮动物加毛皮许可；「The Hunter Education and Safety Requirement does not apply to hunting only wild waterfowl with this license」。\n- **学徒执照**：非居民也能买，但要「a mentor who is a Maryland resident at least 18 years old who possesses a valid Maryland non-apprentice hunting license」直接看着，上过完整猎人教育课的学徒才能单独打。\n- **联邦印花**：「available at National Wildlife Refuges, U.S. Post Offices, and through the Federal Duck Stamp online store for $25. From MD Outdoors OR any Licensing and Registration Service Center OR a Sport License agent - $29」。\n- **在马里兰上大学的非居民**：凭在读证明在 DNR 执照服务中心按居民价买狩猎执照。\n- **买执照**：MD Outdoors 网站或 app、执照代理点、DNR 执照服务中心（本站不链接购买系统）；要先有免费的 DNRid。\n- **居民**（对照）：狩猎执照 $35、青少年 $15、老年 $5、学徒 $15；弓猎 / 前装枪印花各 $6、加赠带角鹿 $10、梅花鹿 $10。",
+      "url": "https://www.eregulations.com/maryland/hunting/licenses-stamps-permits"
+    },
+    {
+      "id": "md-license-year",
+      "titleZh": "执照年度 8 月 1 日–7 月 31 日；要 DNRid，打猎时带执照和带照片的证件",
+      "essential": true,
+      "summaryZh": "马里兰的狩猎执照、印花和许可都按 8 月 1 日–次年 7 月 31 日（2026-27 到 2027 年 7 月 31 日）；整季执照从购买日起有效到下一个 7 月 31 日。买执照和登记猎物都要 DNRid；打猎时带纸本或电子执照和带照片的证件。",
+      "bodyZh": "- 「Full Season Hunting Licenses are valid from the day they are issued through the next July 31. A hunting license year is August 1 through the next July 31」——2027 年春季火鸡用 2026-27 的执照；2027 年 10 月的熊季要 2027-28 的执照。\n- 「a hunting license holder is required to have a printed paper copy or electronic copy of their hunting license in their possession while hunting」；「A hunter must carry personal photo identification (such as a driver’s license) or a secondary form of positive identification while hunting」。\n- **DNRid**：登记鹿和火鸡、报熊抽签、领免费公共狩猎许可都用它；DNRid 印在执照上，在 MD Outdoors、执照服务中心或代理点免费办。\n- 2026-27 还在卖：狩猎执照、印花和许可全年都能买；熊抽签只在 7–8 月报名。",
+      "url": "https://www.eregulations.com/maryland/hunting/licenses-stamps-permits"
+    },
+    {
+      "id": "md-bear-lottery",
+      "titleZh": "黑熊：只能抽签，$15、积分线性加权、非居民同池",
+      "summaryZh": "黑熊许可只从每年 7–8 月的抽签来：$15 不退、每人 1 次；每个积分多一次机会；居民和非居民同一个池，DNR 没印非居民上限（近年约 10%）。中签的人最多带 2 名副持证人，每队 1 头；熊季 2026 年是 10 月 26–31 日，只在 Allegany、Frederick、Garrett、Washington。",
+      "bodyZh": "- **谁能报**：有 DNRid、符合猎人教育要求的人都能报，居民和非居民一样：「Each applicant must pay a $15 nonrefundable application fee and may only enter once」；「Applicants must comply with the Hunter Education and Safety Requirement」。报名不用先买狩猎执照，**中签后打熊要狩猎执照**（非居民 $160；3 天水禽和小型猎物执照不包括熊）。在 MD Outdoors 或任何执照代理点报（本站不链接）。\n- **积分**：「Applicants of the bear permit lottery receive one preference point for each year that they enter the drawing but are not selected. Each preference point represents one chance in the next lottery drawing the applicant enters」——**5 分 = 6 次机会**，不是平方加权，也没有优先轮。不想今年打也可以花 $15 只买 1 个积分（「Hunters may elect to purchase a preference point in lieu of entering the lottery in a given year」）。DNR 没印积分上限。\n- **2026 年新规：断报不清零**：「Hunters will no longer lose accumulated preference points if they fail to enter the lottery drawing or purchase a preference point in a given year」（以前「Skipping a year forfeited all preference points」）。\n- **清零**：「Upon being selected in the permit lottery, the hunter’s preference point count resets to zero. This includes applicants that choose to give up their Bear Hunting Permit」；2026 年新闻：「If a hunter’s DNRid number is drawn for either lottery, preference points will default to zero」。当副持证人的人积分保留（「Applicants will retain their preference points if they participate in the bear hunt as a subpermittee」）。\n- **两个区**（2025 年起）：主抽签 1 区 = Allegany、Frederick、Garrett、Washington 四县，2026 年 **950 张**；「Hunters not selected in the primary lottery also may choose to enter a secondary lottery for a permit to hunt only in Frederick and Washington counties. If a hunter opts into the secondary lottery, their preference points will be applied」——2 区次抽签 **100 张**。DNR 不公布报 2 区的人数。\n- **非居民**：没有单独的池、价格和上限（2026-27 指南和 DNR 页面都没印）。DNR 结果新闻只给许可去向：2024 年「58% … Western Maryland residents, 32% to all other Maryland residents, and 10% to non-residents」，2025、2026 年 52% / 38% / 10%。\n- **组队**：不能组队报名；中签的人（permittee）「may designate up to two sub-permittees who will be allowed to participate in every aspect of the hunt」，「each hunting party may harvest one bear under the permit」——每队 1 头、每人每季 1 头。副持证人可以不跟持证人一起打（「Sub-permittees may hunt black bears regardless of whether the permittee is actively hunting」）；副持证人的资格 DNR 没细写，打猎的人都要狩猎执照和荧光色衣服。\n- **时间**：2026 年「open to receive applications July 15 through August 31」，「The random lottery drawing will be held on September 3, 2026」，当天公布中签的 DNRid（本站不收录），9 月 17 日前没收到通知要联系 DNR。2027 年 DNR 还没公布，本站按 2026 年推算 7 月 15 日–8 月 31 日报名、9 月 3 日抽。熊季 2026 年是 10 月 26–31 日（6 天）。\n- **公布的数字**（全州合计）：报名 2024 年 4,507 人、2025 年 4,410 人、2026 年 4,819 人（11 月 2 日猎获新闻；9 月 3 日抽签新闻写 4,820）；许可 950（2024）、950 + 100（2025、2026）。1 区平均中签率 ≈ 950 ÷ 报名人数（2026 年约 20%），但每个人的机会按积分不同；2004–2023 年的许可、申请、猎获和队伍成功率见 DNR 的熊季回顾表。\n- **熊季规则**：射猎时间日出前半小时到日落后半小时；不准用诱饵、气味引诱剂和电子哨（诱饵要在猎熊前至少 10 天清走；人和熊都离别的物种的诱饵 150 码以上不算）；不准用狗和无人机打熊（只能用来找受伤或死的熊，追踪前打电话给 Natural Resources Police (410) 260-8888）；所有猎熊的人和帮手都要穿荧光色衣服；不准卖熊的任何部位。\n- **登记**：移动前挂上自制的野外标签（姓名、DNRid、日期、时间、县），**24 小时内送到官方熊检查站**，换成持有标签；头和皮要连在一起。\n- 2026 年猎获 89 头（Garrett 61、Washington 10、Allegany 9、Frederick 9；DNR 2026 年 11 月 2 日新闻，那篇写「4,819 hunters applied for a permit」，本站用这个数；9 月 3 日抽签新闻写 4,820）。",
+      "url": "https://www.eregulations.com/maryland/hunting/black-bear-hunting"
+    },
+    {
+      "id": "md-managed-hunts",
+      "titleZh": "管理鹿猎和其他抽签：免费、纯随机；部分只限居民",
+      "summaryZh": "SERC、Seneca Creek、Wye Island 管理鹿猎、中部区枪猎首日、公共猎地水禽点和环颈雉导师猎都是免费的纯随机抽签，没有积分，DNR 不公布报名人数；SERC 和 Anne Arundel County 要马里兰射击资格卡；Anne Arundel County 管理鹿猎和近海猎棚点只限马里兰居民。",
+      "bodyZh": "- **SERC 管理鹿猎**（Smithsonian Environmental Research Center，Anne Arundel County）：「Hunters will be chosen by lottery. Only one application allowed per hunter. Group applications of up to three hunters will be accepted」；要马里兰射击资格卡（Shooter Qualification Card，当个执照年度有效）、16 岁以上；2026-27 年 10 月 2 日截止、10 月 9 日抽，猎日 11 月 28 日、12 月 12 日、12 月 19 日、2027 年 1 月 9 日、1 月 23 日，10 月 31 日 / 11 月 1 日必须去踩点。没写居住限制。\n- **Anne Arundel County 管理鹿猎**（县 Recreation and Parks 办）：「limit of 140 hunters」，「Hunters and hunting dates will be chosen by lottery」，要背景审查和面谈、射击资格卡，「MD residency or active duty military with proof of station in MD is required」——**只限马里兰居民**（或驻马里兰的现役军人），另收费。\n- **Seneca Creek State Park 管理鹿猎**（Montgomery County）：「limit of 30 hunters」，在 DNR 中部区 WMA 页报；日期、截止 DNR 没印。2026 年还有一场 R3（新手 / 回归猎人优先）抽签猎（12 月 11 日，11 月 16 日截止）。\n- **Wye Island NRMA**（Queen Anne’s County）：一般猎人枪猎季抽签 2026 年 12 月 7–12 日，「fill out this online application by 4pm on October 29, 2026」；2026 年新设的 R3 抽签猎（早期前装枪、青少年日、枪猎季第一周，各 25 人或没写名额）9 月 21 日起报。\n- **中部区枪猎首日抽签**：「The opening day of deer firearms season (November 28, 2026) is reserved by lottery on the following properties: Avondale WMA, Hanover Watershed CWMA, Hugg-Thomas WMA, Maring CWMA, Sawmill CWMA, Spiegel CWMA, Woodbrook CWMA, Stoney Demonstration Forest, Seneca Creek SP Shaeffer Farm Tract」；「Lottery Due Date: October 23, 2026 @ 11:30am Drawing Date: October 26, 2026」；每人 1 份，最多 3 人一组；要免费公共狩猎许可。\n- **公共猎地水禽点抽签**（南区和 Gunpowder Falls / North Point）：每个鸭季分段的开幕日按抽签分点，「Only one application may be submitted per individual」，抽中按第 1、第 2 志愿给点，每个点最多 4 人；2026 年第一段 9 月 11 日截止。\n- **环颈雉导师猎**（Mentored Hunt Program）：给青少年、学徒、第一次买整季执照和断猎多年的人，免费，2026 年 7 月 1 日–10 月 2 日报，猎日 11 月 21–22 日。\n- **近海猎棚点**（Offshore Blind Site）：「Beginning July 15, 2026 and ending on July 28, 2026 at 11:59 pm」免费报名排队抽签，「Hunters must be Maryland residents」——**只限马里兰居民**，每个点 $20。\n- **射击资格卡**（Shooter Qualification Card）：在马里兰的射击俱乐部按 DNR 标准考核，「enables a qualified hunter to be eligible for many of the managed deer hunts held across Maryland」，当个执照年度有效，考核一般收费。\n- **南区公共猎地诱捕**：「Trapping privileges in the Southern Region are issued by lottery」，日期 DNR 没印。\n- 手册的公共猎地表只列 DNR 管的土地；县、联邦和市属的可猎土地（「other county, federal, municipal and state properties that allow hunting」）按各自管理单位的规定和许可。",
+      "url": "https://www.eregulations.com/maryland/hunting/managed-deer-hunting-programs"
+    },
+    {
+      "id": "md-hunter-education",
+      "titleZh": "猎人教育：第一次买执照要证书，承认其他各州的证书",
+      "essential": true,
+      "summaryZh": "第一次在马里兰买狩猎执照要出示猎人教育证书（1977 年 7 月 1 日前有过执照的除外）；「Maryland accepts hunter education certifications from all other U.S. States」。只用 3 天执照打野生水禽的非居民不用证书；学徒执照不用证书但要导师。诱捕要另上诱捕课。",
+      "bodyZh": "- 法律要求：「Presentation of a Certificate of Competency in Firearms and Hunting Safety (required of all first time hunters)」，或证明 1977 年 7 月 1 日前持过执照 / 在私有地合法免执照打过猎，或「you are purchasing a nonresident 3-day license and will only hunt waterfowl」。\n- **外州证书**：「Maryland accepts hunter education certifications from all other U.S. States. If you possess a hunter education certificate/card issued by another state, it will be accepted in Maryland」——加州等外州的猎人教育证书都可以。\n- 马里兰的课：传统课堂（13 岁以下必须选这个，免费）或 13 岁以上的网上课 + 一天必修的 Field Day Workshop；考 50 题、80 分及格，还要实弹射击。\n- **诱捕课**：「Trapper Education training which is required to attempt to trap any furbearer in the State of Maryland under authority of a Furbearer Permit」。\n- 熊抽签和管理鹿猎都要求「comply with the Hunter Education and Safety Requirement」。",
+      "url": "https://dnr.maryland.gov/wildlife/Pages/hunter_education.aspx"
+    },
+    {
+      "id": "md-fluorescent",
+      "titleZh": "荧光橙或荧光粉：多数季节都要穿，弓猎季打鹿和打鸟类例外",
+      "essential": true,
+      "summaryZh": "除了例外，所有打猎和陪猎的人都要穿荧光橙或荧光粉：纯色帽子，或前后合计 ≥ 250 平方英寸的背心 / 外套，或腰以上 ≥ 50% 荧光色的迷彩外衣；四面封顶、离地 4 英尺以下的地面掩体要在 25 英尺内挂 250 平方英寸。例外：鹿弓猎季（枪猎、前装枪、青少年日、原始武器日和西部四县熊季期间除外）、鹰猎、打水禽、鸽、小丘鹬、威氏沙锥、秧鸡、短嘴鸦、毛皮动物和野火鸡。",
+      "bodyZh": "- 「a daylight fluorescent color outer garment or hat must be worn by all people who hunt any wildlife or accompany, aid or assist a hunter in a field, marsh, wooded area or on the water」。三种合格方式：「a cap of solid daylight fluorescent orange or daylight fluorescent pink color」；「a vest or jacket containing back and front panels of at least 250 square inches」；「an outer garment of camouflage daylight fluorescent orange or daylight fluorescent pink worn above the waist which contains at least 50 percent daylight fluorescent color」。\n- **地面掩体**：四面有顶、离地 4 英尺以下的掩体，在掩体上或 25 英尺内挂一顶纯色荧光帽或 ≥ 250 平方英寸（约 16 × 16 英寸）的荧光布。\n- **弓猎的人也要穿**：青少年猎鹿日、鹿枪猎季、前装枪季和原始武器日；Allegany、Frederick、Garrett、Washington 的熊季期间（2026 年 10 月 26–31 日）。土地主和家人在自家地上也要穿。\n- **不用穿**：其他时间的鹿弓猎季；鹰猎；「a person who hunts or accompanies, aids or assists another person hunting the following species: brant, coot, crow, dove, ducks, furbearing mammals, geese, rails, snipe, wild turkey」。所有猎熊的人和帮手都要穿；打土拨鼠要穿。秋季火鸡 DNR 建议穿。",
+      "url": "https://www.eregulations.com/maryland/hunting/hunting-regulations"
+    },
+    {
+      "id": "md-checking",
+      "titleZh": "鹿和火鸡：自制野外标签、24 小时内网上 / 电话 / app 登记",
+      "essential": true,
+      "summaryZh": "打到鹿或火鸡后，在原地填自制的野外标签（日期、县、姓名 + DNRid）挂在鹿头或火鸡腿上，或者当场登记；24 小时内通过 MD Outdoors、电话 (888) 800-0121 或 app 登记，拿到确认号前不准去头、剥皮或分割。熊 24 小时内送检查站；灰狐 2026 年起 48 小时内登记。",
+      "bodyZh": "- 「All hunters, including those who may hunt without a license, must complete the tagging and checking procedure for each deer and turkey taken」；2026 年起手册不再附野外标签，「Hunters make their own tag with harvest date, county of kill, and hunter name plus DNRid number」。\n- 「Within 24 hours of recovering a deer or turkey harvest」登记；登记时报实际用的器械和猎获地的土地代码（私有地按地图、公共土地按代码表）；每头鹿 / 每只火鸡一个确认号，要记在 Big Game Harvest Record 或手机上。\n- 「A hunter may not remove the head or hide or any part from any deer (except internal organs), or cut the meat into parts, until the deer has been registered and the confirmation number received」。\n- **黑熊**：移动前挂野外标签，「The bear must be taken to an official bear checking station within 24 hours」。\n- **毛皮动物**：灰狐（2026 年新规）48 小时内登记；渔貂、北美水獭的毛皮要按规定挂标签；毛皮运出州要运输标签。",
+      "url": "https://www.eregulations.com/maryland/hunting/deer-turkey-tagging-checking"
+    },
+    {
+      "id": "md-cwd",
+      "titleZh": "CWD 管理区（7 个县）运出限制；外州鹿尸体进口限制",
+      "essential": true,
+      "summaryZh": "慢性消耗病（CWD）管理区 = Allegany、Baltimore、Carroll、Frederick、Howard（2026 年新加）、Montgomery、Washington 七个县：整只鹿或鹿的部位不能运出管理区，只能带去骨肉、四分体、洗净的皮、清理过的头骨片和鹿角、做好的标本，或直接送到批准的屠宰 / 标本店。从外州 CWD 地区运整只尸体进马里兰也受限制。",
+      "bodyZh": "- 「Due to the detection of this disease in Allegany, Baltimore, Carroll, Frederick, Howard, Montgomery and Washington counties … The changes outlined below apply only to the Chronic Wasting Disease Management Area … on private and public land」；「Whole deer carcasses or deer parts cannot be transported out of the disease management area except for」：去骨肉、不带脊椎和头的四分体、洗净的皮、清理过的头骨片和鹿角、做好的标本，或「transported directly to approved meat processors or taxidermists」。\n- **从外州进口**：马里兰「restrict[s] the importation of whole carcasses and certain carcass parts of deer, moose and elk harvested from states or areas in states that have chronic wasting disease」，可以带的部位同上；目的地在管理区内或送批准的加工店除外，过境 24 小时内不停留也可以。\n- 外州测出阳性：「must report the test results to the Maryland Department of Natural Resources within 24 hours … (301) 842-0332」。\n- **运出马里兰**：「Because Maryland is considered a chronic wasting disease positive state」，把鹿带回自己的州要按目的地州的进口规定（「The surrounding states of Delaware, Pennsylvania, Virginia and West Virginia each have specific regulations」），出发前查清楚。",
+      "url": "https://www.eregulations.com/maryland/hunting/chronic-wasting-disease"
+    },
+    {
+      "id": "md-sunday",
+      "titleZh": "周日狩猎：按县、按土地，多数只开部分周日；候鸟周日永远不开",
+      "essential": true,
+      "summaryZh": "马里兰的周日狩猎按县、按物种、按土地分别规定：鹿、野火鸡、小型猎物和毛皮动物只在部分县的部分周日（很多只到上午 10:30、只限私有地）；Baltimore County、Howard、Prince George’s 一个周日都不准打鹿；所有候鸟（鸭、雁、鸽等）周日都不准打。",
+      "bodyZh": "- **候鸟永远不准周日打**（「No Sundays are open to hunt migratory birds」）：野鸭、雁、黑雁、美洲骨顶、哀鸽、小丘鹬、威氏沙锥、秧鸡都一样。鹰猎、无枪追狐、持证猎场（Regulated Shooting Area）打放养鸟可以在周日。\n- **鹿**（2026-27 共 22 个周日：弓猎 16 个、枪猎 4 个含 11 月 15 日青少年日、前装枪 2 个；只限下表的土地，「只到 10:30」= 日出前半小时到上午 10:30）——**Baltimore、Howard、Prince George’s 县一个周日都不开**：\n  - **Allegany**（私有地和指定公共土地）：弓猎 16/16 个；枪猎 3/4 个（含 11 月 15 日青少年日）；前装枪 2/2 个\n  - **Anne Arundel**（只限私有地）：弓猎 1/16 个；枪猎 2/4 个（含 11 月 15 日青少年日）\n  - **Baltimore City**（只限私有地）：弓猎 16/16 个\n  - **Calvert**（只限私有地）：弓猎 15/16 个（10 个只到上午 10:30）；枪猎 4/4 个（含 11 月 15 日青少年日）；前装枪 2/2 个（2 个只到上午 10:30）\n  - **Caroline**（只限私有地）：弓猎 15/16 个（10 个只到上午 10:30）；枪猎 4/4 个（含 11 月 15 日青少年日）；前装枪 2/2 个（2 个只到上午 10:30）\n  - **Carroll**（只限私有地）：弓猎 9/16 个；枪猎 4/4 个（含 11 月 15 日青少年日）；前装枪 2/2 个\n  - **Cecil**（私有地和指定公共土地）：弓猎 15/16 个；枪猎 4/4 个（含 11 月 15 日青少年日）；前装枪 2/2 个\n  - **Charles**（只限私有地）：弓猎 15/16 个（10 个只到上午 10:30）；枪猎 4/4 个（含 11 月 15 日青少年日）；前装枪 2/2 个（2 个只到上午 10:30）\n  - **Dorchester**（只限私有地）：弓猎 15/16 个（6 个只到上午 10:30）；枪猎 4/4 个（含 11 月 15 日青少年日）；前装枪 2/2 个\n  - **Frederick**（只限私有地）：弓猎 9/16 个；枪猎 4/4 个（含 11 月 15 日青少年日）；前装枪 2/2 个\n  - **Garrett**（私有地和指定公共土地）：弓猎 16/16 个；枪猎 3/4 个（含 11 月 15 日青少年日）；前装枪 2/2 个\n  - **Harford**（只限私有地）：弓猎 5/16 个；枪猎 4/4 个（含 11 月 15 日青少年日）\n  - **Kent**（只限私有地）：弓猎 15/16 个；枪猎 4/4 个（含 11 月 15 日青少年日，2 个是 10:30 前和下午 3 点后）；前装枪 2/2 个\n  - **Montgomery**（只限私有地）：弓猎 15/16 个（14 个只到上午 10:30）；枪猎 4/4 个（含 11 月 15 日青少年日，2 个只到上午 10:30）；前装枪 2/2 个（2 个只到上午 10:30）\n  - **Queen Anne’s**（只限私有地）：弓猎 15/16 个（10 个只到上午 10:30）；枪猎 4/4 个（含 11 月 15 日青少年日）；前装枪 2/2 个（2 个只到上午 10:30）\n  - **St. Mary’s**（私有地和指定公共土地）：弓猎 15/16 个；枪猎 4/4 个（含 11 月 15 日青少年日）；前装枪 2/2 个\n  - **Somerset**（私有地和租给狩猎俱乐部的公共土地）：弓猎 15/16 个（10 个只到上午 10:30）；枪猎 4/4 个（含 11 月 15 日青少年日）；前装枪 2/2 个（2 个只到上午 10:30）\n  - **Talbot**（只限私有地）：弓猎 15/16 个（10 个只到上午 10:30）；枪猎 4/4 个（含 11 月 15 日青少年日，2 个是 10:30 前和下午 3 点后）；前装枪 2/2 个（2 个只到上午 10:30）\n  - **Washington（Region A）**（私有地和指定公共土地）：弓猎 16/16 个；枪猎 3/4 个（含 11 月 15 日青少年日）；前装枪 2/2 个\n  - **Washington（Region B）**（只限私有地）：弓猎 15/16 个；枪猎 4/4 个（含 11 月 15 日青少年日）；前装枪 2/2 个\n  - **Wicomico**（私有地和指定公共土地）：弓猎 15/16 个（10 个私有地全天、公共土地只到 10:30 或另加下午 3 点后）；枪猎 4/4 个（含 11 月 15 日青少年日，2 个私有地全天、公共土地只到 10:30 或另加下午 3 点后）；前装枪 2/2 个（2 个私有地全天、公共土地只到 10:30 或另加下午 3 点后）\n  - **Worcester**（私有地和指定公共土地）：弓猎 15/16 个（10 个只到上午 10:30）；枪猎 4/4 个（含 11 月 15 日青少年日）；前装枪 2/2 个（2 个只到上午 10:30）\n- **野火鸡**（2027 年 4 月 18 日青少年日和春季每个周日；秋季在开季的县）：Calvert、Caroline、Carroll、Charles、Kent、Queen Anne’s 只限私有地、正常时间；Allegany、Cecil、Dorchester、Garrett、St. Mary’s、Washington 私有地和指定公共土地、正常时间；Talbot 私有地到 10:30；Somerset 私有地和狩猎俱乐部租的公共土地到 10:30；Wicomico 私有地正常时间、公共土地到 10:30；Worcester 到 10:30。\n- **小型猎物**（棉尾兔、树松鼠、山齿鹑、披肩榛鸡、环颈雉）：Allegany、Cecil、Garrett、St. Mary’s、Washington 正常时间；Calvert、Caroline、Charles、Dorchester、Queen Anne’s、Talbot 私有地到 10:30；Somerset、Wicomico、Worcester 见手册表格。**毛皮动物**（郊狼、渔貂、狐、北美负鼠、浣熊、臭鼬）同小型猎物（Talbot 除外）。土拨鼠任何一天都能打，包括周日。\n- 2026 年改动：Baltimore City 开 16 个弓猎周日（私有地）；Kent、Talbot 的 12 月 6 日和 1 月 10 日枪猎周日改成 10:30 前和下午 3 点到日落；Wicomico 私有地周日改成正常时间。\n- 「Designated public lands」= 手册列出的那几块 DNR 公共土地，其他公共土地周日不开；去之前查各县表格的脚注。",
+      "url": "https://www.eregulations.com/maryland/hunting/sunday-deer-hunting"
+    },
+    {
+      "id": "md-public-lands",
+      "titleZh": "公共猎地：很多要免费许可和电话预约；不准诱饵、永久树台、钉树",
+      "summaryZh": "中部、南部、东部区的很多 WMA、州立公园和合作管理区要免费公共狩猎许可，很多还要电话预约（最早提前 8 天，水禽点 4 天；每次电话 2 个、每天 1 个）；州有土地上不准放诱饵、不准永久树台和掩体、2026 年起不准钉穿树皮；诱捕要书面许可。",
+      "bodyZh": "- **免费公共狩猎许可**（Free Public Hunting Permit）：先买执照，再在 MD Outdoors 网上领，或去 Gwynnbrook / Myrtle Grove 办公室、邮寄；非居民有执照就能领。\n- **预约**：南区打 Myrtle Grove 301-743-5161，中部和东部区打 Gwynnbrook 410-356-9272（2026 年 8 月 17 日–2027 年 2 月中旬工作日上午）；「Hunters may call a maximum of 8 calendar days prior to the day of the hunt, except for designated waterfowl sites, which may be reserved a maximum of 4 days in advance」；「A hunter may make 2 reservations per phone call and may only hold one reservation per day」；不去要提前一个工作日取消。可以带一个不打猎的同伴。违规停许可 4 / 8 / 16 周。春季火鸡另有预约日（2027 年 4 月起每周一）。\n- **州有土地规则**：「It is unlawful to construct or use permanent blinds or tree stands on state-owned or controlled properties」，临时树台每天拿走；「Hunters may not pierce the bark of a tree on state lands for any reason, including to install tree stands or cameras」（2026 年新）；「It is illegal to place bait for hunting on state lands」；「It is unlawful to trap on state lands without written permission from the controlling agency」。\n- Chesapeake Forest Lands：离有人住的房子或营地 150 码内、离外边界 150 英尺内不准打。Caroline、Dorchester、Somerset、Wicomico、Worcester 的 WMA 11 月 15 日–3 月 15 日只有持诱捕许可的人能打 / 抓毛皮动物。\n- 2026 年新开 Maxwell Hall NRMA、Swanson Creek WMA（70 英亩，鹿只准弓猎）、Smallwood 州立公园 Newburg 水禽点；Stemmers Run 暂停开放。各地块的开放物种、周日、预约要求见手册公共猎地表。",
+      "url": "https://www.eregulations.com/maryland/hunting/public-hunting-lands"
+    },
+    {
+      "id": "md-deer",
+      "titleZh": "鹿：两个管理区、带角鹿每年 2 头（加赠印花第 3 头）、诱饵在私有地合法",
+      "summaryZh": "Region A（Allegany、Garrett、Washington 西部）和 Region B（其他地方）季节和无角鹿限额不同；带角白尾鹿全州每年 2 头（每个武器季最多 1 头），Region B 可用加赠带角鹿印花打第 3 头；只有 1 头可以不满一边 3 个叉；私有地可以用诱饵打鹿（州有土地不行）；狗和无人机只能用来找受伤的鹿。",
+      "bodyZh": "- **带角鹿**：「2 total for all seasons combined / No more than 1 in any weapon season」，第 3 头「may be taken only in Region B as a bonus antlered deer」；每天最多 1 头带角鹿；Region A 每年最多 2 头带角鹿、同一季最多 1 头。\n- **角叉限制**：「Hunters may harvest one antlered white-tailed deer within the yearly bag limit that does not meet the requirement of having at least three points on one antler. Any additional antlered white-tailed deer … must have at least three points on one antler」；16 岁以下不受限制。\n- **无角鹿**：Region A 全年各季合计 2 头、每天 1 头（原始武器日可多 1 头）；Region B 弓猎 15 头（Anne Arundel、Baltimore、Howard、Montgomery、Prince George’s 郊区管理区不限）、前装枪 10 头、枪猎 10 头。\n- **梅花鹿**：要梅花鹿印花，各季「3 deer, no more than 1 antlered」，和白尾鹿限额分开，不能用加赠印花；黇鹿可以按白尾鹿打。\n- **器械**：枪猎季全县可以用霰弹枪、直壁弹步枪和手枪、前装枪、气枪和弓；瓶颈弹步枪只在指定县和地区；小于 .30 口径的步枪要 ≥ 1,200 英尺磅（2026 年 .30 及以上不再有下限）；手枪枪管 ≥ 6 英寸、≥ 700 英尺磅；前装枪 ≥ .40 口径、60 格令黑火药；十字弓拉力 ≥ 75 磅（原始武器日不准）。弓猎季不准带枪，Region A 21 岁以上可以带手枪防熊。\n- **诱饵**：「It is legal to bait deer except on state-owned or state-controlled properties」。\n- **追踪**：「Dogs and drones cannot be used to hunt deer. However, they may be used to find dead, wounded or injured deer」，追踪前打电话给 Natural Resources Police (800) 628-9944。\n- 枪猎季第一天（2026 年 11 月 28 日）只准打鹿（和郊狼）。",
+      "url": "https://www.eregulations.com/maryland/hunting/general-deer-hunting-rules"
+    },
+    {
+      "id": "md-migratory",
+      "titleZh": "候鸟：州候鸟印花 + HIP、无毒弹、3 发弹仓、周日不开；海鸭区保留",
+      "summaryZh": "打任何候鸟都要马里兰候鸟印花（$15，印在执照上，含免费 HIP）；野鸭、雁、黑雁、美洲骨顶 16 岁以上还要联邦印花；打水禽、秧鸡、威氏沙锥要无毒弹；霰弹枪最多装 3 发（9 月留鸟雁和 2 月 8 日起浅色雁东部区除外）；周日不准打；丑鸭、天鹅、水鸡没有猎季。",
+      "bodyZh": "- 「A Harvest Information Program Certification is required of all hunters to hunt all migratory game birds. The certification is free and issued with the Maryland Migratory Game Bird Stamp」；打猎时带着执照上印的印花确认。\n- 「Nontoxic shot (as determined by the United States Fish & Wildlife Service) must be used when hunting brant, coots, ducks, geese, rails and snipe」；哀鸽和小丘鹬可以用铅弹（公共猎地另有规定的除外）。\n- 霰弹枪「cannot hold more than three shells in the magazine and chamber combined」，例外是 9 月留鸟加拿大雁季和浅色雁东部区 2027 年 2 月 8 日–3 月 10 日那一段（可以用电子哨）。\n- **诱饵**：撒过饵的地方清走后 10 天内都算有饵；不准用活鸟当诱子。\n- 「There is no open season for gallinules, harlequin ducks, moorhens or swans」。\n- **海鸭**：联邦框架取消了特别海鸭季，「The Maryland Department of Natural Resources has retained the Sea Duck Zone in its entirety and sea ducks can be harvested within that zone, or anywhere else in Maryland, as part of the 6 duck daily bag limit during the regular duck season」；海鸭区和近海水禽区不重叠的地方只准打海鸭。\n- **近海猎棚**：在马里兰公共水域设固定猎棚或猎棚点要 $20 的执照，**只限马里兰居民**，开头按抽签排队。\n- 2026-27 **没有浅色雁保护令季**；浅色雁常规季可以用马里兰执照或特拉华居民执照。",
+      "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-hunting"
+    },
+    {
+      "id": "md-general",
+      "titleZh": "一般规定：私有地都要书面许可、150 码安全距离、无人机新规",
+      "summaryZh": "所有县的私有地都要地主书面许可；离有人住的房子或营地 150 码内不准打（弓猎在 Anne Arundel 100 码，西部和部分县 50 码）；学校 300 码内不准开枪；2026 年起无人机只能用来找受伤或死的猎物，无人机侦察过的地方 24 小时内不准打。",
+      "bodyZh": "- 「Written permission is required from the property owner to hunt or trap on private property in all counties」；蓝色油漆标记等于禁止入内的牌子。\n- **安全距离**：「It is illegal to hunt, shoot or trap wildlife within 150 yards of any building or camp occupied by human beings without permission of the owner or occupant. For archery hunters this distance is 100 yards in Anne Arundel County and 50 yards in Allegany, Baltimore City, Calvert, Carroll, Cecil, Frederick, Garrett, Harford, Montgomery, St. Mary’s, Washington, Wicomico and Worcester counties」；学校上课或有人时 300 码内不准开枪。\n- **无人机**（2026 年新）：「drones may not be used to hunt, trap, or pursue wildlife. A drone may only help recover a wounded or dead animal … You may not hunt a property within 24 hours of scouting it by drone」，搜寻前后都要打电话给 Natural Resources Police (800) 628-9944。\n- 枪猎季第一天只准打鹿和郊狼；不准在车里或从车上用灯照野生动物（Baltimore City、Montgomery、Prince George’s 晚 9 点前只观察拍照可以）；不准喝酒打猎。\n- 郊狼、狐、北美负鼠、浣熊在开季时可以步行夜猎。",
+      "url": "https://www.eregulations.com/maryland/hunting/hunting-regulations"
+    },
+    {
+      "id": "md-furbearers",
+      "titleZh": "毛皮动物：$5 毛皮许可、非居民诱捕另要 $50 执照；短尾猫禁猎",
+      "summaryZh": "狩猎、追逐或诱捕任何毛皮动物都要毛皮许可（$5）；非居民诱捕 = 狩猎执照 $160 + 诱捕执照 $50 + 毛皮许可 $5，还要上诱捕课。郊狼全年昼夜可以打；狐、浣熊、北美负鼠、臭鼬、渔貂按县或按湾东 / 湾西分季；短尾猫禁猎；土拨鼠不用执照和许可，全年都能打（含周日），但要穿荧光色。",
+      "bodyZh": "- 「Furbearers include: beaver, bobcat, coyote, fisher, gray fox, long-tailed weasel, mink, muskrat, opossum, raccoon, red fox, river otter and skunk」；「A Furbearer Permit is required to hunt, chase or trap any furbearer」。\n- 「Bobcat may not be taken in Maryland」；海狸鼠（nutria）已被清除。\n- **只准诱捕**：北美河狸、长尾鼬、美洲水貂、麝鼠、北美水獭（北美水獭 Allegany、Garrett 要交整只剥皮的尸体）。\n- **狐**：Charles、Dorchester 全年；湾东八县 11 月 14 日–2 月 28 日；其他县 10 月 31 日–2 月 15 日；不限量。2026 年起打到灰狐 48 小时内登记。\n- **浣熊和北美负鼠**：10 月 15 日–3 月 15 日可以用枪、弓、气枪和狗昼夜打，不限量；8 月 1 日–10 月 14 日、3 月 16 日–7 月 31 日只准追逐不准杀。\n- 不准打扰在洞里的动物；WMA 上 11 月 15 日–3 月 15 日东岸五县只有持诱捕许可的人能打毛皮动物；在 DNR 土地夜猎毛皮动物要免费许可。",
+      "url": "https://www.eregulations.com/maryland/hunting/furbearer-hunting-trapping"
+    },
+    {
+      "id": "md-reptiles",
+      "titleZh": "牛蛙和拟鳄龟：DNR 的爬行和两栖动物规定",
+      "summaryZh": "美洲牛蛙每天可以从野外抓 10 只当食物（DNR 圈养爬行 / 两栖动物许可页）；拟鳄龟在非潮汐水域不准用钩、延绳、网、陷阱、弓、叉等抓，所有水域不准动拟鳄龟的巢和蛋。拟鳄龟的数量和尺寸限制在 COMAR 里，本站读不到原文、没有收录。",
+      "bodyZh": "- **美洲牛蛙**：「up to 10 American bullfrogs may be taken from the wild per day for personal use as food」；牛蛙在 List A：不用许可最多持有 4 只成体和 25 个卵或蝌蚪；繁殖、出售要许可。\n- **拟鳄龟**：马里兰钓鱼手册（2026）：在非潮汐水域「For a person to catch snapping turtles from nontidal waters of the state by hook and line, trotline, bow and arrow, net, seine, trap, fish pot, or other fishing rig, spear, gig or iron or any device capable of piercing any part of the turtle」属违法；弓、叉、射鱼枪「May not be used to … snapping turtles」；「To disturb, take, destroy or possess the nest or eggs of a terrapin or snapping turtle」违法。DNR 爬行动物页：持有背甲 4 英寸以下的龟要许可。\n- 拟鳄龟的每人限额、最小尺寸和商业捕捞规定在 COMAR 08.02.06.01，DNR 只链接到 COMAR 官网；该网站不允许自动程序访问，所以本站没收录这些数字，去之前向 DNR 确认。",
+      "url": "https://dnr.maryland.gov/wildlife/Pages/Licenses/captive.aspx"
+    }
+  ],
+  "sources": [
+    {
+      "label": "eRegulations：Maryland Hunting Regulations 2026-27（DNR 授权发布的 2026–2027 Maryland Guide to Hunting & Trapping 网页版）",
+      "url": "https://www.eregulations.com/maryland/hunting/",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DNR：2026–2027 Maryland Guide to Hunting & Trapping（PDF，68 页，2026 年 10 月版；网页版各页内容相同）",
+      "url": "https://www.eregulations.com/assets/docs/guides/26MDHD_LR7.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "eRegulations：Hunting Licenses（执照年度、猎人教育、2026-27 各执照 / 印花 / 许可价格、免执照的人、DNRid）",
+      "url": "https://www.eregulations.com/maryland/hunting/licenses-stamps-permits",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "eRegulations：Hunting Regulations（一般规定、安全距离、无人机、私有地书面许可、州有土地、荧光色衣服）",
+      "url": "https://www.eregulations.com/maryland/hunting/hunting-regulations",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "eRegulations：Black Bear Hunting（2026 年熊季 10 月 26–31 日、抽签、积分规则、副持证人、检查）",
+      "url": "https://www.eregulations.com/maryland/hunting/black-bear-hunting",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DNR：Guide to Hunting Black Bears in Maryland（2026 熊季要点、2026 抽签结果页，2026 年 9 月 3 日更新）",
+      "url": "https://dnr.maryland.gov/huntersguide/Pages/BlackBearHunt.aspx",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DNR：An Overview of Maryland’s Black Bear Hunting Seasons 2004-2023（Table 1：每年许可、申请数、猎获、队伍成功率）",
+      "url": "https://dnr.maryland.gov/huntersguide/Pages/BearHunt_SeasonsOverview.aspx",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DNR 新闻 2026-07-15：Maryland Black Bear Hunt Lottery Applications Open for 2026 Season（7 月 15 日–8 月 31 日，积分不再过期，次抽签 100 张）",
+      "url": "https://news.maryland.gov/dnr/2026/07/15/maryland-black-bear-hunt-lottery-applications-open-for-2026-season/",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DNR 新闻 2026-09-03：Black Bear Hunt Lottery Winners Selected for 2026 Season（「A total of 4,820 hunters applied」，Zone 1 950 张、Zone 2 100 张，10% 给非居民）",
+      "url": "https://news.maryland.gov/dnr/2026/09/03/black-bear-hunt-lottery-winners-selected-for-2026-season/",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DNR 新闻 2025-07-14：Hunters Can Now Apply for the 2025 Maryland Black Bear Hunt Lottery（$15，次抽签首年）",
+      "url": "https://news.maryland.gov/dnr/2025/07/14/hunters-can-now-apply-for-the-2025-maryland-black-bear-hunt-lottery/",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DNR 新闻 2025-09-03：Maryland 2025 Black Bear Hunt Lottery Results Announced（4,410 人报名，950 + 100 张）",
+      "url": "https://news.maryland.gov/dnr/2025/09/03/maryland-2025-black-bear-hunt-lottery-results-announced/",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DNR 新闻 2024-09-04：Maryland 2024 Black Bear Hunt Lottery Results Announced（4,507 人报名，950 张）",
+      "url": "https://news.maryland.gov/dnr/2024/09/04/maryland-2024-black-bear-hunt-lottery-results-announced/",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "eRegulations：General Deer Hunting Rules（两个鹿管理区、印花、限额规则、诱饵、追踪伤鹿）",
+      "url": "https://www.eregulations.com/maryland/hunting/general-deer-hunting-rules",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "eRegulations：Deer Seasons & Bag Limits 2026–2027（白尾鹿、梅花鹿、青少年日、原始武器日、加赠带角鹿印花、角叉限制）",
+      "url": "https://www.eregulations.com/maryland/hunting/deer-seasons-bag-limits",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "eRegulations：Deer Regs for Archery, Muzzleloader, Firearms & Airguns（各季节可用器械、指定步枪县）",
+      "url": "https://www.eregulations.com/maryland/hunting/deer-regs-for-archery-muzzleloader-firearms-airguns",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "eRegulations：Sunday Deer Hunting 2026-2027（各县开放的周日、土地和时间）",
+      "url": "https://www.eregulations.com/maryland/hunting/sunday-deer-hunting",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "eRegulations：Sunday Wild Turkey Hunting 2026–2027",
+      "url": "https://www.eregulations.com/maryland/hunting/sunday-wild-turkey-hunting",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "eRegulations：Sunday Small Game Hunting 2026–2027",
+      "url": "https://www.eregulations.com/maryland/hunting/sunday-small-game-hunting",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "eRegulations：Sunday Furbearer Hunting 2026–2027",
+      "url": "https://www.eregulations.com/maryland/hunting/sunday-furbearer-hunting",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "eRegulations：Wild Turkey Hunting（火鸡一般规定、器械）",
+      "url": "https://www.eregulations.com/maryland/hunting/wild-turkey-hunting",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "eRegulations：Turkey Seasons & Limits（2026 秋季、2027 冬季、2027 青少年日和春季）",
+      "url": "https://www.eregulations.com/maryland/hunting/turkey-seasons-limits",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "eRegulations：Migratory Game Bird Hunting（候鸟印花、HIP、无毒弹、海鸭区、近海猎棚、周日禁猎）",
+      "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-hunting",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "eRegulations：Migratory Game Bird Seasons & Limits 2026–2027（鸭、雁、黑雁、哀鸽、小丘鹬、秧鸡、威氏沙锥）",
+      "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-seasons-limits",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "eRegulations：Small Game Hunting（小型猎物规定；Delmarva 狐松鼠和白靴兔禁猎）",
+      "url": "https://www.eregulations.com/maryland/hunting/small-game-hunting",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "eRegulations：Small Game Seasons & Limits 2026–2027（兔、松鼠、山齿鹑、披肩榛鸡、环颈雉、短嘴鸦）",
+      "url": "https://www.eregulations.com/maryland/hunting/small-game-seasons-limits",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "eRegulations：Furbearer Hunting & Trapping（毛皮许可、非居民诱捕执照、短尾猫禁猎、灰狐登记、土拨鼠）",
+      "url": "https://www.eregulations.com/maryland/hunting/furbearer-hunting-trapping",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "eRegulations：Furbearer Seasons & Limits 2026–2027",
+      "url": "https://www.eregulations.com/maryland/hunting/furbearer-seasons-limits",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "eRegulations：Deer & Turkey Tagging & Checking（野外标签、24 小时内登记、公共 / 私有土地代码）",
+      "url": "https://www.eregulations.com/maryland/hunting/deer-turkey-tagging-checking",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "eRegulations：Chronic Wasting Disease（2026 年 CWD 管理区加入 Howard 县、尸体运输和进口规定）",
+      "url": "https://www.eregulations.com/maryland/hunting/chronic-wasting-disease",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "eRegulations：Public Hunting Lands（DNR 公共猎地清单和图例：免费许可、预约、周日）",
+      "url": "https://www.eregulations.com/maryland/hunting/public-hunting-lands",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "eRegulations：Managed Deer Hunting Programs（Shooter Qualification、SERC、Anne Arundel County、Seneca Creek）",
+      "url": "https://www.eregulations.com/maryland/hunting/managed-deer-hunting-programs",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DNR：Shooter Qualification Program（管理鹿猎用的射击资格卡）",
+      "url": "https://dnr.maryland.gov/huntersguide/Pages/shootqual.aspx",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DNR：Southern Region Wildlife Management Areas（SERC 管理鹿猎 2026-2027 日期、南区水禽和诱捕抽签）",
+      "url": "https://dnr.maryland.gov/wildlife/Pages/publiclands/wmasouthern.aspx",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DNR：Central Region Wildlife Management Areas（Gunpowder Falls / North Point 水禽抽签、枪猎首日抽签、Seneca Creek 管理鹿猎）",
+      "url": "https://dnr.maryland.gov/wildlife/Pages/publiclands/wmacentral.aspx",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DNR：Free Public Hunting Permit Program 2026-2027（公共猎地免费许可、预约规则、枪猎首日抽签、环颈雉导师猎；2026 年 7 月 16 日更新）",
+      "url": "https://dnr.maryland.gov/wildlife/Documents/Free-Public-Hunting-Permit-Program.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DNR：Free Public Hunting Permit - Waterfowl Hunting Guide 2026-2027（水禽点预约和抽签日期；2026 年 8 月 10 日更新）",
+      "url": "https://dnr.maryland.gov/wildlife/Documents/Free-Public-Hunting-Waterfowl-Packet.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DNR：Mentored Hunt Program（2026 年 11 月 21–22 日放养环颈雉抽签猎，7 月 1 日–10 月 2 日报名）",
+      "url": "https://dnr.maryland.gov/wildlife/Pages/hunt_trap/Mentored-Hunt-Program.aspx",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DNR：Procedures for Offshore Blind Site Licensing（2026-2027 近海猎棚点：抽签排队、只限马里兰居民）",
+      "url": "https://dnr.maryland.gov/wildlife/Pages/Licenses/Offshore-Blind-Site-Licensing-Information.aspx",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DNR：Hunter Safety Education（首次买执照要证书，承认其他各州的证书）",
+      "url": "https://dnr.maryland.gov/wildlife/Pages/hunter_education.aspx",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DNR：Maryland Hunting Seasons Calendar for 2026-2027（PDF）",
+      "url": "https://dnr.maryland.gov/huntersguide/Documents/Hunting_Seasons_Calendar.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DNR 新闻 2026-11-02：Hunters Harvest 89 Black Bears During Maryland’s 2026 Season（猎获 89 头、各县；「4,819 hunters applied for a permit」）",
+      "url": "https://news.maryland.gov/dnr/2026/11/02/hunters-harvest-89-black-bears-during-marylands-2026-season/",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DNR：Captive Reptile & Amphibian Permit/License（不用许可可以持有的数量；「up to 10 American bullfrogs may be taken from the wild per day for personal use as food」）",
+      "url": "https://dnr.maryland.gov/wildlife/Pages/Licenses/captive.aspx",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "eRegulations：Maryland Fishing Guide – Freshwater Fishing Regulations（非潮汐水域抓拟鳄龟不准用钩、网、陷阱、叉等）",
+      "url": "https://www.eregulations.com/maryland/fishing/freshwater-fishing-regulations",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "eRegulations：Maryland Fishing Guide – Saltwater Fishing Regulations（射鱼器具不准用来打拟鳄龟；不准动拟鳄龟和菱斑龟的巢和蛋）",
+      "url": "https://www.eregulations.com/maryland/fishing/saltwater-fishing-regulations",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DNR：Maryland Hunting Seasons – All Species（全部物种季节一览：「Swans - NO OPEN SEASON」「Snowshoe Hare NO OPEN SEASON」）",
+      "url": "https://dnr.maryland.gov/huntersguide/Pages/allspecies.aspx",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DNR：Seneca Creek State Park – Hunting（各猎区；Schaeffer Farm Tract 只开枪猎季；管理鹿猎）",
+      "url": "https://dnr.maryland.gov/publiclands/Pages/central/Seneca/Hunting.aspx",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DNR：Wye Island NRMA – Hunting（2026 年一般猎人枪猎季鹿猎抽签 12 月 7–12 日，10 月 29 日截止；R3 抽签猎）",
+      "url": "https://dnr.maryland.gov/publiclands/Pages/eastern/WyeIsland/Hunting.aspx",
+      "accessed": "2026-12-20"
+    },
+    {
+      "label": "DNR：Hunting and Shooting Sports Outreach（Wye Island 和 Seneca Creek 的 R3 抽签猎：名额、日期、截止）",
+      "url": "https://dnr.maryland.gov/wildlife/Pages/hunt_trap/HSS_Outreach.aspx",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "verifiedAt": "2026-12-20"
+}

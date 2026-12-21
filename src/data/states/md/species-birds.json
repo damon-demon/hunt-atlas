@@ -1,0 +1,963 @@
+[
+  {
+    "speciesId": "ducks",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "野鸭**直接买执照**：非居民狩猎执照 $160（或 3 天水禽和小型猎物执照 $65，只打水禽不用猎人教育证书）+ 州候鸟印花 $15（含 HIP）+ 联邦印花（跟马里兰执照一起买 $29，邮局 / 网上 $25）。两个鸭区（东 / 西，以 I-83、I-695、I-95、I-495 为界），三段季节到 2027 年 1 月 30 日，每天 6 只；周日不准打，要无毒弹。公共猎地的水禽点很多要免费许可和电话预约（打猎前 4 天起），各段开幕日按抽签分点；近海猎棚点只限马里兰居民。",
+    "seasonsZh": "2026–27 年（周日不开）：\n- **东区**：10 月 10–17 日、11 月 14–27 日、12 月 15 日–2027 年 1 月 30 日\n- **西区**：10 月 3–17 日、11 月 21–27 日、12 月 15 日–1 月 30 日\n- **北美黑鸭**：只在黑鸭季（东区 11 月 14–27 日、西区 11 月 21–27 日，两区 12 月 15 日–1 月 30 日）\n- **9 月小水鸭季**：9 月 17–26 日（东部县，每天 6 只）\n- **青少年、退伍军人和现役军人日**：11 月 7 日、2027 年 2 月 6 日",
+    "bagLimitZh": "- 每天 6 只，其中最多：绿头鸭 4（母 ≤ 2）、林鸳鸯 3、北美黑鸭 2、帆背潜鸭 2、针尾鸭 3、美洲潜鸭 2、斑背潜鸭 1（1 月 8–30 日 2）、海鸭 4\n- 持有限额是每天限额的 3 倍；丑鸭禁猎\n- 美洲骨顶另计每天 15 只",
+    "tagFees": [
+      {
+        "nameZh": "非居民狩猎执照（Nonresident Hunting License，16–64 岁）",
+        "nameEn": "Nonresident Hunting License (ages 16 to 64)",
+        "residentFee": 35,
+        "nonresidentFee": 160,
+        "noteZh": "**非居民 $160**（居民 Regular $35）：「A Full Season Hunting License allows a person to hunt all legal game birds and mammals that are in season. There are additional stamps or permits required for hunting deer, migratory game birds, furbearers and bear」——**枪猎季打鹿、野火鸡、小型猎物只要这张**；弓猎季 / 前装枪季打鹿加对应印花，梅花鹿加梅花鹿印花，候鸟加州候鸟印花（水禽再加联邦印花），毛皮动物加毛皮许可，熊要抽中熊许可。从购买日起有效到下一个 7 月 31 日（执照年度 8 月 1 日–7 月 31 日）。买执照要 DNRid（免费）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 3 天水禽和小型猎物执照（Nonresident 3-Day Waterfowl and Small Game）",
+        "nameEn": "Nonresident 3-Day Waterfowl and Small Game License",
+        "nonresidentFee": 65,
+        "noteZh": "**只限非居民 $65**，连续 3 个合法狩猎日：「hunt all legal game in season except deer, bear and turkey」——不能打鹿、熊、野火鸡。打候鸟另加州候鸟印花（水禽再加联邦印花），打毛皮动物加毛皮许可；**只打野生水禽的话不用猎人教育证书**。诱捕不行（非居民诱捕要正式狩猎执照 + 诱捕执照）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "马里兰候鸟印花（Maryland Migratory Game Bird Stamp，含 HIP）",
+        "nameEn": "Maryland Migratory Game Bird Stamp (with HIP certification)",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "**$15**（居民和非居民同价）：「required of all hunters to hunt all migratory game birds in Maryland」——野鸭、雁、黑雁、美洲骨顶、哀鸽、小丘鹬、威氏沙锥、秧鸡都要；现在是印在狩猎执照上的确认；买的时候回答 HIP 问题（免费），打猎时要带着。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "「required of all hunters 16 years of age or older to hunt brant, coots, ducks and geese」——16 岁以上打野鸭、雁、黑雁、美洲骨顶要它。马里兰手册印的价格：「available at National Wildlife Refuges, U.S. Post Offices, and through the Federal Duck Stamp online store for $25」；「From MD Outdoors OR any Licensing and Registration Service Center OR a Sport License agent - $29」——跟马里兰执照一起买是 **$29**。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "近海猎棚和猎棚点执照（Stationary Blind and Blind Site License）",
+        "nameEn": "Stationary Blind and Blind Site License",
+        "residentFee": 20,
+        "noteZh": "**$20 / 个点，只限马里兰居民**：在马里兰公共水域设近海水禽猎棚或猎棚点要它；「Hunters must be Maryland residents」，开放头几天按抽签排队，之后预约。非居民可以去别人登记的猎棚（须对方同意）或用公共猎地的水禽点。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "duck-zones",
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Game Bird Seasons & Limits 2026–2027（鸭、雁、黑雁、哀鸽、小丘鹬、秧鸡、威氏沙锥）",
+        "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-seasons-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Migratory Game Bird Hunting（候鸟印花、HIP、无毒弹、海鸭区、近海猎棚、周日禁猎）",
+        "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-hunting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Hunting Licenses（执照年度、猎人教育、2026-27 各执照 / 印花 / 许可价格、免执照的人、DNRid）",
+        "url": "https://www.eregulations.com/maryland/hunting/licenses-stamps-permits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DNR：Free Public Hunting Permit - Waterfowl Hunting Guide 2026-2027（水禽点预约和抽签日期；2026 年 8 月 10 日更新）",
+        "url": "https://dnr.maryland.gov/wildlife/Documents/Free-Public-Hunting-Waterfowl-Packet.pdf",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DNR：Procedures for Offshore Blind Site Licensing（2026-2027 近海猎棚点：抽签排队、只限马里兰居民）",
+        "url": "https://dnr.maryland.gov/wildlife/Pages/Licenses/Offshore-Blind-Site-Licensing-Information.aspx",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "sea-ducks",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "海番鸭、长尾鸭和绒鸭（海鸭）在常规鸭季里按 6 只鸭限额打：每天最多 4 只海鸭（海番鸭、长尾鸭、绒鸭各 ≤ 3，绒鸭母 ≤ 1）。特别海鸭季已经取消，但马里兰保留了海鸭区；海鸭区和近海水禽区不重叠的地方（Eastern Bay、Chester / Choptank / Little Choptank 河下游等）只准打海鸭。执照和印花同野鸭。",
+    "seasonsZh": "2026–27 年（周日不开）：\n- **东区**：10 月 10–17 日、11 月 14–27 日、12 月 15 日–2027 年 1 月 30 日\n- **西区**：10 月 3–17 日、11 月 21–27 日、12 月 15 日–1 月 30 日",
+    "bagLimitZh": "- 每天最多 4 只海鸭（计入 6 只鸭限额）：海番鸭、长尾鸭、绒鸭各最多 3 只，绒鸭母最多 1 只",
+    "tagFees": [
+      {
+        "nameZh": "非居民狩猎执照（Nonresident Hunting License，16–64 岁）",
+        "nameEn": "Nonresident Hunting License (ages 16 to 64)",
+        "residentFee": 35,
+        "nonresidentFee": 160,
+        "noteZh": "**非居民 $160**（居民 Regular $35）：「A Full Season Hunting License allows a person to hunt all legal game birds and mammals that are in season. There are additional stamps or permits required for hunting deer, migratory game birds, furbearers and bear」——**枪猎季打鹿、野火鸡、小型猎物只要这张**；弓猎季 / 前装枪季打鹿加对应印花，梅花鹿加梅花鹿印花，候鸟加州候鸟印花（水禽再加联邦印花），毛皮动物加毛皮许可，熊要抽中熊许可。从购买日起有效到下一个 7 月 31 日（执照年度 8 月 1 日–7 月 31 日）。买执照要 DNRid（免费）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 3 天水禽和小型猎物执照（Nonresident 3-Day Waterfowl and Small Game）",
+        "nameEn": "Nonresident 3-Day Waterfowl and Small Game License",
+        "nonresidentFee": 65,
+        "noteZh": "**只限非居民 $65**，连续 3 个合法狩猎日：「hunt all legal game in season except deer, bear and turkey」——不能打鹿、熊、野火鸡。打候鸟另加州候鸟印花（水禽再加联邦印花），打毛皮动物加毛皮许可；**只打野生水禽的话不用猎人教育证书**。诱捕不行（非居民诱捕要正式狩猎执照 + 诱捕执照）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "马里兰候鸟印花（Maryland Migratory Game Bird Stamp，含 HIP）",
+        "nameEn": "Maryland Migratory Game Bird Stamp (with HIP certification)",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "**$15**（居民和非居民同价）：「required of all hunters to hunt all migratory game birds in Maryland」——野鸭、雁、黑雁、美洲骨顶、哀鸽、小丘鹬、威氏沙锥、秧鸡都要；现在是印在狩猎执照上的确认；买的时候回答 HIP 问题（免费），打猎时要带着。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "「required of all hunters 16 years of age or older to hunt brant, coots, ducks and geese」——16 岁以上打野鸭、雁、黑雁、美洲骨顶要它。马里兰手册印的价格：「available at National Wildlife Refuges, U.S. Post Offices, and through the Federal Duck Stamp online store for $25」；「From MD Outdoors OR any Licensing and Registration Service Center OR a Sport License agent - $29」——跟马里兰执照一起买是 **$29**。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "sea-duck-zone",
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Game Bird Seasons & Limits 2026–2027（鸭、雁、黑雁、哀鸽、小丘鹬、秧鸡、威氏沙锥）",
+        "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-seasons-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Migratory Game Bird Hunting（候鸟印花、HIP、无毒弹、海鸭区、近海猎棚、周日禁猎）",
+        "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-hunting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Hunting Licenses（执照年度、猎人教育、2026-27 各执照 / 印花 / 许可价格、免执照的人、DNRid）",
+        "url": "https://www.eregulations.com/maryland/hunting/licenses-stamps-permits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "harlequin-duck",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "丑鸭在马里兰禁猎：「There is no open season for harlequin ducks」（大西洋路线联邦框架全线关闭）。",
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Game Bird Seasons & Limits 2026–2027（鸭、雁、黑雁、哀鸽、小丘鹬、秧鸡、威氏沙锥）",
+        "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-seasons-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Migratory Game Bird Hunting（候鸟印花、HIP、无毒弹、海鸭区、近海猎棚、周日禁猎）",
+        "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-hunting",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-coot",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "美洲骨顶和野鸭同季（东 / 西两区），每天 15 只、另计在鸭限额外；要州候鸟印花、联邦印花和无毒弹。",
+    "seasonsZh": "2026–27 年（周日不开）：\n- **东区**：10 月 10–17 日、11 月 14–27 日、12 月 15 日–2027 年 1 月 30 日\n- **西区**：10 月 3–17 日、11 月 21–27 日、12 月 15 日–1 月 30 日",
+    "bagLimitZh": "- 每天 15 只（不计入 6 只鸭限额）",
+    "tagFees": [
+      {
+        "nameZh": "非居民狩猎执照（Nonresident Hunting License，16–64 岁）",
+        "nameEn": "Nonresident Hunting License (ages 16 to 64)",
+        "residentFee": 35,
+        "nonresidentFee": 160,
+        "noteZh": "**非居民 $160**（居民 Regular $35）：「A Full Season Hunting License allows a person to hunt all legal game birds and mammals that are in season. There are additional stamps or permits required for hunting deer, migratory game birds, furbearers and bear」——**枪猎季打鹿、野火鸡、小型猎物只要这张**；弓猎季 / 前装枪季打鹿加对应印花，梅花鹿加梅花鹿印花，候鸟加州候鸟印花（水禽再加联邦印花），毛皮动物加毛皮许可，熊要抽中熊许可。从购买日起有效到下一个 7 月 31 日（执照年度 8 月 1 日–7 月 31 日）。买执照要 DNRid（免费）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 3 天水禽和小型猎物执照（Nonresident 3-Day Waterfowl and Small Game）",
+        "nameEn": "Nonresident 3-Day Waterfowl and Small Game License",
+        "nonresidentFee": 65,
+        "noteZh": "**只限非居民 $65**，连续 3 个合法狩猎日：「hunt all legal game in season except deer, bear and turkey」——不能打鹿、熊、野火鸡。打候鸟另加州候鸟印花（水禽再加联邦印花），打毛皮动物加毛皮许可；**只打野生水禽的话不用猎人教育证书**。诱捕不行（非居民诱捕要正式狩猎执照 + 诱捕执照）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "马里兰候鸟印花（Maryland Migratory Game Bird Stamp，含 HIP）",
+        "nameEn": "Maryland Migratory Game Bird Stamp (with HIP certification)",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "**$15**（居民和非居民同价）：「required of all hunters to hunt all migratory game birds in Maryland」——野鸭、雁、黑雁、美洲骨顶、哀鸽、小丘鹬、威氏沙锥、秧鸡都要；现在是印在狩猎执照上的确认；买的时候回答 HIP 问题（免费），打猎时要带着。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "「required of all hunters 16 years of age or older to hunt brant, coots, ducks and geese」——16 岁以上打野鸭、雁、黑雁、美洲骨顶要它。马里兰手册印的价格：「available at National Wildlife Refuges, U.S. Post Offices, and through the Federal Duck Stamp online store for $25」；「From MD Outdoors OR any Licensing and Registration Service Center OR a Sport License agent - $29」——跟马里兰执照一起买是 **$29**。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "duck-zones",
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Game Bird Seasons & Limits 2026–2027（鸭、雁、黑雁、哀鸽、小丘鹬、秧鸡、威氏沙锥）",
+        "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-seasons-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Migratory Game Bird Hunting（候鸟印花、HIP、无毒弹、海鸭区、近海猎棚、周日禁猎）",
+        "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-hunting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Hunting Licenses（执照年度、猎人教育、2026-27 各执照 / 印花 / 许可价格、免执照的人、DNRid）",
+        "url": "https://www.eregulations.com/maryland/hunting/licenses-stamps-permits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "geese",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "加拿大雁（含小加拿大雁、白额雁）**直接买执照**，同野鸭的执照和印花。按三个常规季分区：Atlantic Population 区（东部和中部大部分县）每天 2 只，11 月 24–27 日、12 月 15 日–1 月 30 日；南部晚季留鸟区（Montgomery、Prince George’s 和 Charles 西部）和西部晚季留鸟区（西部四县和 Carroll 西部）每天 5 只，季节一直到 2027 年 3 月 10 日。9 月还有留鸟雁早季（每天 8 只，可以不限弹仓）。周日不开。",
+    "seasonsZh": "2026–27 年（周日不开）：\n- **9 月留鸟雁早季**：东区 9 月 1–15 日、西区 9 月 1–25 日（每天 8 只）\n- **Atlantic Population 区**：11 月 24–27 日、12 月 15 日–2027 年 1 月 30 日（每天 2 只）\n- **南部晚季留鸟区**：11 月 21–23 日（5 只）、11 月 24–27 日和 12 月 15 日–1 月 30 日（2 只）、2 月 1 日–3 月 10 日（5 只）\n- **西部晚季留鸟区**：11 月 21–27 日、12 月 15 日–3 月 10 日（每天 5 只）",
+    "bagLimitZh": "- AP 区每天 2 只、持有 6 只；晚季留鸟区每天 5 只、持有 15 只；9 月早季每天 8 只、持有 24 只\n- 限额包括加拿大雁、小加拿大雁和白额雁",
+    "tagFees": [
+      {
+        "nameZh": "非居民狩猎执照（Nonresident Hunting License，16–64 岁）",
+        "nameEn": "Nonresident Hunting License (ages 16 to 64)",
+        "residentFee": 35,
+        "nonresidentFee": 160,
+        "noteZh": "**非居民 $160**（居民 Regular $35）：「A Full Season Hunting License allows a person to hunt all legal game birds and mammals that are in season. There are additional stamps or permits required for hunting deer, migratory game birds, furbearers and bear」——**枪猎季打鹿、野火鸡、小型猎物只要这张**；弓猎季 / 前装枪季打鹿加对应印花，梅花鹿加梅花鹿印花，候鸟加州候鸟印花（水禽再加联邦印花），毛皮动物加毛皮许可，熊要抽中熊许可。从购买日起有效到下一个 7 月 31 日（执照年度 8 月 1 日–7 月 31 日）。买执照要 DNRid（免费）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 3 天水禽和小型猎物执照（Nonresident 3-Day Waterfowl and Small Game）",
+        "nameEn": "Nonresident 3-Day Waterfowl and Small Game License",
+        "nonresidentFee": 65,
+        "noteZh": "**只限非居民 $65**，连续 3 个合法狩猎日：「hunt all legal game in season except deer, bear and turkey」——不能打鹿、熊、野火鸡。打候鸟另加州候鸟印花（水禽再加联邦印花），打毛皮动物加毛皮许可；**只打野生水禽的话不用猎人教育证书**。诱捕不行（非居民诱捕要正式狩猎执照 + 诱捕执照）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "马里兰候鸟印花（Maryland Migratory Game Bird Stamp，含 HIP）",
+        "nameEn": "Maryland Migratory Game Bird Stamp (with HIP certification)",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "**$15**（居民和非居民同价）：「required of all hunters to hunt all migratory game birds in Maryland」——野鸭、雁、黑雁、美洲骨顶、哀鸽、小丘鹬、威氏沙锥、秧鸡都要；现在是印在狩猎执照上的确认；买的时候回答 HIP 问题（免费），打猎时要带着。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "「required of all hunters 16 years of age or older to hunt brant, coots, ducks and geese」——16 岁以上打野鸭、雁、黑雁、美洲骨顶要它。马里兰手册印的价格：「available at National Wildlife Refuges, U.S. Post Offices, and through the Federal Duck Stamp online store for $25」；「From MD Outdoors OR any Licensing and Registration Service Center OR a Sport License agent - $29」——跟马里兰执照一起买是 **$29**。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "近海猎棚和猎棚点执照（Stationary Blind and Blind Site License）",
+        "nameEn": "Stationary Blind and Blind Site License",
+        "residentFee": 20,
+        "noteZh": "**$20 / 个点，只限马里兰居民**：在马里兰公共水域设近海水禽猎棚或猎棚点要它；「Hunters must be Maryland residents」，开放头几天按抽签排队，之后预约。非居民可以去别人登记的猎棚（须对方同意）或用公共猎地的水禽点。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "goose-zones",
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Game Bird Seasons & Limits 2026–2027（鸭、雁、黑雁、哀鸽、小丘鹬、秧鸡、威氏沙锥）",
+        "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-seasons-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Migratory Game Bird Hunting（候鸟印花、HIP、无毒弹、海鸭区、近海猎棚、周日禁猎）",
+        "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-hunting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Hunting Licenses（执照年度、猎人教育、2026-27 各执照 / 印花 / 许可价格、免执照的人、DNRid）",
+        "url": "https://www.eregulations.com/maryland/hunting/licenses-stamps-permits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DNR：Free Public Hunting Permit - Waterfowl Hunting Guide 2026-2027（水禽点预约和抽签日期；2026 年 8 月 10 日更新）",
+        "url": "https://dnr.maryland.gov/wildlife/Documents/Free-Public-Hunting-Waterfowl-Packet.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "snow-goose",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "浅色雁（大 / 小雪雁和细嘴雁）每天 25 只、不限持有：全州 11 月 7–27 日、11 月 30 日–2027 年 2 月 6 日，东部区 2 月 8 日–3 月 10 日（这段可以用电子哨和装 3 发以上的霰弹枪）。要马里兰执照（或特拉华居民执照）、州候鸟印花和联邦印花。**2026-27 没有浅色雁保护令季**，$5 的保护令季许可用不上。",
+    "seasonsZh": "- 全州：2026 年 11 月 7–27 日、11 月 30 日–2027 年 2 月 6 日\n- 东部区（不含海鸭区）：2027 年 2 月 8 日–3 月 10 日\n- 2026-27 没有保护令季",
+    "bagLimitZh": "- 每天 25 只（大雪雁、小雪雁、细嘴雁合计），不限持有",
+    "tagFees": [
+      {
+        "nameZh": "非居民狩猎执照（Nonresident Hunting License，16–64 岁）",
+        "nameEn": "Nonresident Hunting License (ages 16 to 64)",
+        "residentFee": 35,
+        "nonresidentFee": 160,
+        "noteZh": "**非居民 $160**（居民 Regular $35）：「A Full Season Hunting License allows a person to hunt all legal game birds and mammals that are in season. There are additional stamps or permits required for hunting deer, migratory game birds, furbearers and bear」——**枪猎季打鹿、野火鸡、小型猎物只要这张**；弓猎季 / 前装枪季打鹿加对应印花，梅花鹿加梅花鹿印花，候鸟加州候鸟印花（水禽再加联邦印花），毛皮动物加毛皮许可，熊要抽中熊许可。从购买日起有效到下一个 7 月 31 日（执照年度 8 月 1 日–7 月 31 日）。买执照要 DNRid（免费）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 3 天水禽和小型猎物执照（Nonresident 3-Day Waterfowl and Small Game）",
+        "nameEn": "Nonresident 3-Day Waterfowl and Small Game License",
+        "nonresidentFee": 65,
+        "noteZh": "**只限非居民 $65**，连续 3 个合法狩猎日：「hunt all legal game in season except deer, bear and turkey」——不能打鹿、熊、野火鸡。打候鸟另加州候鸟印花（水禽再加联邦印花），打毛皮动物加毛皮许可；**只打野生水禽的话不用猎人教育证书**。诱捕不行（非居民诱捕要正式狩猎执照 + 诱捕执照）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "马里兰候鸟印花（Maryland Migratory Game Bird Stamp，含 HIP）",
+        "nameEn": "Maryland Migratory Game Bird Stamp (with HIP certification)",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "**$15**（居民和非居民同价）：「required of all hunters to hunt all migratory game birds in Maryland」——野鸭、雁、黑雁、美洲骨顶、哀鸽、小丘鹬、威氏沙锥、秧鸡都要；现在是印在狩猎执照上的确认；买的时候回答 HIP 问题（免费），打猎时要带着。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "「required of all hunters 16 years of age or older to hunt brant, coots, ducks and geese」——16 岁以上打野鸭、雁、黑雁、美洲骨顶要它。马里兰手册印的价格：「available at National Wildlife Refuges, U.S. Post Offices, and through the Federal Duck Stamp online store for $25」；「From MD Outdoors OR any Licensing and Registration Service Center OR a Sport License agent - $29」——跟马里兰执照一起买是 **$29**。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "雪雁保护令季许可（Snow Goose Conservation Order Permit）",
+        "nameEn": "Snow Goose Conservation Order Hunting Season Permit",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "**$5**：只用于浅色雁保护令季——但「There will be no 2026-2027 Light Goose Conservation Order Season」，2026-27 用不上；常规浅色雁季不需要。",
+        "group": "other",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "light-goose-zone",
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Game Bird Seasons & Limits 2026–2027（鸭、雁、黑雁、哀鸽、小丘鹬、秧鸡、威氏沙锥）",
+        "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-seasons-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Migratory Game Bird Hunting（候鸟印花、HIP、无毒弹、海鸭区、近海猎棚、周日禁猎）",
+        "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-hunting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Hunting Licenses（执照年度、猎人教育、2026-27 各执照 / 印花 / 许可价格、免执照的人、DNRid）",
+        "url": "https://www.eregulations.com/maryland/hunting/licenses-stamps-permits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "brant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "黑雁全州 2026 年 12 月 28 日–2027 年 1 月 30 日，每天 1 只、持有 3 只；青少年 / 退伍军人日也可以打 1 只。执照和印花同野鸭，要无毒弹。",
+    "seasonsZh": "- 2026 年 12 月 28 日–2027 年 1 月 30 日（全州，周日不开）",
+    "bagLimitZh": "- 每天 1 只、持有 3 只",
+    "tagFees": [
+      {
+        "nameZh": "非居民狩猎执照（Nonresident Hunting License，16–64 岁）",
+        "nameEn": "Nonresident Hunting License (ages 16 to 64)",
+        "residentFee": 35,
+        "nonresidentFee": 160,
+        "noteZh": "**非居民 $160**（居民 Regular $35）：「A Full Season Hunting License allows a person to hunt all legal game birds and mammals that are in season. There are additional stamps or permits required for hunting deer, migratory game birds, furbearers and bear」——**枪猎季打鹿、野火鸡、小型猎物只要这张**；弓猎季 / 前装枪季打鹿加对应印花，梅花鹿加梅花鹿印花，候鸟加州候鸟印花（水禽再加联邦印花），毛皮动物加毛皮许可，熊要抽中熊许可。从购买日起有效到下一个 7 月 31 日（执照年度 8 月 1 日–7 月 31 日）。买执照要 DNRid（免费）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 3 天水禽和小型猎物执照（Nonresident 3-Day Waterfowl and Small Game）",
+        "nameEn": "Nonresident 3-Day Waterfowl and Small Game License",
+        "nonresidentFee": 65,
+        "noteZh": "**只限非居民 $65**，连续 3 个合法狩猎日：「hunt all legal game in season except deer, bear and turkey」——不能打鹿、熊、野火鸡。打候鸟另加州候鸟印花（水禽再加联邦印花），打毛皮动物加毛皮许可；**只打野生水禽的话不用猎人教育证书**。诱捕不行（非居民诱捕要正式狩猎执照 + 诱捕执照）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "马里兰候鸟印花（Maryland Migratory Game Bird Stamp，含 HIP）",
+        "nameEn": "Maryland Migratory Game Bird Stamp (with HIP certification)",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "**$15**（居民和非居民同价）：「required of all hunters to hunt all migratory game birds in Maryland」——野鸭、雁、黑雁、美洲骨顶、哀鸽、小丘鹬、威氏沙锥、秧鸡都要；现在是印在狩猎执照上的确认；买的时候回答 HIP 问题（免费），打猎时要带着。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "「required of all hunters 16 years of age or older to hunt brant, coots, ducks and geese」——16 岁以上打野鸭、雁、黑雁、美洲骨顶要它。马里兰手册印的价格：「available at National Wildlife Refuges, U.S. Post Offices, and through the Federal Duck Stamp online store for $25」；「From MD Outdoors OR any Licensing and Registration Service Center OR a Sport License agent - $29」——跟马里兰执照一起买是 **$29**。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Game Bird Seasons & Limits 2026–2027（鸭、雁、黑雁、哀鸽、小丘鹬、秧鸡、威氏沙锥）",
+        "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-seasons-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Migratory Game Bird Hunting（候鸟印花、HIP、无毒弹、海鸭区、近海猎棚、周日禁猎）",
+        "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-hunting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Hunting Licenses（执照年度、猎人教育、2026-27 各执照 / 印花 / 许可价格、免执照的人、DNRid）",
+        "url": "https://www.eregulations.com/maryland/hunting/licenses-stamps-permits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "tundra-swan",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "马里兰没有天鹅猎季：「Swans - NO OPEN SEASON」；「There is no open season for gallinules, harlequin ducks, moorhens or swans」（小天鹅、黑嘴天鹅、疣鼻天鹅都一样）。",
+    "sources": [
+      {
+        "label": "DNR：Maryland Hunting Seasons – All Species（全部物种季节一览：「Swans - NO OPEN SEASON」「Snowshoe Hare NO OPEN SEASON」）",
+        "url": "https://dnr.maryland.gov/huntersguide/Pages/allspecies.aspx",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Migratory Game Bird Hunting（候鸟印花、HIP、无毒弹、海鸭区、近海猎棚、周日禁猎）",
+        "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-hunting",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "gallinules",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "马里兰不开水鸡类：「There is no open season for gallinules, harlequin ducks, moorhens or swans」。",
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Game Bird Hunting（候鸟印花、HIP、无毒弹、海鸭区、近海猎棚、周日禁猎）",
+        "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-hunting",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "rails",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "秧鸡全州 2026 年 9 月 1 日–11 月 20 日：长嘴秧鸡和王秧鸡合计每天 10 只（王秧鸡最多 1 只），索拉秧鸡和弗吉尼亚秧鸡合计每天 25 只；要狩猎执照（或 3 天执照）、州候鸟印花和无毒弹，不用联邦印花。",
+    "seasonsZh": "- 2026 年 9 月 1 日–11 月 20 日（全州，周日不开）；鹰猎延长到 2027 年 1 月 1 日",
+    "bagLimitZh": "- 长嘴秧鸡 + 王秧鸡每天 10 只（王秧鸡 ≤ 1），持有 30 只\n- 索拉秧鸡 + 弗吉尼亚秧鸡每天 25 只，持有 75 只",
+    "tagFees": [
+      {
+        "nameZh": "非居民狩猎执照（Nonresident Hunting License，16–64 岁）",
+        "nameEn": "Nonresident Hunting License (ages 16 to 64)",
+        "residentFee": 35,
+        "nonresidentFee": 160,
+        "noteZh": "**非居民 $160**（居民 Regular $35）：「A Full Season Hunting License allows a person to hunt all legal game birds and mammals that are in season. There are additional stamps or permits required for hunting deer, migratory game birds, furbearers and bear」——**枪猎季打鹿、野火鸡、小型猎物只要这张**；弓猎季 / 前装枪季打鹿加对应印花，梅花鹿加梅花鹿印花，候鸟加州候鸟印花（水禽再加联邦印花），毛皮动物加毛皮许可，熊要抽中熊许可。从购买日起有效到下一个 7 月 31 日（执照年度 8 月 1 日–7 月 31 日）。买执照要 DNRid（免费）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 3 天水禽和小型猎物执照（Nonresident 3-Day Waterfowl and Small Game）",
+        "nameEn": "Nonresident 3-Day Waterfowl and Small Game License",
+        "nonresidentFee": 65,
+        "noteZh": "**只限非居民 $65**，连续 3 个合法狩猎日：「hunt all legal game in season except deer, bear and turkey」——不能打鹿、熊、野火鸡。打候鸟另加州候鸟印花（水禽再加联邦印花），打毛皮动物加毛皮许可；**只打野生水禽的话不用猎人教育证书**。诱捕不行（非居民诱捕要正式狩猎执照 + 诱捕执照）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "马里兰候鸟印花（Maryland Migratory Game Bird Stamp，含 HIP）",
+        "nameEn": "Maryland Migratory Game Bird Stamp (with HIP certification)",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "**$15**（居民和非居民同价）：「required of all hunters to hunt all migratory game birds in Maryland」——野鸭、雁、黑雁、美洲骨顶、哀鸽、小丘鹬、威氏沙锥、秧鸡都要；现在是印在狩猎执照上的确认；买的时候回答 HIP 问题（免费），打猎时要带着。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Game Bird Seasons & Limits 2026–2027（鸭、雁、黑雁、哀鸽、小丘鹬、秧鸡、威氏沙锥）",
+        "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-seasons-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Migratory Game Bird Hunting（候鸟印花、HIP、无毒弹、海鸭区、近海猎棚、周日禁猎）",
+        "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-hunting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Hunting Licenses（执照年度、猎人教育、2026-27 各执照 / 印花 / 许可价格、免执照的人、DNRid）",
+        "url": "https://www.eregulations.com/maryland/hunting/licenses-stamps-permits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "mourning-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "哀鸽全州三段：2026 年 9 月 1 日–10 月 17 日（中午到日落）、10 月 24 日–11 月 27 日、12 月 19 日–2027 年 1 月 9 日，每天 15 只；要狩猎执照（或 3 天执照）和州候鸟印花（含 HIP）。部分 WMA 有预约制的公共鸽场。周日不开。",
+    "seasonsZh": "- 9 月 1 日–10 月 17 日（12 点到日落）\n- 10 月 24 日–11 月 27 日\n- 12 月 19 日–2027 年 1 月 9 日",
+    "bagLimitZh": "- 每天 15 只、持有 45 只",
+    "tagFees": [
+      {
+        "nameZh": "非居民狩猎执照（Nonresident Hunting License，16–64 岁）",
+        "nameEn": "Nonresident Hunting License (ages 16 to 64)",
+        "residentFee": 35,
+        "nonresidentFee": 160,
+        "noteZh": "**非居民 $160**（居民 Regular $35）：「A Full Season Hunting License allows a person to hunt all legal game birds and mammals that are in season. There are additional stamps or permits required for hunting deer, migratory game birds, furbearers and bear」——**枪猎季打鹿、野火鸡、小型猎物只要这张**；弓猎季 / 前装枪季打鹿加对应印花，梅花鹿加梅花鹿印花，候鸟加州候鸟印花（水禽再加联邦印花），毛皮动物加毛皮许可，熊要抽中熊许可。从购买日起有效到下一个 7 月 31 日（执照年度 8 月 1 日–7 月 31 日）。买执照要 DNRid（免费）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 3 天水禽和小型猎物执照（Nonresident 3-Day Waterfowl and Small Game）",
+        "nameEn": "Nonresident 3-Day Waterfowl and Small Game License",
+        "nonresidentFee": 65,
+        "noteZh": "**只限非居民 $65**，连续 3 个合法狩猎日：「hunt all legal game in season except deer, bear and turkey」——不能打鹿、熊、野火鸡。打候鸟另加州候鸟印花（水禽再加联邦印花），打毛皮动物加毛皮许可；**只打野生水禽的话不用猎人教育证书**。诱捕不行（非居民诱捕要正式狩猎执照 + 诱捕执照）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "马里兰候鸟印花（Maryland Migratory Game Bird Stamp，含 HIP）",
+        "nameEn": "Maryland Migratory Game Bird Stamp (with HIP certification)",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "**$15**（居民和非居民同价）：「required of all hunters to hunt all migratory game birds in Maryland」——野鸭、雁、黑雁、美洲骨顶、哀鸽、小丘鹬、威氏沙锥、秧鸡都要；现在是印在狩猎执照上的确认；买的时候回答 HIP 问题（免费），打猎时要带着。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Game Bird Seasons & Limits 2026–2027（鸭、雁、黑雁、哀鸽、小丘鹬、秧鸡、威氏沙锥）",
+        "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-seasons-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Migratory Game Bird Hunting（候鸟印花、HIP、无毒弹、海鸭区、近海猎棚、周日禁猎）",
+        "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-hunting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Hunting Licenses（执照年度、猎人教育、2026-27 各执照 / 印花 / 许可价格、免执照的人、DNRid）",
+        "url": "https://www.eregulations.com/maryland/hunting/licenses-stamps-permits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Public Hunting Lands（DNR 公共猎地清单和图例：免费许可、预约、周日）",
+        "url": "https://www.eregulations.com/maryland/hunting/public-hunting-lands",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-woodcock",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "小丘鹬全州 2026 年 10 月 24 日–11 月 27 日、2027 年 1 月 11–27 日，每天 3 只；要州候鸟印花（含 HIP），不用穿荧光色。",
+    "seasonsZh": "- 2026 年 10 月 24 日–11 月 27 日\n- 2027 年 1 月 11–27 日",
+    "bagLimitZh": "- 每天 3 只、持有 9 只",
+    "tagFees": [
+      {
+        "nameZh": "非居民狩猎执照（Nonresident Hunting License，16–64 岁）",
+        "nameEn": "Nonresident Hunting License (ages 16 to 64)",
+        "residentFee": 35,
+        "nonresidentFee": 160,
+        "noteZh": "**非居民 $160**（居民 Regular $35）：「A Full Season Hunting License allows a person to hunt all legal game birds and mammals that are in season. There are additional stamps or permits required for hunting deer, migratory game birds, furbearers and bear」——**枪猎季打鹿、野火鸡、小型猎物只要这张**；弓猎季 / 前装枪季打鹿加对应印花，梅花鹿加梅花鹿印花，候鸟加州候鸟印花（水禽再加联邦印花），毛皮动物加毛皮许可，熊要抽中熊许可。从购买日起有效到下一个 7 月 31 日（执照年度 8 月 1 日–7 月 31 日）。买执照要 DNRid（免费）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 3 天水禽和小型猎物执照（Nonresident 3-Day Waterfowl and Small Game）",
+        "nameEn": "Nonresident 3-Day Waterfowl and Small Game License",
+        "nonresidentFee": 65,
+        "noteZh": "**只限非居民 $65**，连续 3 个合法狩猎日：「hunt all legal game in season except deer, bear and turkey」——不能打鹿、熊、野火鸡。打候鸟另加州候鸟印花（水禽再加联邦印花），打毛皮动物加毛皮许可；**只打野生水禽的话不用猎人教育证书**。诱捕不行（非居民诱捕要正式狩猎执照 + 诱捕执照）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "马里兰候鸟印花（Maryland Migratory Game Bird Stamp，含 HIP）",
+        "nameEn": "Maryland Migratory Game Bird Stamp (with HIP certification)",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "**$15**（居民和非居民同价）：「required of all hunters to hunt all migratory game birds in Maryland」——野鸭、雁、黑雁、美洲骨顶、哀鸽、小丘鹬、威氏沙锥、秧鸡都要；现在是印在狩猎执照上的确认；买的时候回答 HIP 问题（免费），打猎时要带着。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Game Bird Seasons & Limits 2026–2027（鸭、雁、黑雁、哀鸽、小丘鹬、秧鸡、威氏沙锥）",
+        "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-seasons-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Migratory Game Bird Hunting（候鸟印花、HIP、无毒弹、海鸭区、近海猎棚、周日禁猎）",
+        "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-hunting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Hunting Licenses（执照年度、猎人教育、2026-27 各执照 / 印花 / 许可价格、免执照的人、DNRid）",
+        "url": "https://www.eregulations.com/maryland/hunting/licenses-stamps-permits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "wilsons-snipe",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "威氏沙锥全州 2026 年 9 月 26 日–2027 年 1 月 28 日，每天 8 只；要州候鸟印花和无毒弹。",
+    "seasonsZh": "- 2026 年 9 月 26 日–2027 年 1 月 28 日",
+    "bagLimitZh": "- 每天 8 只、持有 24 只",
+    "tagFees": [
+      {
+        "nameZh": "非居民狩猎执照（Nonresident Hunting License，16–64 岁）",
+        "nameEn": "Nonresident Hunting License (ages 16 to 64)",
+        "residentFee": 35,
+        "nonresidentFee": 160,
+        "noteZh": "**非居民 $160**（居民 Regular $35）：「A Full Season Hunting License allows a person to hunt all legal game birds and mammals that are in season. There are additional stamps or permits required for hunting deer, migratory game birds, furbearers and bear」——**枪猎季打鹿、野火鸡、小型猎物只要这张**；弓猎季 / 前装枪季打鹿加对应印花，梅花鹿加梅花鹿印花，候鸟加州候鸟印花（水禽再加联邦印花），毛皮动物加毛皮许可，熊要抽中熊许可。从购买日起有效到下一个 7 月 31 日（执照年度 8 月 1 日–7 月 31 日）。买执照要 DNRid（免费）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 3 天水禽和小型猎物执照（Nonresident 3-Day Waterfowl and Small Game）",
+        "nameEn": "Nonresident 3-Day Waterfowl and Small Game License",
+        "nonresidentFee": 65,
+        "noteZh": "**只限非居民 $65**，连续 3 个合法狩猎日：「hunt all legal game in season except deer, bear and turkey」——不能打鹿、熊、野火鸡。打候鸟另加州候鸟印花（水禽再加联邦印花），打毛皮动物加毛皮许可；**只打野生水禽的话不用猎人教育证书**。诱捕不行（非居民诱捕要正式狩猎执照 + 诱捕执照）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "马里兰候鸟印花（Maryland Migratory Game Bird Stamp，含 HIP）",
+        "nameEn": "Maryland Migratory Game Bird Stamp (with HIP certification)",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "**$15**（居民和非居民同价）：「required of all hunters to hunt all migratory game birds in Maryland」——野鸭、雁、黑雁、美洲骨顶、哀鸽、小丘鹬、威氏沙锥、秧鸡都要；现在是印在狩猎执照上的确认；买的时候回答 HIP 问题（免费），打猎时要带着。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Game Bird Seasons & Limits 2026–2027（鸭、雁、黑雁、哀鸽、小丘鹬、秧鸡、威氏沙锥）",
+        "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-seasons-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Migratory Game Bird Hunting（候鸟印花、HIP、无毒弹、海鸭区、近海猎棚、周日禁猎）",
+        "url": "https://www.eregulations.com/maryland/hunting/migratory-game-bird-hunting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Hunting Licenses（执照年度、猎人教育、2026-27 各执照 / 印花 / 许可价格、免执照的人、DNRid）",
+        "url": "https://www.eregulations.com/maryland/hunting/licenses-stamps-permits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-crow",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "短嘴鸦 2026 年 8 月 15 日–2027 年 3 月 15 日，**只在周三到周六**，不限量；有狩猎执照（或 3 天执照）就行，不用州候鸟印花，不用穿荧光色。",
+    "seasonsZh": "- 2026 年 8 月 15 日–2027 年 3 月 15 日，每周三、四、五、六",
+    "bagLimitZh": "- 不限量",
+    "tagFees": [
+      {
+        "nameZh": "非居民狩猎执照（Nonresident Hunting License，16–64 岁）",
+        "nameEn": "Nonresident Hunting License (ages 16 to 64)",
+        "residentFee": 35,
+        "nonresidentFee": 160,
+        "noteZh": "**非居民 $160**（居民 Regular $35）：「A Full Season Hunting License allows a person to hunt all legal game birds and mammals that are in season. There are additional stamps or permits required for hunting deer, migratory game birds, furbearers and bear」——**枪猎季打鹿、野火鸡、小型猎物只要这张**；弓猎季 / 前装枪季打鹿加对应印花，梅花鹿加梅花鹿印花，候鸟加州候鸟印花（水禽再加联邦印花），毛皮动物加毛皮许可，熊要抽中熊许可。从购买日起有效到下一个 7 月 31 日（执照年度 8 月 1 日–7 月 31 日）。买执照要 DNRid（免费）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 3 天水禽和小型猎物执照（Nonresident 3-Day Waterfowl and Small Game）",
+        "nameEn": "Nonresident 3-Day Waterfowl and Small Game License",
+        "nonresidentFee": 65,
+        "noteZh": "**只限非居民 $65**，连续 3 个合法狩猎日：「hunt all legal game in season except deer, bear and turkey」——不能打鹿、熊、野火鸡。打候鸟另加州候鸟印花（水禽再加联邦印花），打毛皮动物加毛皮许可；**只打野生水禽的话不用猎人教育证书**。诱捕不行（非居民诱捕要正式狩猎执照 + 诱捕执照）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Small Game Seasons & Limits 2026–2027（兔、松鼠、山齿鹑、披肩榛鸡、环颈雉、短嘴鸦）",
+        "url": "https://www.eregulations.com/maryland/hunting/small-game-seasons-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Small Game Hunting（小型猎物规定；Delmarva 狐松鼠和白靴兔禁猎）",
+        "url": "https://www.eregulations.com/maryland/hunting/small-game-hunting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Hunting Licenses（执照年度、猎人教育、2026-27 各执照 / 印花 / 许可价格、免执照的人、DNRid）",
+        "url": "https://www.eregulations.com/maryland/hunting/licenses-stamps-permits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Sunday Small Game Hunting 2026–2027",
+        "url": "https://www.eregulations.com/maryland/hunting/sunday-small-game-hunting",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "ruffed-grouse",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "披肩榛鸡全州 2026 年 10 月 3 日–12 月 31 日，每天 2 只；有狩猎执照（或 3 天执照）就行；主要在西部山区。",
+    "seasonsZh": "- 2026 年 10 月 3 日–12 月 31 日（已结束；2027-28 DNR 还没公布）",
+    "bagLimitZh": "- 每天 2 只、持有 4 只",
+    "tagFees": [
+      {
+        "nameZh": "非居民狩猎执照（Nonresident Hunting License，16–64 岁）",
+        "nameEn": "Nonresident Hunting License (ages 16 to 64)",
+        "residentFee": 35,
+        "nonresidentFee": 160,
+        "noteZh": "**非居民 $160**（居民 Regular $35）：「A Full Season Hunting License allows a person to hunt all legal game birds and mammals that are in season. There are additional stamps or permits required for hunting deer, migratory game birds, furbearers and bear」——**枪猎季打鹿、野火鸡、小型猎物只要这张**；弓猎季 / 前装枪季打鹿加对应印花，梅花鹿加梅花鹿印花，候鸟加州候鸟印花（水禽再加联邦印花），毛皮动物加毛皮许可，熊要抽中熊许可。从购买日起有效到下一个 7 月 31 日（执照年度 8 月 1 日–7 月 31 日）。买执照要 DNRid（免费）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 3 天水禽和小型猎物执照（Nonresident 3-Day Waterfowl and Small Game）",
+        "nameEn": "Nonresident 3-Day Waterfowl and Small Game License",
+        "nonresidentFee": 65,
+        "noteZh": "**只限非居民 $65**，连续 3 个合法狩猎日：「hunt all legal game in season except deer, bear and turkey」——不能打鹿、熊、野火鸡。打候鸟另加州候鸟印花（水禽再加联邦印花），打毛皮动物加毛皮许可；**只打野生水禽的话不用猎人教育证书**。诱捕不行（非居民诱捕要正式狩猎执照 + 诱捕执照）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Small Game Seasons & Limits 2026–2027（兔、松鼠、山齿鹑、披肩榛鸡、环颈雉、短嘴鸦）",
+        "url": "https://www.eregulations.com/maryland/hunting/small-game-seasons-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Small Game Hunting（小型猎物规定；Delmarva 狐松鼠和白靴兔禁猎）",
+        "url": "https://www.eregulations.com/maryland/hunting/small-game-hunting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Hunting Licenses（执照年度、猎人教育、2026-27 各执照 / 印花 / 许可价格、免执照的人、DNRid）",
+        "url": "https://www.eregulations.com/maryland/hunting/licenses-stamps-permits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Sunday Small Game Hunting 2026–2027",
+        "url": "https://www.eregulations.com/maryland/hunting/sunday-small-game-hunting",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "ring-necked-pheasant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "环颈雉全州 2026 年 11 月 7 日–2027 年 2 月 28 日，每天 2 只（公母都可以）；野生数量很少，DNR 的导师猎（免费抽签，只给新手和断猎的人）在 4 块 WMA 放养。",
+    "seasonsZh": "- 2026 年 11 月 7 日–2027 年 2 月 28 日",
+    "bagLimitZh": "- 每天 2 只（公母都可以）、持有 4 只",
+    "tagFees": [
+      {
+        "nameZh": "非居民狩猎执照（Nonresident Hunting License，16–64 岁）",
+        "nameEn": "Nonresident Hunting License (ages 16 to 64)",
+        "residentFee": 35,
+        "nonresidentFee": 160,
+        "noteZh": "**非居民 $160**（居民 Regular $35）：「A Full Season Hunting License allows a person to hunt all legal game birds and mammals that are in season. There are additional stamps or permits required for hunting deer, migratory game birds, furbearers and bear」——**枪猎季打鹿、野火鸡、小型猎物只要这张**；弓猎季 / 前装枪季打鹿加对应印花，梅花鹿加梅花鹿印花，候鸟加州候鸟印花（水禽再加联邦印花），毛皮动物加毛皮许可，熊要抽中熊许可。从购买日起有效到下一个 7 月 31 日（执照年度 8 月 1 日–7 月 31 日）。买执照要 DNRid（免费）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 3 天水禽和小型猎物执照（Nonresident 3-Day Waterfowl and Small Game）",
+        "nameEn": "Nonresident 3-Day Waterfowl and Small Game License",
+        "nonresidentFee": 65,
+        "noteZh": "**只限非居民 $65**，连续 3 个合法狩猎日：「hunt all legal game in season except deer, bear and turkey」——不能打鹿、熊、野火鸡。打候鸟另加州候鸟印花（水禽再加联邦印花），打毛皮动物加毛皮许可；**只打野生水禽的话不用猎人教育证书**。诱捕不行（非居民诱捕要正式狩猎执照 + 诱捕执照）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Small Game Seasons & Limits 2026–2027（兔、松鼠、山齿鹑、披肩榛鸡、环颈雉、短嘴鸦）",
+        "url": "https://www.eregulations.com/maryland/hunting/small-game-seasons-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Small Game Hunting（小型猎物规定；Delmarva 狐松鼠和白靴兔禁猎）",
+        "url": "https://www.eregulations.com/maryland/hunting/small-game-hunting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Hunting Licenses（执照年度、猎人教育、2026-27 各执照 / 印花 / 许可价格、免执照的人、DNRid）",
+        "url": "https://www.eregulations.com/maryland/hunting/licenses-stamps-permits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Sunday Small Game Hunting 2026–2027",
+        "url": "https://www.eregulations.com/maryland/hunting/sunday-small-game-hunting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DNR：Mentored Hunt Program（2026 年 11 月 21–22 日放养环颈雉抽签猎，7 月 1 日–10 月 2 日报名）",
+        "url": "https://dnr.maryland.gov/wildlife/Pages/hunt_trap/Mentored-Hunt-Program.aspx",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "bobwhite-quail",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "山齿鹑 2026 年 11 月 7 日–2027 年 1 月 15 日，每天 6 只；Allegany、Garrett 两县和萨斯奎汉纳河以东的 DNR 土地不开（河东只限私有地）。",
+    "seasonsZh": "- 2026 年 11 月 7 日–2027 年 1 月 15 日（萨斯奎汉纳河以东私有地和河西所有土地，不含 Allegany、Garrett）",
+    "bagLimitZh": "- 每天 6 只、持有 12 只",
+    "tagFees": [
+      {
+        "nameZh": "非居民狩猎执照（Nonresident Hunting License，16–64 岁）",
+        "nameEn": "Nonresident Hunting License (ages 16 to 64)",
+        "residentFee": 35,
+        "nonresidentFee": 160,
+        "noteZh": "**非居民 $160**（居民 Regular $35）：「A Full Season Hunting License allows a person to hunt all legal game birds and mammals that are in season. There are additional stamps or permits required for hunting deer, migratory game birds, furbearers and bear」——**枪猎季打鹿、野火鸡、小型猎物只要这张**；弓猎季 / 前装枪季打鹿加对应印花，梅花鹿加梅花鹿印花，候鸟加州候鸟印花（水禽再加联邦印花），毛皮动物加毛皮许可，熊要抽中熊许可。从购买日起有效到下一个 7 月 31 日（执照年度 8 月 1 日–7 月 31 日）。买执照要 DNRid（免费）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 3 天水禽和小型猎物执照（Nonresident 3-Day Waterfowl and Small Game）",
+        "nameEn": "Nonresident 3-Day Waterfowl and Small Game License",
+        "nonresidentFee": 65,
+        "noteZh": "**只限非居民 $65**，连续 3 个合法狩猎日：「hunt all legal game in season except deer, bear and turkey」——不能打鹿、熊、野火鸡。打候鸟另加州候鸟印花（水禽再加联邦印花），打毛皮动物加毛皮许可；**只打野生水禽的话不用猎人教育证书**。诱捕不行（非居民诱捕要正式狩猎执照 + 诱捕执照）。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "counties",
+    "sources": [
+      {
+        "label": "eRegulations：Small Game Seasons & Limits 2026–2027（兔、松鼠、山齿鹑、披肩榛鸡、环颈雉、短嘴鸦）",
+        "url": "https://www.eregulations.com/maryland/hunting/small-game-seasons-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Small Game Hunting（小型猎物规定；Delmarva 狐松鼠和白靴兔禁猎）",
+        "url": "https://www.eregulations.com/maryland/hunting/small-game-hunting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Hunting Licenses（执照年度、猎人教育、2026-27 各执照 / 印花 / 许可价格、免执照的人、DNRid）",
+        "url": "https://www.eregulations.com/maryland/hunting/licenses-stamps-permits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Sunday Small Game Hunting 2026–2027",
+        "url": "https://www.eregulations.com/maryland/hunting/sunday-small-game-hunting",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  }
+]
