@@ -1,0 +1,936 @@
+[
+  {
+    "speciesId": "ducks",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "野鸭、秋沙鸭和骨顶**全州一个区，不用抽签**：常规季 11 月 27–29 日、12 月 4–6 日、**12 月 9 日–2027 年 1 月 31 日**，青少年 / 退伍军人 / 现役军人水禽日 2 月 6–7 日；9 月小水鸭季（9 月 19–27 日，每天 6 只）已过。每天 6 只（绿头鸭 ≤ 4 只其中母鸭 ≤ 2，林鸳鸯 3，美洲潜鸭 2，帆背潜鸭 2，北美斑鸭 1，黑鸭 2，针尾鸭 3；斑背潜鸭 12 月 17 日前每天 1 只、12 月 18 日起 2 只）。非居民：Small Game **$95**（7 天 $38）+ 州水禽印花 **$19** + 联邦鸭票 **$29** + 免费 HIP；WMA 加 $30。Dahomey、Coldwater River、Tallahatchie 等保护区每周 3 天、打到中午；Mathews Brake 保护区水禽季周末有限额抽签猎。HIP 成功率见各猎区。",
+    "seasonsZh": "**2026-27，全州一个区**\n- 9 月小水鸭季：9 月 19–27 日（已过）\n- 野鸭、秋沙鸭、骨顶常规季：11 月 27–29 日、12 月 4–6 日、**12 月 9 日–1 月 31 日**\n- 青少年、退伍军人和现役军人水禽日：**2027 年 2 月 6–7 日**",
+    "bagLimitZh": "- 野鸭每天 6 只：绿头鸭 ≤ 4（母鸭 ≤ 2）、林鸳鸯 ≤ 3、美洲潜鸭 ≤ 2、帆背潜鸭 ≤ 2、北美斑鸭 ≤ 1、黑鸭 ≤ 2、针尾鸭 ≤ 3；斑背潜鸭 11 月 27–29 日、12 月 4–6 日和 9–17 日每天 1 只，12 月 18 日–1 月 31 日每天 2 只\n- 秋沙鸭每天 5 只（棕胁秋沙鸭 ≤ 2）；9 月小水鸭每天 6 只\n- 持有限额为每日限额的 3 倍（开猎第一天除外）",
+    "tagFees": [
+      {
+        "nameZh": "非居民 Small Game Hunting 年度狩猎执照（不能打鹿、火鸡和野猪）",
+        "nameEn": "Non-Resident Small Game Hunting License (annual)",
+        "residentFee": 10,
+        "nonresidentFee": 95,
+        "noteZh": "**非居民 $95**（另收 $2.49 处理费（processing fee）和 $3 代理费（agent fee）），自签发日起 1 年有效。手册的价格表没写它包括哪些猎物，只写「All deer, turkey, and hog hunters must purchase an All Game Hunting License or Lifetime License」——所以打野鸭和雁、鸽、小丘鹬、沙锥、秧鸡、短嘴鸦、山齿鹑、松鼠、兔、浣熊等用它就够（All Game 也包括这些）。居民对照：Small Game Hunting/Freshwater Fishing **$10**。短途可买 7 天版 $38。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "密西西比州水禽印花（State Waterfowl Stamp，电子）",
+        "nameEn": "Mississippi State Waterfowl Stamp",
+        "residentFee": 10,
+        "nonresidentFee": 19,
+        "noteZh": "**非居民 $19、居民 $10**（另收 $2.49 处理费（processing fee）和 $1 代理费（agent fee））：「Electronic privilege required for any person 16 years of age and older when hunting waterfowl. Federal Stamp also required.」只有野鸭和雁要；「Dove, rail, gallinule, coot, woodcock, crows, and snipe are not classified as waterfowl and may be hunted without such stamps.」65 岁以上和终身执照持有人也要买。光雁保护令也要。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp，电子）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp (electronic)",
+        "residentFee": 29,
+        "nonresidentFee": 29,
+        "noteZh": "手册价 **$29**（另收 $2.49 处理费（processing fee）和 $1 代理费（agent fee）；联邦印花面值以 USFWS 为准），16 岁以上打野鸭和雁都要：「Electronic stamp is valid for waterfowl hunting through June 30. A physical stamp will be mailed to your specified mailing address after March 10.」实体印花要在正面签名。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (H.I.P.) certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费，买执照时做「Migratory Bird Survey」即可：「All licensed hunters hunting migratory game birds (dove, rail, gallinule, coot, woodcock, snipe, crows, and waterfowl (ducks and geese) must be H.I.P. (Harvest Information Program) certified.」每个州要分别登记。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 7 天 Small Game Hunting",
+        "nameEn": "Non-Resident 7-Day Small Game Hunting License",
+        "nonresidentFee": 38,
+        "noteZh": "**$38**（另收 $2.49 处理费（processing fee）和 $3 代理费（agent fee）），连续 7 天。短途打野鸭：$38 + 州水禽印花 $19 + 联邦鸭票 $29 = **$86**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "WMA 使用许可（Wildlife Management Area User Permit）",
+        "nameEn": "Wildlife Management Area User Permit",
+        "residentFee": 15,
+        "nonresidentFee": 30,
+        "noteZh": "**非居民 $30、居民 $15**（另收 $2.49 处理费（processing fee）和 $1 代理费（agent fee）），进 MDWFP 的任何 WMA 之前就要买：「Must be purchased prior to ANY use of a Wildlife Management Area and in addition to any other required hunting/fishing license; however, on U.S. Forest Service Wildlife Management Areas, permits are only required for hunting, fishing, and trapping.」国家森林上的 14 个 WMA 只有打猎、钓鱼、诱捕要。终身执照持有人也要另买（非居民表：「These permits are required in addition to any Non-Resident Lifetime License previously sold.」）。WMA 的季节和抽签猎只在 MDWFP 网站。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Small Game & Migratory Game Birds（2026-27 小型猎物和候鸟季节、限额、光雁保护令）",
+        "url": "https://www.eregulations.com/mississippi/hunting/small-game-migratory-game-birds",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Hunting Regulations & Requirements（一般规定、滋扰动物、诱捕、候鸟印花和 HIP、短吻鳄许可）",
+        "url": "https://www.eregulations.com/mississippi/hunting/hunting-regulations-requirements",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Non-Resident License Prices（2026-27 非居民执照、许可和印花价格；2026 年 8 月 14 日更新）",
+        "url": "https://www.eregulations.com/mississippi/hunting/non-resident-license-prices",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Dahomey National Wildlife Refuge - Hunting（North MS 保护区群许可、Harvest Report 卡）",
+        "url": "https://www.fws.gov/refuge/dahomey/visit-us/activities/hunting",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Mathews Brake National Wildlife Refuge - Hunting（水禽季周末限额抽签猎）",
+        "url": "https://www.fws.gov/refuge/mathews-brake/visit-us/activities/hunting",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "MDWFP：2026–2027 Mississippi Outdoor Digest（官方狩猎和钓鱼规则手册 PDF，60 页，eRegulations 托管）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26MSAB_LR.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "american-coot",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "美洲骨顶和野鸭同季（11 月 27–29 日、12 月 4–6 日、12 月 9 日–1 月 31 日），每天 15 只。骨顶在密西西比州**不算水禽**：「Dove, rail, gallinule, coot, woodcock, crows, and snipe are not classified as waterfowl and may be hunted without such stamps.」——只要 Small Game 执照和 HIP，不用州和联邦印花。",
+    "seasonsZh": "- 同野鸭常规季：11 月 27–29 日、12 月 4–6 日、12 月 9 日–1 月 31 日；青少年 / 退伍军人日 2 月 6–7 日",
+    "bagLimitZh": "- 每天 15 只，持有 45 只",
+    "tagFees": [
+      {
+        "nameZh": "非居民 Small Game Hunting 年度狩猎执照（不能打鹿、火鸡和野猪）",
+        "nameEn": "Non-Resident Small Game Hunting License (annual)",
+        "residentFee": 10,
+        "nonresidentFee": 95,
+        "noteZh": "**非居民 $95**（另收 $2.49 处理费（processing fee）和 $3 代理费（agent fee）），自签发日起 1 年有效。手册的价格表没写它包括哪些猎物，只写「All deer, turkey, and hog hunters must purchase an All Game Hunting License or Lifetime License」——所以打野鸭和雁、鸽、小丘鹬、沙锥、秧鸡、短嘴鸦、山齿鹑、松鼠、兔、浣熊等用它就够（All Game 也包括这些）。居民对照：Small Game Hunting/Freshwater Fishing **$10**。短途可买 7 天版 $38。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (H.I.P.) certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费，买执照时做「Migratory Bird Survey」即可：「All licensed hunters hunting migratory game birds (dove, rail, gallinule, coot, woodcock, snipe, crows, and waterfowl (ducks and geese) must be H.I.P. (Harvest Information Program) certified.」每个州要分别登记。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 7 天 Small Game Hunting",
+        "nameEn": "Non-Resident 7-Day Small Game Hunting License",
+        "nonresidentFee": 38,
+        "noteZh": "**$38**（另收 $2.49 处理费（processing fee）和 $3 代理费（agent fee）），连续 7 天。短途打野鸭：$38 + 州水禽印花 $19 + 联邦鸭票 $29 = **$86**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Small Game & Migratory Game Birds（2026-27 小型猎物和候鸟季节、限额、光雁保护令）",
+        "url": "https://www.eregulations.com/mississippi/hunting/small-game-migratory-game-birds",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Hunting Regulations & Requirements（一般规定、滋扰动物、诱捕、候鸟印花和 HIP、短吻鳄许可）",
+        "url": "https://www.eregulations.com/mississippi/hunting/hunting-regulations-requirements",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "MDWFP：2026–2027 Mississippi Outdoor Digest（官方狩猎和钓鱼规则手册 PDF，60 页，eRegulations 托管）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26MSAB_LR.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "geese",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "雁全州一个区：9 月加拿大雁季（9 月 1–30 日，每天 5 只）已过；常规季 11 月 13–29 日、12 月 4–6 日、**12 月 9 日–1 月 31 日**，加拿大雁每天 5 只、雪雁 / 蓝雁 / 细嘴雁 20 只、白额雁 3 只、黑雁 1 只；光雁保护令 2 月 1–5 日、2 月 8 日–3 月 31 日不限量。非居民：Small Game $95 + 州水禽印花 $19 + 联邦鸭票 $29 + HIP。",
+    "seasonsZh": "**2026-27，全州一个区**\n- 9 月加拿大雁季：9 月 1–30 日（已过；Leflore 县 Roebuck Lake 关闭）\n- 常规雁季：11 月 13–29 日、12 月 4–6 日、**12 月 9 日–1 月 31 日**\n- 光雁保护令（只限雪雁、蓝雁、细嘴雁）：10 月 1 日–11 月 12 日、11 月 30 日–12 月 3 日、**2 月 1–5 日、2 月 8 日–3 月 31 日**\n- 青少年 / 退伍军人水禽日：2027 年 2 月 6–7 日",
+    "bagLimitZh": "- 加拿大雁每天 5 只（持有 15）；白额雁 3 只（持有 9）；黑雁 1 只（持有 3）；雪雁、蓝雁、细嘴雁 20 只（不限持有）\n- 光雁保护令期间不限量",
+    "tagFees": [
+      {
+        "nameZh": "非居民 Small Game Hunting 年度狩猎执照（不能打鹿、火鸡和野猪）",
+        "nameEn": "Non-Resident Small Game Hunting License (annual)",
+        "residentFee": 10,
+        "nonresidentFee": 95,
+        "noteZh": "**非居民 $95**（另收 $2.49 处理费（processing fee）和 $3 代理费（agent fee）），自签发日起 1 年有效。手册的价格表没写它包括哪些猎物，只写「All deer, turkey, and hog hunters must purchase an All Game Hunting License or Lifetime License」——所以打野鸭和雁、鸽、小丘鹬、沙锥、秧鸡、短嘴鸦、山齿鹑、松鼠、兔、浣熊等用它就够（All Game 也包括这些）。居民对照：Small Game Hunting/Freshwater Fishing **$10**。短途可买 7 天版 $38。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "密西西比州水禽印花（State Waterfowl Stamp，电子）",
+        "nameEn": "Mississippi State Waterfowl Stamp",
+        "residentFee": 10,
+        "nonresidentFee": 19,
+        "noteZh": "**非居民 $19、居民 $10**（另收 $2.49 处理费（processing fee）和 $1 代理费（agent fee））：「Electronic privilege required for any person 16 years of age and older when hunting waterfowl. Federal Stamp also required.」只有野鸭和雁要；「Dove, rail, gallinule, coot, woodcock, crows, and snipe are not classified as waterfowl and may be hunted without such stamps.」65 岁以上和终身执照持有人也要买。光雁保护令也要。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp，电子）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp (electronic)",
+        "residentFee": 29,
+        "nonresidentFee": 29,
+        "noteZh": "手册价 **$29**（另收 $2.49 处理费（processing fee）和 $1 代理费（agent fee）；联邦印花面值以 USFWS 为准），16 岁以上打野鸭和雁都要：「Electronic stamp is valid for waterfowl hunting through June 30. A physical stamp will be mailed to your specified mailing address after March 10.」实体印花要在正面签名。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (H.I.P.) certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费，买执照时做「Migratory Bird Survey」即可：「All licensed hunters hunting migratory game birds (dove, rail, gallinule, coot, woodcock, snipe, crows, and waterfowl (ducks and geese) must be H.I.P. (Harvest Information Program) certified.」每个州要分别登记。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 7 天 Small Game Hunting",
+        "nameEn": "Non-Resident 7-Day Small Game Hunting License",
+        "nonresidentFee": 38,
+        "noteZh": "**$38**（另收 $2.49 处理费（processing fee）和 $3 代理费（agent fee）），连续 7 天。短途打野鸭：$38 + 州水禽印花 $19 + 联邦鸭票 $29 = **$86**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "WMA 使用许可（Wildlife Management Area User Permit）",
+        "nameEn": "Wildlife Management Area User Permit",
+        "residentFee": 15,
+        "nonresidentFee": 30,
+        "noteZh": "**非居民 $30、居民 $15**（另收 $2.49 处理费（processing fee）和 $1 代理费（agent fee）），进 MDWFP 的任何 WMA 之前就要买：「Must be purchased prior to ANY use of a Wildlife Management Area and in addition to any other required hunting/fishing license; however, on U.S. Forest Service Wildlife Management Areas, permits are only required for hunting, fishing, and trapping.」国家森林上的 14 个 WMA 只有打猎、钓鱼、诱捕要。终身执照持有人也要另买（非居民表：「These permits are required in addition to any Non-Resident Lifetime License previously sold.」）。WMA 的季节和抽签猎只在 MDWFP 网站。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Small Game & Migratory Game Birds（2026-27 小型猎物和候鸟季节、限额、光雁保护令）",
+        "url": "https://www.eregulations.com/mississippi/hunting/small-game-migratory-game-birds",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Hunting Regulations & Requirements（一般规定、滋扰动物、诱捕、候鸟印花和 HIP、短吻鳄许可）",
+        "url": "https://www.eregulations.com/mississippi/hunting/hunting-regulations-requirements",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Non-Resident License Prices（2026-27 非居民执照、许可和印花价格；2026 年 8 月 14 日更新）",
+        "url": "https://www.eregulations.com/mississippi/hunting/non-resident-license-prices",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "MDWFP：2026–2027 Mississippi Outdoor Digest（官方狩猎和钓鱼规则手册 PDF，60 页，eRegulations 托管）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26MSAB_LR.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "snow-goose",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "雪雁（含蓝色型）常规雁季每天 20 只、不限持有；**光雁保护令** 10 月 1 日–11 月 12 日、11 月 30 日–12 月 3 日、2 月 1–5 日、2 月 8 日–3 月 31 日不限量：要州狩猎执照、州水禽印花和免费的保护令许可号，可用电子哨和不加塞的霰弹枪，射猎到日落后半小时，必须用无毒弹。",
+    "seasonsZh": "**2026-27，全州一个区**\n- 9 月加拿大雁季：9 月 1–30 日（已过；Leflore 县 Roebuck Lake 关闭）\n- 常规雁季：11 月 13–29 日、12 月 4–6 日、**12 月 9 日–1 月 31 日**\n- 光雁保护令（只限雪雁、蓝雁、细嘴雁）：10 月 1 日–11 月 12 日、11 月 30 日–12 月 3 日、**2 月 1–5 日、2 月 8 日–3 月 31 日**\n- 青少年 / 退伍军人水禽日：2027 年 2 月 6–7 日",
+    "bagLimitZh": "- 常规季每天 20 只（和蓝雁、细嘴雁合计），不限持有；保护令期间不限量",
+    "tagFees": [
+      {
+        "nameZh": "非居民 Small Game Hunting 年度狩猎执照（不能打鹿、火鸡和野猪）",
+        "nameEn": "Non-Resident Small Game Hunting License (annual)",
+        "residentFee": 10,
+        "nonresidentFee": 95,
+        "noteZh": "**非居民 $95**（另收 $2.49 处理费（processing fee）和 $3 代理费（agent fee）），自签发日起 1 年有效。手册的价格表没写它包括哪些猎物，只写「All deer, turkey, and hog hunters must purchase an All Game Hunting License or Lifetime License」——所以打野鸭和雁、鸽、小丘鹬、沙锥、秧鸡、短嘴鸦、山齿鹑、松鼠、兔、浣熊等用它就够（All Game 也包括这些）。居民对照：Small Game Hunting/Freshwater Fishing **$10**。短途可买 7 天版 $38。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "密西西比州水禽印花（State Waterfowl Stamp，电子）",
+        "nameEn": "Mississippi State Waterfowl Stamp",
+        "residentFee": 10,
+        "nonresidentFee": 19,
+        "noteZh": "**非居民 $19、居民 $10**（另收 $2.49 处理费（processing fee）和 $1 代理费（agent fee））：「Electronic privilege required for any person 16 years of age and older when hunting waterfowl. Federal Stamp also required.」只有野鸭和雁要；「Dove, rail, gallinule, coot, woodcock, crows, and snipe are not classified as waterfowl and may be hunted without such stamps.」65 岁以上和终身执照持有人也要买。光雁保护令也要。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp，电子）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp (electronic)",
+        "residentFee": 29,
+        "nonresidentFee": 29,
+        "noteZh": "手册价 **$29**（另收 $2.49 处理费（processing fee）和 $1 代理费（agent fee）；联邦印花面值以 USFWS 为准），16 岁以上打野鸭和雁都要：「Electronic stamp is valid for waterfowl hunting through June 30. A physical stamp will be mailed to your specified mailing address after March 10.」实体印花要在正面签名。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (H.I.P.) certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费，买执照时做「Migratory Bird Survey」即可：「All licensed hunters hunting migratory game birds (dove, rail, gallinule, coot, woodcock, snipe, crows, and waterfowl (ducks and geese) must be H.I.P. (Harvest Information Program) certified.」每个州要分别登记。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "光雁保护令许可号（Light Goose Conservation Order Permit，免费）",
+        "nameEn": "Light Goose Conservation Order permit number (free)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：「To participate in the Light Goose Conservation Order, hunters need a valid Mississippi hunting license, state waterfowl stamp, and a free Light Goose Conservation Order permit number.」在 MDWFP 网站拿（本站访问不了）。保护令期间只准打雪雁、蓝雁和细嘴雁，可用电子哨和不加塞的霰弹枪，必须用无毒弹。",
+        "group": "validation",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 7 天 Small Game Hunting",
+        "nameEn": "Non-Resident 7-Day Small Game Hunting License",
+        "nonresidentFee": 38,
+        "noteZh": "**$38**（另收 $2.49 处理费（processing fee）和 $3 代理费（agent fee）），连续 7 天。短途打野鸭：$38 + 州水禽印花 $19 + 联邦鸭票 $29 = **$86**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Small Game & Migratory Game Birds（2026-27 小型猎物和候鸟季节、限额、光雁保护令）",
+        "url": "https://www.eregulations.com/mississippi/hunting/small-game-migratory-game-birds",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Hunting Regulations & Requirements（一般规定、滋扰动物、诱捕、候鸟印花和 HIP、短吻鳄许可）",
+        "url": "https://www.eregulations.com/mississippi/hunting/hunting-regulations-requirements",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "MDWFP：2026–2027 Mississippi Outdoor Digest（官方狩猎和钓鱼规则手册 PDF，60 页，eRegulations 托管）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26MSAB_LR.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "rosss-goose",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "细嘴雁和雪雁、蓝雁合计：常规雁季每天 20 只、不限持有；光雁保护令期间不限量（要免费的保护令许可号、无毒弹，可用电子哨和不加塞的霰弹枪）。",
+    "seasonsZh": "**2026-27，全州一个区**\n- 9 月加拿大雁季：9 月 1–30 日（已过；Leflore 县 Roebuck Lake 关闭）\n- 常规雁季：11 月 13–29 日、12 月 4–6 日、**12 月 9 日–1 月 31 日**\n- 光雁保护令（只限雪雁、蓝雁、细嘴雁）：10 月 1 日–11 月 12 日、11 月 30 日–12 月 3 日、**2 月 1–5 日、2 月 8 日–3 月 31 日**\n- 青少年 / 退伍军人水禽日：2027 年 2 月 6–7 日",
+    "bagLimitZh": "- 常规季每天 20 只（和雪雁、蓝雁合计），不限持有；保护令期间不限量",
+    "tagFees": [
+      {
+        "nameZh": "非居民 Small Game Hunting 年度狩猎执照（不能打鹿、火鸡和野猪）",
+        "nameEn": "Non-Resident Small Game Hunting License (annual)",
+        "residentFee": 10,
+        "nonresidentFee": 95,
+        "noteZh": "**非居民 $95**（另收 $2.49 处理费（processing fee）和 $3 代理费（agent fee）），自签发日起 1 年有效。手册的价格表没写它包括哪些猎物，只写「All deer, turkey, and hog hunters must purchase an All Game Hunting License or Lifetime License」——所以打野鸭和雁、鸽、小丘鹬、沙锥、秧鸡、短嘴鸦、山齿鹑、松鼠、兔、浣熊等用它就够（All Game 也包括这些）。居民对照：Small Game Hunting/Freshwater Fishing **$10**。短途可买 7 天版 $38。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "密西西比州水禽印花（State Waterfowl Stamp，电子）",
+        "nameEn": "Mississippi State Waterfowl Stamp",
+        "residentFee": 10,
+        "nonresidentFee": 19,
+        "noteZh": "**非居民 $19、居民 $10**（另收 $2.49 处理费（processing fee）和 $1 代理费（agent fee））：「Electronic privilege required for any person 16 years of age and older when hunting waterfowl. Federal Stamp also required.」只有野鸭和雁要；「Dove, rail, gallinule, coot, woodcock, crows, and snipe are not classified as waterfowl and may be hunted without such stamps.」65 岁以上和终身执照持有人也要买。光雁保护令也要。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp，电子）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp (electronic)",
+        "residentFee": 29,
+        "nonresidentFee": 29,
+        "noteZh": "手册价 **$29**（另收 $2.49 处理费（processing fee）和 $1 代理费（agent fee）；联邦印花面值以 USFWS 为准），16 岁以上打野鸭和雁都要：「Electronic stamp is valid for waterfowl hunting through June 30. A physical stamp will be mailed to your specified mailing address after March 10.」实体印花要在正面签名。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (H.I.P.) certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费，买执照时做「Migratory Bird Survey」即可：「All licensed hunters hunting migratory game birds (dove, rail, gallinule, coot, woodcock, snipe, crows, and waterfowl (ducks and geese) must be H.I.P. (Harvest Information Program) certified.」每个州要分别登记。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "光雁保护令许可号（Light Goose Conservation Order Permit，免费）",
+        "nameEn": "Light Goose Conservation Order permit number (free)",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费：「To participate in the Light Goose Conservation Order, hunters need a valid Mississippi hunting license, state waterfowl stamp, and a free Light Goose Conservation Order permit number.」在 MDWFP 网站拿（本站访问不了）。保护令期间只准打雪雁、蓝雁和细嘴雁，可用电子哨和不加塞的霰弹枪，必须用无毒弹。",
+        "group": "validation",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 7 天 Small Game Hunting",
+        "nameEn": "Non-Resident 7-Day Small Game Hunting License",
+        "nonresidentFee": 38,
+        "noteZh": "**$38**（另收 $2.49 处理费（processing fee）和 $3 代理费（agent fee）），连续 7 天。短途打野鸭：$38 + 州水禽印花 $19 + 联邦鸭票 $29 = **$86**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Small Game & Migratory Game Birds（2026-27 小型猎物和候鸟季节、限额、光雁保护令）",
+        "url": "https://www.eregulations.com/mississippi/hunting/small-game-migratory-game-birds",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Hunting Regulations & Requirements（一般规定、滋扰动物、诱捕、候鸟印花和 HIP、短吻鳄许可）",
+        "url": "https://www.eregulations.com/mississippi/hunting/hunting-regulations-requirements",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "MDWFP：2026–2027 Mississippi Outdoor Digest（官方狩猎和钓鱼规则手册 PDF，60 页，eRegulations 托管）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26MSAB_LR.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "brant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "黑雁和其他雁同季（11 月 13–29 日、12 月 4–6 日、12 月 9 日–1 月 31 日），每天 1 只、持有 3 只。非居民：Small Game + 州水禽印花 + 联邦鸭票 + HIP。",
+    "seasonsZh": "- 常规雁季：11 月 13–29 日、12 月 4–6 日、12 月 9 日–1 月 31 日",
+    "bagLimitZh": "- 每天 1 只，持有 3 只",
+    "tagFees": [
+      {
+        "nameZh": "非居民 Small Game Hunting 年度狩猎执照（不能打鹿、火鸡和野猪）",
+        "nameEn": "Non-Resident Small Game Hunting License (annual)",
+        "residentFee": 10,
+        "nonresidentFee": 95,
+        "noteZh": "**非居民 $95**（另收 $2.49 处理费（processing fee）和 $3 代理费（agent fee）），自签发日起 1 年有效。手册的价格表没写它包括哪些猎物，只写「All deer, turkey, and hog hunters must purchase an All Game Hunting License or Lifetime License」——所以打野鸭和雁、鸽、小丘鹬、沙锥、秧鸡、短嘴鸦、山齿鹑、松鼠、兔、浣熊等用它就够（All Game 也包括这些）。居民对照：Small Game Hunting/Freshwater Fishing **$10**。短途可买 7 天版 $38。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "密西西比州水禽印花（State Waterfowl Stamp，电子）",
+        "nameEn": "Mississippi State Waterfowl Stamp",
+        "residentFee": 10,
+        "nonresidentFee": 19,
+        "noteZh": "**非居民 $19、居民 $10**（另收 $2.49 处理费（processing fee）和 $1 代理费（agent fee））：「Electronic privilege required for any person 16 years of age and older when hunting waterfowl. Federal Stamp also required.」只有野鸭和雁要；「Dove, rail, gallinule, coot, woodcock, crows, and snipe are not classified as waterfowl and may be hunted without such stamps.」65 岁以上和终身执照持有人也要买。光雁保护令也要。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp，电子）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp (electronic)",
+        "residentFee": 29,
+        "nonresidentFee": 29,
+        "noteZh": "手册价 **$29**（另收 $2.49 处理费（processing fee）和 $1 代理费（agent fee）；联邦印花面值以 USFWS 为准），16 岁以上打野鸭和雁都要：「Electronic stamp is valid for waterfowl hunting through June 30. A physical stamp will be mailed to your specified mailing address after March 10.」实体印花要在正面签名。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (H.I.P.) certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费，买执照时做「Migratory Bird Survey」即可：「All licensed hunters hunting migratory game birds (dove, rail, gallinule, coot, woodcock, snipe, crows, and waterfowl (ducks and geese) must be H.I.P. (Harvest Information Program) certified.」每个州要分别登记。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 7 天 Small Game Hunting",
+        "nameEn": "Non-Resident 7-Day Small Game Hunting License",
+        "nonresidentFee": 38,
+        "noteZh": "**$38**（另收 $2.49 处理费（processing fee）和 $3 代理费（agent fee）），连续 7 天。短途打野鸭：$38 + 州水禽印花 $19 + 联邦鸭票 $29 = **$86**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "WMA 使用许可（Wildlife Management Area User Permit）",
+        "nameEn": "Wildlife Management Area User Permit",
+        "residentFee": 15,
+        "nonresidentFee": 30,
+        "noteZh": "**非居民 $30、居民 $15**（另收 $2.49 处理费（processing fee）和 $1 代理费（agent fee）），进 MDWFP 的任何 WMA 之前就要买：「Must be purchased prior to ANY use of a Wildlife Management Area and in addition to any other required hunting/fishing license; however, on U.S. Forest Service Wildlife Management Areas, permits are only required for hunting, fishing, and trapping.」国家森林上的 14 个 WMA 只有打猎、钓鱼、诱捕要。终身执照持有人也要另买（非居民表：「These permits are required in addition to any Non-Resident Lifetime License previously sold.」）。WMA 的季节和抽签猎只在 MDWFP 网站。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Small Game & Migratory Game Birds（2026-27 小型猎物和候鸟季节、限额、光雁保护令）",
+        "url": "https://www.eregulations.com/mississippi/hunting/small-game-migratory-game-birds",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "MDWFP：2026–2027 Mississippi Outdoor Digest（官方狩猎和钓鱼规则手册 PDF，60 页，eRegulations 托管）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26MSAB_LR.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "mourning-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "哀鸽和白翅哀鸽 2026-27 年**全州一个区**（「(Statewide)」），三段：9 月 5 日–10 月 4 日、10 月 24 日–11 月 22 日、**12 月 26 日–2027 年 1 月 24 日**，每天合计 15 只。只要 Small Game 执照和 HIP，不用印花。WMA 的鸽场按 WMA 规定。",
+    "seasonsZh": "- 9 月 5 日–10 月 4 日；10 月 24 日–11 月 22 日；12 月 26 日–1 月 24 日（全州）",
+    "bagLimitZh": "- 哀鸽和白翅哀鸽合计每天 15 只、持有 45 只",
+    "tagFees": [
+      {
+        "nameZh": "非居民 Small Game Hunting 年度狩猎执照（不能打鹿、火鸡和野猪）",
+        "nameEn": "Non-Resident Small Game Hunting License (annual)",
+        "residentFee": 10,
+        "nonresidentFee": 95,
+        "noteZh": "**非居民 $95**（另收 $2.49 处理费（processing fee）和 $3 代理费（agent fee）），自签发日起 1 年有效。手册的价格表没写它包括哪些猎物，只写「All deer, turkey, and hog hunters must purchase an All Game Hunting License or Lifetime License」——所以打野鸭和雁、鸽、小丘鹬、沙锥、秧鸡、短嘴鸦、山齿鹑、松鼠、兔、浣熊等用它就够（All Game 也包括这些）。居民对照：Small Game Hunting/Freshwater Fishing **$10**。短途可买 7 天版 $38。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (H.I.P.) certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费，买执照时做「Migratory Bird Survey」即可：「All licensed hunters hunting migratory game birds (dove, rail, gallinule, coot, woodcock, snipe, crows, and waterfowl (ducks and geese) must be H.I.P. (Harvest Information Program) certified.」每个州要分别登记。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 7 天 Small Game Hunting",
+        "nameEn": "Non-Resident 7-Day Small Game Hunting License",
+        "nonresidentFee": 38,
+        "noteZh": "**$38**（另收 $2.49 处理费（processing fee）和 $3 代理费（agent fee）），连续 7 天。短途打野鸭：$38 + 州水禽印花 $19 + 联邦鸭票 $29 = **$86**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Small Game & Migratory Game Birds（2026-27 小型猎物和候鸟季节、限额、光雁保护令）",
+        "url": "https://www.eregulations.com/mississippi/hunting/small-game-migratory-game-birds",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Hunting Regulations & Requirements（一般规定、滋扰动物、诱捕、候鸟印花和 HIP、短吻鳄许可）",
+        "url": "https://www.eregulations.com/mississippi/hunting/hunting-regulations-requirements",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "MDWFP：2026–2027 Mississippi Outdoor Digest（官方狩猎和钓鱼规则手册 PDF，60 页，eRegulations 托管）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26MSAB_LR.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "white-winged-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "白翅哀鸽和哀鸽同季同限额：9 月 5 日–10 月 4 日、10 月 24 日–11 月 22 日、12 月 26 日–1 月 24 日，合计每天 15 只。",
+    "seasonsZh": "- 同哀鸽",
+    "bagLimitZh": "- 和哀鸽合计每天 15 只、持有 45 只",
+    "tagFees": [
+      {
+        "nameZh": "非居民 Small Game Hunting 年度狩猎执照（不能打鹿、火鸡和野猪）",
+        "nameEn": "Non-Resident Small Game Hunting License (annual)",
+        "residentFee": 10,
+        "nonresidentFee": 95,
+        "noteZh": "**非居民 $95**（另收 $2.49 处理费（processing fee）和 $3 代理费（agent fee）），自签发日起 1 年有效。手册的价格表没写它包括哪些猎物，只写「All deer, turkey, and hog hunters must purchase an All Game Hunting License or Lifetime License」——所以打野鸭和雁、鸽、小丘鹬、沙锥、秧鸡、短嘴鸦、山齿鹑、松鼠、兔、浣熊等用它就够（All Game 也包括这些）。居民对照：Small Game Hunting/Freshwater Fishing **$10**。短途可买 7 天版 $38。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (H.I.P.) certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费，买执照时做「Migratory Bird Survey」即可：「All licensed hunters hunting migratory game birds (dove, rail, gallinule, coot, woodcock, snipe, crows, and waterfowl (ducks and geese) must be H.I.P. (Harvest Information Program) certified.」每个州要分别登记。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 7 天 Small Game Hunting",
+        "nameEn": "Non-Resident 7-Day Small Game Hunting License",
+        "nonresidentFee": 38,
+        "noteZh": "**$38**（另收 $2.49 处理费（processing fee）和 $3 代理费（agent fee）），连续 7 天。短途打野鸭：$38 + 州水禽印花 $19 + 联邦鸭票 $29 = **$86**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Small Game & Migratory Game Birds（2026-27 小型猎物和候鸟季节、限额、光雁保护令）",
+        "url": "https://www.eregulations.com/mississippi/hunting/small-game-migratory-game-birds",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "MDWFP：2026–2027 Mississippi Outdoor Digest（官方狩猎和钓鱼规则手册 PDF，60 页，eRegulations 托管）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26MSAB_LR.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "american-woodcock",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "小丘鹬 12 月 18 日–2027 年 1 月 31 日，每天 3 只。只要 Small Game 和 HIP。",
+    "seasonsZh": "- 12 月 18 日–1 月 31 日",
+    "bagLimitZh": "- 每天 3 只，持有 9 只",
+    "tagFees": [
+      {
+        "nameZh": "非居民 Small Game Hunting 年度狩猎执照（不能打鹿、火鸡和野猪）",
+        "nameEn": "Non-Resident Small Game Hunting License (annual)",
+        "residentFee": 10,
+        "nonresidentFee": 95,
+        "noteZh": "**非居民 $95**（另收 $2.49 处理费（processing fee）和 $3 代理费（agent fee）），自签发日起 1 年有效。手册的价格表没写它包括哪些猎物，只写「All deer, turkey, and hog hunters must purchase an All Game Hunting License or Lifetime License」——所以打野鸭和雁、鸽、小丘鹬、沙锥、秧鸡、短嘴鸦、山齿鹑、松鼠、兔、浣熊等用它就够（All Game 也包括这些）。居民对照：Small Game Hunting/Freshwater Fishing **$10**。短途可买 7 天版 $38。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (H.I.P.) certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费，买执照时做「Migratory Bird Survey」即可：「All licensed hunters hunting migratory game birds (dove, rail, gallinule, coot, woodcock, snipe, crows, and waterfowl (ducks and geese) must be H.I.P. (Harvest Information Program) certified.」每个州要分别登记。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 7 天 Small Game Hunting",
+        "nameEn": "Non-Resident 7-Day Small Game Hunting License",
+        "nonresidentFee": 38,
+        "noteZh": "**$38**（另收 $2.49 处理费（processing fee）和 $3 代理费（agent fee）），连续 7 天。短途打野鸭：$38 + 州水禽印花 $19 + 联邦鸭票 $29 = **$86**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Small Game & Migratory Game Birds（2026-27 小型猎物和候鸟季节、限额、光雁保护令）",
+        "url": "https://www.eregulations.com/mississippi/hunting/small-game-migratory-game-birds",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "MDWFP：2026–2027 Mississippi Outdoor Digest（官方狩猎和钓鱼规则手册 PDF，60 页，eRegulations 托管）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26MSAB_LR.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "wilsons-snipe",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "威氏沙锥 11 月 14 日–2027 年 2 月 28 日，每天 8 只。只要 Small Game 和 HIP。",
+    "seasonsZh": "- 11 月 14 日–2 月 28 日",
+    "bagLimitZh": "- 每天 8 只，持有 24 只",
+    "tagFees": [
+      {
+        "nameZh": "非居民 Small Game Hunting 年度狩猎执照（不能打鹿、火鸡和野猪）",
+        "nameEn": "Non-Resident Small Game Hunting License (annual)",
+        "residentFee": 10,
+        "nonresidentFee": 95,
+        "noteZh": "**非居民 $95**（另收 $2.49 处理费（processing fee）和 $3 代理费（agent fee）），自签发日起 1 年有效。手册的价格表没写它包括哪些猎物，只写「All deer, turkey, and hog hunters must purchase an All Game Hunting License or Lifetime License」——所以打野鸭和雁、鸽、小丘鹬、沙锥、秧鸡、短嘴鸦、山齿鹑、松鼠、兔、浣熊等用它就够（All Game 也包括这些）。居民对照：Small Game Hunting/Freshwater Fishing **$10**。短途可买 7 天版 $38。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (H.I.P.) certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费，买执照时做「Migratory Bird Survey」即可：「All licensed hunters hunting migratory game birds (dove, rail, gallinule, coot, woodcock, snipe, crows, and waterfowl (ducks and geese) must be H.I.P. (Harvest Information Program) certified.」每个州要分别登记。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 7 天 Small Game Hunting",
+        "nameEn": "Non-Resident 7-Day Small Game Hunting License",
+        "nonresidentFee": 38,
+        "noteZh": "**$38**（另收 $2.49 处理费（processing fee）和 $3 代理费（agent fee）），连续 7 天。短途打野鸭：$38 + 州水禽印花 $19 + 联邦鸭票 $29 = **$86**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Small Game & Migratory Game Birds（2026-27 小型猎物和候鸟季节、限额、光雁保护令）",
+        "url": "https://www.eregulations.com/mississippi/hunting/small-game-migratory-game-birds",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "MDWFP：2026–2027 Mississippi Outdoor Digest（官方狩猎和钓鱼规则手册 PDF，60 页，eRegulations 托管）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26MSAB_LR.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "rails",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "秧鸡两段：9 月 1–30 日、11 月 22 日–12 月 31 日；索拉和弗吉尼亚秧鸡合计每天 25 只，长嘴秧鸡和王秧鸡合计每天 15 只。只要 Small Game 和 HIP。",
+    "seasonsZh": "- 9 月 1–30 日；11 月 22 日–12 月 31 日",
+    "bagLimitZh": "- 索拉 + 弗吉尼亚秧鸡每天 25 只（持有 75）\n- 长嘴秧鸡 + 王秧鸡每天 15 只（持有 45）",
+    "tagFees": [
+      {
+        "nameZh": "非居民 Small Game Hunting 年度狩猎执照（不能打鹿、火鸡和野猪）",
+        "nameEn": "Non-Resident Small Game Hunting License (annual)",
+        "residentFee": 10,
+        "nonresidentFee": 95,
+        "noteZh": "**非居民 $95**（另收 $2.49 处理费（processing fee）和 $3 代理费（agent fee）），自签发日起 1 年有效。手册的价格表没写它包括哪些猎物，只写「All deer, turkey, and hog hunters must purchase an All Game Hunting License or Lifetime License」——所以打野鸭和雁、鸽、小丘鹬、沙锥、秧鸡、短嘴鸦、山齿鹑、松鼠、兔、浣熊等用它就够（All Game 也包括这些）。居民对照：Small Game Hunting/Freshwater Fishing **$10**。短途可买 7 天版 $38。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (H.I.P.) certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费，买执照时做「Migratory Bird Survey」即可：「All licensed hunters hunting migratory game birds (dove, rail, gallinule, coot, woodcock, snipe, crows, and waterfowl (ducks and geese) must be H.I.P. (Harvest Information Program) certified.」每个州要分别登记。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 7 天 Small Game Hunting",
+        "nameEn": "Non-Resident 7-Day Small Game Hunting License",
+        "nonresidentFee": 38,
+        "noteZh": "**$38**（另收 $2.49 处理费（processing fee）和 $3 代理费（agent fee）），连续 7 天。短途打野鸭：$38 + 州水禽印花 $19 + 联邦鸭票 $29 = **$86**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Small Game & Migratory Game Birds（2026-27 小型猎物和候鸟季节、限额、光雁保护令）",
+        "url": "https://www.eregulations.com/mississippi/hunting/small-game-migratory-game-birds",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "MDWFP：2026–2027 Mississippi Outdoor Digest（官方狩猎和钓鱼规则手册 PDF，60 页，eRegulations 托管）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26MSAB_LR.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "gallinules",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "美洲黑水鸡和紫青水鸡和秧鸡同季（9 月 1–30 日、11 月 22 日–12 月 31 日），合计每天 15 只。只要 Small Game 和 HIP。",
+    "seasonsZh": "- 9 月 1–30 日；11 月 22 日–12 月 31 日",
+    "bagLimitZh": "- 美洲黑水鸡和紫青水鸡合计每天 15 只、持有 45 只",
+    "tagFees": [
+      {
+        "nameZh": "非居民 Small Game Hunting 年度狩猎执照（不能打鹿、火鸡和野猪）",
+        "nameEn": "Non-Resident Small Game Hunting License (annual)",
+        "residentFee": 10,
+        "nonresidentFee": 95,
+        "noteZh": "**非居民 $95**（另收 $2.49 处理费（processing fee）和 $3 代理费（agent fee）），自签发日起 1 年有效。手册的价格表没写它包括哪些猎物，只写「All deer, turkey, and hog hunters must purchase an All Game Hunting License or Lifetime License」——所以打野鸭和雁、鸽、小丘鹬、沙锥、秧鸡、短嘴鸦、山齿鹑、松鼠、兔、浣熊等用它就够（All Game 也包括这些）。居民对照：Small Game Hunting/Freshwater Fishing **$10**。短途可买 7 天版 $38。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (H.I.P.) certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费，买执照时做「Migratory Bird Survey」即可：「All licensed hunters hunting migratory game birds (dove, rail, gallinule, coot, woodcock, snipe, crows, and waterfowl (ducks and geese) must be H.I.P. (Harvest Information Program) certified.」每个州要分别登记。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 7 天 Small Game Hunting",
+        "nameEn": "Non-Resident 7-Day Small Game Hunting License",
+        "nonresidentFee": 38,
+        "noteZh": "**$38**（另收 $2.49 处理费（processing fee）和 $3 代理费（agent fee）），连续 7 天。短途打野鸭：$38 + 州水禽印花 $19 + 联邦鸭票 $29 = **$86**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Small Game & Migratory Game Birds（2026-27 小型猎物和候鸟季节、限额、光雁保护令）",
+        "url": "https://www.eregulations.com/mississippi/hunting/small-game-migratory-game-birds",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "MDWFP：2026–2027 Mississippi Outdoor Digest（官方狩猎和钓鱼规则手册 PDF，60 页，eRegulations 托管）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26MSAB_LR.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "american-crow",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "短嘴鸦 11 月 7 日–2027 年 2 月 28 日，不限量；可以用电子哨。要 HIP（手册把短嘴鸦列在候鸟里）。",
+    "seasonsZh": "- 11 月 7 日–2 月 28 日",
+    "bagLimitZh": "- 不限",
+    "tagFees": [
+      {
+        "nameZh": "非居民 Small Game Hunting 年度狩猎执照（不能打鹿、火鸡和野猪）",
+        "nameEn": "Non-Resident Small Game Hunting License (annual)",
+        "residentFee": 10,
+        "nonresidentFee": 95,
+        "noteZh": "**非居民 $95**（另收 $2.49 处理费（processing fee）和 $3 代理费（agent fee）），自签发日起 1 年有效。手册的价格表没写它包括哪些猎物，只写「All deer, turkey, and hog hunters must purchase an All Game Hunting License or Lifetime License」——所以打野鸭和雁、鸽、小丘鹬、沙锥、秧鸡、短嘴鸦、山齿鹑、松鼠、兔、浣熊等用它就够（All Game 也包括这些）。居民对照：Small Game Hunting/Freshwater Fishing **$10**。短途可买 7 天版 $38。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (H.I.P.) certification",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "免费，买执照时做「Migratory Bird Survey」即可：「All licensed hunters hunting migratory game birds (dove, rail, gallinule, coot, woodcock, snipe, crows, and waterfowl (ducks and geese) must be H.I.P. (Harvest Information Program) certified.」每个州要分别登记。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 7 天 Small Game Hunting",
+        "nameEn": "Non-Resident 7-Day Small Game Hunting License",
+        "nonresidentFee": 38,
+        "noteZh": "**$38**（另收 $2.49 处理费（processing fee）和 $3 代理费（agent fee）），连续 7 天。短途打野鸭：$38 + 州水禽印花 $19 + 联邦鸭票 $29 = **$86**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Small Game & Migratory Game Birds（2026-27 小型猎物和候鸟季节、限额、光雁保护令）",
+        "url": "https://www.eregulations.com/mississippi/hunting/small-game-migratory-game-birds",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Hunting Regulations & Requirements（一般规定、滋扰动物、诱捕、候鸟印花和 HIP、短吻鳄许可）",
+        "url": "https://www.eregulations.com/mississippi/hunting/hunting-regulations-requirements",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "MDWFP：2026–2027 Mississippi Outdoor Digest（官方狩猎和钓鱼规则手册 PDF，60 页，eRegulations 托管）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26MSAB_LR.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "bobwhite-quail",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "山齿鹑 11 月 26 日–2027 年 3 月 7 日，每天 8 只。非居民 Small Game $95（7 天 $38）。国家森林上打山齿鹑要穿荧光橙或粉色的背心或帽子；商业狩猎场另有狩猎场执照（$13）。",
+    "seasonsZh": "- 11 月 26 日–3 月 7 日",
+    "bagLimitZh": "- 每天 8 只",
+    "tagFees": [
+      {
+        "nameZh": "非居民 Small Game Hunting 年度狩猎执照（不能打鹿、火鸡和野猪）",
+        "nameEn": "Non-Resident Small Game Hunting License (annual)",
+        "residentFee": 10,
+        "nonresidentFee": 95,
+        "noteZh": "**非居民 $95**（另收 $2.49 处理费（processing fee）和 $3 代理费（agent fee）），自签发日起 1 年有效。手册的价格表没写它包括哪些猎物，只写「All deer, turkey, and hog hunters must purchase an All Game Hunting License or Lifetime License」——所以打野鸭和雁、鸽、小丘鹬、沙锥、秧鸡、短嘴鸦、山齿鹑、松鼠、兔、浣熊等用它就够（All Game 也包括这些）。居民对照：Small Game Hunting/Freshwater Fishing **$10**。短途可买 7 天版 $38。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 7 天 Small Game Hunting",
+        "nameEn": "Non-Resident 7-Day Small Game Hunting License",
+        "nonresidentFee": 38,
+        "noteZh": "**$38**（另收 $2.49 处理费（processing fee）和 $3 代理费（agent fee）），连续 7 天。短途打野鸭：$38 + 州水禽印花 $19 + 联邦鸭票 $29 = **$86**。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民狩猎场执照（Shooting Preserve）",
+        "nameEn": "Non-Resident Shooting Preserve License",
+        "nonresidentFee": 13,
+        "noteZh": "**$13**（另收 $2.49 处理费（processing fee）和 $1 代理费（agent fee）），只在商业狩猎场里打放养的禽鸟用；手册没写细则。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Small Game & Migratory Game Birds（2026-27 小型猎物和候鸟季节、限额、光雁保护令）",
+        "url": "https://www.eregulations.com/mississippi/hunting/small-game-migratory-game-birds",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Hunting & Recreation on National Forests（国家森林狩猎规定、国家森林上的 14 个 WMA、USDA 林务局禁令）",
+        "url": "https://www.eregulations.com/mississippi/hunting/hunting-recreation-on-national-forests",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Non-Resident License Prices（2026-27 非居民执照、许可和印花价格；2026 年 8 月 14 日更新）",
+        "url": "https://www.eregulations.com/mississippi/hunting/non-resident-license-prices",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "MDWFP：2026–2027 Mississippi Outdoor Digest（官方狩猎和钓鱼规则手册 PDF，60 页，eRegulations 托管）",
+        "url": "https://www.eregulations.com/assets/docs/guides/26MSAB_LR.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  }
+]

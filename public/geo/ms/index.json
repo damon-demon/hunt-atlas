@@ -1,0 +1,912 @@
+{
+  "mapNoteZh": "密西西比州共 5 个地图层，没有从 PDF 地图或图片描图：县界（82 个县）来自美国人口普查局 TIGER/Line 2025（公有领域）；鹿管理单元（Deer Management Units：North Central、Hills、Delta、Southeast）是按 2026—27 年 MDWFP《Outdoor Digest》的文字在 TIGER/Line 的县界和公路上画出的：North Central 是 Alcorn、Benton、DeSoto、Marshall、Tate、Tippah 六个县；Delta 是 I-55 以西、I-20 以北，加上 I-20 以南、US 61 以西（分界线从 Panola 和 Tate 两县交界处沿 I-55 向南到 Jackson，沿 I-20 向西到 Vicksburg，再沿 US 61 向南到路易斯安那州界）；Southeast 是 US 84 以南、MS 35 以东；其余是 Hills。分界线按文字字面画：Jackson 东边 Rankin 县在 I-55 以西、I-20 以北的一小块（约 0.9 平方公里）也划进 Delta。野生动物管理区（WMA）和国家森林来自美国地质调查局（USGS）的 PAD-US 4.1 公共土地数据库（公有领域）；WMA 边界是 MDWFP 2012 年提供给 PAD-US 的版本，之后新设、扩大或缩小的部分没有反映，Natchez State Park WMA 画的是整个州立公园，Cossar State Park WMA 画的是州立公园的边界。国家野生动物保护区（NWR）是美国鱼类及野生动物管理局（USFWS）2026—2027 年狩猎单元图层里可以打猎的单元，每个保护区合并成一块。WMA、国家森林和保护区会重叠（14 个 WMA 在国家森林里）。密西西比州野生动物、渔业和公园部（MDWFP）的网站不允许本站爬虫访问，所以没有用 MDWFP 自己的地图。鹿管理单元的季节适用于私有土地和开放公共土地（国家森林、陆军工程兵团土地等）；WMA 不算开放公共土地，有自己的季节；Holly Springs 国家森林有特别规定。火鸡、鸽子、水禽和小型猎物的季节全州统一，没有分区。没有画：短吻鳄的 7 个公共水域狩猎区（手册只说有 7 个区，没有给出名称和边界）、4 处没有可用边界的 WMA（Alligator、Phil Bryant、Riverfront、William C. (Billy) Deviney）、WMA 和保护区内部的分区、国家森林里的休闲区和行政用地、Camp Shelby 的禁入区（Impact Closure Area），以及 Theodore Roosevelt 国家野生动物保护区（USFWS 的保护区网页说保护区土地仍然关闭狩猎）和不开放狩猎的 Mississippi Sandhill Crane 保护区。各边界只供规划参考，现场以标示为准；USFWS 说明狩猎单元图层只供参考，不是法律测量。为了加载快做了简化：只删减多余的点，相邻分区共用的边界简化后仍重合，边界最多偏离约 16 米；很小的岛和地块会被省略。",
+  "center": [
+    32.7,
+    -89.7
+  ],
+  "zoom": 7,
+  "layers": [
+    {
+      "layer": "counties",
+      "nameZh": "县界（82 个县：North Central 鹿管理单元、Roebuck Lake 等按县的规则）",
+      "file": "counties.geojson",
+      "source": {
+        "label": "U.S. Census Bureau, TIGER/Line 2025 county subdivisions of Mississippi (tl_2025_28_cousub, dissolved to the 82 counties; county names from tl_2025_us_county)",
+        "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUSUB/tl_2025_28_cousub.zip",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "MDWFP, 2026-2027 Mississippi Outdoor Digest (eRegulations), White-tailed Deer Hunting (\"Deer Management Units\": North Central, Hills, Southeast, Delta)",
+          "url": "https://www.eregulations.com/mississippi/hunting/white-tailed-deer-hunting",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "adams",
+          "name": "Adams County"
+        },
+        {
+          "zoneId": "alcorn",
+          "name": "Alcorn County"
+        },
+        {
+          "zoneId": "amite",
+          "name": "Amite County"
+        },
+        {
+          "zoneId": "attala",
+          "name": "Attala County"
+        },
+        {
+          "zoneId": "benton",
+          "name": "Benton County"
+        },
+        {
+          "zoneId": "bolivar",
+          "name": "Bolivar County"
+        },
+        {
+          "zoneId": "calhoun",
+          "name": "Calhoun County"
+        },
+        {
+          "zoneId": "carroll",
+          "name": "Carroll County"
+        },
+        {
+          "zoneId": "chickasaw",
+          "name": "Chickasaw County"
+        },
+        {
+          "zoneId": "choctaw",
+          "name": "Choctaw County"
+        },
+        {
+          "zoneId": "claiborne",
+          "name": "Claiborne County"
+        },
+        {
+          "zoneId": "clarke",
+          "name": "Clarke County"
+        },
+        {
+          "zoneId": "clay",
+          "name": "Clay County"
+        },
+        {
+          "zoneId": "coahoma",
+          "name": "Coahoma County"
+        },
+        {
+          "zoneId": "copiah",
+          "name": "Copiah County"
+        },
+        {
+          "zoneId": "covington",
+          "name": "Covington County"
+        },
+        {
+          "zoneId": "desoto",
+          "name": "DeSoto County"
+        },
+        {
+          "zoneId": "forrest",
+          "name": "Forrest County"
+        },
+        {
+          "zoneId": "franklin",
+          "name": "Franklin County"
+        },
+        {
+          "zoneId": "george",
+          "name": "George County"
+        },
+        {
+          "zoneId": "greene",
+          "name": "Greene County"
+        },
+        {
+          "zoneId": "grenada",
+          "name": "Grenada County"
+        },
+        {
+          "zoneId": "hancock",
+          "name": "Hancock County"
+        },
+        {
+          "zoneId": "harrison",
+          "name": "Harrison County"
+        },
+        {
+          "zoneId": "hinds",
+          "name": "Hinds County"
+        },
+        {
+          "zoneId": "holmes",
+          "name": "Holmes County"
+        },
+        {
+          "zoneId": "humphreys",
+          "name": "Humphreys County"
+        },
+        {
+          "zoneId": "issaquena",
+          "name": "Issaquena County"
+        },
+        {
+          "zoneId": "itawamba",
+          "name": "Itawamba County"
+        },
+        {
+          "zoneId": "jackson",
+          "name": "Jackson County"
+        },
+        {
+          "zoneId": "jasper",
+          "name": "Jasper County"
+        },
+        {
+          "zoneId": "jefferson",
+          "name": "Jefferson County"
+        },
+        {
+          "zoneId": "jefferson-davis",
+          "name": "Jefferson Davis County"
+        },
+        {
+          "zoneId": "jones",
+          "name": "Jones County"
+        },
+        {
+          "zoneId": "kemper",
+          "name": "Kemper County"
+        },
+        {
+          "zoneId": "lafayette",
+          "name": "Lafayette County"
+        },
+        {
+          "zoneId": "lamar",
+          "name": "Lamar County"
+        },
+        {
+          "zoneId": "lauderdale",
+          "name": "Lauderdale County"
+        },
+        {
+          "zoneId": "lawrence",
+          "name": "Lawrence County"
+        },
+        {
+          "zoneId": "leake",
+          "name": "Leake County"
+        },
+        {
+          "zoneId": "lee",
+          "name": "Lee County"
+        },
+        {
+          "zoneId": "leflore",
+          "name": "Leflore County"
+        },
+        {
+          "zoneId": "lincoln",
+          "name": "Lincoln County"
+        },
+        {
+          "zoneId": "lowndes",
+          "name": "Lowndes County"
+        },
+        {
+          "zoneId": "madison",
+          "name": "Madison County"
+        },
+        {
+          "zoneId": "marion",
+          "name": "Marion County"
+        },
+        {
+          "zoneId": "marshall",
+          "name": "Marshall County"
+        },
+        {
+          "zoneId": "monroe",
+          "name": "Monroe County"
+        },
+        {
+          "zoneId": "montgomery",
+          "name": "Montgomery County"
+        },
+        {
+          "zoneId": "neshoba",
+          "name": "Neshoba County"
+        },
+        {
+          "zoneId": "newton",
+          "name": "Newton County"
+        },
+        {
+          "zoneId": "noxubee",
+          "name": "Noxubee County"
+        },
+        {
+          "zoneId": "oktibbeha",
+          "name": "Oktibbeha County"
+        },
+        {
+          "zoneId": "panola",
+          "name": "Panola County"
+        },
+        {
+          "zoneId": "pearl-river",
+          "name": "Pearl River County"
+        },
+        {
+          "zoneId": "perry",
+          "name": "Perry County"
+        },
+        {
+          "zoneId": "pike",
+          "name": "Pike County"
+        },
+        {
+          "zoneId": "pontotoc",
+          "name": "Pontotoc County"
+        },
+        {
+          "zoneId": "prentiss",
+          "name": "Prentiss County"
+        },
+        {
+          "zoneId": "quitman",
+          "name": "Quitman County"
+        },
+        {
+          "zoneId": "rankin",
+          "name": "Rankin County"
+        },
+        {
+          "zoneId": "scott",
+          "name": "Scott County"
+        },
+        {
+          "zoneId": "sharkey",
+          "name": "Sharkey County"
+        },
+        {
+          "zoneId": "simpson",
+          "name": "Simpson County"
+        },
+        {
+          "zoneId": "smith",
+          "name": "Smith County"
+        },
+        {
+          "zoneId": "stone",
+          "name": "Stone County"
+        },
+        {
+          "zoneId": "sunflower",
+          "name": "Sunflower County"
+        },
+        {
+          "zoneId": "tallahatchie",
+          "name": "Tallahatchie County"
+        },
+        {
+          "zoneId": "tate",
+          "name": "Tate County"
+        },
+        {
+          "zoneId": "tippah",
+          "name": "Tippah County"
+        },
+        {
+          "zoneId": "tishomingo",
+          "name": "Tishomingo County"
+        },
+        {
+          "zoneId": "tunica",
+          "name": "Tunica County"
+        },
+        {
+          "zoneId": "union",
+          "name": "Union County"
+        },
+        {
+          "zoneId": "walthall",
+          "name": "Walthall County"
+        },
+        {
+          "zoneId": "warren",
+          "name": "Warren County"
+        },
+        {
+          "zoneId": "washington",
+          "name": "Washington County"
+        },
+        {
+          "zoneId": "wayne",
+          "name": "Wayne County"
+        },
+        {
+          "zoneId": "webster",
+          "name": "Webster County"
+        },
+        {
+          "zoneId": "wilkinson",
+          "name": "Wilkinson County"
+        },
+        {
+          "zoneId": "winston",
+          "name": "Winston County"
+        },
+        {
+          "zoneId": "yalobusha",
+          "name": "Yalobusha County"
+        },
+        {
+          "zoneId": "yazoo",
+          "name": "Yazoo County"
+        }
+      ]
+    },
+    {
+      "layer": "deer-zones",
+      "nameZh": "鹿管理单元（Deer Management Units：Hills、Delta、North Central、Southeast；私有土地和开放公共土地的鹿季、限额和合法雄鹿标准按单元）",
+      "file": "deer-zones.geojson",
+      "source": {
+        "label": "MDWFP, 2026-2027 Mississippi Outdoor Digest (eRegulations), White-tailed Deer Hunting (\"Deer Management Units\": North Central, Hills, Southeast, Delta)",
+        "url": "https://www.eregulations.com/mississippi/hunting/white-tailed-deer-hunting",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "MDWFP, 2026-2027 Mississippi Outdoor Digest (eRegulations), Deer Hunting Seasons (\"Hunting Seasons: North Central, Delta, Hills Deer Management Units\"; \"Hunting Seasons: Southeast Deer Management Unit\")",
+          "url": "https://www.eregulations.com/mississippi/hunting/deer-hunting-seasons",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 edges, faces and feature names of the counties a Deer Management Unit line crosses (tl_2025_28ccc_edges / _faces / _featnames: I-55, I-20, US 61, US 84, MS 35, county lines)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/EDGES/",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 county subdivisions of Mississippi (tl_2025_28_cousub, dissolved to the 82 counties; county names from tl_2025_us_county)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUSUB/tl_2025_28_cousub.zip",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "north-central",
+          "name": "North Central Deer Management Unit"
+        },
+        {
+          "zoneId": "hills",
+          "name": "Hills Deer Management Unit"
+        },
+        {
+          "zoneId": "delta",
+          "name": "Delta Deer Management Unit"
+        },
+        {
+          "zoneId": "southeast",
+          "name": "Southeast Deer Management Unit"
+        }
+      ]
+    },
+    {
+      "layer": "wmas",
+      "nameZh": "野生动物管理区（WMA，MDWFP 管理的公共狩猎地；边界为 MDWFP 2012 年版）",
+      "file": "wmas.geojson",
+      "source": {
+        "label": "USGS, PAD-US 4.1 \"PAD-US Manager Name\" (ArcGIS Online; Mississippi WMA polygons with GIS_Src \"MDWFP_WPAs2012.shp\" (MDWFP 2012, aggregated by MARIS), plus the PAD-US records of Calling Panther Lake (MDWFP) and George P. Cossar State Park)",
+        "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "MDWFP, 2026-2027 Mississippi Outdoor Digest (eRegulations), Wildlife Management Areas (\"MDWFP Wildlife Management Areas\", 54 areas; \"* Properties owned by the U.S. Forest Service\"; North Mississippi National Wildlife Refuge Complex)",
+          "url": "https://www.eregulations.com/mississippi/hunting/wildlife-management-areas",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "MDWFP, 2026-2027 Mississippi Outdoor Digest (eRegulations), Wildlife Management Area Information (acres and nearest town of each WMA)",
+          "url": "https://www.eregulations.com/mississippi/hunting/wildlife-management-area-information",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "MDWFP, 2026-2027 Mississippi Outdoor Digest (eRegulations), Hunting & Recreation on National Forests (\"National Forests in Mississippi, which include Bienville, Delta, DeSoto, Holly Springs, Homochitto, and Tombigbee\"; the 14 WMAs on national forests; the Camp Shelby Impact Closure Area)",
+          "url": "https://www.eregulations.com/mississippi/hunting/hunting-recreation-on-national-forests",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "bienville-wma",
+          "name": "Bienville WMA"
+        },
+        {
+          "zoneId": "black-prairie-wma",
+          "name": "Black Prairie WMA"
+        },
+        {
+          "zoneId": "calling-panther-lake-wma",
+          "name": "Calling Panther Lake WMA"
+        },
+        {
+          "zoneId": "canal-section-wma",
+          "name": "Canal Section WMA"
+        },
+        {
+          "zoneId": "canemount-wma",
+          "name": "Canemount WMA"
+        },
+        {
+          "zoneId": "caney-creek-wma",
+          "name": "Caney Creek WMA"
+        },
+        {
+          "zoneId": "caston-creek-wma",
+          "name": "Caston Creek WMA"
+        },
+        {
+          "zoneId": "charles-ray-nix-wma",
+          "name": "Charles Ray Nix WMA"
+        },
+        {
+          "zoneId": "charlie-capps-wma",
+          "name": "Charlie Capps WMA"
+        },
+        {
+          "zoneId": "chickasaw-wma",
+          "name": "Chickasaw WMA"
+        },
+        {
+          "zoneId": "chickasawhay-wma",
+          "name": "Chickasawhay WMA"
+        },
+        {
+          "zoneId": "choctaw-wma",
+          "name": "Choctaw WMA"
+        },
+        {
+          "zoneId": "copiah-county-wma",
+          "name": "Copiah County WMA"
+        },
+        {
+          "zoneId": "cossar-state-park-wma",
+          "name": "Cossar State Park WMA"
+        },
+        {
+          "zoneId": "divide-section-wma",
+          "name": "Divide Section WMA"
+        },
+        {
+          "zoneId": "hell-creek-wma",
+          "name": "Hell Creek WMA"
+        },
+        {
+          "zoneId": "howard-miller-wma",
+          "name": "Howard Miller WMA"
+        },
+        {
+          "zoneId": "john-bell-williams-wma",
+          "name": "John Bell Williams WMA"
+        },
+        {
+          "zoneId": "john-w-starr-memorial-forest-wma",
+          "name": "John W. Starr Memorial Forest WMA"
+        },
+        {
+          "zoneId": "lake-george-wma",
+          "name": "Lake George WMA"
+        },
+        {
+          "zoneId": "leaf-river-wma",
+          "name": "Leaf River WMA"
+        },
+        {
+          "zoneId": "leroy-percy-wma",
+          "name": "Leroy Percy WMA"
+        },
+        {
+          "zoneId": "little-biloxi-wma",
+          "name": "Little Biloxi WMA"
+        },
+        {
+          "zoneId": "mahannah-wma",
+          "name": "Mahannah WMA"
+        },
+        {
+          "zoneId": "malmaison-wma",
+          "name": "Malmaison WMA"
+        },
+        {
+          "zoneId": "marion-county-wma",
+          "name": "Marion County WMA"
+        },
+        {
+          "zoneId": "mason-creek-wma",
+          "name": "Mason Creek WMA"
+        },
+        {
+          "zoneId": "muscadine-farms-wma",
+          "name": "Muscadine Farms WMA"
+        },
+        {
+          "zoneId": "nanih-waiya-wma",
+          "name": "Nanih Waiya WMA"
+        },
+        {
+          "zoneId": "natchez-state-park-wma",
+          "name": "Natchez State Park WMA"
+        },
+        {
+          "zoneId": "okatibbee-wma",
+          "name": "Okatibbee WMA"
+        },
+        {
+          "zoneId": "okeefe-wma",
+          "name": "O'Keefe WMA"
+        },
+        {
+          "zoneId": "old-river-wma",
+          "name": "Old River WMA"
+        },
+        {
+          "zoneId": "pascagoula-river-wma",
+          "name": "Pascagoula River WMA"
+        },
+        {
+          "zoneId": "pearl-river-wma",
+          "name": "Pearl River WMA"
+        },
+        {
+          "zoneId": "red-creek-wma",
+          "name": "Red Creek WMA"
+        },
+        {
+          "zoneId": "sandy-creek-wma",
+          "name": "Sandy Creek WMA"
+        },
+        {
+          "zoneId": "shipland-wma",
+          "name": "Shipland WMA"
+        },
+        {
+          "zoneId": "sky-lake-wma",
+          "name": "Sky Lake WMA"
+        },
+        {
+          "zoneId": "stoneville-wma",
+          "name": "Stoneville WMA"
+        },
+        {
+          "zoneId": "sunflower-wma",
+          "name": "Sunflower WMA"
+        },
+        {
+          "zoneId": "tallahala-wma",
+          "name": "Tallahala WMA"
+        },
+        {
+          "zoneId": "theodore-a-mars-jr-memorial-wildlife-refuge",
+          "name": "Theodore A. Mars Jr. Memorial Wildlife Refuge"
+        },
+        {
+          "zoneId": "trim-cane-wma",
+          "name": "Trim Cane WMA"
+        },
+        {
+          "zoneId": "tuscumbia-wma",
+          "name": "Tuscumbia WMA"
+        },
+        {
+          "zoneId": "twin-oaks-wma",
+          "name": "Twin Oaks WMA"
+        },
+        {
+          "zoneId": "upper-sardis-wma",
+          "name": "Upper Sardis WMA"
+        },
+        {
+          "zoneId": "ward-bayou-wma",
+          "name": "Ward Bayou WMA"
+        },
+        {
+          "zoneId": "wolf-river-wma",
+          "name": "Wolf River WMA"
+        },
+        {
+          "zoneId": "yockanookany-wma",
+          "name": "Yockanookany WMA"
+        }
+      ]
+    },
+    {
+      "layer": "national-forests",
+      "nameZh": "国家森林（Bienville、Delta、DeSoto、Holly Springs、Homochitto、Tombigbee；联邦土地，不含林内私有地）",
+      "file": "national-forests.geojson",
+      "source": {
+        "label": "USGS, PAD-US 4.1 \"PAD-US Manager Name\" (ArcGIS Online, Protected Areas Database of the United States; records State_Nm MS, FeatClass Fee, Mang_Name USFS, Des_Tp NF: the six national forests)",
+        "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "MDWFP, 2026-2027 Mississippi Outdoor Digest (eRegulations), Hunting & Recreation on National Forests (\"National Forests in Mississippi, which include Bienville, Delta, DeSoto, Holly Springs, Homochitto, and Tombigbee\"; the 14 WMAs on national forests; the Camp Shelby Impact Closure Area)",
+          "url": "https://www.eregulations.com/mississippi/hunting/hunting-recreation-on-national-forests",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "MDWFP, 2026-2027 Mississippi Outdoor Digest (eRegulations), Deer Hunting Seasons (\"Hunting Seasons: North Central, Delta, Hills Deer Management Units\"; \"Hunting Seasons: Southeast Deer Management Unit\")",
+          "url": "https://www.eregulations.com/mississippi/hunting/deer-hunting-seasons",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "bienville-national-forest",
+          "name": "Bienville National Forest"
+        },
+        {
+          "zoneId": "delta-national-forest",
+          "name": "Delta National Forest"
+        },
+        {
+          "zoneId": "desoto-national-forest",
+          "name": "DeSoto National Forest"
+        },
+        {
+          "zoneId": "holly-springs-national-forest",
+          "name": "Holly Springs National Forest"
+        },
+        {
+          "zoneId": "homochitto-national-forest",
+          "name": "Homochitto National Forest"
+        },
+        {
+          "zoneId": "tombigbee-national-forest",
+          "name": "Tombigbee National Forest"
+        }
+      ]
+    },
+    {
+      "layer": "refuges",
+      "nameZh": "国家野生动物保护区（NWR 的狩猎单元，美国鱼类及野生动物管理局）",
+      "file": "refuges.geojson",
+      "source": {
+        "label": "U.S. Fish and Wildlife Service, \"FWS National Hunt Units 2026-2027\" (FWS_NWRS_HQ_PublicHuntUnits_view; hunt units of the Mississippi national wildlife refuges, field Huntable)",
+        "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "MDWFP, 2026-2027 Mississippi Outdoor Digest (eRegulations), Wildlife Management Areas (\"MDWFP Wildlife Management Areas\", 54 areas; \"* Properties owned by the U.S. Forest Service\"; North Mississippi National Wildlife Refuge Complex)",
+          "url": "https://www.eregulations.com/mississippi/hunting/wildlife-management-areas",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "U.S. Fish and Wildlife Service, Theodore Roosevelt National Wildlife Refuge (refuge home page)",
+          "url": "https://www.fws.gov/refuge/theodore-roosevelt",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "bogue-chitto-nwr",
+          "name": "Bogue Chitto NWR (hunt units)"
+        },
+        {
+          "zoneId": "coldwater-river-nwr",
+          "name": "Coldwater River NWR (hunt units)"
+        },
+        {
+          "zoneId": "dahomey-nwr",
+          "name": "Dahomey NWR (hunt units)"
+        },
+        {
+          "zoneId": "grand-bay-nwr",
+          "name": "Grand Bay NWR (hunt units)"
+        },
+        {
+          "zoneId": "hillside-nwr",
+          "name": "Hillside NWR (hunt units)"
+        },
+        {
+          "zoneId": "holt-collier-nwr",
+          "name": "Holt Collier NWR (hunt units)"
+        },
+        {
+          "zoneId": "mathews-brake-nwr",
+          "name": "Mathews Brake NWR (hunt units)"
+        },
+        {
+          "zoneId": "morgan-brake-nwr",
+          "name": "Morgan Brake NWR (hunt units)"
+        },
+        {
+          "zoneId": "panther-swamp-nwr",
+          "name": "Panther Swamp NWR (hunt units)"
+        },
+        {
+          "zoneId": "sam-d-hamilton-noxubee-nwr",
+          "name": "Sam D. Hamilton Noxubee NWR (hunt units)"
+        },
+        {
+          "zoneId": "st-catherine-creek-nwr",
+          "name": "St. Catherine Creek NWR (hunt units)"
+        },
+        {
+          "zoneId": "tallahatchie-nwr",
+          "name": "Tallahatchie NWR (hunt units)"
+        },
+        {
+          "zoneId": "yazoo-nwr",
+          "name": "Yazoo NWR (hunt units)"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "alligator-zones",
+      "nameZh": "短吻鳄公共水域狩猎区（7 个区；手册没有给出名称和边界）",
+      "source": {
+        "label": "MDWFP, 2026-2027 Mississippi Outdoor Digest (eRegulations), Hunting Regulations & Requirements (\"Alligator Hunting Permits\": \"seven alligator hunting zones\")",
+        "url": "https://www.eregulations.com/mississippi/hunting/hunting-regulations-requirements",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "the seven alligator hunting zones for public-water permits (\"A random drawing will be conducted for all available permits in each of the seven alligator hunting zones\"; \"There are seven zones and customers are limited to one application in a zone of their choice\"): the digest (web pages and full PDF) gives no zone names or boundaries, MDWFP's site and the Mississippi Administrative Code are off-limits, and no public GIS layer was found. Whole layer not drawn: leave zoneIds off."
+        }
+      ]
+    },
+    {
+      "layer": "wmas",
+      "nameZh": "没有可用边界的 WMA（Alligator、Phil Bryant、Riverfront、William C. (Billy) Deviney）和 WMA 内部的分区",
+      "source": {
+        "label": "MDWFP, 2026-2027 Mississippi Outdoor Digest (eRegulations), Wildlife Management Areas (\"MDWFP Wildlife Management Areas\", 54 areas; \"* Properties owned by the U.S. Forest Service\"; North Mississippi National Wildlife Refuge Complex)",
+        "url": "https://www.eregulations.com/mississippi/hunting/wildlife-management-areas",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "MDWFP, 2026-2027 Mississippi Outdoor Digest (eRegulations), Wildlife Management Area Information (acres and nearest town of each WMA)",
+          "url": "https://www.eregulations.com/mississippi/hunting/wildlife-management-area-information",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "USGS, PAD-US 4.1 \"PAD-US Manager Name\" (ArcGIS Online; Mississippi WMA polygons with GIS_Src \"MDWFP_WPAs2012.shp\" (MDWFP 2012, aggregated by MARIS), plus the PAD-US records of Calling Panther Lake (MDWFP) and George P. Cossar State Park)",
+          "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "alligator-wma",
+          "reason": "Alligator WMA (2,882 acres in Wildlife Management Area Information): no PAD-US record (PAD-US 4.1 has MDWFP's 2012 WMA set; Alligator WMA is not in it). Leave zoneIds off, or `counties` [\"bolivar\"]."
+        },
+        {
+          "zoneId": "phil-bryant-wma",
+          "reason": "Phil Bryant WMA (17,816 acres in Wildlife Management Area Information): no PAD-US record (not in MDWFP's 2012 WMA set). Leave zoneIds off."
+        },
+        {
+          "zoneId": "riverfront-wma",
+          "reason": "Riverfront WMA (1,214 acres in Wildlife Management Area Information): no PAD-US record (not in MDWFP's 2012 WMA set). Leave zoneIds off, or `counties` [\"bolivar\"]."
+        },
+        {
+          "zoneId": "william-c-billy-deviney-wma",
+          "reason": "William C. (Billy) Deviney WMA (2,860 acres in Wildlife Management Area Information): no PAD-US record by this name (PAD-US has a 2012 \"Indianola Wildlife Management Area\" of 1,019 acres near Indianola; no allowed source links the two names). Leave zoneIds off, or `counties` [\"sunflower\"]."
+        },
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: WMA sub-areas (refuges, restricted areas, waterfowl areas, handicap areas, green-tree reservoirs) are part of their WMA polygon; sub-area polygons of the 2012 MDWFP set that touch no listed WMA are not drawn (\"Refuge\" (442 acres); \"Sardis Waterfowl\" (2,324 acres)); private inholdings, the USFS \"Restricted Area\" next to Mason Creek WMA, and the 2012 records of Calhoun County WMA and Indianola WMA (not in the 2026-27 list) are left out."
+        }
+      ]
+    },
+    {
+      "layer": "national-forests",
+      "nameZh": "国家森林里的休闲区、行政用地、Camp Shelby 禁入区和 Holly Springs 国家森林在三个县的部分",
+      "source": {
+        "label": "MDWFP, 2026-2027 Mississippi Outdoor Digest (eRegulations), Hunting & Recreation on National Forests (\"National Forests in Mississippi, which include Bienville, Delta, DeSoto, Holly Springs, Homochitto, and Tombigbee\"; the 14 WMAs on national forests; the Camp Shelby Impact Closure Area)",
+        "url": "https://www.eregulations.com/mississippi/hunting/hunting-recreation-on-national-forests",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "USGS, PAD-US 4.1 \"PAD-US Manager Name\" (ArcGIS Online, Protected Areas Database of the United States; records State_Nm MS, FeatClass Fee, Mang_Name USFS, Des_Tp NF: the six national forests)",
+          "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: ranger districts, designated recreation areas and administrative sites (\"Most of the general forest area is open to hunting, but designated recreation areas and administrative sites are not\"), the Impact Closure Area of Camp Shelby on the DeSoto National Forest (\"closed to all public use\"), the \"portions of Holly Springs National Forest that lie in Benton, Marshall, and Tippah counties\" (use the forest, or `counties`), and private land inside the forest boundaries (PAD-US draws federal fee land only)."
+        }
+      ]
+    },
+    {
+      "layer": "refuges",
+      "nameZh": "关闭狩猎的 Theodore Roosevelt 保护区、没有可打猎单元的 Mississippi Sandhill Crane 保护区和各保护区单独的狩猎单元",
+      "source": {
+        "label": "U.S. Fish and Wildlife Service, \"FWS National Hunt Units 2026-2027\" (FWS_NWRS_HQ_PublicHuntUnits_view; hunt units of the Mississippi national wildlife refuges, field Huntable)",
+        "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "U.S. Fish and Wildlife Service, Theodore Roosevelt National Wildlife Refuge (refuge home page)",
+          "url": "https://www.fws.gov/refuge/theodore-roosevelt",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "mississippi-sandhill-crane-nwr",
+          "reason": "Mississippi Sandhill Crane National Wildlife Refuge: USFWS lists only \"Station\" (No), not huntable; no hunt. Leave zoneIds off."
+        },
+        {
+          "zoneId": "theodore-roosevelt-nwr",
+          "reason": "Theodore Roosevelt National Wildlife Refuge: closed to hunting — the refuge home page says \"Theodore Roosevelt National Wildlife Refuge lands are still closed for hunting and other public visitation.\" (it also says \"The two tracts of the refuge west of Omega Road will remain closed to all public use. The tract east of Omega Road will open according to the regulations in the 2026-2027 TR NWR Complex Annual Public Use Brochure.\"; no official GIS of that split was used), although the USFWS 2026-2027 hunt-unit layer marks its units \"Refuge\" and \"Brown Tract Unit\" \"Special Regulations Apply\". Leave zoneIds off."
+        },
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: the individual hunt units of each refuge are merged into one feature per refuge; units USFWS marks not huntable or names closed (Closed Area, Closed to Hunting, Closed to Hunting - MS, Connecting People with Nature, Mobility Impaired Hunt Area, No Hunt Area, North Unit, Station) are left out."
+        }
+      ]
+    },
+    {
+      "layer": "deer-zones",
+      "nameZh": "鹿管理单元里的 WMA、国家森林和保护区（有各自的季节和规定）",
+      "source": {
+        "label": "MDWFP, 2026-2027 Mississippi Outdoor Digest (eRegulations), White-tailed Deer Hunting (\"Deer Management Units\": North Central, Hills, Southeast, Delta)",
+        "url": "https://www.eregulations.com/mississippi/hunting/white-tailed-deer-hunting",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "MDWFP, 2026-2027 Mississippi Outdoor Digest (eRegulations), Deer Hunting Seasons (\"Hunting Seasons: North Central, Delta, Hills Deer Management Units\"; \"Hunting Seasons: Southeast Deer Management Unit\")",
+          "url": "https://www.eregulations.com/mississippi/hunting/deer-hunting-seasons",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: WMAs are \"not considered Open Public Land\" and have their own seasons (use `wmas`); the Holly Springs NF special rules use `national-forests`; refuges use `refuges`."
+        }
+      ]
+    },
+    {
+      "layer": "counties",
+      "nameZh": "Roebuck Lake（Leflore 县，九月加拿大雁季关闭）",
+      "source": {
+        "label": "MDWFP, 2026-2027 Mississippi Outdoor Digest (eRegulations), Small Game & Migratory Game Birds (statewide seasons; \"Sept. Canada Goose season is closed on Roebuck Lake in Leflore county\")",
+        "url": "https://www.eregulations.com/mississippi/hunting/small-game-migratory-game-birds",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 county subdivisions of Mississippi (tl_2025_28_cousub, dissolved to the 82 counties; county names from tl_2025_us_county)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUSUB/tl_2025_28_cousub.zip",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: Roebuck Lake (Leflore County) is not drawn (use `counties` [\"leflore\"]); the counties include their Mississippi Sound waters as TIGER/Line draws them."
+        }
+      ]
+    }
+  ]
+}
