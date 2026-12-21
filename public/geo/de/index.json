@@ -1,0 +1,814 @@
+{
+  "mapNoteZh": "特拉华州共 9 个地图层，边界全部来自官方 GIS：特拉华州政府 FirstMap 地理数据服务器上的县界、DNREC 鱼类和野生动物处（Division of Fish and Wildlife）的野生动物管理区（Wildlife Management Zones）和九月小水鸭季狩猎区图层、DNREC 管理土地图层（州立森林、州立公园），DNREC 在 ArcGIS Online 上发布的州野生动物区和地块边界（网上野生动物区地图用的同一份数据，含各地块周日能否用火器猎鹿），以及美国鱼类和野生动物管理局（USFWS）的国家野生动物保护区狩猎单元；没有从 PDF 地图或图片描图。县界：New Castle、Kent、Sussex 三个县，只画陆地（不含特拉华河、特拉华湾和大西洋水面）。野生动物管理区：1A、1B、2—17 共 18 个区，DNREC 按区统计鹿的收获；手枪和直壁弹步枪季（2027 年 1 月 2—10 日）在 1A、1B 两区（C&D 运河以北）不开放，直壁弹步枪在运河以北不能用来猎鹿。CWD 管理区 = 11 区、14 区和 16 区（Sussex 县；11 区是 DNREC 2026 年 9 月 16 日的紧急令加进来的。2026/27 年度：禁止用诱饵，11 月火器季必须到检测站检测）。九月小水鸭季只在 Special September Teal Hunting Zone 内（C&D 运河以南、Lewes 的 9 号公路以北、13、113/113A 和 1 号公路以东的沿海地带）；特拉华州没有野鸭、雁或海鸭分区（全州统一）。州野生动物区：21 处（约 6.4 万英亩，含两片 Industrial Forest Lands 私有林地和 DNERR Blackbird Creek 保护区），另画了抽签和规定点名的 19 个地块（如中午抽签鸽子田的 Black Diamond、Rocks、Main、Penuel、Muddy Neck 地块，九月小水鸭掩体抽签的 Port Penn 地块，优质公鹿区例外的 Rocks 地块），地块和所属野生动物区重叠。州立森林：Blackbird、Redden、Taber（州立森林火鸡抽签另行申请，周日不准打猎）和优质公鹿区的 5 个地块。州立公园：指南列出可以打猎的 9 个，整个公园画出，实际只在部分区域凭许可打猎。国家保护区：Bombay Hook 和 Prime Hook 的可狩猎单元（Kelly Island 单独一块，水禽每日抽签），按保护区规定。周日用火器猎鹿：按 DNREC 地图分为开放、10 月特别无角鹿季那几个周日除外、关闭三类；弓和十字弩周日在所有州野生动物区都可以。没有画：野生动物区里的掩体、鹿台、鸽子田和安全区，州立森林里不准猎鹿的部分，州立公园里的狩猎区，保护区按物种划分的单元。为了加载快做了简化：只删减多余的点，相邻分区共用的边界简化后仍重合，边界最多偏离约 16 米；很小的岛和地块会被省略。边界以 DNREC 的规定、各野生动物区地图和现场标示为准。",
+  "center": [
+    39.15,
+    -75.45
+  ],
+  "zoom": 8,
+  "layers": [
+    {
+      "layer": "counties",
+      "nameZh": "县界（New Castle、Kent、Sussex 三个县）",
+      "file": "counties.geojson",
+      "source": {
+        "label": "Delaware FirstMap, \"DE Boundaries\" layer 4 \"State and County Boundaries\" (field NAME; New Castle, Kent and Sussex mainland polygons plus Pea Patch and Reedy Island in New Castle County; land only)",
+        "url": "https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Boundaries/DE_Boundaries/FeatureServer/4",
+        "accessed": "2026-12-20"
+      },
+      "sources": [],
+      "zones": [
+        {
+          "zoneId": "kent",
+          "name": "Kent County"
+        },
+        {
+          "zoneId": "new-castle",
+          "name": "New Castle County"
+        },
+        {
+          "zoneId": "sussex",
+          "name": "Sussex County"
+        }
+      ]
+    },
+    {
+      "layer": "deer-zones",
+      "nameZh": "野生动物管理区（Wildlife Management Zones 1A、1B、2—17：鹿的季节、手枪和直壁弹步枪规定、CWD 区按区）",
+      "file": "deer-zones.geojson",
+      "source": {
+        "label": "Delaware FirstMap, DNREC Division of Fish and Wildlife \"DE Wildlife\" layer 6 \"Wildlife Management Zones\" (\"Zones for managing deer harvesting\"; field ZONE: 1A, 1B, 2-17)",
+        "url": "https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Society/DE_Wildlife/FeatureServer/6",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "DNREC Division of Fish and Wildlife, Delaware Hunting & Trapping Guide 2026-2027 (eRegulations), Deer Hunting (\"Survey routes will be distributed across all 18 wildlife management zones in Delaware\"; straight-wall rifles \"cannot be used for deer hunting north of the Chesapeake and Delaware Canal\")",
+          "url": "https://www.eregulations.com/delaware/hunting/deer-hunting",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "DNREC Division of Fish and Wildlife, Delaware Hunting & Trapping Guide 2026-2027 (eRegulations), Deer Seasons (\"Handgun and Straight-walled Pistol-caliber Rifle: Season closed in Wildlife Management Zones 1A and 1B\")",
+          "url": "https://www.eregulations.com/delaware/hunting/deer-seasons",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1a",
+          "name": "Wildlife Management Zone 1A"
+        },
+        {
+          "zoneId": "1b",
+          "name": "Wildlife Management Zone 1B"
+        },
+        {
+          "zoneId": "2",
+          "name": "Wildlife Management Zone 2"
+        },
+        {
+          "zoneId": "3",
+          "name": "Wildlife Management Zone 3"
+        },
+        {
+          "zoneId": "4",
+          "name": "Wildlife Management Zone 4"
+        },
+        {
+          "zoneId": "5",
+          "name": "Wildlife Management Zone 5"
+        },
+        {
+          "zoneId": "6",
+          "name": "Wildlife Management Zone 6"
+        },
+        {
+          "zoneId": "7",
+          "name": "Wildlife Management Zone 7"
+        },
+        {
+          "zoneId": "8",
+          "name": "Wildlife Management Zone 8"
+        },
+        {
+          "zoneId": "9",
+          "name": "Wildlife Management Zone 9"
+        },
+        {
+          "zoneId": "10",
+          "name": "Wildlife Management Zone 10"
+        },
+        {
+          "zoneId": "11",
+          "name": "Wildlife Management Zone 11"
+        },
+        {
+          "zoneId": "12",
+          "name": "Wildlife Management Zone 12"
+        },
+        {
+          "zoneId": "13",
+          "name": "Wildlife Management Zone 13"
+        },
+        {
+          "zoneId": "14",
+          "name": "Wildlife Management Zone 14"
+        },
+        {
+          "zoneId": "15",
+          "name": "Wildlife Management Zone 15"
+        },
+        {
+          "zoneId": "16",
+          "name": "Wildlife Management Zone 16"
+        },
+        {
+          "zoneId": "17",
+          "name": "Wildlife Management Zone 17"
+        }
+      ]
+    },
+    {
+      "layer": "cwd-area",
+      "nameZh": "CWD（慢性消耗病）管理区（11 区、14 区和 16 区：禁止诱饵、强制检测、尸体处理）",
+      "file": "cwd-area.geojson",
+      "source": {
+        "label": "Delaware FirstMap, DNREC Division of Fish and Wildlife \"DE Wildlife\" layer 6 \"Wildlife Management Zones\" (\"Zones for managing deer harvesting\"; field ZONE: 1A, 1B, 2-17)",
+        "url": "https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Society/DE_Wildlife/FeatureServer/6",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "DNREC, Chronic Wasting Disease in Delaware Hunting Guide Addendum, 2026/27, \"Updated September 17, 2026\" (\"We have designated a CWD Management Zone (CMZ) for disease management, made up of Wildlife Management Zones 11, 14 and 16\")",
+          "url": "https://documents.dnrec.delaware.gov/fw/Hunting/2026-CWD-Hunting-Guide-Insert.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "DNREC, Chronic Wasting Disease (\"Sept. 16, 2026: ... signed an emergency order (Secretary’s Order No. 2026-F-0024) adding Wildlife Management Zone 11 to Zones 14 and 16 as Delaware’s Chronic Wasting Disease Management Zones\")",
+          "url": "https://dnrec.delaware.gov/fish-wildlife/hunting/cwd/",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "DNREC, Secretary’s Order No. 2026-F-0024, amendments to 7 DE Admin. Code 3900 (7.6.3.1 \"CMZ 1: Wildlife Management Zone boundaries each of Zone 11, Zone 14 and Zone 16\")",
+          "url": "https://documents.dnrec.delaware.gov/Admin/Orders/20260916-Amendments-to-3900-Wildlife-CWD-Emergency-Regulation.pdf",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "DNREC Division of Fish and Wildlife, Delaware Hunting & Trapping Guide 2026-2027 (eRegulations), Chronic Wasting Disease (older text, before zone 11 was added: \"Wildlife Management Zones 14 and 16 are being identified as Delaware’s initial CWD Management Zone\")",
+          "url": "https://www.eregulations.com/delaware/hunting/chronic-wasting-disease",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "cwd-management-zone",
+          "name": "CWD Management Zone (Wildlife Management Zones 11, 14 and 16)"
+        }
+      ]
+    },
+    {
+      "layer": "teal-zone",
+      "nameZh": "九月小水鸭季狩猎区（Special September Teal Hunting Zone）",
+      "file": "teal-zone.geojson",
+      "source": {
+        "label": "Delaware FirstMap, DNREC Division of Fish and Wildlife \"DE Wildlife\" layer 7 \"Teal Season Hunting Zone\" (\"Special September Teal Hunting Zone\")",
+        "url": "https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Society/DE_Wildlife/FeatureServer/7",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "DNREC Division of Fish and Wildlife, Delaware Hunting & Trapping Guide 2026-2027 (eRegulations), Migratory Bird Seasons & Bag Limits (September teal: \"Limited to the designated teal zone south of the C&D Canal to north of Route 9 in Lewes, and east of Routes 13, 113/113A, and 1\")",
+          "url": "https://www.eregulations.com/delaware/hunting/migratory-bird-seasons-bag-limits",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "september-teal-zone",
+          "name": "Special September Teal Hunting Zone"
+        }
+      ]
+    },
+    {
+      "layer": "wildlife-areas",
+      "nameZh": "州野生动物区（State Wildlife Areas、Industrial Forest Lands 和抽签点名的地块）",
+      "file": "wildlife-areas.geojson",
+      "source": {
+        "label": "DNREC GIS (ArcGIS Online), \"DE Wildlife Areas Maps\" layer 6 \"Wildlife Area Boundaries\" (the boundaries behind DNREC's online wildlife area maps; fields AREA_NAME, TRACT_NAME)",
+        "url": "https://utility.arcgis.com/usrsvcs/servers/2248afdf99514adba9bdc305b1d80286/rest/services/DNREC/DE_Wildlife_Areas_Maps/FeatureServer/6",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "DNREC, Wildlife Area Maps and Regulations (list of state wildlife areas and tract maps)",
+          "url": "https://dnrec.delaware.gov/fish-wildlife/wildlife-areas/",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "DNREC Division of Fish and Wildlife, Delaware Hunting & Trapping Guide 2026-2027 (eRegulations), Public Lands Hunting & Trapping (public hunting areas within each county, daily lotteries, Quality Buck Management Areas)",
+          "url": "https://www.eregulations.com/delaware/hunting/public-lands-hunting-trapping",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "DNREC, Migratory Bird Hunting on state wildlife areas, \"Procedures and Rules, Updated Aug. 28, 2026\" (dove field noon lotteries, September teal blind lotteries)",
+          "url": "https://dnrec.delaware.gov/fish-wildlife/hunting/migratory-birds/",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "DNREC, 2026 Public Lands Odds and Effort (spring turkey lottery areas)",
+          "url": "https://documents.dnrec.delaware.gov/fw/Hunting/Wild-Turkeys/2026-Public-Lands-Odds-and-Effort.pdf",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "assawoman-muddy-neck-tract",
+          "name": "Muddy Neck Tract (Assawoman Wildlife Area)"
+        },
+        {
+          "zoneId": "assawoman-wildlife-area",
+          "name": "Assawoman Wildlife Area"
+        },
+        {
+          "zoneId": "augustine-ashton-selby-warren-faella-tracts",
+          "name": "Ashton, Selby, Warren and Faella Tracts (Augustine Wildlife Area)"
+        },
+        {
+          "zoneId": "augustine-port-penn-tract",
+          "name": "Port Penn Tract (Augustine Wildlife Area)"
+        },
+        {
+          "zoneId": "augustine-reedy-island",
+          "name": "Reedy Island (Augustine Wildlife Area)"
+        },
+        {
+          "zoneId": "augustine-wildlife-area",
+          "name": "Augustine Wildlife Area"
+        },
+        {
+          "zoneId": "blackiston-wildlife-area",
+          "name": "Blackiston Wildlife Area"
+        },
+        {
+          "zoneId": "c-and-d-canal-conservation-area",
+          "name": "C&D Canal Conservation Area"
+        },
+        {
+          "zoneId": "cedar-swamp-main-tract",
+          "name": "Main Tract (Cedar Swamp Wildlife Area)"
+        },
+        {
+          "zoneId": "cedar-swamp-rocks-tract",
+          "name": "Rocks Tract (Cedar Swamp Wildlife Area)"
+        },
+        {
+          "zoneId": "cedar-swamp-wildlife-area",
+          "name": "Cedar Swamp Wildlife Area"
+        },
+        {
+          "zoneId": "dnerr-blackbird-creek-reserve",
+          "name": "DNERR Blackbird Creek Reserve"
+        },
+        {
+          "zoneId": "eagles-nest-black-diamond-tract",
+          "name": "Black Diamond Tract (Eagles Nest Wildlife Area)"
+        },
+        {
+          "zoneId": "eagles-nest-wildlife-area",
+          "name": "Eagles Nest Wildlife Area"
+        },
+        {
+          "zoneId": "industrial-forest-lands-barr-complex",
+          "name": "Industrial Forest Lands – Barr Complex"
+        },
+        {
+          "zoneId": "industrial-forest-lands-laurel-complex",
+          "name": "Industrial Forest Lands – Laurel Complex"
+        },
+        {
+          "zoneId": "little-creek-davey-crockett-tract",
+          "name": "Davey Crockett Tract (Little Creek Wildlife Area)"
+        },
+        {
+          "zoneId": "little-creek-main-tract",
+          "name": "Main Tract (Little Creek Wildlife Area)"
+        },
+        {
+          "zoneId": "little-creek-wildlife-area",
+          "name": "Little Creek Wildlife Area"
+        },
+        {
+          "zoneId": "marshy-hope-wildlife-area",
+          "name": "Marshy Hope Wildlife Area"
+        },
+        {
+          "zoneId": "mcginnis-pond-wildlife-area",
+          "name": "McGinnis Pond Wildlife Area"
+        },
+        {
+          "zoneId": "midlands-wildlife-area",
+          "name": "Midlands Wildlife Area"
+        },
+        {
+          "zoneId": "milford-neck-cedar-creek-tract",
+          "name": "Cedar Creek Tract (Milford Neck Wildlife Area)"
+        },
+        {
+          "zoneId": "milford-neck-main-tract",
+          "name": "Main Tract (Milford Neck Wildlife Area)"
+        },
+        {
+          "zoneId": "milford-neck-penuel-tract",
+          "name": "Penuel Tract (Milford Neck Wildlife Area)"
+        },
+        {
+          "zoneId": "milford-neck-rawleys-island-tract",
+          "name": "Rawley’s Island Tract (Milford Neck Wildlife Area)"
+        },
+        {
+          "zoneId": "milford-neck-wildlife-area",
+          "name": "Milford Neck Wildlife Area"
+        },
+        {
+          "zoneId": "nanticoke-wildlife-area",
+          "name": "Nanticoke Wildlife Area"
+        },
+        {
+          "zoneId": "norman-g-wilder-wildlife-area",
+          "name": "Norman G. Wilder Wildlife Area"
+        },
+        {
+          "zoneId": "old-furnace-wildlife-area",
+          "name": "Old Furnace Wildlife Area"
+        },
+        {
+          "zoneId": "prime-hook-wildlife-area",
+          "name": "Prime Hook Wildlife Area (state)"
+        },
+        {
+          "zoneId": "tappahanna-wildlife-area",
+          "name": "Tappahanna Wildlife Area"
+        },
+        {
+          "zoneId": "ted-harvey-buckaloo-tract",
+          "name": "Buckaloo Tract (Ted Harvey Conservation Area)"
+        },
+        {
+          "zoneId": "ted-harvey-conservation-area",
+          "name": "Ted Harvey Conservation Area"
+        },
+        {
+          "zoneId": "ted-harvey-island-farm-tract",
+          "name": "Island Farm Tract (Ted Harvey Conservation Area)"
+        },
+        {
+          "zoneId": "ted-harvey-logan-lane-tract",
+          "name": "Logan Lane Tract (Ted Harvey Conservation Area)"
+        },
+        {
+          "zoneId": "ted-harvey-morris-tract",
+          "name": "Morris Tract (Ted Harvey Conservation Area)"
+        },
+        {
+          "zoneId": "ted-harvey-roberts-tract",
+          "name": "Roberts Tract (Ted Harvey Conservation Area)"
+        },
+        {
+          "zoneId": "woodland-beach-lighthouse-island-tract",
+          "name": "Lighthouse Island Tract (Tony Florio Woodland Beach Wildlife Area)"
+        },
+        {
+          "zoneId": "woodland-beach-wildlife-area",
+          "name": "Tony Florio Woodland Beach Wildlife Area"
+        }
+      ]
+    },
+    {
+      "layer": "state-forests",
+      "nameZh": "州立森林（Blackbird、Redden、Taber；火鸡抽签和优质公鹿区地块）",
+      "file": "state-forests.geojson",
+      "source": {
+        "label": "Delaware FirstMap, \"DE State Lands\" layer 0 \"DNREC Managed Lands\" (state forests managed by the Delaware Forest Service and state parks managed by the Division of Parks and Recreation; fields NAME, TRACT, MANAGING_AGENCY)",
+        "url": "https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Society/DE_State_Lands/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "DNREC Division of Fish and Wildlife, Delaware Hunting & Trapping Guide 2026-2027 (eRegulations), Public Lands Hunting & Trapping (public hunting areas within each county, daily lotteries, Quality Buck Management Areas)",
+          "url": "https://www.eregulations.com/delaware/hunting/public-lands-hunting-trapping",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Delaware Forest Service, 2027 Application for Delaware State Forest Turkey Hunts (\"Eligible State Forests: Blackbird State Forest (14) Taber State Forest (2) Redden State Forest (28)\")",
+          "url": "https://agriculture.delaware.gov/wp-content/uploads/sites/108/2026/08/Del-State-Forest-Turkey-Permit-Application_2027-1-1.pdf",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "blackbird-dulany-manor-tract",
+          "name": "Dulany Manor Tract (Blackbird State Forest)"
+        },
+        {
+          "zoneId": "blackbird-state-forest",
+          "name": "Blackbird State Forest"
+        },
+        {
+          "zoneId": "redden-chesapeake-tract",
+          "name": "Chesapeake Tract (Redden State Forest)"
+        },
+        {
+          "zoneId": "redden-ellendale-tract",
+          "name": "Ellendale Tract (Redden State Forest)"
+        },
+        {
+          "zoneId": "redden-headquarters-tract",
+          "name": "Headquarters Tract (Redden State Forest)"
+        },
+        {
+          "zoneId": "redden-jester-tract",
+          "name": "Jester Tract (Redden State Forest)"
+        },
+        {
+          "zoneId": "redden-state-forest",
+          "name": "Redden State Forest"
+        },
+        {
+          "zoneId": "taber-state-forest",
+          "name": "Taber State Forest"
+        }
+      ]
+    },
+    {
+      "layer": "state-parks",
+      "nameZh": "可以打猎的州立公园（许可制，只在部分区域）",
+      "file": "state-parks.geojson",
+      "source": {
+        "label": "Delaware FirstMap, \"DE State Lands\" layer 0 \"DNREC Managed Lands\" (state forests managed by the Delaware Forest Service and state parks managed by the Division of Parks and Recreation; fields NAME, TRACT, MANAGING_AGENCY)",
+        "url": "https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Society/DE_State_Lands/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "DNREC Division of Fish and Wildlife, Delaware Hunting & Trapping Guide 2026-2027 (eRegulations), Public Lands Hunting & Trapping (public hunting areas within each county, daily lotteries, Quality Buck Management Areas)",
+          "url": "https://www.eregulations.com/delaware/hunting/public-lands-hunting-trapping",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "auburn-valley-state-park",
+          "name": "Auburn Valley State Park"
+        },
+        {
+          "zoneId": "brandywine-creek-state-park",
+          "name": "Brandywine Creek State Park"
+        },
+        {
+          "zoneId": "cape-henlopen-state-park",
+          "name": "Cape Henlopen State Park"
+        },
+        {
+          "zoneId": "delaware-seashore-state-park",
+          "name": "Delaware Seashore State Park"
+        },
+        {
+          "zoneId": "holts-landing-state-park",
+          "name": "Holts Landing State Park"
+        },
+        {
+          "zoneId": "killens-pond-state-park",
+          "name": "Killens Pond State Park"
+        },
+        {
+          "zoneId": "lums-pond-state-park",
+          "name": "Lums Pond State Park"
+        },
+        {
+          "zoneId": "trap-pond-state-park",
+          "name": "Trap Pond State Park"
+        },
+        {
+          "zoneId": "white-clay-creek-state-park",
+          "name": "White Clay Creek State Park"
+        }
+      ]
+    },
+    {
+      "layer": "refuges",
+      "nameZh": "国家野生动物保护区（Bombay Hook、Prime Hook 的狩猎单元）",
+      "file": "refuges.geojson",
+      "source": {
+        "label": "U.S. Fish and Wildlife Service, \"FWS NWRS HQ Public Hunt Units\" (Bombay Hook and Prime Hook National Wildlife Refuges; huntable units, field Hunt_Unit_Name)",
+        "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "DNREC Division of Fish and Wildlife, Delaware Hunting & Trapping Guide 2026-2027 (eRegulations), Public Lands Hunting & Trapping (public hunting areas within each county, daily lotteries, Quality Buck Management Areas)",
+          "url": "https://www.eregulations.com/delaware/hunting/public-lands-hunting-trapping",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "DNREC, 2026 Public Lands Odds and Effort (spring turkey lottery areas)",
+          "url": "https://documents.dnrec.delaware.gov/fw/Hunting/Wild-Turkeys/2026-Public-Lands-Odds-and-Effort.pdf",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "bombay-hook-kelly-island",
+          "name": "Kelly Island / Mahon hunt unit (Bombay Hook National Wildlife Refuge; waterfowl by daily lottery)"
+        },
+        {
+          "zoneId": "bombay-hook-nwr",
+          "name": "Bombay Hook National Wildlife Refuge (hunt units)"
+        },
+        {
+          "zoneId": "prime-hook-nwr",
+          "name": "Prime Hook National Wildlife Refuge (hunt units)"
+        }
+      ]
+    },
+    {
+      "layer": "sunday-firearm-deer",
+      "nameZh": "州野生动物区周日用火器猎鹿：开放、10 月无角鹿季除外、关闭（按地块）",
+      "file": "sunday-firearm-deer.geojson",
+      "source": {
+        "label": "DNREC GIS (ArcGIS Online), \"DE Wildlife Areas Maps\" layer 6 \"Wildlife Area Boundaries\", field SUN_HUNT (the \"Sunday Hunting\" layer of DNREC's online wildlife area maps, e.g. web map \"EN - Sunday Web Map\")",
+        "url": "https://utility.arcgis.com/usrsvcs/servers/2248afdf99514adba9bdc305b1d80286/rest/services/DNREC/DE_Wildlife_Areas_Maps/FeatureServer/6",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "DNREC, Sunday Hunting (\"All state wildlife areas are open for Sunday hunting during archery/crossbow deer hunting seasons. Portions of the wildlife areas listed below are closed to Sunday deer hunting using firearms on all or certain Sundays.\")",
+          "url": "https://dnrec.delaware.gov/fish-wildlife/hunting/sunday/",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "DNREC, Wildlife Area Maps and Regulations (list of state wildlife areas and tract maps)",
+          "url": "https://dnrec.delaware.gov/fish-wildlife/wildlife-areas/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "closed",
+          "name": "Sunday firearm deer hunting closed (state wildlife area tracts)"
+        },
+        {
+          "zoneId": "open",
+          "name": "Sunday firearm deer hunting open (state wildlife area tracts)"
+        },
+        {
+          "zoneId": "open-except-october-antlerless",
+          "name": "Sunday firearm deer hunting open except during the October special antlerless season (state wildlife area tracts)"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "wildlife-areas",
+      "nameZh": "GIS 里和别的地块画在一起的 Ashton 地块（Augustine 野生动物区九月小水鸭掩体抽签）",
+      "source": {
+        "label": "DNREC, Migratory Bird Hunting on state wildlife areas, \"Procedures and Rules, Updated Aug. 28, 2026\" (dove field noon lotteries, September teal blind lotteries)",
+        "url": "https://dnrec.delaware.gov/fish-wildlife/hunting/migratory-birds/",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "DNREC GIS (ArcGIS Online), \"DE Wildlife Areas Maps\" layer 6 \"Wildlife Area Boundaries\" (the boundaries behind DNREC's online wildlife area maps; fields AREA_NAME, TRACT_NAME)",
+          "url": "https://utility.arcgis.com/usrsvcs/servers/2248afdf99514adba9bdc305b1d80286/rest/services/DNREC/DE_Wildlife_Areas_Maps/FeatureServer/6",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "augustine-ashton-tract",
+          "reason": "the September teal blind lottery names the \"Port Penn and Ashton Tracts of the Augustine Wildlife Area\"; DNREC's boundary layer draws the Ashton Tract together with the Selby, Warren and Faella Tracts: use [\"augustine-port-penn-tract\", \"augustine-ashton-selby-warren-faella-tracts\"] (or [\"augustine-wildlife-area\"])."
+        }
+      ]
+    },
+    {
+      "layer": "wildlife-areas",
+      "nameZh": "野生动物区里的掩体、鹿台、鸽子田、安全区、抽签的“部分区域”和其他 DNREC 土地",
+      "source": {
+        "label": "DNREC Division of Fish and Wildlife, Delaware Hunting & Trapping Guide 2026-2027 (eRegulations), Public Lands Hunting & Trapping (public hunting areas within each county, daily lotteries, Quality Buck Management Areas)",
+        "url": "https://www.eregulations.com/delaware/hunting/public-lands-hunting-trapping",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "DNREC GIS (ArcGIS Online), \"DE Wildlife Areas Maps\" layer 6 \"Wildlife Area Boundaries\" (the boundaries behind DNREC's online wildlife area maps; fields AREA_NAME, TRACT_NAME)",
+          "url": "https://utility.arcgis.com/usrsvcs/servers/2248afdf99514adba9bdc305b1d80286/rest/services/DNREC/DE_Wildlife_Areas_Maps/FeatureServer/6",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "DNREC, Migratory Bird Hunting on state wildlife areas, \"Procedures and Rules, Updated Aug. 28, 2026\" (dove field noon lotteries, September teal blind lotteries)",
+          "url": "https://dnrec.delaware.gov/fish-wildlife/hunting/migratory-birds/",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: blinds, blind sites, goose pits, deer stands and dove / sunflower fields inside a wildlife area (e.g. the George Adams and Dirt Pit Fields at Nanticoke, the Blackiston and Norman G. Wilder sunflower fields, the Midlands dove fields, the Ted Harvey river blinds, the \"portions of\" Little Creek, Ted Harvey and Assawoman that are hunted by daily lottery): use the wildlife area or tract id; safety zones, refuges and private inholdings inside the areas; the tracts not named by a lottery or Quality Buck rule (use the area id); Mispillion Marine Reserve and the TNC Milford Neck Preserve (in DNREC's layer, not in the guide's list of public hunting areas); fishing and boating access areas, ponds, nature preserves and other Division lands."
+        }
+      ]
+    },
+    {
+      "layer": "state-forests",
+      "nameZh": "州立森林的其他地块、不准猎鹿或只准弓猎的部分",
+      "source": {
+        "label": "DNREC Division of Fish and Wildlife, Delaware Hunting & Trapping Guide 2026-2027 (eRegulations), Public Lands Hunting & Trapping (public hunting areas within each county, daily lotteries, Quality Buck Management Areas)",
+        "url": "https://www.eregulations.com/delaware/hunting/public-lands-hunting-trapping",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Delaware FirstMap, \"DE State Lands\" layer 0 \"DNREC Managed Lands\" (state forests managed by the Delaware Forest Service and state parks managed by the Division of Parks and Recreation; fields NAME, TRACT, MANAGING_AGENCY)",
+          "url": "https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Society/DE_State_Lands/FeatureServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: the other State Forest tracts (use the forest id), the portions of State Forest tracts \"closed to public white-tailed deer hunting from September 1st–January 31st\" and the archery-only portions (the Delaware Forest Service lists them on request; not published as GIS)."
+        }
+      ]
+    },
+    {
+      "layer": "state-parks",
+      "nameZh": "州立公园里的狩猎区（许可制，由州立公园管理处安排）",
+      "source": {
+        "label": "DNREC Division of Fish and Wildlife, Delaware Hunting & Trapping Guide 2026-2027 (eRegulations), Public Lands Hunting & Trapping (public hunting areas within each county, daily lotteries, Quality Buck Management Areas)",
+        "url": "https://www.eregulations.com/delaware/hunting/public-lands-hunting-trapping",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Delaware FirstMap, \"DE State Lands\" layer 0 \"DNREC Managed Lands\" (state forests managed by the Delaware Forest Service and state parks managed by the Division of Parks and Recreation; fields NAME, TRACT, MANAGING_AGENCY)",
+          "url": "https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Society/DE_State_Lands/FeatureServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: the hunting areas inside the state parks (deer hunting \"by permit only\", run by the Division of Parks and Recreation; destateparks.com was not read): the parks are drawn whole; state parks not listed with hunting in the 2026-27 guide are not drawn."
+        }
+      ]
+    },
+    {
+      "layer": "refuges",
+      "nameZh": "保护区内按物种分开的狩猎单元、关闭区和安全区",
+      "source": {
+        "label": "DNREC Division of Fish and Wildlife, Delaware Hunting & Trapping Guide 2026-2027 (eRegulations), Public Lands Hunting & Trapping (public hunting areas within each county, daily lotteries, Quality Buck Management Areas)",
+        "url": "https://www.eregulations.com/delaware/hunting/public-lands-hunting-trapping",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "U.S. Fish and Wildlife Service, \"FWS NWRS HQ Public Hunt Units\" (Bombay Hook and Prime Hook National Wildlife Refuges; huntable units, field Hunt_Unit_Name)",
+          "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: the individual refuge hunt units (Bombay Hook: Headquarters Area, Steamboat Landing Tract, South Upland, Snow Goose, Regular Area, Fischer Tract; Prime Hook: Regular Deer, Lottery Waterfowl, Lottery Deer, Lottery Disabled Waterfowl and Lottery Disabled Deer, Upland Game ...) are merged into one feature per refuge (Kelly Island / Mahon also has its own id); closed units and safety zones are not drawn. Refuge hunts follow USFWS refuge rules."
+        }
+      ]
+    },
+    {
+      "layer": "deer-zones",
+      "nameZh": "优质公鹿区（Quality Buck Areas，用地块 id）",
+      "source": {
+        "label": "DNREC Division of Fish and Wildlife, Delaware Hunting & Trapping Guide 2026-2027 (eRegulations), Public Lands Hunting & Trapping (public hunting areas within each county, daily lotteries, Quality Buck Management Areas)",
+        "url": "https://www.eregulations.com/delaware/hunting/public-lands-hunting-trapping",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "DNREC GIS (ArcGIS Online), \"DE Wildlife Areas Maps\" layer 6 \"Wildlife Area Boundaries\" (the boundaries behind DNREC's online wildlife area maps; fields AREA_NAME, TRACT_NAME)",
+          "url": "https://utility.arcgis.com/usrsvcs/servers/2248afdf99514adba9bdc305b1d80286/rest/services/DNREC/DE_Wildlife_Areas_Maps/FeatureServer/6",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Delaware FirstMap, \"DE State Lands\" layer 0 \"DNREC Managed Lands\" (state forests managed by the Delaware Forest Service and state parks managed by the Division of Parks and Recreation; fields NAME, TRACT, MANAGING_AGENCY)",
+          "url": "https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Society/DE_State_Lands/FeatureServer/0",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "quality-buck-areas",
+          "reason": "Quality Buck Management Areas are not a separate layer: \"The Cedar Swamp (except the Rocks tract) and Woodland Beach State Wildlife Areas as well as the Dulany Manor tract of Blackbird State Forest and the Chesapeake, Ellendale, Headquarters, and Jester tracts of Redden State Forest and Killens Pond State Park\" = `wildlife-areas` [\"cedar-swamp-main-tract\", \"woodland-beach-wildlife-area\"], `state-forests` [\"blackbird-dulany-manor-tract\", \"redden-chesapeake-tract\", \"redden-ellendale-tract\", \"redden-headquarters-tract\", \"redden-jester-tract\"], `state-parks` [\"killens-pond-state-park\"]."
+        }
+      ]
+    },
+    {
+      "layer": "deer-zones",
+      "nameZh": "C&D 运河以北、New Castle 县 I-295 / I-95 以北（= 1A、1B 区 / 1A 区）和梅花鹿（全州）",
+      "source": {
+        "label": "DNREC Division of Fish and Wildlife, Delaware Hunting & Trapping Guide 2026-2027 (eRegulations), Deer Hunting (\"Survey routes will be distributed across all 18 wildlife management zones in Delaware\"; straight-wall rifles \"cannot be used for deer hunting north of the Chesapeake and Delaware Canal\")",
+        "url": "https://www.eregulations.com/delaware/hunting/deer-hunting",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "DNREC Division of Fish and Wildlife, Delaware Hunting & Trapping Guide 2026-2027 (eRegulations), Deer Seasons (\"Handgun and Straight-walled Pistol-caliber Rifle: Season closed in Wildlife Management Zones 1A and 1B\")",
+          "url": "https://www.eregulations.com/delaware/hunting/deer-seasons",
+          "accessed": "2026-12-20"
+        },
+        {
+          "label": "Delaware FirstMap, DNREC Division of Fish and Wildlife \"DE Wildlife\" layer 6 \"Wildlife Management Zones\" (\"Zones for managing deer harvesting\"; field ZONE: 1A, 1B, 2-17)",
+          "url": "https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Society/DE_Wildlife/FeatureServer/6",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "north-of-c-and-d-canal",
+          "reason": "\"north of the Chesapeake and Delaware Canal\" (no straight-wall rifles for deer; handgun deer hunting only on private land \"south of the Chesapeake and Delaware Canal\") = `deer-zones` [\"1a\", \"1b\"] (zone 1B is bounded by the canal); south of the canal = zones 2-17."
+        },
+        {
+          "zoneId": "new-castle-north-of-i-295-i-95",
+          "reason": "\"In New Castle County, north of I-295 and I-95 the distance is 200 yards\" (firearm distance from an occupied structure) = `deer-zones` [\"1a\"]."
+        },
+        {
+          "zoneId": "sika-area",
+          "reason": "no sika deer area: \"the Division will allow Delaware hunters to harvest sika deer while hunting for white-tailed deer\" (statewide): use `[]`."
+        }
+      ]
+    },
+    {
+      "layer": "teal-zone",
+      "nameZh": "海鸭区（已取消）和机动船补射受伤水禽的海域",
+      "source": {
+        "label": "DNREC Division of Fish and Wildlife, Delaware Hunting & Trapping Guide 2026-2027 (eRegulations), Migratory Bird Seasons & Bag Limits (September teal: \"Limited to the designated teal zone south of the C&D Canal to north of Route 9 in Lewes, and east of Routes 13, 113/113A, and 1\")",
+        "url": "https://www.eregulations.com/delaware/hunting/migratory-bird-seasons-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Delaware FirstMap, DNREC Division of Fish and Wildlife \"DE Wildlife\" layer 7 \"Teal Season Hunting Zone\" (\"Special September Teal Hunting Zone\")",
+          "url": "https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Society/DE_Wildlife/FeatureServer/7",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "sea-duck-zone",
+          "reason": "\"There is no longer a special sea duck zone with it’s own separate season dates or daily bag and possession limits\": sea ducks are statewide `[]`; the area where crippled waterfowl may be shot from a motorboat under power (\"not less than 800 yards (1/2) mile seaward from the Delaware Bay shore or the Atlantic Ocean shore beginning at an east-west line between Port Mahon and the Elbow Cross Navigation Light, south to the Delaware-Maryland line\") is not drawn."
+        }
+      ]
+    },
+    {
+      "layer": "sunday-firearm-deer",
+      "nameZh": "没有周日规定值的地块、州立森林、州立公园和国家保护区",
+      "source": {
+        "label": "DNREC, Sunday Hunting (\"All state wildlife areas are open for Sunday hunting during archery/crossbow deer hunting seasons. Portions of the wildlife areas listed below are closed to Sunday deer hunting using firearms on all or certain Sundays.\")",
+        "url": "https://dnrec.delaware.gov/fish-wildlife/hunting/sunday/",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "DNREC GIS (ArcGIS Online), \"DE Wildlife Areas Maps\" layer 6 \"Wildlife Area Boundaries\", field SUN_HUNT (the \"Sunday Hunting\" layer of DNREC's online wildlife area maps, e.g. web map \"EN - Sunday Web Map\")",
+          "url": "https://utility.arcgis.com/usrsvcs/servers/2248afdf99514adba9bdc305b1d80286/rest/services/DNREC/DE_Wildlife_Areas_Maps/FeatureServer/6",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: tracts that DNREC's layer leaves without a Sunday value (DNERR Blackbird Creek Reserve, the Paddock Tract of Eagles Nest Wildlife Area), state forests (no Sunday hunting at all), state parks and the national wildlife refuges (refuge rules) are not in this layer; archery / crossbow Sunday hunting is open on every state wildlife area (use `[]` or `wildlife-areas`)."
+        }
+      ]
+    },
+    {
+      "layer": "counties",
+      "nameZh": "市镇和特拉华河、特拉华湾、大西洋水面",
+      "source": {
+        "label": "DNREC Division of Fish and Wildlife, Delaware Hunting & Trapping Guide 2026-2027 (eRegulations), Public Lands Hunting & Trapping (public hunting areas within each county, daily lotteries, Quality Buck Management Areas)",
+        "url": "https://www.eregulations.com/delaware/hunting/public-lands-hunting-trapping",
+        "accessed": "2026-12-20"
+      },
+      "sources": [
+        {
+          "label": "Delaware FirstMap, \"DE Boundaries\" layer 4 \"State and County Boundaries\" (field NAME; New Castle, Kent and Sussex mainland polygons plus Pea Patch and Reedy Island in New Castle County; land only)",
+          "url": "https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Boundaries/DE_Boundaries/FeatureServer/4",
+          "accessed": "2026-12-20"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: municipalities and the Delaware River, Delaware Bay and Atlantic waters (the FirstMap county polygons are land only)."
+        }
+      ]
+    }
+  ]
+}

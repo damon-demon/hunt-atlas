@@ -1,0 +1,948 @@
+[
+  {
+    "speciesId": "ducks",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "野鸭三段季，每天 6 只（绿头鸭 4 只含母鸭 2 只、北美黑鸭 2 只、针尾鸭 3 只、帆背潜鸭 2 只、林鸳鸯 3 只、美洲潜鸭 2 只、斑背潜鸭 1 只——1 月 12 日起 2 只）；9 月 5–13 日在指定小水鸭区（C&D 运河以南、Lewes 9 号公路以北、13 / 113 / 1 号公路以东）打小水鸭。非居民 = 3 天执照 $75（或整季 $199.50）+ 州水禽印花 $15 + 联邦印花 + 免费 HIP，无毒弹。多个州野生动物区的掩体和掩体点要日出前现场抽签（$20 年度许可），其他公共地块和私有地直接打。",
+    "seasonsZh": "2026–27 年（含周日）：\n- **常规季**：10 月 31 日–11 月 7 日、11 月 25–29 日、12 月 16 日–2027 年 1 月 31 日\n- **9 月小水鸭**：9 月 5–13 日（只在指定小水鸭区）\n- **青少年、退伍军人、现役军人日**：10 月 24 日、2027 年 2 月 7 日\n- 射猎时间日出前半小时到日落",
+    "bagLimitZh": "- 每天 6 只（不含秋沙鸭和骨顶）：绿头鸭 4（母 2）、黑鸭 2、针尾鸭 3、帆背潜鸭 2、林鸳鸯 3、美洲潜鸭 2、斑背潜鸭 1（1 月 12–31 日 2）、斑鸭 1、茶色树鸭 1，小水鸭、琵嘴鸭、赤膀鸭、赤颈鸭、鹊鸭、环颈潜鸭、白枕鹊鸭、棕硬尾鸭各 6；海鸭合计 4\n- 秋沙鸭每天 5 只（三种合计）\n- 持有 = 每天限额的 3 倍\n- 丑鸭禁猎",
+    "tagFees": [
+      {
+        "nameZh": "特拉华州水禽（野鸭）印花（Delaware Waterfowl (Duck) Stamp）",
+        "nameEn": "Delaware Waterfowl (Duck) Stamp",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "**$15**（居民 16–64 岁、非居民 16 岁以上）：「Persons 16 years or over must purchase a state waterfowl (duck) stamp to hunt waterfowl in Delaware」；可以是电子版，和执照一起买会印在执照上。16 岁以下、居民 65 岁以上不用买。代理点最多加收 $1。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp (Federal Duck Stamp)",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "**特拉华的手册和网页都没有印价格**：「A federal duck stamp is required for any person 16 years or older to hunt migratory waterfowl (ducks, geese, and tundra swans). Stamps are sold at Post Offices」；特拉华自己的系统还不卖电子印花，但「federal duck stamps purchased online from another state will be accepted in Delaware」。这里填的 $25 是联邦价（马里兰 2026–27 手册印的邮局价；经马里兰售票系统 $29）。65 岁以上也要买。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 号码（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (HIP) number",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费，每年重新办**（7 月 1 日–次年 6 月 30 日有效）：「If you are going to hunt migratory birds in Delaware, you MUST have a H.I.P. number」；只打短嘴鸦不用。在 Digital DNREC 或打 1-855-335-4868 办，6 位号码写在执照上（同时办会自动印上）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天狩猎执照（Non-Resident 3-Day Hunting License，16 岁以上）",
+        "nameEn": "Non-Resident 3-Day Hunting License (age 16+)",
+        "nonresidentFee": 75,
+        "noteZh": "**非居民 $75**：「Three (3) consecutive day small game and waterfowl license (not valid for deer or turkey)」——**不能打鹿和野火鸡**；打水禽照样要州水禽印花、联邦印花和 HIP（「The non-resident 3-day hunting license may be used to hunt waterfowl provided the hunter has purchased the Federal Duck Stamp and state waterfowl (duck) stamp and has a H.I.P. number」）。也附带一张免费年度 Conservation Access Pass。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "野生动物区鹿台 / 水禽掩体抽签许可（Wildlife Area Deer Stand/Waterfowl Blind Lottery Permit）",
+        "nameEn": "Wildlife Area Deer Stand/Waterfowl Blind Lottery Permit",
+        "residentFee": 20,
+        "nonresidentFee": 20,
+        "noteZh": "**$20 / 年**（居民和非居民同价）：「Hunters that use a State Wildlife Area waterfowl blind or deer stand for hunting that was assigned through a daily lottery must purchase an annual Wildlife Area Deer Stand/Waterfowl Blind Lottery Permit」——只在用现场抽签分到的州野生动物区掩体或鹿台时要；青少年猎日的青少年和不持枪的陪同成人不用。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "保育通行证（Conservation Access Pass，年度，按车辆）",
+        "nameEn": "Conservation Access Pass (annual, per vehicle)",
+        "residentFee": 32.5,
+        "nonresidentFee": 65,
+        "noteZh": "**买狩猎执照时送一张**（要出示车辆登记证，绑定一辆车）；单买：**外州登记的车 $65 / 年、3 天 $20**（特拉华登记的车 $32.50 / $10），换车 $10。「An annual Conservation Access Pass (CAP) is required for any registered motor vehicle used to access designated Delaware State Wildlife Areas for any allowable activity」；C&D Canal Conservation Area 和钓鱼 / 船只下水点不用。非居民 3 天执照也送年度通行证。指南没写租来的车怎么办，需要时问执照办公室 302-739-9918。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "teal-zone",
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Bird Seasons & Bag Limits（2026-27 鸭、海鸭、雁、黑雁、雪雁、天鹅、哀鸽、秧鸡、丘鹬、沙锥、水鸡、短嘴鸦；2026 年 11 月 20 日更新）",
+        "url": "https://www.eregulations.com/delaware/hunting/migratory-bird-seasons-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Migratory Bird Hunting（HIP、非居民 3 天执照、青少年 / 退伍军人 / 现役军人水禽日、船上狩猎、雪雁、小天鹅许可抽签）",
+        "url": "https://www.eregulations.com/delaware/hunting/migratory-bird-hunting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DNREC：Migratory Birds – Procedures and Rules（各县哀鸽田中午抽签、9 月小水鸭掩体抽签、留鸟加拿大雁；2026 年 8 月 28 日更新）",
+        "url": "https://dnrec.delaware.gov/fish-wildlife/hunting/migratory-birds/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Public Lands Hunting & Trapping（各县公共猎地、每日抽签地块、优质公鹿区、州野生动物区规定、州有林、州立公园、国家野生动物保护区、火鸡抽签表）",
+        "url": "https://www.eregulations.com/delaware/hunting/public-lands-hunting-trapping",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Licensing & Permits（居住认定、执照价格表、免执照号码 LEN、诱捕执照、向导执照、Conservation Access Pass、Digital DNREC）",
+        "url": "https://www.eregulations.com/delaware/hunting/licensing-permits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DNREC：Deer Stands and Ground Blinds on State Wildlife Areas（临时鹿台 / 地面掩体免费登记、可留放的野生动物区）",
+        "url": "https://dnrec.delaware.gov/fish-wildlife/hunting/stands-blinds/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "sea-ducks",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "特拉华**不再有单独的海鸭区和海鸭季**：海番鸭、绒鸭、长尾鸭和野鸭同季、计入每天 6 只的鸭限额，其中海鸭合计最多 4 只（海番鸭 ≤ 3、绒鸭 ≤ 3 含母 1、长尾鸭 ≤ 3）。离特拉华湾和大西洋岸至少 800 码的指定海面可以用开动的机动船补射受伤水禽。",
+    "seasonsZh": "同野鸭常规季：10 月 31 日–11 月 7 日、11 月 25–29 日、12 月 16 日–2027 年 1 月 31 日",
+    "bagLimitZh": "- 海鸭合计每天 4 只（海番鸭 ≤ 3、绒鸭 ≤ 3 其中母 ≤ 1、长尾鸭 ≤ 3），计入鸭限额 6 只\n- 丑鸭禁猎",
+    "tagFees": [
+      {
+        "nameZh": "特拉华州水禽（野鸭）印花（Delaware Waterfowl (Duck) Stamp）",
+        "nameEn": "Delaware Waterfowl (Duck) Stamp",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "**$15**（居民 16–64 岁、非居民 16 岁以上）：「Persons 16 years or over must purchase a state waterfowl (duck) stamp to hunt waterfowl in Delaware」；可以是电子版，和执照一起买会印在执照上。16 岁以下、居民 65 岁以上不用买。代理点最多加收 $1。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp (Federal Duck Stamp)",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "**特拉华的手册和网页都没有印价格**：「A federal duck stamp is required for any person 16 years or older to hunt migratory waterfowl (ducks, geese, and tundra swans). Stamps are sold at Post Offices」；特拉华自己的系统还不卖电子印花，但「federal duck stamps purchased online from another state will be accepted in Delaware」。这里填的 $25 是联邦价（马里兰 2026–27 手册印的邮局价；经马里兰售票系统 $29）。65 岁以上也要买。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 号码（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (HIP) number",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费，每年重新办**（7 月 1 日–次年 6 月 30 日有效）：「If you are going to hunt migratory birds in Delaware, you MUST have a H.I.P. number」；只打短嘴鸦不用。在 Digital DNREC 或打 1-855-335-4868 办，6 位号码写在执照上（同时办会自动印上）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天狩猎执照（Non-Resident 3-Day Hunting License，16 岁以上）",
+        "nameEn": "Non-Resident 3-Day Hunting License (age 16+)",
+        "nonresidentFee": 75,
+        "noteZh": "**非居民 $75**：「Three (3) consecutive day small game and waterfowl license (not valid for deer or turkey)」——**不能打鹿和野火鸡**；打水禽照样要州水禽印花、联邦印花和 HIP（「The non-resident 3-day hunting license may be used to hunt waterfowl provided the hunter has purchased the Federal Duck Stamp and state waterfowl (duck) stamp and has a H.I.P. number」）。也附带一张免费年度 Conservation Access Pass。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Bird Seasons & Bag Limits（2026-27 鸭、海鸭、雁、黑雁、雪雁、天鹅、哀鸽、秧鸡、丘鹬、沙锥、水鸡、短嘴鸦；2026 年 11 月 20 日更新）",
+        "url": "https://www.eregulations.com/delaware/hunting/migratory-bird-seasons-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Migratory Bird Hunting（HIP、非居民 3 天执照、青少年 / 退伍军人 / 现役军人水禽日、船上狩猎、雪雁、小天鹅许可抽签）",
+        "url": "https://www.eregulations.com/delaware/hunting/migratory-bird-hunting",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "harlequin-duck",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "丑鸭禁猎：「The season on harlequin ducks remains closed.」",
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Bird Seasons & Bag Limits（2026-27 鸭、海鸭、雁、黑雁、雪雁、天鹅、哀鸽、秧鸡、丘鹬、沙锥、水鸡、短嘴鸦；2026 年 11 月 20 日更新）",
+        "url": "https://www.eregulations.com/delaware/hunting/migratory-bird-seasons-bag-limits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-coot",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "美洲骨顶和野鸭同季，每天 15 只、持有 45 只；要 HIP 和无毒弹（特拉华只写打野鸭、雁、小天鹅要水禽印花）。",
+    "seasonsZh": "同野鸭常规季：10 月 31 日–11 月 7 日、11 月 25–29 日、12 月 16 日–2027 年 1 月 31 日",
+    "bagLimitZh": "- 每天 15 只，持有 45 只",
+    "tagFees": [
+      {
+        "nameZh": "HIP 号码（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (HIP) number",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费，每年重新办**（7 月 1 日–次年 6 月 30 日有效）：「If you are going to hunt migratory birds in Delaware, you MUST have a H.I.P. number」；只打短嘴鸦不用。在 Digital DNREC 或打 1-855-335-4868 办，6 位号码写在执照上（同时办会自动印上）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天狩猎执照（Non-Resident 3-Day Hunting License，16 岁以上）",
+        "nameEn": "Non-Resident 3-Day Hunting License (age 16+)",
+        "nonresidentFee": 75,
+        "noteZh": "**非居民 $75**：「Three (3) consecutive day small game and waterfowl license (not valid for deer or turkey)」——**不能打鹿和野火鸡**；打水禽照样要州水禽印花、联邦印花和 HIP（「The non-resident 3-day hunting license may be used to hunt waterfowl provided the hunter has purchased the Federal Duck Stamp and state waterfowl (duck) stamp and has a H.I.P. number」）。也附带一张免费年度 Conservation Access Pass。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "保育通行证（Conservation Access Pass，年度，按车辆）",
+        "nameEn": "Conservation Access Pass (annual, per vehicle)",
+        "residentFee": 32.5,
+        "nonresidentFee": 65,
+        "noteZh": "**买狩猎执照时送一张**（要出示车辆登记证，绑定一辆车）；单买：**外州登记的车 $65 / 年、3 天 $20**（特拉华登记的车 $32.50 / $10），换车 $10。「An annual Conservation Access Pass (CAP) is required for any registered motor vehicle used to access designated Delaware State Wildlife Areas for any allowable activity」；C&D Canal Conservation Area 和钓鱼 / 船只下水点不用。非居民 3 天执照也送年度通行证。指南没写租来的车怎么办，需要时问执照办公室 302-739-9918。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Bird Seasons & Bag Limits（2026-27 鸭、海鸭、雁、黑雁、雪雁、天鹅、哀鸽、秧鸡、丘鹬、沙锥、水鸡、短嘴鸦；2026 年 11 月 20 日更新）",
+        "url": "https://www.eregulations.com/delaware/hunting/migratory-bird-seasons-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Migratory Bird Hunting（HIP、非居民 3 天执照、青少年 / 退伍军人 / 现役军人水禽日、船上狩猎、雪雁、小天鹅许可抽签）",
+        "url": "https://www.eregulations.com/delaware/hunting/migratory-bird-hunting",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "geese",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "加拿大雁分两种季：**9 月留鸟季** 9 月 1–25 日每天 15 只（小水鸭区外全程、区内 9 月 1–4 日和 14–25 日可以用不限弹仓、电子哨、延长射猎时间）；**迁徙雁季**（含白额雁）11 月 25–29 日、12 月 23 日–1 月 31 日每天 2 只。非居民 = 3 天执照 $75 或整季 $199.50 + 州水禽印花 $15 + 联邦印花 + HIP。部分州野生动物区掩体和雁坑要现场抽签。",
+    "seasonsZh": "2026–27 年：\n- **留鸟加拿大雁**：9 月 1–25 日（小水鸭区内 9 月 5–13 日不准用特殊方法）\n- **迁徙加拿大雁（含白额雁）**：11 月 25–29 日、12 月 23 日–2027 年 1 月 31 日\n- **青少年、退伍军人、现役军人日**：10 月 24 日、2027 年 2 月 7 日",
+    "bagLimitZh": "- 留鸟季每天 15 只（持有 45）\n- 迁徙季每天 2 只（持有 6）",
+    "tagFees": [
+      {
+        "nameZh": "特拉华州水禽（野鸭）印花（Delaware Waterfowl (Duck) Stamp）",
+        "nameEn": "Delaware Waterfowl (Duck) Stamp",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "**$15**（居民 16–64 岁、非居民 16 岁以上）：「Persons 16 years or over must purchase a state waterfowl (duck) stamp to hunt waterfowl in Delaware」；可以是电子版，和执照一起买会印在执照上。16 岁以下、居民 65 岁以上不用买。代理点最多加收 $1。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp (Federal Duck Stamp)",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "**特拉华的手册和网页都没有印价格**：「A federal duck stamp is required for any person 16 years or older to hunt migratory waterfowl (ducks, geese, and tundra swans). Stamps are sold at Post Offices」；特拉华自己的系统还不卖电子印花，但「federal duck stamps purchased online from another state will be accepted in Delaware」。这里填的 $25 是联邦价（马里兰 2026–27 手册印的邮局价；经马里兰售票系统 $29）。65 岁以上也要买。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 号码（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (HIP) number",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费，每年重新办**（7 月 1 日–次年 6 月 30 日有效）：「If you are going to hunt migratory birds in Delaware, you MUST have a H.I.P. number」；只打短嘴鸦不用。在 Digital DNREC 或打 1-855-335-4868 办，6 位号码写在执照上（同时办会自动印上）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天狩猎执照（Non-Resident 3-Day Hunting License，16 岁以上）",
+        "nameEn": "Non-Resident 3-Day Hunting License (age 16+)",
+        "nonresidentFee": 75,
+        "noteZh": "**非居民 $75**：「Three (3) consecutive day small game and waterfowl license (not valid for deer or turkey)」——**不能打鹿和野火鸡**；打水禽照样要州水禽印花、联邦印花和 HIP（「The non-resident 3-day hunting license may be used to hunt waterfowl provided the hunter has purchased the Federal Duck Stamp and state waterfowl (duck) stamp and has a H.I.P. number」）。也附带一张免费年度 Conservation Access Pass。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "野生动物区鹿台 / 水禽掩体抽签许可（Wildlife Area Deer Stand/Waterfowl Blind Lottery Permit）",
+        "nameEn": "Wildlife Area Deer Stand/Waterfowl Blind Lottery Permit",
+        "residentFee": 20,
+        "nonresidentFee": 20,
+        "noteZh": "**$20 / 年**（居民和非居民同价）：「Hunters that use a State Wildlife Area waterfowl blind or deer stand for hunting that was assigned through a daily lottery must purchase an annual Wildlife Area Deer Stand/Waterfowl Blind Lottery Permit」——只在用现场抽签分到的州野生动物区掩体或鹿台时要；青少年猎日的青少年和不持枪的陪同成人不用。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "保育通行证（Conservation Access Pass，年度，按车辆）",
+        "nameEn": "Conservation Access Pass (annual, per vehicle)",
+        "residentFee": 32.5,
+        "nonresidentFee": 65,
+        "noteZh": "**买狩猎执照时送一张**（要出示车辆登记证，绑定一辆车）；单买：**外州登记的车 $65 / 年、3 天 $20**（特拉华登记的车 $32.50 / $10），换车 $10。「An annual Conservation Access Pass (CAP) is required for any registered motor vehicle used to access designated Delaware State Wildlife Areas for any allowable activity」；C&D Canal Conservation Area 和钓鱼 / 船只下水点不用。非居民 3 天执照也送年度通行证。指南没写租来的车怎么办，需要时问执照办公室 302-739-9918。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "teal-zone",
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Bird Seasons & Bag Limits（2026-27 鸭、海鸭、雁、黑雁、雪雁、天鹅、哀鸽、秧鸡、丘鹬、沙锥、水鸡、短嘴鸦；2026 年 11 月 20 日更新）",
+        "url": "https://www.eregulations.com/delaware/hunting/migratory-bird-seasons-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Migratory Bird Hunting（HIP、非居民 3 天执照、青少年 / 退伍军人 / 现役军人水禽日、船上狩猎、雪雁、小天鹅许可抽签）",
+        "url": "https://www.eregulations.com/delaware/hunting/migratory-bird-hunting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DNREC：Migratory Birds – Procedures and Rules（各县哀鸽田中午抽签、9 月小水鸭掩体抽签、留鸟加拿大雁；2026 年 8 月 28 日更新）",
+        "url": "https://dnrec.delaware.gov/fish-wildlife/hunting/migratory-birds/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "snow-goose",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "雪雁（含罗斯雁）常规季分三段：11 月 25 日–1 月 31 日、2 月 1–6 日、2 月 8 日–3 月 10 日，**每天 25 只、不限持有**；没有其他水禽季开着的时候可以用不限弹仓和电子哨。**2027 年春季不举行保护令季**（「there will not be a conservation order held for 2027」）。Bombay Hook 保护区周一、三、五经保护区经理同意可以打。",
+    "seasonsZh": "2026–27 年：\n- 11 月 25 日–2027 年 1 月 31 日\n- 2 月 1–6 日\n- 2 月 7 日（周日，按常规规则，不准用保护令季方法）\n- 2 月 8 日–3 月 10 日\n- 保护令季：2027 年不举行",
+    "bagLimitZh": "- 每天 25 只，不限持有",
+    "tagFees": [
+      {
+        "nameZh": "特拉华州水禽（野鸭）印花（Delaware Waterfowl (Duck) Stamp）",
+        "nameEn": "Delaware Waterfowl (Duck) Stamp",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "**$15**（居民 16–64 岁、非居民 16 岁以上）：「Persons 16 years or over must purchase a state waterfowl (duck) stamp to hunt waterfowl in Delaware」；可以是电子版，和执照一起买会印在执照上。16 岁以下、居民 65 岁以上不用买。代理点最多加收 $1。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp (Federal Duck Stamp)",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "**特拉华的手册和网页都没有印价格**：「A federal duck stamp is required for any person 16 years or older to hunt migratory waterfowl (ducks, geese, and tundra swans). Stamps are sold at Post Offices」；特拉华自己的系统还不卖电子印花，但「federal duck stamps purchased online from another state will be accepted in Delaware」。这里填的 $25 是联邦价（马里兰 2026–27 手册印的邮局价；经马里兰售票系统 $29）。65 岁以上也要买。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 号码（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (HIP) number",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费，每年重新办**（7 月 1 日–次年 6 月 30 日有效）：「If you are going to hunt migratory birds in Delaware, you MUST have a H.I.P. number」；只打短嘴鸦不用。在 Digital DNREC 或打 1-855-335-4868 办，6 位号码写在执照上（同时办会自动印上）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天狩猎执照（Non-Resident 3-Day Hunting License，16 岁以上）",
+        "nameEn": "Non-Resident 3-Day Hunting License (age 16+)",
+        "nonresidentFee": 75,
+        "noteZh": "**非居民 $75**：「Three (3) consecutive day small game and waterfowl license (not valid for deer or turkey)」——**不能打鹿和野火鸡**；打水禽照样要州水禽印花、联邦印花和 HIP（「The non-resident 3-day hunting license may be used to hunt waterfowl provided the hunter has purchased the Federal Duck Stamp and state waterfowl (duck) stamp and has a H.I.P. number」）。也附带一张免费年度 Conservation Access Pass。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "野生动物区鹿台 / 水禽掩体抽签许可（Wildlife Area Deer Stand/Waterfowl Blind Lottery Permit）",
+        "nameEn": "Wildlife Area Deer Stand/Waterfowl Blind Lottery Permit",
+        "residentFee": 20,
+        "nonresidentFee": 20,
+        "noteZh": "**$20 / 年**（居民和非居民同价）：「Hunters that use a State Wildlife Area waterfowl blind or deer stand for hunting that was assigned through a daily lottery must purchase an annual Wildlife Area Deer Stand/Waterfowl Blind Lottery Permit」——只在用现场抽签分到的州野生动物区掩体或鹿台时要；青少年猎日的青少年和不持枪的陪同成人不用。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "保育通行证（Conservation Access Pass，年度，按车辆）",
+        "nameEn": "Conservation Access Pass (annual, per vehicle)",
+        "residentFee": 32.5,
+        "nonresidentFee": 65,
+        "noteZh": "**买狩猎执照时送一张**（要出示车辆登记证，绑定一辆车）；单买：**外州登记的车 $65 / 年、3 天 $20**（特拉华登记的车 $32.50 / $10），换车 $10。「An annual Conservation Access Pass (CAP) is required for any registered motor vehicle used to access designated Delaware State Wildlife Areas for any allowable activity」；C&D Canal Conservation Area 和钓鱼 / 船只下水点不用。非居民 3 天执照也送年度通行证。指南没写租来的车怎么办，需要时问执照办公室 302-739-9918。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Bird Seasons & Bag Limits（2026-27 鸭、海鸭、雁、黑雁、雪雁、天鹅、哀鸽、秧鸡、丘鹬、沙锥、水鸡、短嘴鸦；2026 年 11 月 20 日更新）",
+        "url": "https://www.eregulations.com/delaware/hunting/migratory-bird-seasons-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DNREC：Snow Goose Conservation Order（2027 年不举行保护令季）",
+        "url": "https://dnrec.delaware.gov/fish-wildlife/hunting/snow-goose-conservation-order/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Migratory Bird Hunting（HIP、非居民 3 天执照、青少年 / 退伍军人 / 现役军人水禽日、船上狩猎、雪雁、小天鹅许可抽签）",
+        "url": "https://www.eregulations.com/delaware/hunting/migratory-bird-hunting",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "brant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "黑雁两段季：12 月 19 日–2027 年 1 月 2 日、1 月 16–30 日，每天 1 只、持有 3 只；要州水禽印花、联邦印花和 HIP。",
+    "seasonsZh": "2026–27 年：12 月 19 日–2027 年 1 月 2 日、2027 年 1 月 16–30 日",
+    "bagLimitZh": "- 每天 1 只，持有 3 只",
+    "tagFees": [
+      {
+        "nameZh": "特拉华州水禽（野鸭）印花（Delaware Waterfowl (Duck) Stamp）",
+        "nameEn": "Delaware Waterfowl (Duck) Stamp",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "**$15**（居民 16–64 岁、非居民 16 岁以上）：「Persons 16 years or over must purchase a state waterfowl (duck) stamp to hunt waterfowl in Delaware」；可以是电子版，和执照一起买会印在执照上。16 岁以下、居民 65 岁以上不用买。代理点最多加收 $1。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp (Federal Duck Stamp)",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "**特拉华的手册和网页都没有印价格**：「A federal duck stamp is required for any person 16 years or older to hunt migratory waterfowl (ducks, geese, and tundra swans). Stamps are sold at Post Offices」；特拉华自己的系统还不卖电子印花，但「federal duck stamps purchased online from another state will be accepted in Delaware」。这里填的 $25 是联邦价（马里兰 2026–27 手册印的邮局价；经马里兰售票系统 $29）。65 岁以上也要买。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 号码（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (HIP) number",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费，每年重新办**（7 月 1 日–次年 6 月 30 日有效）：「If you are going to hunt migratory birds in Delaware, you MUST have a H.I.P. number」；只打短嘴鸦不用。在 Digital DNREC 或打 1-855-335-4868 办，6 位号码写在执照上（同时办会自动印上）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天狩猎执照（Non-Resident 3-Day Hunting License，16 岁以上）",
+        "nameEn": "Non-Resident 3-Day Hunting License (age 16+)",
+        "nonresidentFee": 75,
+        "noteZh": "**非居民 $75**：「Three (3) consecutive day small game and waterfowl license (not valid for deer or turkey)」——**不能打鹿和野火鸡**；打水禽照样要州水禽印花、联邦印花和 HIP（「The non-resident 3-day hunting license may be used to hunt waterfowl provided the hunter has purchased the Federal Duck Stamp and state waterfowl (duck) stamp and has a H.I.P. number」）。也附带一张免费年度 Conservation Access Pass。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Bird Seasons & Bag Limits（2026-27 鸭、海鸭、雁、黑雁、雪雁、天鹅、哀鸽、秧鸡、丘鹬、沙锥、水鸡、短嘴鸦；2026 年 11 月 20 日更新）",
+        "url": "https://www.eregulations.com/delaware/hunting/migratory-bird-seasons-bag-limits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "tundra-swan",
+    "status": "limited",
+    "access": [
+      "draw"
+    ],
+    "summaryZh": "小天鹅**只能凭抽签许可打**：每人每年 1 张、每季 1 只，11 月 8 日–1 月 31 日，全州有效（私有地要地主许可）。2026/27 年最多 272 张，**非居民最多 46 张**（17.2%），居民发完后剩下的才多给非居民；纸质表格 8 月中旬前寄到 Smyrna（2026 年 8 月 14 日已截止），9 月初通知，中签者 9 月 15 日前要有执照。许可附一个不能重复用的标签，打到立即挂上，用附带的调查信封报告（不用到现场登记）。要州水禽印花、联邦印花和 HIP。",
+    "seasonsZh": "2026–27 年：11 月 8 日–2027 年 1 月 31 日（只限持许可的人）",
+    "bagLimitZh": "- 每季 1 只（每人每年 1 张许可）",
+    "tagFees": [
+      {
+        "nameZh": "特拉华州水禽（野鸭）印花（Delaware Waterfowl (Duck) Stamp）",
+        "nameEn": "Delaware Waterfowl (Duck) Stamp",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "**$15**（居民 16–64 岁、非居民 16 岁以上）：「Persons 16 years or over must purchase a state waterfowl (duck) stamp to hunt waterfowl in Delaware」；可以是电子版，和执照一起买会印在执照上。16 岁以下、居民 65 岁以上不用买。代理点最多加收 $1。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦候鸟印花（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp (Federal Duck Stamp)",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "**特拉华的手册和网页都没有印价格**：「A federal duck stamp is required for any person 16 years or older to hunt migratory waterfowl (ducks, geese, and tundra swans). Stamps are sold at Post Offices」；特拉华自己的系统还不卖电子印花，但「federal duck stamps purchased online from another state will be accepted in Delaware」。这里填的 $25 是联邦价（马里兰 2026–27 手册印的邮局价；经马里兰售票系统 $29）。65 岁以上也要买。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 号码（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (HIP) number",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费，每年重新办**（7 月 1 日–次年 6 月 30 日有效）：「If you are going to hunt migratory birds in Delaware, you MUST have a H.I.P. number」；只打短嘴鸦不用。在 Digital DNREC 或打 1-855-335-4868 办，6 位号码写在执照上（同时办会自动印上）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Bird Hunting（HIP、非居民 3 天执照、青少年 / 退伍军人 / 现役军人水禽日、船上狩猎、雪雁、小天鹅许可抽签）",
+        "url": "https://www.eregulations.com/delaware/hunting/migratory-bird-hunting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Migratory Bird Seasons & Bag Limits（2026-27 鸭、海鸭、雁、黑雁、雪雁、天鹅、哀鸽、秧鸡、丘鹬、沙锥、水鸡、短嘴鸦；2026 年 11 月 20 日更新）",
+        "url": "https://www.eregulations.com/delaware/hunting/migratory-bird-seasons-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DNREC：2026/27 Application for Tundra Swan Permit（2026 年 8 月 14 日下午 4 点前寄到）",
+        "url": "https://www.eregulations.com/assets/docs/resources/DE/2026-27-DE-SWAN-PERMIT-APPLICATION.pdf",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "mute-swan",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "疣鼻天鹅是外来种，**任何水禽季开放的时候都能打、不限量**（雪雁保护令季期间除外；2027 年没有保护令季）。注意和小天鹅（要许可）、黑嘴天鹅（禁猎）区分：疣鼻天鹅成鸟是**亮橙色嘴、嘴基有大黑瘤**。",
+    "seasonsZh": "任何水禽季开放时（2026–27 野鸭、雁、黑雁等季节）",
+    "bagLimitZh": "- 不限量",
+    "tagFees": [
+      {
+        "nameZh": "HIP 号码（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (HIP) number",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费，每年重新办**（7 月 1 日–次年 6 月 30 日有效）：「If you are going to hunt migratory birds in Delaware, you MUST have a H.I.P. number」；只打短嘴鸦不用。在 Digital DNREC 或打 1-855-335-4868 办，6 位号码写在执照上（同时办会自动印上）。",
+        "group": "validation",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "非居民 3 天狩猎执照（Non-Resident 3-Day Hunting License，16 岁以上）",
+        "nameEn": "Non-Resident 3-Day Hunting License (age 16+)",
+        "nonresidentFee": 75,
+        "noteZh": "**非居民 $75**：「Three (3) consecutive day small game and waterfowl license (not valid for deer or turkey)」——**不能打鹿和野火鸡**；打水禽照样要州水禽印花、联邦印花和 HIP（「The non-resident 3-day hunting license may be used to hunt waterfowl provided the hunter has purchased the Federal Duck Stamp and state waterfowl (duck) stamp and has a H.I.P. number」）。也附带一张免费年度 Conservation Access Pass。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Bird Seasons & Bag Limits（2026-27 鸭、海鸭、雁、黑雁、雪雁、天鹅、哀鸽、秧鸡、丘鹬、沙锥、水鸡、短嘴鸦；2026 年 11 月 20 日更新）",
+        "url": "https://www.eregulations.com/delaware/hunting/migratory-bird-seasons-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "eRegulations：Migratory Bird Hunting（HIP、非居民 3 天执照、青少年 / 退伍军人 / 现役军人水禽日、船上狩猎、雪雁、小天鹅许可抽签）",
+        "url": "https://www.eregulations.com/delaware/hunting/migratory-bird-hunting",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "gallinules",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "水鸡和黑水鸡（Moorhens and Gallinules）9 月 1 日–11 月 9 日，每天 15 只、持有 45 只；要 HIP。",
+    "seasonsZh": "2026 年：9 月 1 日–11 月 9 日",
+    "bagLimitZh": "- 每天 15 只，持有 45 只",
+    "tagFees": [
+      {
+        "nameZh": "HIP 号码（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (HIP) number",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费，每年重新办**（7 月 1 日–次年 6 月 30 日有效）：「If you are going to hunt migratory birds in Delaware, you MUST have a H.I.P. number」；只打短嘴鸦不用。在 Digital DNREC 或打 1-855-335-4868 办，6 位号码写在执照上（同时办会自动印上）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天狩猎执照（Non-Resident 3-Day Hunting License，16 岁以上）",
+        "nameEn": "Non-Resident 3-Day Hunting License (age 16+)",
+        "nonresidentFee": 75,
+        "noteZh": "**非居民 $75**：「Three (3) consecutive day small game and waterfowl license (not valid for deer or turkey)」——**不能打鹿和野火鸡**；打水禽照样要州水禽印花、联邦印花和 HIP（「The non-resident 3-day hunting license may be used to hunt waterfowl provided the hunter has purchased the Federal Duck Stamp and state waterfowl (duck) stamp and has a H.I.P. number」）。也附带一张免费年度 Conservation Access Pass。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "保育通行证（Conservation Access Pass，年度，按车辆）",
+        "nameEn": "Conservation Access Pass (annual, per vehicle)",
+        "residentFee": 32.5,
+        "nonresidentFee": 65,
+        "noteZh": "**买狩猎执照时送一张**（要出示车辆登记证，绑定一辆车）；单买：**外州登记的车 $65 / 年、3 天 $20**（特拉华登记的车 $32.50 / $10），换车 $10。「An annual Conservation Access Pass (CAP) is required for any registered motor vehicle used to access designated Delaware State Wildlife Areas for any allowable activity」；C&D Canal Conservation Area 和钓鱼 / 船只下水点不用。非居民 3 天执照也送年度通行证。指南没写租来的车怎么办，需要时问执照办公室 302-739-9918。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Bird Seasons & Bag Limits（2026-27 鸭、海鸭、雁、黑雁、雪雁、天鹅、哀鸽、秧鸡、丘鹬、沙锥、水鸡、短嘴鸦；2026 年 11 月 20 日更新）",
+        "url": "https://www.eregulations.com/delaware/hunting/migratory-bird-seasons-bag-limits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "rails",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "秧鸡 9 月 1 日–11 月 9 日：王秧鸡和长嘴秧鸡合计每天 10 只，索拉秧鸡和弗吉尼亚秧鸡合计每天 25 只；要 HIP。",
+    "seasonsZh": "2026 年：9 月 1 日–11 月 9 日",
+    "bagLimitZh": "- 王秧鸡 + 长嘴秧鸡合计每天 10 只（持有 30）\n- 索拉秧鸡 + 弗吉尼亚秧鸡合计每天 25 只（持有 75）",
+    "tagFees": [
+      {
+        "nameZh": "HIP 号码（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (HIP) number",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费，每年重新办**（7 月 1 日–次年 6 月 30 日有效）：「If you are going to hunt migratory birds in Delaware, you MUST have a H.I.P. number」；只打短嘴鸦不用。在 Digital DNREC 或打 1-855-335-4868 办，6 位号码写在执照上（同时办会自动印上）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天狩猎执照（Non-Resident 3-Day Hunting License，16 岁以上）",
+        "nameEn": "Non-Resident 3-Day Hunting License (age 16+)",
+        "nonresidentFee": 75,
+        "noteZh": "**非居民 $75**：「Three (3) consecutive day small game and waterfowl license (not valid for deer or turkey)」——**不能打鹿和野火鸡**；打水禽照样要州水禽印花、联邦印花和 HIP（「The non-resident 3-day hunting license may be used to hunt waterfowl provided the hunter has purchased the Federal Duck Stamp and state waterfowl (duck) stamp and has a H.I.P. number」）。也附带一张免费年度 Conservation Access Pass。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "保育通行证（Conservation Access Pass，年度，按车辆）",
+        "nameEn": "Conservation Access Pass (annual, per vehicle)",
+        "residentFee": 32.5,
+        "nonresidentFee": 65,
+        "noteZh": "**买狩猎执照时送一张**（要出示车辆登记证，绑定一辆车）；单买：**外州登记的车 $65 / 年、3 天 $20**（特拉华登记的车 $32.50 / $10），换车 $10。「An annual Conservation Access Pass (CAP) is required for any registered motor vehicle used to access designated Delaware State Wildlife Areas for any allowable activity」；C&D Canal Conservation Area 和钓鱼 / 船只下水点不用。非居民 3 天执照也送年度通行证。指南没写租来的车怎么办，需要时问执照办公室 302-739-9918。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Bird Seasons & Bag Limits（2026-27 鸭、海鸭、雁、黑雁、雪雁、天鹅、哀鸽、秧鸡、丘鹬、沙锥、水鸡、短嘴鸦；2026 年 11 月 20 日更新）",
+        "url": "https://www.eregulations.com/delaware/hunting/migratory-bird-seasons-bag-limits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "mourning-dove",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "哀鸽三段季，每天 15 只；**9 月在州野生动物区要无毒弹**。Cedar Swamp / Eagles Nest、Little Creek / Ted Harvey / Milford Neck 和 Assawoman 的向日葵田在开幕日、劳动节和 9 月周末（Kent 县另加周三）**中午现场抽签**、下午 1–6 点打；Blackiston、Norman G. Wilder、Nanticoke、Midlands 等田不用许可。要 HIP（免费）。",
+    "seasonsZh": "2026–27 年：9 月 1–27 日、11 月 23–29 日、12 月 7 日–2027 年 1 月 31 日",
+    "bagLimitZh": "- 每天 15 只，持有 45 只",
+    "tagFees": [
+      {
+        "nameZh": "HIP 号码（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (HIP) number",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费，每年重新办**（7 月 1 日–次年 6 月 30 日有效）：「If you are going to hunt migratory birds in Delaware, you MUST have a H.I.P. number」；只打短嘴鸦不用。在 Digital DNREC 或打 1-855-335-4868 办，6 位号码写在执照上（同时办会自动印上）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天狩猎执照（Non-Resident 3-Day Hunting License，16 岁以上）",
+        "nameEn": "Non-Resident 3-Day Hunting License (age 16+)",
+        "nonresidentFee": 75,
+        "noteZh": "**非居民 $75**：「Three (3) consecutive day small game and waterfowl license (not valid for deer or turkey)」——**不能打鹿和野火鸡**；打水禽照样要州水禽印花、联邦印花和 HIP（「The non-resident 3-day hunting license may be used to hunt waterfowl provided the hunter has purchased the Federal Duck Stamp and state waterfowl (duck) stamp and has a H.I.P. number」）。也附带一张免费年度 Conservation Access Pass。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "保育通行证（Conservation Access Pass，年度，按车辆）",
+        "nameEn": "Conservation Access Pass (annual, per vehicle)",
+        "residentFee": 32.5,
+        "nonresidentFee": 65,
+        "noteZh": "**买狩猎执照时送一张**（要出示车辆登记证，绑定一辆车）；单买：**外州登记的车 $65 / 年、3 天 $20**（特拉华登记的车 $32.50 / $10），换车 $10。「An annual Conservation Access Pass (CAP) is required for any registered motor vehicle used to access designated Delaware State Wildlife Areas for any allowable activity」；C&D Canal Conservation Area 和钓鱼 / 船只下水点不用。非居民 3 天执照也送年度通行证。指南没写租来的车怎么办，需要时问执照办公室 302-739-9918。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zoneLayer": "wildlife-areas",
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Bird Seasons & Bag Limits（2026-27 鸭、海鸭、雁、黑雁、雪雁、天鹅、哀鸽、秧鸡、丘鹬、沙锥、水鸡、短嘴鸦；2026 年 11 月 20 日更新）",
+        "url": "https://www.eregulations.com/delaware/hunting/migratory-bird-seasons-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DNREC：Migratory Birds – Procedures and Rules（各县哀鸽田中午抽签、9 月小水鸭掩体抽签、留鸟加拿大雁；2026 年 8 月 28 日更新）",
+        "url": "https://dnrec.delaware.gov/fish-wildlife/hunting/migratory-birds/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-woodcock",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "小丘鹬两段季：11 月 23 日–12 月 6 日、12 月 25 日–2027 年 1 月 24 日，每天 3 只；要 HIP。",
+    "seasonsZh": "2026–27 年：11 月 23 日–12 月 6 日、12 月 25 日–2027 年 1 月 24 日",
+    "bagLimitZh": "- 每天 3 只，持有 9 只",
+    "tagFees": [
+      {
+        "nameZh": "HIP 号码（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (HIP) number",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费，每年重新办**（7 月 1 日–次年 6 月 30 日有效）：「If you are going to hunt migratory birds in Delaware, you MUST have a H.I.P. number」；只打短嘴鸦不用。在 Digital DNREC 或打 1-855-335-4868 办，6 位号码写在执照上（同时办会自动印上）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天狩猎执照（Non-Resident 3-Day Hunting License，16 岁以上）",
+        "nameEn": "Non-Resident 3-Day Hunting License (age 16+)",
+        "nonresidentFee": 75,
+        "noteZh": "**非居民 $75**：「Three (3) consecutive day small game and waterfowl license (not valid for deer or turkey)」——**不能打鹿和野火鸡**；打水禽照样要州水禽印花、联邦印花和 HIP（「The non-resident 3-day hunting license may be used to hunt waterfowl provided the hunter has purchased the Federal Duck Stamp and state waterfowl (duck) stamp and has a H.I.P. number」）。也附带一张免费年度 Conservation Access Pass。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "保育通行证（Conservation Access Pass，年度，按车辆）",
+        "nameEn": "Conservation Access Pass (annual, per vehicle)",
+        "residentFee": 32.5,
+        "nonresidentFee": 65,
+        "noteZh": "**买狩猎执照时送一张**（要出示车辆登记证，绑定一辆车）；单买：**外州登记的车 $65 / 年、3 天 $20**（特拉华登记的车 $32.50 / $10），换车 $10。「An annual Conservation Access Pass (CAP) is required for any registered motor vehicle used to access designated Delaware State Wildlife Areas for any allowable activity」；C&D Canal Conservation Area 和钓鱼 / 船只下水点不用。非居民 3 天执照也送年度通行证。指南没写租来的车怎么办，需要时问执照办公室 302-739-9918。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Bird Seasons & Bag Limits（2026-27 鸭、海鸭、雁、黑雁、雪雁、天鹅、哀鸽、秧鸡、丘鹬、沙锥、水鸡、短嘴鸦；2026 年 11 月 20 日更新）",
+        "url": "https://www.eregulations.com/delaware/hunting/migratory-bird-seasons-bag-limits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "wilsons-snipe",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "威氏沙锥（手册叫 Common Snipe）两段季：9 月 29 日–12 月 6 日、12 月 25 日–2027 年 1 月 31 日，每天 8 只；要 HIP。",
+    "seasonsZh": "2026–27 年：9 月 29 日–12 月 6 日、12 月 25 日–2027 年 1 月 31 日",
+    "bagLimitZh": "- 每天 8 只，持有 24 只",
+    "tagFees": [
+      {
+        "nameZh": "HIP 号码（Harvest Information Program，免费）",
+        "nameEn": "Harvest Information Program (HIP) number",
+        "residentFee": 0,
+        "nonresidentFee": 0,
+        "noteZh": "**免费，每年重新办**（7 月 1 日–次年 6 月 30 日有效）：「If you are going to hunt migratory birds in Delaware, you MUST have a H.I.P. number」；只打短嘴鸦不用。在 Digital DNREC 或打 1-855-335-4868 办，6 位号码写在执照上（同时办会自动印上）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "非居民 3 天狩猎执照（Non-Resident 3-Day Hunting License，16 岁以上）",
+        "nameEn": "Non-Resident 3-Day Hunting License (age 16+)",
+        "nonresidentFee": 75,
+        "noteZh": "**非居民 $75**：「Three (3) consecutive day small game and waterfowl license (not valid for deer or turkey)」——**不能打鹿和野火鸡**；打水禽照样要州水禽印花、联邦印花和 HIP（「The non-resident 3-day hunting license may be used to hunt waterfowl provided the hunter has purchased the Federal Duck Stamp and state waterfowl (duck) stamp and has a H.I.P. number」）。也附带一张免费年度 Conservation Access Pass。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "保育通行证（Conservation Access Pass，年度，按车辆）",
+        "nameEn": "Conservation Access Pass (annual, per vehicle)",
+        "residentFee": 32.5,
+        "nonresidentFee": 65,
+        "noteZh": "**买狩猎执照时送一张**（要出示车辆登记证，绑定一辆车）；单买：**外州登记的车 $65 / 年、3 天 $20**（特拉华登记的车 $32.50 / $10），换车 $10。「An annual Conservation Access Pass (CAP) is required for any registered motor vehicle used to access designated Delaware State Wildlife Areas for any allowable activity」；C&D Canal Conservation Area 和钓鱼 / 船只下水点不用。非居民 3 天执照也送年度通行证。指南没写租来的车怎么办，需要时问执照办公室 302-739-9918。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Bird Seasons & Bag Limits（2026-27 鸭、海鸭、雁、黑雁、雪雁、天鹅、哀鸽、秧鸡、丘鹬、沙锥、水鸡、短嘴鸦；2026 年 11 月 20 日更新）",
+        "url": "https://www.eregulations.com/delaware/hunting/migratory-bird-seasons-bag-limits",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "american-crow",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "短嘴鸦 2026 年 7 月 3 日–2027 年 3 月 26 日和 2027 年 6 月 24–27 日，**2026 年起只准周五、周六、周日打**，不限量；只打短嘴鸦不用 HIP。",
+    "seasonsZh": "2026 年 7 月 3 日–2027 年 3 月 26 日、2027 年 6 月 24–27 日（只在周五、六、日）",
+    "bagLimitZh": "- 不限量",
+    "tagFees": [
+      {
+        "nameZh": "非居民 3 天狩猎执照（Non-Resident 3-Day Hunting License，16 岁以上）",
+        "nameEn": "Non-Resident 3-Day Hunting License (age 16+)",
+        "nonresidentFee": 75,
+        "noteZh": "**非居民 $75**：「Three (3) consecutive day small game and waterfowl license (not valid for deer or turkey)」——**不能打鹿和野火鸡**；打水禽照样要州水禽印花、联邦印花和 HIP（「The non-resident 3-day hunting license may be used to hunt waterfowl provided the hunter has purchased the Federal Duck Stamp and state waterfowl (duck) stamp and has a H.I.P. number」）。也附带一张免费年度 Conservation Access Pass。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "保育通行证（Conservation Access Pass，年度，按车辆）",
+        "nameEn": "Conservation Access Pass (annual, per vehicle)",
+        "residentFee": 32.5,
+        "nonresidentFee": 65,
+        "noteZh": "**买狩猎执照时送一张**（要出示车辆登记证，绑定一辆车）；单买：**外州登记的车 $65 / 年、3 天 $20**（特拉华登记的车 $32.50 / $10），换车 $10。「An annual Conservation Access Pass (CAP) is required for any registered motor vehicle used to access designated Delaware State Wildlife Areas for any allowable activity」；C&D Canal Conservation Area 和钓鱼 / 船只下水点不用。非居民 3 天执照也送年度通行证。指南没写租来的车怎么办，需要时问执照办公室 302-739-9918。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Migratory Bird Seasons & Bag Limits（2026-27 鸭、海鸭、雁、黑雁、雪雁、天鹅、哀鸽、秧鸡、丘鹬、沙锥、水鸡、短嘴鸦；2026 年 11 月 20 日更新）",
+        "url": "https://www.eregulations.com/delaware/hunting/migratory-bird-seasons-bag-limits",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DNREC：2026 Wildlife Regulation Changes（火鸡季结束日规则、青少年季无最低年龄、短嘴鸦周五至周日、郊狼全年）",
+        "url": "https://dnrec.delaware.gov/fish-wildlife/hunting/2026-regulation-changes/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "ring-necked-pheasant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "环颈雉 11 月 23 日–2027 年 2 月 28 日，只限公鸡、每天 2 只；用霰弹枪或长弓，鹿枪猎时段要穿 400 平方英寸荧光橙。特拉华的环颈雉多是放养鸟；私人猎场 10 月 15 日–3 月 31 日。",
+    "seasonsZh": "2026–27 年：11 月 23 日–2027 年 2 月 28 日",
+    "bagLimitZh": "- 每天 2 只（只限公鸡），持有 4 只",
+    "tagFees": [
+      {
+        "nameZh": "非居民 3 天狩猎执照（Non-Resident 3-Day Hunting License，16 岁以上）",
+        "nameEn": "Non-Resident 3-Day Hunting License (age 16+)",
+        "nonresidentFee": 75,
+        "noteZh": "**非居民 $75**：「Three (3) consecutive day small game and waterfowl license (not valid for deer or turkey)」——**不能打鹿和野火鸡**；打水禽照样要州水禽印花、联邦印花和 HIP（「The non-resident 3-day hunting license may be used to hunt waterfowl provided the hunter has purchased the Federal Duck Stamp and state waterfowl (duck) stamp and has a H.I.P. number」）。也附带一张免费年度 Conservation Access Pass。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "保育通行证（Conservation Access Pass，年度，按车辆）",
+        "nameEn": "Conservation Access Pass (annual, per vehicle)",
+        "residentFee": 32.5,
+        "nonresidentFee": 65,
+        "noteZh": "**买狩猎执照时送一张**（要出示车辆登记证，绑定一辆车）；单买：**外州登记的车 $65 / 年、3 天 $20**（特拉华登记的车 $32.50 / $10），换车 $10。「An annual Conservation Access Pass (CAP) is required for any registered motor vehicle used to access designated Delaware State Wildlife Areas for any allowable activity」；C&D Canal Conservation Area 和钓鱼 / 船只下水点不用。非居民 3 天执照也送年度通行证。指南没写租来的车怎么办，需要时问执照办公室 302-739-9918。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Small Game Hunting（树松鼠、棉尾兔、土拨鼠、环颈雉、放养山齿鹑、牛蛙 / 青铜蛙、拟鳄龟季节和限额）",
+        "url": "https://www.eregulations.com/delaware/hunting/small-game-hunting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DNREC：Upland Game Permits（放养鸟许可、猎场许可、训犬许可）",
+        "url": "https://dnrec.delaware.gov/fish-wildlife/hunting/upland-game-permits/",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  },
+  {
+    "speciesId": "bobwhite-quail",
+    "status": "limited",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "**野生山齿鹑禁猎**：「It is unlawful to hunt wild quail」；只能打凭 DNREC 许可放养的鸟（11 月 23 日–2 月 28 日，不限量），放养地点要 DNREC 事先批准、鸟要戴黄色标记；私人猎场 10 月 15 日–3 月 31 日。USFWS 保护区页也写明 2026/27 年野生山齿鹑全面禁猎。",
+    "seasonsZh": "放养鸟：2026 年 11 月 23 日–2027 年 2 月 28 日；野生鸟全年禁猎",
+    "bagLimitZh": "- 放养鸟不限量；野生鸟 0",
+    "tagFees": [
+      {
+        "nameZh": "非居民 3 天狩猎执照（Non-Resident 3-Day Hunting License，16 岁以上）",
+        "nameEn": "Non-Resident 3-Day Hunting License (age 16+)",
+        "nonresidentFee": 75,
+        "noteZh": "**非居民 $75**：「Three (3) consecutive day small game and waterfowl license (not valid for deer or turkey)」——**不能打鹿和野火鸡**；打水禽照样要州水禽印花、联邦印花和 HIP（「The non-resident 3-day hunting license may be used to hunt waterfowl provided the hunter has purchased the Federal Duck Stamp and state waterfowl (duck) stamp and has a H.I.P. number」）。也附带一张免费年度 Conservation Access Pass。",
+        "group": "license",
+        "stage": "buy",
+        "optional": true
+      },
+      {
+        "nameZh": "保育通行证（Conservation Access Pass，年度，按车辆）",
+        "nameEn": "Conservation Access Pass (annual, per vehicle)",
+        "residentFee": 32.5,
+        "nonresidentFee": 65,
+        "noteZh": "**买狩猎执照时送一张**（要出示车辆登记证，绑定一辆车）；单买：**外州登记的车 $65 / 年、3 天 $20**（特拉华登记的车 $32.50 / $10），换车 $10。「An annual Conservation Access Pass (CAP) is required for any registered motor vehicle used to access designated Delaware State Wildlife Areas for any allowable activity」；C&D Canal Conservation Area 和钓鱼 / 船只下水点不用。非居民 3 天执照也送年度通行证。指南没写租来的车怎么办，需要时问执照办公室 302-739-9918。",
+        "group": "access",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "eRegulations：Small Game Hunting（树松鼠、棉尾兔、土拨鼠、环颈雉、放养山齿鹑、牛蛙 / 青铜蛙、拟鳄龟季节和限额）",
+        "url": "https://www.eregulations.com/delaware/hunting/small-game-hunting",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "DNREC：Upland Game Permits（放养鸟许可、猎场许可、训犬许可）",
+        "url": "https://dnrec.delaware.gov/fish-wildlife/hunting/upland-game-permits/",
+        "accessed": "2026-12-20"
+      },
+      {
+        "label": "USFWS：Hunting at Prime Hook National Wildlife Refuge（2026-2027 秋季：总部单元鹿猎抽签 9 月 15 日截止、每个猎日 28 张；每日水禽抽签；周日不开）",
+        "url": "https://www.fws.gov/refuge/prime-hook/visit-us/activities/hunting",
+        "accessed": "2026-12-20"
+      }
+    ],
+    "verifiedAt": "2026-12-20"
+  }
+]
