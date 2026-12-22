@@ -1,0 +1,749 @@
+{
+  "code": "MO",
+  "nameZh": "密苏里州",
+  "nameEn": "Missouri",
+  "agency": {
+    "name": "Missouri Department of Conservation (MDC)",
+    "url": "https://mdc.mo.gov/"
+  },
+  "licenseYear": "2026-27（许可年度 2026 年 3 月 1 日–2027 年 2 月 28 日；候鸟和毛皮动物许可到 2027 年 6 月 30 日；3 CSR 10 现行版本）",
+  "center": [
+    38.35,
+    -92.45
+  ],
+  "zoom": 7,
+  "mapNoteZh": "密苏里州共 7 个地图层，没有从 PDF 地图或图片描图。边界数据来源：美国人口普查局 TIGER/Line 2025 县界（114 个县和独立的圣路易斯市，含水域；鹿、火鸡等按县的规定，CWD 指定县，马鹿的 Carter、Reynolds、Shannon 三县）；密苏里州保护局（Missouri Department of Conservation，MDC）的 ArcGIS 地图服务——水禽分区（North、Middle、South 三区，野鸭、骨顶鸡、秋沙鸭和雁的季节按区）、黑熊管理区（Zone 1—3，密苏里河以北不属于任何熊区）和东南部洪水封闭区（河水涨到规定水位时，秋季鹿和火鸡季、春季火鸡季在区内禁止追猎水禽以外的野生动物；只画区界，不含实时水位）；密苏里空间数据信息服务（MSDIS）发布的 MDC 土地图层（2026 年 1 月版）里的 620 处保护区和其他 MDC 土地（Conservation Area、Wildlife Area、州有林、自然区、草原、社区湖、水库管理地等）；美国地质调查局 PAD-US 4.1 里由美国林务局管理的 Mark Twain National Forest 联邦土地（不含林内私有地）；美国鱼类及野生动物管理局（USFWS）2026—2027 年狩猎单元图层里 8 个国家野生动物保护区的 24 个可狩猎单元。水禽和熊区的界线已与州规（3 CSR 10-7）所列公路（TIGER/Line 道路）核对。没有画：自然中心和保护教育中心、不到 40 英亩的钓鱼通道、办公点、塔址和射击场（州规 3 CSR 10-11.180(3)：这些地方除鹿、火鸡和马鹿外禁止狩猎；共 239 处）、城市和县等合作方的湖泊和公园（204 处）、州规点名但 MSDIS 图层里没有的 10 处 MDC 土地（如 Prairie Fork、Rush Creek、Wild Cherry Ridge）、保护区里的禁猎区和水禽避难区、MRAP 私有地、国家野生动物保护区里不开放狩猎的单元，以及 CWD 区（按县，用县界）和马鹿区（按县）。MDC 的网站（mdc.mo.gov）不允许本站访问，所以没有用它的地图和说明；MDC 的“Conservation Area Boundaries - Areas & Features”图层禁止再分发，没有使用。不同图层的公共土地可能重叠。各边界只供规划参考，现场以标示和区域地图为准；USFWS 说明狩猎单元图层只供参考，不是法律测量。为了加载快做了简化：只删减多余的点，相邻分区共用的边界简化后仍重合，边界一般偏离不到约 15 米（省略小洞或细条的地方偏离更多）；很小的地块会被省略。数据来源：MDC、MSDIS、USGS PAD-US、USFWS、美国人口普查局。MDC 的数据声明：MDC 不对数据及相关资料的准确性作任何明示或暗示的保证，分发数据不构成这种保证，MDC 对使用这些数据不承担责任。",
+  "licenses": [
+    {
+      "id": "nr-small-game",
+      "nameZh": "外州小型猎物许可（Nonresident Small Game Hunting Permit）",
+      "nameEn": "Nonresident Small Game Hunting Permit",
+      "residentFee": 11.5,
+      "nonresidentFee": 108.5,
+      "noteZh": "**外州 $108.50**（居民 Resident Small Game Hunting Permit $11.50）。鸟类（火鸡除外）、哺乳动物（熊、鹿、马鹿和**毛皮动物**除外）和蛙，许可年度到 2027 年 2 月 28 日。居民的小型猎物许可包括毛皮动物，外州的不包括（要另买外州毛皮动物许可）。打水禽、鸽、沙锥、丘鹬、秧鸡还要候鸟许可。外州射弓许可已包括小型猎物（毛皮动物除外）。15 岁以下有猎人教育证或在持证成年人身边可以不买。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "snow-goose",
+        "rosss-goose",
+        "brant",
+        "american-coot",
+        "mourning-dove",
+        "eurasian-collared-dove",
+        "white-winged-dove",
+        "rails",
+        "wilsons-snipe",
+        "american-woodcock",
+        "american-crow",
+        "bobwhite-quail",
+        "ring-necked-pheasant",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "groundhog",
+        "american-bullfrog",
+        "green-frog",
+        "wild-pig"
+      ]
+    },
+    {
+      "id": "daily-small-game",
+      "nameZh": "每日小型猎物许可（Daily Small Game Hunting Permit）",
+      "nameEn": "Daily Small Game Hunting Permit",
+      "residentFee": 16,
+      "nonresidentFee": 16,
+      "noteZh": "**$16**，权限同小型猎物许可（鸟类、哺乳动物（熊、鹿、马鹿、毛皮动物除外）和蛙）：「A permit may be purchased for multiple days.」Code 没写居民 / 外州的区别，2025 年 eRegulations 把它列在外州许可里（当时 $15）。只打一两天的外州人比买全年许可便宜。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "snow-goose",
+        "rosss-goose",
+        "brant",
+        "american-coot",
+        "mourning-dove",
+        "eurasian-collared-dove",
+        "white-winged-dove",
+        "rails",
+        "wilsons-snipe",
+        "american-woodcock",
+        "american-crow",
+        "bobwhite-quail",
+        "ring-necked-pheasant",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "groundhog",
+        "american-bullfrog",
+        "green-frog",
+        "wild-pig"
+      ],
+      "optional": true
+    },
+    {
+      "id": "migratory-bird",
+      "nameZh": "候鸟许可（Migratory Bird Hunting Permit）",
+      "nameEn": "Nonresident Migratory Bird Hunting Permit",
+      "residentFee": 8,
+      "nonresidentFee": 60,
+      "noteZh": "**外州 $60**（居民 $8）。16 岁以上打水禽、鸽、沙锥、丘鹬、秧鸡，在狩猎许可之外还要它；光雁保护令期间只打光雁不需要。**有效期到 6 月 30 日**（不是 2 月底）。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "snow-goose",
+        "rosss-goose",
+        "brant",
+        "american-coot",
+        "mourning-dove",
+        "eurasian-collared-dove",
+        "white-winged-dove",
+        "rails",
+        "wilsons-snipe",
+        "american-woodcock"
+      ],
+      "required": true
+    },
+    {
+      "id": "federal-duck-stamp",
+      "nameZh": "联邦鸭票（Federal Duck Stamp）",
+      "nameEn": "Migratory Bird Hunting and Conservation Stamp (Federal Duck Stamp)",
+      "noteZh": "打水禽（鸭、雁、骨顶）要按联邦规定携带（3 CSR 10-5.210：「shall be carried in accordance with federal regulations」）。联邦价格，本站没有从联邦来源核对，所以不填。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "geese",
+        "snow-goose",
+        "rosss-goose",
+        "brant",
+        "american-coot"
+      ],
+      "required": true
+    },
+    {
+      "id": "conservation-order",
+      "nameZh": "光雁保护令许可（Conservation Order Permit）",
+      "nameEn": "Nonresident Conservation Order Permit",
+      "residentFee": 5.5,
+      "nonresidentFee": 54,
+      "noteZh": "**外州 $54**（居民 $5.50）。2 月 7 日–4 月 30 日的光雁保护令期间打雪雁、蓝雁、细嘴雁，**只要这一张**（不用小型猎物许可、候鸟许可和联邦鸭票）。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "snow-goose",
+        "rosss-goose",
+        "geese"
+      ]
+    },
+    {
+      "id": "nr-furbearer",
+      "nameZh": "外州毛皮动物狩猎和诱捕许可（Nonresident Furbearer Hunting and Trapping Permit）",
+      "nameEn": "Nonresident Furbearer Hunting and Trapping Permit",
+      "nonresidentFee": 221.5,
+      "noteZh": "**外州 $221.50**，打猎和诱捕毛皮动物、卖毛皮，**有效期到 6 月 30 日**。居民打猎用小型猎物许可（$11.50），诱捕用 Resident Trapping Permit $12。春季火鸡季里打郊狼，外州人要它加未用的春季火鸡许可。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "raccoon",
+        "opossum",
+        "skunk",
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "bobcat",
+        "american-badger",
+        "mink",
+        "muskrat",
+        "beaver",
+        "nutria",
+        "river-otter"
+      ]
+    },
+    {
+      "id": "nr-firearms-any-deer",
+      "nameZh": "外州枪猎任意鹿许可（Nonresident Firearms Any-Deer Hunting Permit）",
+      "nameEn": "Nonresident Firearms Any-Deer Hunting Permit",
+      "residentFee": 19.5,
+      "nonresidentFee": 360,
+      "noteZh": "**外州 $360**（居民 $19.50；6–15 岁 $9.75）。枪猎鹿季全州 1 头鹿，有角无角都行（无角鹿时段只能打无角）；和外州射弓许可合计只能打 1 头有角鹿。直接买，不限名额。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ]
+    },
+    {
+      "id": "nr-firearms-antlerless",
+      "nameZh": "外州枪猎无角鹿许可（Nonresident Firearms Antlerless Deer Hunting Permit）",
+      "nameEn": "Nonresident Firearms Antlerless Deer Hunting Permit",
+      "residentFee": 7.5,
+      "nonresidentFee": 34,
+      "noteZh": "**外州 $34**（居民 $7.50；6–15 岁 $3.75）。每张 1 头无角鹿，可以买很多张，按县限张数（Atchison、Dunklin、Mississippi、New Madrid、Pemiscot 不能用；Andrew、Butler、Carter、Holt、Iron、Nodaway、Reynolds、Scott、Stoddard、Wayne 每人 1 张；Bollinger、Madison、Shannon 每人 2 张；其余县 4 张）。**要先有**外州任意鹿、外州管理猎或外州地主任意鹿许可。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "nr-archer",
+      "nameZh": "外州射弓许可（Nonresident Archer’s Hunting Permit）",
+      "nameEn": "Nonresident Archer’s Hunting Permit",
+      "residentFee": 22,
+      "nonresidentFee": 360,
+      "noteZh": "**外州 $360**（居民 $22；6–15 岁 $11）。射弓鹿季 2 头鹿（11 月枪猎段之前最多 1 头有角），还包括小型猎物（毛皮动物除外）；**不包括火鸡**（秋季射弓火鸡要另买秋季火鸡许可）。和外州任意鹿许可合计只能 1 头有角鹿。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ]
+    },
+    {
+      "id": "nr-archery-antlerless",
+      "nameZh": "外州射弓无角鹿许可（Nonresident Archery Antlerless Deer Hunting Permit）",
+      "nameEn": "Nonresident Archery Antlerless Deer Hunting Permit",
+      "residentFee": 7.5,
+      "nonresidentFee": 34,
+      "noteZh": "**外州 $34**（居民 $7.50）。射弓季每张 1 头无角鹿，全州有效、张数不限；**要先有**外州射弓许可或外州地主射弓许可。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "nr-managed-deer",
+      "nameZh": "外州管理猎鹿许可（Nonresident Managed Deer Hunting Permit）",
+      "nameEn": "Nonresident Managed Deer Hunting Permit",
+      "residentFee": 19.5,
+      "nonresidentFee": 360,
+      "noteZh": "**外州 $360**（居民 $19.50；6–15 岁 $9.75）。**中签管理猎后才买**；每人每个许可年度只能参加 1 场管理猎；打到的鹿不计入有角鹿限额。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "whitetail-deer"
+      ]
+    },
+    {
+      "id": "nr-public-land-deer-2027",
+      "nameZh": "外州公共土地鹿许可（Nonresident Public Land Deer Hunting Permit，2027 年 2 月 28 日起）",
+      "nameEn": "Nonresident Public Land Deer Hunting Permit",
+      "nonresidentFee": 165,
+      "noteZh": "**外州 $165，2027 年 2 月 28 日起（2027–28 许可年度）**：外州人在公共土地上猎鹿（任何猎具），鹿许可之外还要它；用外州射弓许可在公共土地上打小型猎物、外州人在公共土地上参加管理猎也要它（新规则 3 CSR 10-5.281）。「not a public land access permit」，不限人数。2026–27 年度不需要。",
+      "group": "access",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ]
+    },
+    {
+      "id": "nr-turkey-spring",
+      "nameZh": "外州春季火鸡许可（Nonresident Turkey Hunting Permit – Spring）",
+      "nameEn": "Nonresident Spring Turkey Hunting Permit",
+      "residentFee": 19.5,
+      "nonresidentFee": 304.5,
+      "noteZh": "**外州 $304.50**（居民 $19.50；6–15 岁 $9.75）。春季（含青少年季）**外州许可只能 1 只有须火鸡**（居民 2 只）。直接买。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "wild-turkey"
+      ]
+    },
+    {
+      "id": "nr-turkey-fall",
+      "nameZh": "外州秋季火鸡许可（Nonresident Turkey Hunting Permit – Fall）",
+      "nameEn": "Nonresident Fall Turkey Hunting Permit",
+      "residentFee": 15,
+      "nonresidentFee": 176.5,
+      "noteZh": "**外州 $176.50**（居民 $15；6–15 岁 $7.50）。秋季射弓段和枪猎段合计 2 只，公母都行。直接买。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "wild-turkey"
+      ]
+    },
+    {
+      "id": "apprentice",
+      "nameZh": "学徒猎人授权（Apprentice Hunter Authorization）",
+      "nameEn": "Apprentice Hunter Authorization",
+      "residentFee": 12.5,
+      "nonresidentFee": 12.5,
+      "noteZh": "**$12.50**，给 16 岁以上还没有猎人教育证的人：可以买枪猎许可，但只能在 18 岁以上、持证的成年人身边打；每个许可年度买一次，**最多 2 个许可年度**。",
+      "group": "other",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey",
+        "ducks",
+        "geese",
+        "snow-goose",
+        "rosss-goose",
+        "brant",
+        "american-coot",
+        "mourning-dove",
+        "eurasian-collared-dove",
+        "white-winged-dove",
+        "rails",
+        "wilsons-snipe",
+        "american-woodcock",
+        "american-crow",
+        "bobwhite-quail",
+        "ring-necked-pheasant",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "groundhog",
+        "american-bullfrog",
+        "green-frog",
+        "wild-pig"
+      ],
+      "optional": true
+    },
+    {
+      "id": "nr-fishing",
+      "nameZh": "外州钓鱼许可（Nonresident Fishing Permit，用钓鱼方法抓蛙和龟）",
+      "nameEn": "Nonresident Fishing Permit",
+      "nonresidentFee": 57,
+      "noteZh": "**外州 $57**。用钓鱼的方法抓牛蛙、青铜蛙（6 月 30 日日落–10 月 31 日）和拟鳄龟（全年）、鳖（7 月 1 日–12 月 31 日），龟每天合计 2 只、禁止用枪打龟。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "american-bullfrog",
+        "green-frog",
+        "common-snapping-turtle",
+        "smooth-softshell-turtle",
+        "spiny-softshell-turtle"
+      ],
+      "optional": true
+    },
+    {
+      "id": "resident-elk",
+      "nameZh": "居民马鹿许可（Resident Antlered / Antlerless Elk Hunting Permit）",
+      "nameEn": "Resident Elk Hunting Permit",
+      "residentFee": 50,
+      "noteZh": "**只限本州居民，$50**；先在每年 5 月 1–31 日申请抽签（每种许可报名费 $10），中签后买。外州人不能申请。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "elk"
+      ]
+    },
+    {
+      "id": "resident-bear",
+      "nameZh": "居民黑熊许可（Resident Black Bear Hunting Permit）",
+      "nameEn": "Resident Black Bear Hunting Permit",
+      "residentFee": 25,
+      "noteZh": "**只限本州居民，$25**；先在每年 5 月 1–31 日申请抽签（报名费 $10），中签后买，只在许可上写的熊区有效。外州人不能申请。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "black-bear"
+      ]
+    }
+  ],
+  "feesNoteZh": "价格来自 3 CSR 10-5.950（2026 年 1 月 1 日起生效的价格表，州务卿官网的现行版本）。密苏里的许可年度是 **3 月 1 日到次年 2 月最后一天**，现在的 2026–27 年度许可用到 **2027 年 2 月 28 日**；候鸟许可和毛皮动物 / 诱捕许可用到 6 月 30 日。**外州人最低花费**（2026–27，不含联邦鸭票）：鹿 = 枪猎任意鹿许可 **$360**（1 头）或射弓许可 **$360**（射弓季 2 头）；多打无角鹿每张 $34；火鸡春季 **$304.50**（1 只）、秋季 **$176.50**（2 只）；野鸭、雁、鸽 = 小型猎物 $108.50 + 候鸟 $60 = **$168.50**（只打一两天用每日许可 $16 × 天数 + $60），水禽再加联邦鸭票；鹌鹑、雉、松鼠、兔 = **$108.50** 或每天 $16；光雁保护令 = **$54**；浣熊、狐、郊狼、短尾猫 = 外州毛皮动物许可 **$221.50**。密苏里没有基础狩猎执照，鹿和火鸡许可本身就够。**6–15 岁**：任何人（包括外州青少年）买鹿和火鸡许可都按**居民价的一半**：任意鹿 / 管理猎 $9.75、射弓 $11、无角鹿 $3.75、春季火鸡 $9.75、秋季火鸡 $7.50（3 CSR 10-5.950(2)：「at fifty percent (50%) of the cost of a resident permit」）。**2027 年 2 月 28 日起**（2027–28 年度）：外州人在公共土地上猎鹿还要 **Nonresident Public Land Deer Hunting Permit $165**；新增 5 天露营许可 $5；10-5.950 的这次修订只加了这两项，其他价格不变。外州**地主**（3 CSR 10-20.805 定义的 nonresident landowner，在自己的合格土地上用）另有便宜的地主许可（任意鹿 $225、射弓 $225、春季火鸡 $190.50、秋季火鸡 $111），本站不展开。许可在 MDC 的卖证系统和代售点买（本站不访问 MDC 网站）。",
+  "pointSystem": {
+    "type": "random",
+    "summaryZh": "密苏里**没有积分**（没有优先积分、奖励积分或加权）。外州人的鹿、火鸡、小型猎物、候鸟和毛皮动物许可都**直接买、不限名额**。抽签只有：MDC 的管理猎鹿（外州人能报）、保护局 13 个管理水禽区的每日抽签（外州人只能现场抽）、5 个保护区头 7 天的管理鸽猎，以及只限本州居民的马鹿和黑熊。申请人数和抽签结果只在 MDC 网站公布，本站访问不了，所以**没有中签率**。",
+    "headlineZh": "没有积分；鹿和火鸡外州人直接买、不限名额；只有管理猎和管理水禽区要抽签；马鹿和黑熊只限居民。",
+    "explainZh": "**密苏里没有任何积分**。Code（3 CSR 10-7.436、10-7.710、10-7.905、10-11.185、10-11.186）里没有优先积分、奖励积分或加权，抽签都是普通的随机抽签；马鹿抽中后有 10 年（有角）/ 5 年（无角）的等待期。\n\n**外州人能直接买的**：枪猎任意鹿、射弓、无角鹿、春季和秋季火鸡、小型猎物、候鸟、光雁保护令、毛皮动物许可，全部不限名额、不抽签。委员会 2026 年 12 月的答复说新的外州公共土地鹿许可「does not limit the number of nonresident hunters in the state」，以后可能考虑外州人公共土地抽签等办法。\n\n**要抽签的**：\n- **管理猎鹿（managed deer hunts）**：MDC 每年在保护区、州立公园和联邦保护区安排，外州人也能报；每人每个许可年度只能报 1 场。\n- **管理水禽区**：13 个区每天早上抽签分猎位（网上预约只限居民，外州人现场抽）；Mingo NWR 的 7、8 号水塘也通过 Duck Creek 的抽签。\n- **管理鸽猎**：Eagle Bluffs、Marais Temps Clair、Ten Mile Pond、Columbia Bottom、Reed 头 7 天。\n- **马鹿、黑熊**：只限本州居民，每年 5 月 1–31 日申请。\n\n**为什么没有中签率**：MDC 的管理猎名单、申请日期、申请人数和抽签结果只在 mdc.mo.gov 公布，本站的抓取程序不访问；Code 里没有这些数字。",
+    "rows": [
+      {
+        "speciesZh": "管理猎鹿（Managed Deer Hunts）",
+        "speciesIds": [
+          "whitetail-deer"
+        ],
+        "choices": "每人每个许可年度**只能报 1 场**（「A person may apply for and participate in only one (1) managed deer hunt during a permit year」，终身坐轮椅的人除外）；场次、申请日期、报名费和能选几个都只在 MDC 网站（拿不到）",
+        "firstRoundZh": "Code 只写「Persons selected to participate」，没写抽签方法；没有积分",
+        "splitZh": "按场次，每场的猎具、限额和人数由 MDC 每年定（「determined annually」）",
+        "nonresidentZh": "**外州人可以报**，中签后买外州管理猎许可 $360（6–15 岁 $9.75）；委员会说外州申请人「a very small number」。2027–28 年度起在公共土地上的管理猎还要 $165 公共土地许可",
+        "resetZh": "没有积分，没有等待期"
+      },
+      {
+        "speciesZh": "管理水禽区每日抽签（13 个保护区）",
+        "speciesIds": [
+          "ducks",
+          "geese",
+          "american-coot"
+        ],
+        "choices": "每天早上在区里抽签（morning drawing），每个猎队最多 4 人，同一天只能参加一处；也有网上预约（只限居民）",
+        "firstRoundZh": "抽签分猎位；Code 没写抽签的具体方法和预约与现场名额的比例",
+        "splitZh": "按区、按天、按猎位",
+        "nonresidentZh": "**网上预约只限本州居民**（无障碍猎位除外）；外州人买好许可后可以去现场参加早上的抽签",
+        "resetZh": "没有积分"
+      },
+      {
+        "speciesZh": "管理鸽猎（5 个保护区，头 7 天）",
+        "speciesIds": [
+          "mourning-dove"
+        ],
+        "choices": "怎么申请只在 MDC 网站（拿不到）",
+        "firstRoundZh": "Code 只写「by managed hunt」",
+        "splitZh": "按区；头 7 天之后按全州规定开放",
+        "nonresidentZh": "Code 没有居住限制",
+        "resetZh": "没有积分"
+      },
+      {
+        "speciesZh": "马鹿（Carter、Reynolds、Shannon 三县）",
+        "speciesIds": [
+          "elk"
+        ],
+        "choices": "每年 **5 月 1–31 日**申请，7 月 1 日前出结果；每种许可报名费 $10、每年 1 份、**不能组队**；每人每年最多中 1 张，先抽有角",
+        "firstRoundZh": "随机抽签；至少 10% 给三县经批准的居民地主",
+        "splitZh": "2026 年 5 张有角、0 张无角",
+        "nonresidentZh": "**外州人不能申请**（「Missouri residents … may apply」）",
+        "resetZh": "没有积分；抽中有角许可后 **10 年**、无角许可后 **5 年**不能再报"
+      },
+      {
+        "speciesZh": "黑熊（三个熊管理区）",
+        "speciesIds": [
+          "black-bear"
+        ],
+        "choices": "每年 **5 月 1–31 日**申请，7 月 1 日前出结果；报名费 $10、每年 1 份、不能组队；许可只在上面写的熊区有效",
+        "firstRoundZh": "随机抽签；每区至少 10% 给经批准的居民地主",
+        "splitZh": "2026 年：1 区 1,000 张、2 区 750 张、3 区 250 张（猎获上限 30 / 22 / 8 头）",
+        "nonresidentZh": "**外州人不能申请**",
+        "resetZh": "没有积分，Code 没写等待期"
+      }
+    ],
+    "keyPointsZh": [
+      "没有积分，也不用攒积分。",
+      "外州人鹿 $360、火鸡春季 $304.50，直接买、不限名额。",
+      "管理猎鹿是唯一外州人能报的大型猎物抽签，每年只能报 1 场。",
+      "管理水禽区：外州人只能现场参加早上的抽签。",
+      "马鹿和黑熊只限本州居民。",
+      "申请人数和中签结果在 MDC 网站上，本站拿不到。"
+    ]
+  },
+  "deadlines": [
+    {
+      "id": "mo-2026-north-ducks-close",
+      "titleZh": "北区野鸭和骨顶季最后一天",
+      "date": "2026-12-29",
+      "speciesIds": [
+        "ducks",
+        "american-coot"
+      ],
+      "noteZh": "北区 10 月 31 日–12 月 29 日；12 月 15 日起 scaup 每天 1 只。中区和南区还在继续。",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-7.pdf"
+    },
+    {
+      "id": "mo-2027-deer-alternative-methods-close",
+      "titleZh": "枪猎鹿季替代猎具时段最后一天",
+      "date": "2027-01-05",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "noteZh": "12 月 26 日–1 月 5 日只准前装枪、射弓、手枪和气枪；射弓季到 1 月 15 日。",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-7.pdf"
+    },
+    {
+      "id": "mo-2027-middle-ducks-close",
+      "titleZh": "中区野鸭和骨顶季最后一天",
+      "date": "2027-01-10",
+      "speciesIds": [
+        "ducks",
+        "american-coot"
+      ],
+      "noteZh": "中区第二段 12 月 19 日–1 月 10 日；12 月 27 日起 scaup 每天 1 只。",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-7.pdf"
+    },
+    {
+      "id": "mo-2027-archery-deer-fall-turkey-quail-pheasant-close",
+      "titleZh": "射弓鹿季、秋季射弓火鸡、鹌鹑和环颈雉季最后一天",
+      "date": "2027-01-15",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey",
+        "bobwhite-quail",
+        "ring-necked-pheasant"
+      ],
+      "noteZh": "射弓鹿和秋季射弓火鸡 9 月 15 日–1 月 15 日（11 月枪猎段停）；鹌鹑和公雉 11 月 1 日–1 月 15 日。",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-7.pdf"
+    },
+    {
+      "id": "mo-2027-south-ducks-close",
+      "titleZh": "南区野鸭和骨顶季、狐和獾狩猎季最后一天",
+      "date": "2027-01-31",
+      "speciesIds": [
+        "ducks",
+        "american-coot",
+        "red-fox",
+        "gray-fox",
+        "american-badger"
+      ],
+      "noteZh": "南区第二段 12 月 7 日–1 月 31 日（1 月 17 日起 scaup 每天 1 只）；赤狐、灰狐、獾的狩猎和诱捕都到 1 月 31 日。",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-7.pdf"
+    },
+    {
+      "id": "mo-2027-geese-close",
+      "titleZh": "常规雁季（加拿大雁、黑雁、白额雁、光雁）最后一天",
+      "date": "2027-02-06",
+      "speciesIds": [
+        "geese",
+        "snow-goose",
+        "rosss-goose",
+        "brant"
+      ],
+      "noteZh": "第二天开始光雁保护令。",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-7.pdf"
+    },
+    {
+      "id": "mo-2027-light-goose-conservation-order-open",
+      "titleZh": "光雁保护令开始",
+      "date": "2027-02-07",
+      "speciesIds": [
+        "snow-goose",
+        "rosss-goose",
+        "geese"
+      ],
+      "noteZh": "2 月 7 日–4 月 30 日，不限只数，可以用电子叫子；外州人只要保护令许可 $54。",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-7.pdf"
+    },
+    {
+      "id": "mo-2027-rabbit-squirrel-close",
+      "titleZh": "兔和松鼠季最后一天",
+      "date": "2027-02-15",
+      "speciesIds": [
+        "cottontail-rabbit",
+        "tree-squirrel"
+      ],
+      "noteZh": "兔 10 月 1 日–2 月 15 日，松鼠 5 月 23 日–2 月 15 日。",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-7.pdf"
+    },
+    {
+      "id": "mo-2027-permit-year-end",
+      "titleZh": "2026–27 许可年度最后一天；外州公共土地鹿许可生效",
+      "date": "2027-02-28",
+      "speciesIds": [
+        "whitetail-deer",
+        "raccoon",
+        "opossum",
+        "skunk",
+        "bobcat"
+      ],
+      "noteZh": "2026–27 的狩猎许可用到今天（候鸟、毛皮动物和诱捕许可到 6 月 30 日）。浣熊、负鼠、臭鼬、短尾猫的狩猎季也到今天。同一天起外州人在公共土地猎鹿要 $165 的公共土地鹿许可。",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-7.pdf"
+    },
+    {
+      "id": "mo-2027-crow-close",
+      "titleZh": "乌鸦季最后一天",
+      "date": "2027-03-03",
+      "speciesIds": [
+        "american-crow"
+      ],
+      "noteZh": "11 月 1 日–3 月 3 日，不限只数。3 月起要 2027–28 年度的小型猎物许可。",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-7.pdf"
+    },
+    {
+      "id": "mo-2027-light-goose-conservation-order-close",
+      "titleZh": "光雁保护令最后一天",
+      "date": "2027-04-30",
+      "speciesIds": [
+        "snow-goose",
+        "rosss-goose",
+        "geese"
+      ],
+      "noteZh": "3 月 1 日起要买 2027–28 年度的保护令许可。",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-7.pdf"
+    }
+  ],
+  "rules": [
+    {
+      "id": "mo-data-sources",
+      "titleZh": "本站密苏里数据从哪来：MDC 网站本站访问不了",
+      "summaryZh": "密苏里的季节、限额、许可价格和规定来自州务卿官网上的现行《野生动物法典》3 CSR 10 和 Missouri Register；MDC 的网站（mdc.mo.gov）本站的抓取程序不访问，所以管理猎名单、申请人数、猎获报告都拿不到：**没有中签率、没有成功率**（只有 USFWS 的候鸟猎获调查）。",
+      "essential": true,
+      "bodyZh": "- **用了什么**：州务卿办公室（www.sos.mo.gov）上 3 CSR 10 的现行 PDF——第 4 章（CWD、尸体进口、濒危物种）、第 5 章（许可和价格，10-5.950 2026 年 1 月 1 日生效）、第 6 章（用钓鱼方法抓蛙和龟）、第 7 章（2026–27 季节、限额、猎具）、第 8 章（诱捕）、第 11 章（保护局土地）、第 20 章（定义）；Missouri Register 2026 年 7 月 15 日（Vol. 51 No. 14）的拟议规则和 12 月 1 日（No. 23）的通过令（外州公共土地鹿许可）；联邦法规 50 CFR 32.44 / 32.32（govinfo 2025 年版）；USFWS 的候鸟猎获调查（HIP）和 2026 年候鸟框架备忘录；林务局 Mark Twain National Forest 的狩猎页面。eRegulations 上 2025 年的 MDC 摘要只用来对照，没有当作 2026–27 日期或价格的来源。\n- **没用什么**：mdc.mo.gov（管理猎名单和申请、各保护区的手册和地图、CWD 指定县名单、猎获报告、抽签结果、卖证系统）本站不访问；fws.gov 上各保护区的狩猎手册对本站的抓取程序返回重定向（308），没拿到。\n- **所以缺**：管理猎鹿的场次和申请人数、管理水禽区的猎位和抽签结果、鹿和火鸡的猎获和成功率、CWD 指定县名单、各保护区的鹿 / 火鸡规定、**2027 年春季火鸡日期**（Code 还没印）、联邦保护区的开放日期和名额。中签率、成功率和区域质量都空着。\n- **年份**：许可年度 2026 年 3 月 1 日–2027 年 2 月 28 日；季节用 3 CSR 10-7 现在印的 2026–27 日期（候鸟的日期按 60 天公式核对过）。",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-7.pdf"
+    },
+    {
+      "id": "mo-nonresident-permits",
+      "titleZh": "外州人怎么买许可、最低花多少",
+      "summaryZh": "密苏里没有基础狩猎执照，每种猎物买对应的许可；外州人的鹿、火鸡和小型猎物许可都直接买、不限名额。",
+      "essential": true,
+      "bodyZh": "**外州人怎么买**：鹿、火鸡、小型猎物、候鸟、毛皮动物的许可都**直接买，不抽签、不限名额**（只有管理猎要抽签；马鹿和黑熊只卖给本州居民）。密苏里的许可年度是 **3 月 1 日到次年 2 月最后一天**，现在的 2026–27 年度许可用到 **2027 年 2 月 28 日**。密苏里没有「基础狩猎执照」：每种猎物买对应的许可，鹿许可和火鸡许可本身就够，不用先买小型猎物许可。许可在 MDC 的卖证系统和代售点买（本站不访问 MDC 网站）；可以带纸质、塑料卡或手机电子版。本州居民的条件：在密苏里实际居住并以此为法定住所满 30 天、且不在别州享受居民待遇；加州居民一律按外州人买。\n\n**外州人最低花费**（2026–27，不含联邦鸭票）：鹿 = 枪猎任意鹿许可 **$360**（1 头）或射弓许可 **$360**（射弓季 2 头）；多打无角鹿每张 $34；火鸡春季 **$304.50**（1 只）、秋季 **$176.50**（2 只）；野鸭、雁、鸽 = 小型猎物 $108.50 + 候鸟 $60 = **$168.50**（只打一两天用每日许可 $16 × 天数 + $60），水禽再加联邦鸭票；鹌鹑、雉、松鼠、兔 = **$108.50** 或每天 $16；光雁保护令 = **$54**；浣熊、狐、郊狼、短尾猫 = 外州毛皮动物许可 **$221.50**。密苏里没有基础狩猎执照，鹿和火鸡许可本身就够。\n\n**小型猎物许可**：外州人 **Nonresident Small Game Hunting Permit $108.50**（整个许可年度，鸟类（火鸡除外）、哺乳动物（熊、鹿、马鹿、毛皮动物除外）和蛙），或 **Daily Small Game Hunting Permit $16**（按天买，可以一次买多天：「A permit may be purchased for multiple days」；2025 年 eRegulations 把它列在外州许可里）；已经买了外州射弓许可（$360）的人，射弓许可本身也包括小型猎物（毛皮动物除外）。居民小型猎物许可 $11.50。\n\n**候鸟许可**：16 岁以上打水禽、鸽、沙锥、丘鹬、秧鸡，还要 **Nonresident Migratory Bird Hunting Permit $60**（居民 $8），候鸟许可的有效期到 6 月 30 日（不是 2 月底）；光雁保护令期间只打光雁不需要它。\n\n**外州人**：毛皮动物（浣熊、负鼠、臭鼬、狐、獾、短尾猫、郊狼等）**不在外州小型猎物许可里**，要买 **Nonresident Furbearer Hunting and Trapping Permit $221.50**（打猎和诱捕都包括，可以卖毛皮，有效期到 6 月 30 日）。居民的小型猎物许可（$11.50）就包括毛皮动物。",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-5.pdf"
+    },
+    {
+      "id": "mo-permit-year",
+      "titleZh": "许可年度：3 月 1 日到次年 2 月底",
+      "summaryZh": "2026–27 的许可用到 2027 年 2 月 28 日；2027 年春季火鸡和 3 月以后的保护令要买 2027–28 年度的许可。",
+      "essential": true,
+      "bodyZh": "密苏里的许可年度是 **3 月 1 日到次年 2 月最后一天**，现在的 2026–27 年度许可用到 **2027 年 2 月 28 日**。例外：候鸟许可、外州毛皮动物许可和诱捕许可用到 **6 月 30 日**（3 CSR 10-5.215(5)）。许可不能转让；可以带纸质、塑料卡或手机电子版。",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-5.pdf"
+    },
+    {
+      "id": "mo-hunter-education",
+      "titleZh": "猎人教育",
+      "summaryZh": "1967 年以后出生的人买枪猎许可要猎人教育证；没有的可以买学徒授权。",
+      "essential": true,
+      "bodyZh": "**猎人教育**：1967 年 1 月 1 日及以后出生的人，买任何**枪猎**许可前都要出示经认可的猎人教育证（「approved hunter education certificate card」，3 CSR 10-5.215(4)）；射弓许可不要求。Code 没列哪些州的证被认可；eRegulations 2025 年的二手摘要写「in Missouri or another state」都算，所以加州的猎人教育证应该可以——买证时卖证系统要能核实，核实不了要向 MDC 提供证明。没有猎人教育证的 16 岁以上的人可以买 **Apprentice Hunter Authorization（$12.50，最多 2 个许可年度）**，在 18 岁以上、持证的成年导师身边才能用枪打猎；6–15 岁的人买鹿和火鸡许可也可以不出示猎人教育证，但也要有导师陪同。",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-5.pdf"
+    },
+    {
+      "id": "mo-2027-nonresident-public-land-deer",
+      "titleZh": "2027 年 2 月 28 日起：外州人在公共土地猎鹿要多买 $165 许可",
+      "summaryZh": "2027–28 年度起，外州人在保护区、国家森林、国家野生动物保护区等公共土地上猎鹿，还要 Nonresident Public Land Deer Hunting Permit。",
+      "essential": true,
+      "bodyZh": "**2027 年 2 月 28 日起的新规（2027–28 许可年度）**：外州人在**公共土地**上猎鹿，除了鹿许可还要再买 **Nonresident Public Land Deer Hunting Permit $165**（新规则 3 CSR 10-5.281，2026 年 12 月 1 日 Missouri Register 公布通过）：「Required in addition to the prescribed deer hunting permit to pursue, take, possess, and transport deer on or from public lands.」用外州射弓许可在公共土地上打小型猎物（毛皮动物除外）也要它，外州人在公共土地上参加管理猎也要。委员会说明它「is not a public land access permit」、「does not limit the number of nonresident hunters」，以后可能考虑外州人公共土地抽签等办法。2026–27 年度（到 2027 年 2 月 28 日）不需要。",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/moreg/2026/v51n23Dec1/v51n23.pdf"
+    },
+    {
+      "id": "mo-orange",
+      "titleZh": "荧光橙",
+      "summaryZh": "枪猎鹿季各时段，所有打猎的人都要戴橙帽、穿橙色上衣。",
+      "essential": true,
+      "bodyZh": "**荧光橙**：枪猎鹿季的各个时段和管理枪猎期间，**所有打任何猎物的人**（和陪同的成年导师）都要戴橙色帽子并穿橙色上衣 / 背心 / 外套，从各方向都看得见，迷彩橙不算；除外的人：候鸟猎人；替代猎具时段（12 月 26 日–1 月 5 日）的射弓许可持有人和打小型猎物 / 毛皮动物的人；无角鹿时段里关闭县的所有猎人；在禁止开枪的城市范围内用射弓的人；只准射弓猎鹿的联邦或州公共猎区和只准射弓的管理猎（3 CSR 10-7.431(8)）。",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-7.pdf"
+    },
+    {
+      "id": "mo-telecheck",
+      "titleZh": "打到后怎么报告（Telecheck）",
+      "summaryZh": "鹿、火鸡、马鹿、黑熊都要在许可上刻日期，当天晚上 10 点前 Telecheck 报告。",
+      "essential": true,
+      "bodyZh": "**报告（Telecheck）**：打到后立即在许可上刻出月和日（notch）；**当天晚上 10 点前**通过 Telecheck Harvest Reporting System 报告，确认号写在许可上；报告前鹿要保持完整或只去内脏，不能分割、不能带出所在县或出州。火鸡、马鹿、黑熊同样当天晚上 10 点前报告；黑熊还要 10 天内寄一颗前臼齿。",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-7.pdf"
+    },
+    {
+      "id": "mo-deer-rules",
+      "titleZh": "鹿：猎具、限额和按县的无角鹿许可",
+      "summaryZh": "外州任意鹿和射弓许可合计只能 1 头有角鹿；无角鹿按县限张数。",
+      "bodyZh": "**有角鹿限额**（3 CSR 10-7.431(6)）：射弓季和枪猎季合计 2 头有角鹿，枪猎季最多 1 头，11 月枪猎段之前的射弓季最多 1 头；**外州人的任意鹿许可（firearms any-deer）和外州射弓许可合计只能打 1 头有角鹿**（「valid for only one (1) antlered deer between both permits」）；有角鹿 = 至少一只角长 3 英寸以上。无角鹿没有总限额：每张无角鹿许可 1 头，枪猎无角鹿许可按县限张数（3 CSR 10-7.437）。管理猎打到的鹿不计入限额。\n\n**按县的无角鹿许可**（3 CSR 10-7.437，枪猎无角鹿许可 Firearms Antlerless）：**Atchison、Dunklin、Mississippi、New Madrid、Pemiscot** 5 个县不能用；Andrew、Butler、Carter、Holt、Iron、Nodaway、Reynolds、Scott、Stoddard、Wayne 每人最多用 1 张；Bollinger、Madison、Shannon 每人最多 2 张；其余 96 个县每人最多 4 张。射弓无角鹿许可（Archery Antlerless）全州有效、张数不限。每张无角鹿许可 1 头，可以买很多张，在允许的县用。\n\n**猎具**（3 CSR 10-7.431(5)）：射弓 = 长弓、反曲弓、复合弓、十字弩和投矛器（atlatl）；前装枪 .40 口径以上；「任何合法猎具」= 射弓、前装枪、霰弹枪、发射扩张型中心发火弹的手枪或步枪、.40 口径以上外接高压气源的气枪。**禁止**：弹仓加膛室超过 11 发的半自动枪、鹿弹（一次发射多颗弹丸）、全金属被甲弹、全自动枪、电子叫子。射猎时间日出前半小时到日落后半小时。**禁止用饵**（谷物或饲料），撤掉后 10 天内仍算有饵；盐和矿物质不算饵，含食物添加剂的矿物砖算。不准用狗（追踪伤鹿除外）、灯光、夜视仪，不准在水里或从挂着马达的船上打。",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-7.pdf"
+    },
+    {
+      "id": "mo-cwd-carcass",
+      "titleZh": "CWD 和鹿科动物尸体进口",
+      "summaryZh": "指定县禁止投喂，11 月段头两天要送样；外州打到的鹿科动物尸体只准带分割肉、去净的头骨等进密苏里。",
+      "essential": true,
+      "bodyZh": "**CWD（慢性消耗病）**：离确诊阳性鹿科动物 10 英里内的「指定县」禁止投放谷物、盐、矿物质等（3 CSR 10-4.200(1)）；指定县里 **11 月枪猎段第一个周六和周日（2026 年 11 月 14–15 日）**打到的鹿当天要把头送到采样站。**指定县名单只印在 MDC 的 Fall Deer & Turkey 手册里（本站访问不了）**，所以这里列不出。以前的 CWD 枪猎段（10-7.435）2026 年 6 月 30 日已废除。**尸体进口**：在密苏里以外打到的鹿科动物尸体不准带进密苏里，只准分割包装或去骨的肉、不带脊柱和头的四分体、去净组织的皮、角、去净组织的头骨 / 角盘、上犬齿、做好的标本，以及 48 小时内送到持证标本师的带披肩头（颈部不超过 6 英寸）（10-4.135(2)）。把密苏里的鹿带回家时，还要按自己州的进口规定。",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-4.pdf"
+    },
+    {
+      "id": "mo-migratory-birds",
+      "titleZh": "候鸟和水禽",
+      "summaryZh": "三个水禽区；打水禽要小型猎物许可 + 候鸟许可 + 联邦鸭票，只准无毒弹。",
+      "essential": true,
+      "bodyZh": "**三个水禽区**（3 CSR 10-7.440(3)(F)；地图按水禽区画）：**北区**——从伊利诺伊州界 25 号船闸往西沿 Sandy Slough Road、Lincoln 县 N 号公路、MO 79、MO 47、I-70、US 63、US 24、MO 10、US 69、MO 116、US 59 到堪萨斯州界一线以北；**南区**——从伊利诺伊州界沿 MO 74、MO 25、US 62、MO 53、MO 51、US 60、MO 21、MO 72、MO 32、US 65、US 54 到堪萨斯州界一线以南；**中区**是其余部分。\n\n**联邦鸭票**：打水禽（鸭、雁、骨顶）还要按联邦规定带 **Federal Duck Stamp**（「shall be carried in accordance with federal regulations」）。\n\n**水禽规定**：打水禽和骨顶**只准用无毒弹**（USFWS 认可的材料），公共猎区贴了告示的打别的猎物也要用；可以用电子启动的机械叫子，但不能放录音或电子放大的鸟叫；把水禽从野外运回家或加工厂的路上，头或一只完整带羽的翅膀要连在鸟身上。其余按联邦规定（50 CFR 20：沉箱、饵、活诱子等）。\n\n**猎具**：打猎鸟（乌鸦除外）不准用手枪和步枪；能装 3 发以上的霰弹枪要把弹仓封到弹仓加膛室共 3 发（3 CSR 10-7.410(1)(H)）。11 月枪猎鹿段和开放县的无角鹿时段，打其他猎物只准用 .22 以下边缘发火枪或 4 号以下霰弹（水禽猎人除外）；打猎鸟的人也要按枪猎鹿季的规定穿荧光橙（候鸟猎人除外）。",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-7.pdf"
+    },
+    {
+      "id": "mo-department-areas",
+      "titleZh": "保护局土地（conservation areas）",
+      "summaryZh": "保护局的保护区按全州规定开放，但很多区有日猎牌、管理猎、下午 1 点后禁猎等限制；禁止有偿向导、投饵和猎相机。",
+      "bodyZh": "「Hunting is permitted on department areas, except as further restricted by signs, area maps, or this chapter」，可能还要当天的区域猎牌（3 CSR 10-11.180）。**所有保护局土地都禁止**：有偿向导（guiding for pay）、投放谷物盐矿物等、放置或使用猎相机（trail / game cameras）、毁坏财物等（10-11.110）。\n\n**公共土地**：保护局（MDC）的保护区（conservation areas）上**哪些区能猎鹿和火鸡、用什么猎具、有没有日猎牌**，按 MDC 每年出的手册（春季火鸡手册 3 月出，Fall Deer & Turkey Hunting Regulations and Information 8 月出）——Code 只是把手册「incorporated in this Code by reference」（3 CSR 10-7.438、10-11.181、10-11.182），手册在 MDC 网站上，本站访问不了。保护区上只准便携树台（9 月 1 日–1 月 31 日，标上姓名地址或 Conservation Number，2 月 1 日前拆走）。Mark Twain National Forest（约 150 万英亩）和国家野生动物保护区见联邦条目。\n\n**抽签规则（3 CSR 10-11.186(11)）**：每个猎队（含旁观者）最多 4 人（青少年季除外）；同一天只能参加一处的早上抽签、只能交一张 Daily Waterfowl Hunting Tag；参加抽签前要已经买好许可；抽签时间前没登记的猎队（包括有预约的）不能参加；抽完不能加人；只能在抽到的猎位打。**网上预约只限本州居民**（「Hunters must qualify for Missouri resident permits or be exempt from purchasing Missouri permits to apply for reservations」；无障碍猎位的预约不限居民），**外州人只能去现场参加早上的抽签**。打完要马上交回猎牌、报告猎获，然后才能处理鸟。这些区 **12 月 25 日关闭**。",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-11.pdf"
+    },
+    {
+      "id": "mo-feral-hogs",
+      "titleZh": "野猪",
+      "summaryZh": "野猪不是猎物，只能在鹿和火鸡季顺带打；居民地主在自己地上全年可以打。",
+      "bodyZh": "**野猪**：枪猎鹿季期间，持小型猎物许可或未用完的枪猎鹿许可的人可以打野猪，不限只数（3 CSR 10-7.433(4)）；11 月段和开放县的无角鹿时段，鹿许可持有人只能用猎鹿猎具，小型猎物许可持有人只能用 .22 以下边缘发火枪或 4 号以下霰弹，**不准用狗**。本州居民地主在自己的合格土地上全年不用许可。**保护局土地上**只准在鹿和火鸡季、持当季未用完的鹿或火鸡许可、按鹿 / 火鸡的猎具和时间打，不准追赶（3 CSR 10-11.220）。",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-7.pdf"
+    },
+    {
+      "id": "mo-furbearers-trapping",
+      "titleZh": "毛皮动物狩猎和诱捕",
+      "summaryZh": "外州人打或诱捕毛皮动物要外州毛皮动物许可 $221.50；河狸、水貂、麝鼠、水獭、河狸鼠只能诱捕。",
+      "bodyZh": "**外州人**：毛皮动物（浣熊、负鼠、臭鼬、狐、獾、短尾猫、郊狼等）**不在外州小型猎物许可里**，要买 **Nonresident Furbearer Hunting and Trapping Permit $221.50**（打猎和诱捕都包括，可以卖毛皮，有效期到 6 月 30 日）。居民的小型猎物许可（$11.50）就包括毛皮动物。\n\n**规定**：11 月 1 日到 11 月枪猎鹿段结束、以及开放县的无角鹿时段，白天不准用狗打毛皮动物；夜里不准从船上用枪打；不准破坏毛皮动物的洞穴和窝。用狗把浣熊等赶上树后可以用灯照着打；郊狼在 1 月 1 日–9 月 30 日（春季火鸡季除外）可以用灯光、夜视、红外和热成像（不准从车船上或公路上）。可以用电子叫子打毛皮动物。**诱捕**另有季节和规定（3 CSR 10-8.515，见物种说明），保护局土地上诱捕要特别使用许可。\n\n**诱捕**（3 CSR 10-8.515）：獾、灰狐、赤狐 11 月 15 日–1 月 31 日；短尾猫、郊狼、水貂、麝鼠、水獭 11 月 15 日–2 月底；负鼠、浣熊、条纹臭鼬 8 月 1 日–10 月 15 日和 11 月 15 日–2 月底；河狸和河狸鼠 11 月 15 日–3 月 31 日；私人地上郊狼、负鼠、浣熊、条纹臭鼬另有 3 月 1 日–4 月 14 日。保护局土地上诱捕要区域经理的特别使用许可。 短尾猫和水獭最晚 4 月 10 日登记挂签。",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-8.pdf"
+    },
+    {
+      "id": "mo-closed-species",
+      "titleZh": "不开放的物种",
+      "summaryZh": "长耳大野兔、长尾鼬、美洲狮、披肩榛鸡、灰山鹑没有季节；斑臭鼬等濒危物种禁止猎捕。",
+      "bodyZh": "- **长耳大野兔**：「No jackrabbit shall be killed at any time」；黑尾长耳大野兔是州濒危物种。\n- **长尾鼬、美洲狮**：Code 列为毛皮动物，但没有狩猎和诱捕季。\n- **披肩榛鸡**：季节规则 10-7.417 已在 2010 年废除；**灰山鹑**：10-7.430 的标题有它，但没有季节。\n- **州濒危哺乳动物**（10-4.111）：灰蝠、Ozark 大耳蝠、印第安纳蝠、北方长耳蝠、黑尾长耳大野兔、斑臭鼬。",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-4.pdf"
+    },
+    {
+      "id": "mo-flood-closures",
+      "titleZh": "东南部洪水封闭区",
+      "summaryZh": "东南部 5 个县的指定区域，河水涨到规定水位时，秋季鹿和火鸡季、春季火鸡季在区内禁止打水禽以外的任何猎物。",
+      "bodyZh": "「Wildlife, except waterfowl, may not be pursued or taken while trapped or surrounded by floodwaters or while fleeing from floodwaters or fire.」（3 CSR 10-7.410(4)）\n\n**秋季鹿和火鸡季**，河水达到下列水位时区内禁猎（水禽除外）：\n- 1 区（Scott 县）：Thebes, IL 水位站密西西比河 ≥ 35 英尺\n- 2 区（Mississippi 县）：Cairo, IL ≥ 43 英尺\n- 3A / 3B / 3C 区（New Madrid 和 Mississippi 县）：New Madrid, MO ≥ 34 / 36 / 40 英尺\n- 4 区（Pemiscot 县）：Caruthersville, MO ≥ 32 英尺\n- 5A 区（Dunklin 县）：St. Francis, AR 水位站 St. Francis 河 ≥ 21 英尺；5B 区：Holly Island, MO ≥ 15.5 英尺\n\n**春季火鸡季**的 1–4 区边界和秋季不同（3 区不分 A/B/C，New Madrid ≥ 34 英尺），5A、5B 同上。地图上的洪水封闭区图层只画边界，**不显示实时水位**；去之前要自己查水位。保护局的几个东南部保护区（如 Hornersville Swamp、Seven Island）水位高时也会关闭（3 CSR 10-11.115）。",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-7.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "label": "3 CSR 10-5 Wildlife Code: Permits（密苏里州《野生动物法典》第 5 章：各种许可的权限、谁能买、猎人教育、许可年度，10-5.950 价格表 2026年1月1日起生效；密苏里州务卿办公室（Secretary of State）官方网站上的现行版本，页脚 2025年11月30日 / 2026年7月31日）",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-5.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "3 CSR 10-7 Wildlife Code: Hunting: Seasons, Methods, Limits（第 7 章：2026–27 各猎物的季节、限额和猎具，鹿 10-7.431–.439、候鸟 10-7.440、火鸡 10-7.455、马鹿 10-7.700–.715、黑熊 10-7.900–.905；密苏里州务卿办公室（Secretary of State）官方网站上的现行版本，页脚 2026年5月31日 / 7月31日）",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-7.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "3 CSR 10-11 Wildlife Code: Special Regulations for Department Areas（第 11 章：保护局土地的狩猎规定，10-11.180 通则、10-11.185 哀鸽、10-11.186 水禽管理区；密苏里州务卿办公室（Secretary of State）官方网站上的现行版本，页脚 2026年3月31日 / 7月31日）",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-11.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "3 CSR 10-4 Wildlife Code: General Provisions（第 4 章：CWD 喂食禁令和采样 10-4.200、鹿科动物尸体进口 10-4.135、保护财产 10-4.130；密苏里州务卿办公室（Secretary of State）官方网站上的现行版本）",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-4.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "3 CSR 10-8 Wildlife Code: Trapping（第 8 章：毛皮动物诱捕季 10-8.515；密苏里州务卿办公室（Secretary of State）官方网站上的现行版本，页脚 2026年2月28日）",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-8.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "3 CSR 10-6 Wildlife Code: Sport Fishing（第 6 章：用钓鱼方法捕蛙 10-6.615 和龟 10-6.620；密苏里州务卿办公室（Secretary of State）官方网站上的现行版本，页脚 2026年3月31日）",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-6.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "3 CSR 10-20.805 Definitions（第 20 章：猎鸟、毛皮动物、管理猎等定义；密苏里州务卿办公室（Secretary of State）官方网站上的现行版本）",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-20.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Missouri Register Vol. 51 No. 14（2026年7月15日）：Conservation Commission 的拟议规则——新的 Nonresident Public Land Deer Hunting Permit（3 CSR 10-5.281，$165）、10-7.431(3) 修订、5 天露营许可（10-5.925，$5）",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/moreg/2026/v51n14July15/v51n14.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Missouri Register Vol. 51 No. 23（2026年12月1日）：Orders of Rulemaking——上述规则已通过，2027年2月28日生效，并附委员会对公众意见的答复",
+      "url": "https://www.sos.mo.gov/CMSImages/AdRules/moreg/2026/v51n23Dec1/v51n23.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "50 CFR 32.44 Missouri（联邦法规：Big Muddy、Clarence Cannon、Loess Bluffs、Mingo、Swan Lake 等国家野生动物保护区的狩猎规定；govinfo 2025年10月1日年度版，www.ecfr.gov 有机器人验证，没有使用）",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title50-vol9/xml/CFR-2025-title50-vol9-sec32-44.xml",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "50 CFR 32.32 Illinois（Great River、Middle Mississippi River、Two Rivers 三个跨州保护区的规定写在伊利诺伊州一节，密苏里一侧的单元同样适用；govinfo 2025年10月1日年度版）",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title50-vol9/xml/CFR-2025-title50-vol9-sec32-32.xml",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "USDA Forest Service：Mark Twain National Forest · Hunting & Shooting（狩猎不收费、可猎物种、禁止水禽的湖、150 码安全距离、只准便携树台）",
+      "url": "https://www.fs.usda.gov/r09/marktwain/recreation/opportunities/hunting-shooting",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023-24 and 2024-25 Hunting Seasons（表 1B 密西西比迁飞路线各州鸭 / 雁、表 5 九月水鸭季、表 6 加拿大雁、表 13 哀鸽、表 16 丘鹬、表 17 沙锥、表 18 骨顶、表 20 秧鸡）",
+      "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2025-26 Hunting Season（只有迁飞路线合计和各州 HIP 登记数，没有分州猎获表）",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-10/migratory-bird-hunting-activity-and-harvest-during-2025-26-hunting-seasons.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026年8月27日；密西西比迁飞路线鸭、雁的联邦框架和密苏里州三个水禽区的边界）",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verifiedAt": "2026-12-21"
+}

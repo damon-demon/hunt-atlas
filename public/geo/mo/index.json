@@ -1,0 +1,3433 @@
+{
+  "mapNoteZh": "密苏里州共 7 个地图层，没有从 PDF 地图或图片描图。边界数据来源：美国人口普查局 TIGER/Line 2025 县界（114 个县和独立的圣路易斯市，含水域；鹿、火鸡等按县的规定，CWD 指定县，马鹿的 Carter、Reynolds、Shannon 三县）；密苏里州保护局（Missouri Department of Conservation，MDC）的 ArcGIS 地图服务——水禽分区（North、Middle、South 三区，野鸭、骨顶鸡、秋沙鸭和雁的季节按区）、黑熊管理区（Zone 1—3，密苏里河以北不属于任何熊区）和东南部洪水封闭区（河水涨到规定水位时，秋季鹿和火鸡季、春季火鸡季在区内禁止追猎水禽以外的野生动物；只画区界，不含实时水位）；密苏里空间数据信息服务（MSDIS）发布的 MDC 土地图层（2026 年 1 月版）里的 620 处保护区和其他 MDC 土地（Conservation Area、Wildlife Area、州有林、自然区、草原、社区湖、水库管理地等）；美国地质调查局 PAD-US 4.1 里由美国林务局管理的 Mark Twain National Forest 联邦土地（不含林内私有地）；美国鱼类及野生动物管理局（USFWS）2026—2027 年狩猎单元图层里 8 个国家野生动物保护区的 24 个可狩猎单元。水禽和熊区的界线已与州规（3 CSR 10-7）所列公路（TIGER/Line 道路）核对。没有画：自然中心和保护教育中心、不到 40 英亩的钓鱼通道、办公点、塔址和射击场（州规 3 CSR 10-11.180(3)：这些地方除鹿、火鸡和马鹿外禁止狩猎；共 239 处）、城市和县等合作方的湖泊和公园（204 处）、州规点名但 MSDIS 图层里没有的 10 处 MDC 土地（如 Prairie Fork、Rush Creek、Wild Cherry Ridge）、保护区里的禁猎区和水禽避难区、MRAP 私有地、国家野生动物保护区里不开放狩猎的单元，以及 CWD 区（按县，用县界）和马鹿区（按县）。MDC 的网站（mdc.mo.gov）不允许本站访问，所以没有用它的地图和说明；MDC 的“Conservation Area Boundaries - Areas & Features”图层禁止再分发，没有使用。不同图层的公共土地可能重叠。各边界只供规划参考，现场以标示和区域地图为准；USFWS 说明狩猎单元图层只供参考，不是法律测量。为了加载快做了简化：只删减多余的点，相邻分区共用的边界简化后仍重合，边界一般偏离不到约 15 米（省略小洞或细条的地方偏离更多）；很小的地块会被省略。数据来源：MDC、MSDIS、USGS PAD-US、USFWS、美国人口普查局。MDC 的数据声明：MDC 不对数据及相关资料的准确性作任何明示或暗示的保证，分发数据不构成这种保证，MDC 对使用这些数据不承担责任。",
+  "center": [
+    38.35,
+    -92.45
+  ],
+  "zoom": 7,
+  "layers": [
+    {
+      "layer": "counties",
+      "nameZh": "县界（114 个县和独立的圣路易斯市：鹿、火鸡等按县的规定，CWD 指定县，马鹿的 Carter、Reynolds、Shannon 三县）",
+      "file": "counties.geojson",
+      "source": {
+        "label": "U.S. Census Bureau, TIGER/Line 2025 counties (tl_2025_us_county; Missouri, STATEFP 29: 114 counties and the independent City of St. Louis)",
+        "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUNTY/tl_2025_us_county.zip",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "Code of State Regulations, 3 CSR 10-7.705 Elk: Hunting Season (\"within Carter, Shannon, and Reynolds counties\") and 3 CSR 10-7.715 Elk: Regulations for Department Areas",
+          "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-7.pdf",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "adair",
+          "name": "Adair County"
+        },
+        {
+          "zoneId": "andrew",
+          "name": "Andrew County"
+        },
+        {
+          "zoneId": "atchison",
+          "name": "Atchison County"
+        },
+        {
+          "zoneId": "audrain",
+          "name": "Audrain County"
+        },
+        {
+          "zoneId": "barry",
+          "name": "Barry County"
+        },
+        {
+          "zoneId": "barton",
+          "name": "Barton County"
+        },
+        {
+          "zoneId": "bates",
+          "name": "Bates County"
+        },
+        {
+          "zoneId": "benton",
+          "name": "Benton County"
+        },
+        {
+          "zoneId": "bollinger",
+          "name": "Bollinger County"
+        },
+        {
+          "zoneId": "boone",
+          "name": "Boone County"
+        },
+        {
+          "zoneId": "buchanan",
+          "name": "Buchanan County"
+        },
+        {
+          "zoneId": "butler",
+          "name": "Butler County"
+        },
+        {
+          "zoneId": "caldwell",
+          "name": "Caldwell County"
+        },
+        {
+          "zoneId": "callaway",
+          "name": "Callaway County"
+        },
+        {
+          "zoneId": "camden",
+          "name": "Camden County"
+        },
+        {
+          "zoneId": "cape-girardeau",
+          "name": "Cape Girardeau County"
+        },
+        {
+          "zoneId": "carroll",
+          "name": "Carroll County"
+        },
+        {
+          "zoneId": "carter",
+          "name": "Carter County"
+        },
+        {
+          "zoneId": "cass",
+          "name": "Cass County"
+        },
+        {
+          "zoneId": "cedar",
+          "name": "Cedar County"
+        },
+        {
+          "zoneId": "chariton",
+          "name": "Chariton County"
+        },
+        {
+          "zoneId": "christian",
+          "name": "Christian County"
+        },
+        {
+          "zoneId": "clark",
+          "name": "Clark County"
+        },
+        {
+          "zoneId": "clay",
+          "name": "Clay County"
+        },
+        {
+          "zoneId": "clinton",
+          "name": "Clinton County"
+        },
+        {
+          "zoneId": "cole",
+          "name": "Cole County"
+        },
+        {
+          "zoneId": "cooper",
+          "name": "Cooper County"
+        },
+        {
+          "zoneId": "crawford",
+          "name": "Crawford County"
+        },
+        {
+          "zoneId": "dade",
+          "name": "Dade County"
+        },
+        {
+          "zoneId": "dallas",
+          "name": "Dallas County"
+        },
+        {
+          "zoneId": "daviess",
+          "name": "Daviess County"
+        },
+        {
+          "zoneId": "dekalb",
+          "name": "DeKalb County"
+        },
+        {
+          "zoneId": "dent",
+          "name": "Dent County"
+        },
+        {
+          "zoneId": "douglas",
+          "name": "Douglas County"
+        },
+        {
+          "zoneId": "dunklin",
+          "name": "Dunklin County"
+        },
+        {
+          "zoneId": "franklin",
+          "name": "Franklin County"
+        },
+        {
+          "zoneId": "gasconade",
+          "name": "Gasconade County"
+        },
+        {
+          "zoneId": "gentry",
+          "name": "Gentry County"
+        },
+        {
+          "zoneId": "greene",
+          "name": "Greene County"
+        },
+        {
+          "zoneId": "grundy",
+          "name": "Grundy County"
+        },
+        {
+          "zoneId": "harrison",
+          "name": "Harrison County"
+        },
+        {
+          "zoneId": "henry",
+          "name": "Henry County"
+        },
+        {
+          "zoneId": "hickory",
+          "name": "Hickory County"
+        },
+        {
+          "zoneId": "holt",
+          "name": "Holt County"
+        },
+        {
+          "zoneId": "howard",
+          "name": "Howard County"
+        },
+        {
+          "zoneId": "howell",
+          "name": "Howell County"
+        },
+        {
+          "zoneId": "iron",
+          "name": "Iron County"
+        },
+        {
+          "zoneId": "jackson",
+          "name": "Jackson County"
+        },
+        {
+          "zoneId": "jasper",
+          "name": "Jasper County"
+        },
+        {
+          "zoneId": "jefferson",
+          "name": "Jefferson County"
+        },
+        {
+          "zoneId": "johnson",
+          "name": "Johnson County"
+        },
+        {
+          "zoneId": "knox",
+          "name": "Knox County"
+        },
+        {
+          "zoneId": "laclede",
+          "name": "Laclede County"
+        },
+        {
+          "zoneId": "lafayette",
+          "name": "Lafayette County"
+        },
+        {
+          "zoneId": "lawrence",
+          "name": "Lawrence County"
+        },
+        {
+          "zoneId": "lewis",
+          "name": "Lewis County"
+        },
+        {
+          "zoneId": "lincoln",
+          "name": "Lincoln County"
+        },
+        {
+          "zoneId": "linn",
+          "name": "Linn County"
+        },
+        {
+          "zoneId": "livingston",
+          "name": "Livingston County"
+        },
+        {
+          "zoneId": "macon",
+          "name": "Macon County"
+        },
+        {
+          "zoneId": "madison",
+          "name": "Madison County"
+        },
+        {
+          "zoneId": "maries",
+          "name": "Maries County"
+        },
+        {
+          "zoneId": "marion",
+          "name": "Marion County"
+        },
+        {
+          "zoneId": "mcdonald",
+          "name": "McDonald County"
+        },
+        {
+          "zoneId": "mercer",
+          "name": "Mercer County"
+        },
+        {
+          "zoneId": "miller",
+          "name": "Miller County"
+        },
+        {
+          "zoneId": "mississippi",
+          "name": "Mississippi County"
+        },
+        {
+          "zoneId": "moniteau",
+          "name": "Moniteau County"
+        },
+        {
+          "zoneId": "monroe",
+          "name": "Monroe County"
+        },
+        {
+          "zoneId": "montgomery",
+          "name": "Montgomery County"
+        },
+        {
+          "zoneId": "morgan",
+          "name": "Morgan County"
+        },
+        {
+          "zoneId": "new-madrid",
+          "name": "New Madrid County"
+        },
+        {
+          "zoneId": "newton",
+          "name": "Newton County"
+        },
+        {
+          "zoneId": "nodaway",
+          "name": "Nodaway County"
+        },
+        {
+          "zoneId": "oregon",
+          "name": "Oregon County"
+        },
+        {
+          "zoneId": "osage",
+          "name": "Osage County"
+        },
+        {
+          "zoneId": "ozark",
+          "name": "Ozark County"
+        },
+        {
+          "zoneId": "pemiscot",
+          "name": "Pemiscot County"
+        },
+        {
+          "zoneId": "perry",
+          "name": "Perry County"
+        },
+        {
+          "zoneId": "pettis",
+          "name": "Pettis County"
+        },
+        {
+          "zoneId": "phelps",
+          "name": "Phelps County"
+        },
+        {
+          "zoneId": "pike",
+          "name": "Pike County"
+        },
+        {
+          "zoneId": "platte",
+          "name": "Platte County"
+        },
+        {
+          "zoneId": "polk",
+          "name": "Polk County"
+        },
+        {
+          "zoneId": "pulaski",
+          "name": "Pulaski County"
+        },
+        {
+          "zoneId": "putnam",
+          "name": "Putnam County"
+        },
+        {
+          "zoneId": "ralls",
+          "name": "Ralls County"
+        },
+        {
+          "zoneId": "randolph",
+          "name": "Randolph County"
+        },
+        {
+          "zoneId": "ray",
+          "name": "Ray County"
+        },
+        {
+          "zoneId": "reynolds",
+          "name": "Reynolds County"
+        },
+        {
+          "zoneId": "ripley",
+          "name": "Ripley County"
+        },
+        {
+          "zoneId": "saline",
+          "name": "Saline County"
+        },
+        {
+          "zoneId": "schuyler",
+          "name": "Schuyler County"
+        },
+        {
+          "zoneId": "scotland",
+          "name": "Scotland County"
+        },
+        {
+          "zoneId": "scott",
+          "name": "Scott County"
+        },
+        {
+          "zoneId": "shannon",
+          "name": "Shannon County"
+        },
+        {
+          "zoneId": "shelby",
+          "name": "Shelby County"
+        },
+        {
+          "zoneId": "st-charles",
+          "name": "St. Charles County"
+        },
+        {
+          "zoneId": "st-clair",
+          "name": "St. Clair County"
+        },
+        {
+          "zoneId": "st-francois",
+          "name": "St. Francois County"
+        },
+        {
+          "zoneId": "st-louis",
+          "name": "St. Louis County"
+        },
+        {
+          "zoneId": "st-louis-city",
+          "name": "St. Louis City (independent city)"
+        },
+        {
+          "zoneId": "ste-genevieve",
+          "name": "Ste. Genevieve County"
+        },
+        {
+          "zoneId": "stoddard",
+          "name": "Stoddard County"
+        },
+        {
+          "zoneId": "stone",
+          "name": "Stone County"
+        },
+        {
+          "zoneId": "sullivan",
+          "name": "Sullivan County"
+        },
+        {
+          "zoneId": "taney",
+          "name": "Taney County"
+        },
+        {
+          "zoneId": "texas",
+          "name": "Texas County"
+        },
+        {
+          "zoneId": "vernon",
+          "name": "Vernon County"
+        },
+        {
+          "zoneId": "warren",
+          "name": "Warren County"
+        },
+        {
+          "zoneId": "washington",
+          "name": "Washington County"
+        },
+        {
+          "zoneId": "wayne",
+          "name": "Wayne County"
+        },
+        {
+          "zoneId": "webster",
+          "name": "Webster County"
+        },
+        {
+          "zoneId": "worth",
+          "name": "Worth County"
+        },
+        {
+          "zoneId": "wright",
+          "name": "Wright County"
+        }
+      ]
+    },
+    {
+      "layer": "waterfowl-zones",
+      "nameZh": "水禽分区（North、Middle、South 三区：野鸭、骨顶鸡、秋沙鸭和雁的季节按区）",
+      "file": "waterfowl-zones.geojson",
+      "source": {
+        "label": "Missouri Department of Conservation (MDC), ArcGIS map service Boundaries/Hunting_Zones, layer 1 \"WaterFowl Zones\" (North, Middle and South Zone; the layer of MDC's ArcGIS Online web map \"Duck Zones\")",
+        "url": "https://gisblue.mdc.mo.gov/arcgis/rest/services/Boundaries/Hunting_Zones/MapServer/1",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"Duck Zones\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=fc069054f14340cdbc6676406851a836",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Code of State Regulations, 3 CSR 10-7.440 Migratory Game Birds and Waterfowl: Seasons, Limits, (3)(F) Waterfowl Zones (North, South and Middle Zone boundaries; amended effective April 15, 2026)",
+          "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-7.pdf",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "USFWS, Migratory Game Bird Hunting Memorandum MGBHM-2026-01 (August 27, 2026), Area descriptions: Missouri North, Middle and South Zones",
+          "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 primary and secondary roads, Missouri (tl_2025_29_prisecroads; used only to check the zone lines against the routes the Wildlife Code names)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/PRISECROADS/tl_2025_29_prisecroads.zip",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "north",
+          "name": "North Zone"
+        },
+        {
+          "zoneId": "middle",
+          "name": "Middle Zone"
+        },
+        {
+          "zoneId": "south",
+          "name": "South Zone"
+        }
+      ]
+    },
+    {
+      "layer": "bear-zones",
+      "nameZh": "黑熊管理区（Black Bear Management Zone 1—3：熊许可证按区抽签，只限本州居民）",
+      "file": "bear-zones.geojson",
+      "source": {
+        "label": "Missouri Department of Conservation (MDC), ArcGIS map service Boundaries/Hunting_Zones, layer 0 \"Bear Management Zones\" (Zones 1-3; the layer of MDC's ArcGIS Online web map \"Bear Management Zones Map\")",
+        "url": "https://gisblue.mdc.mo.gov/arcgis/rest/services/Boundaries/Hunting_Zones/MapServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"Bear Management Zones Map\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=a3e9e2d9a7e0426f8cd6fcfa1da49a70",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Code of State Regulations, 3 CSR 10-7.900 Black Bear Hunting Season: General Provisions, (5) Black Bear Management Zone boundaries (Zones One-Three); 3 CSR 10-7.905 permit quotas by zone",
+          "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-7.pdf",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 primary and secondary roads, Missouri (tl_2025_29_prisecroads; used only to check the zone lines against the routes the Wildlife Code names)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/PRISECROADS/tl_2025_29_prisecroads.zip",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Black Bear Management Zone 1"
+        },
+        {
+          "zoneId": "2",
+          "name": "Black Bear Management Zone 2"
+        },
+        {
+          "zoneId": "3",
+          "name": "Black Bear Management Zone 3"
+        }
+      ]
+    },
+    {
+      "layer": "flood-zones",
+      "nameZh": "东南部洪水封闭区（河水涨到规定水位时，秋季鹿和火鸡季、春季火鸡季在区内禁止追猎水禽以外的野生动物）",
+      "file": "flood-zones.geojson",
+      "source": {
+        "label": "Missouri Department of Conservation (MDC), ArcGIS map service Aquatic/SE_Regs, layer 0 \"SE Regulatory Flood Zones\" (the layer of MDC's ArcGIS Online web map \"Southeast Regulatory Flood Zones - Fall Deer and Turkey Season\"; only the zone polygons are used, not the live gauge readings)",
+        "url": "https://gisblue.mdc.mo.gov/arcgis/rest/services/Aquatic/SE_Regs/MapServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"Southeast Regulatory Flood Zones - Fall Deer and Turkey Season\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=56f19dd7dca4432c9a8ec13263f6ee74",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Code of State Regulations, 3 CSR 10-7.405 General Provisions, (4)(A) fall deer and turkey season and (4)(B) spring turkey season flood closures in Southeast Missouri (zone boundaries and river gauge levels)",
+          "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-7.pdf",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "fall-1",
+          "name": "Fall deer and turkey flood zone 1 (Scott County; closed when the Mississippi River, Thebes, IL, gauge reads 35 ft or higher)"
+        },
+        {
+          "zoneId": "fall-2",
+          "name": "Fall deer and turkey flood zone 2 (Mississippi County; closed when the Mississippi River, Cairo, IL, gauge reads 43 ft or higher)"
+        },
+        {
+          "zoneId": "fall-3a",
+          "name": "Fall deer and turkey flood zone 3A (New Madrid and Mississippi counties; closed when the Mississippi River, New Madrid, MO, gauge reads 34 ft or higher)"
+        },
+        {
+          "zoneId": "fall-3b",
+          "name": "Fall deer and turkey flood zone 3B (New Madrid and Mississippi counties; closed when the Mississippi River, New Madrid, MO, gauge reads 36 ft or higher)"
+        },
+        {
+          "zoneId": "fall-3c",
+          "name": "Fall deer and turkey flood zone 3C (New Madrid and Mississippi counties; closed when the Mississippi River, New Madrid, MO, gauge reads 40 ft or higher)"
+        },
+        {
+          "zoneId": "fall-4",
+          "name": "Fall deer and turkey flood zone 4 (Pemiscot County; closed when the Mississippi River, Caruthersville, MO, gauge reads 32 ft or higher)"
+        },
+        {
+          "zoneId": "5a",
+          "name": "Flood zone 5A (fall deer and turkey, spring turkey) (Dunklin County; closed when the St. Francis River, St. Francis, AR, gauge reads 21 ft or higher)"
+        },
+        {
+          "zoneId": "5b",
+          "name": "Flood zone 5B (fall deer and turkey, spring turkey) (Dunklin County; closed when the St. Francis River, Holly Island, MO, gauge reads 15.5 ft or higher)"
+        },
+        {
+          "zoneId": "spring-1",
+          "name": "Spring turkey flood zone 1 (Scott County; closed when the Mississippi River, Thebes, IL, gauge reads 35 ft or higher)"
+        },
+        {
+          "zoneId": "spring-2",
+          "name": "Spring turkey flood zone 2 (Mississippi County; closed when the Mississippi River, Cairo, IL, gauge reads 43 ft or higher)"
+        },
+        {
+          "zoneId": "spring-3",
+          "name": "Spring turkey flood zone 3 (New Madrid and Mississippi counties; closed when the Mississippi River, New Madrid, MO, gauge reads 34 ft or higher)"
+        },
+        {
+          "zoneId": "spring-4",
+          "name": "Spring turkey flood zone 4 (Pemiscot County; closed when the Mississippi River, Caruthersville, MO, gauge reads 32 ft or higher)"
+        }
+      ]
+    },
+    {
+      "layer": "conservation-areas",
+      "nameZh": "密苏里州保护局（MDC）的保护区和其他公共土地（Conservation Area、Wildlife Area、州有林、自然区、草原、水库管理地）",
+      "file": "conservation-areas.geojson",
+      "source": {
+        "label": "Missouri Department of Conservation (MDC) lands as published by the Missouri Spatial Data Information Service (MSDIS), ArcGIS Online \"MO_Missouri_Department_of_Conservation_Lands\" (January 2026 update; conservation areas, wildlife areas, state forests, natural areas, prairies, community lakes, reservoir management lands and other department areas; nature and education centers, accesses / offices / tower sites / ranges under 40 acres and partner lakes and parks left out)",
+        "url": "https://services2.arcgis.com/kNS2ppBA4rwAQQZy/arcgis/rest/services/MO_Missouri_Department_of_Conservation_Lands/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"MO_Missouri_Department_of_Conservation_Lands\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=8ddaebc2bf09467c82c75d574751f19b",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Code of State Regulations, 3 CSR 10-11 Wildlife Code: Wildlife Management Areas (rules for department areas, named one by one)",
+          "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-11.pdf",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "agency-conservation-area",
+          "name": "Agency Conservation Area"
+        },
+        {
+          "zoneId": "alfred-newton-gossett-conservation-area",
+          "name": "Alfred Newton Gossett Conservation Area"
+        },
+        {
+          "zoneId": "alice-ahart-mansfield-conservation-area",
+          "name": "Alice Ahart Mansfield Conservation Area"
+        },
+        {
+          "zoneId": "allred-lake-natural-area",
+          "name": "Allred Lake Natural Area"
+        },
+        {
+          "zoneId": "amarugia-highlands-conservation-area",
+          "name": "Amarugia Highlands Conservation Area"
+        },
+        {
+          "zoneId": "amidon-memorial-conservation-area",
+          "name": "Amidon Memorial Conservation Area"
+        },
+        {
+          "zoneId": "andy-denton-access",
+          "name": "Andy Denton Access"
+        },
+        {
+          "zoneId": "angeline-conservation-area",
+          "name": "Angeline Conservation Area"
+        },
+        {
+          "zoneId": "anthony-and-beatrice-kendzora-conservation-area",
+          "name": "Anthony and Beatrice Kendzora Conservation Area"
+        },
+        {
+          "zoneId": "apple-creek-conservation-area",
+          "name": "Apple Creek Conservation Area"
+        },
+        {
+          "zoneId": "aquilla-access",
+          "name": "Aquilla Access"
+        },
+        {
+          "zoneId": "archie-and-gracie-vanderhoef-memorial-state-forest",
+          "name": "Archie and Gracie Vanderhoef Memorial State Forest"
+        },
+        {
+          "zoneId": "arrow-wood-conservation-area",
+          "name": "Arrow-Wood Conservation Area"
+        },
+        {
+          "zoneId": "arthur-dupree-memorial-conservation-area",
+          "name": "Arthur Dupree Memorial Conservation Area"
+        },
+        {
+          "zoneId": "ashe-juniper-natural-area",
+          "name": "Ashe Juniper Natural Area"
+        },
+        {
+          "zoneId": "aspinwall-bend",
+          "name": "Aspinwall Bend"
+        },
+        {
+          "zoneId": "atlanta-conservation-area",
+          "name": "Atlanta Conservation Area"
+        },
+        {
+          "zoneId": "august-a-busch-jr-memorial-wetlands-at-four-rivers-conservation-area",
+          "name": "August A. Busch Jr. Memorial Wetlands at Four Rivers Conservation Area"
+        },
+        {
+          "zoneId": "august-a-busch-memorial-conservation-area",
+          "name": "August A. Busch Memorial Conservation Area"
+        },
+        {
+          "zoneId": "august-a-busch-memorial-conservation-area-shooting-range-and-outdoor-education-center",
+          "name": "August A. Busch Memorial Conservation Area Shooting Range and Outdoor Education Center"
+        },
+        {
+          "zoneId": "august-g-beckemeier-conservation-area",
+          "name": "August G. Beckemeier Conservation Area"
+        },
+        {
+          "zoneId": "austin-community-lake",
+          "name": "Austin Community Lake"
+        },
+        {
+          "zoneId": "b-k-leach-memorial-conservation-area",
+          "name": "B. K. Leach Memorial Conservation Area"
+        },
+        {
+          "zoneId": "balltown-access",
+          "name": "Balltown Access"
+        },
+        {
+          "zoneId": "baltimore-bend-conservation-area",
+          "name": "Baltimore Bend Conservation Area"
+        },
+        {
+          "zoneId": "barclay-conservation-area",
+          "name": "Barclay Conservation Area"
+        },
+        {
+          "zoneId": "barn-hollow-natural-area",
+          "name": "Barn Hollow Natural Area"
+        },
+        {
+          "zoneId": "bear-creek-conservation-area",
+          "name": "Bear Creek Conservation Area"
+        },
+        {
+          "zoneId": "beaver-creek-conservation-area",
+          "name": "Beaver Creek Conservation Area"
+        },
+        {
+          "zoneId": "bee-creek-conservation-area",
+          "name": "Bee Creek Conservation Area"
+        },
+        {
+          "zoneId": "bee-hollow-conservation-area",
+          "name": "Bee Hollow Conservation Area"
+        },
+        {
+          "zoneId": "belcher-branch-lake-conservation-area",
+          "name": "Belcher Branch Lake Conservation Area"
+        },
+        {
+          "zoneId": "bellefontaine-conservation-area",
+          "name": "Bellefontaine Conservation Area"
+        },
+        {
+          "zoneId": "ben-branch-lake-conservation-area",
+          "name": "Ben Branch Lake Conservation Area"
+        },
+        {
+          "zoneId": "ben-cash-memorial-conservation-area",
+          "name": "Ben Cash Memorial Conservation Area"
+        },
+        {
+          "zoneId": "bennett-spring-access",
+          "name": "Bennett Spring Access"
+        },
+        {
+          "zoneId": "bennett-spring-fish-hatchery",
+          "name": "Bennett Spring Fish Hatchery"
+        },
+        {
+          "zoneId": "bethel-prairie-conservation-area",
+          "name": "Bethel Prairie Conservation Area"
+        },
+        {
+          "zoneId": "bicentennial-conservation-area",
+          "name": "Bicentennial Conservation Area"
+        },
+        {
+          "zoneId": "big-buffalo-creek-conservation-area",
+          "name": "Big Buffalo Creek Conservation Area"
+        },
+        {
+          "zoneId": "big-cane-conservation-area",
+          "name": "Big Cane Conservation Area"
+        },
+        {
+          "zoneId": "big-creek-conservation-area",
+          "name": "Big Creek Conservation Area"
+        },
+        {
+          "zoneId": "big-drywood-creek-conservation-area",
+          "name": "Big Drywood Creek Conservation Area"
+        },
+        {
+          "zoneId": "bilby-ranch-lake-conservation-area",
+          "name": "Bilby Ranch Lake Conservation Area"
+        },
+        {
+          "zoneId": "binder-community-lake",
+          "name": "Binder Community Lake"
+        },
+        {
+          "zoneId": "birch-creek-conservation-area",
+          "name": "Birch Creek Conservation Area"
+        },
+        {
+          "zoneId": "birds-blue-hole",
+          "name": "Bird's Blue Hole"
+        },
+        {
+          "zoneId": "birdsong-conservation-area",
+          "name": "Birdsong Conservation Area"
+        },
+        {
+          "zoneId": "bismarck-conservation-area",
+          "name": "Bismarck Conservation Area"
+        },
+        {
+          "zoneId": "bittern-bottoms-conservation-area",
+          "name": "Bittern Bottoms Conservation Area"
+        },
+        {
+          "zoneId": "black-hawk-access",
+          "name": "Black Hawk Access"
+        },
+        {
+          "zoneId": "blackjack-access",
+          "name": "Blackjack Access"
+        },
+        {
+          "zoneId": "blind-pony-lake-conservation-area",
+          "name": "Blind Pony Lake Conservation Area"
+        },
+        {
+          "zoneId": "blue-lick-conservation-area",
+          "name": "Blue Lick Conservation Area"
+        },
+        {
+          "zoneId": "blue-spring-branch-conservation-area",
+          "name": "Blue Spring Branch Conservation Area"
+        },
+        {
+          "zoneId": "blue-springs-creek-conservation-area",
+          "name": "Blue Springs Creek Conservation Area"
+        },
+        {
+          "zoneId": "bluff-springs-conservation-area",
+          "name": "Bluff Springs Conservation Area"
+        },
+        {
+          "zoneId": "bluffwoods-conservation-area",
+          "name": "Bluffwoods Conservation Area"
+        },
+        {
+          "zoneId": "bluffwoods-conservation-area-goodell-memorial-annex",
+          "name": "Bluffwoods Conservation Area - Goodell Memorial Annex"
+        },
+        {
+          "zoneId": "bob-brown-conservation-area",
+          "name": "Bob Brown Conservation Area"
+        },
+        {
+          "zoneId": "boeckman-bridge-access",
+          "name": "Boeckman Bridge Access"
+        },
+        {
+          "zoneId": "bohigian-conservation-area",
+          "name": "Bohigian Conservation Area"
+        },
+        {
+          "zoneId": "bois-darc-conservation-area",
+          "name": "Bois D'Arc Conservation Area"
+        },
+        {
+          "zoneId": "bonanza-conservation-area",
+          "name": "Bonanza Conservation Area"
+        },
+        {
+          "zoneId": "bootleg-access",
+          "name": "Bootleg Access"
+        },
+        {
+          "zoneId": "boston-ferry-conservation-area",
+          "name": "Boston Ferry Conservation Area"
+        },
+        {
+          "zoneId": "bradley-a-hammer-memorial-conservation-area",
+          "name": "Bradley A. Hammer Memorial Conservation Area"
+        },
+        {
+          "zoneId": "branch-towersite",
+          "name": "Branch Towersite"
+        },
+        {
+          "zoneId": "brickley-hollow-conservation-area",
+          "name": "Brickley Hollow Conservation Area"
+        },
+        {
+          "zoneId": "brickyard-hill-conservation-area",
+          "name": "Brickyard Hill Conservation Area"
+        },
+        {
+          "zoneId": "bristow-conservation-area",
+          "name": "Bristow Conservation Area"
+        },
+        {
+          "zoneId": "bruns-tract",
+          "name": "Bruns Tract"
+        },
+        {
+          "zoneId": "brush-creek-conservation-area",
+          "name": "Brush Creek Conservation Area"
+        },
+        {
+          "zoneId": "brysons-hope-conservation-area",
+          "name": "Bryson's Hope Conservation Area"
+        },
+        {
+          "zoneId": "buffalo-hills-natural-area",
+          "name": "Buffalo Hills Natural Area"
+        },
+        {
+          "zoneId": "buffalo-wallow-prairie-conservation-area",
+          "name": "Buffalo Wallow Prairie Conservation Area"
+        },
+        {
+          "zoneId": "buford-mountain-conservation-area",
+          "name": "Buford Mountain Conservation Area"
+        },
+        {
+          "zoneId": "bull-shoals-lake-management-lands",
+          "name": "Bull Shoals Lake Management Lands"
+        },
+        {
+          "zoneId": "bunch-hollow-conservation-area",
+          "name": "Bunch Hollow Conservation Area"
+        },
+        {
+          "zoneId": "burnt-mill-cave-conservation-area",
+          "name": "Burnt Mill Cave Conservation Area"
+        },
+        {
+          "zoneId": "burr-oak-woods-conservation-area",
+          "name": "Burr Oak Woods Conservation Area"
+        },
+        {
+          "zoneId": "bushwhacker-lake-conservation-area",
+          "name": "Bushwhacker Lake Conservation Area"
+        },
+        {
+          "zoneId": "busiek-state-forest-and-wildlife-area",
+          "name": "Busiek State Forest and Wildlife Area"
+        },
+        {
+          "zoneId": "buzzard-bluff-access",
+          "name": "Buzzard Bluff Access"
+        },
+        {
+          "zoneId": "caldwell-memorial-wildlife-area",
+          "name": "Caldwell Memorial Wildlife Area"
+        },
+        {
+          "zoneId": "callahan-mound-access",
+          "name": "Callahan Mound Access"
+        },
+        {
+          "zoneId": "camdenton-conservation-service-center",
+          "name": "Camdenton Conservation Service Center"
+        },
+        {
+          "zoneId": "canaan-conservation-area",
+          "name": "Canaan Conservation Area"
+        },
+        {
+          "zoneId": "caney-mountain-conservation-area",
+          "name": "Caney Mountain Conservation Area"
+        },
+        {
+          "zoneId": "cape-lacroix-bluffs-conservation-area",
+          "name": "Cape LaCroix Bluffs Conservation Area"
+        },
+        {
+          "zoneId": "cape-woods-conservation-area",
+          "name": "Cape Woods Conservation Area"
+        },
+        {
+          "zoneId": "capps-creek-conservation-area",
+          "name": "Capps Creek Conservation Area"
+        },
+        {
+          "zoneId": "caroline-sheridan-logan-memorial-wildlife-area",
+          "name": "Caroline Sheridan Logan Memorial Wildlife Area"
+        },
+        {
+          "zoneId": "carpenter-memorial-conservation-area",
+          "name": "Carpenter Memorial Conservation Area"
+        },
+        {
+          "zoneId": "carrick-w-davidson-robert-g-paris-wildlife-area",
+          "name": "Carrick W. Davidson - Robert G. Paris Wildlife Area"
+        },
+        {
+          "zoneId": "carter-creek-conservation-area",
+          "name": "Carter Creek Conservation Area"
+        },
+        {
+          "zoneId": "castor-river-conservation-area",
+          "name": "Castor River Conservation Area"
+        },
+        {
+          "zoneId": "catawissa-conservation-area",
+          "name": "Catawissa Conservation Area"
+        },
+        {
+          "zoneId": "cedar-gap-conservation-area",
+          "name": "Cedar Gap Conservation Area"
+        },
+        {
+          "zoneId": "cedar-grove-conservation-area",
+          "name": "Cedar Grove Conservation Area"
+        },
+        {
+          "zoneId": "centerville-access",
+          "name": "Centerville Access"
+        },
+        {
+          "zoneId": "cephas-ford-access",
+          "name": "Cephas Ford Access"
+        },
+        {
+          "zoneId": "chalk-bluff-trail-access",
+          "name": "Chalk Bluff Trail Access"
+        },
+        {
+          "zoneId": "chapel-view-prairie-conservation-area",
+          "name": "Chapel View Prairie Conservation Area"
+        },
+        {
+          "zoneId": "charity-access",
+          "name": "Charity Access"
+        },
+        {
+          "zoneId": "charlie-heath-memorial-conservation-area",
+          "name": "Charlie Heath Memorial Conservation Area"
+        },
+        {
+          "zoneId": "chesapeake-fish-hatchery",
+          "name": "Chesapeake Fish Hatchery"
+        },
+        {
+          "zoneId": "chloe-lowry-marsh-natural-area",
+          "name": "Chloe Lowry Marsh Natural Area"
+        },
+        {
+          "zoneId": "church-farm-conservation-area",
+          "name": "Church Farm Conservation Area"
+        },
+        {
+          "zoneId": "claire-gempp-davidson-memorial-wildlife-area",
+          "name": "Claire Gempp Davidson Memorial Wildlife Area"
+        },
+        {
+          "zoneId": "clarence-l-northcutt-memorial-conservation-area",
+          "name": "Clarence L. Northcutt Memorial Conservation Area"
+        },
+        {
+          "zoneId": "clark-conservation-area",
+          "name": "Clark Conservation Area"
+        },
+        {
+          "zoneId": "clear-creek-conservation-area",
+          "name": "Clear Creek Conservation Area"
+        },
+        {
+          "zoneId": "clearwater-conservation-area",
+          "name": "Clearwater Conservation Area"
+        },
+        {
+          "zoneId": "clearwater-lake-management-lands",
+          "name": "Clearwater Lake Management Lands"
+        },
+        {
+          "zoneId": "clifty-creek-conservation-area",
+          "name": "Clifty Creek Conservation Area"
+        },
+        {
+          "zoneId": "clifty-creek-natural-area",
+          "name": "Clifty Creek Natural Area"
+        },
+        {
+          "zoneId": "clinton-office",
+          "name": "Clinton Office"
+        },
+        {
+          "zoneId": "coffin-cave-conservation-area",
+          "name": "Coffin Cave Conservation Area"
+        },
+        {
+          "zoneId": "coldwater-access",
+          "name": "Coldwater Access"
+        },
+        {
+          "zoneId": "coldwater-conservation-area",
+          "name": "Coldwater Conservation Area"
+        },
+        {
+          "zoneId": "coleman-memorial-conservation-area",
+          "name": "Coleman Memorial Conservation Area"
+        },
+        {
+          "zoneId": "columbia-bottom-conservation-area",
+          "name": "Columbia Bottom Conservation Area"
+        },
+        {
+          "zoneId": "compton-hollow-conservation-area",
+          "name": "Compton Hollow Conservation Area"
+        },
+        {
+          "zoneId": "comstock-prairie-conservation-area",
+          "name": "Comstock Prairie Conservation Area"
+        },
+        {
+          "zoneId": "connor-o-fewel-conservation-area",
+          "name": "Connor O. Fewel Conservation Area"
+        },
+        {
+          "zoneId": "conservation-commission-headquarters",
+          "name": "Conservation Commission Headquarters"
+        },
+        {
+          "zoneId": "cooley-lake-conservation-area",
+          "name": "Cooley Lake Conservation Area"
+        },
+        {
+          "zoneId": "coon-island-conservation-area",
+          "name": "Coon Island Conservation Area"
+        },
+        {
+          "zoneId": "cooper-creek-access",
+          "name": "Cooper Creek Access"
+        },
+        {
+          "zoneId": "cooper-hill-conservation-area",
+          "name": "Cooper Hill Conservation Area"
+        },
+        {
+          "zoneId": "corkwood-conservation-area",
+          "name": "Corkwood Conservation Area"
+        },
+        {
+          "zoneId": "corning-conservation-area",
+          "name": "Corning Conservation Area"
+        },
+        {
+          "zoneId": "corry-flatrocks-conservation-area",
+          "name": "Corry Flatrocks Conservation Area"
+        },
+        {
+          "zoneId": "cowskin-access",
+          "name": "Cowskin Access"
+        },
+        {
+          "zoneId": "crooked-creek-conservation-area",
+          "name": "Crooked Creek Conservation Area"
+        },
+        {
+          "zoneId": "crooked-river-conservation-area",
+          "name": "Crooked River Conservation Area"
+        },
+        {
+          "zoneId": "cross-timbers-access",
+          "name": "Cross Timbers Access"
+        },
+        {
+          "zoneId": "crowleys-ridge-conservation-area",
+          "name": "Crowleys Ridge Conservation Area"
+        },
+        {
+          "zoneId": "cuivre-island-conservation-area",
+          "name": "Cuivre Island Conservation Area"
+        },
+        {
+          "zoneId": "current-river-conservation-area",
+          "name": "Current River Conservation Area"
+        },
+        {
+          "zoneId": "dale-sare-conservation-area",
+          "name": "Dale Sare Conservation Area"
+        },
+        {
+          "zoneId": "dalton-bottoms-access",
+          "name": "Dalton Bottoms Access"
+        },
+        {
+          "zoneId": "dan-and-maureen-cover-memorial-wildlife-area",
+          "name": "Dan and Maureen Cover Memorial Wildlife Area"
+        },
+        {
+          "zoneId": "dan-and-maureen-cover-prairie-conservation-area",
+          "name": "Dan and Maureen Cover Prairie Conservation Area"
+        },
+        {
+          "zoneId": "dan-river-access",
+          "name": "Dan River Access"
+        },
+        {
+          "zoneId": "daniel-boone-conservation-area",
+          "name": "Daniel Boone Conservation Area"
+        },
+        {
+          "zoneId": "danville-conservation-area",
+          "name": "Danville Conservation Area"
+        },
+        {
+          "zoneId": "dark-cypress-swamp-unit-of-duck-creek-conservation-area",
+          "name": "Dark Cypress Swamp Unit of Duck Creek Conservation Area"
+        },
+        {
+          "zoneId": "dark-hollow-natural-area",
+          "name": "Dark Hollow Natural Area"
+        },
+        {
+          "zoneId": "dave-rock-conservation-area",
+          "name": "Dave Rock Conservation Area"
+        },
+        {
+          "zoneId": "davisdale-conservation-area",
+          "name": "Davisdale Conservation Area"
+        },
+        {
+          "zoneId": "dean-davis-conservation-area",
+          "name": "Dean Davis Conservation Area"
+        },
+        {
+          "zoneId": "deep-ford-access",
+          "name": "Deep Ford Access"
+        },
+        {
+          "zoneId": "deer-ridge-conservation-area",
+          "name": "Deer Ridge Conservation Area"
+        },
+        {
+          "zoneId": "deroin-bend-conservation-area",
+          "name": "Deroin Bend Conservation Area"
+        },
+        {
+          "zoneId": "desoto-unit-of-black-island-conservation-area",
+          "name": "DeSoto Unit of Black Island Conservation Area"
+        },
+        {
+          "zoneId": "diamond-grove-prairie-conservation-area",
+          "name": "Diamond Grove Prairie Conservation Area"
+        },
+        {
+          "zoneId": "diana-bend-conservation-area",
+          "name": "Diana Bend Conservation Area"
+        },
+        {
+          "zoneId": "dodd-access",
+          "name": "Dodd Access"
+        },
+        {
+          "zoneId": "donaldson-point-conservation-area",
+          "name": "Donaldson Point Conservation Area"
+        },
+        {
+          "zoneId": "dorothy-e-aselman-memorial-addition-to-forest-44-conservation-area",
+          "name": "Dorothy E. Aselman Memorial Addition to Forest 44 Conservation Area"
+        },
+        {
+          "zoneId": "dorris-creek-prairie-conservation-area",
+          "name": "Dorris Creek Prairie Conservation Area"
+        },
+        {
+          "zoneId": "dorsett-hill-prairie-conservation-area",
+          "name": "Dorsett Hill Prairie Conservation Area"
+        },
+        {
+          "zoneId": "douglas-branch-conservation-area",
+          "name": "Douglas Branch Conservation Area"
+        },
+        {
+          "zoneId": "dr-bernard-bruns-access",
+          "name": "Dr. Bernard Bruns Access"
+        },
+        {
+          "zoneId": "dr-frederick-marshall-conservation-area",
+          "name": "Dr. Frederick Marshall Conservation Area"
+        },
+        {
+          "zoneId": "dr-harry-and-lina-berrier-memorial-conservation-area",
+          "name": "Dr. Harry and Lina Berrier Memorial Conservation Area"
+        },
+        {
+          "zoneId": "dr-o-e-and-eloise-sloan-conservation-area",
+          "name": "Dr. O. E. and Eloise Sloan Conservation Area"
+        },
+        {
+          "zoneId": "drovers-prairie-conservation-area",
+          "name": "Drovers' Prairie Conservation Area"
+        },
+        {
+          "zoneId": "drury-mincy-conservation-area",
+          "name": "Drury-Mincy Conservation Area"
+        },
+        {
+          "zoneId": "drywood-conservation-area",
+          "name": "Drywood Conservation Area"
+        },
+        {
+          "zoneId": "duck-creek-conservation-area",
+          "name": "Duck Creek Conservation Area"
+        },
+        {
+          "zoneId": "dunn-ford-access",
+          "name": "Dunn Ford Access"
+        },
+        {
+          "zoneId": "dupont-reservation-conservation-area",
+          "name": "Dupont Reservation Conservation Area"
+        },
+        {
+          "zoneId": "eagle-bluffs-conservation-area",
+          "name": "Eagle Bluffs Conservation Area"
+        },
+        {
+          "zoneId": "earthquake-hollow-conservation-area",
+          "name": "Earthquake Hollow Conservation Area"
+        },
+        {
+          "zoneId": "edmonson-access",
+          "name": "Edmonson Access"
+        },
+        {
+          "zoneId": "edward-anderson-conservation-area",
+          "name": "Edward Anderson Conservation Area"
+        },
+        {
+          "zoneId": "edward-b-and-marie-o-risch-conservation-area",
+          "name": "Edward B. and Marie O. Risch Conservation Area"
+        },
+        {
+          "zoneId": "elam-bend-conservation-area",
+          "name": "Elam Bend Conservation Area"
+        },
+        {
+          "zoneId": "ella-ewing-lake-conservation-area",
+          "name": "Ella Ewing Lake Conservation Area"
+        },
+        {
+          "zoneId": "elmslie-memorial-conservation-area",
+          "name": "Elmslie Memorial Conservation Area"
+        },
+        {
+          "zoneId": "elrod-mill-access",
+          "name": "Elrod Mill Access"
+        },
+        {
+          "zoneId": "emmett-and-leah-seat-memorial-conservation-area",
+          "name": "Emmett and Leah Seat Memorial Conservation Area"
+        },
+        {
+          "zoneId": "engelmann-woods-natural-area",
+          "name": "Engelmann Woods Natural Area"
+        },
+        {
+          "zoneId": "f-o-and-leda-j-sears-memorial-wildlife-area",
+          "name": "F. O. and Leda J. Sears Memorial Wildlife Area"
+        },
+        {
+          "zoneId": "ferguson-herold-conservation-area",
+          "name": "Ferguson-Herold Conservation Area"
+        },
+        {
+          "zoneId": "fiddlers-ford-access",
+          "name": "Fiddlers Ford Access"
+        },
+        {
+          "zoneId": "fiery-fork-conservation-area",
+          "name": "Fiery Fork Conservation Area"
+        },
+        {
+          "zoneId": "flag-spring-conservation-area",
+          "name": "Flag Spring Conservation Area"
+        },
+        {
+          "zoneId": "flatwoods-conservation-area",
+          "name": "Flatwoods Conservation Area"
+        },
+        {
+          "zoneId": "flight-lake-conservation-area",
+          "name": "Flight Lake Conservation Area"
+        },
+        {
+          "zoneId": "forest-44-conservation-area",
+          "name": "Forest 44 Conservation Area"
+        },
+        {
+          "zoneId": "fort-crowder-conservation-area",
+          "name": "Fort Crowder Conservation Area"
+        },
+        {
+          "zoneId": "fort-leonard-wood-towersite",
+          "name": "Fort Leonard Wood Towersite"
+        },
+        {
+          "zoneId": "fountain-grove-conservation-area",
+          "name": "Fountain Grove Conservation Area"
+        },
+        {
+          "zoneId": "fourche-creek-conservation-area",
+          "name": "Fourche Creek Conservation Area"
+        },
+        {
+          "zoneId": "fox-valley-lake-conservation-area",
+          "name": "Fox Valley Lake Conservation Area"
+        },
+        {
+          "zoneId": "foxglove-conservation-area",
+          "name": "Foxglove Conservation Area"
+        },
+        {
+          "zoneId": "frank-e-wagner-conservation-area",
+          "name": "Frank E. Wagner Conservation Area"
+        },
+        {
+          "zoneId": "frank-emma-elizabeth-and-edna-reifsnider-state-forest",
+          "name": "Frank, Emma Elizabeth and Edna Reifsnider State Forest"
+        },
+        {
+          "zoneId": "franklin-island-conservation-area",
+          "name": "Franklin Island Conservation Area"
+        },
+        {
+          "zoneId": "fred-bollow-conservation-area",
+          "name": "Fred Bollow Conservation Area"
+        },
+        {
+          "zoneId": "friendly-prairie-conservation-area",
+          "name": "Friendly Prairie Conservation Area"
+        },
+        {
+          "zoneId": "frisbee-cutoff-access",
+          "name": "Frisbee Cutoff Access"
+        },
+        {
+          "zoneId": "frost-island-conservation-area",
+          "name": "Frost Island Conservation Area"
+        },
+        {
+          "zoneId": "funk-memorial-state-forest-and-wildlife-area",
+          "name": "Funk Memorial State Forest and Wildlife Area"
+        },
+        {
+          "zoneId": "gallatin-conservation-area",
+          "name": "Gallatin Conservation Area"
+        },
+        {
+          "zoneId": "gama-grass-prairie-conservation-area",
+          "name": "Gama Grass Prairie Conservation Area"
+        },
+        {
+          "zoneId": "gasconade-hills-conservation-area",
+          "name": "Gasconade Hills Conservation Area"
+        },
+        {
+          "zoneId": "gay-feather-prairie-conservation-area",
+          "name": "Gay Feather Prairie Conservation Area"
+        },
+        {
+          "zoneId": "gayoso-bend-unit-of-black-island-conservation-area",
+          "name": "Gayoso Bend Unit of Black Island Conservation Area"
+        },
+        {
+          "zoneId": "general-watkins-conservation-area",
+          "name": "General Watkins Conservation Area"
+        },
+        {
+          "zoneId": "george-o-white-state-forest-nursery",
+          "name": "George O. White State Forest Nursery"
+        },
+        {
+          "zoneId": "gerhild-and-graham-brown-conservation-area",
+          "name": "Gerhild and Graham Brown Conservation Area"
+        },
+        {
+          "zoneId": "gipsy-towersite",
+          "name": "Gipsy Towersite"
+        },
+        {
+          "zoneId": "gist-ranch-conservation-area",
+          "name": "Gist Ranch Conservation Area"
+        },
+        {
+          "zoneId": "goose-creek-conservation-area",
+          "name": "Goose Creek Conservation Area"
+        },
+        {
+          "zoneId": "grand-bluffs-conservation-area",
+          "name": "Grand Bluffs Conservation Area"
+        },
+        {
+          "zoneId": "grand-pass-conservation-area",
+          "name": "Grand Pass Conservation Area"
+        },
+        {
+          "zoneId": "grand-trace-conservation-area",
+          "name": "Grand Trace Conservation Area"
+        },
+        {
+          "zoneId": "grandfather-prairie-conservation-area",
+          "name": "Grandfather Prairie Conservation Area"
+        },
+        {
+          "zoneId": "grannys-acres-conservation-area",
+          "name": "Granny's Acres Conservation Area"
+        },
+        {
+          "zoneId": "graves-mountain-conservation-area",
+          "name": "Graves Mountain Conservation Area"
+        },
+        {
+          "zoneId": "gravois-creek-conservation-area",
+          "name": "Gravois Creek Conservation Area"
+        },
+        {
+          "zoneId": "gravois-mills-access",
+          "name": "Gravois Mills Access"
+        },
+        {
+          "zoneId": "greenbrier-unit-of-duck-creek-conservation-area",
+          "name": "Greenbrier Unit of Duck Creek Conservation Area"
+        },
+        {
+          "zoneId": "griffiths-memorial-conservation-area",
+          "name": "Griffiths Memorial Conservation Area"
+        },
+        {
+          "zoneId": "grundy-memorial-wildlife-area",
+          "name": "Grundy Memorial Wildlife Area"
+        },
+        {
+          "zoneId": "guy-b-park-conservation-area",
+          "name": "Guy B. Park Conservation Area"
+        },
+        {
+          "zoneId": "h-f-thurnau-conservation-area",
+          "name": "H. F. Thurnau Conservation Area"
+        },
+        {
+          "zoneId": "h-l-kerr-access",
+          "name": "H. L. Kerr Access"
+        },
+        {
+          "zoneId": "hadorn-bridge-access",
+          "name": "Hadorn Bridge Access"
+        },
+        {
+          "zoneId": "happy-holler-lake-conservation-area",
+          "name": "Happy Holler Lake Conservation Area"
+        },
+        {
+          "zoneId": "hardin-conservation-area",
+          "name": "Hardin Conservation Area"
+        },
+        {
+          "zoneId": "harmony-mission-lake-conservation-area",
+          "name": "Harmony Mission Lake Conservation Area"
+        },
+        {
+          "zoneId": "hart-creek-conservation-area",
+          "name": "Hart Creek Conservation Area"
+        },
+        {
+          "zoneId": "hartwell-conservation-area",
+          "name": "Hartwell Conservation Area"
+        },
+        {
+          "zoneId": "harviell-access",
+          "name": "Harviell Access"
+        },
+        {
+          "zoneId": "hawn-access",
+          "name": "Hawn Access"
+        },
+        {
+          "zoneId": "hayes-spring-conservation-area",
+          "name": "Hayes Spring Conservation Area"
+        },
+        {
+          "zoneId": "haysler-a-poague-conservation-area",
+          "name": "Haysler A. Poague Conservation Area"
+        },
+        {
+          "zoneId": "hazel-hill-community-lake",
+          "name": "Hazel Hill Community Lake"
+        },
+        {
+          "zoneId": "helen-k-wiese-conservation-area",
+          "name": "Helen K. Wiese Conservation Area"
+        },
+        {
+          "zoneId": "hemenway-conservation-area",
+          "name": "Hemenway Conservation Area"
+        },
+        {
+          "zoneId": "henry-jackson-waters-and-c-b-moss-memorial-wildlife-area",
+          "name": "Henry Jackson Waters and C. B. Moss Memorial Wildlife Area"
+        },
+        {
+          "zoneId": "henry-sever-lake-conservation-area",
+          "name": "Henry Sever Lake Conservation Area"
+        },
+        {
+          "zoneId": "hi-lonesome-prairie-conservation-area",
+          "name": "Hi Lonesome Prairie Conservation Area"
+        },
+        {
+          "zoneId": "hickory-canyons-natural-area",
+          "name": "Hickory Canyons Natural Area"
+        },
+        {
+          "zoneId": "hickory-woods-conservation-area",
+          "name": "Hickory Woods Conservation Area"
+        },
+        {
+          "zoneId": "hidden-hollow-conservation-area",
+          "name": "Hidden Hollow Conservation Area"
+        },
+        {
+          "zoneId": "hinkson-woods-conservation-area",
+          "name": "Hinkson Woods Conservation Area"
+        },
+        {
+          "zoneId": "hite-prairie-conservation-area",
+          "name": "Hite Prairie Conservation Area"
+        },
+        {
+          "zoneId": "holland-state-forest",
+          "name": "Holland State Forest"
+        },
+        {
+          "zoneId": "hollister-towersite",
+          "name": "Hollister Towersite"
+        },
+        {
+          "zoneId": "holly-ridge-conservation-area",
+          "name": "Holly Ridge Conservation Area"
+        },
+        {
+          "zoneId": "holmes-bend-access",
+          "name": "Holmes Bend Access"
+        },
+        {
+          "zoneId": "honey-creek-access",
+          "name": "Honey Creek Access"
+        },
+        {
+          "zoneId": "honey-creek-conservation-area",
+          "name": "Honey Creek Conservation Area"
+        },
+        {
+          "zoneId": "hornersville-swamp-conservation-area",
+          "name": "Hornersville Swamp Conservation Area"
+        },
+        {
+          "zoneId": "horse-creek-prairie-conservation-area",
+          "name": "Horse Creek Prairie Conservation Area"
+        },
+        {
+          "zoneId": "horseshoe-bend-natural-area",
+          "name": "Horseshoe Bend Natural Area"
+        },
+        {
+          "zoneId": "horton-farm-conservation-area",
+          "name": "Horton Farm Conservation Area"
+        },
+        {
+          "zoneId": "howell-island-conservation-area",
+          "name": "Howell Island Conservation Area"
+        },
+        {
+          "zoneId": "huckleberry-ridge-conservation-area",
+          "name": "Huckleberry Ridge Conservation Area"
+        },
+        {
+          "zoneId": "hughes-mountain-natural-area",
+          "name": "Hughes Mountain Natural Area"
+        },
+        {
+          "zoneId": "hungry-mother-conservation-area",
+          "name": "Hungry Mother Conservation Area"
+        },
+        {
+          "zoneId": "hunnewell-lake-conservation-area",
+          "name": "Hunnewell Lake Conservation Area"
+        },
+        {
+          "zoneId": "hunter-towersite",
+          "name": "Hunter Towersite"
+        },
+        {
+          "zoneId": "huzzah-conservation-area",
+          "name": "Huzzah Conservation Area"
+        },
+        {
+          "zoneId": "hyer-woods-conservation-area",
+          "name": "Hyer Woods Conservation Area"
+        },
+        {
+          "zoneId": "indian-hills-conservation-area",
+          "name": "Indian Hills Conservation Area"
+        },
+        {
+          "zoneId": "indian-trail-conservation-area",
+          "name": "Indian Trail Conservation Area"
+        },
+        {
+          "zoneId": "indigo-prairie-conservation-area",
+          "name": "Indigo Prairie Conservation Area"
+        },
+        {
+          "zoneId": "ionia-ridge-conservation-area",
+          "name": "Ionia Ridge Conservation Area"
+        },
+        {
+          "zoneId": "iron-bridge-access",
+          "name": "Iron Bridge Access"
+        },
+        {
+          "zoneId": "j-n-turkey-kearn-memorial-wildlife-area",
+          "name": "J. N. Turkey Kearn Memorial Wildlife Area"
+        },
+        {
+          "zoneId": "j-thad-ray-memorial-wildlife-area",
+          "name": "J. Thad Ray Memorial Wildlife Area"
+        },
+        {
+          "zoneId": "jamerson-c-mccormack-conservation-area",
+          "name": "Jamerson C. McCormack Conservation Area"
+        },
+        {
+          "zoneId": "james-a-reed-memorial-wildlife-area",
+          "name": "James A. Reed Memorial Wildlife Area"
+        },
+        {
+          "zoneId": "james-d-christie-conservation-area",
+          "name": "James D. Christie Conservation Area"
+        },
+        {
+          "zoneId": "james-r-harter-conservation-area",
+          "name": "James R. Harter Conservation Area"
+        },
+        {
+          "zoneId": "jamesport-community-lake",
+          "name": "Jamesport Community Lake"
+        },
+        {
+          "zoneId": "jean-and-joan-goodson-conservation-area-bittersweet-woods",
+          "name": "Jean and Joan Goodson Conservation Area (Bittersweet Woods)"
+        },
+        {
+          "zoneId": "jessie-hollow-conservation-area",
+          "name": "Jessie Hollow Conservation Area"
+        },
+        {
+          "zoneId": "jim-bridger-urban-conservation-area",
+          "name": "Jim Bridger Urban Conservation Area"
+        },
+        {
+          "zoneId": "john-alva-fuson-md-conservation-area",
+          "name": "John Alva Fuson, MD Conservation Area"
+        },
+        {
+          "zoneId": "john-baumgardt-memorial-conservation-area",
+          "name": "John Baumgardt Memorial Conservation Area"
+        },
+        {
+          "zoneId": "john-f-murphy-memorial-state-forest-and-wildlife-area",
+          "name": "John F. Murphy Memorial State Forest and Wildlife Area"
+        },
+        {
+          "zoneId": "john-l-and-georgia-girvin-conservation-area",
+          "name": "John L. and Georgia Girvin Conservation Area"
+        },
+        {
+          "zoneId": "john-n-and-melba-s-anderson-memorial-conservation-area",
+          "name": "John N. and Melba S. Anderson Memorial Conservation Area"
+        },
+        {
+          "zoneId": "julian-steyermark-woods-conservation-area",
+          "name": "Julian Steyermark Woods Conservation Area"
+        },
+        {
+          "zoneId": "kessler-memorial-wildlife-area",
+          "name": "Kessler Memorial Wildlife Area"
+        },
+        {
+          "zoneId": "ketcherside-mountain-conservation-area",
+          "name": "Ketcherside Mountain Conservation Area"
+        },
+        {
+          "zoneId": "keysville-towersite",
+          "name": "Keysville Towersite"
+        },
+        {
+          "zoneId": "kickapoo-prairie-conservation-area",
+          "name": "Kickapoo Prairie Conservation Area"
+        },
+        {
+          "zoneId": "king-lake-conservation-area",
+          "name": "King Lake Conservation Area"
+        },
+        {
+          "zoneId": "kings-prairie-access",
+          "name": "Kings Prairie Access"
+        },
+        {
+          "zoneId": "kingston-access",
+          "name": "Kingston Access"
+        },
+        {
+          "zoneId": "knob-lick-towersite",
+          "name": "Knob Lick Towersite"
+        },
+        {
+          "zoneId": "la-due-bottoms-conservation-area",
+          "name": "La Due Bottoms Conservation Area"
+        },
+        {
+          "zoneId": "la-petite-gemme-prairie-conservation-area",
+          "name": "La Petite Gemme Prairie Conservation Area"
+        },
+        {
+          "zoneId": "labelle-lake-conservation-area",
+          "name": "LaBelle Lake Conservation Area"
+        },
+        {
+          "zoneId": "lake-girardeau-conservation-area",
+          "name": "Lake Girardeau Conservation Area"
+        },
+        {
+          "zoneId": "lake-paho-conservation-area",
+          "name": "Lake Paho Conservation Area"
+        },
+        {
+          "zoneId": "lamberson-memorial-conservation-area",
+          "name": "Lamberson Memorial Conservation Area"
+        },
+        {
+          "zoneId": "lamine-river-conservation-area",
+          "name": "Lamine River Conservation Area"
+        },
+        {
+          "zoneId": "lanagan-towersite",
+          "name": "Lanagan Towersite"
+        },
+        {
+          "zoneId": "larry-r-gale-access",
+          "name": "Larry R. Gale Access"
+        },
+        {
+          "zoneId": "lead-mine-conservation-area",
+          "name": "Lead Mine Conservation Area"
+        },
+        {
+          "zoneId": "lesterville-access",
+          "name": "Lesterville Access"
+        },
+        {
+          "zoneId": "liberty-bend-conservation-area",
+          "name": "Liberty Bend Conservation Area"
+        },
+        {
+          "zoneId": "lichen-glade-conservation-area",
+          "name": "Lichen Glade Conservation Area"
+        },
+        {
+          "zoneId": "lick-creek-conservation-area",
+          "name": "Lick Creek Conservation Area"
+        },
+        {
+          "zoneId": "limpp-community-lake",
+          "name": "Limpp Community Lake"
+        },
+        {
+          "zoneId": "linscomb-wildlife-area",
+          "name": "Linscomb Wildlife Area"
+        },
+        {
+          "zoneId": "lipton-conservation-area",
+          "name": "Lipton Conservation Area"
+        },
+        {
+          "zoneId": "little-bean-marsh-conservation-area",
+          "name": "Little Bean Marsh Conservation Area"
+        },
+        {
+          "zoneId": "little-black-conservation-area",
+          "name": "Little Black Conservation Area"
+        },
+        {
+          "zoneId": "little-compton-lake-conservation-area",
+          "name": "Little Compton Lake Conservation Area"
+        },
+        {
+          "zoneId": "little-dixie-lake-conservation-area",
+          "name": "Little Dixie Lake Conservation Area"
+        },
+        {
+          "zoneId": "little-indian-creek-conservation-area",
+          "name": "Little Indian Creek Conservation Area"
+        },
+        {
+          "zoneId": "little-lost-creek-conservation-area",
+          "name": "Little Lost Creek Conservation Area"
+        },
+        {
+          "zoneId": "little-osage-prairie",
+          "name": "Little Osage Prairie"
+        },
+        {
+          "zoneId": "little-prairie-conservation-area",
+          "name": "Little Prairie Conservation Area"
+        },
+        {
+          "zoneId": "little-river-conservation-area",
+          "name": "Little River Conservation Area"
+        },
+        {
+          "zoneId": "little-sac-woods-conservation-area",
+          "name": "Little Sac Woods Conservation Area"
+        },
+        {
+          "zoneId": "little-tarkio-prairie",
+          "name": "Little Tarkio Prairie"
+        },
+        {
+          "zoneId": "little-whitewater-conservation-area",
+          "name": "Little Whitewater Conservation Area"
+        },
+        {
+          "zoneId": "locust-creek-conservation-area",
+          "name": "Locust Creek Conservation Area"
+        },
+        {
+          "zoneId": "logan-creek-conservation-area",
+          "name": "Logan Creek Conservation Area"
+        },
+        {
+          "zoneId": "lon-sanders-canyon-conservation-area",
+          "name": "Lon Sanders Canyon Conservation Area"
+        },
+        {
+          "zoneId": "lone-jack-lake-conservation-area",
+          "name": "Lone Jack Lake Conservation Area"
+        },
+        {
+          "zoneId": "long-branch-lake-management-lands",
+          "name": "Long Branch Lake Management Lands"
+        },
+        {
+          "zoneId": "long-ridge-conservation-area",
+          "name": "Long Ridge Conservation Area"
+        },
+        {
+          "zoneId": "lost-valley-fish-hatchery",
+          "name": "Lost Valley Fish Hatchery"
+        },
+        {
+          "zoneId": "loutre-lick-access",
+          "name": "Loutre Lick Access"
+        },
+        {
+          "zoneId": "lower-hamburg-bend-conservation-area",
+          "name": "Lower Hamburg Bend Conservation Area"
+        },
+        {
+          "zoneId": "madden-ford-access",
+          "name": "Madden Ford Access"
+        },
+        {
+          "zoneId": "magnolia-hollow-conservation-area",
+          "name": "Magnolia Hollow Conservation Area"
+        },
+        {
+          "zoneId": "maintz-wildlife-preserve",
+          "name": "Maintz Wildlife Preserve"
+        },
+        {
+          "zoneId": "malta-bend-community-lake",
+          "name": "Malta Bend Community Lake"
+        },
+        {
+          "zoneId": "manito-lake-conservation-area",
+          "name": "Manito Lake Conservation Area"
+        },
+        {
+          "zoneId": "maple-flats-access",
+          "name": "Maple Flats Access"
+        },
+        {
+          "zoneId": "maple-leaf-lake-conservation-area",
+          "name": "Maple Leaf Lake Conservation Area"
+        },
+        {
+          "zoneId": "maple-woods-natural-area",
+          "name": "Maple Woods Natural Area"
+        },
+        {
+          "zoneId": "marais-temps-clair-conservation-area",
+          "name": "Marais Temps Clair Conservation Area"
+        },
+        {
+          "zoneId": "maramec-spring-fish-hatchery",
+          "name": "Maramec Spring Fish Hatchery"
+        },
+        {
+          "zoneId": "marguerite-bray-conservation-area",
+          "name": "Marguerite Bray Conservation Area"
+        },
+        {
+          "zoneId": "marion-bottoms-conservation-area",
+          "name": "Marion Bottoms Conservation Area"
+        },
+        {
+          "zoneId": "mark-youngdahl-urban-conservation-area",
+          "name": "Mark Youngdahl Urban Conservation Area"
+        },
+        {
+          "zoneId": "marquand-access",
+          "name": "Marquand Access"
+        },
+        {
+          "zoneId": "marshall-i-diggs-conservation-area",
+          "name": "Marshall I. Diggs Conservation Area"
+        },
+        {
+          "zoneId": "marshall-junction-conservation-area",
+          "name": "Marshall Junction Conservation Area"
+        },
+        {
+          "zoneId": "mary-lawson-conservation-area",
+          "name": "Mary Lawson Conservation Area"
+        },
+        {
+          "zoneId": "mcclure-conservation-area",
+          "name": "McClure Conservation Area"
+        },
+        {
+          "zoneId": "mcgee-family-conservation-area",
+          "name": "McGee Family Conservation Area"
+        },
+        {
+          "zoneId": "mckinny-conservation-area",
+          "name": "McKinny Conservation Area"
+        },
+        {
+          "zoneId": "mcpike-access",
+          "name": "McPike Access"
+        },
+        {
+          "zoneId": "meramec-conservation-area",
+          "name": "Meramec Conservation Area"
+        },
+        {
+          "zoneId": "merrill-horse-access",
+          "name": "Merrill Horse Access"
+        },
+        {
+          "zoneId": "midvale-conservation-area",
+          "name": "Midvale Conservation Area"
+        },
+        {
+          "zoneId": "miller-community-lake",
+          "name": "Miller Community Lake"
+        },
+        {
+          "zoneId": "millstream-gardens-conservation-area",
+          "name": "Millstream Gardens Conservation Area"
+        },
+        {
+          "zoneId": "mineral-hills-conservation-area",
+          "name": "Mineral Hills Conservation Area"
+        },
+        {
+          "zoneId": "mint-spring-conservation-area",
+          "name": "Mint Spring Conservation Area"
+        },
+        {
+          "zoneId": "mo-no-i-prairie-conservation-area",
+          "name": "Mo-No-I Prairie Conservation Area"
+        },
+        {
+          "zoneId": "mockingbird-hill-access",
+          "name": "Mockingbird Hill Access"
+        },
+        {
+          "zoneId": "mon-shon-prairie-conservation-area",
+          "name": "Mon-Shon Prairie Conservation Area"
+        },
+        {
+          "zoneId": "monegaw-prairie-conservation-area",
+          "name": "Monegaw Prairie Conservation Area"
+        },
+        {
+          "zoneId": "moniteau-creek-conservation-area",
+          "name": "Moniteau Creek Conservation Area"
+        },
+        {
+          "zoneId": "monkey-mountain-conservation-area",
+          "name": "Monkey Mountain Conservation Area"
+        },
+        {
+          "zoneId": "montauk-fish-hatchery",
+          "name": "Montauk Fish Hatchery"
+        },
+        {
+          "zoneId": "montgomery-woods-conservation-area",
+          "name": "Montgomery Woods Conservation Area"
+        },
+        {
+          "zoneId": "montrose-conservation-area",
+          "name": "Montrose Conservation Area"
+        },
+        {
+          "zoneId": "moores-mill-access",
+          "name": "Moores Mill Access"
+        },
+        {
+          "zoneId": "mora-conservation-area",
+          "name": "Mora Conservation Area"
+        },
+        {
+          "zoneId": "morris-prairie-conservation-area",
+          "name": "Morris Prairie Conservation Area"
+        },
+        {
+          "zoneId": "mound-view-access",
+          "name": "Mound View Access"
+        },
+        {
+          "zoneId": "mount-vernon-prairie",
+          "name": "Mount Vernon Prairie"
+        },
+        {
+          "zoneId": "mudpuppy-conservation-area",
+          "name": "Mudpuppy Conservation Area"
+        },
+        {
+          "zoneId": "mule-shoe-conservation-area",
+          "name": "Mule Shoe Conservation Area"
+        },
+        {
+          "zoneId": "mussel-fork-conservation-area",
+          "name": "Mussel Fork Conservation Area"
+        },
+        {
+          "zoneId": "myron-and-sonya-glassberg-family-conservation-area",
+          "name": "Myron and Sonya Glassberg Family Conservation Area"
+        },
+        {
+          "zoneId": "nannie-b-floyd-memorial-conservation-area",
+          "name": "Nannie B. Floyd Memorial Conservation Area"
+        },
+        {
+          "zoneId": "neeper-conservation-area",
+          "name": "Neeper Conservation Area"
+        },
+        {
+          "zoneId": "neosho-towersite",
+          "name": "Neosho Towersite"
+        },
+        {
+          "zoneId": "niangua-conservation-area",
+          "name": "Niangua Conservation Area"
+        },
+        {
+          "zoneId": "niawathe-prairie-conservation-area",
+          "name": "Niawathe Prairie Conservation Area"
+        },
+        {
+          "zoneId": "nishnabotna-conservation-area",
+          "name": "Nishnabotna Conservation Area"
+        },
+        {
+          "zoneId": "nodaway-county-community-lake",
+          "name": "Nodaway County Community Lake"
+        },
+        {
+          "zoneId": "nodaway-valley-conservation-area",
+          "name": "Nodaway Valley Conservation Area"
+        },
+        {
+          "zoneId": "norfork-lake-management-lands",
+          "name": "Norfork Lake Management Lands"
+        },
+        {
+          "zoneId": "noser-mill-conservation-area",
+          "name": "Noser Mill Conservation Area"
+        },
+        {
+          "zoneId": "oak-ridge-conservation-area",
+          "name": "Oak Ridge Conservation Area"
+        },
+        {
+          "zoneId": "odin-access",
+          "name": "Odin Access"
+        },
+        {
+          "zoneId": "old-plantation-access",
+          "name": "Old Plantation Access"
+        },
+        {
+          "zoneId": "old-town-access",
+          "name": "Old Town Access"
+        },
+        {
+          "zoneId": "onyx-cave-conservation-area",
+          "name": "Onyx Cave Conservation Area"
+        },
+        {
+          "zoneId": "osage-fork-conservation-area",
+          "name": "Osage Fork Conservation Area"
+        },
+        {
+          "zoneId": "osage-prairie-conservation-area",
+          "name": "Osage Prairie Conservation Area"
+        },
+        {
+          "zoneId": "otter-slough-conservation-area",
+          "name": "Otter Slough Conservation Area"
+        },
+        {
+          "zoneId": "p-f-barnes-conservation-area",
+          "name": "P. F. Barnes Conservation Area"
+        },
+        {
+          "zoneId": "pa-sole-prairie-conservation-area",
+          "name": "Pa Sole Prairie Conservation Area"
+        },
+        {
+          "zoneId": "pacific-palisades-conservation-area",
+          "name": "Pacific Palisades Conservation Area"
+        },
+        {
+          "zoneId": "paint-brush-prairie-conservation-area",
+          "name": "Paint Brush Prairie Conservation Area"
+        },
+        {
+          "zoneId": "painted-rock-conservation-area",
+          "name": "Painted Rock Conservation Area"
+        },
+        {
+          "zoneId": "paris-springs-access",
+          "name": "Paris Springs Access"
+        },
+        {
+          "zoneId": "parma-woods-shooting-range-and-outdoor-education-center",
+          "name": "Parma Woods Shooting Range and Outdoor Education Center"
+        },
+        {
+          "zoneId": "patrick-bridge-access",
+          "name": "Patrick Bridge Access"
+        },
+        {
+          "zoneId": "pawhuska-prairie",
+          "name": "Pawhuska Prairie"
+        },
+        {
+          "zoneId": "pawnee-prairie-conservation-area",
+          "name": "Pawnee Prairie Conservation Area"
+        },
+        {
+          "zoneId": "pea-ridge-conservation-area",
+          "name": "Pea Ridge Conservation Area"
+        },
+        {
+          "zoneId": "peabody-conservation-area",
+          "name": "Peabody Conservation Area"
+        },
+        {
+          "zoneId": "pearl-g-and-john-j-sizemore-memorial-conservation-area",
+          "name": "Pearl G. and John J. Sizemore Memorial Conservation Area"
+        },
+        {
+          "zoneId": "peck-ranch-conservation-area",
+          "name": "Peck Ranch Conservation Area"
+        },
+        {
+          "zoneId": "pelican-island-access",
+          "name": "Pelican Island Access"
+        },
+        {
+          "zoneId": "pelican-island-natural-area",
+          "name": "Pelican Island Natural Area"
+        },
+        {
+          "zoneId": "perry-county-community-lake",
+          "name": "Perry County Community Lake"
+        },
+        {
+          "zoneId": "peter-a-eck-conservation-area",
+          "name": "Peter A. Eck Conservation Area"
+        },
+        {
+          "zoneId": "peter-and-john-bagley-woods-conservation-area",
+          "name": "Peter and John Bagley Woods Conservation Area"
+        },
+        {
+          "zoneId": "phantom-forest-conservation-area",
+          "name": "Phantom Forest Conservation Area"
+        },
+        {
+          "zoneId": "phenix-access",
+          "name": "Phenix Access"
+        },
+        {
+          "zoneId": "pickle-springs-natural-area",
+          "name": "Pickle Springs Natural Area"
+        },
+        {
+          "zoneId": "pigeon-hill-conservation-area",
+          "name": "Pigeon Hill Conservation Area"
+        },
+        {
+          "zoneId": "pikes-camp-access",
+          "name": "Pikes Camp Access"
+        },
+        {
+          "zoneId": "pilot-knob-conservation-area",
+          "name": "Pilot Knob Conservation Area"
+        },
+        {
+          "zoneId": "pin-oak-conservation-area",
+          "name": "Pin Oak Conservation Area"
+        },
+        {
+          "zoneId": "piney-river-narrows-conservation-area",
+          "name": "Piney River Narrows Conservation Area"
+        },
+        {
+          "zoneId": "platte-falls-conservation-area",
+          "name": "Platte Falls Conservation Area"
+        },
+        {
+          "zoneId": "pleasant-hope-conservation-area",
+          "name": "Pleasant Hope Conservation Area"
+        },
+        {
+          "zoneId": "plowboy-bend-conservation-area",
+          "name": "Plowboy Bend Conservation Area"
+        },
+        {
+          "zoneId": "pomme-de-terre-lake-management-lands",
+          "name": "Pomme De Terre Lake Management Lands"
+        },
+        {
+          "zoneId": "pony-express-lake-conservation-area",
+          "name": "Pony Express Lake Conservation Area"
+        },
+        {
+          "zoneId": "poosey-conservation-area",
+          "name": "Poosey Conservation Area"
+        },
+        {
+          "zoneId": "poplar-bluff-conservation-area",
+          "name": "Poplar Bluff Conservation Area"
+        },
+        {
+          "zoneId": "port-hudson-lake-conservation-area",
+          "name": "Port Hudson Lake Conservation Area"
+        },
+        {
+          "zoneId": "possum-woods-conservation-area",
+          "name": "Possum Woods Conservation Area"
+        },
+        {
+          "zoneId": "powell-towersite",
+          "name": "Powell Towersite"
+        },
+        {
+          "zoneId": "prairie-home-conservation-area",
+          "name": "Prairie Home Conservation Area"
+        },
+        {
+          "zoneId": "prairie-slough-conservation-area",
+          "name": "Prairie Slough Conservation Area"
+        },
+        {
+          "zoneId": "proctor-towersite",
+          "name": "Proctor Towersite"
+        },
+        {
+          "zoneId": "providence-prairie-conservation-area",
+          "name": "Providence Prairie Conservation Area"
+        },
+        {
+          "zoneId": "punkin-center-access",
+          "name": "Punkin Center Access"
+        },
+        {
+          "zoneId": "r-f-clement-memorial-forest-and-wildlife-area",
+          "name": "R. F. Clement Memorial Forest and Wildlife Area"
+        },
+        {
+          "zoneId": "rader-access",
+          "name": "Rader Access"
+        },
+        {
+          "zoneId": "ralph-and-martha-perry-memorial-conservation-area",
+          "name": "Ralph and Martha Perry Memorial Conservation Area"
+        },
+        {
+          "zoneId": "ranacker-conservation-area",
+          "name": "Ranacker Conservation Area"
+        },
+        {
+          "zoneId": "ray-county-community-lake",
+          "name": "Ray County Community Lake"
+        },
+        {
+          "zoneId": "rebels-cove-conservation-area",
+          "name": "Rebel's Cove Conservation Area"
+        },
+        {
+          "zoneId": "red-rock-landing-conservation-area",
+          "name": "Red Rock Landing Conservation Area"
+        },
+        {
+          "zoneId": "redhorse-access",
+          "name": "Redhorse Access"
+        },
+        {
+          "zoneId": "redman-conservation-area",
+          "name": "Redman Conservation Area"
+        },
+        {
+          "zoneId": "redwing-prairie-conservation-area",
+          "name": "Redwing Prairie Conservation Area"
+        },
+        {
+          "zoneId": "reform-conservation-area",
+          "name": "Reform Conservation Area"
+        },
+        {
+          "zoneId": "richard-massengill-conservation-area",
+          "name": "Richard Massengill Conservation Area"
+        },
+        {
+          "zoneId": "rinquelin-trail-lake-conservation-area",
+          "name": "Rinquelin Trail Lake Conservation Area"
+        },
+        {
+          "zoneId": "ripgut-prairie-natural-area",
+          "name": "Ripgut Prairie Natural Area"
+        },
+        {
+          "zoneId": "rippee-conservation-area",
+          "name": "Rippee Conservation Area"
+        },
+        {
+          "zoneId": "river-round-conservation-area",
+          "name": "River 'Round Conservation Area"
+        },
+        {
+          "zoneId": "riverbreaks-conservation-area",
+          "name": "Riverbreaks Conservation Area"
+        },
+        {
+          "zoneId": "riverside-conservation-area",
+          "name": "Riverside Conservation Area"
+        },
+        {
+          "zoneId": "roaring-river-conservation-area",
+          "name": "Roaring River Conservation Area"
+        },
+        {
+          "zoneId": "roaring-river-fish-hatchery",
+          "name": "Roaring River Fish Hatchery"
+        },
+        {
+          "zoneId": "robert-e-talbot-conservation-area",
+          "name": "Robert E. Talbot Conservation Area"
+        },
+        {
+          "zoneId": "robert-g-delaney-lake-conservation-area",
+          "name": "Robert G. Delaney Lake Conservation Area"
+        },
+        {
+          "zoneId": "robert-h-thompson-conservation-area",
+          "name": "Robert H. Thompson Conservation Area"
+        },
+        {
+          "zoneId": "robert-m-white-ii-conservation-area",
+          "name": "Robert M. White II Conservation Area"
+        },
+        {
+          "zoneId": "rock-lake-conservation-area",
+          "name": "Rock Lake Conservation Area"
+        },
+        {
+          "zoneId": "rockwoods-range",
+          "name": "Rockwoods Range"
+        },
+        {
+          "zoneId": "rockwoods-reservation",
+          "name": "Rockwoods Reservation"
+        },
+        {
+          "zoneId": "rocky-barrens-conservation-area",
+          "name": "Rocky Barrens Conservation Area"
+        },
+        {
+          "zoneId": "rocky-creek-conservation-area",
+          "name": "Rocky Creek Conservation Area"
+        },
+        {
+          "zoneId": "rocky-fork-lakes-conservation-area",
+          "name": "Rocky Fork Lakes Conservation Area"
+        },
+        {
+          "zoneId": "rocky-mount-towersite",
+          "name": "Rocky Mount Towersite"
+        },
+        {
+          "zoneId": "roger-klamberg-woods-conservation-area",
+          "name": "Roger Klamberg Woods Conservation Area"
+        },
+        {
+          "zoneId": "roger-v-and-viola-wachal-smith-conservation-area",
+          "name": "Roger V. and Viola Wachal Smith Conservation Area"
+        },
+        {
+          "zoneId": "ronald-and-maude-hartell-conservation-area",
+          "name": "Ronald and Maude Hartell Conservation Area"
+        },
+        {
+          "zoneId": "rose-pond-conservation-area",
+          "name": "Rose Pond Conservation Area"
+        },
+        {
+          "zoneId": "roubidoux-creek-conservation-area",
+          "name": "Roubidoux Creek Conservation Area"
+        },
+        {
+          "zoneId": "ruby-clark-willingham-memorial-wildlife-area",
+          "name": "Ruby Clark Willingham Memorial Wildlife Area"
+        },
+        {
+          "zoneId": "rudolf-bennitt-conservation-area",
+          "name": "Rudolf Bennitt Conservation Area"
+        },
+        {
+          "zoneId": "rush-bottoms-conservation-area",
+          "name": "Rush Bottoms Conservation Area"
+        },
+        {
+          "zoneId": "russell-b-hazel-s-and-arnold-l-vandyke-conservation-area",
+          "name": "Russell B., Hazel S. and Arnold L. VanDyke Conservation Area"
+        },
+        {
+          "zoneId": "ruth-and-paul-henning-conservation-area",
+          "name": "Ruth and Paul Henning Conservation Area"
+        },
+        {
+          "zoneId": "ryden-cave-conservation-area",
+          "name": "Ryden Cave Conservation Area"
+        },
+        {
+          "zoneId": "saeger-woods-conservation-area",
+          "name": "Saeger Woods Conservation Area"
+        },
+        {
+          "zoneId": "saint-stanislaus-conservation-area",
+          "name": "Saint Stanislaus Conservation Area"
+        },
+        {
+          "zoneId": "saline-valley-conservation-area",
+          "name": "Saline Valley Conservation Area"
+        },
+        {
+          "zoneId": "sand-pond-conservation-area",
+          "name": "Sand Pond Conservation Area"
+        },
+        {
+          "zoneId": "sand-prairie-conservation-area",
+          "name": "Sand Prairie Conservation Area"
+        },
+        {
+          "zoneId": "sandy-island-conservation-area",
+          "name": "Sandy Island Conservation Area"
+        },
+        {
+          "zoneId": "sank-conservation-area",
+          "name": "Sank Conservation Area"
+        },
+        {
+          "zoneId": "schell-osage-conservation-area",
+          "name": "Schell-Osage Conservation Area"
+        },
+        {
+          "zoneId": "scrivner-road-conservation-area",
+          "name": "Scrivner Road Conservation Area"
+        },
+        {
+          "zoneId": "sears-community-lake",
+          "name": "Sears Community Lake"
+        },
+        {
+          "zoneId": "sentinel-conservation-area",
+          "name": "Sentinel Conservation Area"
+        },
+        {
+          "zoneId": "settles-ford-conservation-area",
+          "name": "Settle's Ford Conservation Area"
+        },
+        {
+          "zoneId": "seven-island-conservation-area",
+          "name": "Seven Island Conservation Area"
+        },
+        {
+          "zoneId": "seventy-six-conservation-area",
+          "name": "Seventy-Six Conservation Area"
+        },
+        {
+          "zoneId": "shannon-ranch-conservation-area",
+          "name": "Shannon Ranch Conservation Area"
+        },
+        {
+          "zoneId": "shawnee-mac-lakes-conservation-area",
+          "name": "Shawnee Mac Lakes Conservation Area"
+        },
+        {
+          "zoneId": "shawnee-trail-conservation-area",
+          "name": "Shawnee Trail Conservation Area"
+        },
+        {
+          "zoneId": "shepherd-of-the-hills-fish-hatchery",
+          "name": "Shepherd of the Hills Fish Hatchery"
+        },
+        {
+          "zoneId": "shoemaker-conservation-area",
+          "name": "Shoemaker Conservation Area"
+        },
+        {
+          "zoneId": "short-bend-access",
+          "name": "Short Bend Access"
+        },
+        {
+          "zoneId": "sims-valley-community-lake",
+          "name": "Sims Valley Community Lake"
+        },
+        {
+          "zoneId": "sky-prairie-conservation-area",
+          "name": "Sky Prairie Conservation Area"
+        },
+        {
+          "zoneId": "smoky-waters-conservation-area",
+          "name": "Smoky Waters Conservation Area"
+        },
+        {
+          "zoneId": "sni-a-bar-conservation-area",
+          "name": "Sni-A-Bar Conservation Area"
+        },
+        {
+          "zoneId": "sons-creek-conservation-area",
+          "name": "Sons Creek Conservation Area"
+        },
+        {
+          "zoneId": "soulard-access",
+          "name": "Soulard Access"
+        },
+        {
+          "zoneId": "sowards-ford-access",
+          "name": "Sowards Ford Access"
+        },
+        {
+          "zoneId": "spring-creek-gap-conservation-area",
+          "name": "Spring Creek Gap Conservation Area"
+        },
+        {
+          "zoneId": "star-school-hill-prairie-conservation-area",
+          "name": "Star School Hill Prairie Conservation Area"
+        },
+        {
+          "zoneId": "stephen-c-bradford-unit-of-black-island-conservation-area",
+          "name": "Stephen C. Bradford Unit of Black Island Conservation Area"
+        },
+        {
+          "zoneId": "stephen-j-sun-conservation-area",
+          "name": "Stephen J. Sun Conservation Area"
+        },
+        {
+          "zoneId": "sterling-price-community-lake",
+          "name": "Sterling Price Community Lake"
+        },
+        {
+          "zoneId": "stockton-lake-management-lands",
+          "name": "Stockton Lake Management Lands"
+        },
+        {
+          "zoneId": "stony-point-prairie-conservation-area",
+          "name": "Stony Point Prairie Conservation Area"
+        },
+        {
+          "zoneId": "stringtown-bridge-access",
+          "name": "Stringtown Bridge Access"
+        },
+        {
+          "zoneId": "stubblefield-access",
+          "name": "Stubblefield Access"
+        },
+        {
+          "zoneId": "sugar-creek-conservation-area",
+          "name": "Sugar Creek Conservation Area"
+        },
+        {
+          "zoneId": "sunbridge-hills-conservation-area",
+          "name": "Sunbridge Hills Conservation Area"
+        },
+        {
+          "zoneId": "sunklands-conservation-area",
+          "name": "Sunklands Conservation Area"
+        },
+        {
+          "zoneId": "sunnyside-school-access",
+          "name": "Sunnyside School Access"
+        },
+        {
+          "zoneId": "sweetgum-access",
+          "name": "Sweetgum Access"
+        },
+        {
+          "zoneId": "swift-ditch-access",
+          "name": "Swift Ditch Access"
+        },
+        {
+          "zoneId": "taberville-prairie-conservation-area",
+          "name": "Taberville Prairie Conservation Area"
+        },
+        {
+          "zoneId": "tarkio-prairie-conservation-area",
+          "name": "Tarkio Prairie Conservation Area"
+        },
+        {
+          "zoneId": "tate-island-conservation-area",
+          "name": "Tate Island Conservation Area"
+        },
+        {
+          "zoneId": "ted-shanks-conservation-area",
+          "name": "Ted Shanks Conservation Area"
+        },
+        {
+          "zoneId": "ten-mile-pond-conservation-area",
+          "name": "Ten Mile Pond Conservation Area"
+        },
+        {
+          "zoneId": "teszars-woods-conservation-area",
+          "name": "Teszars Woods Conservation Area"
+        },
+        {
+          "zoneId": "the-eva-n-davis-memorial-conservation-area",
+          "name": "The Eva N. Davis Memorial Conservation Area"
+        },
+        {
+          "zoneId": "the-lester-r-davis-memorial-forest",
+          "name": "The Lester R. Davis Memorial Forest"
+        },
+        {
+          "zoneId": "the-lewis-family-dean-anna-mae-and-david-d-lewis-memorial-conservation-area",
+          "name": "The Lewis Family, Dean, Anna Mae and David D. Lewis Memorial Conservation Area"
+        },
+        {
+          "zoneId": "the-wayne-helton-memorial-wildlife-area",
+          "name": "The Wayne Helton Memorial Wildlife Area"
+        },
+        {
+          "zoneId": "thirtyfour-corner-blue-hole",
+          "name": "Thirtyfour Corner Blue Hole"
+        },
+        {
+          "zoneId": "thomas-hill-reservoir-conservation-area",
+          "name": "Thomas Hill Reservoir Conservation Area"
+        },
+        {
+          "zoneId": "thompson-ford-access",
+          "name": "Thompson Ford Access"
+        },
+        {
+          "zoneId": "three-creeks-conservation-area",
+          "name": "Three Creeks Conservation Area"
+        },
+        {
+          "zoneId": "timber-knob-towersite",
+          "name": "Timber Knob Towersite"
+        },
+        {
+          "zoneId": "tingler-prairie-conservation-area",
+          "name": "Tingler Prairie Conservation Area"
+        },
+        {
+          "zoneId": "tipton-ford-access",
+          "name": "Tipton Ford Access"
+        },
+        {
+          "zoneId": "tolona-access",
+          "name": "Tolona Access"
+        },
+        {
+          "zoneId": "toronto-springs-conservation-area",
+          "name": "Toronto Springs Conservation Area"
+        },
+        {
+          "zoneId": "tower-rock-natural-area",
+          "name": "Tower Rock Natural Area"
+        },
+        {
+          "zoneId": "treaty-line-prairie-conservation-area",
+          "name": "Treaty Line Prairie Conservation Area"
+        },
+        {
+          "zoneId": "tri-city-community-lake",
+          "name": "Tri-City Community Lake"
+        },
+        {
+          "zoneId": "truman-reservoir-management-lands-bethlehem",
+          "name": "Truman Reservoir Management Lands (Bethlehem)"
+        },
+        {
+          "zoneId": "truman-reservoir-management-lands-brownington",
+          "name": "Truman Reservoir Management Lands (Brownington)"
+        },
+        {
+          "zoneId": "truman-reservoir-management-lands-brush-creek",
+          "name": "Truman Reservoir Management Lands (Brush Creek)"
+        },
+        {
+          "zoneId": "truman-reservoir-management-lands-cedar-creek",
+          "name": "Truman Reservoir Management Lands (Cedar Creek)"
+        },
+        {
+          "zoneId": "truman-reservoir-management-lands-cross-timbers",
+          "name": "Truman Reservoir Management Lands (Cross Timbers)"
+        },
+        {
+          "zoneId": "truman-reservoir-management-lands-deepwater-creek",
+          "name": "Truman Reservoir Management Lands (Deepwater Creek)"
+        },
+        {
+          "zoneId": "truman-reservoir-management-lands-gallinipper-creek",
+          "name": "Truman Reservoir Management Lands (Gallinipper Creek)"
+        },
+        {
+          "zoneId": "truman-reservoir-management-lands-gouge-eye",
+          "name": "Truman Reservoir Management Lands (Gouge Eye)"
+        },
+        {
+          "zoneId": "truman-reservoir-management-lands-grand-river-bottoms",
+          "name": "Truman Reservoir Management Lands (Grand River Bottoms)"
+        },
+        {
+          "zoneId": "truman-reservoir-management-lands-leesville",
+          "name": "Truman Reservoir Management Lands (Leesville)"
+        },
+        {
+          "zoneId": "truman-reservoir-management-lands-little-pomme-de-terre",
+          "name": "Truman Reservoir Management Lands (Little Pomme de Terre)"
+        },
+        {
+          "zoneId": "truman-reservoir-management-lands-little-tebo-creek",
+          "name": "Truman Reservoir Management Lands (Little Tebo Creek)"
+        },
+        {
+          "zoneId": "truman-reservoir-management-lands-sac-osage",
+          "name": "Truman Reservoir Management Lands (Sac-Osage)"
+        },
+        {
+          "zoneId": "truman-reservoir-management-lands-salt-creek",
+          "name": "Truman Reservoir Management Lands (Salt Creek)"
+        },
+        {
+          "zoneId": "truman-reservoir-management-lands-upper-tebo-creek",
+          "name": "Truman Reservoir Management Lands (Upper Tebo Creek)"
+        },
+        {
+          "zoneId": "truman-reservoir-management-lands-valhalla",
+          "name": "Truman Reservoir Management Lands (Valhalla)"
+        },
+        {
+          "zoneId": "truman-reservoir-management-lands-weaubleau-creek",
+          "name": "Truman Reservoir Management Lands (Weaubleau Creek)"
+        },
+        {
+          "zoneId": "turkey-creek-conservation-area",
+          "name": "Turkey Creek Conservation Area"
+        },
+        {
+          "zoneId": "twenty-five-mile-prairie-conservation-area",
+          "name": "Twenty-Five Mile Prairie Conservation Area"
+        },
+        {
+          "zoneId": "twin-borrow-pits-conservation-area",
+          "name": "Twin Borrow Pits Conservation Area"
+        },
+        {
+          "zoneId": "tywappity-community-lake",
+          "name": "Tywappity Community Lake"
+        },
+        {
+          "zoneId": "tywappity-towersite",
+          "name": "Tywappity Towersite"
+        },
+        {
+          "zoneId": "union-ridge-conservation-area",
+          "name": "Union Ridge Conservation Area"
+        },
+        {
+          "zoneId": "university-forest-conservation-area",
+          "name": "University Forest Conservation Area"
+        },
+        {
+          "zoneId": "upper-mississippi-conservation-area",
+          "name": "Upper Mississippi Conservation Area"
+        },
+        {
+          "zoneId": "urich-conservation-area",
+          "name": "Urich Conservation Area"
+        },
+        {
+          "zoneId": "valley-view-glades-natural-area",
+          "name": "Valley View Glades Natural Area"
+        },
+        {
+          "zoneId": "vandalia-community-lake",
+          "name": "Vandalia Community Lake"
+        },
+        {
+          "zoneId": "vera-cruz-access",
+          "name": "Vera Cruz Access"
+        },
+        {
+          "zoneId": "victoria-glades-conservation-area",
+          "name": "Victoria Glades Conservation Area"
+        },
+        {
+          "zoneId": "vonaventure-memorial-forest-and-wildlife-area",
+          "name": "Vonaventure Memorial Forest and Wildlife Area"
+        },
+        {
+          "zoneId": "w-l-schifferdecker-memorial-conservation-area",
+          "name": "W. L. Schifferdecker Memorial Conservation Area"
+        },
+        {
+          "zoneId": "w-r-kearn-memorial-conservation-area",
+          "name": "W. R. Kearn Memorial Conservation Area"
+        },
+        {
+          "zoneId": "wade-and-june-shelton-memorial-conservation-area",
+          "name": "Wade and June Shelton Memorial Conservation Area"
+        },
+        {
+          "zoneId": "wah-sha-she-prairie",
+          "name": "Wah-Sha-She Prairie"
+        },
+        {
+          "zoneId": "wahkon-tah-prairie",
+          "name": "Wah'Kon-Tah Prairie"
+        },
+        {
+          "zoneId": "walter-woods-conservation-area",
+          "name": "Walter Woods Conservation Area"
+        },
+        {
+          "zoneId": "wappapello-lake-management-lands",
+          "name": "Wappapello Lake Management Lands"
+        },
+        {
+          "zoneId": "warbler-woods-conservation-area",
+          "name": "Warbler Woods Conservation Area"
+        },
+        {
+          "zoneId": "warm-fork-conservation-area",
+          "name": "Warm Fork Conservation Area"
+        },
+        {
+          "zoneId": "weldon-spring-conservation-area",
+          "name": "Weldon Spring Conservation Area"
+        },
+        {
+          "zoneId": "wellsville-lake-conservation-area",
+          "name": "Wellsville Lake Conservation Area"
+        },
+        {
+          "zoneId": "whetstone-creek-conservation-area",
+          "name": "Whetstone Creek Conservation Area"
+        },
+        {
+          "zoneId": "white-alloe-creek-conservation-area",
+          "name": "White Alloe Creek Conservation Area"
+        },
+        {
+          "zoneId": "white-oak-bend-access",
+          "name": "White Oak Bend Access"
+        },
+        {
+          "zoneId": "white-ranch-conservation-area",
+          "name": "White Ranch Conservation Area"
+        },
+        {
+          "zoneId": "white-river-trace-conservation-area",
+          "name": "White River Trace Conservation Area"
+        },
+        {
+          "zoneId": "wigwam-school-access",
+          "name": "Wigwam School Access"
+        },
+        {
+          "zoneId": "wilbur-allen-memorial-conservation-area",
+          "name": "Wilbur Allen Memorial Conservation Area"
+        },
+        {
+          "zoneId": "wildcat-glade-natural-area",
+          "name": "Wildcat Glade Natural Area"
+        },
+        {
+          "zoneId": "wilfrid-v-and-anna-c-kneib-memorial-conservation-area",
+          "name": "Wilfrid V. and Anna C. Kneib Memorial Conservation Area"
+        },
+        {
+          "zoneId": "wilhelmina-conservation-area",
+          "name": "Wilhelmina Conservation Area"
+        },
+        {
+          "zoneId": "william-e-crawford-conservation-area",
+          "name": "William E. Crawford Conservation Area"
+        },
+        {
+          "zoneId": "william-g-and-erma-parke-white-memorial-wildlife-area",
+          "name": "William G. and Erma Parke White Memorial Wildlife Area"
+        },
+        {
+          "zoneId": "william-lowe-conservation-area",
+          "name": "William Lowe Conservation Area"
+        },
+        {
+          "zoneId": "william-r-logan-conservation-area",
+          "name": "William R. Logan Conservation Area"
+        },
+        {
+          "zoneId": "wilson-camp-access",
+          "name": "Wilson Camp Access"
+        },
+        {
+          "zoneId": "windy-bar-island-conservation-area",
+          "name": "Windy Bar Island Conservation Area"
+        },
+        {
+          "zoneId": "wire-road-conservation-area",
+          "name": "Wire Road Conservation Area"
+        },
+        {
+          "zoneId": "wolf-bayou-unit-of-black-island-conservation-area",
+          "name": "Wolf Bayou Unit of Black Island Conservation Area"
+        },
+        {
+          "zoneId": "wolf-creek-bend-conservation-area",
+          "name": "Wolf Creek Bend Conservation Area"
+        },
+        {
+          "zoneId": "woodlawn-access",
+          "name": "Woodlawn Access"
+        },
+        {
+          "zoneId": "woodson-k-woods-memorial-conservation-area",
+          "name": "Woodson K. Woods Memorial Conservation Area"
+        },
+        {
+          "zoneId": "worth-county-community-lake",
+          "name": "Worth County Community Lake"
+        },
+        {
+          "zoneId": "worthwine-island-conservation-area",
+          "name": "Worthwine Island Conservation Area"
+        },
+        {
+          "zoneId": "wyaconda-crossing-conservation-area",
+          "name": "Wyaconda Crossing Conservation Area"
+        },
+        {
+          "zoneId": "yellow-creek-conservation-area",
+          "name": "Yellow Creek Conservation Area"
+        },
+        {
+          "zoneId": "yokum-school-conservation-area",
+          "name": "Yokum School Conservation Area"
+        },
+        {
+          "zoneId": "young-conservation-area",
+          "name": "Young Conservation Area"
+        }
+      ]
+    },
+    {
+      "layer": "national-forests",
+      "nameZh": "国家森林（Mark Twain National Forest 的联邦土地，不含林内私有地）",
+      "file": "national-forests.geojson",
+      "source": {
+        "label": "USGS, Protected Areas Database of the United States (PAD-US) 4.1, \"PAD-US Manager Name\" (fee land managed by the U.S. Forest Service in Missouri: \"Mark Twain National Forest\" and three purchase units)",
+        "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"PAD-US Manager Name\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=d1c464bac63d44bc88a4a059dc69d259",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "mark-twain-national-forest",
+          "name": "Mark Twain National Forest"
+        }
+      ]
+    },
+    {
+      "layer": "refuges",
+      "nameZh": "国家野生动物保护区的可狩猎单元（Big Muddy、Clarence Cannon、Great River、Loess Bluffs、Middle Mississippi River、Mingo、Swan Lake、Two Rivers）",
+      "file": "refuges.geojson",
+      "source": {
+        "label": "U.S. Fish and Wildlife Service, \"FWS National Hunt Units 2026-2027\" (FWS_NWRS_HQ_PublicHuntUnits_view; hunt units in Missouri, field Huntable \"Yes\" or \"Special Regulations Apply\")",
+        "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"FWS National Hunt Units 2026-2027\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=efe1c85829524b8895412b7faf17e90e",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "big-muddy-nwr",
+          "name": "Big Muddy NFWR"
+        },
+        {
+          "zoneId": "clarence-cannon-nwr-riverside",
+          "name": "Clarence Cannon NWR – Riverside Unit"
+        },
+        {
+          "zoneId": "clarence-cannon-nwr-west",
+          "name": "Clarence Cannon NWR – West Unit"
+        },
+        {
+          "zoneId": "great-river-nwr-cherry-box",
+          "name": "Great River NWR – Cherry Box"
+        },
+        {
+          "zoneId": "great-river-nwr-fox-island",
+          "name": "Great River NWR – Fox Island"
+        },
+        {
+          "zoneId": "great-river-nwr-slim-island",
+          "name": "Great River NWR – Slim Island"
+        },
+        {
+          "zoneId": "loess-bluffs-nwr",
+          "name": "Loess Bluffs NWR"
+        },
+        {
+          "zoneId": "middle-mississippi-river-nwr-crains-island",
+          "name": "Middle Mississippi River NWR – Crains Island (Missouri part)"
+        },
+        {
+          "zoneId": "middle-mississippi-river-nwr-harlow-island",
+          "name": "Middle Mississippi River NWR – Harlow Island"
+        },
+        {
+          "zoneId": "middle-mississippi-river-nwr-wilkinson-island",
+          "name": "Middle Mississippi River NWR – Wilkinson Island (Missouri part)"
+        },
+        {
+          "zoneId": "mingo-nwr-disabled",
+          "name": "Mingo NWR – Disabled"
+        },
+        {
+          "zoneId": "mingo-nwr-expanded",
+          "name": "Mingo NWR – Expanded"
+        },
+        {
+          "zoneId": "mingo-nwr-general",
+          "name": "Mingo NWR – General"
+        },
+        {
+          "zoneId": "mingo-nwr-pool-7",
+          "name": "Mingo NWR – Pool 7"
+        },
+        {
+          "zoneId": "mingo-nwr-pool-8",
+          "name": "Mingo NWR – Pool 8"
+        },
+        {
+          "zoneId": "mingo-nwr-special-permit",
+          "name": "Mingo NWR – Special Permit"
+        },
+        {
+          "zoneId": "swan-lake-nwr-bates",
+          "name": "Swan Lake NWR – Bates"
+        },
+        {
+          "zoneId": "swan-lake-nwr-main-refuge",
+          "name": "Swan Lake NWR – Main Refuge"
+        },
+        {
+          "zoneId": "swan-lake-nwr-north-entrance",
+          "name": "Swan Lake NWR – North Entrance"
+        },
+        {
+          "zoneId": "swan-lake-nwr-perimeter",
+          "name": "Swan Lake NWR – Perimeter"
+        },
+        {
+          "zoneId": "swan-lake-nwr-truman-reservoir",
+          "name": "Swan Lake NWR – Truman Reservoir"
+        },
+        {
+          "zoneId": "swan-lake-nwr-yellow-creek-bottom",
+          "name": "Swan Lake NWR – Yellow Creek Bottom"
+        },
+        {
+          "zoneId": "swan-lake-nwr-yellow-creek-triangle",
+          "name": "Swan Lake NWR – Yellow Creek Triangle"
+        },
+        {
+          "zoneId": "two-rivers-nwr-portage-island",
+          "name": "Two Rivers NWR – Portage Island"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "conservation-areas",
+      "nameZh": "没画的 MDC 土地：自然中心和保护教育中心、不到 40 英亩的钓鱼通道、办公点、塔址和射击场、合作方的湖泊和公园、州规点名但 MSDIS 图层里没有的 10 处，以及保护区里的禁猎区和水禽避难区",
+      "source": {
+        "label": "Missouri Department of Conservation (MDC) lands as published by the Missouri Spatial Data Information Service (MSDIS), ArcGIS Online \"MO_Missouri_Department_of_Conservation_Lands\" (January 2026 update; conservation areas, wildlife areas, state forests, natural areas, prairies, community lakes, reservoir management lands and other department areas; nature and education centers, accesses / offices / tower sites / ranges under 40 acres and partner lakes and parks left out)",
+        "url": "https://services2.arcgis.com/kNS2ppBA4rwAQQZy/arcgis/rest/services/MO_Missouri_Department_of_Conservation_Lands/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"MO_Missouri_Department_of_Conservation_Lands\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=8ddaebc2bf09467c82c75d574751f19b",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Code of State Regulations, 3 CSR 10-11 Wildlife Code: Wildlife Management Areas (rules for department areas, named one by one)",
+          "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-11.pdf",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features of the MSDIS layer: nature centers and conservation education centers (3 CSR 10-11.180(3): hunting prohibited on \"outdoor education sites, conservation education center sites, nature center sites\", except deer, elk and turkey hunting as 3 CSR 10-11.181 / .182 / .190 authorize) — 10 records, 986 acres; public fishing accesses, office sites, tower sites and shooting ranges under 40 acres (3 CSR 10-11.180(3): hunting prohibited on these \"that are less than forty (40) acres in size\", except deer, elk and turkey hunting as 3 CSR 10-11.181 / .182 / .190 authorize) — 229 records, 2,429 acres; lakes, ponds and parks of partners: cities, counties, the University of Missouri, the U.S. Army Corps of Engineers and others (MDC records named \"<lake> (<partner>)\" or \"<partner> (<lake>)\", city lakes, city and riverfront parks) — 204 records, 10,834 acres. The Code's exception (\"except for deer, elk, and turkey hunting as authorized in 3 CSR 10-11.181 ... .182 ... .190\") points to MDC's booklets, which are not available here; two such sites the Code names in its hunting lists are drawn (branch-towersite, parma-woods-shooting-range-and-outdoor-education-center)."
+        },
+        {
+          "zoneId": "dripping-springs-natural-area",
+          "reason": "\"Dripping Springs Natural Area\" (3 CSR 10-11.180): no record of that name in the MSDIS layer (January 2026) — it may be new, renamed or part of another area; no allowed source places it → leave zoneIds off."
+        },
+        {
+          "zoneId": "charles-w-green-conservation-area",
+          "reason": "\"Green (Charles W.) Conservation Area\" (3 CSR 10-11.180, .200): no record of that name in the MSDIS layer (January 2026) — it may be new, renamed or part of another area; no allowed source places it → leave zoneIds off."
+        },
+        {
+          "zoneId": "juden-creek-conservation-area",
+          "reason": "\"Juden Creek Conservation Area\" (3 CSR 10-11.180): no record of that name in the MSDIS layer (January 2026) — it may be new, renamed or part of another area; no allowed source places it → leave zoneIds off."
+        },
+        {
+          "zoneId": "labarque-creek-conservation-area",
+          "reason": "\"LaBarque Creek Conservation Area\" (3 CSR 10-11.180): no record of that name in the MSDIS layer (January 2026) — it may be new, renamed or part of another area; no allowed source places it → leave zoneIds off."
+        },
+        {
+          "zoneId": "lily-pond-natural-area",
+          "reason": "\"Lily Pond Natural Area\" (3 CSR 10-11.180): no record of that name in the MSDIS layer (January 2026) — it may be new, renamed or part of another area; no allowed source places it → leave zoneIds off."
+        },
+        {
+          "zoneId": "prairie-fork-conservation-area",
+          "reason": "\"Prairie Fork Conservation Area\" (3 CSR 10-11.120, .125, .135, .180, .200): no record of that name in the MSDIS layer (January 2026) — it may be new, renamed or part of another area; no allowed source places it → leave zoneIds off."
+        },
+        {
+          "zoneId": "rocheport-cave-conservation-area",
+          "reason": "\"Rocheport Cave Conservation Area\" (3 CSR 10-11.180): no record of that name in the MSDIS layer (January 2026) — it may be new, renamed or part of another area; no allowed source places it → leave zoneIds off."
+        },
+        {
+          "zoneId": "rush-creek-conservation-area",
+          "reason": "\"Rush Creek Conservation Area\" (3 CSR 10-11.115, .180): no record of that name in the MSDIS layer (January 2026) — it may be new, renamed or part of another area; no allowed source places it → leave zoneIds off."
+        },
+        {
+          "zoneId": "walnut-woods-conservation-area",
+          "reason": "\"Walnut Woods Conservation Area\" (3 CSR 10-11.125, .180): no record of that name in the MSDIS layer (January 2026) — it may be new, renamed or part of another area; no allowed source places it → leave zoneIds off."
+        },
+        {
+          "zoneId": "wild-cherry-ridge-conservation-area",
+          "reason": "\"Wild Cherry Ridge Conservation Area\" (3 CSR 10-11.115, .180): no record of that name in the MSDIS layer (January 2026) — it may be new, renamed or part of another area; no allowed source places it → leave zoneIds off."
+        },
+        {
+          "zoneId": "refuge-and-closed-portions",
+          "reason": "refuges, wildlife sanctuaries, waterfowl refuges and other closed or restricted portions inside department areas (3 CSR 10-11.180(2): \"Hunting may be further restricted on designated portions of department areas which include, but are not limited to, refuges, wildlife sanctuaries, shooting ranges ...\"; .186 waterfowl): they are on MDC's area maps and signs; the only MDC layer with area features (\"Conservation Area Boundaries - Areas & Features\") forbids redistribution. The drawn polygon is the whole area."
+        }
+      ]
+    },
+    {
+      "layer": "refuges",
+      "nameZh": "USFWS 标为不开放狩猎的保护区单元（Mingo、Loess Bluffs、Middle Mississippi River、Swan Lake 的关闭单元，Pilot Knob、Ozark Cavefish、Neosho 国家鱼类孵化场等）",
+      "source": {
+        "label": "U.S. Fish and Wildlife Service, \"FWS National Hunt Units 2026-2027\" (FWS_NWRS_HQ_PublicHuntUnits_view; hunt units in Missouri, field Huntable \"Yes\" or \"Special Regulations Apply\")",
+        "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"FWS National Hunt Units 2026-2027\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=efe1c85829524b8895412b7faf17e90e",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: USFWS units in Missouri not open to hunting: Loess Bluffs National Wildlife Refuge: Closed to Hunting (No, 536 acres); Middle Mississippi River National Wildlife Refuge: Closed Unit (No, 179 acres); Mingo National Wildlife Refuge: Closed (No, 5304 acres); Neosho National Fish Hatchery: Station (No, 256 acres); Ozark Cavefish National Wildlife Refuge: Station (No, 41 acres); Pilot Knob National Wildlife Refuge: Station (No, 96 acres); Swan Lake National Wildlife Refuge: Closed (No, 37 acres)."
+        }
+      ]
+    },
+    {
+      "layer": "mrap",
+      "nameZh": "MDC 的 MRAP 私有地（开放给公众打猎、钓鱼的登记私有地，每年变化）",
+      "source": {
+        "label": "ArcGIS Online item \"Missouri Outdoor Recreational Access Program\" (metadata, licence and use terms)",
+        "url": "https://www.arcgis.com/home/item.html?id=171cd3d256a84a9d8e1f7950a7efb3b6",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "MDC's Missouri Outdoor Recreational Access Program (private land enrolled for public access; ArcGIS Online web map \"Missouri Outdoor Recreational Access Program\", licence below): enrolled tracts change from year to year and are not among the layers asked for; the web map's data layer was not fetched."
+        }
+      ]
+    },
+    {
+      "layer": "cwd",
+      "nameZh": "CWD 指定县（3 CSR 10-4.200 按县，县名单在 MDC 秋季鹿和火鸡手册里；请用县界图层）",
+      "source": {
+        "label": "Code of State Regulations, 3 CSR 10-4.200 Chronic Wasting Disease (\"Designated counties are those within ten (10) miles of a confirmed Chronic Wasting Disease-positive test result\"; the county list is in MDC's Fall Deer & Turkey booklet)",
+        "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-4.pdf",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "CWD: 3 CSR 10-4.200 works by \"designated counties\" (\"Designated counties are those within ten (10) miles of a confirmed Chronic Wasting Disease-positive test result for any cervid. See the current Fall Deer & Turkey Hunting Regulations and Information booklet ... for designated counties\") → use counties with the county list from the booklet / mo-data. MDC's \"CWD Core Areas_Hub\" web map was not used."
+        }
+      ]
+    },
+    {
+      "layer": "elk-zone",
+      "nameZh": "马鹿区（Carter、Reynolds、Shannon 三县；请用县界图层）",
+      "source": {
+        "label": "Code of State Regulations, 3 CSR 10-7.705 Elk: Hunting Season (\"within Carter, Shannon, and Reynolds counties\") and 3 CSR 10-7.715 Elk: Regulations for Department Areas",
+        "url": "https://www.sos.mo.gov/CMSImages/AdRules/csr/current/3csr/3c10-7.pdf",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "elk: 3 CSR 10-7.705 \"within Carter, Shannon, and Reynolds counties\" → use counties [\"carter\", \"reynolds\", \"shannon\"]; elk on department areas: 3 CSR 10-11.190 (\"department areas located within Carter, Reynolds, and Shannon counties\")."
+        }
+      ]
+    }
+  ]
+}
