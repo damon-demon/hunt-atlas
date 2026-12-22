@@ -1,0 +1,517 @@
+{
+  "mapNoteZh": "亚利桑那州共 4 个地图层，没有从 PDF 地图或图片描图。边界数据来源：美国人口普查局 TIGER/Line 2025 县界（15 个县）；美国地质调查局（USGS）PAD-US 4.1 里美国林务局管理的 6 个国家森林（Apache-Sitgreaves、Coconino、Coronado、Kaibab、Prescott、Tonto）和美国土地管理局（BLM）在亚利桑那州管理的联邦土地（按 8 个 BLM 办公区 Field Office 分），都只画联邦土地，林内和区内的私有地、州有地是空洞；美国鱼类及野生动物管理局（USFWS）2026—2027 年狩猎单元图层里亚利桑那州 9 个国家野生动物保护区的 24 个可打猎单元（Havasu、Imperial 只画亚利桑那一侧；保护区里不开放狩猎的部分不画；Kofa 的 45A/45B/45C 和 Cabeza Prieta 的 46A/46B 单元名称与狩猎管理单元编号对应）。没有画狩猎管理单元（GMU）：亚利桑那州狩猎和渔业局（Arizona Game and Fish Department，AZGFD）在 ArcGIS Online 上的 GMU 图层受它的《地理数据和 GIS 服务使用条款》约束——条款说 GMU 边界是该局的专有数据，不提供可下载的原始数据，不允许批量下载、转存或再发布——所以本站没有使用 AZGFD 的任何图层；AZGFD 的网站也不允许本站爬虫访问。GMU 的法定边界文字见 Ariz. Admin. Code R12-4-108（共 76 个单元）。水禽（鸭、雁）的 North Zone 和 South Zone 按 GMU 划分（USFWS MGBHM-2026-01），所以也没有画。也没有画：AZGFD 野生动物区（Wildlife Areas）和 AZGFD 土地、州信托土地（State Trust Land）、印第安保留地（R12-4-108：保留地不归亚利桑那州狩猎和渔业委员会和 AZGFD 管辖）、国家公园管理局土地、军事用地。公共土地之间可能重叠。各边界只供规划参考，现场以标示为准；USGS 说明 PAD-US 不保证适用于其他用途；USFWS 说明狩猎单元图层只供参考，不是法律测量，打猎前要查当年的联邦和州规定以及保护区自己的规定。数据来源：U.S. Census Bureau、USGS PAD-US、USFWS。为了加载快做了简化：只删减多余的点，相邻县共用的边界简化后仍重合，边界最多偏离约 16 米；很小的岛和地块会被省略。",
+  "center": [
+    34.2,
+    -111.7
+  ],
+  "zoom": 6,
+  "layers": [
+    {
+      "layer": "counties",
+      "nameZh": "县界（15 个县）",
+      "file": "counties.geojson",
+      "source": {
+        "label": "U.S. Census Bureau, TIGER/Line 2025 counties (tl_2025_us_county; Arizona, STATEFP 04)",
+        "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUNTY/tl_2025_us_county.zip",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "zones": [
+        {
+          "zoneId": "apache",
+          "name": "Apache County"
+        },
+        {
+          "zoneId": "cochise",
+          "name": "Cochise County"
+        },
+        {
+          "zoneId": "coconino",
+          "name": "Coconino County"
+        },
+        {
+          "zoneId": "gila",
+          "name": "Gila County"
+        },
+        {
+          "zoneId": "graham",
+          "name": "Graham County"
+        },
+        {
+          "zoneId": "greenlee",
+          "name": "Greenlee County"
+        },
+        {
+          "zoneId": "la-paz",
+          "name": "La Paz County"
+        },
+        {
+          "zoneId": "maricopa",
+          "name": "Maricopa County"
+        },
+        {
+          "zoneId": "mohave",
+          "name": "Mohave County"
+        },
+        {
+          "zoneId": "navajo",
+          "name": "Navajo County"
+        },
+        {
+          "zoneId": "pima",
+          "name": "Pima County"
+        },
+        {
+          "zoneId": "pinal",
+          "name": "Pinal County"
+        },
+        {
+          "zoneId": "santa-cruz",
+          "name": "Santa Cruz County"
+        },
+        {
+          "zoneId": "yavapai",
+          "name": "Yavapai County"
+        },
+        {
+          "zoneId": "yuma",
+          "name": "Yuma County"
+        }
+      ]
+    },
+    {
+      "layer": "national-forests",
+      "nameZh": "国家森林（6 个，只画林务局管理的联邦土地，不含林内私有地和州有地）",
+      "file": "national-forests.geojson",
+      "source": {
+        "label": "USGS, Protected Areas Database of the United States (PAD-US) 4.1, \"PAD-US Manager Name\" (fee land managed by the U.S. Forest Service in Arizona, by national forest; PAD-US source: USFS surface ownership, 2024)",
+        "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"PAD-US Manager Name\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=d1c464bac63d44bc88a4a059dc69d259",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "apache-sitgreaves-national-forests",
+          "name": "Apache-Sitgreaves National Forests"
+        },
+        {
+          "zoneId": "coconino-national-forest",
+          "name": "Coconino National Forest"
+        },
+        {
+          "zoneId": "coronado-national-forest",
+          "name": "Coronado National Forest"
+        },
+        {
+          "zoneId": "kaibab-national-forest",
+          "name": "Kaibab National Forest"
+        },
+        {
+          "zoneId": "prescott-national-forest",
+          "name": "Prescott National Forest"
+        },
+        {
+          "zoneId": "tonto-national-forest",
+          "name": "Tonto National Forest"
+        }
+      ]
+    },
+    {
+      "layer": "refuges",
+      "nameZh": "国家野生动物保护区的可狩猎单元（9 个保护区，24 个单元）",
+      "file": "refuges.geojson",
+      "source": {
+        "label": "U.S. Fish and Wildlife Service, \"FWS National Hunt Units 2026-2027\" (FWS_NWRS_HQ_PublicHuntUnits_view; hunt units in Arizona, field Huntable \"Yes\" / \"Special Regulations Apply\")",
+        "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"FWS National Hunt Units 2026-2027\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=efe1c85829524b8895412b7faf17e90e",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "bill-williams-river-nwr-north-unit",
+          "name": "Bill Williams River NWR – North Unit"
+        },
+        {
+          "zoneId": "bill-williams-river-nwr-south-unit",
+          "name": "Bill Williams River NWR – South Unit"
+        },
+        {
+          "zoneId": "buenos-aires-nwr",
+          "name": "Buenos Aires NWR – Hunt Zone"
+        },
+        {
+          "zoneId": "cabeza-prieta-nwr-46a-east",
+          "name": "Cabeza Prieta NWR – 46A East"
+        },
+        {
+          "zoneId": "cabeza-prieta-nwr-46a-west",
+          "name": "Cabeza Prieta NWR – 46A West"
+        },
+        {
+          "zoneId": "cabeza-prieta-nwr-46b-east",
+          "name": "Cabeza Prieta NWR – 46B East"
+        },
+        {
+          "zoneId": "cabeza-prieta-nwr-46b-east-sheep-only",
+          "name": "Cabeza Prieta NWR – 46B East (sheep only)"
+        },
+        {
+          "zoneId": "cabeza-prieta-nwr-46b-west",
+          "name": "Cabeza Prieta NWR – 46B West"
+        },
+        {
+          "zoneId": "cibola-nwr-hart-mine-marsh",
+          "name": "Cibola NWR – Hart Mine Marsh"
+        },
+        {
+          "zoneId": "cibola-nwr-island-unit",
+          "name": "Cibola NWR – Island Unit"
+        },
+        {
+          "zoneId": "cibola-nwr-unit-1-south",
+          "name": "Cibola NWR – Unit 1 South"
+        },
+        {
+          "zoneId": "cibola-nwr-unit-2",
+          "name": "Cibola NWR – Unit 2"
+        },
+        {
+          "zoneId": "havasu-nwr-havasu-wilderness",
+          "name": "Havasu NWR – Havasu Wilderness (Arizona)"
+        },
+        {
+          "zoneId": "havasu-nwr-lake-havasu",
+          "name": "Havasu NWR – Lake Havasu (Arizona)"
+        },
+        {
+          "zoneId": "havasu-nwr-pintail-slough",
+          "name": "Havasu NWR – Pintail Slough"
+        },
+        {
+          "zoneId": "havasu-nwr-topock-gorge",
+          "name": "Havasu NWR – Topock Gorge (Arizona)"
+        },
+        {
+          "zoneId": "havasu-nwr-topock-marsh-east",
+          "name": "Havasu NWR – Topock Marsh East (Arizona)"
+        },
+        {
+          "zoneId": "havasu-nwr-topock-marsh-west",
+          "name": "Havasu NWR – Topock Marsh West"
+        },
+        {
+          "zoneId": "imperial-nwr",
+          "name": "Imperial NWR – Hunt Zone (Arizona)"
+        },
+        {
+          "zoneId": "kofa-nwr-45a",
+          "name": "Kofa NWR – 45A"
+        },
+        {
+          "zoneId": "kofa-nwr-45b",
+          "name": "Kofa NWR – 45B"
+        },
+        {
+          "zoneId": "kofa-nwr-45c",
+          "name": "Kofa NWR – 45C"
+        },
+        {
+          "zoneId": "leslie-canyon-nwr",
+          "name": "Leslie Canyon NWR – open area"
+        },
+        {
+          "zoneId": "san-bernardino-nwr",
+          "name": "San Bernardino NWR – Hunt Area"
+        }
+      ]
+    },
+    {
+      "layer": "blm",
+      "nameZh": "美国土地管理局（BLM）管理的联邦土地（按 8 个 BLM 办公区）",
+      "file": "blm.geojson",
+      "source": {
+        "label": "USGS, Protected Areas Database of the United States (PAD-US) 4.1, \"PAD-US Manager Name\" (fee land managed by the Bureau of Land Management in Arizona, by BLM field office; PAD-US source: BLM National Surface Management Agency, 2022)",
+        "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"PAD-US Manager Name\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=d1c464bac63d44bc88a4a059dc69d259",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "arizona-strip-field-office",
+          "name": "BLM Arizona Strip Field Office"
+        },
+        {
+          "zoneId": "hassayampa-field-office",
+          "name": "BLM Hassayampa Field Office"
+        },
+        {
+          "zoneId": "kingman-field-office",
+          "name": "BLM Kingman Field Office"
+        },
+        {
+          "zoneId": "lake-havasu-field-office",
+          "name": "BLM Lake Havasu Field Office"
+        },
+        {
+          "zoneId": "lower-sonoran-field-office",
+          "name": "BLM Lower Sonoran Field Office"
+        },
+        {
+          "zoneId": "safford-field-office",
+          "name": "BLM Safford Field Office"
+        },
+        {
+          "zoneId": "tucson-field-office",
+          "name": "BLM Tucson Field Office"
+        },
+        {
+          "zoneId": "yuma-field-office",
+          "name": "BLM Yuma Field Office"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "gmus",
+      "nameZh": "狩猎管理单元（GMU，R12-4-108 共 76 个单元）：AZGFD 的 GIS 使用条款不允许下载和再发布，没有可用的授权数据",
+      "source": {
+        "label": "Ariz. Admin. Code R12-4-108, Management Unit Boundaries (Cornell LII; last amended effective 6/9/2025)",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-108",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"Game Management Units\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=d5f48aaaa05345939c2cf7e8a7e9f4e9",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "ArcGIS Online item \"Boundaries_GameMgmtUnits\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=218bfd4f2f234992b9205da8511a178c",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "Game Management Units: every AZGFD GMU item on ArcGIS Online is covered by AZGFD's \"Terms of Use: Geospatial Data and GIS Services\" (\"Department policy and state statute dictate that the Department does not distribute raw, downloadable geospatial data for personal or commercial purposes\"; GMU boundaries \"constitute proprietary, value-added products\"; \"Users may not systematically extract, harvest, scrape, batch-download, or mirror service endpoints or spatial layers from Department web services without an express written agreement\"). No item's licence allows redistribution, and copies re-uploaded by other owners carry AZGFD's data, so none was used. The legal boundary text is Ariz. Admin. Code R12-4-108 (76 units, listed under \"## Game Management Units (text only)\"). Fallback: name the units in text; `refuges` for the Kofa (45A, 45B, 45C) and Cabeza Prieta (46A, 46B) refuge units."
+        }
+      ]
+    },
+    {
+      "layer": "waterfowl-zones",
+      "nameZh": "水禽 North Zone 和 South Zone（按 GMU 划分，没有 GMU 图层就画不出）",
+      "source": {
+        "label": "U.S. Fish and Wildlife Service, Migratory Game Bird Hunting Memorandum MGBHM-2026-01 (August 27, 2026), Area Descriptions, Pacific Flyway, Arizona: North Zone and South Zone by Game Management Unit",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "North Zone / South Zone: MGBHM-2026-01 defines them by Game Management Units (\"North Zone: Game Management Units 1–5, those portions of Game Management Units 6 and 8 within Coconino County, and Game Management Units 7, 9, 11M, and 12A.\" / \"South Zone: Those portions of Game Management Units 6 and 8 in Yavapai County, and Game Management Units 10 and 12B–46B.\"); there is no GMU geometry, and no openly licensed Arizona waterfowl-zone item was found on ArcGIS Online. Fallback: leave zoneLayer off and name the zone in text."
+        }
+      ]
+    },
+    {
+      "layer": "wildlife-areas",
+      "nameZh": "AZGFD 野生动物区（Wildlife Areas）和 AZGFD 土地（受同一使用条款约束）",
+      "source": {
+        "label": "ArcGIS Online item \"Arizona Wildlife Areas\" (metadata, licence and use terms)",
+        "url": "https://www.arcgis.com/home/item.html?id=eed1df9b62134e1581adc930e2d07a65",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"AGFDLands\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=b9c802d7965e449d9928e01d6ea278cc",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "AZGFD wildlife areas and other AZGFD land: the items \"Arizona Wildlife Areas\", \"AGFDLands\" and \"Arizona Game and Fish Regions and Wildlife Areas\" carry the AZGFD Terms of Use above. PAD-US also holds AZGFD-deeded parcels (manager SFW, source \"AZGFD_Deeded\" / \"Arizona Game and Fish Department\"); they were left out for the same reason."
+        }
+      ]
+    },
+    {
+      "layer": "state-trust-land",
+      "nameZh": "州信托土地（State Trust Land；地块零散，数据太大，来源是 2013 年的数据）",
+      "source": {
+        "label": "USGS, Protected Areas Database of the United States (PAD-US) 4.1, \"PAD-US Manager Name\" (Arizona records by manager; not drawn)",
+        "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "Arizona State Trust land (PAD-US manager SDOL, source \"Arizona Land Resource Information System\", 2013; about 8.7 million acres in thousands of scattered sections): too large for the 3 MB budget, and an old source."
+        }
+      ]
+    },
+    {
+      "layer": "tribal-lands",
+      "nameZh": "印第安保留地（不归亚利桑那州狩猎和渔业委员会管辖）",
+      "source": {
+        "label": "Ariz. Admin. Code R12-4-108, Management Unit Boundaries (Cornell LII; last amended effective 6/9/2025)",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-108",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "Indian reservations: R12-4-108 \"Indian reservation land contained within any management unit is not under the jurisdiction of the Arizona Game and Fish Commission or the Arizona Game and Fish Department.\" No hunt on this site uses them."
+        }
+      ]
+    },
+    {
+      "layer": "national-parks",
+      "nameZh": "国家公园管理局土地（国家公园、国家纪念地、Lake Mead 和 Glen Canyon 国家休闲区）",
+      "source": {
+        "label": "USGS, Protected Areas Database of the United States (PAD-US) 4.1, \"PAD-US Manager Name\" (Arizona records by manager; not drawn)",
+        "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "National Park Service units (Grand Canyon NP, Petrified Forest NP, Saguaro NP, national monuments; Lake Mead and Glen Canyon NRAs): no allowed source for their hunting rules was read in this round."
+        }
+      ]
+    },
+    {
+      "layer": "other-federal-lands",
+      "nameZh": "军事用地、垦务局土地、Gila River 水禽管理区、Willow Beach 鱼类孵化场、县市土地",
+      "source": {
+        "label": "USGS, Protected Areas Database of the United States (PAD-US) 4.1, \"PAD-US Manager Name\" (Arizona records by manager; not drawn)",
+        "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "Military land (Barry M. Goldwater Range, Yuma Proving Ground, Fort Huachuca), Bureau of Reclamation land, the USFWS Gila River Waterfowl Management Area and Willow Beach National Fish Hatchery (not in the USFWS hunt-unit layer), county and city land."
+        }
+      ]
+    },
+    {
+      "layer": "refuges",
+      "nameZh": "保护区里 USFWS 标为不开放狩猎的单元",
+      "source": {
+        "label": "U.S. Fish and Wildlife Service, \"FWS National Hunt Units 2026-2027\" (FWS_NWRS_HQ_PublicHuntUnits_view; hunt units in Arizona, field Huntable \"Yes\" / \"Special Regulations Apply\")",
+        "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"FWS National Hunt Units 2026-2027\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=efe1c85829524b8895412b7faf17e90e",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "bill-williams-river-nwr-no-hunting-area",
+          "reason": "Bill Williams River NWR \"No Hunting Area\" (3,082 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "buenos-aires-nwr-no-hunt-zone",
+          "reason": "Buenos Aires NWR \"No Hunt Zone\" (12,710 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "cabeza-prieta-nwr-closed",
+          "reason": "Cabeza Prieta NWR \"Closed\" (5,243 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "cibola-nwr-cibola-lake-management-area",
+          "reason": "Cibola NWR \"Cibola Lake Management Area\" (1,591 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "cibola-nwr-colorado-river-and-levees-az",
+          "reason": "Cibola NWR \"Colorado River & Levees - AZ\" (1,852 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "cibola-nwr-unit-1-north",
+          "reason": "Cibola NWR \"Unit 1 North\" (2,680 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "havasu-nwr-mesquite-bay",
+          "reason": "Havasu NWR \"Mesquite Bay\" (232 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "imperial-nwr-no-hunt-zone-az",
+          "reason": "Imperial NWR \"No Hunt Zone - AZ\" (4,974 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "kofa-nwr-closed-area",
+          "reason": "Kofa NWR \"Closed Area\" (1,106 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "leslie-canyon-nwr-closed",
+          "reason": "Leslie Canyon NWR \"Closed\" (1,962 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "san-bernardino-nwr-closed-area",
+          "reason": "San Bernardino NWR \"Closed Area\" (1,065 acres): USFWS Huntable \"No\" (closed to hunting)"
+        }
+      ]
+    },
+    {
+      "layer": "national-forests",
+      "nameZh": "亚利桑那州境内的 Gila 国家森林零星小块（13 英亩）",
+      "source": {
+        "label": "USGS, Protected Areas Database of the United States (PAD-US) 4.1, \"PAD-US Manager Name\" (fee land managed by the U.S. Forest Service in Arizona, by national forest; PAD-US source: USFS surface ownership, 2024)",
+        "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "the two Gila National Forest slivers inside Arizona (PAD-US Loc_Nm \"Gila National Forest\", 13 acres)"
+        }
+      ]
+    },
+    {
+      "layer": "blm",
+      "nameZh": "邻州 BLM 办公区在亚利桑那州的零星小块和两条 1—2 英亩的额外记录",
+      "source": {
+        "label": "USGS, Protected Areas Database of the United States (PAD-US) 4.1, \"PAD-US Manager Name\" (fee land managed by the Bureau of Land Management in Arizona, by BLM field office; PAD-US source: BLM National Surface Management Agency, 2022)",
+        "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "slivers of BLM field offices of the neighbouring states (St. George, Kanab, Las Vegas, Caliente, Farmington, Rio Puerco, Socorro) and two extra 1-2 acre records (Hassayampa, Arizona Strip): PAD-US records under 1,000 acres in Arizona"
+        }
+      ]
+    }
+  ]
+}

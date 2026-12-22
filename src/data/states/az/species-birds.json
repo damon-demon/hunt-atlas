@@ -1,0 +1,1159 @@
+[
+  {
+    "speciesId": "ducks",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "野鸭（含秋沙鸭）不用抽签：$160 联合执照（或每天 $20 的短期执照）+ $5 州候鸟印花 + 联邦鸭票。**每天 7 只**（母绿头鸭最多 2、针尾鸭 3、帆背潜鸭 2、斑背潜鸭 2、美洲潜鸭 2），不准用铅弹。USFWS 估计亚利桑那 2023 年打了 41,800 只、2024 年 30,400 只，平均每个出猎日约 1.4 只（见水禽猎次）。科罗拉多河沿岸的 Havasu、Cibola、Imperial 保护区和南部的 Buenos Aires 保护区开放水禽（见保护区猎次）。",
+    "seasonsZh": "**2026–27 的州日期本站拿不到**（在 AZGFD 的候鸟规定里）。**联邦框架**（MGBHM–2026–01，太平洋迁飞路线）：9 月 24 日前后的周六（2026 年是 9 月 26 日）到 1 月 31 日之间最多 **107 天**，scaup（斑背潜鸭）86 天；亚利桑那可以分 North Zone 和 South Zone 各定季节，每区最多分 2 段；South Zone 应与加州 Colorado River Zone 一致（「The seasons, limits, and shooting hours should be the same between the Colorado River Zone of California and the South Zone of Arizona.」）。每区另可设 2 个青少年水禽日和 2 个退伍军人 / 现役军人水禽日（亚利桑那选了哪天本站拿不到）。射猎时间默认日出前半小时到日落。",
+    "bagLimitZh": "联邦框架上限：每天 7 只鸭和秋沙鸭合计，其中母绿头鸭最多 2、针尾鸭 3、帆背潜鸭 2、斑背潜鸭 2、美洲潜鸭 2；持有量是每天的 3 倍。亚利桑那的实际限额本站拿不到。",
+    "tagFees": [
+      {
+        "id": "migratory-bird-stamp",
+        "nameZh": "州候鸟印花（State Migratory Bird Stamp）",
+        "nameEn": "State Migratory Bird Stamp",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "$5，居民外州同价，6 月 30 日到期；买的时候填的登记表就是 HIP 登记（R12-4-203）。青少年联合执照已含。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "id": "federal-duck-stamp",
+        "nameZh": "联邦鸭票（Federal Duck Stamp）",
+        "nameEn": "Federal Duck Stamp",
+        "noteZh": "16 岁以上猎水禽必须有（联邦法）。本站没有可用的价格来源（2025 年 eRegulations 摘要印 $25，二手、已过期）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zonesNotDrawnZh": "水禽分 North Zone 和 South Zone，按狩猎管理单元划分（MGBHM–2026–01：North Zone = Unit 1–5、Coconino 县内的 6 和 8、7、9、11M、12A；South Zone = Yavapai 县内的 6 和 8、10、12B–46B）；没有可用的 GMU 图层，所以没有画。",
+    "sources": [
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026 年 8 月 27 日；2026–27 季起的联邦框架：太平洋迁飞路线的鸭、雁、骨顶、水鸡、沙锥、沙丘鹤、鸽和斑尾鸽，亚利桑那的水禽区和沙丘鹤区）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-203 National Harvest Information Program (HIP); State Waterfowl and Migratory Bird Stamp（HIP 和州候鸟印花；Cornell LII，最后修订 January 1, 2014 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-203",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-304 Lawful Methods for Taking Wild Mammals, Birds, and Reptiles（各类猎物的合法猎具；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-304",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-303 Unlawful Activities, Ammunition, Devices, and Methods（禁止的行为、弹药、器械和方法；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-303",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "A.R.S. § 17-235 Migratory birds（候鸟季节按联邦条约和法规；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00235.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "A.R.S. § 17-101 Definitions（定义：居民、大型猎物、毛皮动物、掠食动物、候鸟、小型猎物；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00101.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023–24 and 2024–25 Hunting Seasons（HIP 猎获调查，初步估计）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting and Conservation Stamp Act（16 岁以上猎水禽要联邦鸭票）",
+        "url": "https://www.fws.gov/law/migratory-bird-hunting-and-conservation-stamp-act",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "geese",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "雁不用抽签：执照 + $5 州候鸟印花 + 联邦鸭票。联邦框架每天 5 只加拿大雁 / 小加拿大雁 / 黑雁、6 只白额雁、20 只浅色雁。USFWS 估计亚利桑那 2023 年打了 4,200 只、2024 年 1,500 只（误差大），主要是加拿大雁和罗斯雁。Cibola 保护区 Unit 2 的雁猎要参加保护区的抽签（见保护区猎次）。",
+    "seasonsZh": "**2026–27 的州日期本站拿不到**。**联邦框架**：加拿大雁、小加拿大雁和黑雁 9 月 24 日前后的周六到 2 月 15 日之间最多 107 天；白额雁和浅色雁（雪雁、罗斯雁）到 3 月 10 日，各 107 天；最多分 3 段（3 段要迁飞路线委员会和 USFWS 批准）。分区同鸭（「Same zones as for ducks.」）。",
+    "bagLimitZh": "联邦框架上限：**每天 5 只加拿大雁、小加拿大雁和黑雁合计**；白额雁 6 只；浅色雁 20 只；持有量是每天的 3 倍（浅色雁另按框架）。",
+    "tagFees": [
+      {
+        "id": "migratory-bird-stamp",
+        "nameZh": "州候鸟印花（State Migratory Bird Stamp）",
+        "nameEn": "State Migratory Bird Stamp",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "$5，居民外州同价，6 月 30 日到期；买的时候填的登记表就是 HIP 登记（R12-4-203）。青少年联合执照已含。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "id": "federal-duck-stamp",
+        "nameZh": "联邦鸭票（Federal Duck Stamp）",
+        "nameEn": "Federal Duck Stamp",
+        "noteZh": "16 岁以上猎水禽必须有（联邦法）。本站没有可用的价格来源（2025 年 eRegulations 摘要印 $25，二手、已过期）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zonesNotDrawnZh": "水禽分 North Zone 和 South Zone，按狩猎管理单元划分（MGBHM–2026–01：North Zone = Unit 1–5、Coconino 县内的 6 和 8、7、9、11M、12A；South Zone = Yavapai 县内的 6 和 8、10、12B–46B）；没有可用的 GMU 图层，所以没有画。",
+    "sources": [
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026 年 8 月 27 日；2026–27 季起的联邦框架：太平洋迁飞路线的鸭、雁、骨顶、水鸡、沙锥、沙丘鹤、鸽和斑尾鸽，亚利桑那的水禽区和沙丘鹤区）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-203 National Harvest Information Program (HIP); State Waterfowl and Migratory Bird Stamp（HIP 和州候鸟印花；Cornell LII，最后修订 January 1, 2014 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-203",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-304 Lawful Methods for Taking Wild Mammals, Birds, and Reptiles（各类猎物的合法猎具；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-304",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-303 Unlawful Activities, Ammunition, Devices, and Methods（禁止的行为、弹药、器械和方法；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-303",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "A.R.S. § 17-235 Migratory birds（候鸟季节按联邦条约和法规；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00235.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "A.R.S. § 17-101 Definitions（定义：居民、大型猎物、毛皮动物、掠食动物、候鸟、小型猎物；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00101.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023–24 and 2024–25 Hunting Seasons（HIP 猎获调查，初步估计）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting and Conservation Stamp Act（16 岁以上猎水禽要联邦鸭票）",
+        "url": "https://www.fws.gov/law/migratory-bird-hunting-and-conservation-stamp-act",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Cibola National Wildlife Refuge Hunting Regulations（狩猎手册，2023 年 8 月版；2026–27 版本站没读到）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2024-08/cibola-nwr-hunt-brochure.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "brant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "亚利桑那的雁限额把黑雁和加拿大雁、小加拿大雁算在一起（「the daily bag limit is 5 Canada and cackling geese and brant in the aggregate」，MGBHM–2026–01）；太平洋路线单独的黑雁季只给加州、俄勒冈和华盛顿。USFWS 的 HIP 调查 2023、2024 两年亚利桑那都没有估计到黑雁猎获。按雁的季节和执照。",
+    "seasonsZh": "**2026–27 的州日期本站拿不到**。**联邦框架**：加拿大雁、小加拿大雁和黑雁 9 月 24 日前后的周六到 2 月 15 日之间最多 107 天；白额雁和浅色雁（雪雁、罗斯雁）到 3 月 10 日，各 107 天；最多分 3 段（3 段要迁飞路线委员会和 USFWS 批准）。分区同鸭（「Same zones as for ducks.」）。",
+    "bagLimitZh": "和加拿大雁、小加拿大雁合计每天 5 只（联邦框架）。",
+    "tagFees": [
+      {
+        "id": "migratory-bird-stamp",
+        "nameZh": "州候鸟印花（State Migratory Bird Stamp）",
+        "nameEn": "State Migratory Bird Stamp",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "$5，居民外州同价，6 月 30 日到期；买的时候填的登记表就是 HIP 登记（R12-4-203）。青少年联合执照已含。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "id": "federal-duck-stamp",
+        "nameZh": "联邦鸭票（Federal Duck Stamp）",
+        "nameEn": "Federal Duck Stamp",
+        "noteZh": "16 岁以上猎水禽必须有（联邦法）。本站没有可用的价格来源（2025 年 eRegulations 摘要印 $25，二手、已过期）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zonesNotDrawnZh": "水禽分 North Zone 和 South Zone，按狩猎管理单元划分（MGBHM–2026–01：North Zone = Unit 1–5、Coconino 县内的 6 和 8、7、9、11M、12A；South Zone = Yavapai 县内的 6 和 8、10、12B–46B）；没有可用的 GMU 图层，所以没有画。",
+    "sources": [
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026 年 8 月 27 日；2026–27 季起的联邦框架：太平洋迁飞路线的鸭、雁、骨顶、水鸡、沙锥、沙丘鹤、鸽和斑尾鸽，亚利桑那的水禽区和沙丘鹤区）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-203 National Harvest Information Program (HIP); State Waterfowl and Migratory Bird Stamp（HIP 和州候鸟印花；Cornell LII，最后修订 January 1, 2014 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-203",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-304 Lawful Methods for Taking Wild Mammals, Birds, and Reptiles（各类猎物的合法猎具；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-304",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-303 Unlawful Activities, Ammunition, Devices, and Methods（禁止的行为、弹药、器械和方法；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-303",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "A.R.S. § 17-235 Migratory birds（候鸟季节按联邦条约和法规；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00235.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "A.R.S. § 17-101 Definitions（定义：居民、大型猎物、毛皮动物、掠食动物、候鸟、小型猎物；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00101.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023–24 and 2024–25 Hunting Seasons（HIP 猎获调查，初步估计）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "american-coot",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "美洲骨顶和鸭同季（太平洋路线把骨顶和水鸡放在鸭的框架里），**每天 25 只骨顶和水鸡合计**；要州候鸟印花和联邦鸭票，不准用铅弹。USFWS HIP 对亚利桑那骨顶的估计误差太大（±100% 以上），本站不用。",
+    "seasonsZh": "**2026–27 的州日期本站拿不到**（在 AZGFD 的候鸟规定里）。**联邦框架**（MGBHM–2026–01，太平洋迁飞路线）：9 月 24 日前后的周六（2026 年是 9 月 26 日）到 1 月 31 日之间最多 **107 天**，scaup（斑背潜鸭）86 天；亚利桑那可以分 North Zone 和 South Zone 各定季节，每区最多分 2 段；South Zone 应与加州 Colorado River Zone 一致（「The seasons, limits, and shooting hours should be the same between the Colorado River Zone of California and the South Zone of Arizona.」）。每区另可设 2 个青少年水禽日和 2 个退伍军人 / 现役军人水禽日（亚利桑那选了哪天本站拿不到）。射猎时间默认日出前半小时到日落。",
+    "bagLimitZh": "联邦框架：每天 25 只（骨顶和水鸡合计），持有量 3 倍。",
+    "tagFees": [
+      {
+        "id": "migratory-bird-stamp",
+        "nameZh": "州候鸟印花（State Migratory Bird Stamp）",
+        "nameEn": "State Migratory Bird Stamp",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "$5，居民外州同价，6 月 30 日到期；买的时候填的登记表就是 HIP 登记（R12-4-203）。青少年联合执照已含。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "id": "federal-duck-stamp",
+        "nameZh": "联邦鸭票（Federal Duck Stamp）",
+        "nameEn": "Federal Duck Stamp",
+        "noteZh": "16 岁以上猎水禽必须有（联邦法）。本站没有可用的价格来源（2025 年 eRegulations 摘要印 $25，二手、已过期）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zonesNotDrawnZh": "水禽分 North Zone 和 South Zone，按狩猎管理单元划分（MGBHM–2026–01：North Zone = Unit 1–5、Coconino 县内的 6 和 8、7、9、11M、12A；South Zone = Yavapai 县内的 6 和 8、10、12B–46B）；没有可用的 GMU 图层，所以没有画。",
+    "sources": [
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026 年 8 月 27 日；2026–27 季起的联邦框架：太平洋迁飞路线的鸭、雁、骨顶、水鸡、沙锥、沙丘鹤、鸽和斑尾鸽，亚利桑那的水禽区和沙丘鹤区）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-203 National Harvest Information Program (HIP); State Waterfowl and Migratory Bird Stamp（HIP 和州候鸟印花；Cornell LII，最后修订 January 1, 2014 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-203",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-304 Lawful Methods for Taking Wild Mammals, Birds, and Reptiles（各类猎物的合法猎具；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-304",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-303 Unlawful Activities, Ammunition, Devices, and Methods（禁止的行为、弹药、器械和方法；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-303",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "A.R.S. § 17-235 Migratory birds（候鸟季节按联邦条约和法规；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00235.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "A.R.S. § 17-101 Definitions（定义：居民、大型猎物、毛皮动物、掠食动物、候鸟、小型猎物；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00101.htm",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "gallinules",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "水鸡（common gallinule / moorhen）和鸭、骨顶同季，**每天 25 只骨顶和水鸡合计**（「Pacific Flyway frameworks for gallinules are included with the duck, merganser, and coot frameworks」）；要州候鸟印花（R12-4-203 写作 moorhen）和联邦鸭票，不准用铅弹。Buenos Aires、Cibola、Havasu、Imperial 保护区都列了水鸡。",
+    "seasonsZh": "**2026–27 的州日期本站拿不到**（在 AZGFD 的候鸟规定里）。**联邦框架**（MGBHM–2026–01，太平洋迁飞路线）：9 月 24 日前后的周六（2026 年是 9 月 26 日）到 1 月 31 日之间最多 **107 天**，scaup（斑背潜鸭）86 天；亚利桑那可以分 North Zone 和 South Zone 各定季节，每区最多分 2 段；South Zone 应与加州 Colorado River Zone 一致（「The seasons, limits, and shooting hours should be the same between the Colorado River Zone of California and the South Zone of Arizona.」）。每区另可设 2 个青少年水禽日和 2 个退伍军人 / 现役军人水禽日（亚利桑那选了哪天本站拿不到）。射猎时间默认日出前半小时到日落。",
+    "bagLimitZh": "联邦框架：每天 25 只（骨顶和水鸡合计）。",
+    "tagFees": [
+      {
+        "id": "migratory-bird-stamp",
+        "nameZh": "州候鸟印花（State Migratory Bird Stamp）",
+        "nameEn": "State Migratory Bird Stamp",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "$5，居民外州同价，6 月 30 日到期；买的时候填的登记表就是 HIP 登记（R12-4-203）。青少年联合执照已含。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "id": "federal-duck-stamp",
+        "nameZh": "联邦鸭票（Federal Duck Stamp）",
+        "nameEn": "Federal Duck Stamp",
+        "noteZh": "16 岁以上猎水禽必须有（联邦法）。本站没有可用的价格来源（2025 年 eRegulations 摘要印 $25，二手、已过期）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zonesNotDrawnZh": "水禽分 North Zone 和 South Zone，按狩猎管理单元划分（MGBHM–2026–01：North Zone = Unit 1–5、Coconino 县内的 6 和 8、7、9、11M、12A；South Zone = Yavapai 县内的 6 和 8、10、12B–46B）；没有可用的 GMU 图层，所以没有画。",
+    "sources": [
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026 年 8 月 27 日；2026–27 季起的联邦框架：太平洋迁飞路线的鸭、雁、骨顶、水鸡、沙锥、沙丘鹤、鸽和斑尾鸽，亚利桑那的水禽区和沙丘鹤区）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-203 National Harvest Information Program (HIP); State Waterfowl and Migratory Bird Stamp（HIP 和州候鸟印花；Cornell LII，最后修订 January 1, 2014 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-203",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-304 Lawful Methods for Taking Wild Mammals, Birds, and Reptiles（各类猎物的合法猎具；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-304",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-303 Unlawful Activities, Ammunition, Devices, and Methods（禁止的行为、弹药、器械和方法；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-303",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "A.R.S. § 17-235 Migratory birds（候鸟季节按联邦条约和法规；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00235.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "A.R.S. § 17-101 Definitions（定义：居民、大型猎物、毛皮动物、掠食动物、候鸟、小型猎物；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00101.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "50 CFR 32.22 Arizona（国家野生动物保护区的狩猎规定；govinfo，2025 年 10 月 1 日版 e-CFR 年刊）",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title50-vol9/xml/CFR-2025-title50-vol9-sec32-22.xml",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "wilsons-snipe",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "威氏沙锥（州法写作 common snipe）不用抽签：执照 + $5 州候鸟印花（不要联邦鸭票）。联邦框架 9 月 1 日–2 月 28 日之间最多 107 天、每天 8 只。USFWS HIP 对亚利桑那沙锥的估计误差太大，本站不用。",
+    "seasonsZh": "**2026–27 的州日期本站拿不到**。联邦框架：9 月 1 日–2 月 28 日之间最多 107 天。",
+    "bagLimitZh": "联邦框架：每天 8 只，持有量 3 倍。",
+    "tagFees": [
+      {
+        "id": "migratory-bird-stamp",
+        "nameZh": "州候鸟印花（State Migratory Bird Stamp）",
+        "nameEn": "State Migratory Bird Stamp",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "$5，居民外州同价，6 月 30 日到期；买的时候填的登记表就是 HIP 登记（R12-4-203）。青少年联合执照已含。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026 年 8 月 27 日；2026–27 季起的联邦框架：太平洋迁飞路线的鸭、雁、骨顶、水鸡、沙锥、沙丘鹤、鸽和斑尾鸽，亚利桑那的水禽区和沙丘鹤区）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-203 National Harvest Information Program (HIP); State Waterfowl and Migratory Bird Stamp（HIP 和州候鸟印花；Cornell LII，最后修订 January 1, 2014 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-203",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-304 Lawful Methods for Taking Wild Mammals, Birds, and Reptiles（各类猎物的合法猎具；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-304",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-303 Unlawful Activities, Ammunition, Devices, and Methods（禁止的行为、弹药、器械和方法；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-303",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "A.R.S. § 17-235 Migratory birds（候鸟季节按联邦条约和法规；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00235.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "A.R.S. § 17-101 Definitions（定义：居民、大型猎物、毛皮动物、掠食动物、候鸟、小型猎物；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00101.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "50 CFR 32.22 Arizona（国家野生动物保护区的狩猎规定；govinfo，2025 年 10 月 1 日版 e-CFR 年刊）",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title50-vol9/xml/CFR-2025-title50-vol9-sec32-22.xml",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "sandhill-crane",
+    "status": "open",
+    "access": [
+      "draw"
+    ],
+    "summaryZh": "沙丘鹤**只能抽签**（「Hunting is by State-issued permit only.」），猎区是东南部的 Zone 1–3（MGBHM–2026–01 按公路、河流和 San Carlos 保留地边界描述：Zone 1 从墨西哥边界往北到 San Pedro 河、Gila 河和保留地一线；Zone 2 在 I-10 以北、新墨西哥州界到 US 191 和 Eagle Creek 之间；Zone 3 在 I-10 以南、新墨西哥州界以西的东南角）。沙丘鹤在奖励积分制度里，每个猎次最多 20% 先给积分最高的人；外州每个猎次最多 10%（向下取整）。标签 **$10**（居民外州同价）+ 申请费 $15。联邦框架给亚利桑那的落基山种群可猎配额是 **312 只**。猎次和名额在 AZGFD 的抽签手册里，本站拿不到，**没有中签率**。",
+    "seasonsZh": "**2026–27 的日期本站拿不到**。联邦框架（落基山种群）：9 月 1 日–1 月 31 日之间最多 60 天，最多分 3 段。2025 年的样子（eRegulations 2025 年摘要，二手、已过期，只供了解大致时间）：按猎区 11 月 14 日起。",
+    "bagLimitZh": "联邦框架：每天 3 只，整季持有 9 只；2025 年摘要（二手）写每个日历年 3 只。",
+    "tagFees": [
+      {
+        "id": "crane-application-fee",
+        "nameZh": "抽签申请费（Application Fee）",
+        "nameEn": "Application Fee",
+        "residentFee": 13,
+        "nonresidentFee": 15,
+        "noteZh": "每人每份申请外州 $15、居民 $13，申请时付，不退；只买奖励积分也是这个价（R12-4-102、-104、-107）。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "id": "crane-permit-tag",
+        "nameZh": "沙丘鹤抽签标签（Sandhill Crane Hunt Permit-tag）",
+        "nameEn": "Sandhill Crane Hunt Permit-tag",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "**$10，居民外州同价**，抽中才扣（R12-4-102）。2025 年摘要（二手）写一张沙丘鹤标签含 3 个标签（「3 hunt permit-tags」）。",
+        "group": "tag",
+        "stage": "if-drawn"
+      }
+    ],
+    "zonesNotDrawnZh": "沙丘鹤 Zone 1–3 的边界在 MGBHM–2026–01 里按公路、河流和保留地边界描述，本站没有画。",
+    "sources": [
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026 年 8 月 27 日；2026–27 季起的联邦框架：太平洋迁飞路线的鸭、雁、骨顶、水鸡、沙锥、沙丘鹤、鸽和斑尾鸽，亚利桑那的水禽区和沙丘鹤区）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-102 License, Permit, Stamp, and Tag Fees（执照、许可、印花和标签价格；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-102",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-104 Application Procedures for Issuance of Hunt Permit-tags by Computer Draw and Purchase of Bonus Points（电脑抽签申请和购买奖励积分；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-104",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-107 Bonus Point System（奖励积分制度；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-107",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-114 Issuance of Nonpermit-tags and Hunt Permit-tags（直接购买标签和抽签标签的发放、外州名额；Cornell LII，最后修订 11/26/2022 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-114",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-305 Possessing, Transporting, Importing, Exporting, and Selling Carcasses or Parts of Wildlife（猎物的持有、运输、进口（CWD）；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-305",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Seasons and Dates（**2025–26** 季节摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-seasons-and-dates",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Bag Limits（**2025** 限额摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-bag-limits",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "mourning-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "哀鸽是亚利桑那猎获量最大的候鸟：执照 + $5 州候鸟印花，不用抽签。USFWS 估计 2023 年打了 623,600 只、2024 年 516,200 只，约 3 万名猎人，平均每个出猎日约 6.4 只（见鸽的猎次）。每天 15 只（和白翅哀鸽合计）。9 个保护区里 8 个开放鸽（Cabeza Prieta 只开晚季）。",
+    "seasonsZh": "**2026–27 的州日期本站拿不到**。联邦框架（西部管理单元）：9 月 1 日–1 月 15 日之间最多 **60 天**；亚利桑那可以分在 **9 月 1–15 日和 11 月 1 日–1 月 15 日**两段（「Arizona and California may split their seasons between 2 periods, September 1-15 and November 1-January 15.」）。\n- 2025–26 年的样子（eRegulations 2025 年摘要，二手、已过期，只供了解大致时间）：早季 9 月 1–15 日，晚季 11 月 21 日–2026 年 1 月 4 日。",
+    "bagLimitZh": "联邦框架：每天 **15 只**哀鸽和白翅哀鸽合计，持有量 3 倍。",
+    "tagFees": [
+      {
+        "id": "migratory-bird-stamp",
+        "nameZh": "州候鸟印花（State Migratory Bird Stamp）",
+        "nameEn": "State Migratory Bird Stamp",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "$5，居民外州同价，6 月 30 日到期；买的时候填的登记表就是 HIP 登记（R12-4-203）。青少年联合执照已含。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026 年 8 月 27 日；2026–27 季起的联邦框架：太平洋迁飞路线的鸭、雁、骨顶、水鸡、沙锥、沙丘鹤、鸽和斑尾鸽，亚利桑那的水禽区和沙丘鹤区）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-203 National Harvest Information Program (HIP); State Waterfowl and Migratory Bird Stamp（HIP 和州候鸟印花；Cornell LII，最后修订 January 1, 2014 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-203",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-304 Lawful Methods for Taking Wild Mammals, Birds, and Reptiles（各类猎物的合法猎具；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-304",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-303 Unlawful Activities, Ammunition, Devices, and Methods（禁止的行为、弹药、器械和方法；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-303",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "A.R.S. § 17-235 Migratory birds（候鸟季节按联邦条约和法规；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00235.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "A.R.S. § 17-101 Definitions（定义：居民、大型猎物、毛皮动物、掠食动物、候鸟、小型猎物；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00101.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023–24 and 2024–25 Hunting Seasons（HIP 猎获调查，初步估计）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "50 CFR 32.22 Arizona（国家野生动物保护区的狩猎规定；govinfo，2025 年 10 月 1 日版 e-CFR 年刊）",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title50-vol9/xml/CFR-2025-title50-vol9-sec32-22.xml",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Seasons and Dates（**2025–26** 季节摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-seasons-and-dates",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "white-winged-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "白翅哀鸽：执照 + $5 州候鸟印花，和哀鸽合计每天 15 只。USFWS 估计 2023 年打了 104,600 只、2024 年 98,000 只，平均每个出猎日约 2 只。",
+    "seasonsZh": "**2026–27 的州日期本站拿不到**。联邦框架（西部管理单元）：9 月 1 日–1 月 15 日之间最多 **60 天**；亚利桑那可以分在 **9 月 1–15 日和 11 月 1 日–1 月 15 日**两段（「Arizona and California may split their seasons between 2 periods, September 1-15 and November 1-January 15.」）。\n- 2025–26 年的样子（eRegulations 2025 年摘要，二手、已过期，只供了解大致时间）：早季 9 月 1–15 日，晚季 11 月 21 日–2026 年 1 月 4 日。",
+    "bagLimitZh": "联邦框架：每天 **15 只**哀鸽和白翅哀鸽合计，持有量 3 倍。",
+    "tagFees": [
+      {
+        "id": "migratory-bird-stamp",
+        "nameZh": "州候鸟印花（State Migratory Bird Stamp）",
+        "nameEn": "State Migratory Bird Stamp",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "$5，居民外州同价，6 月 30 日到期；买的时候填的登记表就是 HIP 登记（R12-4-203）。青少年联合执照已含。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026 年 8 月 27 日；2026–27 季起的联邦框架：太平洋迁飞路线的鸭、雁、骨顶、水鸡、沙锥、沙丘鹤、鸽和斑尾鸽，亚利桑那的水禽区和沙丘鹤区）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-203 National Harvest Information Program (HIP); State Waterfowl and Migratory Bird Stamp（HIP 和州候鸟印花；Cornell LII，最后修订 January 1, 2014 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-203",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-304 Lawful Methods for Taking Wild Mammals, Birds, and Reptiles（各类猎物的合法猎具；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-304",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-303 Unlawful Activities, Ammunition, Devices, and Methods（禁止的行为、弹药、器械和方法；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-303",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "A.R.S. § 17-235 Migratory birds（候鸟季节按联邦条约和法规；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00235.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "A.R.S. § 17-101 Definitions（定义：居民、大型猎物、毛皮动物、掠食动物、候鸟、小型猎物；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00101.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023–24 and 2024–25 Hunting Seasons（HIP 猎获调查，初步估计）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "50 CFR 32.22 Arizona（国家野生动物保护区的狩猎规定；govinfo，2025 年 10 月 1 日版 e-CFR 年刊）",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title50-vol9/xml/CFR-2025-title50-vol9-sec32-22.xml",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Seasons and Dates（**2025–26** 季节摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-seasons-and-dates",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "eurasian-collared-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "灰斑鸠是外来种，**州规则把它和候鸟分开**：猎具按高地猎鸟（「To take all upland game birds and Eurasian collared-dove」，R12-4-304(C)(2)），候鸟的 3 发霰弹枪、电子鸟叫和诱饵限制对它不适用（「Take migratory game birds, except Eurasian collared-doves」，R12-4-303）。运输时留头或一只带羽毛的翅膀。季节和限额按委员会令；2025–26 年摘要（二手）写全州 9 月 1 日–次年 8 月 31 日。保护区里 Bill Williams River、Leslie Canyon、Cibola 只准在鸽季打，Havasu 是 9 月 1 日–3 月 15 日，Buenos Aires 和 Cabeza Prieta 也列了它。R12-4-203 的印花要求写的是「doves」，没有单独说灰斑鸠。",
+    "seasonsZh": "**2026–27 的日期本站拿不到**：季节由委员会令（Commission Order）开放，「Closed season shall be in effect unless opened by commission order.」（A.R.S. 17-234），日期在 AZGFD 的规定里（azgfd.com 本站不访问）。\n- 2025–26 年的样子（eRegulations 2025 年摘要，二手、已过期，只供了解大致时间）：全州 2025 年 9 月 1 日–2026 年 8 月 31 日。",
+    "bagLimitZh": "本站没有核实到（委员会令）。",
+    "sources": [
+      {
+        "label": "Ariz. Admin. Code R12-4-303 Unlawful Activities, Ammunition, Devices, and Methods（禁止的行为、弹药、器械和方法；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-303",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-304 Lawful Methods for Taking Wild Mammals, Birds, and Reptiles（各类猎物的合法猎具；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-304",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-305 Possessing, Transporting, Importing, Exporting, and Selling Carcasses or Parts of Wildlife（猎物的持有、运输、进口（CWD）；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-305",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-203 National Harvest Information Program (HIP); State Waterfowl and Migratory Bird Stamp（HIP 和州候鸟印花；Cornell LII，最后修订 January 1, 2014 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-203",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "50 CFR 32.22 Arizona（国家野生动物保护区的狩猎规定；govinfo，2025 年 10 月 1 日版 e-CFR 年刊）",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title50-vol9/xml/CFR-2025-title50-vol9-sec32-22.xml",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Seasons and Dates（**2025–26** 季节摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-seasons-and-dates",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "african-collared-dove",
+    "status": "limited",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "本站只在一个地方看到亚利桑那把粉头斑鸠（African collared-dove）列为可猎：**Havasu 国家野生动物保护区**，9 月 1 日–3 月 15 日和灰斑鸠、鹌鹑、兔等一起开放（50 CFR 32.22(e)(2)）。州规则没有单独提到它；保护区以外能不能打本站没核实到。",
+    "seasonsZh": "Havasu 保护区：9 月 1 日–3 月 15 日（Pintail Slough 只准持配额许可在州水禽季期间顺带打）。",
+    "sources": [
+      {
+        "label": "50 CFR 32.22 Arizona（国家野生动物保护区的狩猎规定；govinfo，2025 年 10 月 1 日版 e-CFR 年刊）",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title50-vol9/xml/CFR-2025-title50-vol9-sec32-22.xml",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Havasu National Wildlife Refuge – Hunting（保护区狩猎页面）",
+        "url": "https://www.fws.gov/locations/havasu-national-wildlife-refuge/hunting",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "band-tailed-pigeon",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "斑尾鸽不用抽签：执照 + $5 州候鸟印花。联邦框架（亚利桑那、科罗拉多、新墨西哥、犹他）9 月 1 日–11 月 30 日之间最多 **14 天**、每天 **2 只**。USFWS 估计亚利桑那 2023 年打了 1,100 只、2024 年 800 只，平均每个出猎日约 0.4 只（见猎次）。",
+    "seasonsZh": "**2026–27 的州日期本站拿不到**。联邦框架：9 月 1 日–11 月 30 日之间 14 天。2025 年的样子（eRegulations 2025 年摘要，二手、已过期，只供了解大致时间）：9 月 26 日–10 月 9 日。",
+    "bagLimitZh": "联邦框架：每天 2 只，持有量 3 倍。",
+    "tagFees": [
+      {
+        "id": "migratory-bird-stamp",
+        "nameZh": "州候鸟印花（State Migratory Bird Stamp）",
+        "nameEn": "State Migratory Bird Stamp",
+        "residentFee": 5,
+        "nonresidentFee": 5,
+        "noteZh": "$5，居民外州同价，6 月 30 日到期；买的时候填的登记表就是 HIP 登记（R12-4-203）。青少年联合执照已含。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026 年 8 月 27 日；2026–27 季起的联邦框架：太平洋迁飞路线的鸭、雁、骨顶、水鸡、沙锥、沙丘鹤、鸽和斑尾鸽，亚利桑那的水禽区和沙丘鹤区）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-203 National Harvest Information Program (HIP); State Waterfowl and Migratory Bird Stamp（HIP 和州候鸟印花；Cornell LII，最后修订 January 1, 2014 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-203",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-304 Lawful Methods for Taking Wild Mammals, Birds, and Reptiles（各类猎物的合法猎具；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-304",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-303 Unlawful Activities, Ammunition, Devices, and Methods（禁止的行为、弹药、器械和方法；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-303",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "A.R.S. § 17-235 Migratory birds（候鸟季节按联邦条约和法规；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00235.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "A.R.S. § 17-101 Definitions（定义：居民、大型猎物、毛皮动物、掠食动物、候鸟、小型猎物；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00101.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023–24 and 2024–25 Hunting Seasons（HIP 猎获调查，初步估计）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Seasons and Dates（**2025–26** 季节摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-seasons-and-dates",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "gambels-quail",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "黑腹翎鹑（Gambel's quail）是高地猎鸟，**$160 联合执照就能打**，不用另买标签或印花。只准用霰弹（枪或手枪）、弓、弩、气枪、弹弓、鹰猎和猎狗（R12-4-304(C)(2)）。运输时留头、一只翅膀或一条带脚的腿。除 Buenos Aires 以外的 8 个保护区都开放（Kofa 保护区说「could rank among the best quail hunting in the country」）。",
+    "seasonsZh": "**2026–27 的日期本站拿不到**：季节由委员会令（Commission Order）开放，「Closed season shall be in effect unless opened by commission order.」（A.R.S. 17-234），日期和限额在 AZGFD 的规定里（azgfd.com 本站不访问）。\n- 2025–26 年的样子（eRegulations 2025 年摘要，二手、已过期，只供了解大致时间）：鹌鹑 2025 年 10 月 17 日–2026 年 2 月 8 日，或 2025 年 12 月 5 日–2026 年 2 月 8 日（摘要只写「Quail」，没分种）。",
+    "bagLimitZh": "2025 年摘要（二手）：鹌鹑每天 15 只、持有 45 只（「Quail 15 per day (45 in possession)」，没分种）。",
+    "sources": [
+      {
+        "label": "A.R.S. § 17-101 Definitions（定义：居民、大型猎物、毛皮动物、掠食动物、候鸟、小型猎物；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00101.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-206 General Hunting License; Exemption（普通狩猎执照；Cornell LII，最后修订 7/1/2021 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-206",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-304 Lawful Methods for Taking Wild Mammals, Birds, and Reptiles（各类猎物的合法猎具；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-304",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-305 Possessing, Transporting, Importing, Exporting, and Selling Carcasses or Parts of Wildlife（猎物的持有、运输、进口（CWD）；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-305",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Seasons and Dates（**2025–26** 季节摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-seasons-and-dates",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Bag Limits（**2025** 限额摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-bag-limits",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "50 CFR 32.22 Arizona（国家野生动物保护区的狩猎规定；govinfo，2025 年 10 月 1 日版 e-CFR 年刊）",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title50-vol9/xml/CFR-2025-title50-vol9-sec32-22.xml",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Kofa National Wildlife Refuge – Hunting（保护区狩猎页面）",
+        "url": "https://www.fws.gov/locations/kofa-national-wildlife-refuge/hunting",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "scaled-quail",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "鳞斑鹑（scaled quail）是高地猎鸟，联合执照就能打；规则和黑腹翎鹑一样。50 CFR 32.22 在 Leslie Canyon 和 San Bernardino 保护区列了它。委员会令是否对各种鹌鹑分别定季节和限额，本站核实不了。",
+    "seasonsZh": "**2026–27 的日期本站拿不到**：季节由委员会令（Commission Order）开放，「Closed season shall be in effect unless opened by commission order.」（A.R.S. 17-234），日期和限额在 AZGFD 的规定里（azgfd.com 本站不访问）。\n- 2025–26 年的样子（eRegulations 2025 年摘要，二手、已过期，只供了解大致时间）：鹌鹑 2025 年 10 月 17 日–2026 年 2 月 8 日，或 2025 年 12 月 5 日–2026 年 2 月 8 日（摘要只写「Quail」，没分种）。",
+    "bagLimitZh": "2025 年摘要（二手）：鹌鹑每天 15 只、持有 45 只（「Quail 15 per day (45 in possession)」，没分种）。",
+    "sources": [
+      {
+        "label": "A.R.S. § 17-101 Definitions（定义：居民、大型猎物、毛皮动物、掠食动物、候鸟、小型猎物；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00101.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-206 General Hunting License; Exemption（普通狩猎执照；Cornell LII，最后修订 7/1/2021 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-206",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-304 Lawful Methods for Taking Wild Mammals, Birds, and Reptiles（各类猎物的合法猎具；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-304",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-305 Possessing, Transporting, Importing, Exporting, and Selling Carcasses or Parts of Wildlife（猎物的持有、运输、进口（CWD）；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-305",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Seasons and Dates（**2025–26** 季节摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-seasons-and-dates",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Bag Limits（**2025** 限额摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-bag-limits",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "50 CFR 32.22 Arizona（国家野生动物保护区的狩猎规定；govinfo，2025 年 10 月 1 日版 e-CFR 年刊）",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title50-vol9/xml/CFR-2025-title50-vol9-sec32-22.xml",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "montezuma-quail",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "蒙特祖玛鹌鹑（Mearns' quail）是高地猎鸟，联合执照就能打；San Bernardino 保护区列了「Mearns' quail」。2025 年摘要另有一段 12 月 5 日–2 月 8 日的鹌鹑季，但没写是哪种鹌鹑，本站核实不了。",
+    "seasonsZh": "**2026–27 的日期本站拿不到**：季节由委员会令（Commission Order）开放，「Closed season shall be in effect unless opened by commission order.」（A.R.S. 17-234），日期和限额在 AZGFD 的规定里（azgfd.com 本站不访问）。\n- 2025–26 年的样子（eRegulations 2025 年摘要，二手、已过期，只供了解大致时间）：鹌鹑 2025 年 10 月 17 日–2026 年 2 月 8 日，或 2025 年 12 月 5 日–2026 年 2 月 8 日（摘要只写「Quail」，没分种）。",
+    "bagLimitZh": "2025 年摘要（二手）：鹌鹑每天 15 只、持有 45 只（「Quail 15 per day (45 in possession)」，没分种）。",
+    "sources": [
+      {
+        "label": "A.R.S. § 17-101 Definitions（定义：居民、大型猎物、毛皮动物、掠食动物、候鸟、小型猎物；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00101.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-206 General Hunting License; Exemption（普通狩猎执照；Cornell LII，最后修订 7/1/2021 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-206",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-304 Lawful Methods for Taking Wild Mammals, Birds, and Reptiles（各类猎物的合法猎具；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-304",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-305 Possessing, Transporting, Importing, Exporting, and Selling Carcasses or Parts of Wildlife（猎物的持有、运输、进口（CWD）；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-305",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Seasons and Dates（**2025–26** 季节摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-seasons-and-dates",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Bag Limits（**2025** 限额摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-bag-limits",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "50 CFR 32.22 Arizona（国家野生动物保护区的狩猎规定；govinfo，2025 年 10 月 1 日版 e-CFR 年刊）",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title50-vol9/xml/CFR-2025-title50-vol9-sec32-22.xml",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "california-quail",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "州法把所有鹌鹑列为高地猎鸟（「\"Upland game birds\" means quail, partridge, grouse and pheasants.」），但本站读到的规则、摘要和保护区规定**都没有单独提到加州鹌鹑**；它在亚利桑那有没有可猎的种群、季节是否和其他鹌鹑相同，本站核实不了——打之前向 AZGFD 确认。",
+    "seasonsZh": "**2026–27 的日期本站拿不到**：季节由委员会令（Commission Order）开放，「Closed season shall be in effect unless opened by commission order.」（A.R.S. 17-234），日期和限额在 AZGFD 的规定里（azgfd.com 本站不访问）。\n- 2025–26 年的样子（eRegulations 2025 年摘要，二手、已过期，只供了解大致时间）：鹌鹑 2025 年 10 月 17 日–2026 年 2 月 8 日，或 2025 年 12 月 5 日–2026 年 2 月 8 日（摘要只写「Quail」，没分种）。",
+    "bagLimitZh": "2025 年摘要（二手）：鹌鹑每天 15 只、持有 45 只（「Quail 15 per day (45 in possession)」，没分种）。",
+    "sources": [
+      {
+        "label": "A.R.S. § 17-101 Definitions（定义：居民、大型猎物、毛皮动物、掠食动物、候鸟、小型猎物；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00101.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-206 General Hunting License; Exemption（普通狩猎执照；Cornell LII，最后修订 7/1/2021 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-206",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-304 Lawful Methods for Taking Wild Mammals, Birds, and Reptiles（各类猎物的合法猎具；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-304",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-305 Possessing, Transporting, Importing, Exporting, and Selling Carcasses or Parts of Wildlife（猎物的持有、运输、进口（CWD）；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-305",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Seasons and Dates（**2025–26** 季节摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-seasons-and-dates",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Bag Limits（**2025** 限额摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-bag-limits",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "bobwhite-quail",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "**不能打**：亚利桑那的山齿鹑是亚种 masked bobwhite（Colinus virginianus ridgwayi），列为联邦濒危物种（50 CFR 17.11：「Wherever found」，E），「It is unlawful to take endangered wildlife within the United States」（50 CFR 17.21）。Buenos Aires 保护区正在恢复它的种群（「masked bobwhite are being restored」）。在 Buenos Aires 一带打其他鹌鹑时注意辨认。",
+    "sources": [
+      {
+        "label": "50 CFR 17.11 Endangered and threatened wildlife（濒危物种名录：masked bobwhite；govinfo，2025 年 10 月 1 日版）",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title50-vol2/xml/CFR-2025-title50-vol2-sec17-11.xml",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "50 CFR 17.21 Prohibitions（濒危动物禁止猎取；govinfo，2025 年 10 月 1 日版）",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title50-vol2/xml/CFR-2025-title50-vol2-sec17-21.xml",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Buenos Aires National Wildlife Refuge – Hunting（保护区狩猎页面）",
+        "url": "https://www.fws.gov/locations/buenos-aires-national-wildlife-refuge/hunting",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "chukar",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "石鸡（chukar partridge）是高地猎鸟，联合执照就能打。2025–26 年摘要（二手）写 9 月 1 日–2 月 8 日、每天 5 只（「Partridge 5 per day (15 in possession)」）。",
+    "seasonsZh": "**2026–27 的日期本站拿不到**：季节由委员会令（Commission Order）开放，「Closed season shall be in effect unless opened by commission order.」（A.R.S. 17-234），日期和开放单元在 AZGFD 的规定里（azgfd.com 本站不访问）。\n- 2025–26 年的样子（eRegulations 2025 年摘要，二手、已过期，只供了解大致时间）：2025 年 9 月 1 日–2026 年 2 月 8 日。",
+    "bagLimitZh": "2025 年摘要（二手）：每天 5 只、持有 15 只。",
+    "sources": [
+      {
+        "label": "A.R.S. § 17-101 Definitions（定义：居民、大型猎物、毛皮动物、掠食动物、候鸟、小型猎物；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00101.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-206 General Hunting License; Exemption（普通狩猎执照；Cornell LII，最后修订 7/1/2021 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-206",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-304 Lawful Methods for Taking Wild Mammals, Birds, and Reptiles（各类猎物的合法猎具；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-304",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-305 Possessing, Transporting, Importing, Exporting, and Selling Carcasses or Parts of Wildlife（猎物的持有、运输、进口（CWD）；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-305",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Seasons and Dates（**2025–26** 季节摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-seasons-and-dates",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Bag Limits（**2025** 限额摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-bag-limits",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "dusky-grouse",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "蓝镰翅鸡（dusky grouse）是高地猎鸟，联合执照就能打。2025 年摘要（二手）写 9 月 1 日–11 月 9 日、每天 3 只；开放单元本站拿不到。",
+    "seasonsZh": "**2026–27 的日期本站拿不到**：季节由委员会令（Commission Order）开放，「Closed season shall be in effect unless opened by commission order.」（A.R.S. 17-234），日期和开放单元在 AZGFD 的规定里（azgfd.com 本站不访问）。\n- 2025 年的样子（eRegulations 2025 年摘要，二手、已过期，只供了解大致时间）：9 月 1 日–11 月 9 日。",
+    "bagLimitZh": "2025 年摘要（二手）：每天 3 只、持有 9 只（「Dusky Grouse 3 per day (9 in possession)」）。",
+    "sources": [
+      {
+        "label": "A.R.S. § 17-101 Definitions（定义：居民、大型猎物、毛皮动物、掠食动物、候鸟、小型猎物；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00101.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-206 General Hunting License; Exemption（普通狩猎执照；Cornell LII，最后修订 7/1/2021 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-206",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-304 Lawful Methods for Taking Wild Mammals, Birds, and Reptiles（各类猎物的合法猎具；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-304",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-305 Possessing, Transporting, Importing, Exporting, and Selling Carcasses or Parts of Wildlife（猎物的持有、运输、进口（CWD）；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-305",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Seasons and Dates（**2025–26** 季节摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-seasons-and-dates",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Bag Limits（**2025** 限额摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-bag-limits",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "ring-necked-pheasant",
+    "status": "open",
+    "access": [
+      "draw",
+      "otc"
+    ],
+    "summaryZh": "环颈雉是高地猎鸟。R12-4-102 把**非弓猎、非鹰猎的雉鸡猎次**列为抽签标签，**只收申请费**（「Pheasant non-archery, non-falconry | Application fee only」）；弓猎季联合执照就能打（2025 年摘要）。雉鸡不在奖励积分制度里。限定武器猎次的单元和名额在 AZGFD 的抽签手册里——本站拿不到。",
+    "seasonsZh": "**2026–27 的日期本站拿不到**：季节由委员会令（Commission Order）开放，「Closed season shall be in effect unless opened by commission order.」（A.R.S. 17-234），每个猎次的日期、单元和武器在 AZGFD 的抽签手册里（azgfd.com 本站不访问）。\n- 2025–26 年的样子（eRegulations 2025 年摘要，二手、已过期，只供了解大致时间）：限定武器 9 月 1–15 日；弓猎 2025 年 10 月 17 日–2026 年 2 月 8 日。",
+    "bagLimitZh": "2025 年摘要（二手）：每天 2 只、持有 6 只（「Pheasant 2 per day (6 in possession)」）。",
+    "tagFees": [
+      {
+        "id": "pheasant-application-fee",
+        "nameZh": "雉鸡抽签申请费（只收申请费）",
+        "nameEn": "Application Fee",
+        "residentFee": 13,
+        "nonresidentFee": 15,
+        "noteZh": "非弓猎、非鹰猎的雉鸡猎次只收申请费（外州 $15），没有标签费。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "A.R.S. § 17-101 Definitions（定义：居民、大型猎物、毛皮动物、掠食动物、候鸟、小型猎物；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00101.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-206 General Hunting License; Exemption（普通狩猎执照；Cornell LII，最后修订 7/1/2021 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-206",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-304 Lawful Methods for Taking Wild Mammals, Birds, and Reptiles（各类猎物的合法猎具；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-304",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-305 Possessing, Transporting, Importing, Exporting, and Selling Carcasses or Parts of Wildlife（猎物的持有、运输、进口（CWD）；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-305",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Seasons and Dates（**2025–26** 季节摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-seasons-and-dates",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Bag Limits（**2025** 限额摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-bag-limits",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-102 License, Permit, Stamp, and Tag Fees（执照、许可、印花和标签价格；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-102",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-107 Bonus Point System（奖励积分制度；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-107",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "american-crow",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "短嘴鸦在州法里是**非猎物鸟**（nongame bird），由委员会令定能不能打；联邦法规允许各州设乌鸦季（「States may by statute or regulation prescribe a hunting season for crows」），每年合计不超过 124 天、不准在筑巢高峰期打、只准用枪、弓和鹰猎。**亚利桑那有没有开乌鸦季、日期和限额，本站没有核实到**（在 AZGFD 的规定里）。",
+    "seasonsZh": "本站没有核实到。联邦上限：每个日历年合计最多 124 天。",
+    "sources": [
+      {
+        "label": "50 CFR 20.133 Hunting seasons for crows（各州可设乌鸦季；govinfo，2025 年 10 月 1 日版）",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title50-vol9/xml/CFR-2025-title50-vol9-sec20-133.xml",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "A.R.S. § 17-101 Definitions（定义：居民、大型猎物、毛皮动物、掠食动物、候鸟、小型猎物；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00101.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-304 Lawful Methods for Taking Wild Mammals, Birds, and Reptiles（各类猎物的合法猎具；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-304",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  }
+]

@@ -1,0 +1,1115 @@
+[
+  {
+    "speciesId": "mule-deer",
+    "status": "open",
+    "access": [
+      "draw",
+      "otc"
+    ],
+    "summaryZh": "骡鹿**按 GMU 抽签**。**怎么抽**：按 hunt number 申请，鹿（骡鹿和白尾鹿是同一个属）一年只交一份申请、最多 5 个志愿、最多 4 人一组；每个猎次最多 20% 先发给把它填在第 1、2 志愿、积分最高的人，其余随机（每 1 个奖励积分多 1 个随机号）。外州：有角鹿每个猎次最多 10%（向下取整，10 张以下最多 1 张，只有 1 张的不给外州）；无角鹿规则里没有单列上限，但州法规定随机抽签外州 ≤10%。外州人先买 $160 联合执照，申请费 $15（不退），抽中才扣标签费。标签外州 $300。另有**弓猎鹿直接购买标签**（$300，外州名额有限）。打到后 48 小时内上报。AZGFD 网站本站访问不了，**没有猎次清单、中签率和成功率**。",
+    "seasonsZh": "**2026–27 的日期本站拿不到**：季节由委员会令（Commission Order）开放，「Closed season shall be in effect unless opened by commission order.」（A.R.S. 17-234），每个猎次的日期、单元和武器在 AZGFD 的抽签手册里（azgfd.com 本站不访问）。\n- 2025–26 年的样子（eRegulations 2025 年摘要，二手、已过期，只供了解大致时间）：弓猎 2025 年 8 月 22 日–2026 年 1 月 31 日之间按单元不同；枪猎（General）10 月到 12 月 31 日之间；青少年猎次 10 月 3 日–11 月 30 日之间。",
+    "bagLimitZh": "每个日历年 1 头（「1 per calendar year (with exceptions)」，2025 年摘要，二手）；每个猎次的性别和角的要求按委员会令。骡鹿和白尾鹿合在一起算鹿的限额。",
+    "tagFees": [
+      {
+        "id": "deer-application-fee",
+        "nameZh": "抽签申请费（Application Fee）",
+        "nameEn": "Application Fee",
+        "residentFee": 13,
+        "nonresidentFee": 15,
+        "noteZh": "每人每份申请外州 $15、居民 $13，申请时付，不退；只买奖励积分也是这个价（R12-4-102、-104、-107）。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "id": "deer-permit-tag",
+        "nameZh": "鹿抽签标签（Deer Hunt Permit-tag）",
+        "nameEn": "Deer Hunt Permit-tag",
+        "residentFee": 45,
+        "nonresidentFee": 300,
+        "noteZh": "**外州 $300、居民 $45**，抽中才扣（「Deer and Archery Deer」同价）。骡鹿和白尾鹿共用。",
+        "group": "tag",
+        "stage": "if-drawn"
+      },
+      {
+        "id": "deer-youth-permit-tag",
+        "nameZh": "青少年鹿抽签标签（Youth）",
+        "nameEn": "Deer Hunt Permit-tag (Youth)",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "$25，居民外州同价；R12-4-102 列在鹿标签下的「Youth」价。2025 年 eRegulations 摘要（二手）说这个价只用于「Youth-Only」猎次，青少年申请普通猎次付全价。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "id": "archery-deer-nonpermit-tag",
+        "nameZh": "弓猎鹿直接购买标签（Archery Deer Nonpermit-tag）",
+        "nameEn": "Archery Deer Nonpermit-tag",
+        "residentFee": 45,
+        "nonresidentFee": 300,
+        "noteZh": "**外州 $300、居民 $45**，不用抽签，在委员会令开的弓猎季直接买（「Archery deer nonpermit-tags」）。外州名额每年定为前五年平均销量的 10%，向下取到 5 的倍数，按先到先得时间表卖，可能只在网上（R12-4-114(H)）。哪些单元有弓猎直接购买季、日期多久，在委员会令里（本站拿不到）。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zonesNotDrawnZh": "亚利桑那按狩猎管理单元（Game Management Unit，GMU，共 76 个，边界文字见 R12-4-108）开猎次；AZGFD 的 GMU 数据按它的使用条款不允许下载和再发布，所以本站没有画 GMU 地图，猎次也没有列出（猎次清单在 AZGFD 的抽签手册里，本站访问不了）。",
+    "sources": [
+      {
+        "label": "Ariz. Admin. Code R12-4-102 License, Permit, Stamp, and Tag Fees（执照、许可、印花和标签价格；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-102",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-104 Application Procedures for Issuance of Hunt Permit-tags by Computer Draw and Purchase of Bonus Points（电脑抽签申请和购买奖励积分；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-104",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-107 Bonus Point System（奖励积分制度；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-107",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-114 Issuance of Nonpermit-tags and Hunt Permit-tags（直接购买标签和抽签标签的发放、外州名额；Cornell LII，最后修订 11/26/2022 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-114",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "A.R.S. § 17-332 Form and content of license; duplicate licenses; transfer of license prohibited; exceptions; refunds; period of validity; definitions（执照、外州抽签名额 10% 上限、转让；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00332.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-304 Lawful Methods for Taking Wild Mammals, Birds, and Reptiles（各类猎物的合法猎具；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-304",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-308 Wildlife Inspections; Check Stations; Roadblocks; Harvest Reporting; Hunt Surveys（检查站、猎获上报和调查；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-308",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Seasons and Dates（**2025–26** 季节摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-seasons-and-dates",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Bag Limits（**2025** 限额摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-bag-limits",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "coues-deer",
+    "status": "open",
+    "access": [
+      "draw",
+      "otc"
+    ],
+    "summaryZh": "库氏白尾鹿（Coues deer）在州规则里不单列，只写「deer」，和骡鹿同一套抽签。**怎么抽**：按 hunt number 申请，鹿一年只交一份申请、最多 5 个志愿、最多 4 人一组；每个猎次最多 20% 先发给把它填在第 1、2 志愿、积分最高的人，其余随机（每 1 个奖励积分多 1 个随机号）。外州：有角鹿每个猎次最多 10%（向下取整，10 张以下最多 1 张，只有 1 张的不给外州）；无角鹿规则里没有单列上限，但州法规定随机抽签外州 ≤10%。外州人先买 $160 联合执照，申请费 $15（不退），抽中才扣标签费。50 CFR 32.22 把「white-tailed deer」列为 Buenos Aires 和 Leslie Canyon 两个保护区可猎的大型猎物（见「保护区」猎次）。哪些单元、哪些猎次专打白尾鹿，在 AZGFD 的抽签手册里——本站访问不了，**没有猎次清单、中签率和成功率**。",
+    "seasonsZh": "**2026–27 的日期本站拿不到**：季节由委员会令（Commission Order）开放，「Closed season shall be in effect unless opened by commission order.」（A.R.S. 17-234），每个猎次的日期、单元和武器在 AZGFD 的抽签手册里（azgfd.com 本站不访问）。\n- 2025–26 年的样子（eRegulations 2025 年摘要，二手、已过期，只供了解大致时间）：弓猎 2025 年 8 月 22 日–2026 年 1 月 31 日之间按单元不同；枪猎（General）10 月到 12 月 31 日之间；青少年猎次 10 月 3 日–11 月 30 日之间。",
+    "bagLimitZh": "每个日历年 1 头（「1 per calendar year (with exceptions)」，2025 年摘要，二手）；每个猎次的性别和角的要求按委员会令。骡鹿和白尾鹿合在一起算鹿的限额。",
+    "tagFees": [
+      {
+        "id": "deer-application-fee",
+        "nameZh": "抽签申请费（Application Fee）",
+        "nameEn": "Application Fee",
+        "residentFee": 13,
+        "nonresidentFee": 15,
+        "noteZh": "每人每份申请外州 $15、居民 $13，申请时付，不退；只买奖励积分也是这个价（R12-4-102、-104、-107）。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "id": "deer-permit-tag",
+        "nameZh": "鹿抽签标签（Deer Hunt Permit-tag）",
+        "nameEn": "Deer Hunt Permit-tag",
+        "residentFee": 45,
+        "nonresidentFee": 300,
+        "noteZh": "**外州 $300、居民 $45**，抽中才扣（「Deer and Archery Deer」同价）。骡鹿和白尾鹿共用。",
+        "group": "tag",
+        "stage": "if-drawn"
+      },
+      {
+        "id": "deer-youth-permit-tag",
+        "nameZh": "青少年鹿抽签标签（Youth）",
+        "nameEn": "Deer Hunt Permit-tag (Youth)",
+        "residentFee": 25,
+        "nonresidentFee": 25,
+        "noteZh": "$25，居民外州同价；R12-4-102 列在鹿标签下的「Youth」价。2025 年 eRegulations 摘要（二手）说这个价只用于「Youth-Only」猎次，青少年申请普通猎次付全价。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "id": "archery-deer-nonpermit-tag",
+        "nameZh": "弓猎鹿直接购买标签（Archery Deer Nonpermit-tag）",
+        "nameEn": "Archery Deer Nonpermit-tag",
+        "residentFee": 45,
+        "nonresidentFee": 300,
+        "noteZh": "**外州 $300、居民 $45**，不用抽签，在委员会令开的弓猎季直接买（「Archery deer nonpermit-tags」）。外州名额每年定为前五年平均销量的 10%，向下取到 5 的倍数，按先到先得时间表卖，可能只在网上（R12-4-114(H)）。哪些单元有弓猎直接购买季、日期多久，在委员会令里（本站拿不到）。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zonesNotDrawnZh": "亚利桑那按狩猎管理单元（Game Management Unit，GMU，共 76 个，边界文字见 R12-4-108）开猎次；AZGFD 的 GMU 数据按它的使用条款不允许下载和再发布，所以本站没有画 GMU 地图，猎次也没有列出（猎次清单在 AZGFD 的抽签手册里，本站访问不了）。",
+    "sources": [
+      {
+        "label": "Ariz. Admin. Code R12-4-102 License, Permit, Stamp, and Tag Fees（执照、许可、印花和标签价格；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-102",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-104 Application Procedures for Issuance of Hunt Permit-tags by Computer Draw and Purchase of Bonus Points（电脑抽签申请和购买奖励积分；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-104",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-107 Bonus Point System（奖励积分制度；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-107",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-114 Issuance of Nonpermit-tags and Hunt Permit-tags（直接购买标签和抽签标签的发放、外州名额；Cornell LII，最后修订 11/26/2022 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-114",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "A.R.S. § 17-332 Form and content of license; duplicate licenses; transfer of license prohibited; exceptions; refunds; period of validity; definitions（执照、外州抽签名额 10% 上限、转让；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00332.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-304 Lawful Methods for Taking Wild Mammals, Birds, and Reptiles（各类猎物的合法猎具；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-304",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-308 Wildlife Inspections; Check Stations; Roadblocks; Harvest Reporting; Hunt Surveys（检查站、猎获上报和调查；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-308",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "50 CFR 32.22 Arizona（国家野生动物保护区的狩猎规定；govinfo，2025 年 10 月 1 日版 e-CFR 年刊）",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title50-vol9/xml/CFR-2025-title50-vol9-sec32-22.xml",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Seasons and Dates（**2025–26** 季节摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-seasons-and-dates",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Bag Limits（**2025** 限额摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-bag-limits",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "elk",
+    "status": "open",
+    "access": [
+      "draw"
+    ],
+    "summaryZh": "马鹿按 GMU 抽签。**怎么抽**：按 hunt number 申请，马鹿一年只交一份申请、最多 5 个志愿、最多 4 人一组；每个猎次最多 20% 先发给把它填在第 1、2 志愿、积分最高的人，其余随机（每 1 个奖励积分多 1 个随机号）。外州：公马鹿每个猎次最多 10%（向下取整）；母马鹿规则里没有单列上限，州法随机抽签外州 ≤10%。外州人先买 $160 联合执照，申请费 $15（不退），抽中才扣标签费。标签外州 **$650**（青少年 $50）。R12-4-102 也有马鹿直接购买标签的价格（$650），有没有这种猎次看委员会令。AZGFD 网站本站访问不了，**没有猎次清单和中签率**。",
+    "seasonsZh": "**2026–27 的日期本站拿不到**：季节由委员会令（Commission Order）开放，「Closed season shall be in effect unless opened by commission order.」（A.R.S. 17-234），每个猎次的日期、单元和武器在 AZGFD 的抽签手册里（azgfd.com 本站不访问）。\n- 2025 年的样子（eRegulations 2025 年摘要，二手、已过期，只供了解大致时间）：弓猎最早 8 月 1 日开，前装枪最早 9 月 26 日，枪猎最早 9 月 12 日；青少年 10 月 3–12 日或 10 月 10–16 日；另有 HAM（手枪、弓、前装枪）等限定武器猎次。",
+    "bagLimitZh": "每个日历年 1 头（「1 per calendar year (with exceptions)」，2025 年摘要，二手）。",
+    "tagFees": [
+      {
+        "id": "elk-application-fee",
+        "nameZh": "抽签申请费（Application Fee）",
+        "nameEn": "Application Fee",
+        "residentFee": 13,
+        "nonresidentFee": 15,
+        "noteZh": "每人每份申请外州 $15、居民 $13，申请时付，不退；只买奖励积分也是这个价（R12-4-102、-104、-107）。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "id": "elk-permit-tag",
+        "nameZh": "马鹿抽签标签（Elk Hunt Permit-tag）",
+        "nameEn": "Elk Hunt Permit-tag",
+        "residentFee": 135,
+        "nonresidentFee": 650,
+        "noteZh": "**外州 $650、居民 $135**，抽中才扣。",
+        "group": "tag",
+        "stage": "if-drawn"
+      },
+      {
+        "id": "elk-youth-permit-tag",
+        "nameZh": "青少年马鹿抽签标签（Youth）",
+        "nameEn": "Elk Hunt Permit-tag (Youth)",
+        "residentFee": 50,
+        "nonresidentFee": 50,
+        "noteZh": "$50，居民外州同价（R12-4-102「Youth」价）。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "id": "elk-nonpermit-tag",
+        "nameZh": "马鹿直接购买标签（Elk Nonpermit-tag）",
+        "nameEn": "Elk Nonpermit-tag",
+        "residentFee": 135,
+        "nonresidentFee": 650,
+        "noteZh": "R12-4-102 定了价（外州 $650）；只在委员会令开了不编号的马鹿季时才卖，本站核对不了 2026 年有没有。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zonesNotDrawnZh": "亚利桑那按狩猎管理单元（Game Management Unit，GMU，共 76 个，边界文字见 R12-4-108）开猎次；AZGFD 的 GMU 数据按它的使用条款不允许下载和再发布，所以本站没有画 GMU 地图，猎次也没有列出（猎次清单在 AZGFD 的抽签手册里，本站访问不了）。",
+    "sources": [
+      {
+        "label": "Ariz. Admin. Code R12-4-102 License, Permit, Stamp, and Tag Fees（执照、许可、印花和标签价格；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-102",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-104 Application Procedures for Issuance of Hunt Permit-tags by Computer Draw and Purchase of Bonus Points（电脑抽签申请和购买奖励积分；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-104",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-107 Bonus Point System（奖励积分制度；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-107",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-114 Issuance of Nonpermit-tags and Hunt Permit-tags（直接购买标签和抽签标签的发放、外州名额；Cornell LII，最后修订 11/26/2022 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-114",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "A.R.S. § 17-332 Form and content of license; duplicate licenses; transfer of license prohibited; exceptions; refunds; period of validity; definitions（执照、外州抽签名额 10% 上限、转让；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00332.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-304 Lawful Methods for Taking Wild Mammals, Birds, and Reptiles（各类猎物的合法猎具；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-304",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-308 Wildlife Inspections; Check Stations; Roadblocks; Harvest Reporting; Hunt Surveys（检查站、猎获上报和调查；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-308",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Seasons and Dates（**2025–26** 季节摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-seasons-and-dates",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Bag Limits（**2025** 限额摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-bag-limits",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "pronghorn",
+    "status": "open",
+    "access": [
+      "draw"
+    ],
+    "summaryZh": "叉角羚按 GMU 抽签。**怎么抽**：按 hunt number 申请，叉角羚一年只交一份申请、最多 5 个志愿、最多 4 人一组；每个猎次最多 20% 先发给把它填在第 1、2 志愿、积分最高的人，其余随机（每 1 个奖励积分多 1 个随机号）。外州：每个猎次最多 10%（向下取整，10 张以下最多 1 张，只有 1 张的不给外州）。外州人先买 $160 联合执照，申请费 $15（不退），抽中才扣标签费。标签外州 **$550**。AZGFD 网站本站访问不了，**没有猎次清单和中签率**。",
+    "seasonsZh": "**2026–27 的日期本站拿不到**：季节由委员会令（Commission Order）开放，「Closed season shall be in effect unless opened by commission order.」（A.R.S. 17-234），每个猎次的日期、单元和武器在 AZGFD 的抽签手册里（azgfd.com 本站不访问）。\n- 2025 年的样子（eRegulations 2025 年摘要，二手、已过期，只供了解大致时间）：枪猎 9 月 5–14 日、9 月 12–18 日或 10 月 3–12 日；前装枪 9 月 5–14 日或 10 月 3–12 日；弓猎 8 月 22 日–9 月 4 日或 8 月 22 日–9 月 11 日。",
+    "bagLimitZh": "每个日历年 1 头（「1 per calendar year (with exceptions)」，2025 年摘要，二手）。",
+    "tagFees": [
+      {
+        "id": "pronghorn-application-fee",
+        "nameZh": "抽签申请费（Application Fee）",
+        "nameEn": "Application Fee",
+        "residentFee": 13,
+        "nonresidentFee": 15,
+        "noteZh": "每人每份申请外州 $15、居民 $13，申请时付，不退；只买奖励积分也是这个价（R12-4-102、-104、-107）。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "id": "pronghorn-permit-tag",
+        "nameZh": "叉角羚抽签标签（Pronghorn Hunt Permit-tag）",
+        "nameEn": "Pronghorn Hunt Permit-tag",
+        "residentFee": 90,
+        "nonresidentFee": 550,
+        "noteZh": "**外州 $550、居民 $90**，抽中才扣。",
+        "group": "tag",
+        "stage": "if-drawn"
+      }
+    ],
+    "zonesNotDrawnZh": "亚利桑那按狩猎管理单元（Game Management Unit，GMU，共 76 个，边界文字见 R12-4-108）开猎次；AZGFD 的 GMU 数据按它的使用条款不允许下载和再发布，所以本站没有画 GMU 地图，猎次也没有列出（猎次清单在 AZGFD 的抽签手册里，本站访问不了）。",
+    "sources": [
+      {
+        "label": "Ariz. Admin. Code R12-4-102 License, Permit, Stamp, and Tag Fees（执照、许可、印花和标签价格；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-102",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-104 Application Procedures for Issuance of Hunt Permit-tags by Computer Draw and Purchase of Bonus Points（电脑抽签申请和购买奖励积分；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-104",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-107 Bonus Point System（奖励积分制度；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-107",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-114 Issuance of Nonpermit-tags and Hunt Permit-tags（直接购买标签和抽签标签的发放、外州名额；Cornell LII，最后修订 11/26/2022 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-114",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "A.R.S. § 17-332 Form and content of license; duplicate licenses; transfer of license prohibited; exceptions; refunds; period of validity; definitions（执照、外州抽签名额 10% 上限、转让；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00332.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-304 Lawful Methods for Taking Wild Mammals, Birds, and Reptiles（各类猎物的合法猎具；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-304",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-308 Wildlife Inspections; Check Stations; Roadblocks; Harvest Reporting; Hunt Surveys（检查站、猎获上报和调查；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-308",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Seasons and Dates（**2025–26** 季节摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-seasons-and-dates",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Bag Limits（**2025** 限额摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-bag-limits",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "desert-bighorn-sheep",
+    "status": "open",
+    "access": [
+      "draw",
+      "auction-raffle"
+    ],
+    "summaryZh": "沙漠大角羊按 GMU 抽签，**终身限 1 只**（每个亚种；「Rocky Mountain or desert bighorn sheep if the person has met the lifetime bag limit for that sub-species」）。**怎么抽**：按 hunt number 申请，大角羊一年只交一份申请、最多 5 个志愿、最多 4 人一组；每个猎次最多 20% 先发给把它填在第 1、2 志愿、积分最高的人，其余随机（每 1 个奖励积分多 1 个随机号）。外州：每次抽签最多 1 张或总数的 10%（取大），每个猎次最多一半、最多 2 张；奖励积分轮是**全州合计最多 20%**（不是每个猎次 20%）。外州人先买 $160 联合执照，申请费 $15（不退），抽中才扣标签费。标签外州 **$1,800**。打到后季末 3 天内带完整的角和头骨检查，AZGFD 在一只角上打封印，没封印的角不能持有（R12-4-308、-305）。每个物种每年最多 3 张特别标签由非营利组织拍卖或抽奖（A.R.S. 17-346）。AZGFD 网站本站访问不了，**没有猎次清单和中签率**。",
+    "seasonsZh": "**2026–27 的日期本站拿不到**：季节由委员会令（Commission Order）开放，「Closed season shall be in effect unless opened by commission order.」（A.R.S. 17-234），每个猎次的日期、单元和武器在 AZGFD 的抽签手册里（azgfd.com 本站不访问）。\n- 2025 年的样子（eRegulations 2025 年摘要，二手、已过期，只供了解大致时间）：最早的季 2025 年 10 月 1 日开。\n- 保护区：Kofa、Cabeza Prieta、Imperial、Havasu（只准步枪）、Bill Williams River 都开放沙漠大角羊（见「保护区」猎次）。",
+    "bagLimitZh": "终身 1 只（每个亚种分开算，R12-4-104(J)(1)）。",
+    "tagFees": [
+      {
+        "id": "sheep-application-fee",
+        "nameZh": "抽签申请费（Application Fee）",
+        "nameEn": "Application Fee",
+        "residentFee": 13,
+        "nonresidentFee": 15,
+        "noteZh": "每人每份申请外州 $15、居民 $13，申请时付，不退；只买奖励积分也是这个价（R12-4-102、-104、-107）。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "id": "sheep-permit-tag",
+        "nameZh": "大角羊抽签标签（Bighorn Sheep Hunt Permit-tag）",
+        "nameEn": "Bighorn Sheep Hunt Permit-tag",
+        "residentFee": 300,
+        "nonresidentFee": 1800,
+        "noteZh": "**外州 $1,800、居民 $300**，抽中才扣。",
+        "group": "tag",
+        "stage": "if-drawn"
+      }
+    ],
+    "zonesNotDrawnZh": "亚利桑那按狩猎管理单元（Game Management Unit，GMU，共 76 个，边界文字见 R12-4-108）开猎次；AZGFD 的 GMU 数据按它的使用条款不允许下载和再发布，所以本站没有画 GMU 地图，猎次也没有列出（猎次清单在 AZGFD 的抽签手册里，本站访问不了）。",
+    "sources": [
+      {
+        "label": "Ariz. Admin. Code R12-4-102 License, Permit, Stamp, and Tag Fees（执照、许可、印花和标签价格；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-102",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-104 Application Procedures for Issuance of Hunt Permit-tags by Computer Draw and Purchase of Bonus Points（电脑抽签申请和购买奖励积分；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-104",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-107 Bonus Point System（奖励积分制度；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-107",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-114 Issuance of Nonpermit-tags and Hunt Permit-tags（直接购买标签和抽签标签的发放、外州名额；Cornell LII，最后修订 11/26/2022 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-114",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "A.R.S. § 17-332 Form and content of license; duplicate licenses; transfer of license prohibited; exceptions; refunds; period of validity; definitions（执照、外州抽签名额 10% 上限、转让；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00332.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-308 Wildlife Inspections; Check Stations; Roadblocks; Harvest Reporting; Hunt Surveys（检查站、猎获上报和调查；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-308",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-305 Possessing, Transporting, Importing, Exporting, and Selling Carcasses or Parts of Wildlife（猎物的持有、运输、进口（CWD）；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-305",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-120 Issuance, Sale, and Transfer of Special Big Game Tags（特别大型猎物标签（拍卖和抽奖）；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-120",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "A.R.S. § 17-346 Special big game license tags（特别大型猎物标签；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00346.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "50 CFR 32.22 Arizona（国家野生动物保护区的狩猎规定；govinfo，2025 年 10 月 1 日版 e-CFR 年刊）",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title50-vol9/xml/CFR-2025-title50-vol9-sec32-22.xml",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Seasons and Dates（**2025–26** 季节摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-seasons-and-dates",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Bag Limits（**2025** 限额摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-bag-limits",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "rocky-mountain-bighorn-sheep",
+    "status": "open",
+    "access": [
+      "draw",
+      "auction-raffle"
+    ],
+    "summaryZh": "州规则把落基山大角羊和沙漠大角羊分开算终身限额（「Rocky Mountain or desert bighorn sheep if the person has met the lifetime bag limit for that sub-species」），两者用同一个大角羊标签和抽签。**怎么抽**：按 hunt number 申请，大角羊一年只交一份申请、最多 5 个志愿、最多 4 人一组；每个猎次最多 20% 先发给把它填在第 1、2 志愿、积分最高的人，其余随机（每 1 个奖励积分多 1 个随机号）。外州：每次抽签最多 1 张或总数的 10%（取大），每个猎次最多一半、最多 2 张；奖励积分轮是**全州合计最多 20%**（不是每个猎次 20%）。外州人先买 $160 联合执照，申请费 $15（不退），抽中才扣标签费。标签外州 **$1,800**。打到后季末 3 天内带完整的角和头骨检查，AZGFD 在一只角上打封印，没封印的角不能持有（R12-4-308、-305）。每个物种每年最多 3 张特别标签由非营利组织拍卖或抽奖（A.R.S. 17-346）。哪些单元有落基山大角羊猎次在 AZGFD 的抽签手册里——本站访问不了，**没有猎次清单和中签率**。",
+    "seasonsZh": "**2026–27 的日期本站拿不到**：季节由委员会令（Commission Order）开放，「Closed season shall be in effect unless opened by commission order.」（A.R.S. 17-234），每个猎次的日期、单元和武器在 AZGFD 的抽签手册里（azgfd.com 本站不访问）。",
+    "bagLimitZh": "终身 1 只（和沙漠大角羊分开算，R12-4-104(J)(1)）。",
+    "tagFees": [
+      {
+        "id": "sheep-application-fee",
+        "nameZh": "抽签申请费（Application Fee）",
+        "nameEn": "Application Fee",
+        "residentFee": 13,
+        "nonresidentFee": 15,
+        "noteZh": "每人每份申请外州 $15、居民 $13，申请时付，不退；只买奖励积分也是这个价（R12-4-102、-104、-107）。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "id": "sheep-permit-tag",
+        "nameZh": "大角羊抽签标签（Bighorn Sheep Hunt Permit-tag）",
+        "nameEn": "Bighorn Sheep Hunt Permit-tag",
+        "residentFee": 300,
+        "nonresidentFee": 1800,
+        "noteZh": "**外州 $1,800、居民 $300**，抽中才扣。",
+        "group": "tag",
+        "stage": "if-drawn"
+      }
+    ],
+    "zonesNotDrawnZh": "亚利桑那按狩猎管理单元（Game Management Unit，GMU，共 76 个，边界文字见 R12-4-108）开猎次；AZGFD 的 GMU 数据按它的使用条款不允许下载和再发布，所以本站没有画 GMU 地图，猎次也没有列出（猎次清单在 AZGFD 的抽签手册里，本站访问不了）。",
+    "sources": [
+      {
+        "label": "Ariz. Admin. Code R12-4-102 License, Permit, Stamp, and Tag Fees（执照、许可、印花和标签价格；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-102",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-104 Application Procedures for Issuance of Hunt Permit-tags by Computer Draw and Purchase of Bonus Points（电脑抽签申请和购买奖励积分；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-104",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-107 Bonus Point System（奖励积分制度；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-107",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-114 Issuance of Nonpermit-tags and Hunt Permit-tags（直接购买标签和抽签标签的发放、外州名额；Cornell LII，最后修订 11/26/2022 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-114",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "A.R.S. § 17-332 Form and content of license; duplicate licenses; transfer of license prohibited; exceptions; refunds; period of validity; definitions（执照、外州抽签名额 10% 上限、转让；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00332.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-308 Wildlife Inspections; Check Stations; Roadblocks; Harvest Reporting; Hunt Surveys（检查站、猎获上报和调查；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-308",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-305 Possessing, Transporting, Importing, Exporting, and Selling Carcasses or Parts of Wildlife（猎物的持有、运输、进口（CWD）；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-305",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-120 Issuance, Sale, and Transfer of Special Big Game Tags（特别大型猎物标签（拍卖和抽奖）；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-120",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "A.R.S. § 17-346 Special big game license tags（特别大型猎物标签；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00346.htm",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "bison",
+    "status": "open",
+    "access": [
+      "draw",
+      "auction-raffle"
+    ],
+    "summaryZh": "美洲野牛在 **House Rock（Unit 12A、12B、13A）和 Raymond（Unit 5A、5B）** 两个牛群打，**终身限 1 头**；按抽签（奖励积分轮全州合计 20%），外州每次抽签最多 1 张或 10%、每个猎次最多 2 张。标签外州 **成年公牛 / 任意 $5,400**、成年母牛 $3,250、1 岁牛 $1,750。持标签的人要参加说明会、按顺序在指定区域打、只打 AZGFD 工作人员指定的那头，季末 3 天内网上检查（R12-4-306）。R12-4-306 也提到野牛直接购买标签和电子标签。AZGFD 网站本站访问不了，**没有猎次清单和中签率**。",
+    "seasonsZh": "**2026–27 的日期本站拿不到**：季节由委员会令（Commission Order）开放，「Closed season shall be in effect unless opened by commission order.」（A.R.S. 17-234），每个猎次的日期、单元和武器在 AZGFD 的抽签手册里（azgfd.com 本站不访问）。\n- 2025 年的样子（eRegulations 2025 年摘要，二手、已过期，只供了解大致时间）：8 月 1 日–12 月 23 日之间按猎次；另有「Limited Opportunity」猎次（如 #7512：9 月 12 日–10 月 1 日）。",
+    "bagLimitZh": "终身 1 头（R12-4-104(J)(2)）。",
+    "tagFees": [
+      {
+        "id": "bison-application-fee",
+        "nameZh": "抽签申请费（Application Fee）",
+        "nameEn": "Application Fee",
+        "residentFee": 13,
+        "nonresidentFee": 15,
+        "noteZh": "每人每份申请外州 $15、居民 $13，申请时付，不退；只买奖励积分也是这个价（R12-4-102、-104、-107）。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "id": "bison-bull-permit-tag",
+        "nameZh": "野牛抽签标签：成年公牛或任意（Adult Bulls or any Bison）",
+        "nameEn": "Bison Hunt Permit-tag (Adult Bulls or any Bison)",
+        "residentFee": 1100,
+        "nonresidentFee": 5400,
+        "noteZh": "**外州 $5,400、居民 $1,100**，抽中才扣。",
+        "group": "tag",
+        "stage": "if-drawn"
+      },
+      {
+        "id": "bison-cow-permit-tag",
+        "nameZh": "野牛抽签标签：成年母牛（Adult Cows）",
+        "nameEn": "Bison Hunt Permit-tag (Adult Cows)",
+        "residentFee": 650,
+        "nonresidentFee": 3250,
+        "noteZh": "外州 $3,250、居民 $650。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "id": "bison-yearling-permit-tag",
+        "nameZh": "野牛抽签标签：1 岁牛（Yearling）",
+        "nameEn": "Bison Hunt Permit-tag (Yearling)",
+        "residentFee": 350,
+        "nonresidentFee": 1750,
+        "noteZh": "外州 $1,750、居民 $350。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "id": "bison-cow-yearling-permit-tag",
+        "nameZh": "野牛抽签标签：母牛或 1 岁牛（Cow or Yearling）",
+        "nameEn": "Bison Hunt Permit-tag (Cow or Yearling)",
+        "residentFee": 650,
+        "nonresidentFee": 3250,
+        "noteZh": "外州 $3,250、居民 $650。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      }
+    ],
+    "zonesNotDrawnZh": "亚利桑那按狩猎管理单元（Game Management Unit，GMU，共 76 个，边界文字见 R12-4-108）开猎次；AZGFD 的 GMU 数据按它的使用条款不允许下载和再发布，所以本站没有画 GMU 地图，猎次也没有列出（猎次清单在 AZGFD 的抽签手册里，本站访问不了）。",
+    "sources": [
+      {
+        "label": "Ariz. Admin. Code R12-4-102 License, Permit, Stamp, and Tag Fees（执照、许可、印花和标签价格；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-102",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-104 Application Procedures for Issuance of Hunt Permit-tags by Computer Draw and Purchase of Bonus Points（电脑抽签申请和购买奖励积分；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-104",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-107 Bonus Point System（奖励积分制度；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-107",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-114 Issuance of Nonpermit-tags and Hunt Permit-tags（直接购买标签和抽签标签的发放、外州名额；Cornell LII，最后修订 11/26/2022 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-114",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "A.R.S. § 17-332 Form and content of license; duplicate licenses; transfer of license prohibited; exceptions; refunds; period of validity; definitions（执照、外州抽签名额 10% 上限、转让；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00332.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-306 Bison Hunt Requirements（野牛狩猎要求；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-306",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-304 Lawful Methods for Taking Wild Mammals, Birds, and Reptiles（各类猎物的合法猎具；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-304",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Seasons and Dates（**2025–26** 季节摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-seasons-and-dates",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Bag Limits（**2025** 限额摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-bag-limits",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "black-bear",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "美洲黑熊既有**直接购买标签**（nonpermit-tag，外州 $150）也有**抽签标签**（$150，熊在奖励积分制度里）。**猎犬只准 8 月 1 日–12 月 31 日用**，追到树上或围住后要马上打或放走。打到后 **48 小时内电话或当面上报**，**10 天内交验头骨、皮和性别证明**（R12-4-308）。不准放任何吸引熊的东西（R12-4-303）。外州可以买只追不杀许可（$100）在 pursuit-only 季用狗追熊。哪些单元直接买、哪些抽签、季节和单元限额在委员会令里——本站拿不到。",
+    "seasonsZh": "**2026–27 的日期本站拿不到**：季节由委员会令（Commission Order）开放，「Closed season shall be in effect unless opened by commission order.」（A.R.S. 17-234），每个猎次的日期、单元和武器在 AZGFD 的抽签手册里（azgfd.com 本站不访问）。\n- 2025 年的样子（eRegulations 2025 年摘要，二手、已过期，只供了解大致时间）：春季直接购买 3 月 21 日–4 月 24 日（部分区不同）；秋季 8 月 8 日起按猎区；另有弓猎。",
+    "bagLimitZh": "每个日历年 1 只（「Bear 1 per calendar year」，2025 年摘要，二手）。",
+    "tagFees": [
+      {
+        "id": "bear-nonpermit-tag",
+        "nameZh": "熊直接购买标签（Bear Nonpermit-tag）",
+        "nameEn": "Bear Nonpermit-tag",
+        "residentFee": 25,
+        "nonresidentFee": 150,
+        "noteZh": "**外州 $150、居民 $25**，在委员会令开的不编号熊季直接买（R12-4-114(B)）。",
+        "group": "tag",
+        "stage": "buy"
+      },
+      {
+        "id": "bear-application-fee",
+        "nameZh": "抽签申请费（Application Fee）",
+        "nameEn": "Application Fee",
+        "residentFee": 13,
+        "nonresidentFee": 15,
+        "noteZh": "每人每份申请外州 $15、居民 $13，申请时付，不退；只买奖励积分也是这个价（R12-4-102、-104、-107）。",
+        "group": "application",
+        "stage": "apply",
+        "optional": true
+      },
+      {
+        "id": "bear-permit-tag",
+        "nameZh": "熊抽签标签（Bear Hunt Permit-tag）",
+        "nameEn": "Bear Hunt Permit-tag",
+        "residentFee": 25,
+        "nonresidentFee": 150,
+        "noteZh": "抽签的熊猎次用；外州 $150、居民 $25，抽中才扣。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      }
+    ],
+    "zonesNotDrawnZh": "亚利桑那按狩猎管理单元（Game Management Unit，GMU，共 76 个，边界文字见 R12-4-108）开猎次；AZGFD 的 GMU 数据按它的使用条款不允许下载和再发布，所以本站没有画 GMU 地图，猎次也没有列出（猎次清单在 AZGFD 的抽签手册里，本站访问不了）。",
+    "sources": [
+      {
+        "label": "Ariz. Admin. Code R12-4-102 License, Permit, Stamp, and Tag Fees（执照、许可、印花和标签价格；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-102",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-114 Issuance of Nonpermit-tags and Hunt Permit-tags（直接购买标签和抽签标签的发放、外州名额；Cornell LII，最后修订 11/26/2022 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-114",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-107 Bonus Point System（奖励积分制度；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-107",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-304 Lawful Methods for Taking Wild Mammals, Birds, and Reptiles（各类猎物的合法猎具；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-304",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-308 Wildlife Inspections; Check Stations; Roadblocks; Harvest Reporting; Hunt Surveys（检查站、猎获上报和调查；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-308",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-303 Unlawful Activities, Ammunition, Devices, and Methods（禁止的行为、弹药、器械和方法；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-303",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-318 Seasons for Lawfully Taking Wild Mammals, Birds, and Reptiles（季节类型（HAM、限定武器、青少年等）；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-318",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Seasons and Dates（**2025–26** 季节摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-seasons-and-dates",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Bag Limits（**2025** 限额摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-bag-limits",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "javelina",
+    "status": "open",
+    "access": [
+      "draw",
+      "otc"
+    ],
+    "summaryZh": "领西貒（javelina）按 GMU 抽签，也有**弓猎直接购买标签**（$100，外州）。**怎么抽**：按 hunt number 申请，领西貒一年只交一份申请、最多 5 个志愿、最多 4 人一组；每个猎次最多 20% 先发给把它填在第 1、2 志愿、积分最高的人，其余随机（每 1 个奖励积分多 1 个随机号）。规则里没有外州上限，州法规定随机抽签外州 ≤10%。外州人先买 $160 联合执照，申请费 $15（不退），抽中才扣标签费。标签外州 **$100**（青少年 $15）。可用的猎具比鹿多：.22 和 5 mm 马格南边缘发火步枪、投矛器也行（R12-4-304(B)(6)）。Buenos Aires 保护区有 HAM（手枪、弓、前装枪）猎次。AZGFD 网站本站访问不了，**没有猎次清单和中签率**。",
+    "seasonsZh": "**2026–27 的日期本站拿不到**：季节由委员会令（Commission Order）开放，「Closed season shall be in effect unless opened by commission order.」（A.R.S. 17-234），每个猎次的日期、单元和武器在 AZGFD 的抽签手册里（azgfd.com 本站不访问）。\n- 2025 年的样子（eRegulations 2025 年摘要，二手、已过期，只供了解大致时间）：春季弓猎 1 月 1–23 日；弓猎直接购买（部分单元）1 月 1 日–12 月 31 日；青少年猎次 10 月 3 日–11 月 20 日之间。",
+    "bagLimitZh": "每个日历年 2 头（「Javelina 2 per calendar year」，2025 年摘要，二手）。",
+    "tagFees": [
+      {
+        "id": "javelina-application-fee",
+        "nameZh": "抽签申请费（Application Fee）",
+        "nameEn": "Application Fee",
+        "residentFee": 13,
+        "nonresidentFee": 15,
+        "noteZh": "每人每份申请外州 $15、居民 $13，申请时付，不退；只买奖励积分也是这个价（R12-4-102、-104、-107）。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "id": "javelina-permit-tag",
+        "nameZh": "领西貒抽签标签（Javelina Hunt Permit-tag）",
+        "nameEn": "Javelina Hunt Permit-tag",
+        "residentFee": 25,
+        "nonresidentFee": 100,
+        "noteZh": "**外州 $100、居民 $25**，抽中才扣。",
+        "group": "tag",
+        "stage": "if-drawn"
+      },
+      {
+        "id": "javelina-youth-permit-tag",
+        "nameZh": "青少年领西貒抽签标签（Youth）",
+        "nameEn": "Javelina Hunt Permit-tag (Youth)",
+        "residentFee": 15,
+        "nonresidentFee": 15,
+        "noteZh": "$15，居民外州同价。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "id": "javelina-nonpermit-tag",
+        "nameZh": "领西貒直接购买标签（Javelina Nonpermit-tag）",
+        "nameEn": "Javelina Nonpermit-tag",
+        "residentFee": 25,
+        "nonresidentFee": 100,
+        "noteZh": "外州 $100、居民 $25，委员会令开不编号的领西貒季（如弓猎）时直接买。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zonesNotDrawnZh": "亚利桑那按狩猎管理单元（Game Management Unit，GMU，共 76 个，边界文字见 R12-4-108）开猎次；AZGFD 的 GMU 数据按它的使用条款不允许下载和再发布，所以本站没有画 GMU 地图，猎次也没有列出（猎次清单在 AZGFD 的抽签手册里，本站访问不了）。",
+    "sources": [
+      {
+        "label": "Ariz. Admin. Code R12-4-102 License, Permit, Stamp, and Tag Fees（执照、许可、印花和标签价格；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-102",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-104 Application Procedures for Issuance of Hunt Permit-tags by Computer Draw and Purchase of Bonus Points（电脑抽签申请和购买奖励积分；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-104",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-107 Bonus Point System（奖励积分制度；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-107",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-114 Issuance of Nonpermit-tags and Hunt Permit-tags（直接购买标签和抽签标签的发放、外州名额；Cornell LII，最后修订 11/26/2022 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-114",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "A.R.S. § 17-332 Form and content of license; duplicate licenses; transfer of license prohibited; exceptions; refunds; period of validity; definitions（执照、外州抽签名额 10% 上限、转让；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00332.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-304 Lawful Methods for Taking Wild Mammals, Birds, and Reptiles（各类猎物的合法猎具；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-304",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-308 Wildlife Inspections; Check Stations; Roadblocks; Harvest Reporting; Hunt Surveys（检查站、猎获上报和调查；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-308",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "50 CFR 32.22 Arizona（国家野生动物保护区的狩猎规定；govinfo，2025 年 10 月 1 日版 e-CFR 年刊）",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title50-vol9/xml/CFR-2025-title50-vol9-sec32-22.xml",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Seasons and Dates（**2025–26** 季节摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-seasons-and-dates",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Bag Limits（**2025** 限额摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-bag-limits",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "mountain-lion",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "美洲狮**不抽签**：买直接购买标签（外州 **$75**、居民 $15），美洲狮不在奖励积分制度里。可以用猎犬（追到树上或围住后马上打或放走），全天开放的季节可以用人工光源（不能装在车船上）。打到后 **48 小时内上报**，**10 天内交验头骨、皮和性别证明**。外州可以买只追不杀许可（$100）。开放单元、季节和单元限额在委员会令里——本站拿不到。",
+    "seasonsZh": "**2026–27 的日期本站拿不到**：季节由委员会令（Commission Order）开放，「Closed season shall be in effect unless opened by commission order.」（A.R.S. 17-234），每个猎次的日期、单元和武器在 AZGFD 的抽签手册里（azgfd.com 本站不访问）。\n- 2025–26 年的样子（eRegulations 2025 年摘要，二手、已过期，只供了解大致时间）：枪猎、弓猎和只追不杀 2025 年 8 月 22 日–2026 年 5 月 31 日。",
+    "bagLimitZh": "每个日历年 1 只（「Mountain Lion 1 per calendar year」，2025 年摘要，二手）。",
+    "tagFees": [
+      {
+        "id": "lion-nonpermit-tag",
+        "nameZh": "美洲狮直接购买标签（Mountain Lion Nonpermit-tag）",
+        "nameEn": "Mountain Lion Nonpermit-tag",
+        "residentFee": 15,
+        "nonresidentFee": 75,
+        "noteZh": "**外州 $75、居民 $15**（R12-4-102）。",
+        "group": "tag",
+        "stage": "buy"
+      },
+      {
+        "id": "lion-pursuit-only-permit",
+        "nameZh": "只追不杀许可（Pursuit-only Permit）",
+        "nameEn": "Pursuit-only Permit",
+        "residentFee": 20,
+        "nonresidentFee": 100,
+        "noteZh": "外州 $100，只追不杀季用狗追美洲狮（不能杀）。",
+        "group": "other",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zonesNotDrawnZh": "亚利桑那按狩猎管理单元（Game Management Unit，GMU，共 76 个，边界文字见 R12-4-108）开猎次；AZGFD 的 GMU 数据按它的使用条款不允许下载和再发布，所以本站没有画 GMU 地图，猎次也没有列出（猎次清单在 AZGFD 的抽签手册里，本站访问不了）。",
+    "sources": [
+      {
+        "label": "Ariz. Admin. Code R12-4-102 License, Permit, Stamp, and Tag Fees（执照、许可、印花和标签价格；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-102",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-114 Issuance of Nonpermit-tags and Hunt Permit-tags（直接购买标签和抽签标签的发放、外州名额；Cornell LII，最后修订 11/26/2022 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-114",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-304 Lawful Methods for Taking Wild Mammals, Birds, and Reptiles（各类猎物的合法猎具；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-304",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-308 Wildlife Inspections; Check Stations; Roadblocks; Harvest Reporting; Hunt Surveys（检查站、猎获上报和调查；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-308",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-318 Seasons for Lawfully Taking Wild Mammals, Birds, and Reptiles（季节类型（HAM、限定武器、青少年等）；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-318",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "50 CFR 32.22 Arizona（国家野生动物保护区的狩猎规定；govinfo，2025 年 10 月 1 日版 e-CFR 年刊）",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title50-vol9/xml/CFR-2025-title50-vol9-sec32-22.xml",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Seasons and Dates（**2025–26** 季节摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-seasons-and-dates",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Bag Limits（**2025** 限额摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-bag-limits",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "wild-turkey",
+    "status": "open",
+    "access": [
+      "draw",
+      "otc"
+    ],
+    "summaryZh": "野火鸡（梅氏 Merriam's 和古氏 Gould's 两个亚种，2025 年摘要）按 GMU 抽签。**怎么抽**：按 hunt number 申请，火鸡一年只交一份申请、最多 5 个志愿、最多 4 人一组；每个猎次最多 20% 先发给把它填在第 1、2 志愿、积分最高的人，其余随机（每 1 个奖励积分多 1 个随机号）。外州：每个猎次最多 10%（向下取整，10 张以下最多 1 张，只有 1 张的不给外州）。外州人先买 $160 联合执照，申请费 $15（不退），抽中才扣标签费。标签外州 **$90**（青少年 $10）；秋季另有**弓猎直接购买标签**（$90）。只准用霰弹、弓、弩、射箭的预充气枪和投矛器（R12-4-304(B)(9)）。AZGFD 网站本站访问不了，**没有猎次清单和中签率**。",
+    "seasonsZh": "**2026–27 的日期本站拿不到**：季节由委员会令（Commission Order）开放，「Closed season shall be in effect unless opened by commission order.」（A.R.S. 17-234），每个猎次的日期、单元和武器在 AZGFD 的抽签手册里（azgfd.com 本站不访问）。\n- 2025 年的样子（eRegulations 2025 年摘要，二手、已过期，只供了解大致时间）：春季限定武器（霰弹）4 月 25 日–5 月 1 日、5 月 2–22 日或 5 月 9–22 日，青少年 4 月 18–24 日和 5 月 9–22 日；秋季弓猎直接购买 8 月 22 日–9 月 11 日，限定武器霰弹 10 月 3–9 日。",
+    "bagLimitZh": "每个日历年 1 只（「Turkey 1 per calendar year (with exceptions)」，2025 年摘要，二手）；要有胡须的火鸡等要求按委员会令。",
+    "tagFees": [
+      {
+        "id": "turkey-application-fee",
+        "nameZh": "抽签申请费（Application Fee）",
+        "nameEn": "Application Fee",
+        "residentFee": 13,
+        "nonresidentFee": 15,
+        "noteZh": "每人每份申请外州 $15、居民 $13，申请时付，不退；只买奖励积分也是这个价（R12-4-102、-104、-107）。",
+        "group": "application",
+        "stage": "apply"
+      },
+      {
+        "id": "turkey-permit-tag",
+        "nameZh": "火鸡抽签标签（Turkey Hunt Permit-tag）",
+        "nameEn": "Turkey Hunt Permit-tag",
+        "residentFee": 25,
+        "nonresidentFee": 90,
+        "noteZh": "**外州 $90、居民 $25**，抽中才扣。",
+        "group": "tag",
+        "stage": "if-drawn"
+      },
+      {
+        "id": "turkey-youth-permit-tag",
+        "nameZh": "青少年火鸡标签（Youth）",
+        "nameEn": "Turkey Hunt Permit-tag (Youth)",
+        "residentFee": 10,
+        "nonresidentFee": 10,
+        "noteZh": "$10，居民外州同价。",
+        "group": "tag",
+        "stage": "if-drawn",
+        "optional": true
+      },
+      {
+        "id": "archery-turkey-nonpermit-tag",
+        "nameZh": "弓猎火鸡直接购买标签（Archery Turkey Nonpermit-tag）",
+        "nameEn": "Archery Turkey Nonpermit-tag",
+        "residentFee": 25,
+        "nonresidentFee": 90,
+        "noteZh": "外州 $90、居民 $25，委员会令开的弓猎直接购买季用。",
+        "group": "tag",
+        "stage": "buy",
+        "optional": true
+      }
+    ],
+    "zonesNotDrawnZh": "亚利桑那按狩猎管理单元（Game Management Unit，GMU，共 76 个，边界文字见 R12-4-108）开猎次；AZGFD 的 GMU 数据按它的使用条款不允许下载和再发布，所以本站没有画 GMU 地图，猎次也没有列出（猎次清单在 AZGFD 的抽签手册里，本站访问不了）。",
+    "sources": [
+      {
+        "label": "Ariz. Admin. Code R12-4-102 License, Permit, Stamp, and Tag Fees（执照、许可、印花和标签价格；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-102",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-104 Application Procedures for Issuance of Hunt Permit-tags by Computer Draw and Purchase of Bonus Points（电脑抽签申请和购买奖励积分；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-104",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-107 Bonus Point System（奖励积分制度；Cornell LII，最后修订 6/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-107",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-114 Issuance of Nonpermit-tags and Hunt Permit-tags（直接购买标签和抽签标签的发放、外州名额；Cornell LII，最后修订 11/26/2022 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-114",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "A.R.S. § 17-332 Form and content of license; duplicate licenses; transfer of license prohibited; exceptions; refunds; period of validity; definitions（执照、外州抽签名额 10% 上限、转让；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00332.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-304 Lawful Methods for Taking Wild Mammals, Birds, and Reptiles（各类猎物的合法猎具；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-304",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-308 Wildlife Inspections; Check Stations; Roadblocks; Harvest Reporting; Hunt Surveys（检查站、猎获上报和调查；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-308",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Seasons and Dates（**2025–26** 季节摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-seasons-and-dates",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Arizona Hunting Bag Limits（**2025** 限额摘要，「Last Updated: October 7, 2025」；二手、已过期，只作对照）",
+        "url": "https://www.eregulations.com/arizona/hunting/hunting-bag-limits",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "wild-pig",
+    "status": "limited",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "野猪（feral hog）在亚利桑那**不是州法列的猎物**（A.R.S. 17-101 的大型猎物、毛皮动物、掠食动物里都没有）；本站能核实的只有两个国家野生动物保护区：Buenos Aires 保护区「These may be taken during javelina or any other hunting season without limit.」（猪的数量少），Havasu 保护区准许在大角羊猎期间顺带打野猪（50 CFR 32.22「the incidental take of feral hog」）。保护区以外的私人地和州有地上能不能打、要不要执照，本站没有核实到。",
+    "seasonsZh": "Buenos Aires：在领西貒或其他任何狩猎季期间（按州季节）；Havasu：大角羊季期间顺带打。",
+    "bagLimitZh": "Buenos Aires：「without limit」。",
+    "sources": [
+      {
+        "label": "50 CFR 32.22 Arizona（国家野生动物保护区的狩猎规定；govinfo，2025 年 10 月 1 日版 e-CFR 年刊）",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title50-vol9/xml/CFR-2025-title50-vol9-sec32-22.xml",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Buenos Aires National Wildlife Refuge – Hunting（保护区狩猎页面）",
+        "url": "https://www.fws.gov/locations/buenos-aires-national-wildlife-refuge/hunting",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Havasu National Wildlife Refuge – Hunting（保护区狩猎页面）",
+        "url": "https://www.fws.gov/locations/havasu-national-wildlife-refuge/hunting",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "A.R.S. § 17-101 Definitions（定义：居民、大型猎物、毛皮动物、掠食动物、候鸟、小型猎物；亚利桑那州议会网站 azleg.gov）",
+        "url": "https://www.azleg.gov/ars/17/00101.htm",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ariz. Admin. Code R12-4-304 Lawful Methods for Taking Wild Mammals, Birds, and Reptiles（各类猎物的合法猎具；Cornell LII，最后修订 8/10/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R12-4-304",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  }
+]
