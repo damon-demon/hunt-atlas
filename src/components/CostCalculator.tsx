@@ -5,6 +5,7 @@ import { categories, speciesById } from '../data';
 import { residencyIn, usePlanner } from '../lib/planner';
 import type { Residency } from '../lib/scoring';
 import { usd } from '../lib/format';
+import { costItems } from '../lib/fees';
 
 const stageZh: Record<NonNullable<Fee['stage']>, string> = {
   always: '必买',
@@ -27,12 +28,7 @@ export function CostCalculator({ st, list }: { st: StateInfo; list: StateSpecies
   const open = list.filter((x) => x.status !== 'prohibited');
   const [sid, setSid] = useState(open.find((x) => x.speciesId === 'mule-deer')?.speciesId ?? open[0]?.speciesId);
   const ss = open.find((x) => x.speciesId === sid);
-  const base = st.licenses.filter((f) => f.required);
-  // some states repeat the base license in species fees (MT/NM/WY) — count it once
-  const baseNames = new Set(base.map((f) => f.nameEn));
-  const fees = (ss?.tagFees ?? []).filter((f) => !baseNames.has(f.nameEn));
-  const required = [...base, ...fees.filter((f) => !f.optional)];
-  const optional = fees.filter((f) => f.optional);
+  const { required, optional } = costItems(st, ss);
   const now = required.filter((f) => f.stage !== 'if-drawn');
   const later = required.filter((f) => f.stage === 'if-drawn');
   const sum = (xs: Fee[]) => xs.reduce((s, f) => s + (price(f, resident) ?? 0), 0);
