@@ -1,0 +1,900 @@
+{
+  "code": "ME",
+  "nameZh": "缅因州",
+  "nameEn": "Maine",
+  "agency": {
+    "name": "Maine Department of Inland Fisheries and Wildlife (MDIFW)",
+    "url": "https://www.maine.gov/ifw/"
+  },
+  "licenseYear": "2027（执照按日历年：12 月 31 日午夜到期，12 M.R.S. §10759）；本站按 2027 年的季节整理（日期按 09-137 C.M.R. ch. 16 的规则算出），鸟和小型猎物写 2026–27 年；鸭和雁只有 2025–26 年日期和 2026–27 年联邦框架（见「本站缅因数据从哪来」）",
+  "center": [
+    45.3,
+    -69.2
+  ],
+  "zoom": 6,
+  "mapNoteZh": "缅因州共 6 个地图层，没有从 PDF 地图或图片描图。边界数据来源：缅因州内陆渔业和野生动物局（Maine Department of Inland Fisheries and Wildlife，MDIFW）在 ArcGIS Online 上发布的 GIS 图层——野生动物管理区（Wildlife Management District，WMD 1—29）、水禽狩猎区（North、South、Coastal 三区）和扩大射箭区（Expanded Archery Areas，8 处；MDIFW 说明这个图层不含 WMD 27 和 WMD 29 里的扩大射箭区，那部分以文字描述为准）；MDIFW 允许不经书面许可使用和再发布这些数据，但不得出售。水禽 North Zone 和 South Zone 的分界线按美国鱼类及野生动物管理局（USFWS）2026 年迁徙鸟类狩猎备忘录（MGBHM-2026-01）的文字描述画：从 Gilead 的 North Road 起，经 2 号公路到 Newport、7 号公路、95 号州际公路、395 号州际公路、Brewer 的 15B 号和 178 号公路、9 号公路，到 Baileyville 的 Stony Brook，沿美国人口普查局 TIGER/Line 2025 的道路和河流线画出；MDIFW 图层里画的是旧的分界线（经 Augusta、Auburn、Newfield），本图没有用。文字里的“Route 9B”在 TIGER 里找不到，本图沿 178 号与 9 号公路共线的路段到 Eddington，再接 9 号公路，Brewer 到 Eddington 一段可能与实际界线有几公里出入。Coastal Zone 用 MDIFW 图层（1 号公路以南，与联邦文字相同）。另外有：美国地质调查局（USGS）PAD-US 4.1 的 White Mountain 国家森林在缅因州的联邦土地（不含林内私有地）；USFWS 2026—2027 年狩猎单元图层里缅因州的 80 个可打猎单元（Moosehorn、Rachel Carson、Sunkhaze Meadows、Petit Manan 等国家野生动物保护区，Lake Umbagog 保护区的缅因部分，Carlton Pond 水禽繁殖区，Craig Brook 和 Green Lake 国家鱼类孵化场；不开放狩猎的单元不画）；美国人口普查局 TIGER/Line 2025 县界（16 个县）。MDIFW 的网站不允许本站爬虫访问，没有使用。没有画：野生动物管理区（WMA）——MDIFW 的 WMA 图层写明未经该局局长书面许可不得分发，所以本站不画 WMA；Baxter 州立公园一带（MDIFW 图层里编号为 0、不属于任何 WMD 的部分，图上是空白）；海鸭狩猎区；州有公共保留地；国家公园管理局土地（Acadia 国家公园、Katahdin Woods and Waters 国家纪念地等）。公共土地之间可能重叠。各边界只供规划参考，现场以标示为准；MDIFW 说明这些边界只供参考，不能用来确定法律边界，地图和文字描述不一致时以文字描述为准；USGS 说明 PAD-US 不保证适用于其他用途；USFWS 说明狩猎单元图层只供参考，不是法律测量。数据来源：Maine Department of Inland Fisheries and Wildlife（MDIFW）、USFWS、USGS PAD-US、U.S. Census Bureau。为了加载快做了简化：只删减多余的点，相邻分区共用的边界简化后仍重合，边界最多偏离约 36 米；很小的岛和地块会被省略。",
+  "licenses": [
+    {
+      "id": "nr-hunting-license",
+      "nameZh": "非居民狩猎执照（Nonresident Hunting License，俗称 big game 执照）",
+      "nameEn": "Nonresident hunting license (all legal species)",
+      "residentFee": 26,
+      "nonresidentFee": 115,
+      "noteZh": "**非居民 $115**（居民 $26），16 岁以上；可以打所有合法物种，鹿、熊、驼鹿、火鸡等再按物种加许可（「permits hunting of all legal species subject to the permit requirements in subchapter 3」）。**按日历年有效，12 月 31 日午夜到期**（12 M.R.S. §10759），不是从购买日起一年。打鹿、熊、驼鹿、浣熊、山猫必须是这张（或组合执照 / 学徒执照），小型猎物执照不行。在代理点或网上买，每张狩猎执照另收 $2 代理费（12 M.R.S. §11109(2)）。要猎人教育或旧执照证明（见「猎人教育」）。价格来自 12 M.R.S.（缅因州法，州议会网站 2026年10月5日生成的现行文本）；eRegulations 2025 年摘要（二手）印的也是「Nonresident Big Game Hunting (16 and older) $115.00」。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "moose",
+        "black-bear",
+        "raccoon",
+        "bobcat"
+      ]
+    },
+    {
+      "id": "nr-small-game-license",
+      "nameZh": "非居民小型猎物执照（Nonresident Small Game Hunting License）",
+      "nameEn": "Nonresident small game hunting license",
+      "residentFee": 15,
+      "nonresidentFee": 75,
+      "noteZh": "**非居民 $75**（居民 $15），日历年有效；可以打除鹿、熊、驼鹿、浣熊、山猫以外的所有合法物种（「all legal species except deer, bear, moose, raccoon and bobcat」）——所以**火鸡、鸭雁、丘鹬、披肩榛鸡、雪鞋兔、松鼠、郊狼、狐狸**都可以用它（火鸡、水禽再加许可）。在代理点或网上买，每张狩猎执照另收 $2 代理费（12 M.R.S. §11109(2)）。价格来自 12 M.R.S.（缅因州法，州议会网站 2026年10月5日生成的现行文本）。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "wild-turkey",
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "snow-goose",
+        "brant",
+        "american-coot",
+        "rails",
+        "wilsons-snipe",
+        "american-woodcock",
+        "american-crow",
+        "ruffed-grouse",
+        "ring-necked-pheasant",
+        "bobwhite-quail",
+        "tree-squirrel",
+        "red-squirrel",
+        "snowshoe-hare",
+        "groundhog",
+        "porcupine",
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "skunk",
+        "opossum"
+      ]
+    },
+    {
+      "id": "nr-3day-small-game-license",
+      "nameZh": "非居民 3 天小型猎物执照",
+      "nameEn": "Nonresident 3-day small game hunting license",
+      "nonresidentFee": 50,
+      "noteZh": "**非居民 $50**，连续 3 个狩猎日（「valid for 3 consecutive hunting days」，执照上写明的 72 小时内），物种范围同小型猎物执照（不含鹿、熊、驼鹿、浣熊、山猫）。短期来打鸟的选择。价格来自 12 M.R.S.（缅因州法，州议会网站 2026年10月5日生成的现行文本）。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "wild-turkey",
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "snow-goose",
+        "brant",
+        "american-coot",
+        "rails",
+        "wilsons-snipe",
+        "american-woodcock",
+        "american-crow",
+        "ruffed-grouse",
+        "ring-necked-pheasant",
+        "bobwhite-quail",
+        "tree-squirrel",
+        "red-squirrel",
+        "snowshoe-hare",
+        "groundhog",
+        "porcupine",
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "skunk",
+        "opossum"
+      ],
+      "optional": true
+    },
+    {
+      "id": "nr-combination-hunt-fish",
+      "nameZh": "非居民狩猎和钓鱼组合执照",
+      "nameEn": "Nonresident combination hunting and fishing license",
+      "residentFee": 48,
+      "nonresidentFee": 169,
+      "noteZh": "**非居民 $169**（居民 $48），日历年有效；狩猎部分同非居民狩猎执照。价格来自 12 M.R.S.（缅因州法，州议会网站 2026年10月5日生成的现行文本）（2025 年会期把非居民价从 $150 改成 $169；eRegulations 2025 年摘要（二手）也写「($169, effective Dec. 1, 2025)」）。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "moose",
+        "black-bear",
+        "wild-turkey",
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "snow-goose",
+        "brant",
+        "american-coot",
+        "rails",
+        "wilsons-snipe",
+        "american-woodcock",
+        "american-crow",
+        "ruffed-grouse",
+        "ring-necked-pheasant",
+        "bobwhite-quail",
+        "tree-squirrel",
+        "red-squirrel",
+        "snowshoe-hare",
+        "groundhog",
+        "porcupine",
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "bobcat",
+        "skunk",
+        "opossum"
+      ],
+      "optional": true
+    },
+    {
+      "id": "nr-junior-hunting-license",
+      "nameZh": "非居民青少年狩猎执照（不满 16 岁）",
+      "nameEn": "Nonresident junior hunting license (under 16)",
+      "residentFee": 8,
+      "nonresidentFee": 35,
+      "noteZh": "**非居民不满 16 岁 $35**（居民 $8）；**含所有许可和印花**（「includes all permits, stamps and other permissions needed to hunt at no additional cost」），但驼鹿、无角鹿抽签照样要申请。价格来自 12 M.R.S.（缅因州法，州议会网站 2026年10月5日生成的现行文本）。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "moose",
+        "black-bear",
+        "wild-turkey",
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "snow-goose",
+        "brant",
+        "american-coot",
+        "rails",
+        "wilsons-snipe",
+        "american-woodcock",
+        "american-crow",
+        "ruffed-grouse",
+        "ring-necked-pheasant",
+        "bobwhite-quail",
+        "tree-squirrel",
+        "red-squirrel",
+        "snowshoe-hare",
+        "groundhog",
+        "porcupine",
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "bobcat",
+        "skunk",
+        "opossum"
+      ],
+      "optional": true
+    },
+    {
+      "id": "nr-archery-license",
+      "nameZh": "非居民射箭执照（Nonresident Archery License）",
+      "nameEn": "Nonresident archery license",
+      "residentFee": 26,
+      "nonresidentFee": 75,
+      "noteZh": "**非居民 $75**（居民 $26），只能用弓（含十字弩）打猎，日历年有效；射箭鹿季和扩大射箭季要它（或其他含射箭的执照）。要射箭猎人教育或 1980 年起的成人射箭执照（见「猎人教育」）。另有**非居民 6 天射箭执照 $26**（连续 6 个狩猎日）。射箭执照代理费 $1。价格来自 12 M.R.S.（缅因州法，州议会网站 2026年10月5日生成的现行文本）。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "black-bear",
+        "wild-turkey",
+        "moose"
+      ],
+      "optional": true
+    },
+    {
+      "id": "nr-6day-archery-license",
+      "nameZh": "非居民 6 天射箭执照",
+      "nameEn": "Nonresident 6-day archery license",
+      "nonresidentFee": 26,
+      "noteZh": "**非居民 $26**，连续 6 个狩猎日（「valid for 6 consecutive hunting days」）。价格来自 12 M.R.S.（缅因州法，州议会网站 2026年10月5日生成的现行文本）。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "black-bear",
+        "wild-turkey"
+      ],
+      "optional": true
+    },
+    {
+      "id": "nr-apprentice-license",
+      "nameZh": "非居民学徒狩猎执照（Apprenticeship Hunter License，没上过猎人教育的人）",
+      "nameEn": "Nonresident apprenticeship hunter license",
+      "residentFee": 26,
+      "nonresidentFee": 115,
+      "noteZh": "**非居民 $115**（含熊许可和火鸡许可；居民 $26）；另有非居民小型猎物学徒执照 **$75**（含火鸡许可）。给从没拿过成人狩猎执照的人，不用先上猎人教育课，但**只能在学徒监护人（18 岁以上、连续 3 年持有狩猎执照）的视线和喊声范围内打猎**（12 M.R.S. §11108-B）。价格来自 12 M.R.S.（缅因州法，州议会网站 2026年10月5日生成的现行文本）。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "moose",
+        "black-bear",
+        "wild-turkey",
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "snow-goose",
+        "brant",
+        "american-coot",
+        "rails",
+        "wilsons-snipe",
+        "american-woodcock",
+        "american-crow",
+        "ruffed-grouse",
+        "ring-necked-pheasant",
+        "bobwhite-quail",
+        "tree-squirrel",
+        "red-squirrel",
+        "snowshoe-hare",
+        "groundhog",
+        "porcupine",
+        "coyote",
+        "red-fox",
+        "gray-fox",
+        "raccoon",
+        "bobcat",
+        "skunk",
+        "opossum"
+      ],
+      "optional": true
+    },
+    {
+      "id": "nr-trapping-license",
+      "nameZh": "非居民成人诱捕执照（Nonresident Adult Trapping License）",
+      "nameEn": "Nonresident adult trapping license",
+      "nonresidentFee": 318,
+      "noteZh": "**非居民 $318**（16 岁以上），**7 月 1 日起一年有效**；要诱捕教育证书，持有过外州诱捕执照的还要加上相当的诱捕教育课（12 M.R.S. §12201）。只能诱捕的貂、渔貂、水貂、麝鼠、河狸、水獭、鼬都要它；河狸另有对等条件（§12259）。居民价本站没有核对。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "weasel",
+        "mink",
+        "muskrat",
+        "beaver",
+        "river-otter",
+        "fisher",
+        "american-marten"
+      ]
+    },
+    {
+      "id": "muzzleloader-permit",
+      "nameZh": "前装枪许可（Muzzle-loading Permit）",
+      "nameEn": "Muzzle-loading hunting permit",
+      "residentFee": 13,
+      "nonresidentFee": 69,
+      "noteZh": "**非居民 $69**（居民 $13），另收 $1 代理费；只在**前装枪鹿季**（火器鹿季之后的 6 或 12 个狩猎日）要，16 岁以上要有火器狩猎执照才能买（12 M.R.S. §11107）。价格来自 12 M.R.S.（缅因州法，州议会网站 2026年10月5日生成的现行文本）。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "bear-permit",
+      "nameZh": "熊狩猎许可（Bear Hunting Permit）",
+      "nameEn": "Bear hunting permit",
+      "residentFee": 10,
+      "nonresidentFee": 74,
+      "noteZh": "**非居民 $74**（居民 $10），每只熊一张；在熊季（8 月底开始）打熊要它，但**火器鹿季期间居民不用熊许可**（「A person may hunt for bear without a valid permit during the open firearm season on deer」）。非居民在火器鹿季打熊，要么有这张，要么买下面的「非居民晚季熊许可」。诱捕熊另有规定。价格来自 12 M.R.S.（缅因州法，州议会网站 2026年10月5日生成的现行文本）。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "black-bear"
+      ]
+    },
+    {
+      "id": "nr-late-season-bear-permit",
+      "nameZh": "非居民晚季熊许可（Nonresident Late Season Bear Hunting Permit）",
+      "nameEn": "Nonresident late season bear hunting permit",
+      "nonresidentFee": 40,
+      "noteZh": "**非居民 $40**：火器鹿季期间非居民打熊要它（已有 $74 熊许可的除外）（「a nonresident may not hunt for bear during the regular firearm season on deer under section 11401 without a valid permit issued pursuant to this section」，12 M.R.S. §11151-A）。价格来自 12 M.R.S.（缅因州法，州议会网站 2026年10月5日生成的现行文本）。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "black-bear"
+      ],
+      "optional": true
+    },
+    {
+      "id": "antlerless-deer-permit",
+      "nameZh": "无角鹿许可（Antlerless Deer Permit，抽签）",
+      "nameEn": "Antlerless deer permit (lottery)",
+      "residentFee": 12,
+      "nonresidentFee": 12,
+      "noteZh": "**居民和非居民都是 $12**，中签后付（抽中后到期不买，许可就转去直接卖）；代理点 / 网上办申请另收 $2。按 WMD 随机抽签，没有积分，**非居民最多 15%**（见「积分和抽签」）。持有它可以在指定 WMD 多打 1 头无角鹿，不计入全州每年 1 头的限额。价格来自 12 M.R.S.（缅因州法，州议会网站 2026年10月5日生成的现行文本）。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "expanded-archery-either-sex",
+      "nameZh": "扩大射箭季任意性别鹿许可（Expanded Archery Either-Sex Permit）",
+      "nameEn": "Expanded archery season either-sex deer permit",
+      "residentFee": 32,
+      "nonresidentFee": 32,
+      "noteZh": "**$32**（居民和非居民同价），每人只能买 1 张，可打 1 头有角或无角鹿；只能在扩大射箭区、扩大射箭季用。要有射箭执照。价格来自 12 M.R.S.（缅因州法，州议会网站 2026年10月5日生成的现行文本）。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "expanded-archery-antlerless",
+      "nameZh": "扩大射箭季无角鹿许可（Expanded Archery Antlerless Permit）",
+      "nameEn": "Expanded archery season antlerless deer permit",
+      "residentFee": 12,
+      "nonresidentFee": 12,
+      "noteZh": "**$12**（居民和非居民同价），可以买多张，每张 1 头无角鹿，只能在扩大射箭区、扩大射箭季用。价格来自 12 M.R.S.（缅因州法，州议会网站 2026年10月5日生成的现行文本）。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "moose-application-1",
+      "nameZh": "驼鹿抽签申请（1 次机会）",
+      "nameEn": "Moose permit application, one chance",
+      "residentFee": 15,
+      "nonresidentFee": 15,
+      "noteZh": "**居民和非居民都是 $15 一次机会**，不退；居民只能买 1 次机会，代理点 / 网上办理另收 $2。可以选「只要积分、不要许可」。非居民还可以买 3 / 6 / 10 次机会（下面三项）。价格来自 12 M.R.S.（缅因州法，州议会网站 2026年10月5日生成的现行文本）（12 M.R.S. §11154(6)）。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "moose"
+      ]
+    },
+    {
+      "id": "moose-application-3",
+      "nameZh": "驼鹿抽签申请（非居民 3 次机会）",
+      "nameEn": "Moose permit application, nonresident 3 chances",
+      "nonresidentFee": 25,
+      "noteZh": "**非居民 $25 = 3 次机会**（「Twenty-five dollars for a 3-chance application」）。每人只能交 1 份申请。价格来自 12 M.R.S.（缅因州法，州议会网站 2026年10月5日生成的现行文本）。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "moose"
+      ],
+      "optional": true
+    },
+    {
+      "id": "moose-application-6",
+      "nameZh": "驼鹿抽签申请（非居民 6 次机会）",
+      "nameEn": "Moose permit application, nonresident 6 chances",
+      "nonresidentFee": 35,
+      "noteZh": "**非居民 $35 = 6 次机会**（「Thirty-five dollars for a 6-chance application」）。价格来自 12 M.R.S.（缅因州法，州议会网站 2026年10月5日生成的现行文本）。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "moose"
+      ],
+      "optional": true
+    },
+    {
+      "id": "moose-application-10",
+      "nameZh": "驼鹿抽签申请（非居民 10 次机会，可以买多份）",
+      "nameEn": "Moose permit application, nonresident 10 chances",
+      "nonresidentFee": 55,
+      "noteZh": "**非居民 $55 = 10 次机会，而且可以买多个 10 次**（「multiple 10-chance options may be purchased」）——非居民等于可以花钱买更多号码；居民不行。价格来自 12 M.R.S.（缅因州法，州议会网站 2026年10月5日生成的现行文本）。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "moose"
+      ],
+      "optional": true
+    },
+    {
+      "id": "moose-permit",
+      "nameZh": "驼鹿狩猎许可（Moose Hunting Permit，中签后）",
+      "nameEn": "Moose hunting permit (if drawn)",
+      "residentFee": 52,
+      "nonresidentFee": 585,
+      "noteZh": "**非居民 $585**（居民 $52），中签后付；持证人和副持证人打猎时都要有缅因狩猎（或射箭）执照（12 M.R.S. §11154(4)）。价格来自 12 M.R.S.（缅因州法，州议会网站 2026年10月5日生成的现行文本）。",
+      "group": "tag",
+      "stage": "if-drawn",
+      "speciesIds": [
+        "moose"
+      ]
+    },
+    {
+      "id": "turkey-permit",
+      "nameZh": "火鸡狩猎许可（Wild Turkey Hunting Permit）",
+      "nameEn": "Wild turkey hunting permit",
+      "residentFee": 20,
+      "nonresidentFee": 20,
+      "noteZh": "**$20（居民和非居民同价）**，一张许可**春季和秋季都能用**（09-137 ch. 16 §10）；要先有狩猎、小型猎物或射箭执照。价格来自 12 M.R.S.（缅因州法，州议会网站 2026年10月5日生成的现行文本）（12 M.R.S. §11155）。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "wild-turkey"
+      ]
+    },
+    {
+      "id": "pheasant-permit",
+      "nameZh": "雉鸡许可（Pheasant Hunting Permit，Cumberland 和 York 县）",
+      "nameEn": "Pheasant hunting permit (Cumberland and York counties)",
+      "residentFee": 29,
+      "nonresidentFee": 29,
+      "noteZh": "**$29**，16 岁以上在 **Cumberland 县和 York 县**打雉鸡要它（其他县不用）。价格来自 12 M.R.S.（缅因州法，州议会网站 2026年10月5日生成的现行文本）（12 M.R.S. §11156）。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ring-necked-pheasant"
+      ],
+      "optional": true
+    },
+    {
+      "id": "migratory-waterfowl-permit",
+      "nameZh": "州候鸟水禽许可（Migratory Waterfowl Permit，州水禽印花）",
+      "nameEn": "Maine migratory waterfowl hunting permit",
+      "residentFee": 7.5,
+      "nonresidentFee": 7.5,
+      "noteZh": "**$7.50**（居民和非居民同价），16 岁以上打鸭、雁、黑雁要它（不满 16 岁不用），**12 月 31 日到期**（「Migratory waterfowl hunting permits expire on December 31st of the year issued.」）——跨年的海岸区鸭季，1 月要买新一年的。价格来自 12 M.R.S.（缅因州法，州议会网站 2026年10月5日生成的现行文本）（12 M.R.S. §11157）。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "snow-goose",
+        "brant"
+      ]
+    },
+    {
+      "id": "hip-certification",
+      "nameZh": "候鸟登记（HIP，在执照上勾选）",
+      "nameEn": "Migratory game bird certification (HIP)",
+      "residentFee": 0,
+      "nonresidentFee": 0,
+      "noteZh": "**免费**：打任何候鸟（鸭、雁、骨顶、丘鹬、沙锥、秧鸡）都要登记，方法是**买执照时在执照上注明当年要打候鸟**（12 M.R.S. §11158）。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "snow-goose",
+        "brant",
+        "american-coot",
+        "rails",
+        "wilsons-snipe",
+        "american-woodcock"
+      ]
+    },
+    {
+      "id": "federal-duck-stamp",
+      "nameZh": "联邦鸭票（Federal Duck Stamp）",
+      "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+      "noteZh": "16 岁以上打鸭、雁、黑雁必须买并随身带（「you are required to purchase and carry a current Federal Duck Stamp or E-Stamp」），7 月 1 日到次年 6 月 30 日有效；在邮局或 USFWS 指定的渠道买，价格本站这次没有核实。09-137 ch. 16 §11-13：印花上要用墨水签名。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "snow-goose",
+        "brant"
+      ]
+    },
+    {
+      "id": "coyote-night-permit",
+      "nameZh": "郊狼夜猎许可（Coyote Night Hunting Permit）",
+      "nameEn": "Coyote night hunting permit",
+      "residentFee": 4,
+      "nonresidentFee": 4,
+      "noteZh": "**$4**，12 月 16 日–8 月 31 日夜里打郊狼要它；要有狩猎执照。价格来自 12 M.R.S.（缅因州法，州议会网站 2026年10月5日生成的现行文本）（12 M.R.S. §11160）。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "coyote"
+      ],
+      "optional": true
+    },
+    {
+      "id": "dog-training-hunting-permit",
+      "nameZh": "猎犬训练和狩猎许可（Dog Training and Hunting Permit）",
+      "nameEn": "Dog training and hunting permit",
+      "residentFee": 12,
+      "nonresidentFee": 12,
+      "noteZh": "**$12**，16 岁以上用狗打熊、郊狼、山猫、狐狸或浣熊要它（「hunt bear, coyote, bobcat, fox or raccoon with a dog without a valid dog training and hunting permit」）；跟着有这个许可的持证向导一起打的可以免。价格来自 12 M.R.S.（缅因州法，州议会网站 2026年10月5日生成的现行文本）（12 M.R.S. §11163）。",
+      "group": "other",
+      "stage": "buy",
+      "speciesIds": [
+        "black-bear",
+        "coyote",
+        "bobcat",
+        "red-fox",
+        "gray-fox",
+        "raccoon"
+      ],
+      "optional": true
+    }
+  ],
+  "feesNoteZh": "价格按 12 M.R.S.（缅因州法第 12 编）的现行文本填（州议会网站，PDF 2026年10月5日生成，含 2025 年会期的修正），**不含代理点 / 网上的 $2 手续费**；eRegulations 的 2025 年摘要（二手）对得上。**执照按日历年有效，12 月 31 日到期**（不是从购买日起一年），所以 12 月买的执照只能用到月底。**非居民最低花费**：白尾鹿（只打有角鹿）= 狩猎执照 **$115**；加前装枪季 +$69；只用弓 = 射箭执照 $75（扩大射箭区再加 $32 / $12 的许可）；无角鹿抽签中签 +$12。熊 = $115 + 熊许可 $74 = **$189**（火器鹿季期间可改买晚季熊许可 $40）；**用狗猎熊必须雇缅因居民向导**。驼鹿 = $115 + 申请费 $15–$55（可以买多份 10 次机会）+ 中签后 **$585** = 至少 **$715**。火鸡 = 小型猎物执照 $75 + 火鸡许可 $20 = **$95**（春秋两季同一张许可）。鸭和雁 = 小型猎物执照 $75（或 3 天 $50）+ 州水禽许可 $7.50 + HIP（免费）+ 联邦鸭票。丘鹬、沙锥、披肩榛鸡、雪鞋兔、松鼠、郊狼、狐狸 = 小型猎物执照 $75（或 3 天 $50）；浣熊、山猫要 $115 的狩猎执照。居民对照：狩猎执照 $26，熊许可 $10，驼鹿许可 $52。",
+  "pointSystem": {
+    "type": "bonus",
+    "summaryZh": "缅因只有**驼鹿**用积分（bonus points，每个积分多一个号码的随机抽签，非居民最多 8%，**非居民还能花钱多买号码**）；**无角鹿许可**是按 WMD 的纯随机抽签（非居民最多 15%）。有角鹿、熊、火鸡、鸟和小型猎物都直接买执照和许可。申请人数、中签率和申请截止日本站拿不到（MDIFW 网站本站不访问）。",
+    "headlineZh": "驼鹿积分加权抽签（非居民 ≤8%，可多买号码）；无角鹿按 WMD 随机抽（非居民 ≤15%）；其余直接买；没有中签率和截止日。",
+    "explainZh": "**驼鹿（最重要）**：一个全州抽签，按 WMD 分许可。每人 1 份申请，号码数 = 今年买的机会 + 积分；**非居民可以买 1 / 3 / 6 / 10 次机会（$15–$55），10 次的还能买多份**——这是缅因和多数州不同的地方：非居民可以用钱提高中签机会，但总共只有 8% 的许可给非居民。积分随连续申请的年数加速：前 5 年每年 1 分，6–10 年每年 2 分，11–15 年每年 3 分，以后每年 10 分；连续 2 年不申请清零，中签清零，中签后要隔到第 4 个日历年才能再拿。中签付 $585（非居民），可以带 1 名副持证人。季节按 WMD 分：9 月底、10 月中、10 月底–11 月初三段，许可上写明季节和公母。\n\n**无角鹿**：缅因全州每人每年只能打 1 头鹿，常规火器和前装枪季**只能打有角鹿**，除非抽中所在 WMD 的无角鹿许可（多 1 头，不计入限额）；射箭季和青少年日在规则表里列为可以不用许可打无角鹿的 WMD 里可以打。最多报 2 个 WMD，随机抽，没有积分，非居民最多 15%。\n\n**为什么没有中签率**：申请时间、申请人数、抽签结果和收获报告本站都拿不到——MDIFW 的网站（www.maine.gov/ifw 等）本站的抓取程序访问不了，MDIFW 的执照和抽签系统也不访问。本站用的是州法（12 M.R.S.）和 Cornell LII 转载的规则（09-137 C.M.R. ch. 16，表里是 2025 年驼鹿、2024 年无角鹿的名额）。",
+    "rows": [
+      {
+        "speciesZh": "驼鹿许可抽签（Moose Permit Lottery）",
+        "speciesIds": [
+          "moose"
+        ],
+        "choices": "每人每年 **1 份申请**（交多份取消资格），申请表上按顺序填想去的 WMD 和副持证人；居民 $15 = 1 次机会，**非居民 $15 / $25 / $35 / $55 = 1 / 3 / 6 / 10 次机会，10 次的可以买多份**（「multiple 10-chance options may be purchased」）；也可以只买积分（「does not want to receive a moose permit pursuant to the application but wishes to receive the corresponding points」）。**申请时间和截止日不在州法和规则里**，本站拿不到；eRegulations 2025 年摘要（二手）说「The permit application period runs from April through May each year.」，2027 年以 MDIFW 公布为准",
+        "firstRoundZh": "**积分加权的随机抽签**（「public chance drawing」）：每个申请人「receives a random number for each chance purchased in the current year and one for each bonus point collected」，即号码数 = 今年买的机会数 + 积分；先分到第一志愿 WMD，满了就分到「the next unfilled zone of his choice」。例外：65 岁以上、积分 ≥30 的**居民**保证中签",
+        "splitZh": "按 WMD 分许可数（规则 09-137 ch. 16 §08 的表）：**2025 年 2,645 张有角 + 1,460 张无角**，另有 WMD 4A 适应性狩猎 550 张无角（WMD 1 有 450 有角 / 175 无角，WMD 4 有 400 / 100，WMD 16 为 0）；2026、2027 年的数字本站拿不到。另有：最多 10 张公开拍卖（每次出价交 $25，出价 2 月 15 日下午 5 点截止，同价居民优先）；最多 2% 给持照狩猎营地的「moose hunting lodge permit」（$1,500，另行抽签，猎人要跟持证向导、买食宿套餐）；WMD 3 / 6 的 30 张伤残退伍军人许可（不计积分）",
+        "nonresidentZh": "能报；**非居民最多 8%**（州法「No more than 8% of the moose hunting permits may be issued to nonresidents.」，规则写每个 WMD 的 8% 给非居民，按 2025 年数字约 300 多张）；非居民能买更多次机会；中签付 $585",
+        "resetZh": "每个**连续**申请没中的年份加分：第 1–5 年每年 1 分，第 6–10 年每年 2 分，第 11–15 年每年 3 分，**第 15 年以后每年 10 分**；中签清零，**连续 2 年不买机会也清零**；拿到许可后要等到「the 4th calendar year after the issuance of the last permit」才能再拿（2027 年中签 → 2031 年才能再拿，但可以继续买积分）"
+      },
+      {
+        "speciesZh": "无角鹿许可抽签（Antlerless Deer Permit，俗称 any-deer permit）",
+        "speciesIds": [
+          "whitetail-deer"
+        ],
+        "choices": "每人 1 份申请，**最多填 2 个想要的 WMD**（或 26a 鹿管理分区），只能中 1 个；要先有缅因狩猎执照（申请表上填执照号）。**申请时间和截止日不在州法和规则里**，本站拿不到",
+        "firstRoundZh": "**纯随机，没有积分**：「Permittees will be chosen through one round of chance drawings」；先在每个 WMD 给符合条件的居民地主单独抽（至少 25%），没抽中的回到大池；至少 25% 给青少年执照持有人",
+        "splitZh": "规则里 2024 年的上限：**全州 128,030 张**（WMD 23 有 18,990、WMD 25 有 18,470、WMD 21 有 15,700；WMD 1、2、4、5 为 0）；抽完剩下的和中签没买的之后直接卖。2026、2027 年的数字本站拿不到",
+        "nonresidentZh": "能报；**每个 WMD 非居民最多 15%**（「No more than 15% of the antlerless deer permits issued in any one district or in any one zone may be issued to nonresident hunters.」），居民 85%（居民申请人够的话）",
+        "resetZh": "没有积分，每年重新抽；中签了 $12 买许可"
+      }
+    ],
+    "keyPointsZh": [
+      "**驼鹿**：非居民申请 $15（1 次）/ $25（3 次）/ $35（6 次）/ $55（10 次，可多买）+ 狩猎执照 $115，中签付 $585；非居民最多 8%；积分 = 每多一个号码。",
+      "**驼鹿申请时间没有写在法律里**：eRegulations 2025 年摘要（二手）说每年 4–5 月；以 MDIFW 公布为准，本站没有截止日。",
+      "**无角鹿许可**：按 WMD 随机抽，最多报 2 个 WMD，非居民最多 15%，中签付 $12；没中也能打 1 头有角鹿。",
+      "**执照 12 月 31 日到期**（日历年），每年 1 月起要重新买。",
+      "**星期日全州禁止打猎**（12 M.R.S. §11205）。"
+    ]
+  },
+  "deadlines": [
+    {
+      "id": "me-2026-upland-birds-raccoon-close",
+      "titleZh": "披肩榛鸡、雉鸡、山齿鹑、浣熊、臭鼬 / 负鼠狩猎季最后一天（星期四）",
+      "date": "2026-12-31",
+      "speciesIds": [
+        "ruffed-grouse",
+        "ring-necked-pheasant",
+        "bobwhite-quail",
+        "raccoon",
+        "skunk",
+        "opossum"
+      ],
+      "noteZh": "09-137 ch. 16 §12：这几种的季节都到 12 月 31 日（2026 年的季节 2026年9月26日起，9 月最后一个星期六）。2027 年 2027年9月25日再开。12 月 31 日也是执照的到期日。",
+      "url": "https://www.law.cornell.edu/regulations/maine/09-137-C-M-R-ch-16-SS-12"
+    },
+    {
+      "id": "me-2027-gray-squirrel-close",
+      "titleZh": "灰松鼠狩猎季最后一天（规则写到 1 月 31 日）",
+      "date": "2027-01-30",
+      "speciesIds": [
+        "tree-squirrel"
+      ],
+      "noteZh": "09-137 ch. 16 §12 的表写灰松鼠「Last Sat. in Sept. - Jan. 31」；2027 年 1 月 31 日是星期日（禁猎），所以最后能打的是 1 月 30 日星期六。eRegulations 2025 年摘要（二手）印的是到 12 月 31 日，和规则不一致，以 MDIFW 公布为准。要用 2027 年的新执照。",
+      "url": "https://www.law.cornell.edu/regulations/maine/09-137-C-M-R-ch-16-SS-12"
+    },
+    {
+      "id": "me-2027-moose-auction-bid-deadline",
+      "titleZh": "驼鹿许可拍卖出价截止（下午 5 点，Augusta）",
+      "date": "2027-02-15",
+      "speciesIds": [
+        "moose"
+      ],
+      "noteZh": "09-137 ch. 16 §08-5：拍卖出价 2 月 15 日下午 5 点前送到 Augusta 的 MDIFW 办公室，遇星期六、星期日或假日顺延（2027 年 2 月 15 日是星期一，也是联邦假日 Washington's Birthday，可能顺延一天，这里按较早的日期写）。每次出价交 $25（不退，抽签中了退还），最多 10 张，同价居民优先；中标后 30 天内选 WMD 并付清。和普通抽签分开，两边都可以报。",
+      "url": "https://www.law.cornell.edu/regulations/maine/09-137-C-M-R-ch-16-SS-08"
+    },
+    {
+      "id": "me-2027-bobcat-close",
+      "titleZh": "山猫狩猎季最后一天（星期日禁猎，实际到 2 月 20 日）",
+      "date": "2027-02-20",
+      "speciesIds": [
+        "bobcat"
+      ],
+      "noteZh": "09-137 ch. 16 §12：山猫狩猎 12 月 1 日–2 月 21 日，不限量（2027 年 2 月 21 日是星期日）。要用 2027 年的新执照（小型猎物执照不包括山猫）。",
+      "url": "https://www.law.cornell.edu/regulations/maine/09-137-C-M-R-ch-16-SS-12"
+    },
+    {
+      "id": "me-2027-fox-close",
+      "titleZh": "狐狸狩猎季最后一天（2 月 28 日是星期日，实际到 2 月 27 日）",
+      "date": "2027-02-27",
+      "speciesIds": [
+        "red-fox",
+        "gray-fox"
+      ],
+      "noteZh": "09-137 ch. 16 §12：狐狸狩猎从特别狐狸 / 郊狼诱捕季开始后的星期一到 2 月 28 日，不限量。",
+      "url": "https://www.law.cornell.edu/regulations/maine/09-137-C-M-R-ch-16-SS-12"
+    },
+    {
+      "id": "me-2027-snowshoe-hare-close",
+      "titleZh": "雪鞋兔狩猎季最后一天（Vinalhaven 岛到 2 月 28 日）",
+      "date": "2027-03-31",
+      "speciesIds": [
+        "snowshoe-hare"
+      ],
+      "noteZh": "09-137 ch. 16 §12：雪鞋兔 9 月最后一个星期六到 3 月 31 日（2027 年 3 月 31 日是星期三），每天 4 只、持有 8 只；Knox 县 Vinalhaven 岛到 2 月 28 日。",
+      "url": "https://www.law.cornell.edu/regulations/maine/09-137-C-M-R-ch-16-SS-12"
+    },
+    {
+      "id": "me-2027-spring-turkey-youth-day",
+      "titleZh": "春季火鸡青少年日",
+      "date": "2027-05-01",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "09-137 ch. 16 §10：春季火鸡季开幕前的星期六，只给青少年执照持有人（要有监护人陪同）。正式季 2027年5月3日–6月5日（5 月 1 日最近的星期一起连续 5 周），按规则推算。",
+      "url": "https://www.law.cornell.edu/regulations/maine/09-137-C-M-R-ch-16-SS-10"
+    },
+    {
+      "id": "me-2027-spring-turkey-open",
+      "titleZh": "春季火鸡季开幕（全州 WMD 1–29）",
+      "date": "2027-05-03",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "noteZh": "09-137 ch. 16 §10：5 月 1 日最近的星期一起连续 5 周（2027年5月3日–6月5日，按规则推算）；有须火鸡 WMD 1–6 和 8 每季 1 只、其余 WMD 2 只。火鸡许可 $20，直接买。",
+      "url": "https://www.law.cornell.edu/regulations/maine/09-137-C-M-R-ch-16-SS-10"
+    }
+  ],
+  "rules": [
+    {
+      "id": "me-data-sources",
+      "titleZh": "本站缅因数据从哪来：MDIFW 网站本站访问不了",
+      "essential": true,
+      "summaryZh": "缅因州内陆渔业和野生动物局（MDIFW）的网站（www.maine.gov/ifw）不允许本站的抓取程序访问，所以**每年的狩猎清单、驼鹿和无角鹿许可的当年名额、申请时间、抽签统计（申请人数、中签率）和收获报告都没有**；季节、限额和价格来自缅因州法（12 M.R.S.）和 Cornell LII 转载的规则（09-137 C.M.R.），日期按规则算出；鸭和雁只有 2025–26 年日期和 2026–27 年联邦框架。",
+      "bodyZh": "- **用了什么**：缅因州法第 12 编 Part 13（12 M.R.S.，缅因州议会官方网站 legislature.maine.gov 的章节 PDF，2026年10月5日生成，含 2025 年会期的修正）——执照和价格、驼鹿抽签和积分（§11154）、无角鹿许可（§11152）、鹿季框架、荧光橙、星期日禁猎、登记等；缅因州内陆渔业和野生动物局的规则 09-137 C.M.R. ch. 16 / 17（**Cornell LII 转载，二手**，页面没有版本日期；表里是 **2025 年**驼鹿许可数、**2024 年**无角鹿许可数、**2025–26 年**候鸟日期）；USFWS 的 50 CFR 32.38（govinfo 2025年10月1日版）、各保护区狩猎页和 Moosehorn 2026–27 年狩猎规定、2026–27 年候鸟框架备忘录（MGBHM-2026-01）和 HIP 猎获调查；美国林务局 White Mountain 国家森林页面。eRegulations 的 2025 年缅因摘要（第三方网站，二手、已过期）只用来核对，凡引用都标明。\n- **季节日期怎么来的**：规则大多写的是规则式（如“感恩节前第 4 个星期一到感恩节后的星期六”“9 月 1 日前的第一个星期一”），本站按它算出 2027 年（鸟和小型猎物还有 2026–27 年）的日历日期，并用同样的算法核对过 eRegulations 2025 年摘要印的 2025 年日期（只有青少年熊日对不上，摘要印的 8 月 12 日不符合规则）。**鸭、雁、黑雁、丘鹬、沙锥、秧鸡和乌鸦**的规则表只有 2025–26 年（乌鸦到 2026 年）的具体日期，2026–27 年的缅因日期本站拿不到，只有联邦框架。\n- **MDIFW 网站本站访问不了**：www.maine.gov 拒绝本站的抓取程序（403），MDIFW 的执照和抽签系统本站也不访问。**所以缺了**：每年的狩猎清单和法规手册、驼鹿和无角鹿许可的 2026 / 2027 年名额、申请开放和截止日期、抽签统计（申请人数、中签率、积分分布）、各 WMD 的收获和成功率报告、WMA（野生动物管理区）的地图和规定、诱捕执照的条文。\n- **所以本站**：抽签只写规则和条文里的名额（标明年份），没有中签率；鹿、驼鹿、熊、火鸡没有成功率和区域质量；候鸟只有 USFWS HIP 的全州平均（鸭、雁、海鸭、丘鹬）。去之前一定以 MDIFW 当年的法规手册为准。",
+      "url": "https://legislature.maine.gov/statutes/12/title12ch915.pdf"
+    },
+    {
+      "id": "me-nonresident-licenses",
+      "titleZh": "非居民执照：狩猎执照 $115，按日历年有效",
+      "essential": true,
+      "summaryZh": "非居民狩猎执照 $115（能打所有合法物种），小型猎物执照 $75 / 3 天 $50（不含鹿、熊、驼鹿、浣熊、山猫），射箭执照 $75 / 6 天 $26；所有执照 12 月 31 日到期。代理点每张另收 $2。",
+      "bodyZh": "- **哪张执照**：打鹿、熊、驼鹿、浣熊、山猫要**非居民狩猎执照 $115**（或 $169 的狩猎钓鱼组合、$115 的学徒执照）；只打火鸡、鸟、兔、松鼠、郊狼、狐狸，**小型猎物执照 $75** 就够（连续 3 天的 $50）；只用弓打鹿、熊、火鸡可以买**射箭执照 $75**（连续 6 天 $26）。不满 16 岁的非居民 $35，含所有许可和印花。\n- **再加许可**：熊 $74（或火器鹿季的晚季熊许可 $40）、火鸡 $20、前装枪季 $69、驼鹿中签 $585、无角鹿中签 $12、扩大射箭 $32 / $12、州水禽许可 $7.50 + 联邦鸭票、Cumberland / York 县雉鸡 $29、夜猎郊狼 $4、用狗打熊 / 郊狼 / 山猫 / 狐狸 / 浣熊 $12。\n- **有效期**：「All licenses and permits issued under this chapter expire at midnight on December 31st of the calendar year」——按日历年，12 月买的只用到月底。\n- **居民**：在缅因住满 1 年等条件（12 M.R.S. §10001）；加州居民一律按非居民价。\n- **随身带**：执照和许可（纸质或手机上的电子版）打猎时要带，被巡查员、MDIFW 员工、注册向导或地主要求时出示。",
+      "url": "https://legislature.maine.gov/statutes/12/title12ch915.pdf"
+    },
+    {
+      "id": "me-hunter-education",
+      "titleZh": "猎人教育：上过课或 1976 年起有过成人火器执照",
+      "essential": true,
+      "summaryZh": "买成人火器狩猎执照要出示猎人安全课证书，或 1976 年起在任何州有过成人火器狩猎执照的证明；射箭执照要射箭课或 1980 年起的成人射箭执照。没上过课的可以买学徒执照。",
+      "bodyZh": "- **火器**（12 M.R.S. §11105）：「proof of having successfully completed a hunter safety course」，或「satisfactory evidence of having previously held a valid adult license to hunt with firearms in this State or any other state, province or country in any year beginning with 1976」——**加州的猎人教育证书或旧的成人狩猎执照都可以**；实在拿不出可以签宣誓书。\n- **射箭**（§11106）：射箭猎人教育课，或 1980 年起（「in any year after 1979」）在任何州有过专门的成人射箭执照，或 2023 年 12 月 31 日前有过缅因十字弩许可。\n- **学徒执照**（§11108-B）：从没拿过成人执照的人可以不上课先买学徒执照，但只能在学徒监护人（18 岁以上、连续 3 年持有狩猎执照）的视线和喊声范围内打猎；学徒执照不能用来满足驼鹿许可的要求。",
+      "url": "https://legislature.maine.gov/statutes/12/title12ch915.pdf"
+    },
+    {
+      "id": "me-sunday",
+      "titleZh": "星期日全州禁止打猎",
+      "essential": true,
+      "summaryZh": "缅因州法禁止星期日打猎（12 M.R.S. §11205），所有季节都一样；本站算出的季节日期里遇到的星期日都不能打。",
+      "bodyZh": "「A person may not: A. Hunt wild animals or wild birds on Sunday」，也不能持有星期日违法打到的猎物。所以缅因的“6 天驼鹿季”是星期一到星期六，前装枪季的“6 个狩猎日”也是星期一到星期六。规则里写到某日结束的季节，如果那天是星期日，实际最后一天是星期六。",
+      "url": "https://legislature.maine.gov/statutes/12/title12ch915.pdf"
+    },
+    {
+      "id": "me-orange",
+      "titleZh": "火器鹿季要穿两件荧光橙；驼鹿季一件",
+      "essential": true,
+      "summaryZh": "火器鹿季（含前装枪季）用枪或十字弩打猎要穿 2 件荧光橙：一顶纯橙色帽子 + 一件至少 50% 橙色的上衣；驼鹿季在开放的 WMD 用枪或十字弩打猎至少 1 件。",
+      "bodyZh": "12 M.R.S. §11203：「2 articles of hunter orange clothing」，其中「One article of clothing must be a solid-colored hunter orange hat」，另一件盖住大部分躯干（夹克、背心、外套或斗篷），「must be a minimum of 50% hunter orange in color」。在船上、掩体里或配合诱饵打水禽的不用穿。规则 09-137 ch. 16 §04：驼鹿季在开放驼鹿的 WMD 用枪或十字弩打猎的人要穿 1 件纯橙色衣物（和火器鹿季重叠时 2 件）；因宗教原因可以换成亮红色。",
+      "url": "https://www.law.cornell.edu/regulations/maine/09-137-C-M-R-ch-16-SS-04"
+    },
+    {
+      "id": "me-hours",
+      "titleZh": "射猎时间：日出前半小时到日落后半小时（候鸟到日落）",
+      "essential": false,
+      "summaryZh": "一般猎物日出前半小时到日落后半小时；候鸟日出前半小时到日落；郊狼（12 月 16 日–8 月 31 日，要夜猎许可）和浣熊（带狗）可以夜猎。",
+      "bodyZh": "09-137 ch. 16 §03：「legal hunting times for all wild birds and wild animals are from ½ hour before sunrise to ½ hour after sunset」；「A person may hunt migratory game birds from ½ hour before sunrise to sunset.」夜猎浣熊要带狗、只能用手电找被狗逼上树的浣熊、只能用 .22 长步枪弹以下的枪（§12-7）。",
+      "url": "https://www.law.cornell.edu/regulations/maine/09-137-C-M-R-ch-16-SS-03"
+    },
+    {
+      "id": "me-registration",
+      "titleZh": "鹿、驼鹿、熊、火鸡打到后要送登记站；外州鹿科尸体不能带进缅因",
+      "essential": true,
+      "summaryZh": "鹿、驼鹿、熊要带到路线上第一个开门的登记站登记（火鸡可以网上登记）；登记前要挂运输标签（可以用执照代替）；从别的州带进缅因的鹿、驼鹿等只准带去骨肉、硬角、清理干净的头盖骨等。",
+      "bodyZh": "- **登记**（12 M.R.S. §12302-A）：打到的人要跟着猎物，以自己的名字「at the first open registration station for that animal on the route taken by that person」登记，封条留到肉分装好为止。火鸡也可以电子登记，登记后马上挂上带封条号的标签。\n- **交样本**（规则 §06）：熊要拔一颗前臼齿交上去；驼鹿交犬齿或下颌，母驼鹿还要交卵巢 / 生殖道；山猫交牙齿和组织样本；鹿、驼鹿身上的项圈、耳标要交。\n- **运输标签**（规则 §05）：登记前挂写着姓名、地址、执照号的标签（驼鹿还要许可号，用无角鹿许可打的鹿写许可号），也可以直接用执照。\n- **CWD（慢性消耗病）**：「it is illegal for individuals to bring into Maine cervid carcasses or parts except that the following carcass parts may be imported and possessed」——只准去骨肉、硬化的角、清理干净的头盖骨、不带头骨的皮、牙齿和做好的标本；新罕布什尔的除外（除非那里发现 CWD）。从加州或别的州打猎回来路过缅因的也要注意。",
+      "url": "https://legislature.maine.gov/statutes/12/title12ch919.pdf"
+    },
+    {
+      "id": "me-deer-bag",
+      "titleZh": "鹿：全州每年 1 头，火器季只能打有角鹿（除非抽中无角鹿许可）",
+      "essential": true,
+      "summaryZh": "每人每年 1 头鹿；常规火器季和前装枪季只能打有角鹿（角 ≥3 英寸），除非抽中所在 WMD 的无角鹿许可（多 1 头）；射箭季和青少年日在规则表里所有 WMD 都可以不用许可打无角鹿；扩大射箭区可以另买许可多打。",
+      "bodyZh": "- 「A person may not possess more than one deer during any open season」（12 M.R.S. §11501），规则：无角鹿 = 没角或角短于 3 英寸。\n- **无角鹿许可**（抽签）在指定 WMD 多打 1 头无角鹿，可以在射箭季、火器季、前装枪季用（扩大射箭季除外），不计入 1 头的限额。\n- **射箭季和青少年日**：规则表（2024 年）里每个 WMD 的「Reg. Archery-Antlerless w/out Permit」都是「Yes」，「Youth Hunt-Antlerless w/out Permit」都是「Fri. + Sat.」——但这样打的无角鹿计入 1 头的限额。\n- **扩大射箭季**（扩大射箭区，9 月到 12 月中）：1 张任意性别许可 $32 + 任意多张无角许可 $12，用弓打的都另算。\n- **非居民的“居民日”**：火器季开幕前的星期六只给居民，但「a nonresident who owns 25 or more acres of land in the State and leaves that property open to hunting」的非居民也可以打（要随身带土地证明）。",
+      "url": "https://www.law.cornell.edu/regulations/maine/09-137-C-M-R-ch-16-SS-07"
+    },
+    {
+      "id": "me-bear-dogs-guide",
+      "titleZh": "非居民用狗猎熊必须雇缅因居民向导",
+      "essential": true,
+      "summaryZh": "非居民用狗打熊，必须雇用缅因居民向导并在向导的视线和喊声范围内打（每个向导最多 5 名客户）；用狗还要 $12 的猎犬许可（跟着有许可的向导可以免）。诱饵、猎犬季各有日期。",
+      "bodyZh": "- 12 M.R.S. §11302：「A nonresident may not hunt bear with the use of a dog or dogs unless that nonresident employs and hunts in the presence of a resident Maine guide.」“在场”指不用望远镜、对讲机等就能看见、听见；「The total number of clients with a resident Maine guide may not be more than 5」；每次最多用 6 条狗。本身持有缅因向导执照的非居民除外。\n- **诱饵**（§11301）：离车辆能开的路 ≥50 码、挂写着诱饵人姓名地址的 2×4 英寸标签、离垃圾场 / 营地 >500 码、离住宅 >500 码（除非书面同意），最早季节开幕前 30 天放、10 月 31 日以后不能放、11 月 10 日前清理干净。\n- **熊季**（规则 §09）：一般季从 9 月 1 日前的第一个星期一到火器鹿季最后一天（不晚于 11 月 30 日）；诱饵季头 4 周；猎犬季从第 3 个星期一到鹿季前的星期五；每年用打猎的方法只能打 1 只熊。",
+      "url": "https://legislature.maine.gov/statutes/12/title12ch915.pdf"
+    },
+    {
+      "id": "me-migratory-birds",
+      "titleZh": "候鸟：HIP 登记、州水禽许可、联邦鸭票、无毒弹",
+      "essential": true,
+      "summaryZh": "打候鸟要在执照上登记 HIP（免费）；16 岁以上打鸭、雁、黑雁还要州水禽许可 $7.50（12 月 31 日到期）和联邦鸭票；鸭、雁、黑雁、秧鸡、骨顶只准用无毒弹；霰弹枪不大于 10 号、最多装 3 发。",
+      "bodyZh": "- **HIP**：买执照时在执照上注明当年要打候鸟（12 M.R.S. §11158）。\n- **州水禽许可** $7.50 + **联邦鸭票**（16 岁以上，鸭票上用墨水签名）。\n- **器材**：「shotgun (not larger than No. 10 gauge and incapable of holding more than three shells) fired from the shoulder」，也可以用弓、十字弩、猎鹰；船要关掉马达、收帆、停止前进才能开枪。\n- **无毒弹**：「The hunting of wild ducks, geese, brant, rails, and American coots with firearms shall be restricted to the use of ammunition loaded with nontoxic shot.」\n- **海鸭区**：「All coastal waters and all waters of rivers and streams seaward from the first upstream bridge」；其他地方的海鸭只能在普通鸭季、计入普通鸭限额。\n- **三个水禽区**：North、South、Coastal（2026 年 USFWS 备忘录改了 North / South 分界线，本站地图用新线；LII 转载的规则还是旧线）。",
+      "url": "https://www.law.cornell.edu/regulations/maine/09-137-C-M-R-ch-16-SS-11"
+    },
+    {
+      "id": "me-public-land",
+      "titleZh": "公共猎地：地图上有哪些",
+      "essential": false,
+      "summaryZh": "地图画了 WMD、水禽区、扩大射箭区、White Mountain 国家森林在缅因的部分和 USFWS 的可狩猎单元；MDIFW 的野生动物管理区（WMA）因为许可条款不能转发，没有画。",
+      "bodyZh": "- **国家野生动物保护区**：Moosehorn、Rachel Carson、Sunkhaze Meadows、Petit Manan（Maine Coastal Islands）、Umbagog 的缅因部分、Great Thicket、Franklin Island、Pond Island，以及 Carlton Pond 水禽繁殖区——各有附加规定（Moosehorn 要签名的保护区许可、Rachel Carson 要在 RecAccess 买许可、Sunkhaze 只能步行），见各保护区的条目。\n- **White Mountain 国家森林**（缅因部分在 Oxford 县，WMD 12 为主）：「Hunting is allowed on all White Mountain National Forest Lands including Wilderness areas pursuant to state regulations.」住宅、建筑、营地、游憩设施 150 码内不准开枪。\n- **没有画**：WMA（MDIFW 的 WMA 图层写明不经局长书面许可不得转发）、Baxter 州立公园一带（地图上不属于任何 WMD；规则 §08-2：Piscataquis 县的 T2 R9 在 Baxter 内的部分、T6 R9 的部分和 T6 R10 不准打驼鹿）、州有公共保留地、国家公园管理局的土地（如 Acadia 国家公园，本站没有读到它的狩猎规定）。\n- **鹿的特别关闭区**（规则 §07-7）：如 Mount Desert Island、Isle au Haut、Long Island 全年禁鹿，Cranberry Isles 只准霰弹枪或弓等。",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title50-vol9/xml/CFR-2025-title50-vol9-sec32-38.xml"
+    },
+    {
+      "id": "me-closed-species",
+      "titleZh": "不能打的物种",
+      "essential": false,
+      "summaryZh": "规则没有开放季节的野生鸟兽一律不能打；明确写着不开放的有云杉松鸡（Spruce Grouse）、丑鸭（Harlequin Duck）、巴氏鹊鸭（Barrow's Goldeneye）和紫水鸡类（gallinules）。",
+      "bodyZh": "09-137 ch. 16 §12：「There shall be a closed season for the hunting or trapping of any wild bird or wild animal for which an open season is not herein specifically provided or is provided by law.」表里「Spruce Grouse | No Open Season」；§11：「Harlequin Ducks and Barrow's Goldeneye | No Open Season」、「Gallinules (Common Moorhens) | Closed Season」。商业采捕拟鳄龟关闭（§14）。",
+      "url": "https://www.law.cornell.edu/regulations/maine/09-137-C-M-R-ch-16-SS-12"
+    }
+  ],
+  "sources": [
+    {
+      "label": "12 M.R.S. 第 915 章 Hunting: Seasons, Requirements and Restrictions（缅因州法第 12 编第 915 章：执照和价格 §11109、熊许可 §11151、非居民晚季熊许可 §11151-A、无角鹿许可 §11152、扩大射箭许可 §11153、驼鹿许可和抽签 §11154、火鸡 §11155、雉鸡 §11156、水禽许可 §11157、候鸟登记 §11158、夜猎郊狼 §11160、猎犬许可 §11163、荧光橙 §11203、星期日禁猎 §11205、用狗猎熊 §11302、鹿季 §11401、两栖爬行类 §12152、郊狼夜猎季 §12001 等；缅因州议会（Maine Legislature）官方网站上的现行文本，PDF 生成日期 2026年10月5日，含 2025 年会期通过的修正）",
+      "url": "https://legislature.maine.gov/statutes/12/title12ch915.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "12 M.R.S. 第 913 章 General License and Permit Provisions（执照和许可的通则：资格、居民证明、随身携带、12 月 31 日到期 §10759、代理点手续费；缅因州议会（Maine Legislature）官方网站上的现行文本，PDF 生成日期 2026年10月5日，含 2025 年会期通过的修正）",
+      "url": "https://legislature.maine.gov/statutes/12/title12ch913.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "12 M.R.S. 第 901 章 Definitions（§10001 定义：居民、无角鹿、荧光橙等；缅因州议会（Maine Legislature）官方网站上的现行文本，PDF 生成日期 2026年10月5日，含 2025 年会期通过的修正）",
+      "url": "https://legislature.maine.gov/statutes/12/title12ch901.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "12 M.R.S. 第 919 章 Registration and Transport of Harvested Animals（熊、鹿、驼鹿、火鸡的登记和运输；缅因州议会（Maine Legislature）官方网站上的现行文本，PDF 生成日期 2026年10月5日，含 2025 年会期通过的修正）",
+      "url": "https://legislature.maine.gov/statutes/12/title12ch919.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "09-137 C.M.R. ch. 16 § 03 Legal Hunting Hours（合法狩猎时间；Cornell LII 转载的缅因州行政规则（二手转载，页面没有注明版本日期））",
+      "url": "https://www.law.cornell.edu/regulations/maine/09-137-C-M-R-ch-16-SS-03",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "09-137 C.M.R. ch. 16 § 04 Hunter Orange Requirements（荧光橙；Cornell LII 转载的缅因州行政规则（二手转载，页面没有注明版本日期））",
+      "url": "https://www.law.cornell.edu/regulations/maine/09-137-C-M-R-ch-16-SS-04",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "09-137 C.M.R. ch. 16 § 05 Possession, Transport and Labeling of Big Game（运输标签、鹿科动物尸体进口限制（CWD）；Cornell LII 转载的缅因州行政规则（二手转载，页面没有注明版本日期））",
+      "url": "https://www.law.cornell.edu/regulations/maine/09-137-C-M-R-ch-16-SS-05",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "09-137 C.M.R. ch. 16 § 06 Registration, Data Collection and Tagging（登记和交牙齿 / 生殖道等；Cornell LII 转载的缅因州行政规则（二手转载，页面没有注明版本日期））",
+      "url": "https://www.law.cornell.edu/regulations/maine/09-137-C-M-R-ch-16-SS-06",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "09-137 C.M.R. ch. 16 § 07 Deer Hunting（鹿季的日期规则、无角鹿许可抽签和 2024 年各 WMD 名额、扩大射箭区；Cornell LII 转载的缅因州行政规则（二手转载，页面没有注明版本日期））",
+      "url": "https://www.law.cornell.edu/regulations/maine/09-137-C-M-R-ch-16-SS-07",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "09-137 C.M.R. ch. 16 § 08 Moose Hunting（驼鹿季的日期规则、2025 年各 WMD 许可数、8% 给非居民、拍卖、积分、4A 适应性狩猎；Cornell LII 转载的缅因州行政规则（二手转载，页面没有注明版本日期））",
+      "url": "https://www.law.cornell.edu/regulations/maine/09-137-C-M-R-ch-16-SS-08",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "09-137 C.M.R. ch. 16 § 09 Bear Hunting（熊的一般季、青少年日、诱饵季、猎犬季、限额；Cornell LII 转载的缅因州行政规则（二手转载，页面没有注明版本日期））",
+      "url": "https://www.law.cornell.edu/regulations/maine/09-137-C-M-R-ch-16-SS-09",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "09-137 C.M.R. ch. 16 § 10 Wild Turkey Hunting（春季和秋季火鸡、各 WMD 限额、枪和弹丸；Cornell LII 转载的缅因州行政规则（二手转载，页面没有注明版本日期））",
+      "url": "https://www.law.cornell.edu/regulations/maine/09-137-C-M-R-ch-16-SS-10",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "09-137 C.M.R. ch. 16 § 11 Migratory Game Bird Hunting（2025–26 年候鸟季节和限额、2025 / 2026 年乌鸦季、青少年水禽日、海鸭区、印花、无毒弹；Cornell LII 转载的缅因州行政规则（二手转载，页面没有注明版本日期））",
+      "url": "https://www.law.cornell.edu/regulations/maine/09-137-C-M-R-ch-16-SS-11",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "09-137 C.M.R. ch. 16 § 12 Upland Game and Furbearing Animal Hunting（雪鞋兔、灰松鼠、雉鸡、披肩榛鸡、山齿鹑、毛皮动物的狩猎季；Cornell LII 转载的缅因州行政规则（二手转载，页面没有注明版本日期））",
+      "url": "https://www.law.cornell.edu/regulations/maine/09-137-C-M-R-ch-16-SS-12",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "09-137 C.M.R. ch. 16 § 14 Snapping Turtles（拟鳄龟；Cornell LII 转载的缅因州行政规则（二手转载，页面没有注明版本日期））",
+      "url": "https://www.law.cornell.edu/regulations/maine/09-137-C-M-R-ch-16-SS-14",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "09-137 C.M.R. ch. 16 § 15 Wildlife Management Districts（WMD 1–29 的边界文字；Cornell LII 转载的缅因州行政规则（二手转载，页面没有注明版本日期））",
+      "url": "https://www.law.cornell.edu/regulations/maine/09-137-C-M-R-ch-16-SS-15",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "09-137 C.M.R. ch. 17 § 05 Statewide General Trapping Season（全州一般诱捕季；Cornell LII 转载的缅因州行政规则（二手转载，页面没有注明版本日期））",
+      "url": "https://www.law.cornell.edu/regulations/maine/09-137-C-M-R-ch-17-SS-05",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "09-137 C.M.R. ch. 17 § 06 Seasons for Trapping of Furbearing Animals（熊、河狸、麝鼠、早期狐狸和郊狼、渔貂、貂的诱捕季；Cornell LII 转载的缅因州行政规则（二手转载，页面没有注明版本日期））",
+      "url": "https://www.law.cornell.edu/regulations/maine/09-137-C-M-R-ch-17-SS-06",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "50 CFR 32.38 Maine（联邦法规：Franklin Island、Great Thicket、Moosehorn、Petit Manan、Pond Island、Rachel Carson、Sunkhaze Meadows、Umbagog 八个国家野生动物保护区的狩猎规定；govinfo 2025年10月1日年度版，含 2026年9月1日生效的无铅规定；www.ecfr.gov 有机器人验证，没有使用）",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title50-vol9/xml/CFR-2025-title50-vol9-sec32-38.xml",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026年8月27日；大西洋迁飞路线 2026–27 年鸭、雁、黑雁、丘鹬、沙锥、秧鸡的联邦框架和缅因州三个水禽区的边界）",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023-24 and 2024-25 Hunting Seasons（表 1A 大西洋迁飞路线各州鸭 / 雁、表 3 海鸭、表 6 加拿大雁、表 16 丘鹬、表 17 沙锥、表 18 骨顶、表 20 秧鸡）",
+      "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2025-26 Hunting Season（只有迁飞路线合计和各州 HIP 登记数，没有分州猎获表）",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-10/migratory-bird-hunting-activity-and-harvest-during-2025-26-hunting-seasons.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "USFWS：Federal Duck Stamp（联邦鸭票：16 岁以上猎水禽必须买，7 月 1 日到次年 6 月 30 日有效）",
+      "url": "https://www.fws.gov/program/federal-duck-stamp",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Maine Hunting Licenses and Fees（第三方网站整理的 MDIFW 摘要，2025年3月25日更新，二手、已过期，只作对照）",
+      "url": "https://www.eregulations.com/maine/hunting/hunting-licenses-and-fees",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Maine Hunting Seasons and Dates（2025 年日期，2025年10月9日更新，二手、已过期，只作对照）",
+      "url": "https://www.eregulations.com/maine/hunting/hunting-seasons-and-dates",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Maine Hunting Bag Limits（2025年10月9日更新，二手、已过期，只作对照）",
+      "url": "https://www.eregulations.com/maine/hunting/hunting-bag-limits",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verifiedAt": "2026-12-21"
+}

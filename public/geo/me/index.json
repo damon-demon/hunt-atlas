@@ -1,0 +1,982 @@
+{
+  "mapNoteZh": "缅因州共 6 个地图层，没有从 PDF 地图或图片描图。边界数据来源：缅因州内陆渔业和野生动物局（Maine Department of Inland Fisheries and Wildlife，MDIFW）在 ArcGIS Online 上发布的 GIS 图层——野生动物管理区（Wildlife Management District，WMD 1—29）、水禽狩猎区（North、South、Coastal 三区）和扩大射箭区（Expanded Archery Areas，8 处；MDIFW 说明这个图层不含 WMD 27 和 WMD 29 里的扩大射箭区，那部分以文字描述为准）；MDIFW 允许不经书面许可使用和再发布这些数据，但不得出售。水禽 North Zone 和 South Zone 的分界线按美国鱼类及野生动物管理局（USFWS）2026 年迁徙鸟类狩猎备忘录（MGBHM-2026-01）的文字描述画：从 Gilead 的 North Road 起，经 2 号公路到 Newport、7 号公路、95 号州际公路、395 号州际公路、Brewer 的 15B 号和 178 号公路、9 号公路，到 Baileyville 的 Stony Brook，沿美国人口普查局 TIGER/Line 2025 的道路和河流线画出；MDIFW 图层里画的是旧的分界线（经 Augusta、Auburn、Newfield），本图没有用。文字里的“Route 9B”在 TIGER 里找不到，本图沿 178 号与 9 号公路共线的路段到 Eddington，再接 9 号公路，Brewer 到 Eddington 一段可能与实际界线有几公里出入。Coastal Zone 用 MDIFW 图层（1 号公路以南，与联邦文字相同）。另外有：美国地质调查局（USGS）PAD-US 4.1 的 White Mountain 国家森林在缅因州的联邦土地（不含林内私有地）；USFWS 2026—2027 年狩猎单元图层里缅因州的 80 个可打猎单元（Moosehorn、Rachel Carson、Sunkhaze Meadows、Petit Manan 等国家野生动物保护区，Lake Umbagog 保护区的缅因部分，Carlton Pond 水禽繁殖区，Craig Brook 和 Green Lake 国家鱼类孵化场；不开放狩猎的单元不画）；美国人口普查局 TIGER/Line 2025 县界（16 个县）。MDIFW 的网站不允许本站爬虫访问，没有使用。没有画：野生动物管理区（WMA）——MDIFW 的 WMA 图层写明未经该局局长书面许可不得分发，所以本站不画 WMA；Baxter 州立公园一带（MDIFW 图层里编号为 0、不属于任何 WMD 的部分，图上是空白）；海鸭狩猎区；州有公共保留地；国家公园管理局土地（Acadia 国家公园、Katahdin Woods and Waters 国家纪念地等）。公共土地之间可能重叠。各边界只供规划参考，现场以标示为准；MDIFW 说明这些边界只供参考，不能用来确定法律边界，地图和文字描述不一致时以文字描述为准；USGS 说明 PAD-US 不保证适用于其他用途；USFWS 说明狩猎单元图层只供参考，不是法律测量。数据来源：Maine Department of Inland Fisheries and Wildlife（MDIFW）、USFWS、USGS PAD-US、U.S. Census Bureau。为了加载快做了简化：只删减多余的点，相邻分区共用的边界简化后仍重合，边界最多偏离约 36 米；很小的岛和地块会被省略。",
+  "center": [
+    45.3,
+    -69.2
+  ],
+  "zoom": 6,
+  "layers": [
+    {
+      "layer": "counties",
+      "nameZh": "县界（16 个县）",
+      "file": "counties.geojson",
+      "source": {
+        "label": "U.S. Census Bureau, TIGER/Line 2025 counties (tl_2025_us_county; Maine, STATEFP 23)",
+        "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUNTY/tl_2025_us_county.zip",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "zones": [
+        {
+          "zoneId": "androscoggin",
+          "name": "Androscoggin County"
+        },
+        {
+          "zoneId": "aroostook",
+          "name": "Aroostook County"
+        },
+        {
+          "zoneId": "cumberland",
+          "name": "Cumberland County"
+        },
+        {
+          "zoneId": "franklin",
+          "name": "Franklin County"
+        },
+        {
+          "zoneId": "hancock",
+          "name": "Hancock County"
+        },
+        {
+          "zoneId": "kennebec",
+          "name": "Kennebec County"
+        },
+        {
+          "zoneId": "knox",
+          "name": "Knox County"
+        },
+        {
+          "zoneId": "lincoln",
+          "name": "Lincoln County"
+        },
+        {
+          "zoneId": "oxford",
+          "name": "Oxford County"
+        },
+        {
+          "zoneId": "penobscot",
+          "name": "Penobscot County"
+        },
+        {
+          "zoneId": "piscataquis",
+          "name": "Piscataquis County"
+        },
+        {
+          "zoneId": "sagadahoc",
+          "name": "Sagadahoc County"
+        },
+        {
+          "zoneId": "somerset",
+          "name": "Somerset County"
+        },
+        {
+          "zoneId": "waldo",
+          "name": "Waldo County"
+        },
+        {
+          "zoneId": "washington",
+          "name": "Washington County"
+        },
+        {
+          "zoneId": "york",
+          "name": "York County"
+        }
+      ]
+    },
+    {
+      "layer": "wmds",
+      "nameZh": "野生动物管理区（Wildlife Management District，WMD 1—29：鹿、驼鹿、熊、火鸡的季节和许可按区）",
+      "file": "wmds.geojson",
+      "source": {
+        "label": "Maine Department of Inland Fisheries and Wildlife (MDIFW), ArcGIS Online \"Maine Wildlife Management Districts Layer\" (WMD 1-29, field IDENTIFIER)",
+        "url": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/arcgis/rest/services/WMD/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"Maine Wildlife Management Districts Layer\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=23d48d9e32294c8d9bf86d52a877b2f2",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "WMD 1"
+        },
+        {
+          "zoneId": "2",
+          "name": "WMD 2"
+        },
+        {
+          "zoneId": "3",
+          "name": "WMD 3"
+        },
+        {
+          "zoneId": "4",
+          "name": "WMD 4"
+        },
+        {
+          "zoneId": "5",
+          "name": "WMD 5"
+        },
+        {
+          "zoneId": "6",
+          "name": "WMD 6"
+        },
+        {
+          "zoneId": "7",
+          "name": "WMD 7"
+        },
+        {
+          "zoneId": "8",
+          "name": "WMD 8"
+        },
+        {
+          "zoneId": "9",
+          "name": "WMD 9"
+        },
+        {
+          "zoneId": "10",
+          "name": "WMD 10"
+        },
+        {
+          "zoneId": "11",
+          "name": "WMD 11"
+        },
+        {
+          "zoneId": "12",
+          "name": "WMD 12"
+        },
+        {
+          "zoneId": "13",
+          "name": "WMD 13"
+        },
+        {
+          "zoneId": "14",
+          "name": "WMD 14"
+        },
+        {
+          "zoneId": "15",
+          "name": "WMD 15"
+        },
+        {
+          "zoneId": "16",
+          "name": "WMD 16"
+        },
+        {
+          "zoneId": "17",
+          "name": "WMD 17"
+        },
+        {
+          "zoneId": "18",
+          "name": "WMD 18"
+        },
+        {
+          "zoneId": "19",
+          "name": "WMD 19"
+        },
+        {
+          "zoneId": "20",
+          "name": "WMD 20"
+        },
+        {
+          "zoneId": "21",
+          "name": "WMD 21"
+        },
+        {
+          "zoneId": "22",
+          "name": "WMD 22"
+        },
+        {
+          "zoneId": "23",
+          "name": "WMD 23"
+        },
+        {
+          "zoneId": "24",
+          "name": "WMD 24"
+        },
+        {
+          "zoneId": "25",
+          "name": "WMD 25"
+        },
+        {
+          "zoneId": "26",
+          "name": "WMD 26"
+        },
+        {
+          "zoneId": "27",
+          "name": "WMD 27"
+        },
+        {
+          "zoneId": "28",
+          "name": "WMD 28"
+        },
+        {
+          "zoneId": "29",
+          "name": "WMD 29"
+        }
+      ]
+    },
+    {
+      "layer": "waterfowl-zones",
+      "nameZh": "水禽狩猎区（North、South、Coastal 三区）",
+      "file": "waterfowl-zones.geojson",
+      "source": {
+        "label": "Maine Department of Inland Fisheries and Wildlife (MDIFW), ArcGIS Online \"Maine Waterfowl Hunting Zones\" (North, South and Coastal zones, field Zone)",
+        "url": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/arcgis/rest/services/Waterfowl_Hunting_Zones/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"Maine Waterfowl Hunting Zones\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=666252f6f7274b64ade5e72825c1dda0",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "U.S. Fish and Wildlife Service, Migratory Game Bird Hunting Memorandum MGBHM-2026-01 (August 27, 2026), Area Descriptions, Atlantic Flyway, Maine: North Zone, Coastal Zone, South Zone",
+          "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 roads and linear water (tl_2025_23_prisecroads, tl_2025_23017_roads, tl_2025_23019_roads, tl_2025_23029_linearwater): the 2026 North / South waterfowl zone line",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/PRISECROADS/tl_2025_23_prisecroads.zip",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "north",
+          "name": "North Zone"
+        },
+        {
+          "zoneId": "south",
+          "name": "South Zone"
+        },
+        {
+          "zoneId": "coastal",
+          "name": "Coastal Zone"
+        }
+      ]
+    },
+    {
+      "layer": "archery-areas",
+      "nameZh": "扩大射箭区（Expanded Archery Areas：扩大射箭季只在这些区内开放）",
+      "file": "archery-areas.geojson",
+      "source": {
+        "label": "Maine Department of Inland Fisheries and Wildlife (MDIFW), ArcGIS Online \"Maine Expanded Archery Areas\" (field NAME)",
+        "url": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/arcgis/rest/services/MaineDIFW_ExpandedArcheryAreas/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"Maine Expanded Archery Areas\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=3d7706d588fa4188b64c7a7e8c58b632",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "augusta",
+          "name": "Augusta Expanded Archery Area"
+        },
+        {
+          "zoneId": "bangor-brewer",
+          "name": "Bangor / Brewer Expanded Archery Area"
+        },
+        {
+          "zoneId": "castine",
+          "name": "Castine Expanded Archery Area"
+        },
+        {
+          "zoneId": "deer-isle-stonington",
+          "name": "Deer Isle – Stonington Expanded Archery Area"
+        },
+        {
+          "zoneId": "eastport",
+          "name": "Eastport Expanded Archery Area"
+        },
+        {
+          "zoneId": "lewiston",
+          "name": "Lewiston Expanded Archery Area"
+        },
+        {
+          "zoneId": "south-coastal-maine",
+          "name": "South Coastal Maine Expanded Archery Area"
+        },
+        {
+          "zoneId": "waterville",
+          "name": "Waterville Expanded Archery Area"
+        }
+      ]
+    },
+    {
+      "layer": "national-forests",
+      "nameZh": "国家森林（White Mountain National Forest 在缅因州的联邦土地，不含林内私有地）",
+      "file": "national-forests.geojson",
+      "source": {
+        "label": "USGS, Protected Areas Database of the United States (PAD-US) 4.1, \"PAD-US Manager Name\" (fee land managed by the U.S. Forest Service in Maine: White Mountain National Forest and White Mountain Purchase Unit)",
+        "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"PAD-US Manager Name\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=d1c464bac63d44bc88a4a059dc69d259",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "white-mountain-national-forest",
+          "name": "White Mountain National Forest"
+        }
+      ]
+    },
+    {
+      "layer": "refuges",
+      "nameZh": "国家野生动物保护区等美国鱼类及野生动物管理局土地的可狩猎单元",
+      "file": "refuges.geojson",
+      "source": {
+        "label": "U.S. Fish and Wildlife Service, \"FWS National Hunt Units 2026-2027\" (FWS_NWRS_HQ_PublicHuntUnits_view; hunt units in Maine, field Huntable \"Yes\" / \"Special Regulations Apply\")",
+        "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"FWS National Hunt Units 2026-2027\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=efe1c85829524b8895412b7faf17e90e",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "carlton-pond-wpa",
+          "name": "Carlton Pond WPA"
+        },
+        {
+          "zoneId": "craig-brook-nfh",
+          "name": "Craig Brook NFH"
+        },
+        {
+          "zoneId": "franklin-island-nwr",
+          "name": "Franklin Island NWR"
+        },
+        {
+          "zoneId": "great-thicket-nwr",
+          "name": "Great Thicket NWR"
+        },
+        {
+          "zoneId": "green-lake-nfh",
+          "name": "Green Lake NFH"
+        },
+        {
+          "zoneId": "lake-umbagog-nwr",
+          "name": "Lake Umbagog NWR"
+        },
+        {
+          "zoneId": "moosehorn-nwr-191-east-hunt-zone",
+          "name": "Moosehorn NWR – 191 East Hunt Zone"
+        },
+        {
+          "zoneId": "moosehorn-nwr-191-west-hunt-zone",
+          "name": "Moosehorn NWR – 191 West Hunt Zone"
+        },
+        {
+          "zoneId": "moosehorn-nwr-edmunds-hunt-zone",
+          "name": "Moosehorn NWR – Edmunds Hunt Zone"
+        },
+        {
+          "zoneId": "moosehorn-nwr-edmunds-hunt-zone-plus-waterfowl",
+          "name": "Moosehorn NWR – Edmunds Hunt Zone plus Waterfowl"
+        },
+        {
+          "zoneId": "petit-manan-nwr-abbott",
+          "name": "Petit Manan NWR – Abbott"
+        },
+        {
+          "zoneId": "petit-manan-nwr-bois-bubert-island",
+          "name": "Petit Manan NWR – Bois Bubert Island"
+        },
+        {
+          "zoneId": "petit-manan-nwr-brimstone",
+          "name": "Petit Manan NWR – Brimstone"
+        },
+        {
+          "zoneId": "petit-manan-nwr-brothers-central",
+          "name": "Petit Manan NWR – Brothers (Central)"
+        },
+        {
+          "zoneId": "petit-manan-nwr-brothers-north",
+          "name": "Petit Manan NWR – Brothers (North)"
+        },
+        {
+          "zoneId": "petit-manan-nwr-brothers-south",
+          "name": "Petit Manan NWR – Brothers (South)"
+        },
+        {
+          "zoneId": "petit-manan-nwr-compass",
+          "name": "Petit Manan NWR – Compass"
+        },
+        {
+          "zoneId": "petit-manan-nwr-east-and-west-barge",
+          "name": "Petit Manan NWR – East and West Barge"
+        },
+        {
+          "zoneId": "petit-manan-nwr-eastern",
+          "name": "Petit Manan NWR – Eastern"
+        },
+        {
+          "zoneId": "petit-manan-nwr-eastern-brothers",
+          "name": "Petit Manan NWR – Eastern Brothers"
+        },
+        {
+          "zoneId": "petit-manan-nwr-egg-rock",
+          "name": "Petit Manan NWR – Egg Rock"
+        },
+        {
+          "zoneId": "petit-manan-nwr-gooseberry",
+          "name": "Petit Manan NWR – Gooseberry"
+        },
+        {
+          "zoneId": "petit-manan-nwr-gouldsboro-bay",
+          "name": "Petit Manan NWR – Gouldsboro Bay"
+        },
+        {
+          "zoneId": "petit-manan-nwr-halifax",
+          "name": "Petit Manan NWR – Halifax"
+        },
+        {
+          "zoneId": "petit-manan-nwr-hart",
+          "name": "Petit Manan NWR – Hart"
+        },
+        {
+          "zoneId": "petit-manan-nwr-hay-ledge",
+          "name": "Petit Manan NWR – Hay Ledge"
+        },
+        {
+          "zoneId": "petit-manan-nwr-holden-ledge",
+          "name": "Petit Manan NWR – Holden Ledge"
+        },
+        {
+          "zoneId": "petit-manan-nwr-inner-sand",
+          "name": "Petit Manan NWR – Inner Sand"
+        },
+        {
+          "zoneId": "petit-manan-nwr-johns",
+          "name": "Petit Manan NWR – John's"
+        },
+        {
+          "zoneId": "petit-manan-nwr-jordans-delight",
+          "name": "Petit Manan NWR – Jordans Delight"
+        },
+        {
+          "zoneId": "petit-manan-nwr-little-brimstone-east",
+          "name": "Petit Manan NWR – Little Brimstone East"
+        },
+        {
+          "zoneId": "petit-manan-nwr-little-brimstone-north",
+          "name": "Petit Manan NWR – Little Brimstone North"
+        },
+        {
+          "zoneId": "petit-manan-nwr-little-brimstone-west",
+          "name": "Petit Manan NWR – Little Brimstone West"
+        },
+        {
+          "zoneId": "petit-manan-nwr-little-bubert",
+          "name": "Petit Manan NWR – Little Bubert"
+        },
+        {
+          "zoneId": "petit-manan-nwr-little-libby",
+          "name": "Petit Manan NWR – Little Libby"
+        },
+        {
+          "zoneId": "petit-manan-nwr-little-marshall",
+          "name": "Petit Manan NWR – Little Marshall"
+        },
+        {
+          "zoneId": "petit-manan-nwr-little-thrumcap",
+          "name": "Petit Manan NWR – Little Thrumcap"
+        },
+        {
+          "zoneId": "petit-manan-nwr-mahoney",
+          "name": "Petit Manan NWR – Mahoney"
+        },
+        {
+          "zoneId": "petit-manan-nwr-matinicus-rock",
+          "name": "Petit Manan NWR – Matinicus Rock"
+        },
+        {
+          "zoneId": "petit-manan-nwr-north-twinnie",
+          "name": "Petit Manan NWR – North Twinnie"
+        },
+        {
+          "zoneId": "petit-manan-nwr-outer-heron",
+          "name": "Petit Manan NWR – Outer Heron"
+        },
+        {
+          "zoneId": "petit-manan-nwr-outer-white",
+          "name": "Petit Manan NWR – Outer White"
+        },
+        {
+          "zoneId": "petit-manan-nwr-petit-manan-island",
+          "name": "Petit Manan NWR – Petit Manan Island"
+        },
+        {
+          "zoneId": "petit-manan-nwr-petit-manan-point-hunt-zone",
+          "name": "Petit Manan NWR – Petit Manan Point - Hunt Zone"
+        },
+        {
+          "zoneId": "petit-manan-nwr-pop",
+          "name": "Petit Manan NWR – Pop"
+        },
+        {
+          "zoneId": "petit-manan-nwr-ram",
+          "name": "Petit Manan NWR – Ram"
+        },
+        {
+          "zoneId": "petit-manan-nwr-sally-1-ac",
+          "name": "Petit Manan NWR – Sally (1 ac)"
+        },
+        {
+          "zoneId": "petit-manan-nwr-sally-5-3-ac",
+          "name": "Petit Manan NWR – Sally (5.3 ac)"
+        },
+        {
+          "zoneId": "petit-manan-nwr-sawyers-marsh",
+          "name": "Petit Manan NWR – Sawyer's Marsh"
+        },
+        {
+          "zoneId": "petit-manan-nwr-sawyers-marsh-220-ac",
+          "name": "Petit Manan NWR – Sawyer's Marsh 220 ac"
+        },
+        {
+          "zoneId": "petit-manan-nwr-schoppee",
+          "name": "Petit Manan NWR – Schoppee"
+        },
+        {
+          "zoneId": "petit-manan-nwr-sheep",
+          "name": "Petit Manan NWR – Sheep"
+        },
+        {
+          "zoneId": "petit-manan-nwr-ship",
+          "name": "Petit Manan NWR – Ship"
+        },
+        {
+          "zoneId": "petit-manan-nwr-south-twinnie",
+          "name": "Petit Manan NWR – South Twinnie"
+        },
+        {
+          "zoneId": "petit-manan-nwr-spectacle",
+          "name": "Petit Manan NWR – Spectacle"
+        },
+        {
+          "zoneId": "petit-manan-nwr-stone",
+          "name": "Petit Manan NWR – Stone"
+        },
+        {
+          "zoneId": "petit-manan-nwr-three-bush",
+          "name": "Petit Manan NWR – Three Bush"
+        },
+        {
+          "zoneId": "petit-manan-nwr-trumpet",
+          "name": "Petit Manan NWR – Trumpet"
+        },
+        {
+          "zoneId": "petit-manan-nwr-two-bush-5-9-ac",
+          "name": "Petit Manan NWR – Two Bush (5.9 ac)"
+        },
+        {
+          "zoneId": "petit-manan-nwr-two-bush-8-ac",
+          "name": "Petit Manan NWR – Two Bush (8 ac)"
+        },
+        {
+          "zoneId": "petit-manan-nwr-upper-flag",
+          "name": "Petit Manan NWR – Upper Flag"
+        },
+        {
+          "zoneId": "pond-island-nwr",
+          "name": "Pond Island NWR"
+        },
+        {
+          "zoneId": "rachel-carson-nwr-brave-boat-harbor",
+          "name": "Rachel Carson NWR – Brave Boat Harbor"
+        },
+        {
+          "zoneId": "rachel-carson-nwr-brave-boat-youth",
+          "name": "Rachel Carson NWR – Brave Boat Youth"
+        },
+        {
+          "zoneId": "rachel-carson-nwr-goose-rocks-no-migratory-birds",
+          "name": "Rachel Carson NWR – Goose Rocks - No Migratory Birds"
+        },
+        {
+          "zoneId": "rachel-carson-nwr-goose-rocks-open",
+          "name": "Rachel Carson NWR – Goose Rocks Open"
+        },
+        {
+          "zoneId": "rachel-carson-nwr-goose-rocks-youth",
+          "name": "Rachel Carson NWR – Goose Rocks Youth"
+        },
+        {
+          "zoneId": "rachel-carson-nwr-goosefare-open-no-migratory-birds",
+          "name": "Rachel Carson NWR – Goosefare Open - No Migratory Birds"
+        },
+        {
+          "zoneId": "rachel-carson-nwr-little-river-open",
+          "name": "Rachel Carson NWR – Little River Open"
+        },
+        {
+          "zoneId": "rachel-carson-nwr-lower-wells-open",
+          "name": "Rachel Carson NWR – Lower Wells Open"
+        },
+        {
+          "zoneId": "rachel-carson-nwr-lower-wells-open-no-migratory-birds",
+          "name": "Rachel Carson NWR – Lower Wells Open - No Migratory Birds"
+        },
+        {
+          "zoneId": "rachel-carson-nwr-lower-wells-youth",
+          "name": "Rachel Carson NWR – Lower Wells Youth"
+        },
+        {
+          "zoneId": "rachel-carson-nwr-mousam-river-open",
+          "name": "Rachel Carson NWR – Mousam River Open"
+        },
+        {
+          "zoneId": "rachel-carson-nwr-mousam-river-open-no-migratory-birds",
+          "name": "Rachel Carson NWR – Mousam River Open - No Migratory Birds"
+        },
+        {
+          "zoneId": "rachel-carson-nwr-spurwink-river-open",
+          "name": "Rachel Carson NWR – Spurwink River Open"
+        },
+        {
+          "zoneId": "rachel-carson-nwr-spurwink-river-open-no-migratory-birds",
+          "name": "Rachel Carson NWR – Spurwink River Open - No Migratory Birds"
+        },
+        {
+          "zoneId": "rachel-carson-nwr-upper-wells-open",
+          "name": "Rachel Carson NWR – Upper Wells Open"
+        },
+        {
+          "zoneId": "rachel-carson-nwr-upper-wells-open-no-migratory-birds",
+          "name": "Rachel Carson NWR – Upper Wells Open - No Migratory Birds"
+        },
+        {
+          "zoneId": "rachel-carson-nwr-york-river-open",
+          "name": "Rachel Carson NWR – York River Open"
+        },
+        {
+          "zoneId": "sunkhaze-meadows-nwr",
+          "name": "Sunkhaze Meadows NWR"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "wmas",
+      "nameZh": "野生动物管理区（WMA）：MDIFW 的 WMA 图层写明未经该局局长书面许可不得分发",
+      "source": {
+        "label": "ArcGIS Online item \"Wildlife Management Areas\" (metadata, licence and use terms)",
+        "url": "https://www.arcgis.com/home/item.html?id=102d42001c5e4335a2dd67487f39ba6b",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"MDIFWWildlifeManagementAreas\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=784a67e8345946758ff1d2247a4b0e0b",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "MDIFW Wildlife Management Areas: both MDIFW WMA items on ArcGIS Online (\"Wildlife Management Areas\", \"MDIFWWildlifeManagementAreas\") say \"These data may not be distributed or sold to other users without the written permission of the Commissioner of the Department of Inland Fisheries and Wildlife.\" The WMA item is \"derived from Maine Conserved Lands\", so WMA parcels were not taken from Maine Conserved Lands or PAD-US either (az-maps did the same with AZGFD parcels). Fallback: `wmds` of the WMA, or name the WMA in text"
+        }
+      ]
+    },
+    {
+      "layer": "wmds",
+      "nameZh": "MDIFW WMD 图层里编号为 0 的部分（Baxter 州立公园一带，不属于任何 WMD）",
+      "source": {
+        "label": "Maine Department of Inland Fisheries and Wildlife (MDIFW), ArcGIS Online \"Maine Wildlife Management Districts Layer\" (WMD 1-29, field IDENTIFIER)",
+        "url": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/arcgis/rest/services/WMD/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"Maine Wildlife Management Districts Layer\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=23d48d9e32294c8d9bf86d52a877b2f2",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "0",
+          "reason": "the MDIFW WMD layer has a polygon with IDENTIFIER 0 (240.7 sq mi around Mount Katahdin; 99.2 % of it lies on PAD-US \"Baxter State Park\" fee records). It is not a numbered district; it is a hole in `wmds` (the item metadata links to a \"wmd0\" map PDF on www.maine.gov, off-limits)"
+        }
+      ]
+    },
+    {
+      "layer": "waterfowl-zones",
+      "nameZh": "MDIFW 图层里旧的 North / South 分界线和海鸭狩猎区",
+      "source": {
+        "label": "Maine Department of Inland Fisheries and Wildlife (MDIFW), ArcGIS Online \"Maine Waterfowl Hunting Zones\" (North, South and Coastal zones, field Zone)",
+        "url": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/arcgis/rest/services/Waterfowl_Hunting_Zones/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"Maine Waterfowl Hunting Zones\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=666252f6f7274b64ade5e72825c1dda0",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: the older North / South line of the MDIFW layer (its description: \"North/South Waterfowl Zone Line: Maine-New Brunswick border in Baileyville, Maine west along Stony Brook to Route 9 in Baileyville. West along Route 9 to Route 15 in Bangor. West along Route 15 to I-95 in Bangor. Southwest along I-95 to Route 202 (Exit 109A) in Augusta. Southwest along Route 202 to Route 11 in Auburn. Southwest along Route 11 to Route 110 in Newfield. West along Route 110 to Maine-New Hampshire border.\") is not drawn — MGBHM-2026-01 gives the 2026 line used here; the sea duck hunting area (\"All coastal waters and all waters of rivers and streams seaward from the first upstream bridge\", MDIFW item text) is not drawn"
+        }
+      ]
+    },
+    {
+      "layer": "archery-areas",
+      "nameZh": "WMD 27 和 WMD 29 里的扩大射箭区（MDIFW 图层不含，以文字描述为准）",
+      "source": {
+        "label": "Maine Department of Inland Fisheries and Wildlife (MDIFW), ArcGIS Online \"Maine Expanded Archery Areas\" (field NAME)",
+        "url": "https://services1.arcgis.com/RbMX0mRVOFNTdLzd/arcgis/rest/services/MaineDIFW_ExpandedArcheryAreas/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"Maine Expanded Archery Areas\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=3d7706d588fa4188b64c7a7e8c58b632",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: the expanded archery parts of WMDs 27 and 29 (MDIFW: \"Wildlife Management Districts 27 and 29 are not included in this map, please refer to written descriptions of these areas.\") — use `wmds` [\"27\"] / [\"29\"] or name the area in text"
+        }
+      ]
+    },
+    {
+      "layer": "moose-zones",
+      "nameZh": "MDIFW 驼鹿狩猎区图层（没有授权说明；驼鹿许可按 WMD 分配）",
+      "source": {
+        "label": "ArcGIS Online item \"MDIFW Moose Hunting Zones Feature\" (metadata, licence and use terms)",
+        "url": "https://www.arcgis.com/home/item.html?id=d758e5104ad4432b8623c5f50c8a7906",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "the MDIFW item \"MDIFW Moose Hunting Zones Feature\" has an empty licenseInfo and no description; MDIFW: \"We use all WMDs individually for managing deer. For other game, WMDs are combined, as needed, to form meaningful hunting zones.\" Moose permits are allocated by WMD → `wmds`"
+        }
+      ]
+    },
+    {
+      "layer": "state-lands",
+      "nameZh": "州有公共保留地和其他州有土地（Maine Conserved Lands）",
+      "source": {
+        "label": "ArcGIS Online item \"Maine Conserved Lands\" (metadata, licence and use terms)",
+        "url": "https://www.arcgis.com/home/item.html?id=ad59f27a21f24f19bb005868a04b65a3",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"Maine Conserved Lands - Bureau of Parks and Lands Interests\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=5cd852230eaa4606a926edd4ced30ede",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "Bureau of Parks and Lands public lands and other state land (Maine Conserved Lands): not drawn in this round (no hunt uses them; the Conserved Lands licenseInfo is a disclaimer only)"
+        }
+      ]
+    },
+    {
+      "layer": "national-parks",
+      "nameZh": "国家公园管理局土地（Acadia 国家公园、Katahdin Woods and Waters 国家纪念地、阿巴拉契亚步道）",
+      "source": {
+        "label": "USGS, Protected Areas Database of the United States (PAD-US) 4.1, \"PAD-US Manager Name\" (Maine records by manager; not drawn)",
+        "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "Acadia National Park, Katahdin Woods and Waters National Monument and the Appalachian Trail corridor (PAD-US, NPS): no allowed source for their hunting rules was read in this round"
+        }
+      ]
+    },
+    {
+      "layer": "national-forests",
+      "nameZh": "林务局的 Massabesic 实验林和林务局地役权土地",
+      "source": {
+        "label": "USGS, Protected Areas Database of the United States (PAD-US) 4.1, \"PAD-US Manager Name\" (fee land managed by the U.S. Forest Service in Maine: White Mountain National Forest and White Mountain Purchase Unit)",
+        "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: the USFS Massabesic Experimental Forest (PAD-US fee, 3,704 acres, York County) and USFS easements; the New Hampshire part of White Mountain NF is `public/geo/nh` `national-forests`"
+        }
+      ]
+    },
+    {
+      "layer": "refuges",
+      "nameZh": "保护区里 USFWS 标为不开放狩猎的单元（含 Aroostook 国家野生动物保护区的全部单元）",
+      "source": {
+        "label": "U.S. Fish and Wildlife Service, \"FWS National Hunt Units 2026-2027\" (FWS_NWRS_HQ_PublicHuntUnits_view; hunt units in Maine, field Huntable \"Yes\" / \"Special Regulations Apply\")",
+        "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"FWS National Hunt Units 2026-2027\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=efe1c85829524b8895412b7faf17e90e",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "aroostook-nwr-closed",
+          "reason": "Aroostook NWR \"Closed\" (4,184 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "aroostook-nwr-little-madawaska",
+          "reason": "Aroostook NWR \"Little Madawaska\" (763 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "craig-brook-nfh-closed",
+          "reason": "Craig Brook NFH \"Closed\" (49 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "cross-island-nwr-cinwr",
+          "reason": "Cross Island NWR \"CINWR\" (1,726 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "great-thicket-nwr-closed-me",
+          "reason": "Great Thicket NWR \"Closed - ME\" (208 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "green-lake-nfh-closed",
+          "reason": "Green Lake NFH \"Closed\" (71 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "moosehorn-nwr-safety-zone",
+          "reason": "Moosehorn NWR \"Safety Zone\" (2,053 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "petit-manan-nwr-closed",
+          "reason": "Petit Manan NWR \"Closed\" (765 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "petit-manan-nwr-crow",
+          "reason": "Petit Manan NWR \"Crow\" (18 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "petit-manan-nwr-little-spoon",
+          "reason": "Petit Manan NWR \"Little Spoon\" (48 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "petit-manan-nwr-mark",
+          "reason": "Petit Manan NWR \"Mark\" (47 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "petit-manan-nwr-petit-manan-point-no-hunt-zone",
+          "reason": "Petit Manan NWR \"Petit Manan Point - No Hunt zone\" (1,429 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "rachel-carson-nwr-biddeford-pool-closed",
+          "reason": "Rachel Carson NWR \"Biddeford Pool Closed\" (174 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "rachel-carson-nwr-brave-boat-closed",
+          "reason": "Rachel Carson NWR \"Brave Boat Closed\" (39 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "rachel-carson-nwr-goose-rocks-closed",
+          "reason": "Rachel Carson NWR \"Goose Rocks Closed\" (81 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "rachel-carson-nwr-goosefare-closed",
+          "reason": "Rachel Carson NWR \"Goosefare Closed\" (42 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "rachel-carson-nwr-little-river-closed",
+          "reason": "Rachel Carson NWR \"Little River Closed\" (173 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "rachel-carson-nwr-lower-wells-closed",
+          "reason": "Rachel Carson NWR \"Lower Wells Closed\" (216 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "rachel-carson-nwr-moody-closed",
+          "reason": "Rachel Carson NWR \"Moody Closed\" (400 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "rachel-carson-nwr-mousam-river-closed",
+          "reason": "Rachel Carson NWR \"Mousam River Closed\" (60 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "rachel-carson-nwr-spurwink-river-closed",
+          "reason": "Rachel Carson NWR \"Spurwink River Closed\" (86 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "rachel-carson-nwr-upper-wells-closed",
+          "reason": "Rachel Carson NWR \"Upper Wells Closed\" (324 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "rachel-carson-nwr-york-river-closed",
+          "reason": "Rachel Carson NWR \"York River Closed\" (76 acres): USFWS Huntable \"No\" (closed to hunting)"
+        },
+        {
+          "zoneId": "seal-island-nwr-sinwr",
+          "reason": "Seal Island NWR \"SINWR\" (122 acres): USFWS Huntable \"No\" (closed to hunting)"
+        }
+      ]
+    },
+    {
+      "layer": "counties",
+      "nameZh": "镇界",
+      "source": {
+        "label": "U.S. Census Bureau, TIGER/Line 2025 counties (tl_2025_us_county; Maine, STATEFP 23)",
+        "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUNTY/tl_2025_us_county.zip",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: towns are not drawn"
+        }
+      ]
+    },
+    {
+      "layer": "cwd",
+      "nameZh": "CWD 管理区（没有）",
+      "source": {
+        "label": "U.S. Census Bureau, TIGER/Line 2025 counties (tl_2025_us_county; Maine, STATEFP 23)",
+        "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUNTY/tl_2025_us_county.zip",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "no CWD zone layer"
+        }
+      ]
+    }
+  ]
+}
