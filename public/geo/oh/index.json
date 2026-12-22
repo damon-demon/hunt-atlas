@@ -1,0 +1,2258 @@
+{
+  "mapNoteZh": "俄亥俄州共 8 个地图层，没有从 PDF 地图或图片描图。边界数据来源：美国人口普查局 TIGER/Line 2025 县界（88 个县；Lake Erie 沿岸各县含湖面，到美加边界）；水禽分区（Zone A、Zone B、Zone C）按美国鱼类及野生动物管理局（USFWS）2026—27 年狩猎区文字（MGBHM-2026-01）用 TIGER/Line 县界和公路画：Zone A 和 Zone B 主要按县划分，Lucas、Ashland、Wayne、Holmes、Stark、Columbiana 六个县按文字所说的公路（US 24、I-75、SR 3、SR 60、US 30、SR 226、SR 514、SR 754、SR 39、SR 241）分开；Lake Erie 里 Zone A 只画 Sandusky Bay（以 TIGER 的湾口线为界）和 Maumee Bay（以 Cedar Point 国家野生动物保护区最北端向 Woodtick Peninsula 南端的直线为界）湾内的水面，文字所说的离岸 100 码（约 91 米）的窄带没有画，湖中的岛和其余湖面画作 Zone B。春季火鸡分区按 Ohio Admin. Code 1501:31-15-10 的县名单（Northeast Zone：Ashtabula、Cuyahoga、Geauga、Lake、Trumbull 五个县；South Zone：其余 83 个县）。州野生动物区和公共狩猎地（288 处）、州有林（24 处）和州立公园（52 处）来自俄亥俄州自然资源部（Ohio Department of Natural Resources，ODNR）在 ArcGIS Online 发布的“DNR_Lands”图层（数据日期 2026-12-11），只取标为可以打猎（HUNTING_STATUS 为 OPEN 或 RESTRICTED）的土地，同名地块合并；ODNR 对 RESTRICTED 的说明是“Restricted public hunting (see property map for more information)”，即有限制的公共狩猎，具体看该地的地图和规定。按 ODNR 的使用说明注明：本图层的公共土地数据来源为 Ohio Department of Natural Resources（DNR_Lands）。Wayne National Forest 来自美国地质调查局（USGS）PAD-US 4.1，只画林务局管理的联邦土地，林内的私有地是空洞；USFWS 2026—2027 年狩猎单元图层里 Ottawa 和 Cedar Point 两个国家野生动物保护区的 7 个可打猎单元（不开放的部分和 West Sister Island 保护区不画）。整理数据时没有使用 ODNR 网站（ohiodnr.gov）；ODNR 地图服务器 gis.ohiodnr.gov 的 robots.txt 不允许爬虫访问，所以没有用 ODNR 的狩猎规定分区图、鸽子狩猎田、抽签狩猎（controlled hunt）地点和 CWD 疾病监测区（DSA）图。也没有画：其他联邦土地（陆军工程兵团的水库土地——Dillon、Caesar Creek、Deer Creek、Delaware 等水库也有 ODNR 的同名野生动物区或州立公园；Cuyahoga Valley 国家公园等国家公园管理局土地）、自然保护区、私有土地合作狩猎（OLHAP）地块。公共土地之间可能重叠。各边界只供规划参考，现场以标示为准；ODNR 说明其数据只供一般参考、不保证准确；USGS 说明 PAD-US 不保证适用于其他用途；USFWS 说明狩猎单元图层只供参考，不是法律测量，打猎前要查当年的联邦和州规定以及保护区自己的规定。数据来源：U.S. Census Bureau、USFWS、Ohio Department of Natural Resources、USGS PAD-US。为了加载快做了简化：只删减多余的点，相邻区域共用的边界简化后仍重合，边界最多偏离约 16 米；很小的岛和地块会被省略。",
+  "center": [
+    40.2,
+    -82.7
+  ],
+  "zoom": 7,
+  "layers": [
+    {
+      "layer": "counties",
+      "nameZh": "县界（88 个县；鹿的猎取限额按县，秋季火鸡按县开放）",
+      "file": "counties.geojson",
+      "source": {
+        "label": "U.S. Census Bureau, TIGER/Line 2025 county subdivisions of Ohio (tl_2025_39_cousub) dissolved per county (88 counties; names and FIPS codes from tl_2025_us_county); legal boundaries, so the Lake Erie counties reach the international boundary in the lake",
+        "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUSUB/tl_2025_39_cousub.zip",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "zones": [
+        {
+          "zoneId": "adams",
+          "name": "Adams County"
+        },
+        {
+          "zoneId": "allen",
+          "name": "Allen County"
+        },
+        {
+          "zoneId": "ashland",
+          "name": "Ashland County"
+        },
+        {
+          "zoneId": "ashtabula",
+          "name": "Ashtabula County"
+        },
+        {
+          "zoneId": "athens",
+          "name": "Athens County"
+        },
+        {
+          "zoneId": "auglaize",
+          "name": "Auglaize County"
+        },
+        {
+          "zoneId": "belmont",
+          "name": "Belmont County"
+        },
+        {
+          "zoneId": "brown",
+          "name": "Brown County"
+        },
+        {
+          "zoneId": "butler",
+          "name": "Butler County"
+        },
+        {
+          "zoneId": "carroll",
+          "name": "Carroll County"
+        },
+        {
+          "zoneId": "champaign",
+          "name": "Champaign County"
+        },
+        {
+          "zoneId": "clark",
+          "name": "Clark County"
+        },
+        {
+          "zoneId": "clermont",
+          "name": "Clermont County"
+        },
+        {
+          "zoneId": "clinton",
+          "name": "Clinton County"
+        },
+        {
+          "zoneId": "columbiana",
+          "name": "Columbiana County"
+        },
+        {
+          "zoneId": "coshocton",
+          "name": "Coshocton County"
+        },
+        {
+          "zoneId": "crawford",
+          "name": "Crawford County"
+        },
+        {
+          "zoneId": "cuyahoga",
+          "name": "Cuyahoga County"
+        },
+        {
+          "zoneId": "darke",
+          "name": "Darke County"
+        },
+        {
+          "zoneId": "defiance",
+          "name": "Defiance County"
+        },
+        {
+          "zoneId": "delaware",
+          "name": "Delaware County"
+        },
+        {
+          "zoneId": "erie",
+          "name": "Erie County"
+        },
+        {
+          "zoneId": "fairfield",
+          "name": "Fairfield County"
+        },
+        {
+          "zoneId": "fayette",
+          "name": "Fayette County"
+        },
+        {
+          "zoneId": "franklin",
+          "name": "Franklin County"
+        },
+        {
+          "zoneId": "fulton",
+          "name": "Fulton County"
+        },
+        {
+          "zoneId": "gallia",
+          "name": "Gallia County"
+        },
+        {
+          "zoneId": "geauga",
+          "name": "Geauga County"
+        },
+        {
+          "zoneId": "greene",
+          "name": "Greene County"
+        },
+        {
+          "zoneId": "guernsey",
+          "name": "Guernsey County"
+        },
+        {
+          "zoneId": "hamilton",
+          "name": "Hamilton County"
+        },
+        {
+          "zoneId": "hancock",
+          "name": "Hancock County"
+        },
+        {
+          "zoneId": "hardin",
+          "name": "Hardin County"
+        },
+        {
+          "zoneId": "harrison",
+          "name": "Harrison County"
+        },
+        {
+          "zoneId": "henry",
+          "name": "Henry County"
+        },
+        {
+          "zoneId": "highland",
+          "name": "Highland County"
+        },
+        {
+          "zoneId": "hocking",
+          "name": "Hocking County"
+        },
+        {
+          "zoneId": "holmes",
+          "name": "Holmes County"
+        },
+        {
+          "zoneId": "huron",
+          "name": "Huron County"
+        },
+        {
+          "zoneId": "jackson",
+          "name": "Jackson County"
+        },
+        {
+          "zoneId": "jefferson",
+          "name": "Jefferson County"
+        },
+        {
+          "zoneId": "knox",
+          "name": "Knox County"
+        },
+        {
+          "zoneId": "lake",
+          "name": "Lake County"
+        },
+        {
+          "zoneId": "lawrence",
+          "name": "Lawrence County"
+        },
+        {
+          "zoneId": "licking",
+          "name": "Licking County"
+        },
+        {
+          "zoneId": "logan",
+          "name": "Logan County"
+        },
+        {
+          "zoneId": "lorain",
+          "name": "Lorain County"
+        },
+        {
+          "zoneId": "lucas",
+          "name": "Lucas County"
+        },
+        {
+          "zoneId": "madison",
+          "name": "Madison County"
+        },
+        {
+          "zoneId": "mahoning",
+          "name": "Mahoning County"
+        },
+        {
+          "zoneId": "marion",
+          "name": "Marion County"
+        },
+        {
+          "zoneId": "medina",
+          "name": "Medina County"
+        },
+        {
+          "zoneId": "meigs",
+          "name": "Meigs County"
+        },
+        {
+          "zoneId": "mercer",
+          "name": "Mercer County"
+        },
+        {
+          "zoneId": "miami",
+          "name": "Miami County"
+        },
+        {
+          "zoneId": "monroe",
+          "name": "Monroe County"
+        },
+        {
+          "zoneId": "montgomery",
+          "name": "Montgomery County"
+        },
+        {
+          "zoneId": "morgan",
+          "name": "Morgan County"
+        },
+        {
+          "zoneId": "morrow",
+          "name": "Morrow County"
+        },
+        {
+          "zoneId": "muskingum",
+          "name": "Muskingum County"
+        },
+        {
+          "zoneId": "noble",
+          "name": "Noble County"
+        },
+        {
+          "zoneId": "ottawa",
+          "name": "Ottawa County"
+        },
+        {
+          "zoneId": "paulding",
+          "name": "Paulding County"
+        },
+        {
+          "zoneId": "perry",
+          "name": "Perry County"
+        },
+        {
+          "zoneId": "pickaway",
+          "name": "Pickaway County"
+        },
+        {
+          "zoneId": "pike",
+          "name": "Pike County"
+        },
+        {
+          "zoneId": "portage",
+          "name": "Portage County"
+        },
+        {
+          "zoneId": "preble",
+          "name": "Preble County"
+        },
+        {
+          "zoneId": "putnam",
+          "name": "Putnam County"
+        },
+        {
+          "zoneId": "richland",
+          "name": "Richland County"
+        },
+        {
+          "zoneId": "ross",
+          "name": "Ross County"
+        },
+        {
+          "zoneId": "sandusky",
+          "name": "Sandusky County"
+        },
+        {
+          "zoneId": "scioto",
+          "name": "Scioto County"
+        },
+        {
+          "zoneId": "seneca",
+          "name": "Seneca County"
+        },
+        {
+          "zoneId": "shelby",
+          "name": "Shelby County"
+        },
+        {
+          "zoneId": "stark",
+          "name": "Stark County"
+        },
+        {
+          "zoneId": "summit",
+          "name": "Summit County"
+        },
+        {
+          "zoneId": "trumbull",
+          "name": "Trumbull County"
+        },
+        {
+          "zoneId": "tuscarawas",
+          "name": "Tuscarawas County"
+        },
+        {
+          "zoneId": "union",
+          "name": "Union County"
+        },
+        {
+          "zoneId": "van-wert",
+          "name": "Van Wert County"
+        },
+        {
+          "zoneId": "vinton",
+          "name": "Vinton County"
+        },
+        {
+          "zoneId": "warren",
+          "name": "Warren County"
+        },
+        {
+          "zoneId": "washington",
+          "name": "Washington County"
+        },
+        {
+          "zoneId": "wayne",
+          "name": "Wayne County"
+        },
+        {
+          "zoneId": "williams",
+          "name": "Williams County"
+        },
+        {
+          "zoneId": "wood",
+          "name": "Wood County"
+        },
+        {
+          "zoneId": "wyandot",
+          "name": "Wyandot County"
+        }
+      ]
+    },
+    {
+      "layer": "waterfowl-zones",
+      "nameZh": "水禽分区（Zone A、B、C：野鸭、骨顶鸡、秋沙鸭和雁的季节按区；按 USFWS 2026—27 年狩猎区文字用县界和公路画）",
+      "file": "waterfowl-zones.geojson",
+      "source": {
+        "label": "U.S. Fish and Wildlife Service, Migratory Game Bird Hunting Memorandum MGBHM-2026-01 (August 27, 2026), Hunting Area Descriptions, Ducks (Including Mergansers) and Coots, Mississippi Flyway, Ohio: Zone A, Zone B and Zone C (geese: \"Same zones as for ducks\")",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 county subdivisions of Ohio (tl_2025_39_cousub) dissolved per county (88 counties; names and FIPS codes from tl_2025_us_county); legal boundaries, so the Lake Erie counties reach the international boundary in the lake",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUSUB/tl_2025_39_cousub.zip",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 all-lines edges, faces and feature names of the counties the zone lines cut (e.g. tl_2025_39169_edges for Wayne County; road names \"State Rte 3\", \"US Hwy 30\", \"I- 75\")",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/EDGES/",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "a",
+          "name": "Zone A (ducks, coots, mergansers and geese)"
+        },
+        {
+          "zoneId": "b",
+          "name": "Zone B (ducks, coots, mergansers and geese)"
+        },
+        {
+          "zoneId": "c",
+          "name": "Zone C (ducks, coots, mergansers and geese)"
+        }
+      ]
+    },
+    {
+      "layer": "turkey-zones",
+      "nameZh": "春季火鸡分区（Northeast Zone 5 个县、South Zone 其余 83 个县）",
+      "file": "turkey-zones.geojson",
+      "source": {
+        "label": "Ohio Admin. Code 1501:31-15-10, Wild turkey regulations (Cornell LII; northeast zone and south zone)",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-15-10",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 county subdivisions of Ohio (tl_2025_39_cousub) dissolved per county (88 counties; names and FIPS codes from tl_2025_us_county); legal boundaries, so the Lake Erie counties reach the international boundary in the lake",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUSUB/tl_2025_39_cousub.zip",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "northeast",
+          "name": "Northeast Zone (spring wild turkey: Ashtabula, Cuyahoga, Geauga, Lake and Trumbull counties)"
+        },
+        {
+          "zoneId": "south",
+          "name": "South Zone (spring wild turkey: the other 83 counties)"
+        }
+      ]
+    },
+    {
+      "layer": "wildlife-areas",
+      "nameZh": "州野生动物区和公共狩猎地（俄亥俄州自然资源部野生动物处 Division of Wildlife 管理、可以打猎的土地，含协议开放的狩猎区）",
+      "file": "wildlife-areas.geojson",
+      "source": {
+        "label": "Ohio Department of Natural Resources (ODNR), ArcGIS Online hosted feature layer \"DNR_Lands\" (DNR_Land/FeatureServer/0; Department of Natural Resources, Office of Information Technology; \"This data is updated bi-weekly\")",
+        "url": "https://services5.arcgis.com/ajRlmtxbNBjZggOT/arcgis/rest/services/DNR_Land/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"DNR_Lands\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=51a04c57b88b481180ea2214460ca21f",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Ohio Admin. Code 1501:31-15-04, State-owned or administered lands designated as public hunting areas (Cornell LII; effective 6/30/2025)",
+          "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-15-04_v2",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "acadia-cliffs-state-nature-preserve",
+          "name": "Acadia Cliffs State Nature Preserve"
+        },
+        {
+          "zoneId": "acadia-cliffs-wildlife-area",
+          "name": "Acadia Cliffs Wildlife Area"
+        },
+        {
+          "zoneId": "aep-southern-ohio-recreation-area",
+          "name": "AEP Southern Ohio Recreation Area"
+        },
+        {
+          "zoneId": "aldrich-pond-wildlife-area",
+          "name": "Aldrich Pond Wildlife Area"
+        },
+        {
+          "zoneId": "ales-run-wildlife-area",
+          "name": "Ales Run Wildlife Area"
+        },
+        {
+          "zoneId": "andreoff-wildlife-area",
+          "name": "Andreoff Wildlife Area"
+        },
+        {
+          "zoneId": "appalachian-hills-wildlife-area",
+          "name": "Appalachian Hills Wildlife Area"
+        },
+        {
+          "zoneId": "aquilla-wildlife-area",
+          "name": "Aquilla Wildlife Area"
+        },
+        {
+          "zoneId": "atwood-lake-hunt-area",
+          "name": "Atwood Lake Hunt Area"
+        },
+        {
+          "zoneId": "auburn-marsh-wildlife-area",
+          "name": "Auburn Marsh Wildlife Area"
+        },
+        {
+          "zoneId": "barnesville-reservoir-1-wildlife-area",
+          "name": "Barnesville Reservoir #1 Wildlife Area"
+        },
+        {
+          "zoneId": "barnesville-reservoir-2-wildlife-area",
+          "name": "Barnesville Reservoir #2 Wildlife Area"
+        },
+        {
+          "zoneId": "barnesville-slope-creek-reservoir-3-wildlife-area",
+          "name": "Barnesville Slope Creek Reservoir #3 Wildlife Area"
+        },
+        {
+          "zoneId": "beach-city-lake-hunt-area",
+          "name": "Beach City Lake Hunt Area"
+        },
+        {
+          "zoneId": "beach-city-wildlife-area",
+          "name": "Beach City Wildlife Area"
+        },
+        {
+          "zoneId": "beaver-creek-wildlife-area",
+          "name": "Beaver Creek Wildlife Area"
+        },
+        {
+          "zoneId": "berlin-lake-wildlife-area",
+          "name": "Berlin Lake Wildlife Area"
+        },
+        {
+          "zoneId": "big-island-wildlife-area",
+          "name": "Big Island Wildlife Area"
+        },
+        {
+          "zoneId": "black-fork-bottom-hunting-area",
+          "name": "Black Fork Bottom Hunting Area"
+        },
+        {
+          "zoneId": "bolivar-dam-hunt-area",
+          "name": "Bolivar Dam Hunt Area"
+        },
+        {
+          "zoneId": "braceville-hunting-area",
+          "name": "Braceville Hunting Area"
+        },
+        {
+          "zoneId": "broken-aro-wildlife-area",
+          "name": "Broken ARO Wildlife Area"
+        },
+        {
+          "zoneId": "brook-wildlife-area",
+          "name": "Brook Wildlife Area"
+        },
+        {
+          "zoneId": "brush-creek-wildlife-area",
+          "name": "Brush Creek Wildlife Area"
+        },
+        {
+          "zoneId": "buffalo-fork-wildlife-area",
+          "name": "Buffalo Fork Wildlife Area"
+        },
+        {
+          "zoneId": "burntwood-langenkamp-wetland",
+          "name": "Burntwood-Langenkamp Wetland"
+        },
+        {
+          "zoneId": "caesar-creek-wildlife-area",
+          "name": "Caesar Creek Wildlife Area"
+        },
+        {
+          "zoneId": "camp-belden-wildlife-area",
+          "name": "Camp Belden Wildlife Area"
+        },
+        {
+          "zoneId": "cascade-wayside-wildlife-area",
+          "name": "Cascade Wayside Wildlife Area"
+        },
+        {
+          "zoneId": "castalia-fish-hatchery",
+          "name": "Castalia Fish Hatchery"
+        },
+        {
+          "zoneId": "charles-mill-lake-hunt-area",
+          "name": "Charles Mill Lake Hunt Area"
+        },
+        {
+          "zoneId": "charles-o-trump-wildlife-area",
+          "name": "Charles O. Trump Wildlife Area"
+        },
+        {
+          "zoneId": "cherps-eagle-valley-wildlife-area",
+          "name": "Cherp's Eagle Valley Wildlife Area"
+        },
+        {
+          "zoneId": "chickasaw-creek-treatment-wetlands",
+          "name": "Chickasaw Creek Treatment Wetlands"
+        },
+        {
+          "zoneId": "circleville-canal-wildlife-area",
+          "name": "Circleville Canal Wildlife Area"
+        },
+        {
+          "zoneId": "clark-lake-wildlife-area",
+          "name": "Clark Lake Wildlife Area"
+        },
+        {
+          "zoneId": "clendening-lake-hunt-area",
+          "name": "Clendening Lake Hunt Area"
+        },
+        {
+          "zoneId": "clouse-lake-wildlife-area",
+          "name": "Clouse Lake Wildlife Area"
+        },
+        {
+          "zoneId": "coalton-wildlife-area",
+          "name": "Coalton Wildlife Area"
+        },
+        {
+          "zoneId": "coldwater-creek-nature-and-wildlife-corridor",
+          "name": "Coldwater Creek Nature & Wildlife Corridor"
+        },
+        {
+          "zoneId": "colfax-lake-public-hunting-area",
+          "name": "Colfax Lake Public Hunting Area"
+        },
+        {
+          "zoneId": "conant-wildlife-area",
+          "name": "Conant Wildlife Area"
+        },
+        {
+          "zoneId": "conesville-public-recreation-area",
+          "name": "Conesville Public Recreation Area"
+        },
+        {
+          "zoneId": "conesville-wildlife-area",
+          "name": "Conesville Wildlife Area"
+        },
+        {
+          "zoneId": "conneaut-wildlife-area",
+          "name": "Conneaut Wildlife Area"
+        },
+        {
+          "zoneId": "cool-springs-wildlife-conservation-park",
+          "name": "Cool Springs Wildlife Conservation Park"
+        },
+        {
+          "zoneId": "cooper-hollow-wildlife-area",
+          "name": "Cooper Hollow Wildlife Area"
+        },
+        {
+          "zoneId": "creek-road-access-fishing-access",
+          "name": "Creek Road Access Fishing Access"
+        },
+        {
+          "zoneId": "crown-city-wildlife-area",
+          "name": "Crown City Wildlife Area"
+        },
+        {
+          "zoneId": "dan-and-margaret-james-wildlife-area",
+          "name": "Dan & Margaret James Wildlife Area"
+        },
+        {
+          "zoneId": "darke-wildlife-area",
+          "name": "Darke Wildlife Area"
+        },
+        {
+          "zoneId": "deer-creek-wildlife-area",
+          "name": "Deer Creek Wildlife Area"
+        },
+        {
+          "zoneId": "delaware-wildlife-area",
+          "name": "Delaware Wildlife Area"
+        },
+        {
+          "zoneId": "della-gates-and-edward-charles-bott-wildlife-area",
+          "name": "Della Gates & Edward Charles Bott Wildlife Area"
+        },
+        {
+          "zoneId": "dempsey-sandusky-bay-wildlife-area",
+          "name": "Dempsey Sandusky Bay Wildlife Area"
+        },
+        {
+          "zoneId": "dillon-wildlife-area",
+          "name": "Dillon Wildlife Area"
+        },
+        {
+          "zoneId": "dorset-wildlife-area",
+          "name": "Dorset Wildlife Area"
+        },
+        {
+          "zoneId": "eagle-creek-wildlife-area",
+          "name": "Eagle Creek Wildlife Area"
+        },
+        {
+          "zoneId": "east-fork-wildlife-area",
+          "name": "East Fork Wildlife Area"
+        },
+        {
+          "zoneId": "egypt-valley-wildlife-area",
+          "name": "Egypt Valley Wildlife Area"
+        },
+        {
+          "zoneId": "elm-road-hunting-area",
+          "name": "Elm Road Hunting Area"
+        },
+        {
+          "zoneId": "elmon-richards-scioto-river-conservation-area",
+          "name": "Elmon Richards Scioto River Conservation Area"
+        },
+        {
+          "zoneId": "fallsville-wildlife-area",
+          "name": "Fallsville Wildlife Area"
+        },
+        {
+          "zoneId": "firestone-yeagley-wildlife-area",
+          "name": "Firestone/Yeagley Wildlife Area"
+        },
+        {
+          "zoneId": "fish-creek-wildlife-area",
+          "name": "Fish Creek Wildlife Area"
+        },
+        {
+          "zoneId": "five-mile-creek-auglaize-river-access",
+          "name": "Five Mile Creek - Auglaize River Access"
+        },
+        {
+          "zoneId": "flagdale-lake-public-hunting-area",
+          "name": "Flagdale Lake Public Hunting Area"
+        },
+        {
+          "zoneId": "flint-run-wildlife-area",
+          "name": "Flint Run Wildlife Area"
+        },
+        {
+          "zoneId": "florida-wildlife-area",
+          "name": "Florida Wildlife Area"
+        },
+        {
+          "zoneId": "fox-lake-wildlife-area",
+          "name": "Fox Lake Wildlife Area"
+        },
+        {
+          "zoneId": "foxs-marsh-wildlife-area",
+          "name": "Fox's Marsh Wildlife Area"
+        },
+        {
+          "zoneId": "fulton-pond-wildlife-area",
+          "name": "Fulton Pond Wildlife Area"
+        },
+        {
+          "zoneId": "funk-bottoms-wildlife-area",
+          "name": "Funk Bottoms Wildlife Area"
+        },
+        {
+          "zoneId": "gavin-wildlife-area",
+          "name": "Gavin Wildlife Area"
+        },
+        {
+          "zoneId": "grand-river-wildlife-area",
+          "name": "Grand River Wildlife Area"
+        },
+        {
+          "zoneId": "grant-lake-wildlife-area",
+          "name": "Grant Lake Wildlife Area"
+        },
+        {
+          "zoneId": "great-miami-river-wildlife-area",
+          "name": "Great Miami River Wildlife Area"
+        },
+        {
+          "zoneId": "greenfield-dam-wildlife-area",
+          "name": "Greenfield Dam Wildlife Area"
+        },
+        {
+          "zoneId": "hambden-orchard-wildlife-area",
+          "name": "Hambden Orchard Wildlife Area"
+        },
+        {
+          "zoneId": "hanby-wildlife-area",
+          "name": "Hanby Wildlife Area"
+        },
+        {
+          "zoneId": "hebron-fish-hatchery",
+          "name": "Hebron Fish Hatchery"
+        },
+        {
+          "zoneId": "hellbender-bluff-hunting-area",
+          "name": "Hellbender Bluff Hunting Area"
+        },
+        {
+          "zoneId": "highlandtown-wildlife-area",
+          "name": "Highlandtown Wildlife Area"
+        },
+        {
+          "zoneId": "honey-point-wildlife-area",
+          "name": "Honey Point Wildlife Area"
+        },
+        {
+          "zoneId": "imhoff-preserve-wildlife-area",
+          "name": "Imhoff Preserve Wildlife Area"
+        },
+        {
+          "zoneId": "indian-creek-wildlife-area",
+          "name": "Indian Creek Wildlife Area"
+        },
+        {
+          "zoneId": "jackson-county-line-wildlife-area",
+          "name": "Jackson County Line Wildlife Area"
+        },
+        {
+          "zoneId": "jesse-owens-wildlife-area",
+          "name": "Jesse Owens Wildlife Area"
+        },
+        {
+          "zoneId": "jockey-hollow-wildlife-area",
+          "name": "Jockey Hollow Wildlife Area"
+        },
+        {
+          "zoneId": "joseph-steinen-wildlife-area",
+          "name": "Joseph Steinen Wildlife Area"
+        },
+        {
+          "zoneId": "k-h-butler-wildlife-area",
+          "name": "K H Butler Wildlife Area"
+        },
+        {
+          "zoneId": "keen-wildlife-area",
+          "name": "Keen Wildlife Area"
+        },
+        {
+          "zoneId": "killbuck-marsh-wildlife-area",
+          "name": "Killbuck Marsh Wildlife Area"
+        },
+        {
+          "zoneId": "killbuck-walhonding-public-access",
+          "name": "Killbuck Walhonding Public Access"
+        },
+        {
+          "zoneId": "killdeer-plains-wildlife-area",
+          "name": "Killdeer Plains Wildlife Area"
+        },
+        {
+          "zoneId": "kinnikinnick-wildlife-area",
+          "name": "Kinnikinnick Wildlife Area"
+        },
+        {
+          "zoneId": "knobbys-prairie-wildlife-area",
+          "name": "Knobbys Prairie Wildlife Area"
+        },
+        {
+          "zoneId": "knox-lake-wildlife-area",
+          "name": "Knox Lake Wildlife Area"
+        },
+        {
+          "zoneId": "kokosing-lake-wildlife-area",
+          "name": "Kokosing Lake Wildlife Area"
+        },
+        {
+          "zoneId": "kuehnle-wildlife-area",
+          "name": "Kuehnle Wildlife Area"
+        },
+        {
+          "zoneId": "ladue-hunting-area",
+          "name": "Ladue Hunting Area"
+        },
+        {
+          "zoneId": "lake-la-su-an-wildlife-area",
+          "name": "Lake La Su An Wildlife Area"
+        },
+        {
+          "zoneId": "lake-park-wildlife-area",
+          "name": "Lake Park Wildlife Area"
+        },
+        {
+          "zoneId": "lake-white-tailwaters-wildlife-area",
+          "name": "Lake White Tailwaters Wildlife Area"
+        },
+        {
+          "zoneId": "lawrence-woods-wildlife-area",
+          "name": "Lawrence Woods Wildlife Area"
+        },
+        {
+          "zoneId": "leesville-lake-hunt-area",
+          "name": "Leesville Lake Hunt Area"
+        },
+        {
+          "zoneId": "leesville-wildlife-area",
+          "name": "Leesville Wildlife Area"
+        },
+        {
+          "zoneId": "liberty-wildlife-area",
+          "name": "Liberty Wildlife Area"
+        },
+        {
+          "zoneId": "little-chickasaw-fishing-access",
+          "name": "Little Chickasaw Fishing Access"
+        },
+        {
+          "zoneId": "little-portage-wildlife-area",
+          "name": "Little Portage Wildlife Area"
+        },
+        {
+          "zoneId": "lower-killbuck-creek-wildlife-area",
+          "name": "Lower Killbuck Creek Wildlife Area"
+        },
+        {
+          "zoneId": "mackey-ford-wildlife-area",
+          "name": "Mackey Ford Wildlife Area"
+        },
+        {
+          "zoneId": "mad-river-wildlife-area",
+          "name": "Mad River Wildlife Area"
+        },
+        {
+          "zoneId": "madison-lake-access-wildlife-area",
+          "name": "Madison Lake Access Wildlife Area"
+        },
+        {
+          "zoneId": "magee-marsh-wildlife-area",
+          "name": "Magee Marsh Wildlife Area"
+        },
+        {
+          "zoneId": "mallard-club-wildlife-area",
+          "name": "Mallard Club Wildlife Area"
+        },
+        {
+          "zoneId": "marion-and-fred-conkel-wildlife-area",
+          "name": "Marion and Fred Conkel Wildlife Area"
+        },
+        {
+          "zoneId": "marsh-wetlands-state-nature-preserve",
+          "name": "Marsh Wetlands State Nature Preserve"
+        },
+        {
+          "zoneId": "maumee-river-weir-rapids-wildlife-area",
+          "name": "Maumee River Weir Rapids Wildlife Area"
+        },
+        {
+          "zoneId": "meilke-road-savanna-wildlife-area",
+          "name": "Meilke Road Savanna Wildlife Area"
+        },
+        {
+          "zoneId": "meiners-wildlife-area",
+          "name": "Meiners Wildlife Area"
+        },
+        {
+          "zoneId": "mercer-wildlife-area",
+          "name": "Mercer Wildlife Area"
+        },
+        {
+          "zoneId": "mesopotamia-hunting-area",
+          "name": "Mesopotamia Hunting Area"
+        },
+        {
+          "zoneId": "metzger-marsh-wildlife-area",
+          "name": "Metzger Marsh Wildlife Area"
+        },
+        {
+          "zoneId": "milan-wildlife-area",
+          "name": "Milan Wildlife Area"
+        },
+        {
+          "zoneId": "millers-blue-hole-wildlife-area",
+          "name": "Millers Blue Hole Wildlife Area"
+        },
+        {
+          "zoneId": "miltonville-maumee-river-access",
+          "name": "Miltonville Maumee River Access"
+        },
+        {
+          "zoneId": "missionary-island-wildlife-area",
+          "name": "Missionary Island Wildlife Area"
+        },
+        {
+          "zoneId": "mogadore-reservoir",
+          "name": "Mogadore Reservoir"
+        },
+        {
+          "zoneId": "mohawk-lake-hunt-area",
+          "name": "Mohawk Lake Hunt Area"
+        },
+        {
+          "zoneId": "mohican-river-wildlife-area",
+          "name": "Mohican River Wildlife Area"
+        },
+        {
+          "zoneId": "mohler-wildlife-area",
+          "name": "Mohler Wildlife Area"
+        },
+        {
+          "zoneId": "monroe-lake-wildlife-area",
+          "name": "Monroe Lake Wildlife Area"
+        },
+        {
+          "zoneId": "mosquito-creek-wildlife-area",
+          "name": "Mosquito Creek Wildlife Area"
+        },
+        {
+          "zoneId": "moxley-wildlife-area",
+          "name": "Moxley Wildlife Area"
+        },
+        {
+          "zoneId": "munro-basin-wildlife-area",
+          "name": "Munro Basin Wildlife Area"
+        },
+        {
+          "zoneId": "nettle-lake-wildlife-area",
+          "name": "Nettle Lake Wildlife Area"
+        },
+        {
+          "zoneId": "new-lyme-wildlife-area",
+          "name": "New Lyme Wildlife Area"
+        },
+        {
+          "zoneId": "north-turkeyfoot-wildlife-area",
+          "name": "North Turkeyfoot Wildlife Area"
+        },
+        {
+          "zoneId": "oakthorpe-lake-public-hunting-and-fishing-areas",
+          "name": "Oakthorpe Lake Public Hunting and Fishing Areas"
+        },
+        {
+          "zoneId": "ohio-river-access-forked-run-wildlife-area",
+          "name": "Ohio River Access - Forked Run Wildlife Area"
+        },
+        {
+          "zoneId": "ohio-river-access-old-town-creek-wildlife-area",
+          "name": "Ohio River Access - Old Town Creek Wildlife Area"
+        },
+        {
+          "zoneId": "ohio-river-access-racine-wildlife-area",
+          "name": "Ohio River Access - Racine Wildlife Area"
+        },
+        {
+          "zoneId": "ohio-river-access-shade-river-wildlife-area",
+          "name": "Ohio River Access - Shade River Wildlife Area"
+        },
+        {
+          "zoneId": "ohio-river-lock-and-dam-18-wildlife-area",
+          "name": "Ohio River Lock & Dam 18 Wildlife Area"
+        },
+        {
+          "zoneId": "ohio-river-lock-and-dam-21-wildlife-area",
+          "name": "Ohio River Lock & Dam 21 Wildlife Area"
+        },
+        {
+          "zoneId": "ohio-river-lock-and-dam-23-wildlife-area",
+          "name": "Ohio River Lock & Dam 23 Wildlife Area"
+        },
+        {
+          "zoneId": "oldaker-wildlife-area",
+          "name": "Oldaker Wildlife Area"
+        },
+        {
+          "zoneId": "orwell-wildlife-area",
+          "name": "Orwell Wildlife Area"
+        },
+        {
+          "zoneId": "ottoville-quarry-wildlife-area",
+          "name": "Ottoville Quarry Wildlife Area"
+        },
+        {
+          "zoneId": "oxbow-lake-wildlife-area",
+          "name": "Oxbow Lake Wildlife Area"
+        },
+        {
+          "zoneId": "paint-creek-fishing-access",
+          "name": "Paint Creek Fishing Access"
+        },
+        {
+          "zoneId": "paint-creek-lake-wildlife-area",
+          "name": "Paint Creek Lake Wildlife Area"
+        },
+        {
+          "zoneId": "parkersburg-wildlife-area",
+          "name": "Parkersburg Wildlife Area"
+        },
+        {
+          "zoneId": "pater-wildlife-area",
+          "name": "Pater Wildlife Area"
+        },
+        {
+          "zoneId": "pickerel-creek-wildlife-area",
+          "name": "Pickerel Creek Wildlife Area"
+        },
+        {
+          "zoneId": "piedmont-lake-hunt-area",
+          "name": "Piedmont Lake Hunt Area"
+        },
+        {
+          "zoneId": "pipe-creek-wildlife-area",
+          "name": "Pipe Creek Wildlife Area"
+        },
+        {
+          "zoneId": "pleasant-hill-lake-hunt-area",
+          "name": "Pleasant Hill Lake Hunt Area"
+        },
+        {
+          "zoneId": "pleasant-valley-wildlife-area",
+          "name": "Pleasant Valley Wildlife Area"
+        },
+        {
+          "zoneId": "portage-path-conservation-area",
+          "name": "Portage Path Conservation Area"
+        },
+        {
+          "zoneId": "portage-river-fishing-access",
+          "name": "Portage River Fishing Access"
+        },
+        {
+          "zoneId": "poston-plant-lands-hunting-area",
+          "name": "Poston Plant Lands Hunting Area"
+        },
+        {
+          "zoneId": "powelson-wildlife-area",
+          "name": "Powelson Wildlife Area"
+        },
+        {
+          "zoneId": "prairie-creek-nature-state-park",
+          "name": "Prairie Creek Nature State Park"
+        },
+        {
+          "zoneId": "putnam-county-wildlife-area-4",
+          "name": "Putnam County Wildlife Area #4"
+        },
+        {
+          "zoneId": "putnam-marsh-hunting-area",
+          "name": "Putnam Marsh Hunting Area"
+        },
+        {
+          "zoneId": "resthaven-wildlife-area",
+          "name": "Resthaven Wildlife Area"
+        },
+        {
+          "zoneId": "richland-county-wildife-area-1",
+          "name": "Richland County Wildife Area 1"
+        },
+        {
+          "zoneId": "ringneck-ridge-wildlife-area",
+          "name": "Ringneck Ridge Wildlife Area"
+        },
+        {
+          "zoneId": "rock-mill-lake-wildlife-area",
+          "name": "Rock Mill Lake Wildlife Area"
+        },
+        {
+          "zoneId": "ross-lake-wildlife-area",
+          "name": "Ross Lake Wildlife Area"
+        },
+        {
+          "zoneId": "rush-creek-lake-public-hunting-and-fishing-areas",
+          "name": "Rush Creek Lake Public Hunting and Fishing Areas"
+        },
+        {
+          "zoneId": "rush-run-wildlife-area",
+          "name": "Rush Run Wildlife Area"
+        },
+        {
+          "zoneId": "salt-fork-wildlife-area",
+          "name": "Salt Fork Wildlife Area"
+        },
+        {
+          "zoneId": "samuels-wildlife-area",
+          "name": "Samuels Wildlife Area"
+        },
+        {
+          "zoneId": "scenic-vista-hunting-area",
+          "name": "Scenic Vista Hunting Area"
+        },
+        {
+          "zoneId": "seneca-county-park-district-conservation-area",
+          "name": "Seneca County Park District Conservation Area"
+        },
+        {
+          "zoneId": "senecaville-lake-hunt-area",
+          "name": "Senecaville Lake Hunt Area"
+        },
+        {
+          "zoneId": "shenango-wildlife-area",
+          "name": "Shenango Wildlife Area"
+        },
+        {
+          "zoneId": "shreve-lake-wildlife-area",
+          "name": "Shreve Lake Wildlife Area"
+        },
+        {
+          "zoneId": "silver-creek-wildlife-area",
+          "name": "Silver Creek Wildlife Area"
+        },
+        {
+          "zoneId": "six-mile-dam-walhonding-river-fishing-access",
+          "name": "Six Mile Dam - Walhonding River Fishing Access"
+        },
+        {
+          "zoneId": "spencer-lake-wildlife-area",
+          "name": "Spencer Lake Wildlife Area"
+        },
+        {
+          "zoneId": "spring-valley-wildlife-area",
+          "name": "Spring Valley Wildlife Area"
+        },
+        {
+          "zoneId": "st-joseph-river-wildlife-area",
+          "name": "St Joseph River Wildlife Area"
+        },
+        {
+          "zoneId": "st-marys-fish-hatchery",
+          "name": "St. Marys Fish Hatchery"
+        },
+        {
+          "zoneId": "stillwater-wildlife-area",
+          "name": "Stillwater Wildlife Area"
+        },
+        {
+          "zoneId": "sugar-creek-wildlife-area",
+          "name": "Sugar Creek Wildlife Area"
+        },
+        {
+          "zoneId": "superior-wildlife-area",
+          "name": "Superior Wildlife Area"
+        },
+        {
+          "zoneId": "symmes-township-wildlife-area",
+          "name": "Symmes Township Wildlife Area"
+        },
+        {
+          "zoneId": "tappan-lake-hunt-area",
+          "name": "Tappan Lake Hunt Area"
+        },
+        {
+          "zoneId": "taylor-ridge-wildlife-area",
+          "name": "Taylor Ridge Wildlife Area"
+        },
+        {
+          "zoneId": "three-locks-road-scioto-river-fishing-access",
+          "name": "Three Locks Road - Scioto River Fishing Access"
+        },
+        {
+          "zoneId": "tiffin-river-wildlife-area",
+          "name": "Tiffin River Wildlife Area"
+        },
+        {
+          "zoneId": "toussaint-creek-wildlife-area",
+          "name": "Toussaint Creek Wildlife Area"
+        },
+        {
+          "zoneId": "tranquility-wildlife-area",
+          "name": "Tranquility Wildlife Area"
+        },
+        {
+          "zoneId": "tri-valley-wildlife-area",
+          "name": "Tri-Valley Wildlife Area"
+        },
+        {
+          "zoneId": "turkey-ridge-wildlife-area",
+          "name": "Turkey Ridge Wildlife Area"
+        },
+        {
+          "zoneId": "twin-churches-lake-public-hunting-area",
+          "name": "Twin Churches Lake Public Hunting Area"
+        },
+        {
+          "zoneId": "tycoon-lake-wildlife-area",
+          "name": "Tycoon Lake Wildlife Area"
+        },
+        {
+          "zoneId": "urbana-wildlife-area",
+          "name": "Urbana Wildlife Area"
+        },
+        {
+          "zoneId": "valley-run-wildlife-area",
+          "name": "Valley Run Wildlife Area"
+        },
+        {
+          "zoneId": "van-tassel-wildlife-area",
+          "name": "Van Tassel Wildlife Area"
+        },
+        {
+          "zoneId": "vernon-a-luthman-tecumseh-wildlife-area",
+          "name": "Vernon A Luthman Tecumseh Wildlife Area"
+        },
+        {
+          "zoneId": "veto-lake-wildlife-area",
+          "name": "Veto Lake Wildlife Area"
+        },
+        {
+          "zoneId": "vinton-furnace-wildlife-area",
+          "name": "Vinton Furnace Wildlife Area"
+        },
+        {
+          "zoneId": "walborn-reservoir-public-access",
+          "name": "Walborn Reservoir Public Access"
+        },
+        {
+          "zoneId": "wallace-h-odowd-wildlife-area",
+          "name": "Wallace H. O'Dowd Wildlife Area"
+        },
+        {
+          "zoneId": "warren-wildlife-area",
+          "name": "Warren Wildlife Area"
+        },
+        {
+          "zoneId": "waterloo-wildlife-area",
+          "name": "Waterloo Wildlife Area"
+        },
+        {
+          "zoneId": "wellington-wildlife-area",
+          "name": "Wellington Wildlife Area"
+        },
+        {
+          "zoneId": "wellston-wildlife-area",
+          "name": "Wellston Wildlife Area"
+        },
+        {
+          "zoneId": "west-branch-wildlife-area",
+          "name": "West Branch Wildlife Area"
+        },
+        {
+          "zoneId": "west-farmington-hunting-area",
+          "name": "West Farmington Hunting Area"
+        },
+        {
+          "zoneId": "west-harbor-wildlife-area",
+          "name": "West Harbor Wildlife Area"
+        },
+        {
+          "zoneId": "whitey-case-wildlife-production-area",
+          "name": "Whitey Case Wildlife Production Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-1-wildlife-area",
+          "name": "Wildlife Production Area 1 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-10-wildlife-area",
+          "name": "Wildlife Production Area 10 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-11-wildlife-area",
+          "name": "Wildlife Production Area 11 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-12-wildlife-area",
+          "name": "Wildlife Production Area 12 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-13-wildlife-area",
+          "name": "Wildlife Production Area 13 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-14-wildlife-area",
+          "name": "Wildlife Production Area 14 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-15-wildlife-area",
+          "name": "Wildlife Production Area 15 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-16-wildlife-area",
+          "name": "Wildlife Production Area 16 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-17-wildlife-area",
+          "name": "Wildlife Production Area 17 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-18-wildlife-area",
+          "name": "Wildlife Production Area 18 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-19-wildlife-area",
+          "name": "Wildlife Production Area 19 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-2-wildlife-area",
+          "name": "Wildlife Production Area 2 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-20-wildlife-area",
+          "name": "Wildlife Production Area 20 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-21-wildlife-area",
+          "name": "Wildlife Production Area 21 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-22-wildlife-area",
+          "name": "Wildlife Production Area 22 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-23-wildlife-area",
+          "name": "Wildlife Production Area 23 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-24-wildlife-area",
+          "name": "Wildlife Production Area 24 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-25-wildlife-area",
+          "name": "Wildlife Production Area 25 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-26-wildlife-area",
+          "name": "Wildlife Production Area 26 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-27-wildlife-area",
+          "name": "Wildlife Production Area 27 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-28-wildlife-area",
+          "name": "Wildlife Production Area 28 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-29-wildlife-area",
+          "name": "Wildlife Production Area 29 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-3-wildlife-area",
+          "name": "Wildlife Production Area 3 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-30-wildlife-area",
+          "name": "Wildlife Production Area 30 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-31-wildlife-area",
+          "name": "Wildlife Production Area 31 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-32-wildlife-area",
+          "name": "Wildlife Production Area 32 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-33-wildlife-area",
+          "name": "Wildlife Production Area 33 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-34-wildlife-area",
+          "name": "Wildlife Production Area 34 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-35-wildlife-area",
+          "name": "Wildlife Production Area 35 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-36-wildlife-area",
+          "name": "Wildlife Production Area 36 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-37-wildlife-area",
+          "name": "Wildlife Production Area 37 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-38-wildlife-area",
+          "name": "Wildlife Production Area 38 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-39-wildlife-area",
+          "name": "Wildlife Production Area 39 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-4-wildlife-area",
+          "name": "Wildlife Production Area 4 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-41-wildlife-area",
+          "name": "Wildlife Production Area 41 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-42-wildlife-area",
+          "name": "Wildlife Production Area 42 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-43-wildlife-area",
+          "name": "Wildlife Production Area 43 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-44-wildlife-area",
+          "name": "Wildlife Production Area 44 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-45-wildlife-area",
+          "name": "Wildlife Production Area 45 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-46-wildlife-area",
+          "name": "Wildlife Production Area 46 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-47-wildlife-area",
+          "name": "Wildlife Production Area 47 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-48-wildlife-area",
+          "name": "Wildlife Production Area 48 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-49-wildlife-area",
+          "name": "Wildlife Production Area 49 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-50-wildlife-area",
+          "name": "Wildlife Production Area 50 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-51-wildlife-area",
+          "name": "Wildlife Production Area 51 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-52-wildlife-area",
+          "name": "Wildlife Production Area 52 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-53-wildlife-area",
+          "name": "Wildlife Production Area 53 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-54-wildlife-area",
+          "name": "Wildlife Production Area 54 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-55-wildlife-area",
+          "name": "Wildlife Production Area 55 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-56-wildlife-area",
+          "name": "Wildlife Production Area 56 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-57-wildlife-area",
+          "name": "Wildlife Production Area 57 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-58-wildlife-area",
+          "name": "Wildlife Production Area 58 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-59-wildlife-area",
+          "name": "Wildlife Production Area 59 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-6-wildlife-area",
+          "name": "Wildlife Production Area 6 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-60-wildlife-area",
+          "name": "Wildlife Production Area 60 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-61-wildlife-area",
+          "name": "Wildlife Production Area 61 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-62-wildlife-area",
+          "name": "Wildlife Production Area 62 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-64-wildlife-area",
+          "name": "Wildlife Production Area 64 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-65-wildlife-area",
+          "name": "Wildlife Production Area 65 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-8-wildlife-area",
+          "name": "Wildlife Production Area 8 Wildlife Area"
+        },
+        {
+          "zoneId": "wildlife-production-area-9-wildlife-area",
+          "name": "Wildlife Production Area 9 Wildlife Area"
+        },
+        {
+          "zoneId": "willard-marsh-wildlife-area",
+          "name": "Willard Marsh Wildlife Area"
+        },
+        {
+          "zoneId": "willow-point-wildlife-area",
+          "name": "Willow Point Wildlife Area"
+        },
+        {
+          "zoneId": "wills-creek-lake-hunt-area",
+          "name": "Wills Creek Lake Hunt Area"
+        },
+        {
+          "zoneId": "windy-point-wetlands",
+          "name": "Windy Point Wetlands"
+        },
+        {
+          "zoneId": "wingfoot-lake-wildlife-area",
+          "name": "Wingfoot Lake Wildlife Area"
+        },
+        {
+          "zoneId": "wolf-creek-wildlife-area",
+          "name": "Wolf Creek Wildlife Area"
+        },
+        {
+          "zoneId": "woodbury-wildlife-area",
+          "name": "Woodbury Wildlife Area"
+        },
+        {
+          "zoneId": "woodland-trails-wildlife-area",
+          "name": "Woodland Trails Wildlife Area"
+        },
+        {
+          "zoneId": "wyandot-wildlife-area",
+          "name": "Wyandot Wildlife Area"
+        },
+        {
+          "zoneId": "zepernick-wildlife-area",
+          "name": "Zepernick Wildlife Area"
+        }
+      ]
+    },
+    {
+      "layer": "state-forests",
+      "nameZh": "州有林（林业处 Division of Forestry 管理、可以打猎的州有林）",
+      "file": "state-forests.geojson",
+      "source": {
+        "label": "Ohio Department of Natural Resources (ODNR), ArcGIS Online hosted feature layer \"DNR_Lands\" (DNR_Land/FeatureServer/0; Department of Natural Resources, Office of Information Technology; \"This data is updated bi-weekly\")",
+        "url": "https://services5.arcgis.com/ajRlmtxbNBjZggOT/arcgis/rest/services/DNR_Land/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"DNR_Lands\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=51a04c57b88b481180ea2214460ca21f",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Ohio Admin. Code 1501:31-15-04, State-owned or administered lands designated as public hunting areas (Cornell LII; effective 6/30/2025)",
+          "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-15-04_v2",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "beaver-creek-state-forest",
+          "name": "Beaver Creek State Forest"
+        },
+        {
+          "zoneId": "blue-rock-state-forest",
+          "name": "Blue Rock State Forest"
+        },
+        {
+          "zoneId": "brush-creek-forest",
+          "name": "Brush Creek Forest"
+        },
+        {
+          "zoneId": "dean-state-forest",
+          "name": "Dean State Forest"
+        },
+        {
+          "zoneId": "fernwood-state-forest",
+          "name": "Fernwood State Forest"
+        },
+        {
+          "zoneId": "gifford-state-forest",
+          "name": "Gifford State Forest"
+        },
+        {
+          "zoneId": "harrison-state-forest",
+          "name": "Harrison State Forest"
+        },
+        {
+          "zoneId": "hocking-state-forest",
+          "name": "Hocking State Forest"
+        },
+        {
+          "zoneId": "maumee-state-forest",
+          "name": "Maumee State Forest"
+        },
+        {
+          "zoneId": "mohican-memorial-state-forest",
+          "name": "Mohican-Memorial State Forest"
+        },
+        {
+          "zoneId": "perry-state-forest",
+          "name": "Perry State Forest"
+        },
+        {
+          "zoneId": "pike-state-forest",
+          "name": "Pike State Forest"
+        },
+        {
+          "zoneId": "richland-furnace-state-forest",
+          "name": "Richland Furnace State Forest"
+        },
+        {
+          "zoneId": "ron-abraham-forest",
+          "name": "Ron Abraham Forest"
+        },
+        {
+          "zoneId": "scioto-trail-state-forest",
+          "name": "Scioto Trail State Forest"
+        },
+        {
+          "zoneId": "shade-river-state-forest",
+          "name": "Shade River State Forest"
+        },
+        {
+          "zoneId": "shawnee-state-forest",
+          "name": "Shawnee State Forest"
+        },
+        {
+          "zoneId": "sunfish-creek-state-forest",
+          "name": "Sunfish Creek State Forest"
+        },
+        {
+          "zoneId": "tar-hollow-state-forest",
+          "name": "Tar Hollow State Forest"
+        },
+        {
+          "zoneId": "vinton-furnace-experimental-forest",
+          "name": "Vinton Furnace Experimental Forest"
+        },
+        {
+          "zoneId": "west-blue-rock-state-forest",
+          "name": "West Blue Rock State Forest"
+        },
+        {
+          "zoneId": "willow-grove-state-forest",
+          "name": "Willow Grove State Forest"
+        },
+        {
+          "zoneId": "yellow-creek-state-forest",
+          "name": "Yellow Creek State Forest"
+        },
+        {
+          "zoneId": "zaleski-state-forest",
+          "name": "Zaleski State Forest"
+        }
+      ]
+    },
+    {
+      "layer": "state-parks",
+      "nameZh": "州立公园（公园和水上处 Division of Parks and Watercraft 管理、可以按限制打猎的州立公园）",
+      "file": "state-parks.geojson",
+      "source": {
+        "label": "Ohio Department of Natural Resources (ODNR), ArcGIS Online hosted feature layer \"DNR_Lands\" (DNR_Land/FeatureServer/0; Department of Natural Resources, Office of Information Technology; \"This data is updated bi-weekly\")",
+        "url": "https://services5.arcgis.com/ajRlmtxbNBjZggOT/arcgis/rest/services/DNR_Land/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"DNR_Lands\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=51a04c57b88b481180ea2214460ca21f",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Ohio Admin. Code 1501:31-15-04, State-owned or administered lands designated as public hunting areas (Cornell LII; effective 6/30/2025)",
+          "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-15-04_v2",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "a-w-marion-state-park",
+          "name": "A W Marion State Park"
+        },
+        {
+          "zoneId": "adams-lake-state-park",
+          "name": "Adams Lake State Park"
+        },
+        {
+          "zoneId": "alum-creek-state-park",
+          "name": "Alum Creek State Park"
+        },
+        {
+          "zoneId": "barkcamp-state-park",
+          "name": "Barkcamp State Park"
+        },
+        {
+          "zoneId": "beaver-creek-state-park",
+          "name": "Beaver Creek State Park"
+        },
+        {
+          "zoneId": "blue-rock-state-park",
+          "name": "Blue Rock State Park"
+        },
+        {
+          "zoneId": "buck-creek-state-park",
+          "name": "Buck Creek State Park"
+        },
+        {
+          "zoneId": "buckeye-lake-state-park",
+          "name": "Buckeye Lake State Park"
+        },
+        {
+          "zoneId": "burr-oak-state-park",
+          "name": "Burr Oak State Park"
+        },
+        {
+          "zoneId": "caesar-creek-state-park",
+          "name": "Caesar Creek State Park"
+        },
+        {
+          "zoneId": "cowan-lake-state-park",
+          "name": "Cowan Lake State Park"
+        },
+        {
+          "zoneId": "deer-creek-state-park",
+          "name": "Deer Creek State Park"
+        },
+        {
+          "zoneId": "delaware-state-park",
+          "name": "Delaware State Park"
+        },
+        {
+          "zoneId": "dillon-state-park",
+          "name": "Dillon State Park"
+        },
+        {
+          "zoneId": "east-fork-state-park",
+          "name": "East Fork State Park"
+        },
+        {
+          "zoneId": "east-harbor-state-park",
+          "name": "East Harbor State Park"
+        },
+        {
+          "zoneId": "findley-state-park",
+          "name": "Findley State Park"
+        },
+        {
+          "zoneId": "forked-run-state-park",
+          "name": "Forked Run State Park"
+        },
+        {
+          "zoneId": "geneva-state-park",
+          "name": "Geneva State Park"
+        },
+        {
+          "zoneId": "grand-lake-st-marys-state-park",
+          "name": "Grand Lake St Marys State Park"
+        },
+        {
+          "zoneId": "great-seal-state-park",
+          "name": "Great Seal State Park"
+        },
+        {
+          "zoneId": "guilford-lake-state-park",
+          "name": "Guilford Lake State Park"
+        },
+        {
+          "zoneId": "harrison-lake-state-park",
+          "name": "Harrison Lake State Park"
+        },
+        {
+          "zoneId": "hocking-hills-state-park",
+          "name": "Hocking Hills State Park"
+        },
+        {
+          "zoneId": "hueston-woods-state-park",
+          "name": "Hueston Woods State Park"
+        },
+        {
+          "zoneId": "indian-lake-state-park",
+          "name": "Indian Lake State Park"
+        },
+        {
+          "zoneId": "jefferson-lake-state-park",
+          "name": "Jefferson Lake State Park"
+        },
+        {
+          "zoneId": "jesse-owens-state-park",
+          "name": "Jesse Owens State Park"
+        },
+        {
+          "zoneId": "kelleys-island-state-park",
+          "name": "Kelleys Island State Park"
+        },
+        {
+          "zoneId": "kiser-lake-state-park",
+          "name": "Kiser Lake State Park"
+        },
+        {
+          "zoneId": "lake-alma-state-park",
+          "name": "Lake Alma State Park"
+        },
+        {
+          "zoneId": "lake-logan-state-park",
+          "name": "Lake Logan State Park"
+        },
+        {
+          "zoneId": "lake-loramie-state-park",
+          "name": "Lake Loramie State Park"
+        },
+        {
+          "zoneId": "lake-milton-state-park",
+          "name": "Lake Milton State Park"
+        },
+        {
+          "zoneId": "madison-lake-state-park",
+          "name": "Madison Lake State Park"
+        },
+        {
+          "zoneId": "mary-jane-thurston-state-park",
+          "name": "Mary Jane Thurston State Park"
+        },
+        {
+          "zoneId": "mosquito-lake-state-park",
+          "name": "Mosquito Lake State Park"
+        },
+        {
+          "zoneId": "north-bass-island-state-park",
+          "name": "North Bass Island State Park"
+        },
+        {
+          "zoneId": "ohio-river-forked-run-state-park",
+          "name": "Ohio River Forked Run State Park"
+        },
+        {
+          "zoneId": "paint-creek-state-park",
+          "name": "Paint Creek State Park"
+        },
+        {
+          "zoneId": "portage-lakes-state-park",
+          "name": "Portage Lakes State Park"
+        },
+        {
+          "zoneId": "pymatuning-state-park",
+          "name": "Pymatuning State Park"
+        },
+        {
+          "zoneId": "quail-hollow-state-park",
+          "name": "Quail Hollow State Park"
+        },
+        {
+          "zoneId": "rocky-fork-state-park",
+          "name": "Rocky Fork State Park"
+        },
+        {
+          "zoneId": "salt-fork-state-park",
+          "name": "Salt Fork State Park"
+        },
+        {
+          "zoneId": "stonelick-state-park",
+          "name": "Stonelick State Park"
+        },
+        {
+          "zoneId": "strouds-run-state-park",
+          "name": "Strouds Run State Park"
+        },
+        {
+          "zoneId": "sycamore-state-park",
+          "name": "Sycamore State Park"
+        },
+        {
+          "zoneId": "tar-hollow-state-park",
+          "name": "Tar Hollow State Park"
+        },
+        {
+          "zoneId": "van-buren-state-park",
+          "name": "Van Buren State Park"
+        },
+        {
+          "zoneId": "west-branch-state-park",
+          "name": "West Branch State Park"
+        },
+        {
+          "zoneId": "wolf-run-state-park",
+          "name": "Wolf Run State Park"
+        }
+      ]
+    },
+    {
+      "layer": "national-forests",
+      "nameZh": "国家森林（Wayne National Forest，只画林务局管理的联邦土地，不含林内私有地）",
+      "file": "national-forests.geojson",
+      "source": {
+        "label": "USGS, Protected Areas Database of the United States (PAD-US) 4.1, \"PAD-US Manager Name\" (fee land managed by the U.S. Forest Service in Ohio: \"Wayne National Forest\" and \"Wayne Purchase Unit\")",
+        "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"PAD-US Manager Name\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=d1c464bac63d44bc88a4a059dc69d259",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "wayne-national-forest",
+          "name": "Wayne National Forest"
+        }
+      ]
+    },
+    {
+      "layer": "refuges",
+      "nameZh": "国家野生动物保护区的可狩猎单元（Ottawa NWR、Cedar Point NWR）",
+      "file": "refuges.geojson",
+      "source": {
+        "label": "U.S. Fish and Wildlife Service, \"FWS National Hunt Units 2026-2027\" (FWS_NWRS_HQ_PublicHuntUnits_view; hunt units in Ohio, field Huntable \"Yes\" / \"Special Regulations Apply\")",
+        "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"FWS National Hunt Units 2026-2027\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=efe1c85829524b8895412b7faf17e90e",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "cedar-point-nwr-controlled-big-game",
+          "name": "Cedar Point NWR – Controlled Big Game"
+        },
+        {
+          "zoneId": "cedar-point-nwr-daily-permit-area",
+          "name": "Cedar Point NWR – Daily Permit Area"
+        },
+        {
+          "zoneId": "cedar-point-nwr-open",
+          "name": "Cedar Point NWR – Open"
+        },
+        {
+          "zoneId": "ottawa-nwr-controlled-big-game",
+          "name": "Ottawa NWR – Controlled Big Game"
+        },
+        {
+          "zoneId": "ottawa-nwr-controlled-big-game-and-waterfowl",
+          "name": "Ottawa NWR – Controlled Big Game & Waterfowl"
+        },
+        {
+          "zoneId": "ottawa-nwr-daily-permit-area",
+          "name": "Ottawa NWR – Daily Permit Area"
+        },
+        {
+          "zoneId": "ottawa-nwr-open",
+          "name": "Ottawa NWR – Open"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "waterfowl-zones",
+      "nameZh": "2025—26 年的水禽分区（Lake Erie Marsh、North、South Zone）：2026—27 年 USFWS 文字已改为 Zone A、B、C",
+      "source": {
+        "label": "Ohio Admin. Code 1501:31-7-06, Seasons and limits on ducks, brant, geese, mergansers, and coots (Cornell LII; [Effective 6/30/2025]; the 2025-26 zones)",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-7-06_v2",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "U.S. Fish and Wildlife Service, Migratory Game Bird Hunting Memorandum MGBHM-2026-01 (August 27, 2026), Hunting Area Descriptions, Ducks (Including Mergansers) and Coots, Mississippi Flyway, Ohio: Zone A, Zone B and Zone C (geese: \"Same zones as for ducks\")",
+          "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "lake-erie-marsh",
+          "reason": "Lake Erie Marsh Zone (2025–26): Ohio Admin. Code 1501:31-7-06 as on LII (\"[Effective 6/30/2025]\") divides the state into \"the north zone, south zone, and lake Erie marsh zone\"; for 2026–27 MGBHM-2026-01 (August 27, 2026) lists Ohio's duck and goose zones as Zone A, Zone B and Zone C instead. The old zones are not drawn. Fallback: `waterfowl-zones` [\"a\"] / [\"b\"] / [\"c\"] for 2026–27 hunts."
+        },
+        {
+          "zoneId": "north",
+          "reason": "North Zone (2025–26, OAC 1501:31-7-06): replaced for 2026–27 by Zones A–C (see above)."
+        },
+        {
+          "zoneId": "south",
+          "reason": "South Zone (2025–26, OAC 1501:31-7-06): replaced for 2026–27 by Zones A–C (see above)."
+        }
+      ]
+    },
+    {
+      "layer": "dsa",
+      "nameZh": "CWD 疾病监测区（DSA）：ODNR 的图在 ohiodnr.gov 和 gis.ohiodnr.gov（robots.txt 不允许访问），没有找到授权可用的数据",
+      "source": {
+        "label": "Ohio Admin. Code 1501:31-15-11, Deer hunting season (Cornell LII; disease surveillance areas under rule 1501:31-19-03)",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-15-11_v2",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "Disease surveillance areas (CWD; OAC 1501:31-15-11: seasons \"in disease surveillance areas established under rule 1501:31-19-03\"): ODNR's DSA map is on ohiodnr.gov / gis.ohiodnr.gov (robots.txt \"Disallow: /\"), and no openly licensed DSA item was found. Fallback: leave zoneIds off and name the DSA in text."
+        }
+      ]
+    },
+    {
+      "layer": "controlled-hunts",
+      "nameZh": "抽签狩猎（controlled hunt）地点：ArcGIS 上的图层没有授权说明",
+      "source": {
+        "label": "ArcGIS Online item \"Controlled_Hunt_PubView\" (metadata, licence and use terms)",
+        "url": "https://www.arcgis.com/home/item.html?id=3a1ae2d695714a3ca5948b1512ecdabb",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "ODNR controlled (drawn) hunt areas: the ArcGIS Online item \"Controlled_Hunt_PubView\" has an empty licenseInfo (no permission to redistribute), and the hunt list is on ohiodnr.gov (blocked). Fallback: `wildlife-areas` / `state-parks` / `state-forests` / `refuges` for the property the hunt is on."
+        }
+      ]
+    },
+    {
+      "layer": "dove-fields",
+      "nameZh": "野生动物区里的鸽子狩猎田和雉鸡放养点：只在 gis.ohiodnr.gov 发布（robots.txt 不允许访问）",
+      "source": {
+        "label": "ArcGIS Online item \"Dove Hunting Fields - Viewer Service\" (metadata, licence and use terms)",
+        "url": "https://www.arcgis.com/home/item.html?id=38383feb3a3a4c6db7c3fb2f983275bc",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "Dove hunting fields and pheasant release sites on wildlife areas: ODNR publishes them only as map services on gis.ohiodnr.gov (\"Dove Hunting Fields - Viewer Service\", \"Pheasant Release Locations and Dates\"), whose robots.txt is \"User-agent: * / Disallow: /\". Fallback: `wildlife-areas` for the area."
+        }
+      ]
+    },
+    {
+      "layer": "wildlife-areas",
+      "nameZh": "ODNR 标为不开放狩猎（HUNTING_STATUS 为 NONE）的野生动物处土地、办公室和鱼类孵化场等",
+      "source": {
+        "label": "Ohio Department of Natural Resources (ODNR), ArcGIS Online hosted feature layer \"DNR_Lands\" (DNR_Land/FeatureServer/0; Department of Natural Resources, Office of Information Technology; \"This data is updated bi-weekly\")",
+        "url": "https://services5.arcgis.com/ajRlmtxbNBjZggOT/arcgis/rest/services/DNR_Land/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: 45 Division of Wildlife names whose DNR_Lands records all have HUNTING_STATUS NONE are not drawn: \"Barnesville Rotary Park Reservoir #4 Wildlife Area\", \"Beaver Creek Vegetated Biofilter\", \"Black Run Wetland Conservation Area\", \"Buckeye Lake Canal Fishing Access\", \"Captina Creek Conservation Area\", \"Coldwater Creek Treatment Train\", \"Conservation Farm\", \"Cooley Canal Fishing Access\", \"Darr-Root Fishing Access\", \"District 1 Headquarters\", \"District 2- Findlay Headquarters\", \"District 3 Headquarters\", \"District 5 Headquarters\", \"Fairport Fisheries Unit\", \"Fort Meigs Fishing Access\", \"Gilliland Nature Preserve Wetland\", \"Green Island Wildlife Area\", \"Huron Fishing Access\", \"Indian Lake Fishing Access\", \"Jackson Lake Wildlife Area\", \"Kincaid State Fish Hatchery\", \"Lake Wayne R Carr Wildlife Area\", \"Lanker Wildlife Area\", \"London Fish Hatchery\", \"Lover's Portage River Access Fishing Access\", \"Mac-O-Chee Creek Fishing Access\", \"Mazurik Lake Erie Access Wildlife Area\", \"Meyerholtz Wildlife Area\", \"North Shore Greenspace\", \"Ohio River Lock & Dam 15 Wildlife Area\", \"Olentangy River Access Wildlife Area\", \"Prairie Creek 1 Treatment Train\", \"Prairie Creek 2 Treatment Train\", \"Put-In-Bay Aquatic Visitor Center Education Area\", \"Redwing Nature Preserve\", \"Rosenbeck Nature Preserve\", \"Sandusky Office\", \"Sawmill Wetlands Education Area\", \"Scioto River Streambank Conservation Area\", \"Senecaville Fish Hatchery\", \"South Ridge Road Access Wildlife Area\", \"South Turkeyfoot Creek Access\", \"Southwest Greenspace\", \"Wakefield MetroPark Fishing Access\", \"Wilson Wetland Wildlife Area\". Drawn without their NONE records (the id covers only the records marked OPEN / RESTRICTED): `aep-southern-ohio-recreation-area`, `moxley-wildlife-area`, `wills-creek-lake-hunt-area`. The DNR_Lands \"Wayne National Forest\" record (Division of Wildlife, OPEN, PROP_TYPE \"Hunting Area\") is drawn from PAD-US in `national-forests` instead."
+        }
+      ]
+    },
+    {
+      "layer": "state-forests",
+      "nameZh": "ODNR 标为不开放狩猎的州有林地块、办公室和苗圃",
+      "source": {
+        "label": "Ohio Department of Natural Resources (ODNR), ArcGIS Online hosted feature layer \"DNR_Lands\" (DNR_Land/FeatureServer/0; Department of Natural Resources, Office of Information Technology; \"This data is updated bi-weekly\")",
+        "url": "https://services5.arcgis.com/ajRlmtxbNBjZggOT/arcgis/rest/services/DNR_Land/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: 4 Division of Forestry names whose DNR_Lands records all have HUNTING_STATUS NONE are not drawn: \"Armintrout Forest Area\", \"Athens Forestry Headquarters\", \"Chapin Forest Reserve\", \"Seip House\". Drawn without their NONE records (the id covers only the records marked OPEN / RESTRICTED): `shawnee-state-forest`. \"Zanesville Nursery\" (RESTRICTED, PROP_TYPE \"Nursery\") is left out too: it is not a forest and not in OAC 1501:31-15-04 list (3)."
+        }
+      ]
+    },
+    {
+      "layer": "state-parks",
+      "nameZh": "ODNR 标为不开放狩猎的州立公园",
+      "source": {
+        "label": "Ohio Department of Natural Resources (ODNR), ArcGIS Online hosted feature layer \"DNR_Lands\" (DNR_Land/FeatureServer/0; Department of Natural Resources, Office of Information Technology; \"This data is updated bi-weekly\")",
+        "url": "https://services5.arcgis.com/ajRlmtxbNBjZggOT/arcgis/rest/services/DNR_Land/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: 29 Division of Parks and Watercraft names whose DNR_Lands records all have HUNTING_STATUS NONE are not drawn: \"Catawba Island State Park\", \"Great Council State Park\", \"Headlands Beach State Park\", \"Independence Dam State Park\", \"Jackson Lake State Park\", \"John Bryan State Park\", \"Lake Hope State Park\", \"Lake White State Park\", \"Little Miami Scenic Park State Park\", \"Malabar Farm State Park\", \"Marblehead Lighthouse State Park\", \"Maumee Bay State Park\", \"Middle Bass Island State Park\", \"Mohican State Park\", \"Mt Gilead State Park\", \"Muskingum Lock & Dam 3 State Park\", \"Muskingum Lock & Dam 4 State Park\", \"Muskingum Lock & Dam 5 State Park\", \"Muskingum River State Park\", \"Nelson-Kennedy Ledges State Park\", \"Oak Point State Park\", \"Pike Lake State Park\", \"Portsmouth Watercraft Office\", \"Punderson State Park\", \"Scioto Trail State Park\", \"Shawnee State Park\", \"South Bass Island State Park\", \"Tinkers Creek State Park\", \"Wingfoot Lake State Park\". Drawn without their NONE records (the id covers only the records marked OPEN / RESTRICTED): `beaver-creek-state-park`, `hueston-woods-state-park`."
+        }
+      ]
+    },
+    {
+      "layer": "nature-preserves",
+      "nameZh": "自然保护区和风景河流土地（Division of Natural Areas and Preserves）",
+      "source": {
+        "label": "Ohio Department of Natural Resources (ODNR), ArcGIS Online hosted feature layer \"DNR_Lands\" (DNR_Land/FeatureServer/0; Department of Natural Resources, Office of Information Technology; \"This data is updated bi-weekly\")",
+        "url": "https://services5.arcgis.com/ajRlmtxbNBjZggOT/arcgis/rest/services/DNR_Land/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "Division of Natural Areas and Preserves land: 208 names not drawn (PROP_TYPE: Dedicated Nature Preserve 149, Scenic River Land 22, Scenic River Area 16, Non-Dedicated Natural Area 9, Scenic River Access 8, Scenic River 6, Conservation Area 1). Almost all are HUNTING_STATUS NONE; the 3 marked OPEN (\"Heck Bridge Area - Sandusky Scenic River\", \"Kildow Sandusky Scenic River Area\", \"Little Beaver Creek Scenic River\") are scenic-river areas that are not in OAC 1501:31-15-04, so they are not drawn either."
+        }
+      ]
+    },
+    {
+      "layer": "federal-lands",
+      "nameZh": "其他联邦土地（陆军工程兵团水库土地、国家公园管理局土地等）",
+      "source": {
+        "label": "USGS, Protected Areas Database of the United States (PAD-US) 4.1, \"PAD-US Manager Name\" (Ohio fee records by manager; not drawn)",
+        "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other federal land in PAD-US 4.1 (fee records in Ohio): U.S. Army Corps of Engineers lake land (18 records, e.g. \"Dillon Recreation Area\", \"Caesar Creek Recreation Area\", \"Paint Creek Recreation Area\", \"Delaware Recreation Area\", \"Alum Creek Recreation Area\", \"Deer Creek Recreation Area\" — lakes where ODNR also has wildlife areas or state parks of the same names; whether the federal and ODNR polygons overlap was not measured, the USACE geometry was not downloaded), 8 National Park Service units (Cuyahoga Valley National Park, Hopewell Culture National Historical Park ...), the USFS \"Forest I&D OH. Lab. Experimental Area\" (181 acres) and two \"other federal\" records (Fernald Preserve, Wright Brothers Memorial). No allowed source for their hunting rules was read in this round."
+        }
+      ]
+    },
+    {
+      "layer": "refuges",
+      "nameZh": "保护区里 USFWS 标为不开放狩猎的单元和没有狩猎单元的保护区",
+      "source": {
+        "label": "U.S. Fish and Wildlife Service, \"FWS National Hunt Units 2026-2027\" (FWS_NWRS_HQ_PublicHuntUnits_view; hunt units in Ohio, field Huntable \"Yes\" / \"Special Regulations Apply\")",
+        "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"FWS National Hunt Units 2026-2027\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=efe1c85829524b8895412b7faf17e90e",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "ottawa-nwr-closed",
+          "reason": "Ottawa NWR \"Closed\" (1,486 acres): USFWS Huntable \"No\" (closed to hunting)."
+        },
+        {
+          "zoneId": "west-sister-island-nwr",
+          "reason": "West Sister Island NWR \"Closed\" (77 acres): USFWS Huntable \"No\" (closed to hunting)."
+        },
+        {
+          "zoneId": "ohio-river-islands-nwr",
+          "reason": "Ohio River Islands NWR: PAD-US has two records of 3 acres each in Ohio; the USFWS hunt-unit layer has no Ohio unit."
+        }
+      ]
+    },
+    {
+      "layer": "private-lands",
+      "nameZh": "私有土地合作狩猎（OLHAP）地块：ODNR 的图层没有授权说明",
+      "source": {
+        "label": "Ohio Department of Natural Resources (ODNR), ArcGIS Online hosted feature layer \"DNR_Lands\" (DNR_Land/FeatureServer/0; Department of Natural Resources, Office of Information Technology; \"This data is updated bi-weekly\")",
+        "url": "https://services5.arcgis.com/ajRlmtxbNBjZggOT/arcgis/rest/services/DNR_Land/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "Ohio Landowner Hunter Access Partnership (OLHAP) and other private access lands: ODNR publishes them only in sign-up / permit / survey layers and dashboards (\"OLHAP 2 Landowner SignUp\", \"OLHAP 2 Hunter Permit\", \"OLHAP_Date_PublicView\" ...) whose licenseInfo is empty."
+        }
+      ]
+    },
+    {
+      "layer": "counties",
+      "nameZh": "乡镇（township）界",
+      "source": {
+        "label": "U.S. Census Bureau, TIGER/Line 2025 county subdivisions of Ohio (tl_2025_39_cousub) dissolved per county (88 counties; names and FIPS codes from tl_2025_us_county); legal boundaries, so the Lake Erie counties reach the international boundary in the lake",
+        "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUSUB/tl_2025_39_cousub.zip",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: townships are not drawn."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,695 @@
+{
+  "code": "OH",
+  "nameZh": "俄亥俄州",
+  "nameEn": "Ohio",
+  "agency": {
+    "name": "Ohio Department of Natural Resources, Division of Wildlife (ODNR)",
+    "url": "https://ohiodnr.gov/"
+  },
+  "licenseYear": "2026-27（许可年度 2026 年 3 月 1 日–2027 年 2 月 28 日；季节日期见各条：Cornell LII 上的规则是 2025 年版）",
+  "center": [
+    40.2,
+    -82.7
+  ],
+  "zoom": 7,
+  "mapNoteZh": "俄亥俄州共 8 个地图层，没有从 PDF 地图或图片描图。边界数据来源：美国人口普查局 TIGER/Line 2025 县界（88 个县；Lake Erie 沿岸各县含湖面，到美加边界）；水禽分区（Zone A、Zone B、Zone C）按美国鱼类及野生动物管理局（USFWS）2026—27 年狩猎区文字（MGBHM-2026-01）用 TIGER/Line 县界和公路画：Zone A 和 Zone B 主要按县划分，Lucas、Ashland、Wayne、Holmes、Stark、Columbiana 六个县按文字所说的公路（US 24、I-75、SR 3、SR 60、US 30、SR 226、SR 514、SR 754、SR 39、SR 241）分开；Lake Erie 里 Zone A 只画 Sandusky Bay（以 TIGER 的湾口线为界）和 Maumee Bay（以 Cedar Point 国家野生动物保护区最北端向 Woodtick Peninsula 南端的直线为界）湾内的水面，文字所说的离岸 100 码（约 91 米）的窄带没有画，湖中的岛和其余湖面画作 Zone B。春季火鸡分区按 Ohio Admin. Code 1501:31-15-10 的县名单（Northeast Zone：Ashtabula、Cuyahoga、Geauga、Lake、Trumbull 五个县；South Zone：其余 83 个县）。州野生动物区和公共狩猎地（288 处）、州有林（24 处）和州立公园（52 处）来自俄亥俄州自然资源部（Ohio Department of Natural Resources，ODNR）在 ArcGIS Online 发布的“DNR_Lands”图层（数据日期 2026-12-11），只取标为可以打猎（HUNTING_STATUS 为 OPEN 或 RESTRICTED）的土地，同名地块合并；ODNR 对 RESTRICTED 的说明是“Restricted public hunting (see property map for more information)”，即有限制的公共狩猎，具体看该地的地图和规定。按 ODNR 的使用说明注明：本图层的公共土地数据来源为 Ohio Department of Natural Resources（DNR_Lands）。Wayne National Forest 来自美国地质调查局（USGS）PAD-US 4.1，只画林务局管理的联邦土地，林内的私有地是空洞；USFWS 2026—2027 年狩猎单元图层里 Ottawa 和 Cedar Point 两个国家野生动物保护区的 7 个可打猎单元（不开放的部分和 West Sister Island 保护区不画）。整理数据时没有使用 ODNR 网站（ohiodnr.gov）；ODNR 地图服务器 gis.ohiodnr.gov 的 robots.txt 不允许爬虫访问，所以没有用 ODNR 的狩猎规定分区图、鸽子狩猎田、抽签狩猎（controlled hunt）地点和 CWD 疾病监测区（DSA）图。也没有画：其他联邦土地（陆军工程兵团的水库土地——Dillon、Caesar Creek、Deer Creek、Delaware 等水库也有 ODNR 的同名野生动物区或州立公园；Cuyahoga Valley 国家公园等国家公园管理局土地）、自然保护区、私有土地合作狩猎（OLHAP）地块。公共土地之间可能重叠。各边界只供规划参考，现场以标示为准；ODNR 说明其数据只供一般参考、不保证准确；USGS 说明 PAD-US 不保证适用于其他用途；USFWS 说明狩猎单元图层只供参考，不是法律测量，打猎前要查当年的联邦和州规定以及保护区自己的规定。数据来源：U.S. Census Bureau、USFWS、Ohio Department of Natural Resources、USGS PAD-US。为了加载快做了简化：只删减多余的点，相邻区域共用的边界简化后仍重合，边界最多偏离约 16 米；很小的岛和地块会被省略。",
+  "licenses": [
+    {
+      "id": "hunting-license",
+      "nameZh": "外州年度狩猎执照（Nonresident 1-Year Hunting License）",
+      "nameEn": "Nonresident 1-Year Hunting License",
+      "noteZh": "**2025 年外州 $180.96**（居民 $19.00）（2025 年 eRegulations 摘要（二手、已过期）；2026–27 的价格本站拿不到，所以不填价格栏）。打猎和诱捕都要它，鹿、火鸡、水禽和毛皮动物另加专门的许可或印花。许可年度到 **2027 年 2 月 28 日**（1501:31-27-02）。Wayne National Forest 的网页也写「An Ohio resident or nonresident hunting license is required」。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey",
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "brant",
+        "american-coot",
+        "gallinules",
+        "rails",
+        "wilsons-snipe",
+        "american-woodcock",
+        "mourning-dove",
+        "eurasian-collared-dove",
+        "american-crow",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "groundhog",
+        "ring-necked-pheasant",
+        "chukar",
+        "bobwhite-quail",
+        "ruffed-grouse",
+        "coyote",
+        "wild-pig",
+        "raccoon",
+        "opossum",
+        "skunk",
+        "red-fox",
+        "gray-fox",
+        "weasel",
+        "mink",
+        "muskrat",
+        "beaver",
+        "river-otter"
+      ],
+      "required": true
+    },
+    {
+      "id": "tourist-3-day",
+      "nameZh": "外州 3 天游客狩猎执照（Nonresident Tourist 3-Day Hunting License）",
+      "nameEn": "Nonresident (Tourist) 3-Day Hunting License",
+      "noteZh": "**2025 年 $40.56**（2025 年 eRegulations 摘要（二手、已过期）；2026–27 的价格本站拿不到，所以不填价格栏）；「not valid for deer, turkey, or furbearers」——只能打小型猎物和候鸟（候鸟另要 HIP、印花）。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "brant",
+        "american-coot",
+        "gallinules",
+        "rails",
+        "wilsons-snipe",
+        "american-woodcock",
+        "mourning-dove",
+        "eurasian-collared-dove",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "groundhog",
+        "ring-necked-pheasant",
+        "chukar",
+        "bobwhite-quail",
+        "ruffed-grouse",
+        "american-crow",
+        "coyote",
+        "wild-pig"
+      ],
+      "optional": true
+    },
+    {
+      "id": "youth-license",
+      "nameZh": "青少年狩猎执照（Youth 1-Year Hunting License，17 岁以下）",
+      "nameEn": "Resident & Nonresident Youth 1-Year Hunting License",
+      "noteZh": "**2025 年居民和外州都是 $10.00**（2025 年 eRegulations 摘要（二手、已过期）；2026–27 的价格本站拿不到，所以不填价格栏）；17 岁以下用，青少年鹿和火鸡许可 2025 年是 $16.00。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey",
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "brant",
+        "american-coot",
+        "gallinules",
+        "rails",
+        "wilsons-snipe",
+        "american-woodcock",
+        "mourning-dove",
+        "eurasian-collared-dove",
+        "american-crow",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "groundhog",
+        "ring-necked-pheasant",
+        "chukar",
+        "bobwhite-quail",
+        "ruffed-grouse",
+        "coyote",
+        "wild-pig",
+        "raccoon",
+        "opossum",
+        "skunk",
+        "red-fox",
+        "gray-fox",
+        "weasel",
+        "mink",
+        "muskrat",
+        "beaver",
+        "river-otter"
+      ],
+      "optional": true
+    },
+    {
+      "id": "apprentice-license",
+      "nameZh": "学徒狩猎执照（Apprentice Hunting License）",
+      "nameEn": "Nonresident 1-Year Apprentice Hunting License",
+      "noteZh": "**2025 年外州 $180.96**（和普通执照同价）（2025 年 eRegulations 摘要（二手、已过期）；2026–27 的价格本站拿不到，所以不填价格栏）。没上过猎人教育也能买，但要由 21 岁以上的持证猎人陪同，一人最多陪 2 名学徒。加州猎人教育证在俄亥俄有效，有证的不需要它。",
+      "group": "license",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer",
+        "wild-turkey",
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "brant",
+        "american-coot",
+        "gallinules",
+        "rails",
+        "wilsons-snipe",
+        "american-woodcock",
+        "mourning-dove",
+        "eurasian-collared-dove",
+        "american-crow",
+        "tree-squirrel",
+        "cottontail-rabbit",
+        "groundhog",
+        "ring-necked-pheasant",
+        "chukar",
+        "bobwhite-quail",
+        "ruffed-grouse",
+        "coyote",
+        "wild-pig",
+        "raccoon",
+        "opossum",
+        "skunk",
+        "red-fox",
+        "gray-fox",
+        "weasel",
+        "mink",
+        "muskrat",
+        "beaver",
+        "river-otter"
+      ],
+      "optional": true
+    },
+    {
+      "id": "deer-permit",
+      "nameZh": "任意性别鹿许可（Either-Sex Deer Permit）",
+      "nameEn": "Either-Sex Deer Permit (nonresident)",
+      "noteZh": "**2025 年外州 $218.40**（居民 $31.20，青少年 $16.00）（2025 年 eRegulations 摘要（二手、已过期）；2026–27 的价格本站拿不到，所以不填价格栏）。每头鹿一张，直接买、不抽签；每个许可年度最多 1 头有角鹿、全州最多 6 头，各县另有上限。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ]
+    },
+    {
+      "id": "deer-management-permit",
+      "nameZh": "鹿管理许可（Deer Management Permit，只能打无角鹿）",
+      "nameEn": "Deer Management Permit",
+      "residentFee": 15,
+      "nonresidentFee": 15,
+      "noteZh": "**$15**：「fourteen dollars and a one dollar writing fee」（1501:31-15-12，2020 年 7 月 1 日生效；条文没有分居民和外州，2025 年 eRegulations 摘要（二手、已过期）也写居民和外州都是 $15.00）。只能打无角鹿，只在射弓季第一天到枪猎季最后一天有效；大部分公共狩猎地不能用（见鹿的规定）。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "whitetail-deer"
+      ],
+      "optional": true
+    },
+    {
+      "id": "spring-turkey-permit",
+      "nameZh": "春季火鸡许可（Spring Turkey Permit）",
+      "nameEn": "Spring Turkey Permit (nonresident)",
+      "noteZh": "**2025 年外州 $38.48**（居民 $31.20）（2025 年 eRegulations 摘要（二手、已过期）；2026–27 的价格本站拿不到，所以不填价格栏）。春季 1 只有须火鸡，直接买。2027 年春季要买 2027–28 年度（3 月 1 日起）的执照和许可。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "wild-turkey"
+      ]
+    },
+    {
+      "id": "fall-turkey-permit",
+      "nameZh": "秋季火鸡许可（Fall Turkey Permit）",
+      "nameEn": "Fall Turkey Permit (nonresident)",
+      "noteZh": "**2025 年外州 $38.48**（居民 $31.20）（2025 年 eRegulations 摘要（二手、已过期）；2026–27 的价格本站拿不到，所以不填价格栏）。秋季 1 只任意性别火鸡，只在规则列出的县。",
+      "group": "tag",
+      "stage": "buy",
+      "speciesIds": [
+        "wild-turkey"
+      ],
+      "optional": true
+    },
+    {
+      "id": "fur-taker-permit",
+      "nameZh": "毛皮动物许可（Fur Taker Permit）",
+      "nameEn": "Fur Taker Permit",
+      "noteZh": "**2025 年居民和外州都是 $15.00**（2025 年 eRegulations 摘要（二手、已过期）；2026–27 的价格本站拿不到，所以不填价格栏）。2025 年 eRegulations 摘要（二手、已过期）说打或诱捕毛皮动物都要这种专门许可；打郊狼不需要（「It shall be lawful for persons to take coyotes without a fur taker permit.」1501:31-15-09(O)）。加州居民注意对等限制（1501:31-15-02(G)）：很可能不能在俄亥俄诱捕。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "raccoon",
+        "opossum",
+        "skunk",
+        "red-fox",
+        "gray-fox",
+        "weasel",
+        "mink",
+        "muskrat",
+        "beaver",
+        "river-otter"
+      ]
+    },
+    {
+      "id": "wetlands-habitat-stamp",
+      "nameZh": "俄亥俄湿地栖息地印花（Ohio Wetlands Habitat Stamp）",
+      "nameEn": "Ohio Wetlands Habitat Stamp",
+      "noteZh": "**2025 年居民和外州都是 $15.00**（2025 年 eRegulations 摘要（二手、已过期）；2026–27 的价格本站拿不到，所以不填价格栏）。18 岁以上在别人的土地（含公共土地）打野鸭、雁、黑雁要有（1501:31-7-02(H)(2)）。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "brant",
+        "american-coot"
+      ]
+    },
+    {
+      "id": "federal-duck-stamp",
+      "nameZh": "联邦鸭票（Federal Duck Stamp）",
+      "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+      "noteZh": "16 岁以上打野鸭、雁、黑雁要签名的联邦鸭票或电子鸭票（1501:31-7-02(H)(3)；USFWS：「16 years of age or older」）。联邦价格本站没有从联邦来源核对（2025 年 eRegulations 摘要（二手、已过期）写 $25.00），所以不填。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "brant",
+        "american-coot"
+      ]
+    },
+    {
+      "id": "hip",
+      "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+      "nameEn": "Harvest Information Program (HIP) certification",
+      "noteZh": "打任何候鸟（野鸭、雁、骨顶、哀鸽、丘鹬、沙锥、秧鸡、水鸡）都要先做俄亥俄的 HIP 登记（1501:31-7-02(H)(1)）；2025 年 eRegulations 摘要说是打电话 1-877-HIP-OHIO 做简短调查或在 HuntFish OH 应用里做。规则没写收费。",
+      "group": "validation",
+      "stage": "buy",
+      "speciesIds": [
+        "ducks",
+        "sea-ducks",
+        "geese",
+        "brant",
+        "american-coot",
+        "gallinules",
+        "rails",
+        "wilsons-snipe",
+        "american-woodcock",
+        "mourning-dove",
+        "eurasian-collared-dove"
+      ]
+    },
+    {
+      "id": "controlled-hunt-application",
+      "nameZh": "抽签猎申请费（Controlled hunt application fee）",
+      "nameEn": "Application fee for hunting, fishing and trapping control permits",
+      "residentFee": 3,
+      "nonresidentFee": 3,
+      "noteZh": "**网上申请 $3，其他方式最多 $5，不退**（「three dollars when submitted by internet application and up to a five dollar fee when submitted by any other method」，1501:31-9-06(A)(4)，2025 年 1 月 1 日生效）。用于野生动物处总部管的抽签进入许可（抽签猎鹿、水禽、鸽等）；条文没有分居民和外州。",
+      "group": "application",
+      "stage": "apply",
+      "speciesIds": [
+        "whitetail-deer",
+        "ducks",
+        "geese",
+        "mourning-dove"
+      ],
+      "optional": true
+    }
+  ],
+  "feesNoteZh": "**2026–27 的价格本站拿不到**（写在州法典 ORC 1533，codes.ohio.gov 本站不访问）：价格栏只填了有官方来源的鹿管理许可 $15（1501:31-15-12）和抽签申请费 $3（1501:31-9-06），其余各项的说明里给了 2025 年 eRegulations 摘要（二手、已过期）的参考价（外州鹿：执照 $180.96 + 鹿许可 $218.40）。许可年度到 2027 年 2 月 28 日。",
+  "pointSystem": {
+    "type": "random",
+    "summaryZh": "俄亥俄**没有积分**。外州人的鹿和火鸡许可都**直接买、不抽签**；只有抽签进入区（11 处州有地）、野生动物处的抽签猎和 Ottawa / Cedar Point 两个国家野生动物保护区的抽签鹿猎和水禽猎要抽签。场次、名额和申请人数只在 ODNR 网站公布，本站访问不了，所以**没有中签率**。",
+    "headlineZh": "没有积分；鹿和火鸡直接买；只有抽签进入区和保护区的抽签猎要抽签（网上申请费 $3）。",
+    "explainZh": "**没有积分**：本站读到的俄亥俄规则（1501:31-15-06、1501:31-9-06、1501:31-15-01、1501:31-15-11）里没有优先积分、奖励积分或加权，抽签猎是普通的抽签（lottery）。\n\n**直接买、不抽签**：狩猎执照、任意性别鹿许可、鹿管理许可、春季和秋季火鸡许可、毛皮动物许可、湿地印花，全部不限名额。\n\n**要抽签的**：\n- **抽签进入区（controlled access opportunity）**：Castalia 州立鱼苗场、Eagle Creek、Hebron 州立鱼苗场、Kincaid Springs 州立鱼苗场、Magee Marsh、Marion and Fred Conkel、Mercer、Moxley、Pipe Creek、St. Mary's 州立鱼苗场和 Urbana 这 11 处，**没有抽签进入许可不能打猎**；许可不能买卖转让，每个场次只能申请一次。这些地方打哀鸽也要许可（1501:31-7-05(B)(4)）。\n- **申请费**：网上 $3、其他方式最多 $5，不退（1501:31-9-06(A)(4)）；2025 年 eRegulations 摘要说抽签猎鹿、水禽和钓鱼的申请在 Ohio Wildlife Licensing System 里买，抽完会发电子邮件通知（二手）。\n- **Ottawa NWR**：抽签的鹿和水禽猎要 ODNR 的抽签许可；**Cedar Point NWR**：鹿只有抽签猎（青少年和射弓），许可「issued via the lottery」由 ODNR 发。\n- **团体特别狩猎**（1501:31-15-01）：只发给为至少 12 名 17 岁以下青少年或残障人士办猎的非营利团体（鹿在 10 月第三个周末，8 月 1 日前申请；火鸡在 4 月 8–20 日之间，1 月 1 日前申请），个人不能报。\n\n**为什么没有中签率**：抽签猎的名单、名额、申请日期、申请人数和抽签结果只在 ohiodnr.gov 和 ODNR 的卖证系统里，本站的抓取程序不访问；规则里没有这些数字。外州人能不能报，本站读到的规则没有居住限制，但也没法从 ODNR 的说明核实。",
+    "rows": [
+      {
+        "speciesZh": "抽签进入区和野生动物处的抽签猎（controlled hunts）",
+        "speciesIds": [
+          "whitetail-deer",
+          "ducks",
+          "geese",
+          "mourning-dove"
+        ],
+        "choices": "每个场次只能申请一次（「Apply more than one time for a specific controlled access opportunity」不准）；场次和截止日期只在 ODNR 网站（拿不到）",
+        "firstRoundZh": "抽签（lottery）；规则没写抽签方法，没有积分",
+        "splitZh": "按场次和区域，名额由 ODNR 定（拿不到）",
+        "nonresidentZh": "规则没有居住限制；本站没法核实外州人能不能报",
+        "resetZh": "没有积分"
+      },
+      {
+        "speciesZh": "Ottawa NWR 抽签鹿猎和水禽猎",
+        "speciesIds": [
+          "whitetail-deer",
+          "ducks",
+          "geese",
+          "american-coot"
+        ],
+        "choices": "通过 ODNR 申请（「controlled-hunt permit from the Ohio Division of Wildlife」）",
+        "firstRoundZh": "抽签；没有积分",
+        "splitZh": "按单元（USFWS 网页列的抽签鹿猎单元有 CP1、Darby、Fox、Marinewood、MM1、MM2、OT1–OT10、TR1、Young；抽签水禽单元有 1、2、9、10、12、20、61、71、72、141、143、152、162 号）；名额拿不到",
+        "nonresidentZh": "没有写居住限制",
+        "resetZh": "没有积分"
+      },
+      {
+        "speciesZh": "Cedar Point NWR 抽签鹿猎（青少年、射弓）",
+        "speciesIds": [
+          "whitetail-deer"
+        ],
+        "choices": "通过 ODNR 申请",
+        "firstRoundZh": "抽签（「issued via the lottery」）",
+        "splitZh": "CP1 抽签单元；名额拿不到",
+        "nonresidentZh": "没有写居住限制",
+        "resetZh": "没有积分"
+      }
+    ],
+    "keyPointsZh": [
+      "没有积分，也不用攒积分。",
+      "外州人的鹿和火鸡许可直接买、不限名额。",
+      "11 处抽签进入区没有抽签许可不能打猎。",
+      "抽签申请费网上 $3、不退。",
+      "Ottawa 和 Cedar Point 保护区的抽签猎通过 ODNR 申请。",
+      "场次、名额和中签结果在 ODNR 网站上，本站拿不到。"
+    ]
+  },
+  "deadlines": [
+    {
+      "id": "oh-2027-furbearer-hunting-close",
+      "titleZh": "浣熊、负鼠、臭鼬、狐、鼬的狩猎和诱捕季最后一天",
+      "date": "2027-01-31",
+      "speciesIds": [
+        "raccoon",
+        "opossum",
+        "skunk",
+        "red-fox",
+        "gray-fox",
+        "weasel"
+      ],
+      "noteZh": "11 月 10 日到 1 月 31 日午夜（1501:31-15-18，2024 年 6 月 30 日生效、LII 上的现行版本；规则写的是每年固定日期，没有年份）。Lucas（Maumee 河以东）、Ottawa、Sandusky、Erie 四县的诱捕（狐除外）延长到 3 月 15 日。郊狼全年。",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-15-18"
+    },
+    {
+      "id": "oh-2027-license-year-end",
+      "titleZh": "2026–27 许可年度最后一天；水貂、麝鼠、河狸、水獭诱捕季最后一天",
+      "date": "2027-02-28",
+      "speciesIds": [
+        "mink",
+        "muskrat",
+        "beaver",
+        "river-otter"
+      ],
+      "noteZh": "2026–27 的狩猎执照、鹿许可、火鸡许可、毛皮动物许可和湿地印花用到今天午夜（1501:31-27-02）；3 月 1 日起要买 2027–28 年度的。水貂、麝鼠 11 月 10 日起，河狸、水獭 12 月 26 日起，都到 2 月最后一天（1501:31-15-18，2024 年 6 月 30 日生效、LII 上的现行版本；规则写的是每年固定日期，没有年份）。",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-27-02"
+    },
+    {
+      "id": "oh-2027-crow-close",
+      "titleZh": "乌鸦季最后一天",
+      "date": "2027-03-07",
+      "speciesIds": [
+        "american-crow"
+      ],
+      "noteZh": "2026 年 6 月 5 日–2027 年 3 月 7 日之间的每个周五、周六、周日，不限只数（1501:31-15-20 印的 2026–27 日期）。",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-15-20_v2"
+    },
+    {
+      "id": "oh-2027-lake-erie-trapping-close",
+      "titleZh": "Lake Erie 西部四县延长的诱捕季最后一天",
+      "date": "2027-03-15",
+      "speciesIds": [
+        "raccoon",
+        "opossum",
+        "skunk",
+        "weasel",
+        "mink",
+        "muskrat",
+        "beaver",
+        "river-otter"
+      ],
+      "noteZh": "Lucas 县 Maumee 河以东、Ottawa、Sandusky、Erie 四县，毛皮动物（狐除外）的诱捕季延长到 3 月 15 日（1501:31-15-18，2024 年 6 月 30 日生效、LII 上的现行版本；规则写的是每年固定日期，没有年份）。",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-15-18"
+    }
+  ],
+  "rules": [
+    {
+      "id": "oh-data-sources",
+      "titleZh": "本站俄亥俄数据从哪来：ODNR 网站本站访问不了",
+      "summaryZh": "俄亥俄的季节、限额和规定来自 Cornell LII 转载的行政法规 1501:31；ODNR 的网站和州法典网站（codes.ohio.gov）本站的抓取程序不访问，LII 上有日期的规则是 2025 年版，所以 **2026–27 的日期和价格大多空着**，没有中签率、没有成功率（只有 USFWS 的候鸟猎获调查）。",
+      "essential": true,
+      "bodyZh": "- **用了什么**：Cornell LII 转载的俄亥俄行政法规 Ohio Admin. Code 1501:31（定义、候鸟、野生动物处土地、收费、各猎物的季节和限额、公共狩猎地、疾病监测区、蛙和龟、执照年度、猎人教育；每条的生效日期写在各来源里）；联邦法规 50 CFR 32.54（govinfo 2025 年版）；USFWS 的 Ottawa 和 Cedar Point 保护区狩猎网页、HIP 猎获调查、2026 年候鸟框架备忘录和联邦鸭票网页；林务局 Wayne National Forest 狩猎网页。eRegulations 上 2025 年的 ODNR 摘要（二手、已过期）只用来对照和给 2025 年的参考价格，没有当作 2026–27 日期或价格的来源。\n- **没用什么**：**ODNR 的网站（ohiodnr.gov）和州法典网站（codes.ohio.gov）本站的抓取程序不访问**；ODNR 的卖证和抽签系统、ODNR 的地图服务器 gis.ohiodnr.gov（robots.txt 禁止）也不访问。\n- **所以缺**：**2026–27 的季节日期**（LII 上有日期的规则都是 2025 年版，按公式的本站推算并标明，其余空着；水禽按新的 A、B、C 区的 2026–27 日期没有来源，只给联邦框架）；**2026–27 的执照和许可价格**（写在 ORC 1533；只有 2025 年 eRegulations 的参考价）；抽签猎（controlled hunts）的场次、名额、申请日期和申请人数——**所以没有中签率**；鹿和火鸡的猎获报告——**所以没有成功率**（只有 USFWS 候鸟 HIP 的全州平均）；疾病监测区地图、州立公园狩猎地图、2027 年春季火鸡日期。区域质量都空着。\n- **年份**：许可年度 2026 年 3 月 1 日–2027 年 2 月 28 日。Cornell LII 上俄亥俄有日期的季节规则（鹿、火鸡、候鸟、松鼠、兔、雉、鹌鹑、榛鸡）都是 **2025 年的版本**（大多 2025 年 6 月 30 日生效，印的是 2025–26 季的日期），LII 没有 2026 年的版本；2026 年的版本只在 codes.ohio.gov 上，本站不访问。所以 **2026–27 的具体日期本站拿不到**：按公式写的（如「last Saturday of September」）本站推算了 2026–27 的日期并标明「推算」，印了具体日期的只给 2025 版的日期作参考（已结束）。",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-15-11_v2"
+    },
+    {
+      "id": "oh-nonresident-licenses",
+      "titleZh": "外州人怎么买执照和许可",
+      "summaryZh": "外州人先买狩猎执照，鹿、火鸡、水禽、毛皮动物再加专门的许可或印花；鹿和火鸡许可直接买、不抽签。2026–27 的价格本站拿不到。",
+      "essential": true,
+      "bodyZh": "本州居民 = 申请执照前在俄亥俄住满 6 个月（1501:31-1-02：「has resided in this state for not less than six months」）；加州居民一律按外州人（nonresident）买。\n\n**2026–27 的价格本站拿不到**：执照和许可的价格写在州法典 ORC 1533（codes.ohio.gov，本站不访问；Cornell LII 没有俄亥俄的 Revised Code），行政法规里只有管理许可和抽签申请费。下面是 2025 年 eRegulations 摘要（二手、已过期）的价格（已含代办费 writing fee），只供估算。\n\n**外州人最低花费（2025 年价格，二手）**：鹿 = 外州年度狩猎执照 $180.96 + 外州任意性别鹿许可 $218.40 = **$399.36**；火鸡 = $180.96 + 外州火鸡许可 $38.48 = **$219.44**；水禽 = 狩猎执照 + 湿地印花 $15.00 + 联邦鸭票（2025 年 $25.00）+ HIP 登记；只打两三天小型猎物或候鸟可以买 3 天游客执照 $40.56（「not valid for deer, turkey, or furbearers」）。\n\n有官方价格的：鹿管理许可 **$15**（1501:31-15-12）；抽签申请费网上 **$3**（1501:31-9-06）。",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-27-02"
+    },
+    {
+      "id": "oh-reciprocity",
+      "titleZh": "对等限制：加州居民很可能不能在俄亥俄诱捕",
+      "summaryZh": "俄亥俄居民在你的家乡州不能打或诱捕的动物，你在俄亥俄也不能打或诱捕；加州禁止娱乐诱捕，也禁止猎取赤狐和北美水獭。",
+      "essential": true,
+      "bodyZh": "**对等限制**（1501:31-15-02(G)）：「It shall be unlawful for a nonresident of Ohio to possess, hunt, or trap a wild animal in Ohio if an Ohio resident may not lawfully possess, hunt, or trap that wild animal in the home state of the nonresident.」按条文字面，对加州居民至少有两点（本站的推断，ODNR 的解释在本站能读到的来源里没有，出发前问 ODNR）：\n- **诱捕**：加州自 2020 年起禁止以娱乐或毛皮为目的诱捕毛皮动物和非狩猎哺乳动物（FGC §4001、§4150(b)，见本站加州页面），俄亥俄居民在加州不能这样诱捕，所以**加州居民在俄亥俄很可能也不能诱捕**（包括郊狼、浣熊、麝鼠、河狸等）。\n- **赤狐和北美水獭**：加州任何时候都禁止猎取（T14 §460），所以加州居民在俄亥俄很可能也不能猎或诱捕这两种。\n其他猎物（鹿、火鸡、水禽、松鼠、浣熊和灰狐的狩猎等）加州也允许俄亥俄居民打，不受这条影响。",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-15-02"
+    },
+    {
+      "id": "oh-license-year",
+      "titleZh": "许可年度：3 月 1 日到次年 2 月底",
+      "summaryZh": "2026–27 的执照和许可用到 2027 年 2 月 28 日；2027 年春季火鸡要买 2027–28 年度的。",
+      "essential": true,
+      "bodyZh": "年度狩猎执照、鹿许可、火鸡许可、毛皮动物许可（fur taker permit）和湿地栖息地印花都是「valid from the first day in March through midnight of the last day in February the following year」（1501:31-27-02，2024 年 1 月 1 日生效）：现在的 2026–27 年度用到 **2027 年 2 月 28 日**，2027 年春季火鸡要买 2027–28 年度的。执照和许可可以是纸质或电子版；一次买组合包（combination license package）比分开买便宜 5%。",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-27-02"
+    },
+    {
+      "id": "oh-hunter-education",
+      "titleZh": "猎人教育",
+      "summaryZh": "第一次买执照要猎人教育证，外州（含加州）的证有效；21 岁以上、以前有过执照的可以声明代替。",
+      "essential": true,
+      "bodyZh": "第一次买狩猎执照要先完成猎人教育（1501:31-29-01(A)）；**外州的猎人教育证有效**：「any other legally obtained hunter education card that identifies the owner and indicates the owner has completed a hunter education course administered by another state or Canadian province」（加州猎人教育证可以用）。**21 岁以上**、以前买过狩猎执照的人，可以在申请时声明「he or she is twenty-one years of age or older and has held a previous hunting license」代替（29-01(D)）。没有猎人教育证的可以买学徒执照（apprentice license），但要由 21 岁以上的持证猎人陪同（2025 年 eRegulations 摘要，二手）。诱捕另有诱捕教育（1501:31-15-02(T) 指向 1501:31-29-02「Trapper education course student and instructor regulations」，本站没读这条的条文）。",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-29-01"
+    },
+    {
+      "id": "oh-orange",
+      "titleZh": "荧光橙",
+      "summaryZh": "青少年枪猎、枪猎和前装枪鹿季，打任何猎物（水禽除外）都要穿橙色背心、夹克或连体服。",
+      "essential": true,
+      "bodyZh": "青少年枪猎季、枪猎季和前装枪季，日出前半小时到日落后半小时打**任何猎物**（水禽除外）都要「visibly wearing a vest, jacket or coveralls colored solid hunter orange, or camouflage hunter orange」（1501:31-15-11(D)(7)）。射弓季规则没有要求。",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-15-11_v2"
+    },
+    {
+      "id": "oh-game-check",
+      "titleZh": "打到后怎么报告（game check）",
+      "summaryZh": "鹿第二天中午前、火鸡当天晚上 11:30 前 game check；没报告的不能带出俄亥俄。",
+      "essential": true,
+      "bodyZh": "**鹿**：打到后在挪动前马上在许可上填姓名、日期、时间和县（或先在线报告 game check），**第二天中午前**完成 game check 并把确认号挂在鹿上；各季最后一天打的要当晚 11:30 前报。没报告前不能剥皮或割头，**没报告的鹿不能带出俄亥俄**（1501:31-15-11(F)）。\n**火鸡**：同样马上填许可，**当天晚上 11:30 前** game check（1501:31-15-10(F)(16)）；没报告的火鸡不能带出俄亥俄。",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-15-11_v2"
+    },
+    {
+      "id": "oh-deer-rules",
+      "titleZh": "鹿：限额、按县上限和猎具",
+      "summaryZh": "每个许可年度最多 6 头、其中有角鹿 1 头；各县 2–4 头上限；枪猎季可以用直壁弹步枪。",
+      "bodyZh": "**限额**（1501:31-15-11(B)，2025 年 6 月 30 日生效的版本）：每个许可年度全州最多 **6 头**，其中**有角鹿最多 1 头**（鹿角 ≥ 3 英寸算有角）；每头鹿要一张鹿许可（deer permit，任意性别）或鹿管理许可（deer management permit，只能打无角鹿，**$15**：「fourteen dollars and a one dollar writing fee」，1501:31-15-12）。管理许可只在射弓季第一天到枪猎季最后一天有效（抽签猎任何时候都可以用）。\n**按县的限额**（每个许可年度在该县最多几头）：\n- **2 头**：Defiance、Hocking、Jackson、Lawrence、Paulding、Vinton、Warren\n- **4 头**：Cuyahoga、Franklin、Hamilton、Lucas、Summit\n- **3 头**：其余 76 个县（规则逐个列出）\n**公共狩猎地**（1501:31-15-04 列的州有土地）：不能用管理许可打无角鹿，例外是 Lake La Su An、疾病监测区（DSA）内的公共狩猎地（Delaware 野生动物区除外）和野生动物处的抽签猎；这些地方每个许可年度打无角鹿也有上限：LII 上的条文印成「onetwo」（新加的「two」有修订标记，旧的「one」没有删除标记），现行很可能是 **2 头**，本站没法确定。\n\n**猎具**（1501:31-15-11(C)）：射弓季只准长弓（拉力 ≥ 40 磅）或十字弓（≥ 75 磅，要有保险和肩托），箭头至少两刃、宽 ≥ 3/4 英寸。枪猎季（含青少年枪猎和 DSA 早季）可以用：10 号到 .410 的霰弹枪打独头弹；.38 口径以上的前装枪；.357 Magnum 以上、直壁弹、枪管 ≥ 5 英寸的手枪；**直壁弹步枪**，口径 .357 到 .515（不能用瓶颈弹）；弹仓加膛室最多 3 发；也可以用弓。前装枪季只准前装枪和弓。打鹿时身上只能带一件猎具（合法携带的隐蔽手枪除外）。\n**时间和方法**：日出前半小时到日落后半小时；不能用狗打鹿（受伤的鹿可以用拴绳的狗追踪）；不能打水里的鹿；没有地主同意不能在树上钉固定式树台。",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-15-11_v2"
+    },
+    {
+      "id": "oh-cwd-carcass",
+      "titleZh": "CWD 疾病监测区和鹿科动物尸体进口",
+      "summaryZh": "疾病监测区内禁止投喂、枪猎头两天要送鹿头采样；从外州带进俄亥俄的鹿科动物只准带去骨肉、头盖骨连角等。",
+      "essential": true,
+      "bodyZh": "**疾病监测区（DSA，CWD）**（1501:31-19-03，2025 年 6 月 30 日生效的版本）：DSA 2021-01 = Hardin、Marion、Wyandot 三个县全部，加上 Allen 县 Auglaize、Bath、Jackson、Monroe、Perry、Richland 镇，Crawford 县 Bucyrus、Dallas、Tod 镇，Delaware 县 Marlboro、Troy、Oxford 镇，Hancock 县 Delaware、Madison 镇，Morrow 县 Westfield 镇，Union 县 Claibourne、Jackson 镇（这是 2025 版的范围，之后有没有扩大本站没法核实；地图上没有画 DSA，ODNR 的 DSA 地图在本站不访问的网站上）。DSA 早季枪猎和全州枪猎季的**头两天**在 DSA 打到的鹿，要在第二天中午前把鹿头送到 DSA 内的检查站采样；DSA 内**禁止投喂和在饵料上打鹿**（正常农作除外，饵料清走后 10 天内也不能打）。\n\n**鹿科动物尸体进口**（1501:31-19-02）：从俄亥俄以外（例如在别州打的鹿）或 DSA 带出的鹿科动物，只准带去骨肉、不带脊椎和头的分割肉、鹿角、去净软组织的头盖骨连角、去净的犬齿、不带头和淋巴结的皮、做好的标本等；整只或带头的只能不下车地穿过俄亥俄，或 24 小时内送到授权的屠宰或标本店。",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-19-03_v2"
+    },
+    {
+      "id": "oh-migratory-birds",
+      "titleZh": "候鸟和水禽：HIP、印花、无毒弹",
+      "summaryZh": "打候鸟要 HIP 登记；打水禽 18 岁以上要湿地印花、16 岁以上要联邦鸭票；只准无毒弹（鸽和丘鹬除外），不准用步枪和十字弓。",
+      "essential": true,
+      "bodyZh": "**证件**（1501:31-7-02(H)）：打任何候鸟都要先做俄亥俄的 **HIP 登记**（「harvest information program (HIP) certified for Ohio」；2025 年 eRegulations 摘要说是打电话 1-877-HIP-OHIO 或在 HuntFish OH 应用里做）；18 岁以上在「lands of another」（别人的土地，含公共土地）打野鸭、雁、黑雁还要**湿地栖息地印花**（wetland habitat stamp endorsement）；16 岁以上打野鸭、雁、黑雁要签名的**联邦鸭票**或电子鸭票。\n**猎具**：只准霰弹枪，弹仓加膛室最多 3 发；不准用步枪、手枪、十字弓；**只准无毒弹**（哀鸽、灰斑鸠、丘鹬除外）；不准用录音或电子叫声、活诱子、饵料；机动船要熄火停稳才能打。在俄亥俄河与西弗吉尼亚交界的主河道上要按**西弗吉尼亚**的规定打（1501:31-7-02(I)）。",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-7-02"
+    },
+    {
+      "id": "oh-waterfowl-zones",
+      "titleZh": "2026–27 水禽分区改了：A、B、C 三个区",
+      "summaryZh": "2026–27 起俄亥俄的鸭和雁按 A、B、C 三个区；LII 上的旧 Lake Erie Marsh / North / South 区已经不用。2026–27 的日期本站拿不到。",
+      "essential": true,
+      "bodyZh": "**2026–27 的水禽分区**：USFWS 2026 年 8 月 27 日的狩猎框架备忘录（MGBHM–2026–01）给俄亥俄新的 **A、B、C 三个区**（雁「Same zones as for ducks」）：A 区 = Auglaize、Defiance、Erie、Fulton、Hardin、Henry、Marion、Mercer、Ottawa、Paulding、Sandusky、Shelby、Van Wert、Williams、Wyandot 县和 Lucas 县的大部分，加上 Sandusky 湾和 Maumee 湾；B 区 = Allen、Ashtabula、Crawford、Cuyahoga、Geauga、Hancock、Huron、Lake、Lorain、Mahoning、Medina、Morrow、Portage、Putnam、Richland、Seneca、Summit、Trumbull、Wood 县，Lucas 县 US 24 以南、I-75 以西部分，Ashland、Wayne、Holmes、Stark、Columbiana 县北部（按 SR 3 / SR 60 / US 30 / SR 226 / SR 514 / SR 754 / SR 39 / SR 241 一线），以及 Lake Erie 的岛和其余湖面；C 区 = 其余部分（地图按这三个区画）。LII 上 1501:31-7-06（2025 年 6 月 30 日生效）用的还是**旧的** Lake Erie Marsh / North / South 三个区，已经不适用于 2026–27。\n\n**联邦框架**（MGBHM–2026–01，密西西比迁飞路线）：野鸭、秋沙鸭和骨顶在「Saturday nearest September 24–January 31」之间最多 **60 天**，俄亥俄可以分 3 个区、每区分 2 段；每天 6 只鸭（绿头鸭 4，其中母的 2；斑头鸭 1、北美黑鸭 2、针尾鸭 3、林鸳鸯 3、帆背潜鸭 2、美洲潜鸭 2；scaup 可以 45 天每天 2 只 + 15 天每天 1 只），秋沙鸭每天 5 只（棕胁秋沙鸭 2），骨顶 15 只。俄亥俄的雁按「dark goose」季：9 月 1 日–2 月 15 日之间 **107 天**、最多分 4 段，加拿大雁、小加拿大雁、白额雁、黑雁合计每天 5 只；光雁（雪雁、细嘴雁）107 天、每天 **20 只**、不限持有量。州可以在框架内选更短、更严的季节和限额。",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf"
+    },
+    {
+      "id": "oh-public-areas",
+      "titleZh": "公共狩猎地、抽签进入区和投饵",
+      "summaryZh": "野生动物区、州立公园和州有林是公共狩猎地；11 处抽签进入区要许可；野生动物处土地禁止投饵，树台只能 9 月 1 日到 2 月底放。",
+      "bodyZh": "**公共狩猎地**：1501:31-15-04 列的野生动物处土地（野生动物区）、州立公园和州有林是公共狩猎地（地图上分三层画）；州立公园只能按公园的官方狩猎地图打（1501:31-15-05(B)，地图本站拿不到），贴了禁猎、安全区、受控进入等告示的地方不能进，不能从停车场、码头、观景台开枪。\n**野生动物处土地的通用规定**（1501:31-9-01）：没有书面许可不能撒盐、谷物等饵料；便携树台只能在 9 月 1 日到 2 月底放，其他时间留下的当作遗弃物处理；9 月 1 日–5 月 1 日晚 8 点到早 6 点不打猎、钓鱼或诱捕的人不能在野生动物区。\n**只准无毒弹**的野生动物区（1501:31-15-06(C)(3)）：Metzger Marsh、Mallard Club、Pipe Creek、Magee Marsh、Toussaint、Little Portage。\n**抽签进入区（controlled access opportunity）**（1501:31-15-06(A)，2025 年 6 月 30 日生效的版本）：Castalia 州立鱼苗场、Eagle Creek、Hebron 州立鱼苗场、Kincaid Springs 州立鱼苗场、Magee Marsh、Marion and Fred Conkel、Mercer、Moxley、Pipe Creek、St. Mary's 州立鱼苗场和 Urbana 这 11 处，**没有抽签进入许可不能打猎**；许可不能买卖转让，每个场次只能申请一次。这些地方打哀鸽也要许可（1501:31-7-05(B)(4)）。",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-15-06_v2"
+    },
+    {
+      "id": "oh-youth",
+      "titleZh": "青少年和陪同",
+      "summaryZh": "青少年季只限 17 岁以下，要不打猎的成年人陪同；任何季节 15 岁以下都要成年人陪同。",
+      "bodyZh": "**青少年季**（1501:31-15-14）：只限当天 17 岁以下；要由一名 18 岁以上、**自己不打猎**的成年人陪同，一个成年人最多陪 2 名青少年。另外任何季节 15 岁以下打猎都要有成年人陪同（15-02(U)）。",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-15-14"
+    },
+    {
+      "id": "oh-trapping",
+      "titleZh": "毛皮动物的狩猎和诱捕",
+      "summaryZh": "浣熊、负鼠、臭鼬、狐、鼬 11 月 10 日–1 月 31 日；水貂、麝鼠诱捕到 2 月底，河狸、水獭 12 月 26 日起；郊狼全年。加州居民注意对等限制。",
+      "bodyZh": "**对等限制**（1501:31-15-02(G)）：「It shall be unlawful for a nonresident of Ohio to possess, hunt, or trap a wild animal in Ohio if an Ohio resident may not lawfully possess, hunt, or trap that wild animal in the home state of the nonresident.」加州禁止以娱乐或毛皮为目的诱捕，所以**加州居民很可能不能在俄亥俄诱捕**（本站的推断，见「对等限制」）。\n\n**诱捕规定**（1501:31-15-09）：日落到日出追猎或诱捕毛皮动物要带四分之一英里外能看见的连续白光（在固定位置用叫子打狐、浣熊、郊狼可以用任何颜色的单束光）；**每个日历日至少查一次夹子**；每个夹子或套索要挂防水牌，写姓名和地址或野生动物处的客户号；只准用笼式、体夹式、包脚式、脚夹和套索，脚夹和饵都要遮盖，尺寸有上限；没被夹住的水貂、麝鼠、水獭、河狸不能开枪打；在公共狩猎地诱捕河狸和水獭要该地的专门许可；水獭毛皮要在 5 个工作日内送检挂牌。狐、臭鼬、鼬、浣熊、负鼠、水貂、郊狼、河狸、麝鼠**不限只数**；水獭每季最多 3 只（水獭 B 区最多 1）。打郊狼不需要毛皮动物许可（15-09(O)）。诱捕还要完成诱捕教育（15-02(T)）。",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-15-09"
+    },
+    {
+      "id": "oh-frogs-turtles",
+      "titleZh": "蛙和龟",
+      "summaryZh": "牛蛙和青铜蛙每年 5 月 1 日到 6 月第二个周五下午 6 点禁捕，每天 15 只；拟鳄龟和鳖 1 月 1 日–6 月 30 日禁捕，背甲 ≥ 11 英寸。",
+      "bodyZh": "**牛蛙、青铜蛙**：每年 5 月 1 日到 6 月第二个周五下午 6 点不能捕（2027 年是 5 月 1 日–6 月 11 日下午 6 点），其余时间开放；合计每天 15 只；不能用枪，可以用长弓或十字弓射。\n**拟鳄龟、鳖（softshell turtles）**：1 月 1 日到 6 月 30 日不能捕（7 月 1 日–12 月 31 日开放），背甲直线长 ≥ 11 英寸；不能射杀；野生的活龟不能运出俄亥俄。外州人不能采集其他「collectible」爬行和两栖动物（1501:31-25-04，2021 年 1 月 1 日生效，规则没有年份，每年一样）。要什么执照 1501:31-25-04 没写（写在 ORC 1533，本站拿不到），出发前问 ODNR。",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-25-04"
+    },
+    {
+      "id": "oh-closed-species",
+      "titleZh": "不开放的物种",
+      "summaryZh": "黑熊和北美豪猪不准打；灰山鹑只能在猎鸟场打；短尾猫、美洲獾、渔貂没有季节。",
+      "bodyZh": "- **黑熊、北美豪猪**：「Hunt or take a bear」「Hunt or take a porcupine」都不准（1501:31-15-02(S)）。\n- **灰山鹑（Hungarian partridge）**：只能在商业猎鸟场、正规训犬场或射击比赛里打（15-02(S)(3)）。\n- **短尾猫、美洲獾、渔貂**：法规列为毛皮动物，但 1501:31-15-18 没有给它们季节，不在季节内就不能打（15-18(A)）。\n- **马鹿**：列为狩猎四足动物，但本站读到的规则里没有季节。",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-15-02"
+    },
+    {
+      "id": "oh-federal-lands",
+      "titleZh": "国家野生动物保护区和 Wayne National Forest",
+      "summaryZh": "Ottawa 和 Cedar Point 两个保护区有公开单元和抽签单元，禁止鹿弹；Wayne National Forest 按州法规打，12 月中到 4 月中步道只准步行。",
+      "bodyZh": "**国家野生动物保护区**（50 CFR 32.54，2025 年 10 月 1 日版；USFWS 网页）：\n- **Ottawa NWR**：Metzger Marsh 单元可以公开打水禽和鹿，另外 4 个公共单元开放小型猎物、高地鸟、候鸟和火鸡；抽签的鹿和水禽猎由保护区和 ODNR 合办，要有 ODNR 的抽签许可（「controlled-hunt permit from the Ohio Division of Wildlife」）；「Daily Permit Areas」只准射弓打鹿，要站点许可（station permit）。抽签水禽单元中午 12 点停猎、身上最多 25 发弹；公共单元可以早于开猎时间 1.5 小时进入、结束后 1 小时内离开；全保护区**禁止鹿弹（buckshot）**，打火鸡和小型猎物只准无毒弹；建筑、停车场 150 英尺内不准开枪；每人每单元只能放 1 个便携树台，9 月 1 日后放、3 月 1 日前拿走，标上俄亥俄客户号；保护区内不能抓龟和蛙。\n- **Cedar Point NWR**：鹿只有抽签猎（青少年和射弓），许可「issued via the lottery」由 ODNR 发；水禽可以在 Lake Erie 岸边高水位线以下（只能坐船到）和 Pheasant Farm 单元（从 Mallard Club 州野生动物区进）打，Gradel Marsh 是 Ottawa NWR 管的每日许可区（在 recreation.gov 预约，本站不访问）。注意 50 CFR 32.54(a) 的 Cedar Point 一节只写了鹿，候鸟和高地猎两项是「[Reserved]」，和保护区网页不一致；去之前问保护区。\n**Wayne National Forest**（林务局网页）：按俄亥俄的法规打，要俄亥俄居民或外州狩猎执照；住宅、建筑、营地、开发过的游憩点和有人的地方（营地、野餐区、停车场、步道口等）150 码内禁猎；不能从停车场、步道、船坡、林道上或越过它们开枪；OHV（越野车）只能在指定 OHV 步道上，枪要卸弹锁在枪盒里；**12 月中到 4 月中所有指定步道只准步行**；林内有很多私有地，要有地主书面许可才能打。",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title50-vol9/xml/CFR-2025-title50-vol9-sec32-54.xml"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Ohio Admin. Code 1501:31-15-11：鹿（Cornell LII 转载的俄亥俄州行政法规，本条是 2025 年 6 月 30 日生效的版本）",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-15-11_v2",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Ohio Admin. Code 1501:31-15-10：野火鸡（Cornell LII 转载的俄亥俄州行政法规，本条是 2025 年 5 月 11 日生效的版本）",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-15-10",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Ohio Admin. Code 1501:31-7-06：野鸭、黑雁、雁、秋沙鸭和骨顶鸡的季节和限额（旧的三个水禽区）（Cornell LII 转载的俄亥俄州行政法规，本条是 2025 年 6 月 30 日生效的版本）",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-7-06_v2",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Ohio Admin. Code 1501:31-7-05：秧鸡、沙锥、丘鹬、水鸡、哀鸽和灰斑鸠的季节和限额（Cornell LII 转载的俄亥俄州行政法规，本条是 2025 年 6 月 30 日生效的版本）",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-7-05_v2",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Ohio Admin. Code 1501:31-7-02：候鸟通则（猎具、无毒弹、HIP、湿地印花、联邦鸭票）（Cornell LII 转载的俄亥俄州行政法规，本条是 2024 年 6 月 30 日生效的版本）",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-7-02",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Ohio Admin. Code 1501:31-15-02：狩猎和诱捕通则（Cornell LII 转载的俄亥俄州行政法规，本条是 2025 年 5 月 11 日生效的版本）",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-15-02",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Ohio Admin. Code 1501:31-15-06：抽签进入区（controlled access）和特别区（Cornell LII 转载的俄亥俄州行政法规，本条是 2025 年 6 月 30 日生效的版本）",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-15-06_v2",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Ohio Admin. Code 1501:31-15-18：毛皮动物的季节和限额（Cornell LII 转载的俄亥俄州行政法规，本条是 2024 年 6 月 30 日生效的版本）",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-15-18",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Ohio Admin. Code 1501:31-15-09：毛皮动物的狩猎和诱捕规定（Cornell LII 转载的俄亥俄州行政法规，本条是 2015 年 1 月 1 日生效的版本）",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-15-09",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Ohio Admin. Code 1501:31-19-03：疾病监测区（DSA）（Cornell LII 转载的俄亥俄州行政法规，本条是 2025 年 6 月 30 日生效的版本）",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-19-03_v2",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Ohio Admin. Code 1501:31-19-02：鹿科动物尸体规定（Cornell LII 转载的俄亥俄州行政法规，本条是 2024 年 6 月 30 日生效的版本）",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-19-02",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Ohio Admin. Code 1501:31-27-02：年度执照和许可（有效期）（Cornell LII 转载的俄亥俄州行政法规，本条是 2024 年 1 月 1 日生效的版本）",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-27-02",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Ohio Admin. Code 1501:31-29-01：猎人教育（Cornell LII 转载的俄亥俄州行政法规，本条是 LII 没有印生效日、只有五年审查日期的版本）",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-29-01",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Ohio Admin. Code 1501:31-9-06：收费表（抽签申请费等）（Cornell LII 转载的俄亥俄州行政法规，本条是 2025 年 1 月 1 日生效的版本）",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-9-06",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Ohio Admin. Code 1501:31-15-12：管理许可（Cornell LII 转载的俄亥俄州行政法规，本条是 2020 年 7 月 1 日生效的版本）",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-15-12",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "Ohio Admin. Code 1501:31-1-02：定义（Cornell LII 转载的俄亥俄州行政法规，本条是 2025 年 5 月 11 日生效的版本）",
+      "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-1-02",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "50 CFR 32.54 Ohio：Cedar Point 和 Ottawa 国家野生动物保护区的狩猎规定（govinfo，2025 年 10 月 1 日版；www.ecfr.gov 有机器人验证，没有使用）",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title50-vol9/xml/CFR-2025-title50-vol9-sec32-54.xml",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "USFWS：Ottawa National Wildlife Refuge – Hunting",
+      "url": "https://www.fws.gov/locations/ottawa-national-wildlife-refuge/hunting",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "USFWS：Cedar Point National Wildlife Refuge – Hunting",
+      "url": "https://www.fws.gov/locations/cedar-point-national-wildlife-refuge/hunting",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "USDA Forest Service：Wayne National Forest · Hunting & Shooting",
+      "url": "https://www.fs.usda.gov/r09/wayne/recreation/opportunities/hunting-shooting",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023-24 and 2024-25 Hunting Seasons（表 1B 密西西比迁飞路线俄亥俄鸭 / 雁、表 13 哀鸽、表 16 丘鹬、表 17 沙锥、表 18 骨顶、表 19 水鸡、表 20 秧鸡）",
+      "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2025-26 Hunting Season（只有迁飞路线合计和各州 HIP 登记数）",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-10/migratory-bird-hunting-activity-and-harvest-during-2025-26-hunting-seasons.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026 年 8 月 27 日；密西西比迁飞路线 2026–27 年的联邦框架和俄亥俄新的 A、B、C 三个鸭 / 雁区）",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "USFWS：Federal Duck Stamp（联邦鸭票：16 岁以上猎水禽必须买）",
+      "url": "https://www.fws.gov/program/federal-duck-stamp",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Ohio Hunting Licenses and Fees（二手摘要，2025 年 3 月 3 日更新，2025 年的价格，已过期，只作参考）",
+      "url": "https://www.eregulations.com/ohio/hunting/hunting-licenses-and-fees",
+      "accessed": "2026-12-21"
+    },
+    {
+      "label": "eRegulations：Ohio Hunting Seasons and Dates（二手摘要，2025 年 11 月 11 日更新，2025–26 年的日期，已过期，只作参考）",
+      "url": "https://www.eregulations.com/ohio/hunting/hunting-seasons-and-dates",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "verifiedAt": "2026-12-21"
+}

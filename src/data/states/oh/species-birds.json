@@ -1,0 +1,806 @@
+[
+  {
+    "speciesId": "ducks",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "野鸭**不用抽签**：外州狩猎执照（或 3 天游客执照）+ HIP 登记 + 湿地印花 + 联邦鸭票。2026–27 起按新的 **A、B、C 三个区**，**日期本站拿不到**（只给联邦框架：最多 60 天、每区 2 段）。每天 6 只（2025 版）。只准无毒弹。抽签进入区和 Ottawa NWR 的抽签水禽单元要抽签。USFWS HIP 两季全州平均约 **0.96 只/天**。",
+    "seasonsZh": "**2026–27 的具体日期本站拿不到**（Cornell LII 上的规则是 2025 年版；2026 版只在本站不访问的 codes.ohio.gov）。2026–27 起鸭和雁按新的 **A、B、C 三个区**（USFWS MGBHM–2026–01），本站能用的来源里没有按新区印的日期。\n- 联邦框架：鸭、秋沙鸭、骨顶「Saturday nearest September 24–January 31」之间 60 天，每区最多 2 段；雁 9 月 1 日–2 月 15 日之间 107 天、最多 4 段\n- 2025–26 旧区（Lake Erie Marsh / North / South，已结束）：鸭 2025 年 10 月 18 日开始，分两段到 12 月 28 日、1 月 4 日或 1 月 31 日；雁到 2026 年 2 月 2 日或 2 月 9 日\n- 九月水鸭季和九月加拿大雁早季（2025 年 9 月 6–14 日）、青少年和退伍军人水禽日（2025 年 10 月 4–5 日）2026 年的日期也拿不到",
+    "bagLimitZh": "- 每天 6 只：绿头鸭 4（母 2）、林鸳鸯 3、针尾鸭 3、北美黑鸭 2、美洲潜鸭 2、帆背潜鸭 2、斑头鸭 1；scaup 前 15 天 1 只、后 45 天 2 只\n- 秋沙鸭另外每天 5 只（棕胁秋沙鸭 2）\n- 持有量 18 只（2025 版）",
+    "tagFees": [
+      {
+        "nameZh": "外州年度狩猎执照（Nonresident 1-Year Hunting License）",
+        "nameEn": "Nonresident 1-Year Hunting License",
+        "noteZh": "**2025 年外州 $180.96**（居民 $19.00）（2025 年 eRegulations 摘要（二手、已过期）；2026–27 的价格本站拿不到，所以不填价格栏）。打猎和诱捕都要它，鹿、火鸡、水禽和毛皮动物另加专门的许可或印花。许可年度到 **2027 年 2 月 28 日**（1501:31-27-02）。Wayne National Forest 的网页也写「An Ohio resident or nonresident hunting license is required」。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program (HIP) certification",
+        "noteZh": "打任何候鸟（野鸭、雁、骨顶、哀鸽、丘鹬、沙锥、秧鸡、水鸡）都要先做俄亥俄的 HIP 登记（1501:31-7-02(H)(1)）；2025 年 eRegulations 摘要说是打电话 1-877-HIP-OHIO 做简短调查或在 HuntFish OH 应用里做。规则没写收费。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "俄亥俄湿地栖息地印花（Ohio Wetlands Habitat Stamp）",
+        "nameEn": "Ohio Wetlands Habitat Stamp",
+        "noteZh": "**2025 年居民和外州都是 $15.00**（2025 年 eRegulations 摘要（二手、已过期）；2026–27 的价格本站拿不到，所以不填价格栏）。18 岁以上在别人的土地（含公共土地）打野鸭、雁、黑雁要有（1501:31-7-02(H)(2)）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦鸭票（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "16 岁以上打野鸭、雁、黑雁要签名的联邦鸭票或电子鸭票（1501:31-7-02(H)(3)；USFWS：「16 years of age or older」）。联邦价格本站没有从联邦来源核对（2025 年 eRegulations 摘要（二手、已过期）写 $25.00），所以不填。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026 年 8 月 27 日；密西西比迁飞路线 2026–27 年的联邦框架和俄亥俄新的 A、B、C 三个鸭 / 雁区）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ohio Admin. Code 1501:31-7-06：野鸭、黑雁、雁、秋沙鸭和骨顶鸡的季节和限额（旧的三个水禽区）（Cornell LII 转载的俄亥俄州行政法规，本条是 2025 年 6 月 30 日生效的版本）",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-7-06_v2",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ohio Admin. Code 1501:31-7-02：候鸟通则（猎具、无毒弹、HIP、湿地印花、联邦鸭票）（Cornell LII 转载的俄亥俄州行政法规，本条是 2024 年 6 月 30 日生效的版本）",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-7-02",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023-24 and 2024-25 Hunting Seasons（表 1B 密西西比迁飞路线俄亥俄鸭 / 雁、表 13 哀鸽、表 16 丘鹬、表 17 沙锥、表 18 骨顶、表 19 水鸡、表 20 秧鸡）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Federal Duck Stamp（联邦鸭票：16 岁以上猎水禽必须买）",
+        "url": "https://www.fws.gov/program/federal-duck-stamp",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Ohio Hunting Licenses and Fees（二手摘要，2025 年 3 月 3 日更新，2025 年的价格，已过期，只作参考）",
+        "url": "https://www.eregulations.com/ohio/hunting/hunting-licenses-and-fees",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "sea-ducks",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "俄亥俄**没有单独的海鸭季或海鸭限额**：Lake Erie 上的海番鸭、长尾鸭按普通野鸭打，算在每天 6 只鸭里（1501:31-7-06 没有给它们单列限额；联邦框架里密西西比迁飞路线也没有单独的海鸭季）。证件和日期同野鸭（2026–27 日期本站拿不到）。",
+    "seasonsZh": "**2026–27 的具体日期本站拿不到**（Cornell LII 上的规则是 2025 年版；2026 版只在本站不访问的 codes.ohio.gov）。2026–27 起鸭和雁按新的 **A、B、C 三个区**（USFWS MGBHM–2026–01），本站能用的来源里没有按新区印的日期。\n- 联邦框架：鸭、秋沙鸭、骨顶「Saturday nearest September 24–January 31」之间 60 天，每区最多 2 段；雁 9 月 1 日–2 月 15 日之间 107 天、最多 4 段\n- 2025–26 旧区（Lake Erie Marsh / North / South，已结束）：鸭 2025 年 10 月 18 日开始，分两段到 12 月 28 日、1 月 4 日或 1 月 31 日；雁到 2026 年 2 月 2 日或 2 月 9 日\n- 九月水鸭季和九月加拿大雁早季（2025 年 9 月 6–14 日）、青少年和退伍军人水禽日（2025 年 10 月 4–5 日）2026 年的日期也拿不到",
+    "bagLimitZh": "- 算在每天 6 只鸭里（2025 版）",
+    "tagFees": [
+      {
+        "nameZh": "外州年度狩猎执照（Nonresident 1-Year Hunting License）",
+        "nameEn": "Nonresident 1-Year Hunting License",
+        "noteZh": "**2025 年外州 $180.96**（居民 $19.00）（2025 年 eRegulations 摘要（二手、已过期）；2026–27 的价格本站拿不到，所以不填价格栏）。打猎和诱捕都要它，鹿、火鸡、水禽和毛皮动物另加专门的许可或印花。许可年度到 **2027 年 2 月 28 日**（1501:31-27-02）。Wayne National Forest 的网页也写「An Ohio resident or nonresident hunting license is required」。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program (HIP) certification",
+        "noteZh": "打任何候鸟（野鸭、雁、骨顶、哀鸽、丘鹬、沙锥、秧鸡、水鸡）都要先做俄亥俄的 HIP 登记（1501:31-7-02(H)(1)）；2025 年 eRegulations 摘要说是打电话 1-877-HIP-OHIO 做简短调查或在 HuntFish OH 应用里做。规则没写收费。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "俄亥俄湿地栖息地印花（Ohio Wetlands Habitat Stamp）",
+        "nameEn": "Ohio Wetlands Habitat Stamp",
+        "noteZh": "**2025 年居民和外州都是 $15.00**（2025 年 eRegulations 摘要（二手、已过期）；2026–27 的价格本站拿不到，所以不填价格栏）。18 岁以上在别人的土地（含公共土地）打野鸭、雁、黑雁要有（1501:31-7-02(H)(2)）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦鸭票（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "16 岁以上打野鸭、雁、黑雁要签名的联邦鸭票或电子鸭票（1501:31-7-02(H)(3)；USFWS：「16 years of age or older」）。联邦价格本站没有从联邦来源核对（2025 年 eRegulations 摘要（二手、已过期）写 $25.00），所以不填。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026 年 8 月 27 日；密西西比迁飞路线 2026–27 年的联邦框架和俄亥俄新的 A、B、C 三个鸭 / 雁区）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ohio Admin. Code 1501:31-7-06：野鸭、黑雁、雁、秋沙鸭和骨顶鸡的季节和限额（旧的三个水禽区）（Cornell LII 转载的俄亥俄州行政法规，本条是 2025 年 6 月 30 日生效的版本）",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-7-06_v2",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ohio Admin. Code 1501:31-7-02：候鸟通则（猎具、无毒弹、HIP、湿地印花、联邦鸭票）（Cornell LII 转载的俄亥俄州行政法规，本条是 2024 年 6 月 30 日生效的版本）",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-7-02",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023-24 and 2024-25 Hunting Seasons（表 1B 密西西比迁飞路线俄亥俄鸭 / 雁、表 13 哀鸽、表 16 丘鹬、表 17 沙锥、表 18 骨顶、表 19 水鸡、表 20 秧鸡）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Federal Duck Stamp（联邦鸭票：16 岁以上猎水禽必须买）",
+        "url": "https://www.fws.gov/program/federal-duck-stamp",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Ohio Hunting Licenses and Fees（二手摘要，2025 年 3 月 3 日更新，2025 年的价格，已过期，只作参考）",
+        "url": "https://www.eregulations.com/ohio/hunting/hunting-licenses-and-fees",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "geese",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "雁**不用抽签**，证件同野鸭。2026–27 和鸭用同样的 A、B、C 三个区，**日期本站拿不到**（联邦框架：9 月 1 日–2 月 15 日之间 107 天）。加拿大雁类合计每天 5 只、光雁 10 只（2025 版）；九月还有加拿大雁早季。USFWS HIP 两季全州平均约 **0.84 只/天**。",
+    "seasonsZh": "**2026–27 的具体日期本站拿不到**（Cornell LII 上的规则是 2025 年版；2026 版只在本站不访问的 codes.ohio.gov）。2026–27 起鸭和雁按新的 **A、B、C 三个区**（USFWS MGBHM–2026–01），本站能用的来源里没有按新区印的日期。\n- 联邦框架：鸭、秋沙鸭、骨顶「Saturday nearest September 24–January 31」之间 60 天，每区最多 2 段；雁 9 月 1 日–2 月 15 日之间 107 天、最多 4 段\n- 2025–26 旧区（Lake Erie Marsh / North / South，已结束）：鸭 2025 年 10 月 18 日开始，分两段到 12 月 28 日、1 月 4 日或 1 月 31 日；雁到 2026 年 2 月 2 日或 2 月 9 日\n- 九月水鸭季和九月加拿大雁早季（2025 年 9 月 6–14 日）、青少年和退伍军人水禽日（2025 年 10 月 4–5 日）2026 年的日期也拿不到",
+    "bagLimitZh": "- 加拿大雁、小加拿大雁、黑雁、白额雁合计每天 5 只（黑雁 1）\n- 雪雁、蓝雁、细嘴雁合计每天 10 只\n- 九月早季：加拿大雁每天 5 只（2025 版）",
+    "tagFees": [
+      {
+        "nameZh": "外州年度狩猎执照（Nonresident 1-Year Hunting License）",
+        "nameEn": "Nonresident 1-Year Hunting License",
+        "noteZh": "**2025 年外州 $180.96**（居民 $19.00）（2025 年 eRegulations 摘要（二手、已过期）；2026–27 的价格本站拿不到，所以不填价格栏）。打猎和诱捕都要它，鹿、火鸡、水禽和毛皮动物另加专门的许可或印花。许可年度到 **2027 年 2 月 28 日**（1501:31-27-02）。Wayne National Forest 的网页也写「An Ohio resident or nonresident hunting license is required」。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program (HIP) certification",
+        "noteZh": "打任何候鸟（野鸭、雁、骨顶、哀鸽、丘鹬、沙锥、秧鸡、水鸡）都要先做俄亥俄的 HIP 登记（1501:31-7-02(H)(1)）；2025 年 eRegulations 摘要说是打电话 1-877-HIP-OHIO 做简短调查或在 HuntFish OH 应用里做。规则没写收费。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "俄亥俄湿地栖息地印花（Ohio Wetlands Habitat Stamp）",
+        "nameEn": "Ohio Wetlands Habitat Stamp",
+        "noteZh": "**2025 年居民和外州都是 $15.00**（2025 年 eRegulations 摘要（二手、已过期）；2026–27 的价格本站拿不到，所以不填价格栏）。18 岁以上在别人的土地（含公共土地）打野鸭、雁、黑雁要有（1501:31-7-02(H)(2)）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦鸭票（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "16 岁以上打野鸭、雁、黑雁要签名的联邦鸭票或电子鸭票（1501:31-7-02(H)(3)；USFWS：「16 years of age or older」）。联邦价格本站没有从联邦来源核对（2025 年 eRegulations 摘要（二手、已过期）写 $25.00），所以不填。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026 年 8 月 27 日；密西西比迁飞路线 2026–27 年的联邦框架和俄亥俄新的 A、B、C 三个鸭 / 雁区）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ohio Admin. Code 1501:31-7-06：野鸭、黑雁、雁、秋沙鸭和骨顶鸡的季节和限额（旧的三个水禽区）（Cornell LII 转载的俄亥俄州行政法规，本条是 2025 年 6 月 30 日生效的版本）",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-7-06_v2",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ohio Admin. Code 1501:31-7-02：候鸟通则（猎具、无毒弹、HIP、湿地印花、联邦鸭票）（Cornell LII 转载的俄亥俄州行政法规，本条是 2024 年 6 月 30 日生效的版本）",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-7-02",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023-24 and 2024-25 Hunting Seasons（表 1B 密西西比迁飞路线俄亥俄鸭 / 雁、表 13 哀鸽、表 16 丘鹬、表 17 沙锥、表 18 骨顶、表 19 水鸡、表 20 秧鸡）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Federal Duck Stamp（联邦鸭票：16 岁以上猎水禽必须买）",
+        "url": "https://www.fws.gov/program/federal-duck-stamp",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Ohio Hunting Licenses and Fees（二手摘要，2025 年 3 月 3 日更新，2025 年的价格，已过期，只作参考）",
+        "url": "https://www.eregulations.com/ohio/hunting/hunting-licenses-and-fees",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "brant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "黑雁和其他雁同季（2026–27 按 A、B、C 三个区，日期本站拿不到），算在每天 5 只雁里、最多 1 只，持有量 3 只（2025 版）；联邦框架允许俄亥俄把黑雁并入 dark goose 季。",
+    "seasonsZh": "**2026–27 的具体日期本站拿不到**（Cornell LII 上的规则是 2025 年版；2026 版只在本站不访问的 codes.ohio.gov）。2026–27 起鸭和雁按新的 **A、B、C 三个区**（USFWS MGBHM–2026–01），本站能用的来源里没有按新区印的日期。\n- 联邦框架：鸭、秋沙鸭、骨顶「Saturday nearest September 24–January 31」之间 60 天，每区最多 2 段；雁 9 月 1 日–2 月 15 日之间 107 天、最多 4 段\n- 2025–26 旧区（Lake Erie Marsh / North / South，已结束）：鸭 2025 年 10 月 18 日开始，分两段到 12 月 28 日、1 月 4 日或 1 月 31 日；雁到 2026 年 2 月 2 日或 2 月 9 日\n- 九月水鸭季和九月加拿大雁早季（2025 年 9 月 6–14 日）、青少年和退伍军人水禽日（2025 年 10 月 4–5 日）2026 年的日期也拿不到",
+    "bagLimitZh": "- 每天 1 只（算在 5 只雁里）\n- 持有量 3 只",
+    "tagFees": [
+      {
+        "nameZh": "外州年度狩猎执照（Nonresident 1-Year Hunting License）",
+        "nameEn": "Nonresident 1-Year Hunting License",
+        "noteZh": "**2025 年外州 $180.96**（居民 $19.00）（2025 年 eRegulations 摘要（二手、已过期）；2026–27 的价格本站拿不到，所以不填价格栏）。打猎和诱捕都要它，鹿、火鸡、水禽和毛皮动物另加专门的许可或印花。许可年度到 **2027 年 2 月 28 日**（1501:31-27-02）。Wayne National Forest 的网页也写「An Ohio resident or nonresident hunting license is required」。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program (HIP) certification",
+        "noteZh": "打任何候鸟（野鸭、雁、骨顶、哀鸽、丘鹬、沙锥、秧鸡、水鸡）都要先做俄亥俄的 HIP 登记（1501:31-7-02(H)(1)）；2025 年 eRegulations 摘要说是打电话 1-877-HIP-OHIO 做简短调查或在 HuntFish OH 应用里做。规则没写收费。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "俄亥俄湿地栖息地印花（Ohio Wetlands Habitat Stamp）",
+        "nameEn": "Ohio Wetlands Habitat Stamp",
+        "noteZh": "**2025 年居民和外州都是 $15.00**（2025 年 eRegulations 摘要（二手、已过期）；2026–27 的价格本站拿不到，所以不填价格栏）。18 岁以上在别人的土地（含公共土地）打野鸭、雁、黑雁要有（1501:31-7-02(H)(2)）。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦鸭票（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "16 岁以上打野鸭、雁、黑雁要签名的联邦鸭票或电子鸭票（1501:31-7-02(H)(3)；USFWS：「16 years of age or older」）。联邦价格本站没有从联邦来源核对（2025 年 eRegulations 摘要（二手、已过期）写 $25.00），所以不填。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026 年 8 月 27 日；密西西比迁飞路线 2026–27 年的联邦框架和俄亥俄新的 A、B、C 三个鸭 / 雁区）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ohio Admin. Code 1501:31-7-06：野鸭、黑雁、雁、秋沙鸭和骨顶鸡的季节和限额（旧的三个水禽区）（Cornell LII 转载的俄亥俄州行政法规，本条是 2025 年 6 月 30 日生效的版本）",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-7-06_v2",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ohio Admin. Code 1501:31-7-02：候鸟通则（猎具、无毒弹、HIP、湿地印花、联邦鸭票）（Cornell LII 转载的俄亥俄州行政法规，本条是 2024 年 6 月 30 日生效的版本）",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-7-02",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023-24 and 2024-25 Hunting Seasons（表 1B 密西西比迁飞路线俄亥俄鸭 / 雁、表 13 哀鸽、表 16 丘鹬、表 17 沙锥、表 18 骨顶、表 19 水鸡、表 20 秧鸡）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Federal Duck Stamp（联邦鸭票：16 岁以上猎水禽必须买）",
+        "url": "https://www.fws.gov/program/federal-duck-stamp",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Ohio Hunting Licenses and Fees（二手摘要，2025 年 3 月 3 日更新，2025 年的价格，已过期，只作参考）",
+        "url": "https://www.eregulations.com/ohio/hunting/hunting-licenses-and-fees",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "american-coot",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "美洲骨顶和野鸭同季（2026–27 按 A、B、C 三个区，日期本站拿不到），每天 15 只、持有量 45 只（2025 版）。要 HIP 登记；骨顶不需要湿地印花和联邦鸭票（规则只对野鸭、雁、黑雁要求）。HIP 样本误差太大，没有平均猎获。",
+    "seasonsZh": "**2026–27 的具体日期本站拿不到**（Cornell LII 上的规则是 2025 年版；2026 版只在本站不访问的 codes.ohio.gov）。2026–27 起鸭和雁按新的 **A、B、C 三个区**（USFWS MGBHM–2026–01），本站能用的来源里没有按新区印的日期。\n- 联邦框架：鸭、秋沙鸭、骨顶「Saturday nearest September 24–January 31」之间 60 天，每区最多 2 段；雁 9 月 1 日–2 月 15 日之间 107 天、最多 4 段\n- 2025–26 旧区（Lake Erie Marsh / North / South，已结束）：鸭 2025 年 10 月 18 日开始，分两段到 12 月 28 日、1 月 4 日或 1 月 31 日；雁到 2026 年 2 月 2 日或 2 月 9 日\n- 九月水鸭季和九月加拿大雁早季（2025 年 9 月 6–14 日）、青少年和退伍军人水禽日（2025 年 10 月 4–5 日）2026 年的日期也拿不到",
+    "bagLimitZh": "- 每天 15 只\n- 持有量 45 只",
+    "tagFees": [
+      {
+        "nameZh": "外州年度狩猎执照（Nonresident 1-Year Hunting License）",
+        "nameEn": "Nonresident 1-Year Hunting License",
+        "noteZh": "**2025 年外州 $180.96**（居民 $19.00）（2025 年 eRegulations 摘要（二手、已过期）；2026–27 的价格本站拿不到，所以不填价格栏）。打猎和诱捕都要它，鹿、火鸡、水禽和毛皮动物另加专门的许可或印花。许可年度到 **2027 年 2 月 28 日**（1501:31-27-02）。Wayne National Forest 的网页也写「An Ohio resident or nonresident hunting license is required」。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program (HIP) certification",
+        "noteZh": "打任何候鸟（野鸭、雁、骨顶、哀鸽、丘鹬、沙锥、秧鸡、水鸡）都要先做俄亥俄的 HIP 登记（1501:31-7-02(H)(1)）；2025 年 eRegulations 摘要说是打电话 1-877-HIP-OHIO 做简短调查或在 HuntFish OH 应用里做。规则没写收费。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026 年 8 月 27 日；密西西比迁飞路线 2026–27 年的联邦框架和俄亥俄新的 A、B、C 三个鸭 / 雁区）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ohio Admin. Code 1501:31-7-06：野鸭、黑雁、雁、秋沙鸭和骨顶鸡的季节和限额（旧的三个水禽区）（Cornell LII 转载的俄亥俄州行政法规，本条是 2025 年 6 月 30 日生效的版本）",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-7-06_v2",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ohio Admin. Code 1501:31-7-02：候鸟通则（猎具、无毒弹、HIP、湿地印花、联邦鸭票）（Cornell LII 转载的俄亥俄州行政法规，本条是 2024 年 6 月 30 日生效的版本）",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-7-02",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023-24 and 2024-25 Hunting Seasons（表 1B 密西西比迁飞路线俄亥俄鸭 / 雁、表 13 哀鸽、表 16 丘鹬、表 17 沙锥、表 18 骨顶、表 19 水鸡、表 20 秧鸡）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Federal Duck Stamp（联邦鸭票：16 岁以上猎水禽必须买）",
+        "url": "https://www.fws.gov/program/federal-duck-stamp",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "eRegulations：Ohio Hunting Licenses and Fees（二手摘要，2025 年 3 月 3 日更新，2025 年的价格，已过期，只作参考）",
+        "url": "https://www.eregulations.com/ohio/hunting/hunting-licenses-and-fees",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "gallinules",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "水鸡（规则的「Gallinules」包括 common gallinule 和 common moorhen）全州一个季，每天 15 只、日出到日落。2026 年的日期本站拿不到（2025 版 9 月 1 日–11 月 9 日）。HIP 样本太少，没有平均猎获。",
+    "seasonsZh": "**2026–27 的具体日期本站拿不到**（Cornell LII 上的规则是 2025 年版；2026 版只在本站不访问的 codes.ohio.gov）。\n- 2025 版：2025 年 9 月 1 日–11 月 9 日\n- 联邦框架：9 月 1 日–1 月 31 日之间 70 天",
+    "bagLimitZh": "- 每天 15 只\n- 持有量 45 只",
+    "tagFees": [
+      {
+        "nameZh": "外州年度狩猎执照（Nonresident 1-Year Hunting License）",
+        "nameEn": "Nonresident 1-Year Hunting License",
+        "noteZh": "**2025 年外州 $180.96**（居民 $19.00）（2025 年 eRegulations 摘要（二手、已过期）；2026–27 的价格本站拿不到，所以不填价格栏）。打猎和诱捕都要它，鹿、火鸡、水禽和毛皮动物另加专门的许可或印花。许可年度到 **2027 年 2 月 28 日**（1501:31-27-02）。Wayne National Forest 的网页也写「An Ohio resident or nonresident hunting license is required」。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program (HIP) certification",
+        "noteZh": "打任何候鸟（野鸭、雁、骨顶、哀鸽、丘鹬、沙锥、秧鸡、水鸡）都要先做俄亥俄的 HIP 登记（1501:31-7-02(H)(1)）；2025 年 eRegulations 摘要说是打电话 1-877-HIP-OHIO 做简短调查或在 HuntFish OH 应用里做。规则没写收费。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ohio Admin. Code 1501:31-7-05：秧鸡、沙锥、丘鹬、水鸡、哀鸽和灰斑鸠的季节和限额（Cornell LII 转载的俄亥俄州行政法规，本条是 2025 年 6 月 30 日生效的版本）",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-7-05_v2",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ohio Admin. Code 1501:31-7-02：候鸟通则（猎具、无毒弹、HIP、湿地印花、联邦鸭票）（Cornell LII 转载的俄亥俄州行政法规，本条是 2024 年 6 月 30 日生效的版本）",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-7-02",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ohio Admin. Code 1501:31-1-02：定义（Cornell LII 转载的俄亥俄州行政法规，本条是 2025 年 5 月 11 日生效的版本）",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-1-02",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026 年 8 月 27 日；密西西比迁飞路线 2026–27 年的联邦框架和俄亥俄新的 A、B、C 三个鸭 / 雁区）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023-24 and 2024-25 Hunting Seasons（表 1B 密西西比迁飞路线俄亥俄鸭 / 雁、表 13 哀鸽、表 16 丘鹬、表 17 沙锥、表 18 骨顶、表 19 水鸡、表 20 秧鸡）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "rails",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "秧鸡只准打 sora 和弗吉尼亚秧鸡，合计每天 25 只、日出到日落。2026 年的日期本站拿不到（2025 版 9 月 1 日–11 月 9 日）。HIP 误差太大，没有平均猎获。",
+    "seasonsZh": "**2026–27 的具体日期本站拿不到**（Cornell LII 上的规则是 2025 年版；2026 版只在本站不访问的 codes.ohio.gov）。\n- 2025 版：2025 年 9 月 1 日–11 月 9 日\n- 联邦框架：9 月 1 日–1 月 31 日之间 70 天、最多 2 段",
+    "bagLimitZh": "- sora 和弗吉尼亚秧鸡合计每天 25 只\n- 持有量 75 只",
+    "tagFees": [
+      {
+        "nameZh": "外州年度狩猎执照（Nonresident 1-Year Hunting License）",
+        "nameEn": "Nonresident 1-Year Hunting License",
+        "noteZh": "**2025 年外州 $180.96**（居民 $19.00）（2025 年 eRegulations 摘要（二手、已过期）；2026–27 的价格本站拿不到，所以不填价格栏）。打猎和诱捕都要它，鹿、火鸡、水禽和毛皮动物另加专门的许可或印花。许可年度到 **2027 年 2 月 28 日**（1501:31-27-02）。Wayne National Forest 的网页也写「An Ohio resident or nonresident hunting license is required」。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program (HIP) certification",
+        "noteZh": "打任何候鸟（野鸭、雁、骨顶、哀鸽、丘鹬、沙锥、秧鸡、水鸡）都要先做俄亥俄的 HIP 登记（1501:31-7-02(H)(1)）；2025 年 eRegulations 摘要说是打电话 1-877-HIP-OHIO 做简短调查或在 HuntFish OH 应用里做。规则没写收费。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ohio Admin. Code 1501:31-7-05：秧鸡、沙锥、丘鹬、水鸡、哀鸽和灰斑鸠的季节和限额（Cornell LII 转载的俄亥俄州行政法规，本条是 2025 年 6 月 30 日生效的版本）",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-7-05_v2",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ohio Admin. Code 1501:31-7-02：候鸟通则（猎具、无毒弹、HIP、湿地印花、联邦鸭票）（Cornell LII 转载的俄亥俄州行政法规，本条是 2024 年 6 月 30 日生效的版本）",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-7-02",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026 年 8 月 27 日；密西西比迁飞路线 2026–27 年的联邦框架和俄亥俄新的 A、B、C 三个鸭 / 雁区）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023-24 and 2024-25 Hunting Seasons（表 1B 密西西比迁飞路线俄亥俄鸭 / 雁、表 13 哀鸽、表 16 丘鹬、表 17 沙锥、表 18 骨顶、表 19 水鸡、表 20 秧鸡）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "wilsons-snipe",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "威氏沙锥每天 8 只、日出到日落，分两段。2026–27 的日期本站拿不到（2025 版 9 月 1 日–11 月 19 日和 12 月 6 日–2026 年 1 月 1 日）。HIP 误差太大，没有平均猎获。",
+    "seasonsZh": "**2026–27 的具体日期本站拿不到**（Cornell LII 上的规则是 2025 年版；2026 版只在本站不访问的 codes.ohio.gov）。\n- 2025 版：2025 年 9 月 1 日–11 月 19 日；12 月 6 日–2026 年 1 月 1 日\n- 联邦框架：9 月 1 日–2 月 28 日之间 107 天",
+    "bagLimitZh": "- 每天 8 只\n- 持有量 24 只",
+    "tagFees": [
+      {
+        "nameZh": "外州年度狩猎执照（Nonresident 1-Year Hunting License）",
+        "nameEn": "Nonresident 1-Year Hunting License",
+        "noteZh": "**2025 年外州 $180.96**（居民 $19.00）（2025 年 eRegulations 摘要（二手、已过期）；2026–27 的价格本站拿不到，所以不填价格栏）。打猎和诱捕都要它，鹿、火鸡、水禽和毛皮动物另加专门的许可或印花。许可年度到 **2027 年 2 月 28 日**（1501:31-27-02）。Wayne National Forest 的网页也写「An Ohio resident or nonresident hunting license is required」。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program (HIP) certification",
+        "noteZh": "打任何候鸟（野鸭、雁、骨顶、哀鸽、丘鹬、沙锥、秧鸡、水鸡）都要先做俄亥俄的 HIP 登记（1501:31-7-02(H)(1)）；2025 年 eRegulations 摘要说是打电话 1-877-HIP-OHIO 做简短调查或在 HuntFish OH 应用里做。规则没写收费。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ohio Admin. Code 1501:31-7-05：秧鸡、沙锥、丘鹬、水鸡、哀鸽和灰斑鸠的季节和限额（Cornell LII 转载的俄亥俄州行政法规，本条是 2025 年 6 月 30 日生效的版本）",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-7-05_v2",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ohio Admin. Code 1501:31-7-02：候鸟通则（猎具、无毒弹、HIP、湿地印花、联邦鸭票）（Cornell LII 转载的俄亥俄州行政法规，本条是 2024 年 6 月 30 日生效的版本）",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-7-02",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026 年 8 月 27 日；密西西比迁飞路线 2026–27 年的联邦框架和俄亥俄新的 A、B、C 三个鸭 / 雁区）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023-24 and 2024-25 Hunting Seasons（表 1B 密西西比迁飞路线俄亥俄鸭 / 雁、表 13 哀鸽、表 16 丘鹬、表 17 沙锥、表 18 骨顶、表 19 水鸡、表 20 秧鸡）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "american-woodcock",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "小丘鹬每天 3 只、日出到日落，可以用铅弹。2026 年的日期本站拿不到（2025 版 10 月 11 日–11 月 24 日）。HIP 误差太大，没有平均猎获。",
+    "seasonsZh": "**2026–27 的具体日期本站拿不到**（Cornell LII 上的规则是 2025 年版；2026 版只在本站不访问的 codes.ohio.gov）。\n- 2025 版：2025 年 10 月 11 日–11 月 24 日\n- 联邦框架：9 月 13 日–1 月 31 日之间 45 天",
+    "bagLimitZh": "- 每天 3 只\n- 持有量 9 只",
+    "tagFees": [
+      {
+        "nameZh": "外州年度狩猎执照（Nonresident 1-Year Hunting License）",
+        "nameEn": "Nonresident 1-Year Hunting License",
+        "noteZh": "**2025 年外州 $180.96**（居民 $19.00）（2025 年 eRegulations 摘要（二手、已过期）；2026–27 的价格本站拿不到，所以不填价格栏）。打猎和诱捕都要它，鹿、火鸡、水禽和毛皮动物另加专门的许可或印花。许可年度到 **2027 年 2 月 28 日**（1501:31-27-02）。Wayne National Forest 的网页也写「An Ohio resident or nonresident hunting license is required」。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program (HIP) certification",
+        "noteZh": "打任何候鸟（野鸭、雁、骨顶、哀鸽、丘鹬、沙锥、秧鸡、水鸡）都要先做俄亥俄的 HIP 登记（1501:31-7-02(H)(1)）；2025 年 eRegulations 摘要说是打电话 1-877-HIP-OHIO 做简短调查或在 HuntFish OH 应用里做。规则没写收费。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ohio Admin. Code 1501:31-7-05：秧鸡、沙锥、丘鹬、水鸡、哀鸽和灰斑鸠的季节和限额（Cornell LII 转载的俄亥俄州行政法规，本条是 2025 年 6 月 30 日生效的版本）",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-7-05_v2",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ohio Admin. Code 1501:31-7-02：候鸟通则（猎具、无毒弹、HIP、湿地印花、联邦鸭票）（Cornell LII 转载的俄亥俄州行政法规，本条是 2024 年 6 月 30 日生效的版本）",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-7-02",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026 年 8 月 27 日；密西西比迁飞路线 2026–27 年的联邦框架和俄亥俄新的 A、B、C 三个鸭 / 雁区）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023-24 and 2024-25 Hunting Seasons（表 1B 密西西比迁飞路线俄亥俄鸭 / 雁、表 13 哀鸽、表 16 丘鹬、表 17 沙锥、表 18 骨顶、表 19 水鸡、表 20 秧鸡）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "mourning-dove",
+    "status": "open",
+    "access": [
+      "otc",
+      "draw"
+    ],
+    "summaryZh": "哀鸽和灰斑鸠合计每天 15 只、日出到日落，可以用铅弹。2026–27 的日期本站拿不到（2025 版 9 月 1 日–11 月 9 日和 12 月 13 日–2026 年 1 月 1 日）。抽签进入区打鸽要许可。USFWS HIP 两季全州平均约 **3.27 只/天**。",
+    "seasonsZh": "**2026–27 的具体日期本站拿不到**（Cornell LII 上的规则是 2025 年版；2026 版只在本站不访问的 codes.ohio.gov）。\n- 2025 版：2025 年 9 月 1 日–11 月 9 日；12 月 13 日–2026 年 1 月 1 日\n- 联邦框架：9 月 1 日–1 月 31 日之间 90 天、最多 3 段",
+    "bagLimitZh": "- 哀鸽和灰斑鸠合计每天 15 只\n- 持有量 45 只",
+    "tagFees": [
+      {
+        "nameZh": "外州年度狩猎执照（Nonresident 1-Year Hunting License）",
+        "nameEn": "Nonresident 1-Year Hunting License",
+        "noteZh": "**2025 年外州 $180.96**（居民 $19.00）（2025 年 eRegulations 摘要（二手、已过期）；2026–27 的价格本站拿不到，所以不填价格栏）。打猎和诱捕都要它，鹿、火鸡、水禽和毛皮动物另加专门的许可或印花。许可年度到 **2027 年 2 月 28 日**（1501:31-27-02）。Wayne National Forest 的网页也写「An Ohio resident or nonresident hunting license is required」。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program (HIP) certification",
+        "noteZh": "打任何候鸟（野鸭、雁、骨顶、哀鸽、丘鹬、沙锥、秧鸡、水鸡）都要先做俄亥俄的 HIP 登记（1501:31-7-02(H)(1)）；2025 年 eRegulations 摘要说是打电话 1-877-HIP-OHIO 做简短调查或在 HuntFish OH 应用里做。规则没写收费。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ohio Admin. Code 1501:31-7-05：秧鸡、沙锥、丘鹬、水鸡、哀鸽和灰斑鸠的季节和限额（Cornell LII 转载的俄亥俄州行政法规，本条是 2025 年 6 月 30 日生效的版本）",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-7-05_v2",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ohio Admin. Code 1501:31-7-02：候鸟通则（猎具、无毒弹、HIP、湿地印花、联邦鸭票）（Cornell LII 转载的俄亥俄州行政法规，本条是 2024 年 6 月 30 日生效的版本）",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-7-02",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ohio Admin. Code 1501:31-15-06：抽签进入区（controlled access）和特别区（Cornell LII 转载的俄亥俄州行政法规，本条是 2025 年 6 月 30 日生效的版本）",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-15-06_v2",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026 年 8 月 27 日；密西西比迁飞路线 2026–27 年的联邦框架和俄亥俄新的 A、B、C 三个鸭 / 雁区）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023-24 and 2024-25 Hunting Seasons（表 1B 密西西比迁飞路线俄亥俄鸭 / 雁、表 13 哀鸽、表 16 丘鹬、表 17 沙锥、表 18 骨顶、表 19 水鸡、表 20 秧鸡）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "eurasian-collared-dove",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "灰斑鸠在俄亥俄是猎鸟，和哀鸽同季、合计每天 15 只（1501:31-7-05(B)）。日期同哀鸽（2026–27 本站拿不到）。",
+    "seasonsZh": "**2026–27 的具体日期本站拿不到**（Cornell LII 上的规则是 2025 年版；2026 版只在本站不访问的 codes.ohio.gov）。\n- 2025 版：同哀鸽",
+    "bagLimitZh": "- 和哀鸽合计每天 15 只",
+    "tagFees": [
+      {
+        "nameZh": "外州年度狩猎执照（Nonresident 1-Year Hunting License）",
+        "nameEn": "Nonresident 1-Year Hunting License",
+        "noteZh": "**2025 年外州 $180.96**（居民 $19.00）（2025 年 eRegulations 摘要（二手、已过期）；2026–27 的价格本站拿不到，所以不填价格栏）。打猎和诱捕都要它，鹿、火鸡、水禽和毛皮动物另加专门的许可或印花。许可年度到 **2027 年 2 月 28 日**（1501:31-27-02）。Wayne National Forest 的网页也写「An Ohio resident or nonresident hunting license is required」。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "HIP 候鸟登记（Harvest Information Program）",
+        "nameEn": "Harvest Information Program (HIP) certification",
+        "noteZh": "打任何候鸟（野鸭、雁、骨顶、哀鸽、丘鹬、沙锥、秧鸡、水鸡）都要先做俄亥俄的 HIP 登记（1501:31-7-02(H)(1)）；2025 年 eRegulations 摘要说是打电话 1-877-HIP-OHIO 做简短调查或在 HuntFish OH 应用里做。规则没写收费。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ohio Admin. Code 1501:31-7-05：秧鸡、沙锥、丘鹬、水鸡、哀鸽和灰斑鸠的季节和限额（Cornell LII 转载的俄亥俄州行政法规，本条是 2025 年 6 月 30 日生效的版本）",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-7-05_v2",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "Ohio Admin. Code 1501:31-1-02：定义（Cornell LII 转载的俄亥俄州行政法规，本条是 2025 年 5 月 11 日生效的版本）",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-1-02",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "american-crow",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "短嘴鸦 2026 年 6 月 5 日–2027 年 3 月 7 日之间每个周五、六、日开放，不限只数，日出前半小时到日落（1501:31-15-20 印了 2026–27 的日期）。只要狩猎执照。",
+    "seasonsZh": "- 2026–27：2026 年 6 月 5 日–2027 年 3 月 7 日，只在周五、周六、周日",
+    "bagLimitZh": "- 不限只数",
+    "tagFees": [
+      {
+        "nameZh": "外州年度狩猎执照（Nonresident 1-Year Hunting License）",
+        "nameEn": "Nonresident 1-Year Hunting License",
+        "noteZh": "**2025 年外州 $180.96**（居民 $19.00）（2025 年 eRegulations 摘要（二手、已过期）；2026–27 的价格本站拿不到，所以不填价格栏）。打猎和诱捕都要它，鹿、火鸡、水禽和毛皮动物另加专门的许可或印花。许可年度到 **2027 年 2 月 28 日**（1501:31-27-02）。Wayne National Forest 的网页也写「An Ohio resident or nonresident hunting license is required」。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ohio Admin. Code 1501:31-15-20：乌鸦的季节和时间（Cornell LII 转载的俄亥俄州行政法规，本条是 2025 年 6 月 30 日生效的版本）",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-15-20_v2",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "ring-necked-pheasant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "环颈雉只准打公雉，每天 2 只，日出到日落；另有两个周末的青少年季。2026–27 的日期本站拿不到（2025 版 11 月 7 日–2026 年 1 月 11 日）。只要狩猎执照。",
+    "seasonsZh": "**2026–27 的具体日期本站拿不到**（Cornell LII 上的规则是 2025 年版；2026 版只在本站不访问的 codes.ohio.gov）。\n- 2025 版：2025 年 11 月 7 日–2026 年 1 月 11 日；青少年 10 月 25–26 日、11 月 1–2 日",
+    "bagLimitZh": "- 公雉每天 2 只\n- 不准打母雉",
+    "tagFees": [
+      {
+        "nameZh": "外州年度狩猎执照（Nonresident 1-Year Hunting License）",
+        "nameEn": "Nonresident 1-Year Hunting License",
+        "noteZh": "**2025 年外州 $180.96**（居民 $19.00）（2025 年 eRegulations 摘要（二手、已过期）；2026–27 的价格本站拿不到，所以不填价格栏）。打猎和诱捕都要它，鹿、火鸡、水禽和毛皮动物另加专门的许可或印花。许可年度到 **2027 年 2 月 28 日**（1501:31-27-02）。Wayne National Forest 的网页也写「An Ohio resident or nonresident hunting license is required」。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ohio Admin. Code 1501:31-15-17：环颈雉和石鸡的季节、时间和限额（Cornell LII 转载的俄亥俄州行政法规，本条是 2025 年 6 月 30 日生效的版本）",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-15-17_v2",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "chukar",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "石鸡和环颈雉同季，每天 4 只（1501:31-15-17）。2026–27 的日期本站拿不到（2025 版 11 月 7 日–2026 年 1 月 11 日）。",
+    "seasonsZh": "**2026–27 的具体日期本站拿不到**（Cornell LII 上的规则是 2025 年版；2026 版只在本站不访问的 codes.ohio.gov）。\n- 2025 版：2025 年 11 月 7 日–2026 年 1 月 11 日",
+    "bagLimitZh": "- 每天 4 只",
+    "tagFees": [
+      {
+        "nameZh": "外州年度狩猎执照（Nonresident 1-Year Hunting License）",
+        "nameEn": "Nonresident 1-Year Hunting License",
+        "noteZh": "**2025 年外州 $180.96**（居民 $19.00）（2025 年 eRegulations 摘要（二手、已过期）；2026–27 的价格本站拿不到，所以不填价格栏）。打猎和诱捕都要它，鹿、火鸡、水禽和毛皮动物另加专门的许可或印花。许可年度到 **2027 年 2 月 28 日**（1501:31-27-02）。Wayne National Forest 的网页也写「An Ohio resident or nonresident hunting license is required」。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ohio Admin. Code 1501:31-15-17：环颈雉和石鸡的季节、时间和限额（Cornell LII 转载的俄亥俄州行政法规，本条是 2025 年 6 月 30 日生效的版本）",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-15-17_v2",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "bobwhite-quail",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "山齿鹑只在南部 16 个县和 Tri-Valley、Crown City 两个野生动物区开放，每天 2 只，日出到日落；这些县里的其他州公共狩猎地不开放。2026 年的日期本站拿不到（2025 版 11 月 7–30 日）。",
+    "seasonsZh": "**2026–27 的具体日期本站拿不到**（Cornell LII 上的规则是 2025 年版；2026 版只在本站不访问的 codes.ohio.gov）。\n- 2025 版：2025 年 11 月 7–30 日；青少年 10 月 25–26 日、11 月 1–2 日",
+    "bagLimitZh": "- 每天 2 只",
+    "tagFees": [
+      {
+        "nameZh": "外州年度狩猎执照（Nonresident 1-Year Hunting License）",
+        "nameEn": "Nonresident 1-Year Hunting License",
+        "noteZh": "**2025 年外州 $180.96**（居民 $19.00）（2025 年 eRegulations 摘要（二手、已过期）；2026–27 的价格本站拿不到，所以不填价格栏）。打猎和诱捕都要它，鹿、火鸡、水禽和毛皮动物另加专门的许可或印花。许可年度到 **2027 年 2 月 28 日**（1501:31-27-02）。Wayne National Forest 的网页也写「An Ohio resident or nonresident hunting license is required」。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "counties",
+    "sources": [
+      {
+        "label": "Ohio Admin. Code 1501:31-15-21：山齿鹑的季节、时间和限额（Cornell LII 转载的俄亥俄州行政法规，本条是 2025 年 6 月 30 日生效的版本）",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-15-21_v2",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "ruffed-grouse",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "披肩榛鸡只在东南部 17 个县开放（Wayne National Forest 一带），每天 1 只，日出前半小时到日落。2026 年的日期本站拿不到（2025 版 11 月 7–30 日）。",
+    "seasonsZh": "**2026–27 的具体日期本站拿不到**（Cornell LII 上的规则是 2025 年版；2026 版只在本站不访问的 codes.ohio.gov）。\n- 2025 版：2025 年 11 月 7–30 日",
+    "bagLimitZh": "- 每天 1 只",
+    "tagFees": [
+      {
+        "nameZh": "外州年度狩猎执照（Nonresident 1-Year Hunting License）",
+        "nameEn": "Nonresident 1-Year Hunting License",
+        "noteZh": "**2025 年外州 $180.96**（居民 $19.00）（2025 年 eRegulations 摘要（二手、已过期）；2026–27 的价格本站拿不到，所以不填价格栏）。打猎和诱捕都要它，鹿、火鸡、水禽和毛皮动物另加专门的许可或印花。许可年度到 **2027 年 2 月 28 日**（1501:31-27-02）。Wayne National Forest 的网页也写「An Ohio resident or nonresident hunting license is required」。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "counties",
+    "sources": [
+      {
+        "label": "Ohio Admin. Code 1501:31-15-22：披肩榛鸡的季节、时间和限额（Cornell LII 转载的俄亥俄州行政法规，本条是 2025 年 6 月 30 日生效的版本）",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-15-22_v2",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "gray-partridge",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "灰山鹑（Hungarian partridge）在野外不能打：只能在商业猎鸟场、正规训犬场或射击比赛里打和持有（1501:31-15-02(S)(3)）。",
+    "sources": [
+      {
+        "label": "Ohio Admin. Code 1501:31-15-02：狩猎和诱捕通则（Cornell LII 转载的俄亥俄州行政法规，本条是 2025 年 5 月 11 日生效的版本）",
+        "url": "https://www.law.cornell.edu/regulations/ohio/Ohio-Admin-Code-1501-31-15-02",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  }
+]
