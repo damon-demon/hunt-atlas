@@ -1,0 +1,876 @@
+[
+  {
+    "speciesId": "ducks",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "野鸭（含秋沙鸭）**不用抽签**：外州小型猎物执照 $78 + 野地保护印花 $5 + 马萨诸塞水禽印花 $30 = **$113** + 联邦鸭票，还要做 HIP 调查。三个水禽区（Berkshire、Central、Coastal），每区最多分 2 段；全州只准无毒弹，星期日禁猎。Delaney 和 Ludlow 两处 WMA 季初几天要书面掩体许可。USFWS HIP 两季合计全州平均约 **1.06 只/天**（见各区猎次）。",
+    "seasonsZh": "**2026–27 的州日期本站拿不到**（321 CMR 3.02(2) 的日期表 Table 1 链接到 mass.gov 上 2024–2025 年的文件，本站不访问），下面是 2026–27 联邦框架（马萨诸塞的实际季节在框里，可能更短）：\n- 9 月 24 日前后的周六（2026 年 9 月 26 日）到 2027 年 1 月 31 日之间 **60 天**，每区最多 2 段，加星期日补偿天数\n- 青少年水禽日、退伍军人和现役军人水禽日：每区各 2 天（2026 年日期拿不到）",
+    "bagLimitZh": "- 联邦框架上限：每天 6 只鸭（绿头鸭 4 其中母 2、北美黑鸭 2、针尾鸭 3、林鸳鸯 3、美洲潜鸭 2、帆背潜鸭 2、海鸭 4），秋沙鸭另 5 只\n- 持有量为每天的 3 倍\n- 丑鸭禁猎",
+    "tagFees": [
+      {
+        "nameZh": "外州小型猎物狩猎执照（Non-resident Small Game Hunting License）",
+        "nameEn": "Non-resident Small Game Hunting License",
+        "residentFee": 40,
+        "nonresidentFee": 78,
+        "noteZh": "**外州 $78**（H6，15 岁以上）：「except deer, bear, and wild turkey」——猎鸟、候鸟、兔、松鼠、郊狼、狐、短尾猫、浣熊等都行。居民买 Resident Hunting License $40。执照按**日历年**：2026 年的执照到 2026 年 12 月 31 日午夜失效（c. 131 §32），2027 年 1 月 1 日起还开着的季节要买 2027 年的执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "马萨诸塞水禽印花（Massachusetts Waterfowl Stamp）",
+        "nameEn": "Massachusetts Waterfowl Stamp",
+        "residentFee": 10,
+        "nonresidentFee": 30,
+        "noteZh": "**外州 $30**（居民 $10）：15 岁以上打鸭、雁、黑雁、骨顶要（c. 131 §13），用墨水在正面签名。打丘鹬、沙锥、秧鸡不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦鸭票（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "16 岁以上打水禽要，签名后有效。联邦价格本站没有从联邦来源核对，所以不填。打任何候鸟前还要做 HIP 调查（证明印在执照上，费用规则没写）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026 年 8 月 27 日；大西洋迁飞路线 2026–27 的联邦框架和马萨诸塞的水禽区、雁区）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "321 CMR 3.02(2) Migratory Game Bird Regulations（候鸟的定义、三个水禽区、射猎时间、猎具、印花、HIP；日期表 Table 1 链接到 mass.gov，本站读不到；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1547，5/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-3-02-2",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "M.G.L. c. 131 § 13（马萨诸塞州普通法第 131 章：射弓和前装枪鹿季要印花、水禽印花；州议会官网 malegislature.gov）",
+        "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIX/Chapter131/Section13",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "801 CMR 4.02 Fees for Licenses, Permits, and Services（州行政和财政执行办公室的收费表，其中「321 Division of Fisheries and Wildlife」一节是狩猎执照、印花和许可的价格，按年份分列，2026 年 1 月 1 日起用「2026 and thereafter」一栏；Cornell LII 转载的现行文本，LII 没写 current through 日期，LII 网页标题误写成 School District Responsibility，最近一次修订 Mass Register Issue 1548，2023 年 12 月 8 日生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/801-CMR-4-02",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "321 CMR 2.06 Classes of Hunting, Fishing, and Trapping Licenses（执照、印花的种类和谁能买；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1320，8/26/2016 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-2-06",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "321 CMR 2.03 Possession and Use of Shotgun Shells Loaded with Lettered Birdshot（大号鸟弹、鹿弹和独头弹的使用；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1320，8/26/2016 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-2-03",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "M.G.L. c. 131 § 57（马萨诸塞州普通法第 131 章：每个星期日禁猎；州议会官网 malegislature.gov）",
+        "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIX/Chapter131/Section57",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023-24 and 2024-25 Hunting Seasons（表 1A 大西洋迁飞路线各州鸭 / 雁、表 3 海鸭、表 4 黑雁、表 6 加拿大雁、表 16 丘鹬、表 17 沙锥、表 18 骨顶、表 20 秧鸡）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "sea-ducks",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "海鸭（海番鸭、绒鸭、长尾鸭）和各区鸭季同时，没有单独的季节；许可同野鸭：外州小型猎物执照 $78 + 野地保护印花 $5 + 马萨诸塞水禽印花 $30 = **$113** + 联邦鸭票，还要做 HIP 调查。USFWS 把马萨诸塞列为有特别海鸭季的州，HIP 两季合计全州平均约 **1.44 只/天**（见海鸭猎次）。Monomoy 国家野生动物保护区准许坐船在 South Monomoy 岛西边近海打。",
+    "seasonsZh": "**2026–27 的州日期本站拿不到**（321 CMR 3.02(2) 的日期表 Table 1 链接到 mass.gov 上 2024–2025 年的文件，本站不访问），下面是 2026–27 联邦框架（马萨诸塞的实际季节在框里，可能更短）：\n- 和所在水禽区的鸭季同时（60 天，每区最多 2 段）",
+    "bagLimitZh": "- 联邦框架上限：每天的 6 只鸭里最多 4 只海鸭（海番鸭、长尾鸭、绒鸭各 ≤ 3，母绒鸭 ≤ 1）",
+    "tagFees": [
+      {
+        "nameZh": "外州小型猎物狩猎执照（Non-resident Small Game Hunting License）",
+        "nameEn": "Non-resident Small Game Hunting License",
+        "residentFee": 40,
+        "nonresidentFee": 78,
+        "noteZh": "**外州 $78**（H6，15 岁以上）：「except deer, bear, and wild turkey」——猎鸟、候鸟、兔、松鼠、郊狼、狐、短尾猫、浣熊等都行。居民买 Resident Hunting License $40。执照按**日历年**：2026 年的执照到 2026 年 12 月 31 日午夜失效（c. 131 §32），2027 年 1 月 1 日起还开着的季节要买 2027 年的执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "马萨诸塞水禽印花（Massachusetts Waterfowl Stamp）",
+        "nameEn": "Massachusetts Waterfowl Stamp",
+        "residentFee": 10,
+        "nonresidentFee": 30,
+        "noteZh": "**外州 $30**（居民 $10）：15 岁以上打鸭、雁、黑雁、骨顶要（c. 131 §13），用墨水在正面签名。打丘鹬、沙锥、秧鸡不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦鸭票（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "16 岁以上打水禽要，签名后有效。联邦价格本站没有从联邦来源核对，所以不填。打任何候鸟前还要做 HIP 调查（证明印在执照上，费用规则没写）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026 年 8 月 27 日；大西洋迁飞路线 2026–27 的联邦框架和马萨诸塞的水禽区、雁区）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "321 CMR 3.02(2) Migratory Game Bird Regulations（候鸟的定义、三个水禽区、射猎时间、猎具、印花、HIP；日期表 Table 1 链接到 mass.gov，本站读不到；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1547，5/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-3-02-2",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "M.G.L. c. 131 § 13（马萨诸塞州普通法第 131 章：射弓和前装枪鹿季要印花、水禽印花；州议会官网 malegislature.gov）",
+        "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIX/Chapter131/Section13",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "801 CMR 4.02 Fees for Licenses, Permits, and Services（州行政和财政执行办公室的收费表，其中「321 Division of Fisheries and Wildlife」一节是狩猎执照、印花和许可的价格，按年份分列，2026 年 1 月 1 日起用「2026 and thereafter」一栏；Cornell LII 转载的现行文本，LII 没写 current through 日期，LII 网页标题误写成 School District Responsibility，最近一次修订 Mass Register Issue 1548，2023 年 12 月 8 日生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/801-CMR-4-02",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "321 CMR 2.06 Classes of Hunting, Fishing, and Trapping Licenses（执照、印花的种类和谁能买；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1320，8/26/2016 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-2-06",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "321 CMR 2.03 Possession and Use of Shotgun Shells Loaded with Lettered Birdshot（大号鸟弹、鹿弹和独头弹的使用；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1320，8/26/2016 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-2-03",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "M.G.L. c. 131 § 57（马萨诸塞州普通法第 131 章：每个星期日禁猎；州议会官网 malegislature.gov）",
+        "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIX/Chapter131/Section57",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023-24 and 2024-25 Hunting Seasons（表 1A 大西洋迁飞路线各州鸭 / 雁、表 3 海鸭、表 4 黑雁、表 6 加拿大雁、表 16 丘鹬、表 17 沙锥、表 18 骨顶、表 20 秧鸡）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "harlequin-duck",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "丑鸭全年禁猎：「There is no open season on the harlequin duck.」",
+    "sources": [
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026 年 8 月 27 日；大西洋迁飞路线 2026–27 的联邦框架和马萨诸塞的水禽区、雁区）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "geese",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "加拿大雁分 9 月季（全州）、AP 区（= Berkshire 水禽区）、NAP 区（= Central 和 Coastal 区）的常规季，以及特别晚季；另有浅色雁季和黑雁季。许可同野鸭：外州小型猎物执照 $78 + 野地保护印花 $5 + 马萨诸塞水禽印花 $30 = **$113** + 联邦鸭票，还要做 HIP 调查。USFWS HIP 两季合计全州雁平均约 **0.87 只/天**（见 AP / NAP 区猎次）。",
+    "seasonsZh": "**2026–27 的州日期本站拿不到**（321 CMR 3.02(2) 的日期表 Table 1 链接到 mass.gov 上 2024–2025 年的文件，本站不访问），下面是 2026–27 联邦框架（马萨诸塞的实际季节在框里，可能更短）：\n- 9 月加拿大雁：9 月 1–25 日之间 25 天（已结束）\n- AP 区：2026 年 10 月 10 日–2027 年 2 月 5 日之间 45 天\n- NAP 区：2026 年 10 月 1 日–2027 年 1 月 31 日之间 60 天\n- 特别晚季：NAP 晚季区 2027 年 1 月 15 日–2 月 15 日之间 27 天；AP 晚季区 2026 年 12 月 15 日–2027 年 2 月 15 日之间 54 天\n- 浅色雁：2026 年 10 月 1 日–2027 年 3 月 10 日之间最多 107 天",
+    "bagLimitZh": "- 联邦框架上限：9 月季每天 15 只；AP 区 3 只；NAP 区 2 只；晚季 5 只\n- 浅色雁每天 25 只、不限持有\n- 黑雁每天 1 只",
+    "tagFees": [
+      {
+        "nameZh": "外州小型猎物狩猎执照（Non-resident Small Game Hunting License）",
+        "nameEn": "Non-resident Small Game Hunting License",
+        "residentFee": 40,
+        "nonresidentFee": 78,
+        "noteZh": "**外州 $78**（H6，15 岁以上）：「except deer, bear, and wild turkey」——猎鸟、候鸟、兔、松鼠、郊狼、狐、短尾猫、浣熊等都行。居民买 Resident Hunting License $40。执照按**日历年**：2026 年的执照到 2026 年 12 月 31 日午夜失效（c. 131 §32），2027 年 1 月 1 日起还开着的季节要买 2027 年的执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "马萨诸塞水禽印花（Massachusetts Waterfowl Stamp）",
+        "nameEn": "Massachusetts Waterfowl Stamp",
+        "residentFee": 10,
+        "nonresidentFee": 30,
+        "noteZh": "**外州 $30**（居民 $10）：15 岁以上打鸭、雁、黑雁、骨顶要（c. 131 §13），用墨水在正面签名。打丘鹬、沙锥、秧鸡不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦鸭票（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "16 岁以上打水禽要，签名后有效。联邦价格本站没有从联邦来源核对，所以不填。打任何候鸟前还要做 HIP 调查（证明印在执照上，费用规则没写）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026 年 8 月 27 日；大西洋迁飞路线 2026–27 的联邦框架和马萨诸塞的水禽区、雁区）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "321 CMR 3.02(2) Migratory Game Bird Regulations（候鸟的定义、三个水禽区、射猎时间、猎具、印花、HIP；日期表 Table 1 链接到 mass.gov，本站读不到；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1547，5/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-3-02-2",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "M.G.L. c. 131 § 13（马萨诸塞州普通法第 131 章：射弓和前装枪鹿季要印花、水禽印花；州议会官网 malegislature.gov）",
+        "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIX/Chapter131/Section13",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "801 CMR 4.02 Fees for Licenses, Permits, and Services（州行政和财政执行办公室的收费表，其中「321 Division of Fisheries and Wildlife」一节是狩猎执照、印花和许可的价格，按年份分列，2026 年 1 月 1 日起用「2026 and thereafter」一栏；Cornell LII 转载的现行文本，LII 没写 current through 日期，LII 网页标题误写成 School District Responsibility，最近一次修订 Mass Register Issue 1548，2023 年 12 月 8 日生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/801-CMR-4-02",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "321 CMR 2.06 Classes of Hunting, Fishing, and Trapping Licenses（执照、印花的种类和谁能买；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1320，8/26/2016 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-2-06",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "321 CMR 2.03 Possession and Use of Shotgun Shells Loaded with Lettered Birdshot（大号鸟弹、鹿弹和独头弹的使用；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1320，8/26/2016 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-2-03",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "M.G.L. c. 131 § 57（马萨诸塞州普通法第 131 章：每个星期日禁猎；州议会官网 malegislature.gov）",
+        "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIX/Chapter131/Section57",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023-24 and 2024-25 Hunting Seasons（表 1A 大西洋迁飞路线各州鸭 / 雁、表 3 海鸭、表 4 黑雁、表 6 加拿大雁、表 16 丘鹬、表 17 沙锥、表 18 骨顶、表 20 秧鸡）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "snow-goose",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "雪雁等浅色雁全州一个季节，每天 25 只、不限持有；大西洋迁飞路线没有给马萨诸塞光雁保护令（春季保护令）。许可同野鸭：外州小型猎物执照 $78 + 野地保护印花 $5 + 马萨诸塞水禽印花 $30 = **$113** + 联邦鸭票，还要做 HIP 调查。HIP 雪雁猎获太少，没有平均。",
+    "seasonsZh": "**2026–27 的州日期本站拿不到**（321 CMR 3.02(2) 的日期表 Table 1 链接到 mass.gov 上 2024–2025 年的文件，本站不访问），下面是 2026–27 联邦框架（马萨诸塞的实际季节在框里，可能更短）：\n- 2026 年 10 月 1 日–2027 年 3 月 10 日之间最多 107 天，最多分 3 段",
+    "bagLimitZh": "- 联邦框架上限：每天 25 只，不限持有",
+    "tagFees": [
+      {
+        "nameZh": "外州小型猎物狩猎执照（Non-resident Small Game Hunting License）",
+        "nameEn": "Non-resident Small Game Hunting License",
+        "residentFee": 40,
+        "nonresidentFee": 78,
+        "noteZh": "**外州 $78**（H6，15 岁以上）：「except deer, bear, and wild turkey」——猎鸟、候鸟、兔、松鼠、郊狼、狐、短尾猫、浣熊等都行。居民买 Resident Hunting License $40。执照按**日历年**：2026 年的执照到 2026 年 12 月 31 日午夜失效（c. 131 §32），2027 年 1 月 1 日起还开着的季节要买 2027 年的执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "马萨诸塞水禽印花（Massachusetts Waterfowl Stamp）",
+        "nameEn": "Massachusetts Waterfowl Stamp",
+        "residentFee": 10,
+        "nonresidentFee": 30,
+        "noteZh": "**外州 $30**（居民 $10）：15 岁以上打鸭、雁、黑雁、骨顶要（c. 131 §13），用墨水在正面签名。打丘鹬、沙锥、秧鸡不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦鸭票（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "16 岁以上打水禽要，签名后有效。联邦价格本站没有从联邦来源核对，所以不填。打任何候鸟前还要做 HIP 调查（证明印在执照上，费用规则没写）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026 年 8 月 27 日；大西洋迁飞路线 2026–27 的联邦框架和马萨诸塞的水禽区、雁区）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "321 CMR 3.02(2) Migratory Game Bird Regulations（候鸟的定义、三个水禽区、射猎时间、猎具、印花、HIP；日期表 Table 1 链接到 mass.gov，本站读不到；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1547，5/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-3-02-2",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "M.G.L. c. 131 § 13（马萨诸塞州普通法第 131 章：射弓和前装枪鹿季要印花、水禽印花；州议会官网 malegislature.gov）",
+        "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIX/Chapter131/Section13",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "801 CMR 4.02 Fees for Licenses, Permits, and Services（州行政和财政执行办公室的收费表，其中「321 Division of Fisheries and Wildlife」一节是狩猎执照、印花和许可的价格，按年份分列，2026 年 1 月 1 日起用「2026 and thereafter」一栏；Cornell LII 转载的现行文本，LII 没写 current through 日期，LII 网页标题误写成 School District Responsibility，最近一次修订 Mass Register Issue 1548，2023 年 12 月 8 日生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/801-CMR-4-02",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "321 CMR 2.06 Classes of Hunting, Fishing, and Trapping Licenses（执照、印花的种类和谁能买；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1320，8/26/2016 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-2-06",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "321 CMR 2.03 Possession and Use of Shotgun Shells Loaded with Lettered Birdshot（大号鸟弹、鹿弹和独头弹的使用；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1320，8/26/2016 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-2-03",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "M.G.L. c. 131 § 57（马萨诸塞州普通法第 131 章：每个星期日禁猎；州议会官网 malegislature.gov）",
+        "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIX/Chapter131/Section57",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023-24 and 2024-25 Hunting Seasons（表 1A 大西洋迁飞路线各州鸭 / 雁、表 3 海鸭、表 4 黑雁、表 6 加拿大雁、表 16 丘鹬、表 17 沙锥、表 18 骨顶、表 20 秧鸡）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "brant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "黑雁全州一个季节，每天 1 只；许可同野鸭：外州小型猎物执照 $78 + 野地保护印花 $5 + 马萨诸塞水禽印花 $30 = **$113** + 联邦鸭票，还要做 HIP 调查。HIP 误差太大（每天只准 1 只），没有平均。",
+    "seasonsZh": "**2026–27 的州日期本站拿不到**（321 CMR 3.02(2) 的日期表 Table 1 链接到 mass.gov 上 2024–2025 年的文件，本站不访问），下面是 2026–27 联邦框架（马萨诸塞的实际季节在框里，可能更短）：\n- 9 月 24 日前后的周六（2026 年 9 月 26 日）到 2027 年 1 月 31 日之间 30 天，最多分 2 段",
+    "bagLimitZh": "- 联邦框架上限：每天 1 只",
+    "tagFees": [
+      {
+        "nameZh": "外州小型猎物狩猎执照（Non-resident Small Game Hunting License）",
+        "nameEn": "Non-resident Small Game Hunting License",
+        "residentFee": 40,
+        "nonresidentFee": 78,
+        "noteZh": "**外州 $78**（H6，15 岁以上）：「except deer, bear, and wild turkey」——猎鸟、候鸟、兔、松鼠、郊狼、狐、短尾猫、浣熊等都行。居民买 Resident Hunting License $40。执照按**日历年**：2026 年的执照到 2026 年 12 月 31 日午夜失效（c. 131 §32），2027 年 1 月 1 日起还开着的季节要买 2027 年的执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "马萨诸塞水禽印花（Massachusetts Waterfowl Stamp）",
+        "nameEn": "Massachusetts Waterfowl Stamp",
+        "residentFee": 10,
+        "nonresidentFee": 30,
+        "noteZh": "**外州 $30**（居民 $10）：15 岁以上打鸭、雁、黑雁、骨顶要（c. 131 §13），用墨水在正面签名。打丘鹬、沙锥、秧鸡不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦鸭票（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "16 岁以上打水禽要，签名后有效。联邦价格本站没有从联邦来源核对，所以不填。打任何候鸟前还要做 HIP 调查（证明印在执照上，费用规则没写）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026 年 8 月 27 日；大西洋迁飞路线 2026–27 的联邦框架和马萨诸塞的水禽区、雁区）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "321 CMR 3.02(2) Migratory Game Bird Regulations（候鸟的定义、三个水禽区、射猎时间、猎具、印花、HIP；日期表 Table 1 链接到 mass.gov，本站读不到；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1547，5/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-3-02-2",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "M.G.L. c. 131 § 13（马萨诸塞州普通法第 131 章：射弓和前装枪鹿季要印花、水禽印花；州议会官网 malegislature.gov）",
+        "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIX/Chapter131/Section13",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "801 CMR 4.02 Fees for Licenses, Permits, and Services（州行政和财政执行办公室的收费表，其中「321 Division of Fisheries and Wildlife」一节是狩猎执照、印花和许可的价格，按年份分列，2026 年 1 月 1 日起用「2026 and thereafter」一栏；Cornell LII 转载的现行文本，LII 没写 current through 日期，LII 网页标题误写成 School District Responsibility，最近一次修订 Mass Register Issue 1548，2023 年 12 月 8 日生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/801-CMR-4-02",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "321 CMR 2.06 Classes of Hunting, Fishing, and Trapping Licenses（执照、印花的种类和谁能买；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1320，8/26/2016 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-2-06",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "321 CMR 2.03 Possession and Use of Shotgun Shells Loaded with Lettered Birdshot（大号鸟弹、鹿弹和独头弹的使用；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1320，8/26/2016 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-2-03",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "M.G.L. c. 131 § 57（马萨诸塞州普通法第 131 章：每个星期日禁猎；州议会官网 malegislature.gov）",
+        "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIX/Chapter131/Section57",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023-24 and 2024-25 Hunting Seasons（表 1A 大西洋迁飞路线各州鸭 / 雁、表 3 海鸭、表 4 黑雁、表 6 加拿大雁、表 16 丘鹬、表 17 沙锥、表 18 骨顶、表 20 秧鸡）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "american-coot",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "美洲骨顶和各区鸭季同时，每天 15 只；许可同野鸭：外州小型猎物执照 $78 + 野地保护印花 $5 + 马萨诸塞水禽印花 $30 = **$113** + 联邦鸭票，还要做 HIP 调查。HIP 样本太少，没有平均。",
+    "seasonsZh": "**2026–27 的州日期本站拿不到**（321 CMR 3.02(2) 的日期表 Table 1 链接到 mass.gov 上 2024–2025 年的文件，本站不访问），下面是 2026–27 联邦框架（马萨诸塞的实际季节在框里，可能更短）：\n- 和所在水禽区的鸭季同时",
+    "bagLimitZh": "- 联邦框架上限：每天 15 只，持有 45 只",
+    "tagFees": [
+      {
+        "nameZh": "外州小型猎物狩猎执照（Non-resident Small Game Hunting License）",
+        "nameEn": "Non-resident Small Game Hunting License",
+        "residentFee": 40,
+        "nonresidentFee": 78,
+        "noteZh": "**外州 $78**（H6，15 岁以上）：「except deer, bear, and wild turkey」——猎鸟、候鸟、兔、松鼠、郊狼、狐、短尾猫、浣熊等都行。居民买 Resident Hunting License $40。执照按**日历年**：2026 年的执照到 2026 年 12 月 31 日午夜失效（c. 131 §32），2027 年 1 月 1 日起还开着的季节要买 2027 年的执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "马萨诸塞水禽印花（Massachusetts Waterfowl Stamp）",
+        "nameEn": "Massachusetts Waterfowl Stamp",
+        "residentFee": 10,
+        "nonresidentFee": 30,
+        "noteZh": "**外州 $30**（居民 $10）：15 岁以上打鸭、雁、黑雁、骨顶要（c. 131 §13），用墨水在正面签名。打丘鹬、沙锥、秧鸡不用。",
+        "group": "validation",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "联邦鸭票（Federal Duck Stamp）",
+        "nameEn": "Federal Migratory Bird Hunting and Conservation Stamp",
+        "noteZh": "16 岁以上打水禽要，签名后有效。联邦价格本站没有从联邦来源核对，所以不填。打任何候鸟前还要做 HIP 调查（证明印在执照上，费用规则没写）。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "waterfowl-zones",
+    "sources": [
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026 年 8 月 27 日；大西洋迁飞路线 2026–27 的联邦框架和马萨诸塞的水禽区、雁区）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "321 CMR 3.02(2) Migratory Game Bird Regulations（候鸟的定义、三个水禽区、射猎时间、猎具、印花、HIP；日期表 Table 1 链接到 mass.gov，本站读不到；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1547，5/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-3-02-2",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "M.G.L. c. 131 § 13（马萨诸塞州普通法第 131 章：射弓和前装枪鹿季要印花、水禽印花；州议会官网 malegislature.gov）",
+        "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIX/Chapter131/Section13",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "801 CMR 4.02 Fees for Licenses, Permits, and Services（州行政和财政执行办公室的收费表，其中「321 Division of Fisheries and Wildlife」一节是狩猎执照、印花和许可的价格，按年份分列，2026 年 1 月 1 日起用「2026 and thereafter」一栏；Cornell LII 转载的现行文本，LII 没写 current through 日期，LII 网页标题误写成 School District Responsibility，最近一次修订 Mass Register Issue 1548，2023 年 12 月 8 日生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/801-CMR-4-02",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "321 CMR 2.06 Classes of Hunting, Fishing, and Trapping Licenses（执照、印花的种类和谁能买；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1320，8/26/2016 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-2-06",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "321 CMR 2.03 Possession and Use of Shotgun Shells Loaded with Lettered Birdshot（大号鸟弹、鹿弹和独头弹的使用；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1320，8/26/2016 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-2-03",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "M.G.L. c. 131 § 57（马萨诸塞州普通法第 131 章：每个星期日禁猎；州议会官网 malegislature.gov）",
+        "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIX/Chapter131/Section57",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023-24 and 2024-25 Hunting Seasons（表 1A 大西洋迁飞路线各州鸭 / 雁、表 3 海鸭、表 4 黑雁、表 6 加拿大雁、表 16 丘鹬、表 17 沙锥、表 18 骨顶、表 20 秧鸡）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "rails",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "Sora 和弗吉尼亚秧鸡合计每天 25 只；外州小型猎物执照 $78 + 野地保护印花 $5 = **$83**，还要做 HIP 调查（不用水禽印花和联邦鸭票）。HIP 两季猎获都是 0，没有平均。",
+    "seasonsZh": "**2026–27 的州日期本站拿不到**（321 CMR 3.02(2) 的日期表 Table 1 链接到 mass.gov 上 2024–2025 年的文件，本站不访问），下面是 2026–27 联邦框架（马萨诸塞的实际季节在框里，可能更短）：\n- 2026 年 9 月 1 日–2027 年 1 月 31 日之间 70 天，最多分 2 段",
+    "bagLimitZh": "- 联邦框架上限：sora 和弗吉尼亚秧鸡合计每天 25 只",
+    "tagFees": [
+      {
+        "nameZh": "外州小型猎物狩猎执照（Non-resident Small Game Hunting License）",
+        "nameEn": "Non-resident Small Game Hunting License",
+        "residentFee": 40,
+        "nonresidentFee": 78,
+        "noteZh": "**外州 $78**（H6，15 岁以上）：「except deer, bear, and wild turkey」——猎鸟、候鸟、兔、松鼠、郊狼、狐、短尾猫、浣熊等都行。居民买 Resident Hunting License $40。执照按**日历年**：2026 年的执照到 2026 年 12 月 31 日午夜失效（c. 131 §32），2027 年 1 月 1 日起还开着的季节要买 2027 年的执照。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026 年 8 月 27 日；大西洋迁飞路线 2026–27 的联邦框架和马萨诸塞的水禽区、雁区）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "321 CMR 3.02(2) Migratory Game Bird Regulations（候鸟的定义、三个水禽区、射猎时间、猎具、印花、HIP；日期表 Table 1 链接到 mass.gov，本站读不到；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1547，5/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-3-02-2",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "801 CMR 4.02 Fees for Licenses, Permits, and Services（州行政和财政执行办公室的收费表，其中「321 Division of Fisheries and Wildlife」一节是狩猎执照、印花和许可的价格，按年份分列，2026 年 1 月 1 日起用「2026 and thereafter」一栏；Cornell LII 转载的现行文本，LII 没写 current through 日期，LII 网页标题误写成 School District Responsibility，最近一次修订 Mass Register Issue 1548，2023 年 12 月 8 日生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/801-CMR-4-02",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "321 CMR 2.06 Classes of Hunting, Fishing, and Trapping Licenses（执照、印花的种类和谁能买；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1320，8/26/2016 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-2-06",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "M.G.L. c. 131 § 57（马萨诸塞州普通法第 131 章：每个星期日禁猎；州议会官网 malegislature.gov）",
+        "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIX/Chapter131/Section57",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023-24 and 2024-25 Hunting Seasons（表 1A 大西洋迁飞路线各州鸭 / 雁、表 3 海鸭、表 4 黑雁、表 6 加拿大雁、表 16 丘鹬、表 17 沙锥、表 18 骨顶、表 20 秧鸡）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "wilsons-snipe",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "威氏沙锥每天 8 只；外州小型猎物执照 $78 + 野地保护印花 $5 = **$83**，还要做 HIP 调查（不用水禽印花和联邦鸭票）。HIP 样本太少，没有平均。",
+    "seasonsZh": "**2026–27 的州日期本站拿不到**（321 CMR 3.02(2) 的日期表 Table 1 链接到 mass.gov 上 2024–2025 年的文件，本站不访问），下面是 2026–27 联邦框架（马萨诸塞的实际季节在框里，可能更短）：\n- 9 月 1 日–2027 年 1 月 31 日之间最多 107 天",
+    "bagLimitZh": "- 联邦框架上限：每天 8 只",
+    "tagFees": [
+      {
+        "nameZh": "外州小型猎物狩猎执照（Non-resident Small Game Hunting License）",
+        "nameEn": "Non-resident Small Game Hunting License",
+        "residentFee": 40,
+        "nonresidentFee": 78,
+        "noteZh": "**外州 $78**（H6，15 岁以上）：「except deer, bear, and wild turkey」——猎鸟、候鸟、兔、松鼠、郊狼、狐、短尾猫、浣熊等都行。居民买 Resident Hunting License $40。执照按**日历年**：2026 年的执照到 2026 年 12 月 31 日午夜失效（c. 131 §32），2027 年 1 月 1 日起还开着的季节要买 2027 年的执照。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026 年 8 月 27 日；大西洋迁飞路线 2026–27 的联邦框架和马萨诸塞的水禽区、雁区）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "321 CMR 3.02(2) Migratory Game Bird Regulations（候鸟的定义、三个水禽区、射猎时间、猎具、印花、HIP；日期表 Table 1 链接到 mass.gov，本站读不到；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1547，5/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-3-02-2",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "801 CMR 4.02 Fees for Licenses, Permits, and Services（州行政和财政执行办公室的收费表，其中「321 Division of Fisheries and Wildlife」一节是狩猎执照、印花和许可的价格，按年份分列，2026 年 1 月 1 日起用「2026 and thereafter」一栏；Cornell LII 转载的现行文本，LII 没写 current through 日期，LII 网页标题误写成 School District Responsibility，最近一次修订 Mass Register Issue 1548，2023 年 12 月 8 日生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/801-CMR-4-02",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "321 CMR 2.06 Classes of Hunting, Fishing, and Trapping Licenses（执照、印花的种类和谁能买；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1320，8/26/2016 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-2-06",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "M.G.L. c. 131 § 57（马萨诸塞州普通法第 131 章：每个星期日禁猎；州议会官网 malegislature.gov）",
+        "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIX/Chapter131/Section57",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023-24 and 2024-25 Hunting Seasons（表 1A 大西洋迁飞路线各州鸭 / 雁、表 3 海鸭、表 4 黑雁、表 6 加拿大雁、表 16 丘鹬、表 17 沙锥、表 18 骨顶、表 20 秧鸡）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "american-woodcock",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "小丘鹬每天 3 只；外州小型猎物执照 $78 + 野地保护印花 $5 = **$83**，还要做 HIP 调查（不用水禽印花和联邦鸭票）。HIP 误差太大，没有平均。",
+    "seasonsZh": "**2026–27 的州日期本站拿不到**（321 CMR 3.02(2) 的日期表 Table 1 链接到 mass.gov 上 2024–2025 年的文件，本站不访问），下面是 2026–27 联邦框架（马萨诸塞的实际季节在框里，可能更短）：\n- 东部管理区：2026 年 9 月 13 日–2027 年 1 月 31 日之间 45 天，最多分 2 段",
+    "bagLimitZh": "- 联邦框架上限：每天 3 只，持有 9 只",
+    "tagFees": [
+      {
+        "nameZh": "外州小型猎物狩猎执照（Non-resident Small Game Hunting License）",
+        "nameEn": "Non-resident Small Game Hunting License",
+        "residentFee": 40,
+        "nonresidentFee": 78,
+        "noteZh": "**外州 $78**（H6，15 岁以上）：「except deer, bear, and wild turkey」——猎鸟、候鸟、兔、松鼠、郊狼、狐、短尾猫、浣熊等都行。居民买 Resident Hunting License $40。执照按**日历年**：2026 年的执照到 2026 年 12 月 31 日午夜失效（c. 131 §32），2027 年 1 月 1 日起还开着的季节要买 2027 年的执照。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "USFWS：Migratory Game Bird Hunting Memorandum MGBHM–2026–01, Authorization Conditions（2026 年 8 月 27 日；大西洋迁飞路线 2026–27 的联邦框架和马萨诸塞的水禽区、雁区）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "321 CMR 3.02(2) Migratory Game Bird Regulations（候鸟的定义、三个水禽区、射猎时间、猎具、印花、HIP；日期表 Table 1 链接到 mass.gov，本站读不到；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1547，5/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-3-02-2",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "801 CMR 4.02 Fees for Licenses, Permits, and Services（州行政和财政执行办公室的收费表，其中「321 Division of Fisheries and Wildlife」一节是狩猎执照、印花和许可的价格，按年份分列，2026 年 1 月 1 日起用「2026 and thereafter」一栏；Cornell LII 转载的现行文本，LII 没写 current through 日期，LII 网页标题误写成 School District Responsibility，最近一次修订 Mass Register Issue 1548，2023 年 12 月 8 日生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/801-CMR-4-02",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "321 CMR 2.06 Classes of Hunting, Fishing, and Trapping Licenses（执照、印花的种类和谁能买；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1320，8/26/2016 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-2-06",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "M.G.L. c. 131 § 57（马萨诸塞州普通法第 131 章：每个星期日禁猎；州议会官网 malegislature.gov）",
+        "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIX/Chapter131/Section57",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "USFWS：Migratory Bird Hunting Activity and Harvest During the 2023-24 and 2024-25 Hunting Seasons（表 1A 大西洋迁飞路线各州鸭 / 雁、表 3 海鸭、表 4 黑雁、表 6 加拿大雁、表 16 丘鹬、表 17 沙锥、表 18 骨顶、表 20 秧鸡）",
+        "url": "https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "american-crow",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "短嘴鸦全年每周一、周五、周六可以打（4 月 11 日–6 月 30 日和霰弹枪鹿季（2026年11月30日–12月12日）除外），规则没写限额；外州小型猎物执照 $78 + 野地保护印花 $5 = **$83**。",
+    "seasonsZh": "- 每周一、五、六，4 月 11 日–6 月 30 日和霰弹枪鹿季除外",
+    "bagLimitZh": "- 规则没写限额",
+    "tagFees": [
+      {
+        "nameZh": "外州小型猎物狩猎执照（Non-resident Small Game Hunting License）",
+        "nameEn": "Non-resident Small Game Hunting License",
+        "residentFee": 40,
+        "nonresidentFee": 78,
+        "noteZh": "**外州 $78**（H6，15 岁以上）：「except deer, bear, and wild turkey」——猎鸟、候鸟、兔、松鼠、郊狼、狐、短尾猫、浣熊等都行。居民买 Resident Hunting License $40。执照按**日历年**：2026 年的执照到 2026 年 12 月 31 日午夜失效（c. 131 §32），2027 年 1 月 1 日起还开着的季节要买 2027 年的执照。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "321 CMR 3.02(8) Hunting of Crows（短嘴鸦：每周一、五、六；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1525，5/24/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-3-02-8",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "M.G.L. c. 131 § 5（马萨诸塞州普通法第 131 章：季节和限额的授权；末段列出不受保护、可以随时打的物种；州议会官网 malegislature.gov）",
+        "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIX/Chapter131/Section5",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "801 CMR 4.02 Fees for Licenses, Permits, and Services（州行政和财政执行办公室的收费表，其中「321 Division of Fisheries and Wildlife」一节是狩猎执照、印花和许可的价格，按年份分列，2026 年 1 月 1 日起用「2026 and thereafter」一栏；Cornell LII 转载的现行文本，LII 没写 current through 日期，LII 网页标题误写成 School District Responsibility，最近一次修订 Mass Register Issue 1548，2023 年 12 月 8 日生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/801-CMR-4-02",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "321 CMR 2.06 Classes of Hunting, Fishing, and Trapping Licenses（执照、印花的种类和谁能买；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1320，8/26/2016 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-2-06",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "ring-necked-pheasant",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "环颈雉公母都能打，每天 2 只；外州小型猎物执照 $78 + 野地保护印花 $5 + 雉和鹑许可 $30 = **$113**。规则提到有放养雉或鹑的 WMA（321 CMR 3.01(1)(n)；哪些 WMA、放多少本站拿不到）；霰弹枪鹿季暂停，射猎时间日出到日落。",
+    "seasonsZh": "- 2026年10月17日–12月31日（进行中）（霰弹枪鹿季 2026年11月30日–12月12日 暂停）\n- 青少年猎鸟培训（12–17 岁）：哥伦布日前的 6 个周六",
+    "bagLimitZh": "- 每天 2 只，持有 4 只",
+    "tagFees": [
+      {
+        "nameZh": "外州小型猎物狩猎执照（Non-resident Small Game Hunting License）",
+        "nameEn": "Non-resident Small Game Hunting License",
+        "residentFee": 40,
+        "nonresidentFee": 78,
+        "noteZh": "**外州 $78**（H6，15 岁以上）：「except deer, bear, and wild turkey」——猎鸟、候鸟、兔、松鼠、郊狼、狐、短尾猫、浣熊等都行。居民买 Resident Hunting License $40。执照按**日历年**：2026 年的执照到 2026 年 12 月 31 日午夜失效（c. 131 §32），2027 年 1 月 1 日起还开着的季节要买 2027 年的执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "雉和鹑许可（Pheasant and Quail Permit）",
+        "nameEn": "Pheasant and Quail Permit",
+        "residentFee": 20,
+        "nonresidentFee": 30,
+        "noteZh": "**外州 $30**（居民 $20）：15 岁以上打环颈雉或山齿鹑要；在持证商业猎场打的不用。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "321 CMR 3.02(6) Hunting of Pheasants, Quail, and Ruffed Grouse（环颈雉、山齿鹑、披肩榛鸡的季节、限额、许可；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1525，5/24/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-3-02-6",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "801 CMR 4.02 Fees for Licenses, Permits, and Services（州行政和财政执行办公室的收费表，其中「321 Division of Fisheries and Wildlife」一节是狩猎执照、印花和许可的价格，按年份分列，2026 年 1 月 1 日起用「2026 and thereafter」一栏；Cornell LII 转载的现行文本，LII 没写 current through 日期，LII 网页标题误写成 School District Responsibility，最近一次修订 Mass Register Issue 1548，2023 年 12 月 8 日生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/801-CMR-4-02",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "321 CMR 2.06 Classes of Hunting, Fishing, and Trapping Licenses（执照、印花的种类和谁能买；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1320，8/26/2016 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-2-06",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "321 CMR 3.01(1) Public Shooting Grounds and Wildlife Management Areas（野生动物管理区（WMA）的规定、夜猎浣熊；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1486，1/6/2023 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-3-01-1",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "M.G.L. c. 131 § 57（马萨诸塞州普通法第 131 章：每个星期日禁猎；州议会官网 malegislature.gov）",
+        "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIX/Chapter131/Section57",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "bobwhite-quail",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "山齿鹑**只在 11–14 区**（东南部、Cape Cod 和岛屿），和雉同季；外州小型猎物执照 $78 + 野地保护印花 $5 + 雉和鹑许可 $30 = **$113**。",
+    "seasonsZh": "- 2026年10月17日–12月31日（进行中），只在 11–14 区（霰弹枪鹿季暂停）",
+    "bagLimitZh": "- 每天 4 只，持有 8 只",
+    "tagFees": [
+      {
+        "nameZh": "外州小型猎物狩猎执照（Non-resident Small Game Hunting License）",
+        "nameEn": "Non-resident Small Game Hunting License",
+        "residentFee": 40,
+        "nonresidentFee": 78,
+        "noteZh": "**外州 $78**（H6，15 岁以上）：「except deer, bear, and wild turkey」——猎鸟、候鸟、兔、松鼠、郊狼、狐、短尾猫、浣熊等都行。居民买 Resident Hunting License $40。执照按**日历年**：2026 年的执照到 2026 年 12 月 31 日午夜失效（c. 131 §32），2027 年 1 月 1 日起还开着的季节要买 2027 年的执照。",
+        "group": "license",
+        "stage": "buy"
+      },
+      {
+        "nameZh": "雉和鹑许可（Pheasant and Quail Permit）",
+        "nameEn": "Pheasant and Quail Permit",
+        "residentFee": 20,
+        "nonresidentFee": 30,
+        "noteZh": "**外州 $30**（居民 $20）：15 岁以上打环颈雉或山齿鹑要；在持证商业猎场打的不用。",
+        "group": "validation",
+        "stage": "buy"
+      }
+    ],
+    "zoneLayer": "wmzs",
+    "sources": [
+      {
+        "label": "321 CMR 3.02(6) Hunting of Pheasants, Quail, and Ruffed Grouse（环颈雉、山齿鹑、披肩榛鸡的季节、限额、许可；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1525，5/24/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-3-02-6",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "801 CMR 4.02 Fees for Licenses, Permits, and Services（州行政和财政执行办公室的收费表，其中「321 Division of Fisheries and Wildlife」一节是狩猎执照、印花和许可的价格，按年份分列，2026 年 1 月 1 日起用「2026 and thereafter」一栏；Cornell LII 转载的现行文本，LII 没写 current through 日期，LII 网页标题误写成 School District Responsibility，最近一次修订 Mass Register Issue 1548，2023 年 12 月 8 日生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/801-CMR-4-02",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "321 CMR 2.06 Classes of Hunting, Fishing, and Trapping Licenses（执照、印花的种类和谁能买；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1320，8/26/2016 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-2-06",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "M.G.L. c. 131 § 57（马萨诸塞州普通法第 131 章：每个星期日禁猎；州议会官网 malegislature.gov）",
+        "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIX/Chapter131/Section57",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "ruffed-grouse",
+    "status": "open",
+    "access": [
+      "otc"
+    ],
+    "summaryZh": "披肩榛鸡全州，每天 3 只、每季 15 只；外州小型猎物执照 $78 + 野地保护印花 $5 = **$83**，不用雉和鹑许可。",
+    "seasonsZh": "- 2026年10月17日–11月30日（已结束）",
+    "bagLimitZh": "- 每天 3 只，持有 6 只，每季 15 只",
+    "tagFees": [
+      {
+        "nameZh": "外州小型猎物狩猎执照（Non-resident Small Game Hunting License）",
+        "nameEn": "Non-resident Small Game Hunting License",
+        "residentFee": 40,
+        "nonresidentFee": 78,
+        "noteZh": "**外州 $78**（H6，15 岁以上）：「except deer, bear, and wild turkey」——猎鸟、候鸟、兔、松鼠、郊狼、狐、短尾猫、浣熊等都行。居民买 Resident Hunting License $40。执照按**日历年**：2026 年的执照到 2026 年 12 月 31 日午夜失效（c. 131 §32），2027 年 1 月 1 日起还开着的季节要买 2027 年的执照。",
+        "group": "license",
+        "stage": "buy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "321 CMR 3.02(6) Hunting of Pheasants, Quail, and Ruffed Grouse（环颈雉、山齿鹑、披肩榛鸡的季节、限额、许可；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1525，5/24/2024 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-3-02-6",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "801 CMR 4.02 Fees for Licenses, Permits, and Services（州行政和财政执行办公室的收费表，其中「321 Division of Fisheries and Wildlife」一节是狩猎执照、印花和许可的价格，按年份分列，2026 年 1 月 1 日起用「2026 and thereafter」一栏；Cornell LII 转载的现行文本，LII 没写 current through 日期，LII 网页标题误写成 School District Responsibility，最近一次修订 Mass Register Issue 1548，2023 年 12 月 8 日生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/801-CMR-4-02",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "321 CMR 2.06 Classes of Hunting, Fishing, and Trapping Licenses（执照、印花的种类和谁能买；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1320，8/26/2016 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-2-06",
+        "accessed": "2026-12-21"
+      },
+      {
+        "label": "M.G.L. c. 131 § 57（马萨诸塞州普通法第 131 章：每个星期日禁猎；州议会官网 malegislature.gov）",
+        "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIX/Chapter131/Section57",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  },
+  {
+    "speciesId": "mourning-dove",
+    "status": "prohibited",
+    "access": [],
+    "summaryZh": "马萨诸塞**没有哀鸽季**：州规则里的候鸟只包括三个科（「belong to the following families: 1. Anatidae (ducks, mergansers, geese, and brant) 2. Rallidae (rails and American coot); 3. Scolopacidae (snipe and woodcock).」），没有鸠鸽科。",
+    "sources": [
+      {
+        "label": "321 CMR 3.02(2) Migratory Game Bird Regulations（候鸟的定义、三个水禽区、射猎时间、猎具、印花、HIP；日期表 Table 1 链接到 mass.gov，本站读不到；Cornell LII 转载的现行文本，LII 没写 current through 日期，最近一次修订 Mass Register Issue 1547，5/9/2025 生效）",
+        "url": "https://www.law.cornell.edu/regulations/massachusetts/321-CMR-3-02-2",
+        "accessed": "2026-12-21"
+      }
+    ],
+    "verifiedAt": "2026-12-21"
+  }
+]

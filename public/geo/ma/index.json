@@ -1,0 +1,2065 @@
+{
+  "mapNoteZh": "马萨诸塞州共 5 个地图层，没有从 PDF 地图或图片描图。边界数据来源：美国人口普查局 TIGER/Line 2025 县界（14 个县，含近岸和海湾水域）；马萨诸塞州渔业和野生动物局（MassWildlife）在 ArcGIS Online 发布的野生动物管理区（Wildlife Management Zones，WMZ 1—14，Zone 4 分 4N 和 4S，共 15 个）；马萨诸塞州渔猎部（Department of Fish and Game，DFG）和 MassWildlife 的“MassWildlifeLands”图层里对公众开放的野生动物管理区（WMA）和野生动物保护地役权地（Wildlife Conservation Easement，WCE），数据来源 MassGIS 和马萨诸塞州能源与环境事务执行办公室（EEA）；有的 WCE 有使用限制（图层的 Limitation 字段：例如只许打鹿、只开放一部分、须经土地所有者许可），Devil’s Den WCE 和 Great Marsh North WCE 的一块不许打猎，没有画；美国鱼类及野生动物管理局（USFWS）2026—2027 年狩猎单元图层里马萨诸塞州 7 个国家野生动物保护区的 38 个可打猎单元（不开放狩猎的单元不画）。水禽狩猎区（Berkshire、Central、Coastal）不是官方图层，是本站按 USFWS 2026 年候鸟狩猎框架（MGBHM-2026-01）的边界文字沿 TIGER/Line 道路画的：Berkshire 区在 I-91、MA 9、MA 10、US 202 一线以西；Coastal 区在 I-95、US 1、I-93、MA 3、US 6、MA 28、I-195 一线的东边和南边，Assonet 河（到 MA 24 桥）和 Taunton 河（到 Center Street—Elm Street 桥）的水面也属于 Coastal 区；文字说这两条河高水位线向内陆 150 码以内的岸边土地也属于 Coastal 区，这些窄条没有画（地图上显示在 Central 区里）。加拿大雁：AP 区 = Berkshire 区，NAP 区 = Central 区 + Coastal 区；加拿大雁“特别晚季区”（Special Late Season Area）没有单独画。没有画州保护和休闲局（DCR）的州立森林、公园和水源地；马萨诸塞州没有国家森林。马萨诸塞州政府网站（www.mass.gov）不允许本站访问，所以没有用它的地图和说明。各边界只供规划参考，现场以标示为准；EEA、DFG 和 MassWildlife 说明这些数据按“现状”提供，不是产权记录，也不能代替法律测量；USFWS 说明狩猎单元图层只供参考，不是法律测量，打猎前要查当年的联邦和州规定以及保护区自己的规定。数据来源：U.S. Census Bureau、MassWildlife / DFG / MassGIS（EEA）、USFWS。为了加载快做了简化：只删减多余的点，相邻区域共用的边界简化后仍重合，边界最多偏离约 16 米；很小的岛和地块会被省略。",
+  "center": [
+    42.2,
+    -71.75
+  ],
+  "zoom": 8,
+  "layers": [
+    {
+      "layer": "counties",
+      "nameZh": "县界（14 个县，含近岸和海湾水域）",
+      "file": "counties.geojson",
+      "source": {
+        "label": "U.S. Census Bureau, TIGER/Line 2025 counties (tl_2025_us_county; Massachusetts, STATEFP 25)",
+        "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUNTY/tl_2025_us_county.zip",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "zones": [
+        {
+          "zoneId": "barnstable",
+          "name": "Barnstable County"
+        },
+        {
+          "zoneId": "berkshire",
+          "name": "Berkshire County"
+        },
+        {
+          "zoneId": "bristol",
+          "name": "Bristol County"
+        },
+        {
+          "zoneId": "dukes",
+          "name": "Dukes County"
+        },
+        {
+          "zoneId": "essex",
+          "name": "Essex County"
+        },
+        {
+          "zoneId": "franklin",
+          "name": "Franklin County"
+        },
+        {
+          "zoneId": "hampden",
+          "name": "Hampden County"
+        },
+        {
+          "zoneId": "hampshire",
+          "name": "Hampshire County"
+        },
+        {
+          "zoneId": "middlesex",
+          "name": "Middlesex County"
+        },
+        {
+          "zoneId": "nantucket",
+          "name": "Nantucket County"
+        },
+        {
+          "zoneId": "norfolk",
+          "name": "Norfolk County"
+        },
+        {
+          "zoneId": "plymouth",
+          "name": "Plymouth County"
+        },
+        {
+          "zoneId": "suffolk",
+          "name": "Suffolk County"
+        },
+        {
+          "zoneId": "worcester",
+          "name": "Worcester County"
+        }
+      ]
+    },
+    {
+      "layer": "wmzs",
+      "nameZh": "野生动物管理区（Wildlife Management Zone，WMZ 1—14，其中 4 分 4N 和 4S，共 15 个）",
+      "file": "wmzs.geojson",
+      "source": {
+        "label": "Massachusetts Division of Fisheries and Wildlife (MassWildlife), ArcGIS Online \"WildlifeManagementZones\" (layer WMZ_Mass_Poly, field DMZ; 15 Wildlife Management Zones)",
+        "url": "https://services1.arcgis.com/7iJyYTjCtKsZS1LR/arcgis/rest/services/WildlifeManagementZones/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"WildlifeManagementZones\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=bb9470244f51477da94bca5d41898601",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Wildlife Management Zone 1"
+        },
+        {
+          "zoneId": "2",
+          "name": "Wildlife Management Zone 2"
+        },
+        {
+          "zoneId": "3",
+          "name": "Wildlife Management Zone 3"
+        },
+        {
+          "zoneId": "4n",
+          "name": "Wildlife Management Zone 4N"
+        },
+        {
+          "zoneId": "4s",
+          "name": "Wildlife Management Zone 4S"
+        },
+        {
+          "zoneId": "5",
+          "name": "Wildlife Management Zone 5"
+        },
+        {
+          "zoneId": "6",
+          "name": "Wildlife Management Zone 6"
+        },
+        {
+          "zoneId": "7",
+          "name": "Wildlife Management Zone 7"
+        },
+        {
+          "zoneId": "8",
+          "name": "Wildlife Management Zone 8"
+        },
+        {
+          "zoneId": "9",
+          "name": "Wildlife Management Zone 9"
+        },
+        {
+          "zoneId": "10",
+          "name": "Wildlife Management Zone 10"
+        },
+        {
+          "zoneId": "11",
+          "name": "Wildlife Management Zone 11"
+        },
+        {
+          "zoneId": "12",
+          "name": "Wildlife Management Zone 12"
+        },
+        {
+          "zoneId": "13",
+          "name": "Wildlife Management Zone 13"
+        },
+        {
+          "zoneId": "14",
+          "name": "Wildlife Management Zone 14"
+        }
+      ]
+    },
+    {
+      "layer": "waterfowl-zones",
+      "nameZh": "水禽狩猎区（Berkshire、Central、Coastal 三个区，按联邦文字沿 TIGER 道路画）",
+      "file": "waterfowl-zones.geojson",
+      "source": {
+        "label": "U.S. Census Bureau, TIGER/Line 2025 county topology (edges, faces, feature names, area water) and county subdivisions (tl_2025_25_cousub), traced after the zone text of USFWS MGBHM-2026-01",
+        "url": "https://www2.census.gov/geo/tiger/TIGER2025/EDGES/",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "U.S. Fish and Wildlife Service, Migratory Game Bird Hunting Memorandum MGBHM-2026-01 (August 27, 2026), Hunting Area Descriptions, Atlantic Flyway, Massachusetts: Berkshire, Central and Coastal Zones",
+          "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "berkshire",
+          "name": "Berkshire Zone"
+        },
+        {
+          "zoneId": "central",
+          "name": "Central Zone"
+        },
+        {
+          "zoneId": "coastal",
+          "name": "Coastal Zone"
+        }
+      ]
+    },
+    {
+      "layer": "wmas",
+      "nameZh": "MassWildlife 野生动物管理区（WMA）和野生动物保护地役权地（WCE）",
+      "file": "wmas.geojson",
+      "source": {
+        "label": "Massachusetts Department of Fish and Game (DFG) / MassWildlife, ArcGIS Online \"MassWildlifeLands\" (DFG land open to the public, dissolved on facility name; Wildlife Management Areas and Wildlife Conservation Easements, field F_TYPE \"WMA\" / \"WCE\"; source: MassGIS, Executive Office of Energy and Environmental Affairs)",
+        "url": "https://services1.arcgis.com/7iJyYTjCtKsZS1LR/arcgis/rest/services/MassWildlifeLands/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"MassWildlifeLands\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=88ec580de1f441f2a655559117d8d683",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "abbott-brook-wce",
+          "name": "Abbott Brook WCE"
+        },
+        {
+          "zoneId": "abbott-brook-wma",
+          "name": "Abbott Brook WMA"
+        },
+        {
+          "zoneId": "acushnet-river-wce",
+          "name": "Acushnet River WCE"
+        },
+        {
+          "zoneId": "agawam-lake-wma",
+          "name": "Agawam Lake WMA"
+        },
+        {
+          "zoneId": "agawam-mill-pond-access-wce",
+          "name": "Agawam Mill Pond Access WCE"
+        },
+        {
+          "zoneId": "agawam-river-wce",
+          "name": "Agawam River WCE"
+        },
+        {
+          "zoneId": "alford-springs-wce",
+          "name": "Alford Springs WCE"
+        },
+        {
+          "zoneId": "allen-mountain-wce",
+          "name": "Allen Mountain WCE"
+        },
+        {
+          "zoneId": "amethyst-brook-wce",
+          "name": "Amethyst Brook WCE"
+        },
+        {
+          "zoneId": "angeline-brook-wce",
+          "name": "Angeline Brook WCE"
+        },
+        {
+          "zoneId": "ashburnham-wma",
+          "name": "Ashburnham WMA"
+        },
+        {
+          "zoneId": "ashby-wce",
+          "name": "Ashby WCE"
+        },
+        {
+          "zoneId": "ashby-wma",
+          "name": "Ashby WMA"
+        },
+        {
+          "zoneId": "ashfield-hawley-wma",
+          "name": "Ashfield Hawley WMA"
+        },
+        {
+          "zoneId": "assawompsett-pond-complex-wce",
+          "name": "Assawompsett Pond Complex WCE"
+        },
+        {
+          "zoneId": "atwood-reservoir-wma",
+          "name": "Atwood Reservoir WMA"
+        },
+        {
+          "zoneId": "bachelor-brook-wma",
+          "name": "Bachelor Brook WMA"
+        },
+        {
+          "zoneId": "barre-falls-wma",
+          "name": "Barre Falls WMA"
+        },
+        {
+          "zoneId": "bartons-ledge-wma",
+          "name": "Barton's Ledge WMA"
+        },
+        {
+          "zoneId": "bearse-pond-wma",
+          "name": "Bearse Pond WMA"
+        },
+        {
+          "zoneId": "benjamin-hill-wce",
+          "name": "Benjamin Hill WCE"
+        },
+        {
+          "zoneId": "bennett-meadows-wma",
+          "name": "Bennett Meadows WMA"
+        },
+        {
+          "zoneId": "bennett-wma",
+          "name": "Bennett WMA"
+        },
+        {
+          "zoneId": "bettys-neck-wce",
+          "name": "Bettys Neck WCE"
+        },
+        {
+          "zoneId": "billington-sea-wce",
+          "name": "Billington Sea WCE"
+        },
+        {
+          "zoneId": "birch-hill-wma",
+          "name": "Birch Hill WMA"
+        },
+        {
+          "zoneId": "black-brook-wma",
+          "name": "Black Brook WMA"
+        },
+        {
+          "zoneId": "blandford-wma",
+          "name": "Blandford WMA"
+        },
+        {
+          "zoneId": "blueberry-pond-wma",
+          "name": "Blueberry Pond WMA"
+        },
+        {
+          "zoneId": "bolton-flats-wma",
+          "name": "Bolton Flats WMA"
+        },
+        {
+          "zoneId": "boulders-wce",
+          "name": "Boulders WCE"
+        },
+        {
+          "zoneId": "boxborough-station-wma",
+          "name": "Boxborough Station WMA"
+        },
+        {
+          "zoneId": "brandt-island-cove-wce",
+          "name": "Brandt Island Cove WCE"
+        },
+        {
+          "zoneId": "brayton-point-wma",
+          "name": "Brayton Point WMA"
+        },
+        {
+          "zoneId": "bread-and-cheese-brook-wce",
+          "name": "Bread and Cheese Brook WCE"
+        },
+        {
+          "zoneId": "breakneck-brook-wce",
+          "name": "Breakneck Brook WCE"
+        },
+        {
+          "zoneId": "breakneck-brook-wma",
+          "name": "Breakneck Brook WMA"
+        },
+        {
+          "zoneId": "brewer-brook-wma",
+          "name": "Brewer Brook WMA"
+        },
+        {
+          "zoneId": "brodie-mountain-wma",
+          "name": "Brodie Mountain WMA"
+        },
+        {
+          "zoneId": "brushy-mountain-wce",
+          "name": "Brushy Mountain WCE"
+        },
+        {
+          "zoneId": "brushy-mountain-wma",
+          "name": "Brushy Mountain WMA"
+        },
+        {
+          "zoneId": "bullock-ledge-wma",
+          "name": "Bullock Ledge WMA"
+        },
+        {
+          "zoneId": "bungy-mountain-wma",
+          "name": "Bungy Mountain WMA"
+        },
+        {
+          "zoneId": "burnshirt-river-wce",
+          "name": "Burnshirt River WCE"
+        },
+        {
+          "zoneId": "burrage-pond-wma",
+          "name": "Burrage Pond WMA"
+        },
+        {
+          "zoneId": "camp-cachalot-wma",
+          "name": "Camp Cachalot WMA"
+        },
+        {
+          "zoneId": "camp-edwards-wma",
+          "name": "Camp Edwards WMA"
+        },
+        {
+          "zoneId": "canoe-river-wma",
+          "name": "Canoe River WMA"
+        },
+        {
+          "zoneId": "carter-pond-wce",
+          "name": "Carter Pond WCE"
+        },
+        {
+          "zoneId": "castle-neck-river-wma",
+          "name": "Castle Neck River WMA"
+        },
+        {
+          "zoneId": "catamount-wma",
+          "name": "Catamount WMA"
+        },
+        {
+          "zoneId": "chalet-wma",
+          "name": "Chalet WMA"
+        },
+        {
+          "zoneId": "charles-river-wma",
+          "name": "Charles River WMA"
+        },
+        {
+          "zoneId": "chase-garden-creek-wma",
+          "name": "Chase Garden Creek WMA"
+        },
+        {
+          "zoneId": "chestnut-hill-wce",
+          "name": "Chestnut Hill WCE"
+        },
+        {
+          "zoneId": "chicopee-brook-wma",
+          "name": "Chicopee Brook WMA"
+        },
+        {
+          "zoneId": "chockalog-swamp-wma",
+          "name": "Chockalog Swamp WMA"
+        },
+        {
+          "zoneId": "clapps-pond-wma",
+          "name": "Clapps Pond WMA"
+        },
+        {
+          "zoneId": "clinton-bluff-wma",
+          "name": "Clinton Bluff WMA"
+        },
+        {
+          "zoneId": "cold-brook-wce",
+          "name": "Cold Brook WCE"
+        },
+        {
+          "zoneId": "cole-meadow-wce",
+          "name": "Cole Meadow WCE"
+        },
+        {
+          "zoneId": "concord-river-wce",
+          "name": "Concord River WCE"
+        },
+        {
+          "zoneId": "cooks-pond-wma",
+          "name": "Cooks Pond WMA"
+        },
+        {
+          "zoneId": "copicut-wce",
+          "name": "Copicut WCE"
+        },
+        {
+          "zoneId": "copicut-wma",
+          "name": "Copicut WMA"
+        },
+        {
+          "zoneId": "cow-pond-brook-wce",
+          "name": "Cow Pond Brook WCE"
+        },
+        {
+          "zoneId": "coy-hill-wma",
+          "name": "Coy Hill WMA"
+        },
+        {
+          "zoneId": "crane-pond-wma",
+          "name": "Crane Pond WMA"
+        },
+        {
+          "zoneId": "cummington-wma",
+          "name": "Cummington WMA"
+        },
+        {
+          "zoneId": "dartmoor-farm-wma",
+          "name": "Dartmoor Farm WMA"
+        },
+        {
+          "zoneId": "darwin-scott-wma",
+          "name": "Darwin Scott WMA"
+        },
+        {
+          "zoneId": "day-mountain-wma",
+          "name": "Day Mountain WMA"
+        },
+        {
+          "zoneId": "delaney-wma",
+          "name": "Delaney WMA"
+        },
+        {
+          "zoneId": "dennis-grassy-pond-wma",
+          "name": "Dennis Grassy Pond WMA"
+        },
+        {
+          "zoneId": "dolomite-ledges-wma",
+          "name": "Dolomite Ledges WMA"
+        },
+        {
+          "zoneId": "dunstable-brook-wma",
+          "name": "Dunstable Brook WMA"
+        },
+        {
+          "zoneId": "e-kent-swift-wma",
+          "name": "E. Kent Swift WMA"
+        },
+        {
+          "zoneId": "eagle-island-wma",
+          "name": "Eagle Island WMA"
+        },
+        {
+          "zoneId": "east-mountain-wma",
+          "name": "East Mountain WMA"
+        },
+        {
+          "zoneId": "eastham-salt-marsh-wma",
+          "name": "Eastham Salt Marsh WMA"
+        },
+        {
+          "zoneId": "edge-hill-wce",
+          "name": "Edge Hill WCE"
+        },
+        {
+          "zoneId": "elbow-meadow-wma",
+          "name": "Elbow Meadow WMA"
+        },
+        {
+          "zoneId": "elizabeths-woods-wce",
+          "name": "Elizabeth's Woods WCE"
+        },
+        {
+          "zoneId": "english-salt-marsh-wma",
+          "name": "English Salt Marsh WMA"
+        },
+        {
+          "zoneId": "erwin-s-wilder-wma",
+          "name": "Erwin S. Wilder WMA"
+        },
+        {
+          "zoneId": "eugene-d-moran-wma",
+          "name": "Eugene D. Moran WMA"
+        },
+        {
+          "zoneId": "facing-rock-wce",
+          "name": "Facing Rock WCE"
+        },
+        {
+          "zoneId": "facing-rock-wma",
+          "name": "Facing Rock WMA"
+        },
+        {
+          "zoneId": "fairfield-brook-wma",
+          "name": "Fairfield Brook WMA"
+        },
+        {
+          "zoneId": "farmington-river-wma",
+          "name": "Farmington River WMA"
+        },
+        {
+          "zoneId": "fessenden-hill-wma",
+          "name": "Fessenden Hill WMA"
+        },
+        {
+          "zoneId": "fish-brook-wce",
+          "name": "Fish Brook WCE"
+        },
+        {
+          "zoneId": "fish-brook-wma",
+          "name": "Fish Brook WMA"
+        },
+        {
+          "zoneId": "fisk-forestdale-wma",
+          "name": "Fisk Forestdale WMA"
+        },
+        {
+          "zoneId": "fisk-meadows-wma",
+          "name": "Fisk Meadows WMA"
+        },
+        {
+          "zoneId": "fitchburg-watershed-wce",
+          "name": "Fitchburg Watershed WCE"
+        },
+        {
+          "zoneId": "flag-rock-wce",
+          "name": "Flag Rock WCE"
+        },
+        {
+          "zoneId": "flagg-mountain-wce",
+          "name": "Flagg Mountain WCE"
+        },
+        {
+          "zoneId": "flagg-mountain-wma",
+          "name": "Flagg Mountain WMA"
+        },
+        {
+          "zoneId": "flagg-swamp-wma",
+          "name": "Flagg Swamp WMA"
+        },
+        {
+          "zoneId": "flat-brook-wma",
+          "name": "Flat Brook WMA"
+        },
+        {
+          "zoneId": "flynt-mountain-wma",
+          "name": "Flynt Mountain WMA"
+        },
+        {
+          "zoneId": "forest-lake-wma",
+          "name": "Forest Lake WMA"
+        },
+        {
+          "zoneId": "four-chimneys-wma",
+          "name": "Four Chimneys WMA"
+        },
+        {
+          "zoneId": "fox-den-wma",
+          "name": "Fox Den WMA"
+        },
+        {
+          "zoneId": "fox-island-wma",
+          "name": "Fox Island WMA"
+        },
+        {
+          "zoneId": "frances-a-crane-wma",
+          "name": "Frances A. Crane WMA"
+        },
+        {
+          "zoneId": "george-l-darey-housatonic-valley-wma",
+          "name": "George L. Darey Housatonic Valley WMA"
+        },
+        {
+          "zoneId": "gosnold-wma",
+          "name": "Gosnold WMA"
+        },
+        {
+          "zoneId": "great-marsh-north-wce",
+          "name": "Great Marsh North WCE"
+        },
+        {
+          "zoneId": "great-marsh-north-wma",
+          "name": "Great Marsh North WMA"
+        },
+        {
+          "zoneId": "great-meadows-wce",
+          "name": "Great Meadows WCE"
+        },
+        {
+          "zoneId": "great-swamp-brook-wce",
+          "name": "Great Swamp Brook WCE"
+        },
+        {
+          "zoneId": "great-swamp-wce",
+          "name": "Great Swamp WCE"
+        },
+        {
+          "zoneId": "great-swamp-wma",
+          "name": "Great Swamp WMA"
+        },
+        {
+          "zoneId": "green-river-wma",
+          "name": "Green River WMA"
+        },
+        {
+          "zoneId": "green-river-wma-williamstown",
+          "name": "Green River WMA - Williamstown"
+        },
+        {
+          "zoneId": "groton-town-forest-wce",
+          "name": "Groton Town Forest WCE"
+        },
+        {
+          "zoneId": "halfway-pond-wce",
+          "name": "Halfway Pond WCE"
+        },
+        {
+          "zoneId": "halfway-pond-wma",
+          "name": "Halfway Pond WMA"
+        },
+        {
+          "zoneId": "hartley-reservoir-wma",
+          "name": "Hartley Reservoir WMA"
+        },
+        {
+          "zoneId": "haskell-swamp-wma",
+          "name": "Haskell Swamp WMA"
+        },
+        {
+          "zoneId": "hauk-swamp-wce",
+          "name": "Hauk Swamp WCE"
+        },
+        {
+          "zoneId": "hauk-swamp-wma",
+          "name": "Hauk Swamp WMA"
+        },
+        {
+          "zoneId": "hawks-brook-wce",
+          "name": "Hawks Brook WCE"
+        },
+        {
+          "zoneId": "hawks-brook-wma",
+          "name": "Hawks Brook WMA"
+        },
+        {
+          "zoneId": "head-of-the-plains-wma",
+          "name": "Head Of The Plains WMA"
+        },
+        {
+          "zoneId": "herman-covey-wma",
+          "name": "Herman Covey WMA"
+        },
+        {
+          "zoneId": "high-ridge-wma",
+          "name": "High Ridge WMA"
+        },
+        {
+          "zoneId": "hinsdale-brook-wma",
+          "name": "Hinsdale Brook WMA"
+        },
+        {
+          "zoneId": "hinsdale-flats-wma",
+          "name": "Hinsdale Flats WMA"
+        },
+        {
+          "zoneId": "hiram-h-fox-wma",
+          "name": "Hiram H. Fox WMA"
+        },
+        {
+          "zoneId": "hitchcock-mountain-wce",
+          "name": "Hitchcock Mountain WCE"
+        },
+        {
+          "zoneId": "hitchcock-mountain-wma",
+          "name": "Hitchcock Mountain WMA"
+        },
+        {
+          "zoneId": "hockomock-swamp-wma",
+          "name": "Hockomock Swamp WMA"
+        },
+        {
+          "zoneId": "hog-mountain-wma",
+          "name": "Hog Mountain WMA"
+        },
+        {
+          "zoneId": "hog-ponds-wma",
+          "name": "Hog Ponds WMA"
+        },
+        {
+          "zoneId": "honey-pot-wce",
+          "name": "Honey Pot WCE"
+        },
+        {
+          "zoneId": "honey-pot-wma",
+          "name": "Honey Pot WMA"
+        },
+        {
+          "zoneId": "hop-brook-wma",
+          "name": "Hop Brook WMA"
+        },
+        {
+          "zoneId": "housatonic-river-access-wce",
+          "name": "Housatonic River Access WCE"
+        },
+        {
+          "zoneId": "housatonic-river-east-branch-wce",
+          "name": "Housatonic River East Branch WCE"
+        },
+        {
+          "zoneId": "housatonic-river-east-branch-wma",
+          "name": "Housatonic River East Branch WMA"
+        },
+        {
+          "zoneId": "hubbard-brook-wma",
+          "name": "Hubbard Brook WMA"
+        },
+        {
+          "zoneId": "hubbardston-wma",
+          "name": "Hubbardston WMA"
+        },
+        {
+          "zoneId": "hunting-hills-wce",
+          "name": "Hunting Hills WCE"
+        },
+        {
+          "zoneId": "hunting-hills-wma",
+          "name": "Hunting Hills WMA"
+        },
+        {
+          "zoneId": "hyannis-ponds-wma",
+          "name": "Hyannis Ponds WMA"
+        },
+        {
+          "zoneId": "jackson-swamp-wce",
+          "name": "Jackson Swamp WCE"
+        },
+        {
+          "zoneId": "john-j-kelly-wma",
+          "name": "John J. Kelly WMA"
+        },
+        {
+          "zoneId": "jug-end-state-reservation-and-wce",
+          "name": "Jug End State Reservation and WCE"
+        },
+        {
+          "zoneId": "jug-end-state-reservation-and-wma",
+          "name": "Jug End State Reservation and WMA"
+        },
+        {
+          "zoneId": "kampoosa-fen-wma",
+          "name": "Kampoosa Fen WMA"
+        },
+        {
+          "zoneId": "karner-brook-wce",
+          "name": "Karner Brook WCE"
+        },
+        {
+          "zoneId": "karner-brook-wma",
+          "name": "Karner Brook WMA"
+        },
+        {
+          "zoneId": "katama-plains-wma",
+          "name": "Katama Plains WMA"
+        },
+        {
+          "zoneId": "knightville-dam-wma",
+          "name": "Knightville Dam WMA"
+        },
+        {
+          "zoneId": "knightville-wce",
+          "name": "Knightville WCE"
+        },
+        {
+          "zoneId": "lackey-pond-wma",
+          "name": "Lackey Pond WMA"
+        },
+        {
+          "zoneId": "lake-nippenicket-wce",
+          "name": "Lake Nippenicket WCE"
+        },
+        {
+          "zoneId": "lake-rohunta-wce",
+          "name": "Lake Rohunta WCE"
+        },
+        {
+          "zoneId": "lake-warner-wma",
+          "name": "Lake Warner WMA"
+        },
+        {
+          "zoneId": "lawrence-brook-wce",
+          "name": "Lawrence Brook WCE"
+        },
+        {
+          "zoneId": "lawrence-brook-wma",
+          "name": "Lawrence Brook WMA"
+        },
+        {
+          "zoneId": "leadmine-mountain-wce",
+          "name": "Leadmine Mountain WCE"
+        },
+        {
+          "zoneId": "leadmine-wma",
+          "name": "Leadmine WMA"
+        },
+        {
+          "zoneId": "leyden-wma",
+          "name": "Leyden WMA"
+        },
+        {
+          "zoneId": "lilly-pond-wma",
+          "name": "Lilly Pond WMA"
+        },
+        {
+          "zoneId": "little-river-wma",
+          "name": "Little River WMA"
+        },
+        {
+          "zoneId": "little-tully-mountain-wce",
+          "name": "Little Tully Mountain WCE"
+        },
+        {
+          "zoneId": "long-mountain-wma",
+          "name": "Long Mountain WMA"
+        },
+        {
+          "zoneId": "long-pond-wce",
+          "name": "Long Pond WCE"
+        },
+        {
+          "zoneId": "long-pond-wma",
+          "name": "Long Pond WMA"
+        },
+        {
+          "zoneId": "ludlow-reservoir-wce",
+          "name": "Ludlow Reservoir WCE"
+        },
+        {
+          "zoneId": "maple-hill-wma",
+          "name": "Maple Hill WMA"
+        },
+        {
+          "zoneId": "maple-springs-wma",
+          "name": "Maple Springs WMA"
+        },
+        {
+          "zoneId": "marconi-wma",
+          "name": "Marconi WMA"
+        },
+        {
+          "zoneId": "martha-deering-wma",
+          "name": "Martha Deering WMA"
+        },
+        {
+          "zoneId": "martin-h-burns-wce",
+          "name": "Martin H. Burns WCE"
+        },
+        {
+          "zoneId": "martin-h-burns-wma",
+          "name": "Martin H. Burns WMA"
+        },
+        {
+          "zoneId": "mashpee-pine-barrens-wma",
+          "name": "Mashpee Pine Barrens WMA"
+        },
+        {
+          "zoneId": "mashpee-river-wma",
+          "name": "Mashpee River WMA"
+        },
+        {
+          "zoneId": "mattapoisett-river-wma",
+          "name": "Mattapoisett River WMA"
+        },
+        {
+          "zoneId": "maxwell-brook-wma",
+          "name": "Maxwell Brook WMA"
+        },
+        {
+          "zoneId": "mckinstry-brook-wce",
+          "name": "McKinstry Brook WCE"
+        },
+        {
+          "zoneId": "mckinstry-brook-wma",
+          "name": "McKinstry Brook WMA"
+        },
+        {
+          "zoneId": "meadow-brook-wce",
+          "name": "Meadow Brook WCE"
+        },
+        {
+          "zoneId": "meadow-brook-wma",
+          "name": "Meadow Brook WMA"
+        },
+        {
+          "zoneId": "meadow-pond-wce",
+          "name": "Meadow Pond WCE"
+        },
+        {
+          "zoneId": "meetinghouse-swamp-wma",
+          "name": "Meetinghouse Swamp WMA"
+        },
+        {
+          "zoneId": "merrill-pond-wma",
+          "name": "Merrill Pond WMA"
+        },
+        {
+          "zoneId": "miacomet-heath-wma",
+          "name": "Miacomet Heath WMA"
+        },
+        {
+          "zoneId": "mill-brook-bogs-wma",
+          "name": "Mill Brook Bogs WMA"
+        },
+        {
+          "zoneId": "millers-river-wce",
+          "name": "Millers River WCE"
+        },
+        {
+          "zoneId": "millers-river-wma",
+          "name": "Millers River WMA"
+        },
+        {
+          "zoneId": "mine-brook-wma",
+          "name": "Mine Brook WMA"
+        },
+        {
+          "zoneId": "misery-mountain-wma",
+          "name": "Misery Mountain WMA"
+        },
+        {
+          "zoneId": "montague-plains-wma",
+          "name": "Montague Plains WMA"
+        },
+        {
+          "zoneId": "montague-wma",
+          "name": "Montague WMA"
+        },
+        {
+          "zoneId": "moose-brook-wce",
+          "name": "Moose Brook WCE"
+        },
+        {
+          "zoneId": "moose-brook-wma",
+          "name": "Moose Brook WMA"
+        },
+        {
+          "zoneId": "moose-hill-wma",
+          "name": "Moose Hill WMA"
+        },
+        {
+          "zoneId": "mt-darby-wce",
+          "name": "Mt. Darby WCE"
+        },
+        {
+          "zoneId": "mt-esther-wma",
+          "name": "Mt. Esther WMA"
+        },
+        {
+          "zoneId": "mt-pisgah-wce",
+          "name": "Mt. Pisgah WCE"
+        },
+        {
+          "zoneId": "mt-pisgah-wma",
+          "name": "Mt. Pisgah WMA"
+        },
+        {
+          "zoneId": "mt-plantain-wce",
+          "name": "Mt. Plantain WCE"
+        },
+        {
+          "zoneId": "mt-toby-wma",
+          "name": "Mt. Toby WMA"
+        },
+        {
+          "zoneId": "mt-tom-wma",
+          "name": "Mt. Tom WMA"
+        },
+        {
+          "zoneId": "muddy-brook-wce",
+          "name": "Muddy Brook WCE"
+        },
+        {
+          "zoneId": "muddy-brook-wma",
+          "name": "Muddy Brook WMA"
+        },
+        {
+          "zoneId": "muddy-pond-wma",
+          "name": "Muddy Pond WMA"
+        },
+        {
+          "zoneId": "mulpus-brook-wce",
+          "name": "Mulpus Brook WCE"
+        },
+        {
+          "zoneId": "mulpus-brook-wma",
+          "name": "Mulpus Brook WMA"
+        },
+        {
+          "zoneId": "newton-reservoir-wce",
+          "name": "Newton Reservoir WCE"
+        },
+        {
+          "zoneId": "nineteenth-hill-wce",
+          "name": "Nineteenth Hill WCE"
+        },
+        {
+          "zoneId": "nineteenth-hill-wma",
+          "name": "Nineteenth Hill WMA"
+        },
+        {
+          "zoneId": "nissitissit-river-wce",
+          "name": "Nissitissit River WCE"
+        },
+        {
+          "zoneId": "nissitissit-river-wma",
+          "name": "Nissitissit River WMA"
+        },
+        {
+          "zoneId": "noquochoke-wma",
+          "name": "Noquochoke WMA"
+        },
+        {
+          "zoneId": "norcross-hill-wma",
+          "name": "Norcross Hill WMA"
+        },
+        {
+          "zoneId": "north-attleborough-wma",
+          "name": "North Attleborough WMA"
+        },
+        {
+          "zoneId": "north-egremont-wce",
+          "name": "North Egremont WCE"
+        },
+        {
+          "zoneId": "north-egremont-wma",
+          "name": "North Egremont WMA"
+        },
+        {
+          "zoneId": "north-river-west-branch-wce",
+          "name": "North River West Branch WCE"
+        },
+        {
+          "zoneId": "oak-hill-wma",
+          "name": "Oak Hill WMA"
+        },
+        {
+          "zoneId": "oakham-wma",
+          "name": "Oakham WMA"
+        },
+        {
+          "zoneId": "old-sandwich-game-farm-wma",
+          "name": "Old Sandwich Game Farm WMA"
+        },
+        {
+          "zoneId": "olivers-pond-wma",
+          "name": "Olivers Pond WMA"
+        },
+        {
+          "zoneId": "orange-wce",
+          "name": "Orange WCE"
+        },
+        {
+          "zoneId": "orange-wma",
+          "name": "Orange WMA"
+        },
+        {
+          "zoneId": "palmer-wma",
+          "name": "Palmer WMA"
+        },
+        {
+          "zoneId": "pantry-brook-wma",
+          "name": "Pantry Brook WMA"
+        },
+        {
+          "zoneId": "pauchaug-brook-wma",
+          "name": "Pauchaug Brook WMA"
+        },
+        {
+          "zoneId": "paul-c-jones-working-forest-wce",
+          "name": "Paul C. Jones Working Forest WCE"
+        },
+        {
+          "zoneId": "pepperell-springs-wce",
+          "name": "Pepperell Springs WCE"
+        },
+        {
+          "zoneId": "peru-wma",
+          "name": "Peru WMA"
+        },
+        {
+          "zoneId": "peterson-swamp-wma",
+          "name": "Peterson Swamp WMA"
+        },
+        {
+          "zoneId": "phillipston-wma",
+          "name": "Phillipston WMA"
+        },
+        {
+          "zoneId": "pickerel-cove-wce",
+          "name": "Pickerel Cove WCE"
+        },
+        {
+          "zoneId": "pickerel-cove-wma",
+          "name": "Pickerel Cove WMA"
+        },
+        {
+          "zoneId": "pilgrim-springs-wce",
+          "name": "Pilgrim Springs WCE"
+        },
+        {
+          "zoneId": "plymouth-grassy-pond-wma",
+          "name": "Plymouth Grassy Pond WMA"
+        },
+        {
+          "zoneId": "plymouth-pine-hill-wce",
+          "name": "Plymouth Pine Hill WCE"
+        },
+        {
+          "zoneId": "plymouth-town-forest-wce",
+          "name": "Plymouth Town Forest WCE"
+        },
+        {
+          "zoneId": "poland-brook-wma",
+          "name": "Poland Brook WMA"
+        },
+        {
+          "zoneId": "poor-meadow-brook-wce",
+          "name": "Poor Meadow Brook WCE"
+        },
+        {
+          "zoneId": "poor-meadow-brook-wma",
+          "name": "Poor Meadow Brook WMA"
+        },
+        {
+          "zoneId": "popple-camp-wma",
+          "name": "Popple Camp WMA"
+        },
+        {
+          "zoneId": "potter-hill-wce",
+          "name": "Potter Hill WCE"
+        },
+        {
+          "zoneId": "poutwater-pond-wma",
+          "name": "Poutwater Pond WMA"
+        },
+        {
+          "zoneId": "powell-brook-wma",
+          "name": "Powell Brook WMA"
+        },
+        {
+          "zoneId": "prince-river-wma",
+          "name": "Prince River WMA"
+        },
+        {
+          "zoneId": "provincetown-corridor-wma",
+          "name": "Provincetown Corridor WMA"
+        },
+        {
+          "zoneId": "puddingstone-wma",
+          "name": "Puddingstone WMA"
+        },
+        {
+          "zoneId": "purchade-brook-wma",
+          "name": "Purchade Brook WMA"
+        },
+        {
+          "zoneId": "quaboag-wma",
+          "name": "Quaboag WMA"
+        },
+        {
+          "zoneId": "quacumquasit-wma",
+          "name": "Quacumquasit WMA"
+        },
+        {
+          "zoneId": "quashnet-river-wce",
+          "name": "Quashnet River WCE"
+        },
+        {
+          "zoneId": "quashnet-river-wma",
+          "name": "Quashnet River WMA"
+        },
+        {
+          "zoneId": "quashnet-woods-state-res-and-wma",
+          "name": "Quashnet Woods State Res. & WMA"
+        },
+        {
+          "zoneId": "quisset-wce",
+          "name": "Quisset WCE"
+        },
+        {
+          "zoneId": "quisset-wma",
+          "name": "Quisset WMA"
+        },
+        {
+          "zoneId": "raccoon-hill-wma",
+          "name": "Raccoon Hill WMA"
+        },
+        {
+          "zoneId": "rainbow-beach-wma",
+          "name": "Rainbow Beach WMA"
+        },
+        {
+          "zoneId": "ram-hill-wma",
+          "name": "Ram Hill WMA"
+        },
+        {
+          "zoneId": "rattlesnake-mountain-wma",
+          "name": "Rattlesnake Mountain WMA"
+        },
+        {
+          "zoneId": "red-brook-wma",
+          "name": "Red Brook WMA"
+        },
+        {
+          "zoneId": "richardson-wma",
+          "name": "Richardson WMA"
+        },
+        {
+          "zoneId": "richmond-fen-wma",
+          "name": "Richmond Fen WMA"
+        },
+        {
+          "zoneId": "rockdale-highlands-wma",
+          "name": "Rockdale Highlands WMA"
+        },
+        {
+          "zoneId": "rockhouse-mountain-wce",
+          "name": "Rockhouse Mountain WCE"
+        },
+        {
+          "zoneId": "rocky-gutter-wma",
+          "name": "Rocky Gutter WMA"
+        },
+        {
+          "zoneId": "salisbury-salt-marsh-wce",
+          "name": "Salisbury Salt Marsh WCE"
+        },
+        {
+          "zoneId": "salisbury-salt-marsh-wma",
+          "name": "Salisbury Salt Marsh WMA"
+        },
+        {
+          "zoneId": "sandwich-hollows-wma",
+          "name": "Sandwich Hollows WMA"
+        },
+        {
+          "zoneId": "santuit-pond-wce",
+          "name": "Santuit Pond WCE"
+        },
+        {
+          "zoneId": "satans-kingdom-wce",
+          "name": "Satan's Kingdom WCE"
+        },
+        {
+          "zoneId": "satans-kingdom-wma",
+          "name": "Satan's Kingdom WMA"
+        },
+        {
+          "zoneId": "savage-hill-wce",
+          "name": "Savage Hill WCE"
+        },
+        {
+          "zoneId": "savage-hill-wma",
+          "name": "Savage Hill WMA"
+        },
+        {
+          "zoneId": "savoy-wma",
+          "name": "Savoy WMA"
+        },
+        {
+          "zoneId": "scout-pond-wce",
+          "name": "Scout Pond WCE"
+        },
+        {
+          "zoneId": "scripture-hill-wma",
+          "name": "Scripture Hill WMA"
+        },
+        {
+          "zoneId": "se-pine-barrens-wma",
+          "name": "SE Pine Barrens WMA"
+        },
+        {
+          "zoneId": "secret-lake-wce",
+          "name": "Secret Lake WCE"
+        },
+        {
+          "zoneId": "shaker-mill-brook-wma",
+          "name": "Shaker Mill Brook WMA"
+        },
+        {
+          "zoneId": "shales-brook-wce",
+          "name": "Shales Brook WCE"
+        },
+        {
+          "zoneId": "shales-brook-wma",
+          "name": "Shales Brook WMA"
+        },
+        {
+          "zoneId": "shattuck-brook-wma",
+          "name": "Shattuck Brook WMA"
+        },
+        {
+          "zoneId": "shaw-brook-wma",
+          "name": "Shaw Brook WMA"
+        },
+        {
+          "zoneId": "silver-brook-wce",
+          "name": "Silver Brook WCE"
+        },
+        {
+          "zoneId": "sippican-headwaters-wce",
+          "name": "Sippican Headwaters WCE"
+        },
+        {
+          "zoneId": "sippican-headwaters-wma",
+          "name": "Sippican Headwaters WMA"
+        },
+        {
+          "zoneId": "slater-woods-wce",
+          "name": "Slater Woods WCE"
+        },
+        {
+          "zoneId": "sly-pond-wma",
+          "name": "Sly Pond WMA"
+        },
+        {
+          "zoneId": "soda-creek-wce",
+          "name": "Soda Creek WCE"
+        },
+        {
+          "zoneId": "south-shore-marshes-wma",
+          "name": "South Shore Marshes WMA"
+        },
+        {
+          "zoneId": "south-triangle-pond-wce",
+          "name": "South Triangle Pond WCE"
+        },
+        {
+          "zoneId": "south-triangle-pond-wma",
+          "name": "South Triangle Pond WMA"
+        },
+        {
+          "zoneId": "southampton-wma",
+          "name": "Southampton WMA"
+        },
+        {
+          "zoneId": "southwick-wce",
+          "name": "Southwick WCE"
+        },
+        {
+          "zoneId": "southwick-wma",
+          "name": "Southwick WMA"
+        },
+        {
+          "zoneId": "spur-brook-wma",
+          "name": "Spur Brook WMA"
+        },
+        {
+          "zoneId": "squannacook-river-wce",
+          "name": "Squannacook River WCE"
+        },
+        {
+          "zoneId": "squannacook-river-wma",
+          "name": "Squannacook River WMA"
+        },
+        {
+          "zoneId": "stafford-hill-wma",
+          "name": "Stafford Hill WMA"
+        },
+        {
+          "zoneId": "stage-brook-wce",
+          "name": "Stage Brook WCE"
+        },
+        {
+          "zoneId": "stage-brook-wma",
+          "name": "Stage Brook WMA"
+        },
+        {
+          "zoneId": "steadman-pond-wce",
+          "name": "Steadman Pond WCE"
+        },
+        {
+          "zoneId": "stone-bridge-wma",
+          "name": "Stone Bridge WMA"
+        },
+        {
+          "zoneId": "stone-mountain-wma",
+          "name": "Stone Mountain WMA"
+        },
+        {
+          "zoneId": "stuart-pond-wce",
+          "name": "Stuart Pond WCE"
+        },
+        {
+          "zoneId": "stump-brook-reservoir-wce",
+          "name": "Stump Brook Reservoir WCE"
+        },
+        {
+          "zoneId": "sucker-brook-wce",
+          "name": "Sucker Brook WCE"
+        },
+        {
+          "zoneId": "sucker-brook-wma",
+          "name": "Sucker Brook WMA"
+        },
+        {
+          "zoneId": "sunderland-islands-wma",
+          "name": "Sunderland Islands WMA"
+        },
+        {
+          "zoneId": "surrenden-farm-west-wce",
+          "name": "Surrenden Farm West WCE"
+        },
+        {
+          "zoneId": "swift-river-wma",
+          "name": "Swift River WMA"
+        },
+        {
+          "zoneId": "taft-hill-wce",
+          "name": "Taft Hill WCE"
+        },
+        {
+          "zoneId": "taunton-river-wce",
+          "name": "Taunton River WCE"
+        },
+        {
+          "zoneId": "taunton-river-wma",
+          "name": "Taunton River WMA"
+        },
+        {
+          "zoneId": "tekoa-mountain-wma",
+          "name": "Tekoa Mountain WMA"
+        },
+        {
+          "zoneId": "tekoa-narrows-wce",
+          "name": "Tekoa Narrows WCE"
+        },
+        {
+          "zoneId": "templeton-brook-wma",
+          "name": "Templeton Brook WMA"
+        },
+        {
+          "zoneId": "thayer-pond-wma",
+          "name": "Thayer Pond WMA"
+        },
+        {
+          "zoneId": "thorpe-brook-wce",
+          "name": "Thorpe Brook WCE"
+        },
+        {
+          "zoneId": "three-mile-pond-wma",
+          "name": "Three Mile Pond WMA"
+        },
+        {
+          "zoneId": "throne-hill-wce",
+          "name": "Throne Hill WCE"
+        },
+        {
+          "zoneId": "tom-ball-mountain-wce",
+          "name": "Tom Ball Mountain WCE"
+        },
+        {
+          "zoneId": "tower-brook-wma",
+          "name": "Tower Brook WMA"
+        },
+        {
+          "zoneId": "townsend-hill-wma",
+          "name": "Townsend Hill WMA"
+        },
+        {
+          "zoneId": "tracy-pond-wma",
+          "name": "Tracy Pond WMA"
+        },
+        {
+          "zoneId": "trapfall-brook-wma",
+          "name": "Trapfall Brook WMA"
+        },
+        {
+          "zoneId": "triangle-pond-wma",
+          "name": "Triangle Pond WMA"
+        },
+        {
+          "zoneId": "tully-mountain-wce",
+          "name": "Tully Mountain WCE"
+        },
+        {
+          "zoneId": "tully-mountain-wma",
+          "name": "Tully Mountain WMA"
+        },
+        {
+          "zoneId": "umpachene-river-wce",
+          "name": "Umpachene River WCE"
+        },
+        {
+          "zoneId": "unkety-brook-wce",
+          "name": "Unkety Brook WCE"
+        },
+        {
+          "zoneId": "unkety-brook-wma",
+          "name": "Unkety Brook WMA"
+        },
+        {
+          "zoneId": "upper-parker-river-wma",
+          "name": "Upper Parker River WMA"
+        },
+        {
+          "zoneId": "upper-westfield-river-wma",
+          "name": "Upper Westfield River WMA"
+        },
+        {
+          "zoneId": "wales-wma",
+          "name": "Wales WMA"
+        },
+        {
+          "zoneId": "walnut-hill-wma",
+          "name": "Walnut Hill WMA"
+        },
+        {
+          "zoneId": "walter-cowls-jones-working-forest-wce",
+          "name": "Walter Cowls Jones Working Forest WCE"
+        },
+        {
+          "zoneId": "ware-river-wma",
+          "name": "Ware River WMA"
+        },
+        {
+          "zoneId": "warwick-wma",
+          "name": "Warwick WMA"
+        },
+        {
+          "zoneId": "wasque-point-wma",
+          "name": "Wasque Point WMA"
+        },
+        {
+          "zoneId": "watuppa-reservation-wce",
+          "name": "Watuppa Reservation WCE"
+        },
+        {
+          "zoneId": "wayne-f-maccallum-wma",
+          "name": "Wayne F. MacCallum WMA"
+        },
+        {
+          "zoneId": "wekepeke-wce",
+          "name": "Wekepeke WCE"
+        },
+        {
+          "zoneId": "wendell-wma",
+          "name": "Wendell WMA"
+        },
+        {
+          "zoneId": "west-hill-dam-wma",
+          "name": "West Hill Dam WMA"
+        },
+        {
+          "zoneId": "west-meadows-wma",
+          "name": "West Meadows WMA"
+        },
+        {
+          "zoneId": "westfield-brook-wma",
+          "name": "Westfield Brook WMA"
+        },
+        {
+          "zoneId": "westfield-watershed-wce",
+          "name": "Westfield Watershed WCE"
+        },
+        {
+          "zoneId": "westfield-wma",
+          "name": "Westfield WMA"
+        },
+        {
+          "zoneId": "weweantic-river-wce",
+          "name": "Weweantic River WCE"
+        },
+        {
+          "zoneId": "whately-wma",
+          "name": "Whately WMA"
+        },
+        {
+          "zoneId": "whitmanville-wce",
+          "name": "Whitmanville WCE"
+        },
+        {
+          "zoneId": "whittier-wma",
+          "name": "Whittier WMA"
+        },
+        {
+          "zoneId": "whortleberry-hill-wma",
+          "name": "Whortleberry Hill WMA"
+        },
+        {
+          "zoneId": "widow-whites-peak-wce",
+          "name": "Widow White's Peak WCE"
+        },
+        {
+          "zoneId": "william-forward-wce",
+          "name": "William Forward WCE"
+        },
+        {
+          "zoneId": "william-forward-wma",
+          "name": "William Forward WMA"
+        },
+        {
+          "zoneId": "williams-river-wma",
+          "name": "Williams River WMA"
+        },
+        {
+          "zoneId": "williamsburg-wma",
+          "name": "Williamsburg WMA"
+        },
+        {
+          "zoneId": "winchendon-springs-wma",
+          "name": "Winchendon Springs WMA"
+        },
+        {
+          "zoneId": "windsor-brook-wce",
+          "name": "Windsor Brook WCE"
+        },
+        {
+          "zoneId": "winimusset-wce",
+          "name": "Winimusset WCE"
+        },
+        {
+          "zoneId": "winimusset-wma",
+          "name": "Winimusset WMA"
+        },
+        {
+          "zoneId": "winnetuxet-river-wma",
+          "name": "Winnetuxet River WMA"
+        },
+        {
+          "zoneId": "wolf-swamp-wma",
+          "name": "Wolf Swamp WMA"
+        },
+        {
+          "zoneId": "wright-ponds-wce",
+          "name": "Wright Ponds WCE"
+        },
+        {
+          "zoneId": "zoar-wma",
+          "name": "Zoar WMA"
+        }
+      ]
+    },
+    {
+      "layer": "refuges",
+      "nameZh": "国家野生动物保护区的可狩猎单元（7 个保护区，38 个单元）",
+      "file": "refuges.geojson",
+      "source": {
+        "label": "U.S. Fish and Wildlife Service, \"FWS National Hunt Units 2026-2027\" (FWS_NWRS_HQ_PublicHuntUnits_view; hunt units in Massachusetts, field Huntable \"Yes\" / \"Special Regulations Apply\")",
+        "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"FWS National Hunt Units 2026-2027\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=efe1c85829524b8895412b7faf17e90e",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "assabet-river-nwr-north-unit-a",
+          "name": "Assabet River NWR – North Unit A"
+        },
+        {
+          "zoneId": "assabet-river-nwr-north-unit-b",
+          "name": "Assabet River NWR – North Unit B"
+        },
+        {
+          "zoneId": "assabet-river-nwr-south-unit",
+          "name": "Assabet River NWR – South Unit"
+        },
+        {
+          "zoneId": "assabet-river-nwr-unit-c",
+          "name": "Assabet River NWR – Unit C"
+        },
+        {
+          "zoneId": "great-meadows-nwr-bedford",
+          "name": "Great Meadows NWR – Bedford"
+        },
+        {
+          "zoneId": "great-meadows-nwr-carlisle",
+          "name": "Great Meadows NWR – Carlisle"
+        },
+        {
+          "zoneId": "great-meadows-nwr-concord-river-waterfowl",
+          "name": "Great Meadows NWR – Concord River Waterfowl"
+        },
+        {
+          "zoneId": "great-meadows-nwr-kinelly",
+          "name": "Great Meadows NWR – Kinelly"
+        },
+        {
+          "zoneId": "great-meadows-nwr-north-of-sherman-bridge-rd",
+          "name": "Great Meadows NWR – North of Sherman Bridge Rd."
+        },
+        {
+          "zoneId": "great-meadows-nwr-pelham-island",
+          "name": "Great Meadows NWR – Pelham Island"
+        },
+        {
+          "zoneId": "great-meadows-nwr-south-of-heard-pond",
+          "name": "Great Meadows NWR – South of Heard Pond"
+        },
+        {
+          "zoneId": "great-meadows-nwr-south-of-sr-225",
+          "name": "Great Meadows NWR – South of S.R. 225"
+        },
+        {
+          "zoneId": "great-meadows-nwr-stone-bridge",
+          "name": "Great Meadows NWR – Stone Bridge"
+        },
+        {
+          "zoneId": "great-meadows-nwr-sudbury-river-waterfowl",
+          "name": "Great Meadows NWR – Sudbury River Waterfowl"
+        },
+        {
+          "zoneId": "great-meadows-nwr-water-row",
+          "name": "Great Meadows NWR – Water Row"
+        },
+        {
+          "zoneId": "great-meadows-nwr-wolbach-strand",
+          "name": "Great Meadows NWR – Wolbach-Strand"
+        },
+        {
+          "zoneId": "mashpee-nwr",
+          "name": "Mashpee NWR"
+        },
+        {
+          "zoneId": "monomoy-nwr",
+          "name": "Monomoy NWR – Waterfowl Hunting Area"
+        },
+        {
+          "zoneId": "oxbow-nwr-hospital-rd-north",
+          "name": "Oxbow NWR – Hospital Rd. North"
+        },
+        {
+          "zoneId": "oxbow-nwr-hospital-rd-south",
+          "name": "Oxbow NWR – Hospital Rd. South"
+        },
+        {
+          "zoneId": "oxbow-nwr-north-unit",
+          "name": "Oxbow NWR – North Unit"
+        },
+        {
+          "zoneId": "oxbow-nwr-route-2-south",
+          "name": "Oxbow NWR – Route 2 South"
+        },
+        {
+          "zoneId": "oxbow-nwr-sheridan-rd",
+          "name": "Oxbow NWR – Sheridan Rd."
+        },
+        {
+          "zoneId": "oxbow-nwr-still-river-depot-area",
+          "name": "Oxbow NWR – Still River Depot Area"
+        },
+        {
+          "zoneId": "parker-river-nwr-hunting-area-a",
+          "name": "Parker River NWR – Hunting Area A"
+        },
+        {
+          "zoneId": "parker-river-nwr-hunting-area-b",
+          "name": "Parker River NWR – Hunting Area B"
+        },
+        {
+          "zoneId": "parker-river-nwr-hunting-area-c",
+          "name": "Parker River NWR – Hunting Area C"
+        },
+        {
+          "zoneId": "parker-river-nwr-hunting-area-d",
+          "name": "Parker River NWR – Hunting Area D"
+        },
+        {
+          "zoneId": "parker-river-nwr-plum-island",
+          "name": "Parker River NWR – Plum Island"
+        },
+        {
+          "zoneId": "silvio-o-conte-nwr-dead-branch",
+          "name": "Silvio O. Conte NWR – Dead Branch"
+        },
+        {
+          "zoneId": "silvio-o-conte-nwr-fort-river",
+          "name": "Silvio O. Conte NWR – Fort River"
+        },
+        {
+          "zoneId": "silvio-o-conte-nwr-hatfield",
+          "name": "Silvio O. Conte NWR – Hatfield"
+        },
+        {
+          "zoneId": "silvio-o-conte-nwr-honey-pot",
+          "name": "Silvio O. Conte NWR – Honey Pot"
+        },
+        {
+          "zoneId": "silvio-o-conte-nwr-mill-river",
+          "name": "Silvio O. Conte NWR – Mill River"
+        },
+        {
+          "zoneId": "silvio-o-conte-nwr-mt-toby",
+          "name": "Silvio O. Conte NWR – Mt. Toby"
+        },
+        {
+          "zoneId": "silvio-o-conte-nwr-mt-tom",
+          "name": "Silvio O. Conte NWR – Mt. Tom"
+        },
+        {
+          "zoneId": "silvio-o-conte-nwr-third-island",
+          "name": "Silvio O. Conte NWR – Third Island"
+        },
+        {
+          "zoneId": "silvio-o-conte-nwr-westfield-river",
+          "name": "Silvio O. Conte NWR – Westfield River"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "wmas",
+      "nameZh": "MassWildlifeLands 里不许打猎或不是 WMA / WCE 的地块（Devil’s Den WCE、野生动物保护区 Sanctuary、钓鱼和船只下水点 Access 等）",
+      "source": {
+        "label": "Massachusetts Department of Fish and Game (DFG) / MassWildlife, ArcGIS Online \"MassWildlifeLands\" (DFG land open to the public, dissolved on facility name; Wildlife Management Areas and Wildlife Conservation Easements, field F_TYPE \"WMA\" / \"WCE\"; source: MassGIS, Executive Office of Energy and Environmental Affairs)",
+        "url": "https://services1.arcgis.com/7iJyYTjCtKsZS1LR/arcgis/rest/services/MassWildlifeLands/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"MassWildlifeLands\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=88ec580de1f441f2a655559117d8d683",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "devils-den-wce",
+          "reason": "Devil’s Den WCE: the layer's Limitation field: \"Please note there is no hunting on the Devils Den WCE due to set-back regulations and an outdoor classroom that operates on-site.\""
+        },
+        {
+          "zoneId": "*",
+          "reason": "other MassWildlifeLands records: type Access (76 fishing / boating access sites), Sanctuary (17 wildlife sanctuaries; their Limitation: \"Fishing, hunting, and trapping are prohibited on Wildlife Sanctuaries.\"), Other (Ayer Game Farm and Mass Central Rail Trail), Forest (Townsend State Forest), Park (Governor Thomas Dudley Park: \"Please note there is no hunting in Governor Thomas Dudley Park.\"); and the Great Marsh North WCE record whose Limitation says \"Please note there is no hunting on this portion of the Great Marsh North WCE.\" (the other record of that WCE is drawn)"
+        }
+      ]
+    },
+    {
+      "layer": "waterfowl-zones",
+      "nameZh": "加拿大雁特别晚季区（Special Late Season Area），以及 Assonet 河和 Taunton 河高水位线向内陆 150 码的岸边窄条（属于 Coastal 区）",
+      "source": {
+        "label": "U.S. Fish and Wildlife Service, Migratory Game Bird Hunting Memorandum MGBHM-2026-01 (August 27, 2026), Hunting Area Descriptions, Atlantic Flyway, Massachusetts: Berkshire, Central and Coastal Zones",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "goose-special-late-season-area",
+          "reason": "the Canada goose \"Special Late Season Area: The Central Zone and that portion of the Coastal Zone (see duck zones) that lies north of the Cape Cod Canal, north to the New Hampshire State line.\" The text does not say whether the Coastal Zone's Buzzards Bay shore west of the canal (Bourne to Westport) is \"north of the Cape Cod Canal\", so no feature is drawn. Fallback: leave zoneIds off and quote the text"
+        },
+        {
+          "zoneId": "river-shore-strips",
+          "reason": "the \"lands 150 yards inland from the high-water mark\" of the Assonet River (upstream to the MA 24 bridge) and the Taunton River (upstream to the Center Street–Elm Street bridge), which the memo puts in the Coastal Zone: no source gives the high-water mark, so these strips are not drawn and lie inside `central` on the map. The river waters themselves are drawn in `coastal`. Fallback: quote the exception in the text of Central / Coastal Zone seasons"
+        }
+      ]
+    },
+    {
+      "layer": "state-forests",
+      "nameZh": "州保护和休闲局（DCR）的州立森林、公园和水源地（Quabbin、Ware River、Wachusett）",
+      "source": {
+        "label": "ArcGIS Online item \"Protected and Recreational Open Space (Feature Service)\" (metadata, licence and use terms)",
+        "url": "https://www.arcgis.com/home/item.html?id=1d0b7b69d7e74eae8ee1de75af2d99af",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "Department of Conservation and Recreation (DCR) state forests, parks and reservations, and the DCR watershed lands (Quabbin, Ware River, Wachusett, with their own hunting permits): not in this round's layer list; no source of their hunting rules was read"
+        }
+      ]
+    },
+    {
+      "layer": "national-forests",
+      "nameZh": "国家森林（马萨诸塞州没有）",
+      "source": {
+        "label": "U.S. Census Bureau, TIGER/Line 2025 counties (tl_2025_us_county; Massachusetts, STATEFP 25)",
+        "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUNTY/tl_2025_us_county.zip",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "Massachusetts has no national forest"
+        }
+      ]
+    },
+    {
+      "layer": "refuges",
+      "nameZh": "保护区里 USFWS 标为不开放狩猎的单元和站点",
+      "source": {
+        "label": "U.S. Fish and Wildlife Service, \"FWS National Hunt Units 2026-2027\" (FWS_NWRS_HQ_PublicHuntUnits_view; hunt units in Massachusetts, field Huntable \"Yes\" / \"Special Regulations Apply\")",
+        "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"FWS National Hunt Units 2026-2027\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=efe1c85829524b8895412b7faf17e90e",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "assabet-river-nwr-closed",
+          "reason": "Assabet River NWR \"Closed\" (4 acres): USFWS Huntable \"No\""
+        },
+        {
+          "zoneId": "assabet-river-nwr-safety-zone",
+          "reason": "Assabet River NWR \"Safety Zone\" (80 acres): USFWS Huntable \"No\""
+        },
+        {
+          "zoneId": "berkshire-national-fish-hatchery-station",
+          "reason": "Berkshire National Fish Hatchery \"Station\" (147 acres): USFWS Huntable \"No\""
+        },
+        {
+          "zoneId": "great-meadows-nwr-closed",
+          "reason": "Great Meadows NWR \"Closed\" (109 acres): USFWS Huntable \"No\""
+        },
+        {
+          "zoneId": "great-meadows-nwr-concord-impoundments",
+          "reason": "Great Meadows NWR \"Concord Impoundments\" (345 acres): USFWS Huntable \"No\""
+        },
+        {
+          "zoneId": "mashpee-nwr-closed",
+          "reason": "Mashpee NWR \"Closed\" (17 acres): USFWS Huntable \"No\""
+        },
+        {
+          "zoneId": "massasoit-nwr-station",
+          "reason": "Massasoit NWR \"Station\" (206 acres): USFWS Huntable \"No\""
+        },
+        {
+          "zoneId": "monomoy-nwr-no-hunting-area",
+          "reason": "Monomoy NWR \"No Hunting Area\" (4,725 acres): USFWS Huntable \"No\""
+        },
+        {
+          "zoneId": "nantucket-nwr-station",
+          "reason": "Nantucket NWR \"Station\" (21 acres): USFWS Huntable \"No\""
+        },
+        {
+          "zoneId": "nomans-land-island-nwr-station",
+          "reason": "Nomans Land Island NWR \"Station\" (618 acres): USFWS Huntable \"No\""
+        },
+        {
+          "zoneId": "north-attleboro-national-fish-hatchery-station",
+          "reason": "North Attleboro National Fish Hatchery \"Station\" (228 acres): USFWS Huntable \"No\""
+        },
+        {
+          "zoneId": "oxbow-nwr-closed",
+          "reason": "Oxbow NWR \"Closed\" (24 acres): USFWS Huntable \"No\""
+        },
+        {
+          "zoneId": "parker-river-nwr-closed",
+          "reason": "Parker River NWR \"Closed\" (125 acres): USFWS Huntable \"No\""
+        },
+        {
+          "zoneId": "richard-cronin-aquatic-resource-center-station",
+          "reason": "Richard Cronin Aquatic Resource Center \"Station\" (58 acres): USFWS Huntable \"No\""
+        },
+        {
+          "zoneId": "silvio-o-conte-nwr-fannie-stebbins",
+          "reason": "Silvio O. Conte NFWR \"Fannie Stebbins\" (130 acres): USFWS Huntable \"No\""
+        },
+        {
+          "zoneId": "silvio-o-conte-nwr-fort-river-safety-zone",
+          "reason": "Silvio O. Conte NFWR \"Fort River Safety Zone\" (75 acres): USFWS Huntable \"No\""
+        },
+        {
+          "zoneId": "silvio-o-conte-nwr-wissatinnewag",
+          "reason": "Silvio O. Conte NFWR \"Wissatinnewag\" (21 acres): USFWS Huntable \"No\""
+        },
+        {
+          "zoneId": "thacher-island-nwr-station",
+          "reason": "Thacher Island NWR \"Station\" (17 acres): USFWS Huntable \"No\""
+        }
+      ]
+    },
+    {
+      "layer": "towns",
+      "nameZh": "市镇（没有图层，用 WMZ 或县）",
+      "source": {
+        "label": "U.S. Census Bureau, TIGER/Line 2025 county subdivisions (tl_2025_25_cousub; the 351 cities and towns; not drawn)",
+        "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUSUB/tl_2025_25_cousub.zip",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "cities and towns (no layer; use `wmzs` or `counties`)"
+        }
+      ]
+    }
+  ]
+}
