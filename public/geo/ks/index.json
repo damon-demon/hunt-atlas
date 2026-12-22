@@ -1,0 +1,1409 @@
+{
+  "mapNoteZh": "堪萨斯州共 10 个地图层，没有从 PDF 地图或图片描图。边界数据来源：堪萨斯州野生动物和公园局（Kansas Department of Wildlife and Parks，KDWP）在堪萨斯州 ArcGIS Online 上发布、注明可自由使用的图层——鹿管理单元（Deer Management Unit 1—18，2026 年版；单元界线见 K.A.R. 115-4-6）、Unit 19 堪萨斯城城区单元、沙丘鹤分区（Central、West）和叉角羚单元（2、17、18 和弓猎单元）；美国鱼类及野生动物管理局（USFWS）2026—27 年候鸟狩猎备忘录（MGBHM-2026-01）里堪萨斯州野鸭分区的文字（High Plains、Low Plains Early、Low Plains Late、Low Plains Southeast），以及 K.A.R. 115-4-6b 马鹿管理单元的文字，都沿美国人口普查局 TIGER/Line 2025 的公路画出（KDWP 的沙丘鹤分区和 Unit 19 图层和鹿单元 5、6 之间的界线也按同样方法和 2026—27 年备忘录、现行条例的文字核对过，相差不到 0.1%）；美国地质调查局（USGS）PAD-US 4.1 的 Fort Riley、Fort Leavenworth、Smoky Hill 空军国民警卫队靶场（鹿的军事子单元 8a、10a、4a 和马鹿子单元 2a）、Cimarron 国家草原、陆军工程兵团和垦务局水库土地和州野生动物区；USFWS 2026—2027 年狩猎单元图层里 Flint Hills、Kirwin、Marais des Cygnes、Quivira 四个国家野生动物保护区的可打猎单元；TIGER/Line 2025 县界（105 个县）。KDWP 的网站（ksoutdoors.gov）不允许本站爬虫访问，没有使用。KDWP 的水禽分区、火鸡管理单元、马鹿单元、野生动物区和 Walk-In Hunting Access（WIHA）图层没有注明使用许可，所以没有用：火鸡管理单元和 WIHA 地块没有画；州野生动物区只画了 PAD-US 收录的部分（资料多来自 2002 年的 Kansas GAP 项目），很多水库周边的大型野生动物区不在其中，请以 KDWP 公布为准。没有画：沙丘鹤不开放的东部地区、草原松鸡分区、各保护区的禁猎单元、国家公园管理局土地、McConnell 空军基地、自然资源保护局保护地役权（私有地）。公共土地之间可能重叠；Unit 19 和军事子单元位于其他鹿管理单元之内，弓猎叉角羚单元与其他叉角羚单元重叠。各边界只供规划参考，现场以标示为准；USFWS 说明狩猎单元图层只供参考，不是法律测量。数据来源：Kansas Department of Wildlife and Parks（KDWP）、U.S. Census Bureau（KDWP 图层的许可要求注明：数据基于美国人口普查局 TIGER/Line）、USFWS、USGS PAD-US。为了加载快做了简化：只删减多余的点，相邻分区共用的边界简化后仍重合，边界一般偏离不到约 16 米；很小的地块会被省略。",
+  "center": [
+    38.5,
+    -98.35
+  ],
+  "zoom": 7,
+  "layers": [
+    {
+      "layer": "counties",
+      "nameZh": "县界（105 个县）",
+      "file": "counties.geojson",
+      "source": {
+        "label": "U.S. Census Bureau, TIGER/Line 2025 counties (tl_2025_us_county; Kansas, STATEFP 20)",
+        "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUNTY/tl_2025_us_county.zip",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "zones": [
+        {
+          "zoneId": "allen",
+          "name": "Allen County"
+        },
+        {
+          "zoneId": "anderson",
+          "name": "Anderson County"
+        },
+        {
+          "zoneId": "atchison",
+          "name": "Atchison County"
+        },
+        {
+          "zoneId": "barber",
+          "name": "Barber County"
+        },
+        {
+          "zoneId": "barton",
+          "name": "Barton County"
+        },
+        {
+          "zoneId": "bourbon",
+          "name": "Bourbon County"
+        },
+        {
+          "zoneId": "brown",
+          "name": "Brown County"
+        },
+        {
+          "zoneId": "butler",
+          "name": "Butler County"
+        },
+        {
+          "zoneId": "chase",
+          "name": "Chase County"
+        },
+        {
+          "zoneId": "chautauqua",
+          "name": "Chautauqua County"
+        },
+        {
+          "zoneId": "cherokee",
+          "name": "Cherokee County"
+        },
+        {
+          "zoneId": "cheyenne",
+          "name": "Cheyenne County"
+        },
+        {
+          "zoneId": "clark",
+          "name": "Clark County"
+        },
+        {
+          "zoneId": "clay",
+          "name": "Clay County"
+        },
+        {
+          "zoneId": "cloud",
+          "name": "Cloud County"
+        },
+        {
+          "zoneId": "coffey",
+          "name": "Coffey County"
+        },
+        {
+          "zoneId": "comanche",
+          "name": "Comanche County"
+        },
+        {
+          "zoneId": "cowley",
+          "name": "Cowley County"
+        },
+        {
+          "zoneId": "crawford",
+          "name": "Crawford County"
+        },
+        {
+          "zoneId": "decatur",
+          "name": "Decatur County"
+        },
+        {
+          "zoneId": "dickinson",
+          "name": "Dickinson County"
+        },
+        {
+          "zoneId": "doniphan",
+          "name": "Doniphan County"
+        },
+        {
+          "zoneId": "douglas",
+          "name": "Douglas County"
+        },
+        {
+          "zoneId": "edwards",
+          "name": "Edwards County"
+        },
+        {
+          "zoneId": "elk",
+          "name": "Elk County"
+        },
+        {
+          "zoneId": "ellis",
+          "name": "Ellis County"
+        },
+        {
+          "zoneId": "ellsworth",
+          "name": "Ellsworth County"
+        },
+        {
+          "zoneId": "finney",
+          "name": "Finney County"
+        },
+        {
+          "zoneId": "ford",
+          "name": "Ford County"
+        },
+        {
+          "zoneId": "franklin",
+          "name": "Franklin County"
+        },
+        {
+          "zoneId": "geary",
+          "name": "Geary County"
+        },
+        {
+          "zoneId": "gove",
+          "name": "Gove County"
+        },
+        {
+          "zoneId": "graham",
+          "name": "Graham County"
+        },
+        {
+          "zoneId": "grant",
+          "name": "Grant County"
+        },
+        {
+          "zoneId": "gray",
+          "name": "Gray County"
+        },
+        {
+          "zoneId": "greeley",
+          "name": "Greeley County"
+        },
+        {
+          "zoneId": "greenwood",
+          "name": "Greenwood County"
+        },
+        {
+          "zoneId": "hamilton",
+          "name": "Hamilton County"
+        },
+        {
+          "zoneId": "harper",
+          "name": "Harper County"
+        },
+        {
+          "zoneId": "harvey",
+          "name": "Harvey County"
+        },
+        {
+          "zoneId": "haskell",
+          "name": "Haskell County"
+        },
+        {
+          "zoneId": "hodgeman",
+          "name": "Hodgeman County"
+        },
+        {
+          "zoneId": "jackson",
+          "name": "Jackson County"
+        },
+        {
+          "zoneId": "jefferson",
+          "name": "Jefferson County"
+        },
+        {
+          "zoneId": "jewell",
+          "name": "Jewell County"
+        },
+        {
+          "zoneId": "johnson",
+          "name": "Johnson County"
+        },
+        {
+          "zoneId": "kearny",
+          "name": "Kearny County"
+        },
+        {
+          "zoneId": "kingman",
+          "name": "Kingman County"
+        },
+        {
+          "zoneId": "kiowa",
+          "name": "Kiowa County"
+        },
+        {
+          "zoneId": "labette",
+          "name": "Labette County"
+        },
+        {
+          "zoneId": "lane",
+          "name": "Lane County"
+        },
+        {
+          "zoneId": "leavenworth",
+          "name": "Leavenworth County"
+        },
+        {
+          "zoneId": "lincoln",
+          "name": "Lincoln County"
+        },
+        {
+          "zoneId": "linn",
+          "name": "Linn County"
+        },
+        {
+          "zoneId": "logan",
+          "name": "Logan County"
+        },
+        {
+          "zoneId": "lyon",
+          "name": "Lyon County"
+        },
+        {
+          "zoneId": "mcpherson",
+          "name": "McPherson County"
+        },
+        {
+          "zoneId": "marion",
+          "name": "Marion County"
+        },
+        {
+          "zoneId": "marshall",
+          "name": "Marshall County"
+        },
+        {
+          "zoneId": "meade",
+          "name": "Meade County"
+        },
+        {
+          "zoneId": "miami",
+          "name": "Miami County"
+        },
+        {
+          "zoneId": "mitchell",
+          "name": "Mitchell County"
+        },
+        {
+          "zoneId": "montgomery",
+          "name": "Montgomery County"
+        },
+        {
+          "zoneId": "morris",
+          "name": "Morris County"
+        },
+        {
+          "zoneId": "morton",
+          "name": "Morton County"
+        },
+        {
+          "zoneId": "nemaha",
+          "name": "Nemaha County"
+        },
+        {
+          "zoneId": "neosho",
+          "name": "Neosho County"
+        },
+        {
+          "zoneId": "ness",
+          "name": "Ness County"
+        },
+        {
+          "zoneId": "norton",
+          "name": "Norton County"
+        },
+        {
+          "zoneId": "osage",
+          "name": "Osage County"
+        },
+        {
+          "zoneId": "osborne",
+          "name": "Osborne County"
+        },
+        {
+          "zoneId": "ottawa",
+          "name": "Ottawa County"
+        },
+        {
+          "zoneId": "pawnee",
+          "name": "Pawnee County"
+        },
+        {
+          "zoneId": "phillips",
+          "name": "Phillips County"
+        },
+        {
+          "zoneId": "pottawatomie",
+          "name": "Pottawatomie County"
+        },
+        {
+          "zoneId": "pratt",
+          "name": "Pratt County"
+        },
+        {
+          "zoneId": "rawlins",
+          "name": "Rawlins County"
+        },
+        {
+          "zoneId": "reno",
+          "name": "Reno County"
+        },
+        {
+          "zoneId": "republic",
+          "name": "Republic County"
+        },
+        {
+          "zoneId": "rice",
+          "name": "Rice County"
+        },
+        {
+          "zoneId": "riley",
+          "name": "Riley County"
+        },
+        {
+          "zoneId": "rooks",
+          "name": "Rooks County"
+        },
+        {
+          "zoneId": "rush",
+          "name": "Rush County"
+        },
+        {
+          "zoneId": "russell",
+          "name": "Russell County"
+        },
+        {
+          "zoneId": "saline",
+          "name": "Saline County"
+        },
+        {
+          "zoneId": "scott",
+          "name": "Scott County"
+        },
+        {
+          "zoneId": "sedgwick",
+          "name": "Sedgwick County"
+        },
+        {
+          "zoneId": "seward",
+          "name": "Seward County"
+        },
+        {
+          "zoneId": "shawnee",
+          "name": "Shawnee County"
+        },
+        {
+          "zoneId": "sheridan",
+          "name": "Sheridan County"
+        },
+        {
+          "zoneId": "sherman",
+          "name": "Sherman County"
+        },
+        {
+          "zoneId": "smith",
+          "name": "Smith County"
+        },
+        {
+          "zoneId": "stafford",
+          "name": "Stafford County"
+        },
+        {
+          "zoneId": "stanton",
+          "name": "Stanton County"
+        },
+        {
+          "zoneId": "stevens",
+          "name": "Stevens County"
+        },
+        {
+          "zoneId": "sumner",
+          "name": "Sumner County"
+        },
+        {
+          "zoneId": "thomas",
+          "name": "Thomas County"
+        },
+        {
+          "zoneId": "trego",
+          "name": "Trego County"
+        },
+        {
+          "zoneId": "wabaunsee",
+          "name": "Wabaunsee County"
+        },
+        {
+          "zoneId": "wallace",
+          "name": "Wallace County"
+        },
+        {
+          "zoneId": "washington",
+          "name": "Washington County"
+        },
+        {
+          "zoneId": "wichita",
+          "name": "Wichita County"
+        },
+        {
+          "zoneId": "wilson",
+          "name": "Wilson County"
+        },
+        {
+          "zoneId": "woodson",
+          "name": "Woodson County"
+        },
+        {
+          "zoneId": "wyandotte",
+          "name": "Wyandotte County"
+        }
+      ]
+    },
+    {
+      "layer": "deer-units",
+      "nameZh": "鹿管理单元（Deer Management Unit 1—18，K.A.R. 115-4-6；鹿许可和季节按单元）",
+      "file": "deer-units.geojson",
+      "source": {
+        "label": "Kansas Department of Wildlife and Parks (KDWP), ArcGIS Online \"Kansas Deer Management Units\" (State of Kansas organisation; units 1-18, field DMU; data edited 2026-04-10; licence: free to use with acknowledgement of the U.S. Census Bureau as the source)",
+        "url": "https://services1.arcgis.com/q2CglofYX6ACNEeu/arcgis/rest/services/Kansas_Deer_Management_Units/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"Kansas Deer Management Units\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=e31157c99ff647858d1a21da681035ec",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Kan. Admin. Regs. § 115-4-6, Deer; management units (units 1-19, subunits 4a, 8a, 10a; effective 7/29/2022; Cornell LII copy)",
+          "url": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-4-6",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Unit 1 – High Plains"
+        },
+        {
+          "zoneId": "2",
+          "name": "Unit 2 – Smoky Hill"
+        },
+        {
+          "zoneId": "3",
+          "name": "Unit 3 – Kirwin-Webster"
+        },
+        {
+          "zoneId": "4",
+          "name": "Unit 4 – Kanopolis"
+        },
+        {
+          "zoneId": "5",
+          "name": "Unit 5 – Pawnee"
+        },
+        {
+          "zoneId": "6",
+          "name": "Unit 6 – Middle Arkansas"
+        },
+        {
+          "zoneId": "7",
+          "name": "Unit 7 – Solomon"
+        },
+        {
+          "zoneId": "8",
+          "name": "Unit 8 – Republican"
+        },
+        {
+          "zoneId": "9",
+          "name": "Unit 9 – Tuttle Creek"
+        },
+        {
+          "zoneId": "10",
+          "name": "Unit 10 – Kaw"
+        },
+        {
+          "zoneId": "11",
+          "name": "Unit 11 – Osage Prairie"
+        },
+        {
+          "zoneId": "12",
+          "name": "Unit 12 – Chautauqua Hills"
+        },
+        {
+          "zoneId": "13",
+          "name": "Unit 13 – Lower Arkansas"
+        },
+        {
+          "zoneId": "14",
+          "name": "Unit 14 – Flint Hills"
+        },
+        {
+          "zoneId": "15",
+          "name": "Unit 15 – Ninnescah"
+        },
+        {
+          "zoneId": "16",
+          "name": "Unit 16 – Red Hills"
+        },
+        {
+          "zoneId": "17",
+          "name": "Unit 17 – West Arkansas"
+        },
+        {
+          "zoneId": "18",
+          "name": "Unit 18 – Cimarron"
+        }
+      ]
+    },
+    {
+      "layer": "deer-special-units",
+      "nameZh": "鹿的城市单元和军事子单元（Unit 19 堪萨斯城城区，Subunit 4a Smoky Hill、8a Fort Riley、10a Fort Leavenworth；都位于其他鹿管理单元之内）",
+      "file": "deer-special-units.geojson",
+      "source": {
+        "label": "Kansas Department of Wildlife and Parks (KDWP), ArcGIS Online \"DMU 19 Urban\" (\"Kansas Deer Management Unit 19 - Urban\"; licence: free to use with acknowledgement of the U.S. Census Bureau as the source)",
+        "url": "https://services1.arcgis.com/q2CglofYX6ACNEeu/arcgis/rest/services/DMU_19_Urban/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"DMU 19 Urban\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=8f5aea6c60d04b7380cb709cd6fa551d",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "USGS, Protected Areas Database of the United States (PAD-US) 4.1, \"PAD-US Manager Name\" (Kansas records)",
+          "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Kan. Admin. Regs. § 115-4-6, Deer; management units (units 1-19, subunits 4a, 8a, 10a; effective 7/29/2022; Cornell LII copy)",
+          "url": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-4-6",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Kan. Admin. Regs. § 115-25-9a, Deer; open season, bag limit, and permits; additional considerations; military subunits (Cornell LII copy)",
+          "url": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-25-9a",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "19",
+          "name": "Unit 19 – Kansas City urban"
+        },
+        {
+          "zoneId": "4a",
+          "name": "Subunit 4a – Smoky Hill Air National Guard Range (unit 4)"
+        },
+        {
+          "zoneId": "8a",
+          "name": "Subunit 8a – Fort Riley (unit 8)"
+        },
+        {
+          "zoneId": "10a",
+          "name": "Subunit 10a – Fort Leavenworth urban (unit 10)"
+        }
+      ]
+    },
+    {
+      "layer": "waterfowl-zones",
+      "nameZh": "野鸭分区（Duck Zones：High Plains、Low Plains Early、Low Plains Late、Low Plains Southeast；按 USFWS 2026—27 年狩猎区文字沿公路画）",
+      "file": "waterfowl-zones.geojson",
+      "source": {
+        "label": "U.S. Fish and Wildlife Service, Migratory Game Bird Hunting Memorandum MGBHM-2026-01 (August 27, 2026), Hunting Area Descriptions, Ducks (Including Mergansers) and Coots, Central Flyway, Kansas (High Plains, Low Plains Early, Low Plains Late and Low Plains Southeast Zones)",
+        "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 edges, faces and feature names of the Kansas counties crossed by the zone lines (tl_2025_20<county>_edges / _faces / _featnames)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/EDGES/",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 county subdivisions, Kansas (tl_2025_20_cousub; whole counties with the same topology as the edges)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUSUB/tl_2025_20_cousub.zip",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "high-plains",
+          "name": "High Plains Zone"
+        },
+        {
+          "zoneId": "low-plains-early",
+          "name": "Low Plains Early Zone"
+        },
+        {
+          "zoneId": "low-plains-late",
+          "name": "Low Plains Late Zone"
+        },
+        {
+          "zoneId": "low-plains-southeast",
+          "name": "Low Plains Southeast Zone"
+        }
+      ]
+    },
+    {
+      "layer": "crane-zones",
+      "nameZh": "沙丘鹤分区（Sandhill Crane Zones：Central、West；州东部不开放）",
+      "file": "crane-zones.geojson",
+      "source": {
+        "label": "Kansas Department of Wildlife and Parks (KDWP), ArcGIS Online \"Sandhill Crane Zones\" (field zone: Central, West, \"Closed to Hunting\"; licence: free to use with acknowledgement of the U.S. Census Bureau as the source)",
+        "url": "https://services1.arcgis.com/q2CglofYX6ACNEeu/arcgis/rest/services/Sandhill_Crane_Zones/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"Sandhill Crane Zones\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=8f1e417d9f584417910918781d6fc65b",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "U.S. Fish and Wildlife Service, Migratory Game Bird Hunting Memorandum MGBHM-2026-01 (August 27, 2026), Hunting Area Descriptions, Sandhill Cranes, Central Flyway, Kansas (Central Zone, West Zone)",
+          "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "central",
+          "name": "Sandhill Crane Central Zone"
+        },
+        {
+          "zoneId": "west",
+          "name": "Sandhill Crane West Zone"
+        }
+      ]
+    },
+    {
+      "layer": "pronghorn-units",
+      "nameZh": "叉角羚单元（Pronghorn Units 2、17、18 和弓猎单元 Archery Unit；弓猎单元与其他单元重叠）",
+      "file": "pronghorn-units.geojson",
+      "source": {
+        "label": "Kansas Department of Wildlife and Parks (KDWP), ArcGIS Online \"Pronghorn_Rifle_Units_shp\" (\"Pronghorn rifle units as designated by KDWPT\": units 2, 17, 18; licence: free to use with acknowledgement of the U.S. Census Bureau as the source)",
+        "url": "https://services1.arcgis.com/q2CglofYX6ACNEeu/arcgis/rest/services/Pronghorn_Rifle_Units_shp/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"Pronghorn_Rifle_Units_shp\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=e49ccc227fe1444f914552973896428c",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Kansas Department of Wildlife and Parks (KDWP), ArcGIS Online \"Pronghorn_Archery_Unit\" (\"Pronghorn Archery Unit as designated by KDWPT\"; licence: free to use with acknowledgement of the U.S. Census Bureau as the source)",
+          "url": "https://services1.arcgis.com/q2CglofYX6ACNEeu/arcgis/rest/services/Pronghorn_Archery_Unit/FeatureServer/0",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "ArcGIS Online item \"Pronghorn_Archery_Unit\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=2fa64342a8ef4524ae4c6a6888edfa08",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "2",
+          "name": "Pronghorn Unit 2 (firearm / muzzleloader)"
+        },
+        {
+          "zoneId": "17",
+          "name": "Pronghorn Unit 17 (firearm / muzzleloader)"
+        },
+        {
+          "zoneId": "18",
+          "name": "Pronghorn Unit 18 (firearm / muzzleloader)"
+        },
+        {
+          "zoneId": "archery",
+          "name": "Pronghorn Archery Unit"
+        }
+      ]
+    },
+    {
+      "layer": "elk-units",
+      "nameZh": "马鹿管理单元（Elk Units 1、2、2a Fort Riley、3，K.A.R. 115-4-6b；按条例文字沿公路画）",
+      "file": "elk-units.geojson",
+      "source": {
+        "label": "Kan. Admin. Regs. § 115-4-6b, Elk; management units (units 1, 2, 2a, 3; effective 7/20/2018; Cornell LII copy)",
+        "url": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-4-6b",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 edges, faces and feature names of the Kansas counties crossed by the zone lines (tl_2025_20<county>_edges / _faces / _featnames)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/EDGES/",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "U.S. Census Bureau, TIGER/Line 2025 county subdivisions, Kansas (tl_2025_20_cousub; whole counties with the same topology as the edges)",
+          "url": "https://www2.census.gov/geo/tiger/TIGER2025/COUSUB/tl_2025_20_cousub.zip",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "USGS, Protected Areas Database of the United States (PAD-US) 4.1, \"PAD-US Manager Name\" (Kansas records)",
+          "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+          "accessed": "2026-12-21"
+        },
+        {
+          "label": "Kan. Admin. Regs. § 115-25-8, Elk; open season, bag limit, and permits (Cornell LII copy)",
+          "url": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-25-8",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "1",
+          "name": "Elk Unit 1 – Cimarron"
+        },
+        {
+          "zoneId": "2",
+          "name": "Elk Unit 2 – Republican-Tuttle (without Fort Riley)"
+        },
+        {
+          "zoneId": "2a",
+          "name": "Elk Subunit 2a – Fort Riley"
+        },
+        {
+          "zoneId": "3",
+          "name": "Elk Unit 3 – Kansas (rest of the state)"
+        }
+      ]
+    },
+    {
+      "layer": "refuges",
+      "nameZh": "国家野生动物保护区（Flint Hills、Kirwin、Marais des Cygnes、Quivira 四个 NWR 的可狩猎单元）",
+      "file": "refuges.geojson",
+      "source": {
+        "label": "U.S. Fish and Wildlife Service, \"FWS National Hunt Units 2026-2027\" (FWS_NWRS_HQ_PublicHuntUnits_view; Kansas hunt units of Flint Hills, Kirwin, Marais des Cygnes and Quivira NWRs, field Huntable)",
+        "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"FWS National Hunt Units 2026-2027\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=efe1c85829524b8895412b7faf17e90e",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "flint-hills-nwr-south-neosho",
+          "name": "Flint Hills NWR – South Neosho unit"
+        },
+        {
+          "zoneId": "flint-hills-nwr-north-19th",
+          "name": "Flint Hills NWR – North 19th unit"
+        },
+        {
+          "zoneId": "kirwin-nwr-bow-creek",
+          "name": "Kirwin NWR – Bow Creek unit"
+        },
+        {
+          "zoneId": "kirwin-nwr-solomon-river",
+          "name": "Kirwin NWR – Solomon River unit"
+        },
+        {
+          "zoneId": "kirwin-nwr-uplands",
+          "name": "Kirwin NWR – Uplands unit"
+        },
+        {
+          "zoneId": "marais-des-cygnes-nwr",
+          "name": "Marais des Cygnes NWR (hunt area)"
+        },
+        {
+          "zoneId": "quivira-nwr",
+          "name": "Quivira NWR (hunt area)"
+        }
+      ]
+    },
+    {
+      "layer": "federal-lands",
+      "nameZh": "其他联邦土地（Cimarron 国家草原、Fort Riley 等军事保留地、陆军工程兵团和垦务局水库土地）",
+      "file": "federal-lands.geojson",
+      "source": {
+        "label": "USGS, Protected Areas Database of the United States (PAD-US) 4.1, \"PAD-US Manager Name\" (Kansas records)",
+        "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"PAD-US Manager Name\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=d1c464bac63d44bc88a4a059dc69d259",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "cimarron-national-grassland",
+          "name": "Cimarron National Grassland (U.S. Forest Service)"
+        },
+        {
+          "zoneId": "fort-riley",
+          "name": "Fort Riley (military reservation)"
+        },
+        {
+          "zoneId": "fort-leavenworth",
+          "name": "Fort Leavenworth (military reservation)"
+        },
+        {
+          "zoneId": "smoky-hill-air-national-guard-range",
+          "name": "Smoky Hill Air National Guard Range"
+        },
+        {
+          "zoneId": "clinton-lake",
+          "name": "Clinton Lake (U.S. Army Corps of Engineers project land)"
+        },
+        {
+          "zoneId": "council-grove-lake",
+          "name": "Council Grove Lake (U.S. Army Corps of Engineers project land)"
+        },
+        {
+          "zoneId": "el-dorado-lake",
+          "name": "El Dorado Lake (U.S. Army Corps of Engineers project land)"
+        },
+        {
+          "zoneId": "elk-city-lake",
+          "name": "Elk City Lake (U.S. Army Corps of Engineers project land)"
+        },
+        {
+          "zoneId": "fall-river-lake",
+          "name": "Fall River Lake (U.S. Army Corps of Engineers project land)"
+        },
+        {
+          "zoneId": "hillsdale-lake",
+          "name": "Hillsdale Lake (U.S. Army Corps of Engineers project land)"
+        },
+        {
+          "zoneId": "john-redmond-reservoir",
+          "name": "John Redmond Reservoir (U.S. Army Corps of Engineers project land)"
+        },
+        {
+          "zoneId": "kanopolis-lake",
+          "name": "Kanopolis Lake (U.S. Army Corps of Engineers project land)"
+        },
+        {
+          "zoneId": "marion-lake",
+          "name": "Marion Lake (U.S. Army Corps of Engineers project land)"
+        },
+        {
+          "zoneId": "melvern-lake",
+          "name": "Melvern Lake (U.S. Army Corps of Engineers project land)"
+        },
+        {
+          "zoneId": "milford-lake",
+          "name": "Milford Lake (U.S. Army Corps of Engineers project land)"
+        },
+        {
+          "zoneId": "perry-lake",
+          "name": "Perry Lake (U.S. Army Corps of Engineers project land)"
+        },
+        {
+          "zoneId": "pomona-lake",
+          "name": "Pomona Lake (U.S. Army Corps of Engineers project land)"
+        },
+        {
+          "zoneId": "toronto-lake",
+          "name": "Toronto Lake (U.S. Army Corps of Engineers project land)"
+        },
+        {
+          "zoneId": "tuttle-creek-lake",
+          "name": "Tuttle Creek Lake (U.S. Army Corps of Engineers project land)"
+        },
+        {
+          "zoneId": "wilson-lake",
+          "name": "Wilson Lake (U.S. Army Corps of Engineers project land)"
+        },
+        {
+          "zoneId": "cedar-bluff-reservoir",
+          "name": "Cedar Bluff Reservoir (Bureau of Reclamation land)"
+        },
+        {
+          "zoneId": "cheney-wildlife-area",
+          "name": "Cheney Wildlife Area (Bureau of Reclamation land)"
+        },
+        {
+          "zoneId": "glen-elder-reservoir",
+          "name": "Glen Elder Reservoir (Bureau of Reclamation land)"
+        },
+        {
+          "zoneId": "keith-sebelius-reservoir",
+          "name": "Keith Sebelius Reservoir (Bureau of Reclamation land)"
+        },
+        {
+          "zoneId": "kirwin-reservoir",
+          "name": "Kirwin Reservoir (Bureau of Reclamation land)"
+        },
+        {
+          "zoneId": "lovewell-reservoir",
+          "name": "Lovewell Reservoir (Bureau of Reclamation land)"
+        }
+      ]
+    },
+    {
+      "layer": "wildlife-areas",
+      "nameZh": "州野生动物区（PAD-US 收录的 KDWP 野生动物区、州钓鱼湖和野生动物区；不完整）",
+      "file": "wildlife-areas.geojson",
+      "source": {
+        "label": "USGS, Protected Areas Database of the United States (PAD-US) 4.1, \"PAD-US Manager Name\" (Kansas records)",
+        "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "ArcGIS Online item \"PAD-US Manager Name\" (metadata, licence and use terms)",
+          "url": "https://www.arcgis.com/home/item.html?id=d1c464bac63d44bc88a4a059dc69d259",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "zones": [
+        {
+          "zoneId": "atchison-state-fishing-lake-and-wildlife-area",
+          "name": "Atchison State Fishing Lake and Wildlife Area"
+        },
+        {
+          "zoneId": "barber-state-fishing-lake-and-wildlife-area",
+          "name": "Barber State Fishing Lake and Wildlife Area"
+        },
+        {
+          "zoneId": "berentz-dick-wildlife-area",
+          "name": "Berentz-Dick Wildlife Area"
+        },
+        {
+          "zoneId": "big-hill-wildlife-area",
+          "name": "Big Hill Wildlife Area"
+        },
+        {
+          "zoneId": "binger-wildlife-area",
+          "name": "Binger Wildlife Area"
+        },
+        {
+          "zoneId": "bolton-wildlife-area",
+          "name": "Bolton Wildlife Area"
+        },
+        {
+          "zoneId": "bourbon-wildlife-area",
+          "name": "Bourbon Wildlife Area"
+        },
+        {
+          "zoneId": "brown-state-fishing-lake-and-wildlife-area",
+          "name": "Brown State Fishing Lake and Wildlife Area"
+        },
+        {
+          "zoneId": "butler-state-fishing-lake",
+          "name": "Butler State Fishing Lake"
+        },
+        {
+          "zoneId": "byron-walker-wildlife-area",
+          "name": "Byron Walker Wildlife Area"
+        },
+        {
+          "zoneId": "cedar-bluff-wildlife-area",
+          "name": "Cedar Bluff Wildlife Area"
+        },
+        {
+          "zoneId": "chase-state-fishing-lake-and-wildlife-area",
+          "name": "Chase State Fishing Lake and Wildlife Area"
+        },
+        {
+          "zoneId": "cheyenne-bottoms-wildlife-area",
+          "name": "Cheyenne Bottoms Wildlife Area"
+        },
+        {
+          "zoneId": "clark-wildlife-area",
+          "name": "Clark Wildlife Area"
+        },
+        {
+          "zoneId": "clinton-wildlife-area",
+          "name": "Clinton Wildlife Area"
+        },
+        {
+          "zoneId": "concannon-state-fishing-lake-and-wildlife-area",
+          "name": "Concannon State Fishing Lake and Wildlife Area"
+        },
+        {
+          "zoneId": "cottonwood-flats-wildlife-area",
+          "name": "Cottonwood Flats Wildlife Area"
+        },
+        {
+          "zoneId": "cowley-state-fishing-lake-and-wildlife-area",
+          "name": "Cowley State Fishing Lake and Wildlife Area"
+        },
+        {
+          "zoneId": "douglas-state-fishing-lake-and-wildlife-area",
+          "name": "Douglas State Fishing Lake and Wildlife Area"
+        },
+        {
+          "zoneId": "dove-flats-wildlife-area",
+          "name": "Dove Flats Wildlife Area"
+        },
+        {
+          "zoneId": "duck-creek-wildlife-area",
+          "name": "Duck Creek Wildlife Area"
+        },
+        {
+          "zoneId": "ferris-demonstration-wildlife-area",
+          "name": "Ferris Demonstration Wildlife Area"
+        },
+        {
+          "zoneId": "finney-state-fishing-lake-and-wildlife-area",
+          "name": "Finney State Fishing Lake and Wildlife Area"
+        },
+        {
+          "zoneId": "francis-wachs-wildlife-area",
+          "name": "Francis Wachs Wildlife Area"
+        },
+        {
+          "zoneId": "garton-wildlife-area",
+          "name": "Garton Wildlife Area"
+        },
+        {
+          "zoneId": "geary-state-fishing-lake-and-wildlife-area",
+          "name": "Geary State Fishing Lake and Wildlife Area"
+        },
+        {
+          "zoneId": "glen-elder-wildlife-area",
+          "name": "Glen Elder Wildlife Area"
+        },
+        {
+          "zoneId": "goodman-state-lake-and-wildlife-area",
+          "name": "Goodman State Lake and Wildlife Area"
+        },
+        {
+          "zoneId": "greeley-wildlife-area",
+          "name": "Greeley Wildlife Area"
+        },
+        {
+          "zoneId": "green-wildlife-area",
+          "name": "Green Wildlife Area"
+        },
+        {
+          "zoneId": "hain-state-fishing-lake-and-wildlife-area",
+          "name": "Hain State Fishing Lake and Wildlife Area"
+        },
+        {
+          "zoneId": "hamilton-state-fishing-lake-and-wildlife-area",
+          "name": "Hamilton State Fishing Lake and Wildlife Area"
+        },
+        {
+          "zoneId": "hodgeman-state-fishing-lake-and-wildlife-area",
+          "name": "Hodgeman State Fishing Lake and Wildlife Area"
+        },
+        {
+          "zoneId": "hollister-wildlife-area",
+          "name": "Hollister Wildlife Area"
+        },
+        {
+          "zoneId": "isabel-wetlands-wildlife-area",
+          "name": "Isabel Wetlands Wildlife Area"
+        },
+        {
+          "zoneId": "jamestown-wildlife-area",
+          "name": "Jamestown Wildlife Area"
+        },
+        {
+          "zoneId": "jeffrey-energy-center-wildlife-area",
+          "name": "Jeffrey Energy Center Wildlife Area"
+        },
+        {
+          "zoneId": "jewell-state-lake-wildlife-area",
+          "name": "Jewell State Lake Wildlife Area"
+        },
+        {
+          "zoneId": "kaw-wildlife-area",
+          "name": "Kaw Wildlife Area"
+        },
+        {
+          "zoneId": "la-cygne-wildlife-area",
+          "name": "La Cygne Wildlife Area"
+        },
+        {
+          "zoneId": "lane-wildlife-area",
+          "name": "Lane Wildlife Area"
+        },
+        {
+          "zoneId": "leavenworth-wildlife-area",
+          "name": "Leavenworth Wildlife Area"
+        },
+        {
+          "zoneId": "logan-state-fishing-lake-and-wildlife-area",
+          "name": "Logan State Fishing Lake and Wildlife Area"
+        },
+        {
+          "zoneId": "louisburg-middle-creek-state-fishing-lake-and-wildlife-area",
+          "name": "Louisburg-Middle Creek State Fishing Lake and Wildlife Area"
+        },
+        {
+          "zoneId": "lovewell-wildlife-area",
+          "name": "Lovewell Wildlife Area"
+        },
+        {
+          "zoneId": "lyon-state-fishing-lake-and-wildlife-area",
+          "name": "Lyon State Fishing Lake and Wildlife Area"
+        },
+        {
+          "zoneId": "marais-des-cygnes-wildlife-area",
+          "name": "Marais des Cygnes Wildlife Area"
+        },
+        {
+          "zoneId": "mcpherson-valley-wetlands",
+          "name": "McPherson Valley Wetlands"
+        },
+        {
+          "zoneId": "meade-wildlife-area",
+          "name": "Meade Wildlife Area"
+        },
+        {
+          "zoneId": "miami-state-fishing-lake-and-wildlife-area",
+          "name": "Miami State Fishing Lake and Wildlife Area"
+        },
+        {
+          "zoneId": "michael-brzon-wildlife-area",
+          "name": "Michael Brzon Wildlife Area"
+        },
+        {
+          "zoneId": "mined-land-wildlife-area",
+          "name": "Mined Land Wildlife Area"
+        },
+        {
+          "zoneId": "nebo-state-lake-wildlife-area",
+          "name": "Nebo State Lake Wildlife Area"
+        },
+        {
+          "zoneId": "nemaha-wildlife-area",
+          "name": "Nemaha Wildlife Area"
+        },
+        {
+          "zoneId": "neosho-wildlife-area",
+          "name": "Neosho Wildlife Area"
+        },
+        {
+          "zoneId": "neosho-wildlife-area-south-unit",
+          "name": "Neosho Wildlife Area - South Unit"
+        },
+        {
+          "zoneId": "norton-wildlife-area",
+          "name": "Norton Wildlife Area"
+        },
+        {
+          "zoneId": "ottawa-state-fishing-lake-and-wildlife-area",
+          "name": "Ottawa State Fishing Lake and Wildlife Area"
+        },
+        {
+          "zoneId": "pottawatomie-state-fishing-lake-no-1-and-wildlife-area",
+          "name": "Pottawatomie State Fishing Lake No. 1 and Wildlife Area"
+        },
+        {
+          "zoneId": "pratt-sandhills-wildlife-area",
+          "name": "Pratt Sandhills Wildlife Area"
+        },
+        {
+          "zoneId": "rooks-state-fishing-lake-and-wildlife-area",
+          "name": "Rooks State Fishing Lake and Wildlife Area"
+        },
+        {
+          "zoneId": "rutlander-wildlife-area",
+          "name": "Rutlander Wildlife Area"
+        },
+        {
+          "zoneId": "scott-wildlife-area",
+          "name": "Scott Wildlife Area"
+        },
+        {
+          "zoneId": "sheridan-wildlife-area",
+          "name": "Sheridan Wildlife Area"
+        },
+        {
+          "zoneId": "sherman-state-fishing-lake-and-wildlife-area",
+          "name": "Sherman State Fishing Lake and Wildlife Area"
+        },
+        {
+          "zoneId": "slate-creek-wetlands",
+          "name": "Slate Creek Wetlands"
+        },
+        {
+          "zoneId": "south-fork-wildlife-area",
+          "name": "South Fork Wildlife Area"
+        },
+        {
+          "zoneId": "spring-river-wildlife-area",
+          "name": "Spring River Wildlife Area"
+        },
+        {
+          "zoneId": "st-francis-wildlife-area",
+          "name": "St. Francis Wildlife Area"
+        },
+        {
+          "zoneId": "texas-lake-wildlife-area",
+          "name": "Texas Lake Wildlife Area"
+        },
+        {
+          "zoneId": "washington-state-fishing-lake-and-wildlife-area",
+          "name": "Washington State Fishing Lake and Wildlife Area"
+        },
+        {
+          "zoneId": "wilson-state-fishing-lake-wildlife-area",
+          "name": "Wilson State Fishing Lake Wildlife Area"
+        },
+        {
+          "zoneId": "woodson-diversion-wildlife-area",
+          "name": "Woodson Diversion Wildlife Area"
+        },
+        {
+          "zoneId": "woodson-state-fishing-lake-and-wildlife-area",
+          "name": "Woodson State Fishing Lake and Wildlife Area"
+        },
+        {
+          "zoneId": "woodson-wildlife-area",
+          "name": "Woodson Wildlife Area"
+        }
+      ]
+    }
+  ],
+  "layersNotDrawn": [
+    {
+      "layer": "turkey-units",
+      "nameZh": "火鸡管理单元（KDWP 图层没有注明使用许可）",
+      "source": {
+        "label": "Kansas Department of Wildlife and Parks (KDWP), ArcGIS Online \"Turkey Management Units\" (licenseInfo empty; not used)",
+        "url": "https://www.arcgis.com/home/item.html?id=1311afe8cba74d808eb609301a9b557e",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "Kansas turkey management units: not drawn. The only GIS layer is KDWP's \"Turkey Management Units\" (ArcGIS item 1311afe8cba74d808eb609301a9b557e), whose licenseInfo is empty (no grant to redistribute), and the units are set in exempt regulations (K.A.R. 115-25) that LII does not carry. Leave zoneIds off turkey hunts (or use `counties` if a rule names counties)."
+        }
+      ]
+    },
+    {
+      "layer": "wiha",
+      "nameZh": "Walk-In Hunting Access（WIHA）私有地块（KDWP 图层没有注明使用许可；每季都变）",
+      "source": {
+        "label": "Kansas Department of Wildlife and Parks (KDWP), ArcGIS Online \"2026-2027 WIHA Access\" (licenseInfo empty; not used)",
+        "url": "https://www.arcgis.com/home/item.html?id=5fa91f6851ba4ac996f1be92d9b6b152",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "Walk-In Hunting Access (WIHA / iWIHA) tracts: not drawn. KDWP's \"2026-2027 WIHA Access\" layer (item 5fa91f6851ba4ac996f1be92d9b6b152) and the \"KDWP: 2026-2027 WIHA\" web map have no licence text; the tracts are leased private land that changes every season."
+        }
+      ]
+    },
+    {
+      "layer": "wildlife-areas",
+      "nameZh": "PAD-US 没有收录的 KDWP 野生动物区、州钓鱼湖和其他 KDWP 土地（包括多数陆军工程兵团水库周边的野生动物区）",
+      "source": {
+        "label": "USGS, Protected Areas Database of the United States (PAD-US) 4.1, \"PAD-US Manager Name\" (Kansas records)",
+        "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "Kansas Department of Wildlife and Parks (KDWP), ArcGIS Online \"KDWPT Wildlife Areas\" (licenseInfo empty; not used)",
+          "url": "https://www.arcgis.com/home/item.html?id=4d62c5fde34f45e5a518d508ef4a0ba1",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: KDWP wildlife areas, state fishing lakes and other department lands that PAD-US 4.1 does not carry as state-managed records (PAD-US's Kansas state lands come mostly from the Kansas GAP Analysis Project 2002): e.g. the wildlife areas at most Corps of Engineers reservoirs (Milford, Tuttle Creek, Perry, Melvern, Elk City, Fall River, Toronto, Hillsdale, Council Grove, Marion, El Dorado, Pomona, Kanopolis, Wilson, Webster, John Redmond / Otter Creek). The reservoir project lands themselves are in `federal-lands`. KDWP's own \"KDWPT Wildlife Areas\" layer has no licence text and is not used. State parks, nature preserves, the Maxwell Wildlife Refuge and the Finney Game Refuge (closed to hunting) are not drawn."
+        }
+      ]
+    },
+    {
+      "layer": "crane-zones",
+      "nameZh": "沙丘鹤不开放的东部地区（I-35、I-135、US-81 以东）",
+      "source": {
+        "label": "Kansas Department of Wildlife and Parks (KDWP), ArcGIS Online \"Sandhill Crane Zones\" (field zone: Central, West, \"Closed to Hunting\"; licence: free to use with acknowledgement of the U.S. Census Bureau as the source)",
+        "url": "https://services1.arcgis.com/q2CglofYX6ACNEeu/arcgis/rest/services/Sandhill_Crane_Zones/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "U.S. Fish and Wildlife Service, Migratory Game Bird Hunting Memorandum MGBHM-2026-01 (August 27, 2026), Hunting Area Descriptions, Sandhill Cranes, Central Flyway, Kansas (Central Zone, West Zone)",
+          "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "closed",
+          "reason": "the part of Kansas closed to sandhill crane hunting (east of I-35 / I-135 / US-81; KDWP layer feature \"Closed to Hunting\"): not a hunt zone."
+        }
+      ]
+    },
+    {
+      "layer": "prairie-chicken-zones",
+      "nameZh": "草原松鸡开放区 / 关闭区（KDWP 图层是 2019 年的，无法和现行规定核对）",
+      "source": {
+        "label": "Kansas Department of Wildlife and Parks (KDWP), ArcGIS Online \"PC_Zones\" (prairie chicken; 2019, not used)",
+        "url": "https://www.arcgis.com/home/item.html?id=fe8c9cbe5a3949828bd0e75b5f01e101",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "greater prairie chicken open / closed areas: not drawn. KDWP's \"PC_Zones\" layer (data edited 2019-09-24) cannot be checked against a current rule (the season is an exempt regulation not on LII; ksoutdoors.gov is off-limits)."
+        }
+      ]
+    },
+    {
+      "layer": "deer-units",
+      "nameZh": "各鹿管理单元里的联邦和州禁猎区（条例写“except federal and state sanctuaries”，没有从单元里扣除）",
+      "source": {
+        "label": "Kansas Department of Wildlife and Parks (KDWP), ArcGIS Online \"Kansas Deer Management Units\" (State of Kansas organisation; units 1-18, field DMU; data edited 2026-04-10; licence: free to use with acknowledgement of the U.S. Census Bureau as the source)",
+        "url": "https://services1.arcgis.com/q2CglofYX6ACNEeu/arcgis/rest/services/Kansas_Deer_Management_Units/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [
+        {
+          "label": "Kan. Admin. Regs. § 115-4-6, Deer; management units (units 1-19, subunits 4a, 8a, 10a; effective 7/29/2022; Cornell LII copy)",
+          "url": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-4-6",
+          "accessed": "2026-12-21"
+        }
+      ],
+      "missingZones": [
+        {
+          "zoneId": "sanctuaries",
+          "reason": "\"except federal and state sanctuaries\" (K.A.R. 115-4-6, every unit): sanctuaries are not cut out of the units."
+        }
+      ]
+    },
+    {
+      "layer": "refuges",
+      "nameZh": "各国家野生动物保护区里标为不可狩猎的单元",
+      "source": {
+        "label": "U.S. Fish and Wildlife Service, \"FWS National Hunt Units 2026-2027\" (FWS_NWRS_HQ_PublicHuntUnits_view; Kansas hunt units of Flint Hills, Kirwin, Marais des Cygnes and Quivira NWRs, field Huntable)",
+        "url": "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWS_NWRS_HQ_PublicHuntUnits_view/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: USFWS hunt units marked Huntable \"No\" (Flint Hills NWR South 19th and Trail Areas, Kirwin NWR Kirwin Reservoir and North Shore, Marais des Cygnes NWR Closed Area, Quivira NWR Closed)."
+        }
+      ]
+    },
+    {
+      "layer": "federal-lands",
+      "nameZh": "国家公园管理局土地、McConnell 空军基地、Forbes Field、保护地役权（私有地）、没有联邦管理记录的水库（Webster、Kaw、Big Hill 等）",
+      "source": {
+        "label": "USGS, Protected Areas Database of the United States (PAD-US) 4.1, \"PAD-US Manager Name\" (Kansas records)",
+        "url": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Name_PADUS/FeatureServer/0",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "other unnamed features: National Park Service sites (Tallgrass Prairie National Preserve, Fort Larned, Fort Scott, Nicodemus, Brown v. Board), McConnell Air Force Base, Forbes Field, other National Guard sites, BLM parcels, national cemeteries, NRCS and USFWS conservation easements (private land), the Great Plains Nature Center and FSA-interest tracts. Reservoirs without a PAD-US federal-manager record (e.g. Webster, Kaw, Big Hill) are not in this layer."
+        }
+      ]
+    },
+    {
+      "layer": "cwd",
+      "nameZh": "CWD 管理区（没有可用来源）",
+      "source": {
+        "label": "Kan. Admin. Regs. § 115-4-6, Deer; management units (units 1-19, subunits 4a, 8a, 10a; effective 7/29/2022; Cornell LII copy)",
+        "url": "https://www.law.cornell.edu/regulations/kansas/K-A-R-115-4-6",
+        "accessed": "2026-12-21"
+      },
+      "sources": [],
+      "missingZones": [
+        {
+          "zoneId": "*",
+          "reason": "no CWD management zone layer (no allowed source gives one)."
+        }
+      ]
+    }
+  ]
+}
